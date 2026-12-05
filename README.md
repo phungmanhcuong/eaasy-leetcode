@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/phungmanhcuong/eaasy-leetcode/actions/workflows/tests.yml"><img src="https://github.com/phungmanhcuong/eaasy-leetcode/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
-  <a href="docs/progress.md"><img src="https://img.shields.io/badge/solved-1866%20of%203169-2A6DB2" alt="solved"></a>
+  <a href="docs/progress.md"><img src="https://img.shields.io/badge/solved-1878%20of%203169-2A6DB2" alt="solved"></a>
   <img src="https://img.shields.io/badge/java-17-E76F00?logo=openjdk&logoColor=white" alt="Java 17">
   <img src="https://img.shields.io/badge/python-3.10%20%7C%203.13-3776AB?logo=python&logoColor=white" alt="Python 3.10 | 3.13">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache-2.0"></a>
@@ -17,7 +17,7 @@ they are tested with, and a page that explains the problem the way a good teache
 each approach with the reason it is correct, its cost and when to choose it, and at the end the general form the
 problem is one instance of.
 
-<!-- solved -->1866<!-- /solved --> of the <!-- scope -->3,169<!-- /scope --> free algorithm problems are solved so far;
+<!-- solved -->1878<!-- /solved --> of the <!-- scope -->3,169<!-- /scope --> free algorithm problems are solved so far;
 <!-- judged -->0<!-- /judged --> have every approach accepted by LeetCode in both languages.
 [Progress and what is missing](docs/progress.md).
 

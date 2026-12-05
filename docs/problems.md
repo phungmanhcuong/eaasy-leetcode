@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1866 problems solved.
+1878 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1872,3 +1872,15 @@
 | 2425 | [Bitwise XOR of All Pairings](../problems/2425-bitwise-xor-of-all-pairings/README.md) | Medium | Each number of nums1 appears in len(nums2) pairs, and XOR cancels in pairs; so nums1 counts only if len(nums2) is odd, and nums2 only if len(nums1) is odd | local tests only |
 | 2426 | [Number of Pairs Satisfying Inequality](../problems/2426-number-of-pairs-satisfying-inequality/README.md) | Hard | Rewrite the condition as d[i] <= d[j] + diff with d = nums1 - nums2; walk j from left to right and count earlier d[i] values up to d[j] + diff with a Fenwick tree over the sorted values | local tests only |
 | 2427 | [Number of Common Factors](../problems/2427-number-of-common-factors/README.md) | Easy | A common factor of a and b is exactly a divisor of gcd(a, b); count the divisors of the gcd | local tests only |
+| 2428 | [Maximum Sum of an Hourglass](../problems/2428-maximum-sum-of-an-hourglass/README.md) | Medium | Try every top-left corner of a 3 x 3 block; the hourglass is the top row, the middle cell and the bottom row | local tests only |
+| 2429 | [Minimize XOR](../problems/2429-minimize-xor/README.md) | Medium | x must have as many 1-bits as num2; to make x XOR num1 small, put x's 1s on num1's highest 1-bits first (they cancel), and any 1s left over on num1's lowest 0-bits | local tests only |
+| 2430 | [Maximum Deletions on a String](../problems/2430-maximum-deletions-on-a-string/README.md) | Hard | most[i] = the most operations to delete s[i:]; you may remove the first L letters if the next L letters are the same, i.e. the common prefix of s[i:] and s[i+L:] is at least L; keep those common prefix lengths row by row from the end | local tests only |
+| 2432 | [The Employee That Worked on the Longest Task](../problems/2432-the-employee-that-worked-on-the-longest-task/README.md) | Easy | Each task lasts from the previous task's end to its own end; keep the longest one, with the smallest employee id on ties | local tests only |
+| 2433 | [Find The Original Array of Prefix Xor](../problems/2433-find-the-original-array-of-prefix-xor/README.md) | Medium | pref[i] = pref[i - 1] XOR arr[i], and XOR undoes itself, so arr[i] = pref[i] XOR pref[i - 1] | local tests only |
+| 2434 | [Using a Robot to Print the Lexicographically Smallest String](../problems/2434-using-a-robot-to-print-the-lexicographically-smallest-string/README.md) | Medium | Push letters of s onto a stack (the robot's string t); pop and write while the top is no bigger than the smallest letter still left in s | local tests only |
+| 2435 | [Paths in Matrix Whose Sum Is Divisible by K](../problems/2435-paths-in-matrix-whose-sum-is-divisible-by-k/README.md) | Hard | ways[r][c][m] = paths to cell (r, c) whose sum has remainder m mod k; each cell takes the ways from above and from the left, shifting the remainder by its own value | local tests only |
+| 2437 | [Number of Valid Clock Times](../problems/2437-number-of-valid-clock-times/README.md) | Easy | Try all 1440 times of the day and count those that match the pattern (a '?' matches any digit) | local tests only |
+| 2438 | [Range Product Queries of Powers](../problems/2438-range-product-queries-of-powers/README.md) | Medium | The powers are the 1-bits of n, smallest first; a product of powers of 2 is 2 raised to the sum of their exponents; add the exponents for each query and compute that power mod 10^9 + 7 | local tests only |
+| 2439 | [Minimize Maximum of Array](../problems/2439-minimize-maximum-of-array/README.md) | Medium | Value can only move left, so the first i + 1 numbers can never total less than their sum: the max is at least ceil(prefix sum / (i + 1)) for every i; that bound can be reached, so take the largest | local tests only |
+| 2440 | [Create Components With Same Value](../problems/2440-create-components-with-same-value/README.md) | Hard | All parts must have value total / k; try k from n down; walk the tree from the leaves up, cutting off a subtree as soon as its sum reaches the target (and failing if it goes over); the first k that works gives k - 1 deleted edges | local tests only |
+| 2441 | [Largest Positive Integer That Exists With Its Negative](../problems/2441-largest-positive-integer-that-exists-with-its-negative/README.md) | Easy | Put the numbers in a set; the answer is the largest positive k whose negative -k is also in the set | local tests only |

@@ -1,0 +1,38 @@
+{
+  "id": 2435,
+  "slug": "paths-in-matrix-whose-sum-is-divisible-by-k",
+  "title": "Paths in Matrix Whose Sum Is Divisible by K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-with-remainder"
+  ],
+  "signature": {
+    "name": "numberOfPaths",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_dp",
+      "name": "ways[r][c][m] = paths to cell (r, c) whose sum has remainder m mod k; each cell takes the ways from above and from the left, shifting the remainder by its own value",
+      "time": "O(m * n * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2428,
+  "slug": "maximum-sum-of-an-hourglass",
+  "title": "Maximum Sum of an Hourglass",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "fixed-shape-window"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "every_hourglass",
+      "name": "Try every top-left corner of a 3 x 3 block; the hourglass is the top row, the middle cell and the bottom row",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

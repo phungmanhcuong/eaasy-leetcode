@@ -1,0 +1,38 @@
+{
+  "id": 2438,
+  "slug": "range-product-queries-of-powers",
+  "title": "Range Product Queries of Powers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "products-of-powers-as-exponent-sums"
+  ],
+  "signature": {
+    "name": "productQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "exponent_sums",
+      "name": "The powers are the 1-bits of n, smallest first; a product of powers of 2 is 2 raised to the sum of their exponents; add the exponents for each query and compute that power mod 10^9 + 7",
+      "time": "O(30 + q * 30)",
+      "space": "O(30)"
+    }
+  ]
+}

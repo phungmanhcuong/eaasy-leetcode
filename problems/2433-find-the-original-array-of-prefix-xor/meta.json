@@ -1,0 +1,33 @@
+{
+  "id": 2433,
+  "slug": "find-the-original-array-of-prefix-xor",
+  "title": "Find The Original Array of Prefix Xor",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "undo-a-prefix-xor"
+  ],
+  "signature": {
+    "name": "findArray",
+    "params": [
+      {
+        "name": "pref",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_neighbours",
+      "name": "pref[i] = pref[i - 1] XOR arr[i], and XOR undoes itself, so arr[i] = pref[i] XOR pref[i - 1]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

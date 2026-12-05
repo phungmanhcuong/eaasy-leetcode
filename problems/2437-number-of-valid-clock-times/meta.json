@@ -1,0 +1,33 @@
+{
+  "id": 2437,
+  "slug": "number-of-valid-clock-times",
+  "title": "Number of Valid Clock Times",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-answer"
+  ],
+  "signature": {
+    "name": "countTime",
+    "params": [
+      {
+        "name": "time",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_every_time",
+      "name": "Try all 1440 times of the day and count those that match the pattern (a '?' matches any digit)",
+      "time": "O(1440)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2434,
+  "slug": "using-a-robot-to-print-the-lexicographically-smallest-string",
+  "title": "Using a Robot to Print the Lexicographically Smallest String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "stack",
+    "greedy"
+  ],
+  "patterns": [
+    "stack-with-suffix-min"
+  ],
+  "signature": {
+    "name": "robotWithString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_and_suffix_min",
+      "name": "Push letters of s onto a stack (the robot's string t); pop and write while the top is no bigger than the smallest letter still left in s",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

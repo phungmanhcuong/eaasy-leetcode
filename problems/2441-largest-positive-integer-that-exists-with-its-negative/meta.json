@@ -1,0 +1,35 @@
+{
+  "id": 2441,
+  "slug": "largest-positive-integer-that-exists-with-its-negative",
+  "title": "Largest Positive Integer That Exists With Its Negative",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "set-lookup"
+  ],
+  "signature": {
+    "name": "findMaxK",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "set_of_values",
+      "name": "Put the numbers in a set; the answer is the largest positive k whose negative -k is also in the set",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

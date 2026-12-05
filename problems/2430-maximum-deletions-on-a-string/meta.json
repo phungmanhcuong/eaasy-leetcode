@@ -1,0 +1,36 @@
+{
+  "id": 2430,
+  "slug": "maximum-deletions-on-a-string",
+  "title": "Maximum Deletions on a String",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "dp-with-common-prefix-lengths"
+  ],
+  "signature": {
+    "name": "deleteString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lcp_dp",
+      "name": "most[i] = the most operations to delete s[i:]; you may remove the first L letters if the next L letters are the same, i.e. the common prefix of s[i:] and s[i+L:] is at least L; keep those common prefix lengths row by row from the end",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

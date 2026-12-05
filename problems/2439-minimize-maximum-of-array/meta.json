@@ -1,0 +1,36 @@
+{
+  "id": 2439,
+  "slug": "minimize-maximum-of-array",
+  "title": "Minimize Maximum of Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-average-bound"
+  ],
+  "signature": {
+    "name": "minimizeArrayValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_averages",
+      "name": "Value can only move left, so the first i + 1 numbers can never total less than their sum: the max is at least ceil(prefix sum / (i + 1)) for every i; that bound can be reached, so take the largest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 2440,
+  "slug": "create-components-with-same-value",
+  "title": "Create Components With Same Value",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "tree",
+    "depth-first-search",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-each-part-count",
+    "subtree-sums"
+  ],
+  "signature": {
+    "name": "componentValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_part_counts",
+      "name": "All parts must have value total / k; try k from n down; walk the tree from the leaves up, cutting off a subtree as soon as its sum reaches the target (and failing if it goes over); the first k that works gives k - 1 deleted edges",
+      "time": "O(n * d(total))",
+      "space": "O(n)"
+    }
+  ]
+}

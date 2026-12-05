@@ -1,0 +1,37 @@
+{
+  "id": 2429,
+  "slug": "minimize-xor",
+  "title": "Minimize XOR",
+  "difficulty": "Medium",
+  "topics": [
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "greedy-bits-high-to-low"
+  ],
+  "signature": {
+    "name": "minimizeXor",
+    "params": [
+      {
+        "name": "num1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "num2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_high_bits",
+      "name": "x must have as many 1-bits as num2; to make x XOR num1 small, put x's 1s on num1's highest 1-bits first (they cancel), and any 1s left over on num1's lowest 0-bits",
+      "time": "O(32)",
+      "space": "O(1)"
+    }
+  ]
+}
