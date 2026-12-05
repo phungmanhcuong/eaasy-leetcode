@@ -1,0 +1,36 @@
+{
+  "id": 2894,
+  "slug": "divisible-and-non-divisible-sums-difference",
+  "title": "Divisible and Non-divisible Sums Difference",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "arithmetic"
+  ],
+  "signature": {
+    "name": "differenceOfSums",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_formula",
+      "name": "The total of 1..n is n(n+1)/2; the multiples of m add up to m * (1 + 2 + ... + n/m); the answer is total - 2 * multiples",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

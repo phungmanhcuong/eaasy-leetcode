@@ -1,0 +1,35 @@
+{
+  "id": 2870,
+  "slug": "minimum-number-of-operations-to-make-array-empty",
+  "title": "Minimum Number of Operations to Make Array Empty",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-formula"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_of_three",
+      "name": "Count each value; a value seen once can never be removed; otherwise use as many groups of 3 as possible, which takes ceil(count / 3) operations",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

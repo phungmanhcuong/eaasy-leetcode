@@ -1,0 +1,45 @@
+{
+  "id": 2872,
+  "slug": "maximum-number-of-k-divisible-components",
+  "title": "Maximum Number of K-Divisible Components",
+  "difficulty": "Hard",
+  "topics": [
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "cut-subtrees-by-sum"
+  ],
+  "signature": {
+    "name": "maxKDivisibleComponents",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "values"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtree_sums",
+      "name": "Add up each subtree's values from the leaves up; whenever a subtree's sum is divisible by k, cut it off as its own piece (count it) and pass 0 up instead",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

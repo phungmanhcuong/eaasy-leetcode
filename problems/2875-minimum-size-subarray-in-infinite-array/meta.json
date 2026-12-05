@@ -1,0 +1,39 @@
+{
+  "id": 2875,
+  "slug": "minimum-size-subarray-in-infinite-array",
+  "title": "Minimum Size Subarray in Infinite Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "whole-copies-plus-sliding-window"
+  ],
+  "signature": {
+    "name": "minSizeSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "copies_and_window",
+      "name": "Whole copies of the array cover target / sum; the rest (target % sum) must come from a short window; find the shortest window with exactly that sum in nums + nums (all numbers are positive)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2869,
+  "slug": "minimum-operations-to-collect-elements",
+  "title": "Minimum Operations to Collect Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "scan-from-the-end"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "from_the_end",
+      "name": "Take numbers from the end one by one; stop as soon as every value from 1 to k has been seen; the answer is how many were taken",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

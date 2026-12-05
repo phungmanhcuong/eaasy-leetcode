@@ -1,0 +1,41 @@
+{
+  "id": 2896,
+  "slug": "apply-operations-to-make-two-strings-equal",
+  "title": "Apply Operations to Make Two Strings Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-mismatch-positions"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_mismatches",
+      "name": "List the positions where the strings differ (an odd count is impossible); each must be fixed in pairs: a far pair costs x, two neighbours in the list cost their distance; dp over the list, counting x as x/2 per position (doubled to stay whole)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

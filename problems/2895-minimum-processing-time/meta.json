@@ -1,0 +1,38 @@
+{
+  "id": 2895,
+  "slug": "minimum-processing-time",
+  "title": "Minimum Processing Time",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-pair-opposite"
+  ],
+  "signature": {
+    "name": "minProcessingTime",
+    "params": [
+      {
+        "name": "processorTime",
+        "type": "list<integer>"
+      },
+      {
+        "type": "list<integer>",
+        "name": "tasks"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "early_gets_long",
+      "name": "Each processor has 4 cores; give the 4 longest tasks to the processor that is free first, the next 4 to the next one, and so on; the answer is the latest finishing time",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

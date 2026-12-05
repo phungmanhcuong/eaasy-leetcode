@@ -1,0 +1,34 @@
+{
+  "id": 2871,
+  "slug": "split-array-into-maximum-number-of-subarrays",
+  "title": "Split Array Into Maximum Number of Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "greedy-cut-when-zero"
+  ],
+  "signature": {
+    "name": "maxSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_at_zero",
+      "name": "The smallest possible total is the AND of the whole array; if that is above 0, one piece is best; otherwise cut a new piece each time the running AND reaches 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

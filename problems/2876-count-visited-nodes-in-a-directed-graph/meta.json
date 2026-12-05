@@ -1,0 +1,38 @@
+{
+  "id": 2876,
+  "slug": "count-visited-nodes-in-a-directed-graph",
+  "title": "Count Visited Nodes in a Directed Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "depth-first-search",
+    "graph",
+    "topological-sort",
+    "memoization",
+    "kosarajus-algorithm",
+    "tarjans-scc-algorithm"
+  ],
+  "patterns": [
+    "functional-graph-cycles"
+  ],
+  "signature": {
+    "name": "countVisitedNodes",
+    "params": [
+      {
+        "name": "edges",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_until_known",
+      "name": "Every node has one outgoing edge, so each walk ends in a cycle; walk from each unvisited node, remembering the path; when the walk meets a node seen on this path, that part is a cycle (each of its nodes visits the cycle length); the path nodes before it get 1 + the next node's answer",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

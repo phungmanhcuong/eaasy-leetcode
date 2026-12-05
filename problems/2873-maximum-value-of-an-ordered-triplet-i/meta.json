@@ -1,0 +1,33 @@
+{
+  "id": 2873,
+  "slug": "maximum-value-of-an-ordered-triplet-i",
+  "title": "Maximum Value of an Ordered Triplet I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "try-every-triple"
+  ],
+  "signature": {
+    "name": "maximumTripletValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_triples",
+      "name": "The array has at most 100 numbers, so try every i < j < k and keep the best (nums[i] - nums[j]) * nums[k], or 0",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

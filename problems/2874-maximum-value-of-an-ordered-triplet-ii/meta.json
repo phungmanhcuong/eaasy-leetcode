@@ -1,0 +1,33 @@
+{
+  "id": 2874,
+  "slug": "maximum-value-of-an-ordered-triplet-ii",
+  "title": "Maximum Value of an Ordered Triplet II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "running-best-so-far"
+  ],
+  "signature": {
+    "name": "maximumTripletValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass",
+      "name": "Walk once, keeping the largest number so far and the largest (earlier number - current number) so far; each new number is a possible nums[k] multiplied by that best difference",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

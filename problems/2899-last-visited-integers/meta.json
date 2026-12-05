@@ -1,0 +1,33 @@
+{
+  "id": 2899,
+  "slug": "last-visited-integers",
+  "title": "Last Visited Integers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-with-a-list"
+  ],
+  "signature": {
+    "name": "lastVisitedIntegers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "seen_list",
+      "name": "Keep the positive numbers seen so far; for each run of -1, the k-th -1 in the run looks k places back from the end of that list (or -1 if there are not enough)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

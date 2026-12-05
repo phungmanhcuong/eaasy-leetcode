@@ -1,0 +1,39 @@
+{
+  "id": 2897,
+  "slug": "apply-operations-on-array-to-maximize-sum-of-squares",
+  "title": "Apply Operations on Array to Maximize Sum of Squares",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-counting-greedy"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_from_bits",
+      "name": "The operation moves bits between numbers but never changes how many numbers have each bit; to get the biggest sum of squares, pile the bits up: build k numbers one at a time, each taking every bit still available",
+      "time": "O(n * 31 + k * 31)",
+      "space": "O(31)"
+    }
+  ]
+}
