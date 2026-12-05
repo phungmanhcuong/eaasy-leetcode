@@ -1,0 +1,42 @@
+{
+  "id": 680,
+  "slug": "valid-palindrome-ii",
+  "title": "Valid Palindrome II",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "two-pointers-converging",
+    "one-violation-allowed",
+    "palindrome-check"
+  ],
+  "signature": {
+    "name": "validPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_one_skip",
+      "name": "Two pointers; at the first mismatch try skipping the left or the right character",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive_with_budget",
+      "name": "Recursive check with a budget of deletions (generalises to k)",
+      "time": "O(n) for one deletion",
+      "space": "O(n) stack"
+    }
+  ]
+}

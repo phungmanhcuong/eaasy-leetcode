@@ -1,0 +1,35 @@
+{
+  "id": 682,
+  "slug": "baseball-game",
+  "title": "Baseball Game",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-simulation",
+    "operation-log"
+  ],
+  "signature": {
+    "name": "calPoints",
+    "params": [
+      {
+        "name": "operations",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "Keep the valid scores on a stack and apply each operation to its top",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

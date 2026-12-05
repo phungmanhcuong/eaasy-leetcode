@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 4, 5, 1, 1, null, 5]], "expected": 2},
+    {"name": "example 2", "args": [[1, 4, 5, 4, 4, null, 5]], "expected": 2},
+    {"name": "empty tree", "args": [[]], "expected": 0},
+    {"name": "one node", "args": [[1]], "expected": 0},
+    {"name": "two equal nodes", "args": [[1, 1]], "expected": 1},
+    {"name": "all equal, full tree", "args": [[1, 1, 1, 1, 1, 1, 1]], "expected": 4},
+    {"name": "path through the root beats the path below", "args": [[4, 4, 4, 4, 4]], "expected": 3},
+    {"name": "all different", "args": [[1, 2, 3]], "expected": 0},
+    {"name": "a chain of equal values", "args": [[2, 2, null, 2, null, 2]], "expected": 3},
+    {"name": "equal values separated by a different one", "args": [[1, 2, 1, null, null, 1, 1]], "expected": 2},
+    {"name": "the best path does not pass through the root", "args": [[1, null, 2, 2, 2, 2, null, null, 2]], "expected": 4}
+  ]
+}

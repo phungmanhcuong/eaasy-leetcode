@@ -1,0 +1,43 @@
+{
+  "id": 684,
+  "slug": "redundant-connection",
+  "title": "Redundant Connection",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-cycle-detection",
+    "tree-plus-one-edge",
+    "graph-reachability"
+  ],
+  "signature": {
+    "name": "findRedundantConnection",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find",
+      "name": "Union-find: the first edge whose endpoints are already connected closes the cycle",
+      "time": "O(n * alpha(n))",
+      "space": "O(n)"
+    },
+    {
+      "file": "dfs_before_adding",
+      "name": "Before adding each edge, search whether its endpoints are already connected",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

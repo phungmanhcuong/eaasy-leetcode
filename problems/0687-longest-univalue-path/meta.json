@@ -1,0 +1,37 @@
+{
+  "id": 687,
+  "slug": "longest-univalue-path",
+  "title": "Longest Univalue Path",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "postorder-returns-arm-length",
+    "path-through-node-combines-two-arms",
+    "tree-diameter-family"
+  ],
+  "signature": {
+    "name": "longestUnivaluePath",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "postorder_arms",
+      "name": "Postorder: return the longest equal-valued arm going down; join the two arms at each node",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

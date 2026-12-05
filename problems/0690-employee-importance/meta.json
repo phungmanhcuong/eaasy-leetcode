@@ -1,0 +1,65 @@
+{
+  "id": 690,
+  "slug": "employee-importance",
+  "title": "Employee Importance",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "id-to-object-map",
+    "tree-traversal-over-ids",
+    "dfs-bfs-sum"
+  ],
+  "signature": {
+    "name": "getImportance",
+    "params": [
+      {
+        "name": "employees",
+        "type": "list<string>"
+      },
+      {
+        "name": "id",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "ruby",
+      "python3",
+      "kotlin",
+      "scala",
+      "csharp",
+      "javascript",
+      "swift",
+      "golang",
+      "php",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class Employee {\n    id: number;\n    importance: number;\n    subordinates: number[];\n    constructor(id: number, importance: number, subordinates: number[]) {\n        this.id = (id === undefined) ? 0 : id;\n        this.importance = (importance === undefined) ? 0 : importance;\n        this.subordinates = (subordinates === undefined) ? [] : subordinates;\n    }\n}"
+  },
+  "approaches": [
+    {
+      "file": "map_then_dfs",
+      "name": "Index the employees by id; sum the importance of the subtree recursively",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "map_then_bfs",
+      "name": "The same with a queue of ids",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

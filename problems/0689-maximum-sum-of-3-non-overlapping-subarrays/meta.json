@@ -1,0 +1,47 @@
+{
+  "id": 689,
+  "slug": "maximum-sum-of-3-non-overlapping-subarrays",
+  "title": "Maximum Sum of 3 Non-Overlapping Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "window-sums-with-best-left-and-right",
+    "fix-the-middle",
+    "lexicographically-smallest-argmax"
+  ],
+  "signature": {
+    "name": "maxSumOfThreeSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_left_and_right",
+      "name": "Window sums; for each middle window combine the best window to its left and to its right",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "three_sliding_windows",
+      "name": "Slide three adjacent windows together, keeping the best one-window and two-window prefixes",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

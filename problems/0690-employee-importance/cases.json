@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 5, [2, 3]], [2, 3, []], [3, 3, []]], 1], "expected": 11},
+    {"name": "example 2, a leaf with negative importance", "args": [[[1, 2, [5]], [5, -3, []]], 5], "expected": -3},
+    {"name": "manager of a negative-importance employee", "args": [[[1, 2, [5]], [5, -3, []]], 1], "expected": -1},
+    {"name": "a chain, from the top", "args": [[[1, 1, [2]], [2, 2, [3]], [3, 3, []]], 1], "expected": 6},
+    {"name": "a chain, from the middle", "args": [[[1, 1, [2]], [2, 2, [3]], [3, 3, []]], 2], "expected": 5},
+    {"name": "a chain, the last one", "args": [[[1, 1, [2]], [2, 2, [3]], [3, 3, []]], 3], "expected": 3},
+    {"name": "the list is not sorted by id", "args": [[[3, 3, []], [1, 5, [2, 3]], [2, 3, []]], 1], "expected": 11},
+    {"name": "only one branch is counted", "args": [[[10, 4, [20, 30]], [20, 7, [40]], [30, 100, []], [40, 1, []]], 20], "expected": 8},
+    {"name": "one employee", "args": [[[7, 42, []]], 7], "expected": 42}
+  ]
+}

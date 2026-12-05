@@ -1,0 +1,43 @@
+{
+  "id": 685,
+  "slug": "redundant-connection-ii",
+  "title": "Redundant Connection II",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-cycle-detection",
+    "node-with-two-parents",
+    "rooted-tree-plus-one-edge"
+  ],
+  "signature": {
+    "name": "findRedundantDirectedConnection",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_parents_then_cycle",
+      "name": "Find the node with two parents (two candidate edges); union-find without the later candidate decides",
+      "time": "O(n * alpha(n))",
+      "space": "O(n)"
+    },
+    {
+      "file": "try_removing_each_edge",
+      "name": "From the last edge backwards, remove one edge and test whether a rooted tree remains",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

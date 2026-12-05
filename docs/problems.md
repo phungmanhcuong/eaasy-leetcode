@@ -2,7 +2,7 @@
 
 # Problems by number
 
-511 problems solved.
+521 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -517,3 +517,13 @@
 | 676 | [Implement Magic Dictionary](../problems/0676-implement-magic-dictionary/README.md) | Medium | Group the words by length; a search counts mismatches against each word of the same length; Index every word under its L patterns with one letter replaced by a wildcard | local tests only |
 | 677 | [Map Sum Pairs](../problems/0677-map-sum-pairs/README.md) | Medium | Trie whose nodes store the sum of all values below them; an overwrite adds the difference; Hash map of keys; a sum scans every key for the prefix | local tests only |
 | 678 | [Valid Parenthesis String](../problems/0678-valid-parenthesis-string/README.md) | Medium | Track the smallest and largest possible number of open brackets; Stacks of the positions of '(' and of '*'; match ')' first, then pair leftover '(' with later stars | local tests only |
+| 679 | [24 Game](../problems/0679-24-game/README.md) | Hard | Repeatedly replace two numbers by the result of an operation; compare with 24 within a tolerance; The same search with exact fractions (numerator, denominator) | local tests only |
+| 680 | [Valid Palindrome II](../problems/0680-valid-palindrome-ii/README.md) | Easy | Two pointers; at the first mismatch try skipping the left or the right character; Recursive check with a budget of deletions (generalises to k) | local tests only |
+| 682 | [Baseball Game](../problems/0682-baseball-game/README.md) | Easy | Keep the valid scores on a stack and apply each operation to its top | local tests only |
+| 684 | [Redundant Connection](../problems/0684-redundant-connection/README.md) | Medium | Union-find: the first edge whose endpoints are already connected closes the cycle; Before adding each edge, search whether its endpoints are already connected | local tests only |
+| 685 | [Redundant Connection II](../problems/0685-redundant-connection-ii/README.md) | Hard | Find the node with two parents (two candidate edges); union-find without the later candidate decides; From the last edge backwards, remove one edge and test whether a rooted tree remains | local tests only |
+| 686 | [Repeated String Match](../problems/0686-repeated-string-match/README.md) | Medium | Repeat a until it is at least as long as b; test that and one more copy; KMP over the virtual text a a a ..., indexing a modulo its length | local tests only |
+| 687 | [Longest Univalue Path](../problems/0687-longest-univalue-path/README.md) | Medium | Postorder: return the longest equal-valued arm going down; join the two arms at each node | local tests only |
+| 688 | [Knight Probability in Chessboard](../problems/0688-knight-probability-in-chessboard/README.md) | Medium | Push the probability mass forward one move at a time; sum what is left on the board; Top-down: probability of staying on the board from (r, c) with a number of moves left | local tests only |
+| 689 | [Maximum Sum of 3 Non-Overlapping Subarrays](../problems/0689-maximum-sum-of-3-non-overlapping-subarrays/README.md) | Hard | Window sums; for each middle window combine the best window to its left and to its right; Slide three adjacent windows together, keeping the best one-window and two-window prefixes | local tests only |
+| 690 | [Employee Importance](../problems/0690-employee-importance/README.md) | Medium | Index the employees by id; sum the importance of the subtree recursively; The same with a queue of ids | local tests only |

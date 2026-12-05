@@ -1,0 +1,52 @@
+{
+  "id": 688,
+  "slug": "knight-probability-in-chessboard",
+  "title": "Knight Probability in Chessboard",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "probability-dp-over-steps",
+    "grid-dp",
+    "expected-value-by-layers"
+  ],
+  "signature": {
+    "name": "knightProbability",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "row",
+        "type": "integer"
+      },
+      {
+        "name": "column",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_forward",
+      "name": "Push the probability mass forward one move at a time; sum what is left on the board",
+      "time": "O(k * n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "memo_survival",
+      "name": "Top-down: probability of staying on the board from (r, c) with a number of moves left",
+      "time": "O(k * n^2)",
+      "space": "O(k * n^2)"
+    }
+  ]
+}

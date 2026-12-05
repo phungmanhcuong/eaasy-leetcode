@@ -1,0 +1,48 @@
+{
+  "id": 686,
+  "slug": "repeated-string-match",
+  "title": "Repeated String Match",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "string-matching",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm",
+    "boyer-moore-string-search-algorithm"
+  ],
+  "patterns": [
+    "string-search-in-repeated-text",
+    "kmp-on-cyclic-text",
+    "bound-on-repetitions"
+  ],
+  "signature": {
+    "name": "repeatedStringMatch",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "name": "b",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "repeat_and_search",
+      "name": "Repeat a until it is at least as long as b; test that and one more copy",
+      "time": "O(n + m) with a linear search",
+      "space": "O(n + m)"
+    },
+    {
+      "file": "kmp_cyclic",
+      "name": "KMP over the virtual text a a a ..., indexing a modulo its length",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 679,
+  "slug": "24-game",
+  "title": "24 Game",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking-combine-two",
+    "expression-search",
+    "exact-arithmetic-vs-epsilon"
+  ],
+  "signature": {
+    "name": "judgePoint24",
+    "params": [
+      {
+        "name": "cards",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "combine_pairs_float",
+      "name": "Repeatedly replace two numbers by the result of an operation; compare with 24 within a tolerance",
+      "time": "O(1): at most 9216 * 6 states",
+      "space": "O(1)"
+    },
+    {
+      "file": "combine_pairs_exact",
+      "name": "The same search with exact fractions (numerator, denominator)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

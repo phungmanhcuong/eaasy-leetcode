@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["5", "2", "C", "D", "+"]], "expected": 30},
+    {"name": "example 2", "args": [["5", "-2", "4", "C", "D", "9", "+", "+"]], "expected": 27},
+    {"name": "example 3", "args": [["1", "C"]], "expected": 0},
+    {"name": "one score", "args": [["1"]], "expected": 1},
+    {"name": "negative scores", "args": [["-5", "D", "+"]], "expected": -30},
+    {"name": "cancel twice", "args": [["3", "4", "C", "C", "7"]], "expected": 7},
+    {"name": "chain of sums", "args": [["1", "1", "+", "+", "+"]], "expected": 12},
+    {"name": "double after cancel", "args": [["10", "20", "C", "D"]], "expected": 30},
+    {"name": "multi-digit scores", "args": [["30000", "-30000", "+"]], "expected": 0}
+  ]
+}
