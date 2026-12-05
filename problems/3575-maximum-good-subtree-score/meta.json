@@ -1,0 +1,41 @@
+{
+  "id": 3575,
+  "slug": "maximum-good-subtree-score",
+  "title": "Maximum Good Subtree Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search",
+    "bitmask"
+  ],
+  "patterns": [
+    "tree-dp-over-digit-masks"
+  ],
+  "signature": {
+    "name": "goodSubtreeSum",
+    "params": [
+      {
+        "name": "vals",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "par"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_mask_dp",
+      "name": "For each subtree, best[mask] is the largest sum of chosen values whose digits are exactly the set mask (no digit used twice); children combine by splitting the mask into two disjoint parts; the node itself may join if its digits are new; add each subtree's best",
+      "time": "O(n * 3^10)",
+      "space": "O(n * 2^10)"
+    }
+  ]
+}

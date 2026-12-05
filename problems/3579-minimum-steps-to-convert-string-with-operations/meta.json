@@ -1,0 +1,37 @@
+{
+  "id": 3579,
+  "slug": "minimum-steps-to-convert-string-with-operations",
+  "title": "Minimum Steps to Convert String with Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "partition-dp-with-piece-cost"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "piece_cost_dp",
+      "name": "best[j] = fewest operations for the first j letters; the last piece costs the fewer of 'fix it as is' and '1 + fix it reversed', where fixing a piece is: mismatches minus the pairs (a->b, b->a) that one swap can fix together",
+      "time": "O(n^3)",
+      "space": "O(n)"
+    }
+  ]
+}

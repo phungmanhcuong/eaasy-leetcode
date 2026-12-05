@@ -1,0 +1,41 @@
+{
+  "id": 3578,
+  "slug": "count-partitions-with-max-min-difference-at-most-k",
+  "title": "Count Partitions With Max-Min Difference at Most K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "queue",
+    "sliding-window",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "dp-with-sliding-window"
+  ],
+  "signature": {
+    "name": "countPartitions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_dp",
+      "name": "ways[i] = number of ways to split the first i numbers; the last piece can start anywhere from the leftmost start that keeps max - min <= k; two monotonic deques track that leftmost start, and prefix sums of ways add up the choices",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

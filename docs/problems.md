@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2701 problems solved.
+2709 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2707,3 +2707,11 @@
 | 3567 | [Minimum Absolute Difference in Sliding Submatrix](../problems/3567-minimum-absolute-difference-in-sliding-submatrix/README.md) | Medium | The grid is small: for each k x k window, collect its values, sort them, and take the smallest gap between two different neighbouring values (0 if all are equal) | local tests only |
 | 3568 | [Minimum Moves to Clean the Classroom](../problems/3568-minimum-moves-to-clean-the-classroom/README.md) | Medium | BFS over (position, which litter is picked up, energy left), one move per level; a state is only worth visiting again with more energy than before, so keep the best energy for each (position, litter set) | local tests only |
 | 3569 | [Maximize Count of Distinct Primes After Split](../problems/3569-maximize-count-of-distinct-primes-after-split/README.md) | Hard | A prime is counted on both sides of a split exactly when the split falls between its first and last position; so answer = number of distinct primes + the largest overlap of such ranges; keep each prime's positions in a sorted set and the overlaps in a segment tree with range add and max | local tests only |
+| 3572 | [Maximize Y‑Sum by Picking a Triplet of Distinct X‑Values](../problems/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues/README.md) | Medium | Keep the largest y for each x value; if there are at least 3 different x values, add the three largest of those | local tests only |
+| 3573 | [Best Time to Buy and Sell Stock V](../problems/3573-best-time-to-buy-and-sell-stock-v/README.md) | Medium | Day by day, keep the best money for each number of finished trades in three states: holding nothing, holding a bought share, or owing a sold-short share; closing a trade moves to the next count | local tests only |
+| 3574 | [Maximize Subarray GCD Score](../problems/3574-maximize-subarray-gcd-score/README.md) | Hard | For every subarray keep its gcd, the smallest power of 2 dividing its numbers, and how many numbers have that smallest power; doubling all of those (if there are at most k) doubles the gcd; score = length * gcd | local tests only |
+| 3575 | [Maximum Good Subtree Score](../problems/3575-maximum-good-subtree-score/README.md) | Hard | For each subtree, best[mask] is the largest sum of chosen values whose digits are exactly the set mask (no digit used twice); children combine by splitting the mask into two disjoint parts; the node itself may join if its digits are new; add each subtree's best | local tests only |
+| 3576 | [Transform Array to All Equal Elements](../problems/3576-transform-array-to-all-equal-elements/README.md) | Medium | Try making everything 1, then everything -1; going left to right, whenever a number is wrong, flip it together with the next one; it works if the last number ends right and the flips fit within k | local tests only |
+| 3577 | [Count the Number of Computer Unlocking Permutations](../problems/3577-count-the-number-of-computer-unlocking-permutations/README.md) | Medium | Computer 0 can unlock anything harder than itself, so if every other computer is strictly harder, every order of the other n - 1 computers works: (n - 1)!; otherwise some computer can never be unlocked: 0 | local tests only |
+| 3578 | [Count Partitions With Max-Min Difference at Most K](../problems/3578-count-partitions-with-max-min-difference-at-most-k/README.md) | Medium | ways[i] = number of ways to split the first i numbers; the last piece can start anywhere from the leftmost start that keeps max - min <= k; two monotonic deques track that leftmost start, and prefix sums of ways add up the choices | local tests only |
+| 3579 | [Minimum Steps to Convert String with Operations](../problems/3579-minimum-steps-to-convert-string-with-operations/README.md) | Hard | best[j] = fewest operations for the first j letters; the last piece costs the fewer of 'fix it as is' and '1 + fix it reversed', where fixing a piece is: mismatches minus the pairs (a->b, b->a) that one swap can fix together | local tests only |

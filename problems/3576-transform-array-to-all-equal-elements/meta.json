@@ -1,0 +1,37 @@
+{
+  "id": 3576,
+  "slug": "transform-array-to-all-equal-elements",
+  "title": "Transform Array to All Equal Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-left-to-right"
+  ],
+  "signature": {
+    "name": "canMakeEqual",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "push_flips_right",
+      "name": "Try making everything 1, then everything -1; going left to right, whenever a number is wrong, flip it together with the next one; it works if the last number ends right and the flips fit within k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

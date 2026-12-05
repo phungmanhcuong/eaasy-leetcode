@@ -1,0 +1,37 @@
+{
+  "id": 3573,
+  "slug": "best-time-to-buy-and-sell-stock-v",
+  "title": "Best Time to Buy and Sell Stock V",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "stock-state-machine"
+  ],
+  "signature": {
+    "name": "maximumProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_long_short",
+      "name": "Day by day, keep the best money for each number of finished trades in three states: holding nothing, holding a bought share, or owing a sold-short share; closing a trade moves to the next count",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

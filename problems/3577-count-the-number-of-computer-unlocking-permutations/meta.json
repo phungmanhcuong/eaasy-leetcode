@@ -1,0 +1,35 @@
+{
+  "id": 3577,
+  "slug": "count-the-number-of-computer-unlocking-permutations",
+  "title": "Count the Number of Computer Unlocking Permutations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "brainteaser",
+    "combinatorics"
+  ],
+  "patterns": [
+    "counting"
+  ],
+  "signature": {
+    "name": "countPermutations",
+    "params": [
+      {
+        "name": "complexity",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_is_smallest",
+      "name": "Computer 0 can unlock anything harder than itself, so if every other computer is strictly harder, every order of the other n - 1 computers works: (n - 1)!; otherwise some computer can never be unlocked: 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

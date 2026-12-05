@@ -1,0 +1,39 @@
+{
+  "id": 3574,
+  "slug": "maximize-subarray-gcd-score",
+  "title": "Maximize Subarray GCD Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "maxGCDScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_and_twos",
+      "name": "For every subarray keep its gcd, the smallest power of 2 dividing its numbers, and how many numbers have that smallest power; doubling all of those (if there are at most k) doubles the gcd; score = length * gcd",
+      "time": "O(n^2 log V)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 3572,
+  "slug": "maximize-ysum-by-picking-a-triplet-of-distinct-xvalues",
+  "title": "Maximize Y‑Sum by Picking a Triplet of Distinct X‑Values",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "best-per-group"
+  ],
+  "signature": {
+    "name": "maxSumDistinctTriplet",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_three_groups",
+      "name": "Keep the largest y for each x value; if there are at least 3 different x values, add the three largest of those",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
