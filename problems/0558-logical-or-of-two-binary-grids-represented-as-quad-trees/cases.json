@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 1, 0, 0], [1, [0, 0, 1, 1], 1, 0]], "expected": [1, 1, 1, 0]},
+    {"name": "example 2, two zero leaves", "args": [0, 0], "expected": 0},
+    {"name": "a one leaf absorbs everything", "args": [1, [0, 1, [0, 0, 0, 1], 0]], "expected": 1},
+    {"name": "a zero leaf returns the other tree", "args": [0, [1, 0, 0, 1]], "expected": [1, 0, 0, 1]},
+    {"name": "complementary quadrants merge into one leaf", "args": [[0, 0, 0, 1], [1, 1, 1, 0]], "expected": 1},
+    {"name": "merge inside a quadrant", "args": [[0, [0, 1, 0, 0], 0, 0], [0, [1, 0, 1, 1], 0, 0]], "expected": [0, 1, 0, 0]},
+    {"name": "two one leaves", "args": [1, 1], "expected": 1},
+    {"name": "different depths", "args": [[0, 0, [0, 1, 0, 0], 0], [[1, 0, 0, 0], 0, 0, 0]], "expected": [[1, 0, 0, 0], 0, [0, 1, 0, 0], 0]},
+    {"name": "nothing changes", "args": [[1, 0, 0, 1], [0, 0, 0, 0]], "expected": [1, 0, 0, 1]},
+    {"name": "merge propagates two levels up", "args": [[[1, 1, 1, 0], 1, 1, 1], [[0, 0, 0, 1], 0, 0, 0]], "expected": 1}
+  ]
+}

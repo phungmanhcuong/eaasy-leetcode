@@ -1,0 +1,48 @@
+{
+  "id": 449,
+  "slug": "serialize-and-deserialize-bst",
+  "title": "Serialize and Deserialize BST",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "design",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-serialization",
+    "bst-from-preorder-with-bounds",
+    "design"
+  ],
+  "signature": {
+    "name": "CodecDriver",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "preorder_with_bounds",
+      "name": "Preorder values only; rebuild by passing value bounds down the recursion",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "preorder_insert",
+      "name": "Preorder values only; rebuild by inserting them one by one",
+      "time": "O(n * h), O(n^2) for a chain",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

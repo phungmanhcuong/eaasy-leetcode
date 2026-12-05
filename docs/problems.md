@@ -2,7 +2,7 @@
 
 # Problems by number
 
-450 problems solved.
+455 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -339,7 +339,9 @@
 | 421 | [Maximum XOR of Two Numbers in an Array](../problems/0421-maximum-xor-of-two-numbers-in-an-array/README.md) | Medium | Decide the answer bit by bit from the top, testing each candidate with a set of prefixes; Binary trie: for each number walk towards the opposite bits | local tests only |
 | 423 | [Reconstruct Original Digits from English](../problems/0423-reconstruct-original-digits-from-english/README.md) | Medium | Count digits by letters that identify them, in an order that peels the words off | local tests only |
 | 424 | [Longest Repeating Character Replacement](../problems/0424-longest-repeating-character-replacement/README.md) | Medium | Sliding window: valid while length - (count of the most frequent letter) <= k; For each letter, the longest window with at most k other letters | local tests only |
+| 427 | [Construct Quad Tree](../problems/0427-construct-quad-tree/README.md) | Medium | Build the four quadrants recursively; merge them when all four are equal leaves; If the square is uniform make a leaf, otherwise split it in four | local tests only |
 | 429 | [N-ary Tree Level Order Traversal](../problems/0429-n-ary-tree-level-order-traversal/README.md) | Medium | Breadth-first search, one level per round; Depth-first search appending each value to the list of its depth | local tests only |
+| 430 | [Flatten a Multilevel Doubly Linked List](../problems/0430-flatten-a-multilevel-doubly-linked-list/README.md) | Medium | Walk the list; at a node with a child, splice the whole child list in right behind it; Depth-first traversal with a stack: child before next | local tests only |
 | 432 | [All O`one Data Structure](../problems/0432-all-oone-data-structure/README.md) | Hard | Doubly linked list of count buckets + map from key to its bucket; A plain counter; scan all keys for the maximum and minimum | local tests only |
 | 433 | [Minimum Genetic Mutation](../problems/0433-minimum-genetic-mutation/README.md) | Medium | BFS: change one character to each other letter and keep the genes that are in the bank; BFS: scan the bank for genes that differ in one position | local tests only |
 | 434 | [Number of Segments in a String](../problems/0434-number-of-segments-in-a-string/README.md) | Easy | Count the positions where a segment starts; Split on whitespace and count the pieces | local tests only |
@@ -354,6 +356,7 @@
 | 446 | [Arithmetic Slices II - Subsequence](../problems/0446-arithmetic-slices-ii-subsequence/README.md) | Hard | For each index, a map from difference to the number of weak sequences ending there | local tests only |
 | 447 | [Number of Boomerangs](../problems/0447-number-of-boomerangs/README.md) | Medium | For each point as the middle: count the other points by distance, add k(k-1) per distance; Check every ordered triple | local tests only |
 | 448 | [Find All Numbers Disappeared in an Array](../problems/0448-find-all-numbers-disappeared-in-an-array/README.md) | Easy | Negate the cell that each value points to; cells left positive name the missing values; Put the values in a set and list what is absent from 1..n | local tests only |
+| 449 | [Serialize and Deserialize BST](../problems/0449-serialize-and-deserialize-bst/README.md) | Medium | Preorder values only; rebuild by passing value bounds down the recursion; Preorder values only; rebuild by inserting them one by one | local tests only |
 | 450 | [Delete Node in a BST](../problems/0450-delete-node-in-a-bst/README.md) | Medium | Recursive delete: a node with two children takes its successor's value, then the successor is deleted; Recursive delete: with two children, hang the left subtree under the smallest node of the right subtree | local tests only |
 | 451 | [Sort Characters By Frequency](../problems/0451-sort-characters-by-frequency/README.md) | Medium | Count, bucket the characters by frequency, write from the fullest bucket down; Count, then sort the distinct characters by count | local tests only |
 | 452 | [Minimum Number of Arrows to Burst Balloons](../problems/0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Sort by right end; shoot at the right end of the first balloon not yet burst; Sort by left end; keep the common part of the current group, start a new group when it becomes empty | local tests only |
@@ -418,6 +421,7 @@
 | 529 | [Minesweeper](../problems/0529-minesweeper/README.md) | Medium | Depth-first reveal: a cell with adjacent mines shows the count and stops the spread; The same reveal with a queue | local tests only |
 | 530 | [Minimum Absolute Difference in BST](../problems/0530-minimum-absolute-difference-in-bst/README.md) | Easy | Inorder traversal keeping the previous value: the minimum gap is between neighbours; Collect all values, sort, compare neighbours | local tests only |
 | 532 | [K-diff Pairs in an Array](../problems/0532-k-diff-pairs-in-an-array/README.md) | Medium | Count the values; for each distinct value look up value + k (or a second copy when k = 0); Sort, then two pointers that keep a gap of k, skipping duplicates | local tests only |
+| 535 | [Encode and Decode TinyURL](../problems/0535-encode-and-decode-tinyurl/README.md) | Medium | Number the URLs with a counter and write the number in base 62; Draw a random 6-character key, retry on collision | local tests only |
 | 537 | [Complex Number Multiplication](../problems/0537-complex-number-multiplication/README.md) | Medium | Parse real and imaginary parts, apply (a + bi)(c + di) = (ac - bd) + (ad + bc)i | local tests only |
 | 538 | [Convert BST to Greater Tree](../problems/0538-convert-bst-to-greater-tree/README.md) | Medium | Reverse inorder (right, node, left) with a running sum; The same traversal with an explicit stack | local tests only |
 | 539 | [Minimum Time Difference](../problems/0539-minimum-time-difference/README.md) | Medium | Convert to minutes, sort, compare neighbours and the wrap-around pair; Mark the 1440 minutes of the day; scan them in order | local tests only |
@@ -433,6 +437,7 @@
 | 554 | [Brick Wall](../problems/0554-brick-wall/README.md) | Medium | Count, for every inner position, how many rows have a brick edge there | local tests only |
 | 556 | [Next Greater Element III](../problems/0556-next-greater-element-iii/README.md) | Medium | Next permutation of the digits, then check the 32-bit range | local tests only |
 | 557 | [Reverse Words in a String III](../problems/0557-reverse-words-in-a-string-iii/README.md) | Easy | Find each word's boundaries and reverse it inside a character array; Split on spaces, reverse every word, join | local tests only |
+| 558 | [Logical OR of Two Binary Grids Represented as Quad-Trees](../problems/0558-logical-or-of-two-binary-grids-represented-as-quad-trees/README.md) | Medium | Recurse on both trees together; a leaf decides at once; merge four equal leaves | local tests only |
 | 559 | [Maximum Depth of N-ary Tree](../problems/0559-maximum-depth-of-n-ary-tree/README.md) | Easy | 1 + the largest depth among the children; Breadth-first search counting the levels | local tests only |
 | 560 | [Subarray Sum Equals K](../problems/0560-subarray-sum-equals-k/README.md) | Medium | Running prefix sum with a map of how often each prefix sum has occurred; Extend from every start, keeping a running sum | local tests only |
 | 561 | [Array Partition](../problems/0561-array-partition/README.md) | Easy | Sort and add the elements at even positions; Count the values; walk the range, taking every second element | local tests only |

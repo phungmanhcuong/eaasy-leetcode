@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["https://leetcode.com/problems/design-tinyurl"]], "expected": "ok"},
+    {"name": "several URLs", "args": [["https://a.example/1", "https://a.example/2", "https://b.example/"]], "expected": "ok"},
+    {"name": "the same URL twice", "args": [["https://same.example/x", "https://same.example/x"]], "expected": "ok"},
+    {"name": "URL with query and fragment", "args": [["https://example.com/search?q=a%20b&lang=en#top"]], "expected": "ok"},
+    {"name": "a very long URL", "args": [["https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]], "expected": "ok"},
+    {"name": "a URL that looks like a short URL", "args": [["http://tinyurl.com/abc", "http://tinyurl.com/1"]], "expected": "ok"},
+    {"name": "many URLs", "args": [["https://e.example/0", "https://e.example/1", "https://e.example/2", "https://e.example/3", "https://e.example/4", "https://e.example/5", "https://e.example/6", "https://e.example/7", "https://e.example/8", "https://e.example/9", "https://e.example/10", "https://e.example/11"]], "expected": "ok"}
+  ]
+}

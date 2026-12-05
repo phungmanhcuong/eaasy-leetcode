@@ -1,0 +1,45 @@
+{
+  "id": 535,
+  "slug": "encode-and-decode-tinyurl",
+  "title": "Encode and Decode TinyURL",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "design",
+    "hash-function"
+  ],
+  "patterns": [
+    "design",
+    "hash-map-both-directions",
+    "id-generation",
+    "base-62-encoding"
+  ],
+  "signature": {
+    "name": "CodecDriver",
+    "params": [
+      {
+        "name": "url",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "counter_base62",
+      "name": "Number the URLs with a counter and write the number in base 62",
+      "time": "O(1) per call",
+      "space": "O(total length of the stored URLs)"
+    },
+    {
+      "file": "random_key",
+      "name": "Draw a random 6-character key, retry on collision",
+      "time": "O(1) expected per call",
+      "space": "O(total length of the stored URLs)"
+    }
+  ]
+}
