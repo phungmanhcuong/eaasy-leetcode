@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          -2,
+          3,
+          4,
+          -5
+        ],
+        2
+      ],
+      "expected": 14
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          -5,
+          -4,
+          -3
+        ],
+        2
+      ],
+      "expected": -1
+    },
+    {
+      "name": "one number, divide helps",
+      "args": [
+        [
+          -9
+        ],
+        4
+      ],
+      "expected": -2
+    },
+    {
+      "name": "k is 1",
+      "args": [
+        [
+          2,
+          -1,
+          2
+        ],
+        1
+      ],
+      "expected": 3
+    },
+    {
+      "name": "change only part",
+      "args": [
+        [
+          5,
+          -100,
+          5,
+          -1,
+          6
+        ],
+        3
+      ],
+      "expected": 30
+    }
+  ]
+}

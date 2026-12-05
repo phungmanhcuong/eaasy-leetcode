@@ -1,0 +1,38 @@
+{
+  "id": 3980,
+  "slug": "minimum-operations-to-transform-binary-string",
+  "title": "Minimum Operations to Transform Binary String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "count-moves-then-greedy-cover"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fewest_clears",
+      "name": "A set adds one 1 and a clear removes two, so total moves = (1s in s2) - (1s in s1) + 3 * (clears); every spot that must go from 1 to 0 needs a clear touching it, so cover those spots with as few neighbouring pairs as possible, greedily from the left",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

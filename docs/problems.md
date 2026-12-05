@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3032 problems solved.
+3040 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3038,3 +3038,11 @@
 | 3968 | [Maximum Manhattan Distance After All Moves](../problems/3968-maximum-manhattan-distance-after-all-moves/README.md) | Medium | Apply the fixed moves to get (x, y); every '_' can step away from the origin along an axis, adding exactly 1, so the answer is |x| + |y| + (number of '_') | local tests only |
 | 3969 | [Valid Subarrays With Matching Sum Digits I](../problems/3969-valid-subarrays-with-matching-sum-digits-i/README.md) | Medium | From each start, grow the subarray keeping its sum; it counts when the last digit (sum % 10) and the first digit (divide by 10 until one digit is left) both equal x | local tests only |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](../problems/3970-shortest-path-with-at-most-k-consecutive-identical-characters/README.md) | Medium | Make a state (node, length of the current run of equal labels, at most k); moving to a node with the same label adds 1 to the run, another label resets it to 1; Dijkstra over these n * k states from (0, 1) | local tests only |
+| 3971 | [Maximum Total Value](../problems/3971-maximum-total-value/README.md) | Hard | The best plan takes the m largest positive gains overall; binary-search the threshold gain so that about m gains are at least it, count and sum the gains of each index above it with arithmetic-series formulas, and fill the last few picks with the threshold value | local tests only |
+| 3974 | [Maximum Total Sum of K Selected Elements](../problems/3974-maximum-total-sum-of-k-selected-elements/README.md) | Medium | Take the k largest numbers; the t-th processed number gets the factor max(1, mul - t + 1), and the largest numbers should get the largest factors, so pair them in sorted order | local tests only |
+| 3975 | [Filter Occupied Intervals](../problems/3975-filter-occupied-intervals/README.md) | Medium | Sort and merge intervals that overlap or touch, then cut the free range out of each merged interval, keeping the part before it and the part after it | local tests only |
+| 3976 | [Maximum Subarray Sum After Multiplier](../problems/3976-maximum-subarray-sum-after-multiplier/README.md) | Medium | For each operation (multiply or divide), run Kadane with three states: the summed subarray has not reached the changed part yet, is inside it, or has passed it; also allow the changed part to sit outside the summed subarray when the summed one is not the whole array | local tests only |
+| 3977 | [Minimum Time to Reach Target With Limited Power](../problems/3977-minimum-time-to-reach-target-with-limited-power/README.md) | Hard | Use states (node, power left); leaving u needs and spends cost[u]; run Dijkstra ordered by (time, then more power first), and the first time the target comes out of the heap gives both answers | local tests only |
+| 3978 | [Unique Middle Element](../problems/3978-unique-middle-element/README.md) | Easy | Count how many times the middle number appears; it must be exactly once | local tests only |
+| 3979 | [Maximum Valid Pair Sum](../problems/3979-maximum-valid-pair-sum/README.md) | Medium | For each j, the best partner is the largest number among indices 0 .. j - k; keep that running maximum as j moves right | local tests only |
+| 3980 | [Minimum Operations to Transform Binary String](../problems/3980-minimum-operations-to-transform-binary-string/README.md) | Medium | A set adds one 1 and a clear removes two, so total moves = (1s in s2) - (1s in s1) + 3 * (clears); every spot that must go from 1 to 0 needs a clear touching it, so cover those spots with as few neighbouring pairs as possible, greedily from the left | local tests only |

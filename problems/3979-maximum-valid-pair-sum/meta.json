@@ -1,0 +1,37 @@
+{
+  "id": 3979,
+  "slug": "maximum-valid-pair-sum",
+  "title": "Maximum Valid Pair Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "prefix-max"
+  ],
+  "signature": {
+    "name": "maxValidPairSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_partner_far_enough",
+      "name": "For each j, the best partner is the largest number among indices 0 .. j - k; keep that running maximum as j moves right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

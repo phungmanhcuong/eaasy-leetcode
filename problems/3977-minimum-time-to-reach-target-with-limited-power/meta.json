@@ -1,0 +1,56 @@
+{
+  "id": 3977,
+  "slug": "minimum-time-to-reach-target-with-limited-power",
+  "title": "Minimum Time to Reach Target With Limited Power",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-on-expanded-states"
+  ],
+  "signature": {
+    "name": "minTimeMaxPower",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "power"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      },
+      {
+        "type": "integer",
+        "name": "source"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "time_then_power",
+      "name": "Use states (node, power left); leaving u needs and spends cost[u]; run Dijkstra ordered by (time, then more power first), and the first time the target comes out of the heap gives both answers",
+      "time": "O(P (n + m) log(P n))",
+      "space": "O(P n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 3974,
+  "slug": "maximum-total-sum-of-k-selected-elements",
+  "title": "Maximum Total Sum of K Selected Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-sort"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "mul"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_get_biggest_multiplier",
+      "name": "Take the k largest numbers; the t-th processed number gets the factor max(1, mul - t + 1), and the largest numbers should get the largest factors, so pair them in sorted order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

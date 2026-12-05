@@ -1,0 +1,44 @@
+{
+  "id": 3971,
+  "slug": "maximum-total-value",
+  "title": "Maximum Total Value",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy"
+  ],
+  "patterns": [
+    "binary-search-on-threshold"
+  ],
+  "signature": {
+    "name": "maxTotalValue",
+    "params": [
+      {
+        "name": "value",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "decay"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "threshold_search",
+      "name": "The best plan takes the m largest positive gains overall; binary-search the threshold gain so that about m gains are at least it, count and sum the gains of each index above it with arithmetic-series formulas, and fill the last few picks with the threshold value",
+      "time": "O(n log V)",
+      "space": "O(1)"
+    }
+  ]
+}

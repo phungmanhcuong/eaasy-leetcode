@@ -1,0 +1,41 @@
+{
+  "id": 3975,
+  "slug": "filter-occupied-intervals",
+  "title": "Filter Occupied Intervals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "merge-intervals"
+  ],
+  "signature": {
+    "name": "filterOccupiedIntervals",
+    "params": [
+      {
+        "name": "occupiedIntervals",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "freeStart"
+      },
+      {
+        "type": "integer",
+        "name": "freeEnd"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_then_cut",
+      "name": "Sort and merge intervals that overlap or touch, then cut the free range out of each merged interval, keeping the part before it and the part after it",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

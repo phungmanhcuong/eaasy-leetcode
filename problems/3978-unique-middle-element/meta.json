@@ -1,0 +1,33 @@
+{
+  "id": 3978,
+  "slug": "unique-middle-element",
+  "title": "Unique Middle Element",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "counting"
+  ],
+  "patterns": [
+    "count"
+  ],
+  "signature": {
+    "name": "isMiddleElementUnique",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_middle",
+      "name": "Count how many times the middle number appears; it must be exactly once",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

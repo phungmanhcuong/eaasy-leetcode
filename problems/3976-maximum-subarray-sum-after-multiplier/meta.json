@@ -1,0 +1,37 @@
+{
+  "id": 3976,
+  "slug": "maximum-subarray-sum-after-multiplier",
+  "title": "Maximum Subarray Sum After Multiplier",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane-with-states"
+  ],
+  "signature": {
+    "name": "maxSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_state_kadane",
+      "name": "For each operation (multiply or divide), run Kadane with three states: the summed subarray has not reached the changed part yet, is inside it, or has passed it; also allow the changed part to sit outside the summed subarray when the summed one is not the whole array",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

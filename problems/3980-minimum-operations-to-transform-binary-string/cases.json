@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "11",
+        "00"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "01",
+        "10"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "1",
+        "0"
+      ],
+      "expected": -1
+    },
+    {
+      "name": "already equal",
+      "args": [
+        "101",
+        "101"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "a spot cleared twice",
+      "args": [
+        "101",
+        "010"
+      ],
+      "expected": 5
+    },
+    {
+      "name": "long mix",
+      "args": [
+        "1101001",
+        "0010100"
+      ],
+      "expected": 7
+    }
+  ]
+}
