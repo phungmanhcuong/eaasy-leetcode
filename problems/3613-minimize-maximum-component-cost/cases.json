@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5, [[0, 1, 4], [1, 2, 3], [1, 3, 2], [3, 4, 6]], 2], "expected": 4},
+    {"name": "example 2", "args": [4, [[0, 1, 5], [1, 2, 5], [2, 3, 5]], 1], "expected": 5},
+    {"name": "k at least n", "args": [2, [[0, 1, 9]], 2], "expected": 0}
+  ]
+}

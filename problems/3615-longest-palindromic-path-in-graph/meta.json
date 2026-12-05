@@ -1,0 +1,44 @@
+{
+  "id": 3615,
+  "slug": "longest-palindromic-path-in-graph",
+  "title": "Longest Palindromic Path in Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "bit-manipulation",
+    "graph",
+    "bitmask"
+  ],
+  "patterns": [
+    "grow-from-the-middle"
+  ],
+  "signature": {
+    "name": "maxLen",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "string",
+        "name": "label"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_both_ends",
+      "name": "A palindrome path grows from its middle: start from every node (odd length) and every edge with equal labels (even length); add one neighbour at each end with the same label, keeping (used nodes, end a, end b) as the state; the largest set reached is the answer",
+      "time": "O(2^n * n^2 * deg^2)",
+      "space": "O(2^n * n^2)"
+    }
+  ]
+}

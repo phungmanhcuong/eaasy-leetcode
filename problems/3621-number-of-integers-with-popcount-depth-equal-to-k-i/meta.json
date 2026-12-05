@@ -1,0 +1,39 @@
+{
+  "id": 3621,
+  "slug": "number-of-integers-with-popcount-depth-equal-to-k-i",
+  "title": "Number of Integers With Popcount-Depth Equal to K I",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "combinatorics"
+  ],
+  "patterns": [
+    "count-by-bit-count"
+  ],
+  "signature": {
+    "name": "popcountDepth",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "numbers_with_c_bits",
+      "name": "A number's depth is 1 + the depth of its bit count (and 1 has depth 0), so for each bit count c whose depth is k - 1, count the numbers up to n with exactly c set bits (combinatorics on n's bits); k = 1 must leave out the number 1 itself",
+      "time": "O(log^2 n)",
+      "space": "O(log n)"
+    }
+  ]
+}

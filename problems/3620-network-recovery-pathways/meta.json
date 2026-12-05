@@ -1,0 +1,46 @@
+{
+  "id": 3620,
+  "slug": "network-recovery-pathways",
+  "title": "Network Recovery Pathways",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "binary-search-with-dag-shortest-path"
+  ],
+  "signature": {
+    "name": "findMaxPathScore",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "boolean[]",
+        "name": "online"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_weakest_edge",
+      "name": "Binary search the path score X; keep only edges costing at least X between online nodes; in that DAG, the cheapest path from 0 to n - 1 (found in topological order) must cost at most k",
+      "time": "O((n + E) log C)",
+      "space": "O(n + E)"
+    }
+  ]
+}

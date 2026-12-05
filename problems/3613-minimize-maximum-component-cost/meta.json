@@ -1,0 +1,43 @@
+{
+  "id": 3613,
+  "slug": "minimize-maximum-component-cost",
+  "title": "Minimize Maximum Component Cost",
+  "difficulty": "Medium",
+  "topics": [
+    "binary-search",
+    "union-find",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "kruskal-until-k-parts"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_cheapest",
+      "name": "Join groups with the cheapest edges first (Kruskal); stop as soon as there are at most k groups; the last edge used is the answer, since every component then uses only edges at most that heavy",
+      "time": "O(E log E)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3612,
+  "slug": "process-string-with-special-operations-i",
+  "title": "Process String with Special Operations I",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "processStr",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "follow_the_symbols",
+      "name": "Build the result step by step: a letter is added, '*' removes the last letter, '#' appends a copy of the result, '%' reverses it",
+      "time": "O(final length * n)",
+      "space": "O(final length)"
+    }
+  ]
+}

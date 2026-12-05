@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "a#b%*",
+        1
+      ],
+      "expected": "a"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "cd%#*#",
+        3
+      ],
+      "expected": "d"
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "z*",
+        0
+      ],
+      "expected": "."
+    },
+    {
+      "name": "many copies",
+      "args": [
+        "ab#########%c",
+        1000
+      ],
+      "expected": "b"
+    }
+  ]
+}

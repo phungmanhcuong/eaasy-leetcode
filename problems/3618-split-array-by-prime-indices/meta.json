@@ -1,0 +1,34 @@
+{
+  "id": 3618,
+  "slug": "split-array-by-prime-indices",
+  "title": "Split Array by Prime Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "splitArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_index_sums",
+      "name": "Add the numbers at prime indexes into one sum and the rest into another (a sieve marks the prime indexes); return the absolute difference",
+      "time": "O(n log log n)",
+      "space": "O(n)"
+    }
+  ]
+}

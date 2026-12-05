@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2733 problems solved.
+2742 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2739,3 +2739,12 @@
 | 3607 | [Power Grid Maintenance](../problems/3607-power-grid-maintenance/README.md) | Medium | Stations in one grid never change, so find the grids with union-find and keep a min-heap of station ids per grid; going offline just marks the station, and a check skips offline stations at the top of the heap | local tests only |
 | 3608 | [Minimum Time for K Connected Components](../problems/3608-minimum-time-for-k-connected-components/README.md) | Medium | Removing every edge with time <= t keeps only the later edges; add edges from the latest time down with union-find, and the first edge that would drop the group count below k gives the answer (its time) | local tests only |
 | 3609 | [Minimum Moves to Reach Target in Grid](../problems/3609-minimum-moves-to-reach-target-in-grid/README.md) | Hard | Every move adds max(x, y) to one coordinate, which then becomes the larger one; so from the target, the last move can be undone in only one way (two when x = y); undo moves until reaching the start or going below it | local tests only |
+| 3612 | [Process String with Special Operations I](../problems/3612-process-string-with-special-operations-i/README.md) | Medium | Build the result step by step: a letter is added, '*' removes the last letter, '#' appends a copy of the result, '%' reverses it | local tests only |
+| 3613 | [Minimize Maximum Component Cost](../problems/3613-minimize-maximum-component-cost/README.md) | Medium | Join groups with the cheapest edges first (Kruskal); stop as soon as there are at most k groups; the last edge used is the answer, since every component then uses only edges at most that heavy | local tests only |
+| 3614 | [Process String with Special Operations II](../problems/3614-process-string-with-special-operations-ii/README.md) | Hard | Record the result's length after every step (it may be huge, so never build it); then walk the steps backwards, moving the asked position to where that letter came from: a copy maps the second half onto the first, a reversal mirrors the position, and the step that added a letter at that exact position gives the answer | local tests only |
+| 3615 | [Longest Palindromic Path in Graph](../problems/3615-longest-palindromic-path-in-graph/README.md) | Hard | A palindrome path grows from its middle: start from every node (odd length) and every edge with equal labels (even length); add one neighbour at each end with the same label, keeping (used nodes, end a, end b) as the state; the largest set reached is the answer | local tests only |
+| 3618 | [Split Array by Prime Indices](../problems/3618-split-array-by-prime-indices/README.md) | Medium | Add the numbers at prime indexes into one sum and the rest into another (a sieve marks the prime indexes); return the absolute difference | local tests only |
+| 3619 | [Count Islands With Total Value Divisible by K](../problems/3619-count-islands-with-total-value-divisible-by-k/README.md) | Medium | Flood-fill each island of positive cells, add up its values, and count the islands whose total is divisible by k | local tests only |
+| 3620 | [Network Recovery Pathways](../problems/3620-network-recovery-pathways/README.md) | Hard | Binary search the path score X; keep only edges costing at least X between online nodes; in that DAG, the cheapest path from 0 to n - 1 (found in topological order) must cost at most k | local tests only |
+| 3621 | [Number of Integers With Popcount-Depth Equal to K I](../problems/3621-number-of-integers-with-popcount-depth-equal-to-k-i/README.md) | Hard | A number's depth is 1 + the depth of its bit count (and 1 has depth 0), so for each bit count c whose depth is k - 1, count the numbers up to n with exactly c set bits (combinatorics on n's bits); k = 1 must leave out the number 1 itself | local tests only |
+| 3622 | [Check Divisibility by Digit Sum and Product](../problems/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Add up the digits and multiply them, then check whether n is divisible by their sum | local tests only |

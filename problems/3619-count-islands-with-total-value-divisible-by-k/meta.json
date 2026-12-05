@@ -1,0 +1,40 @@
+{
+  "id": 3619,
+  "slug": "count-islands-with-total-value-divisible-by-k",
+  "title": "Count Islands With Total Value Divisible by K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill"
+  ],
+  "signature": {
+    "name": "countIslands",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "island_sums",
+      "name": "Flood-fill each island of positive cells, add up its values, and count the islands whose total is divisible by k",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

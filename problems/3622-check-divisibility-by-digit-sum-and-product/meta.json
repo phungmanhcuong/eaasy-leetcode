@@ -1,0 +1,32 @@
+{
+  "id": 3622,
+  "slug": "check-divisibility-by-digit-sum-and-product",
+  "title": "Check Divisibility by Digit Sum and Product",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "checkDivisibility",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_plus_product",
+      "name": "Add up the digits and multiply them, then check whether n is divisible by their sum",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

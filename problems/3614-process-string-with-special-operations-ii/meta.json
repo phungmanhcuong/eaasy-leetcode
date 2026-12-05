@@ -1,0 +1,37 @@
+{
+  "id": 3614,
+  "slug": "process-string-with-special-operations-ii",
+  "title": "Process String with Special Operations II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "track-lengths-then-walk-back"
+  ],
+  "signature": {
+    "name": "processStr",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_back_index",
+      "name": "Record the result's length after every step (it may be huge, so never build it); then walk the steps backwards, moving the asked position to where that letter came from: a copy maps the second half onto the first, a reversal mirrors the position, and the step that added a letter at that exact position gives the answer",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
