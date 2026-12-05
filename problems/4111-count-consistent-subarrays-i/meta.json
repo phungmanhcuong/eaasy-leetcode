@@ -1,0 +1,30 @@
+{
+  "id": 4111,
+  "slug": "count-consistent-subarrays-i",
+  "title": "Count Consistent Subarrays I",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "grow-every-subarray"
+  ],
+  "signature": {
+    "name": "countConsistent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_and_and_min",
+      "name": "From each start, grow the subarray keeping its running AND and minimum, and count it when they are equal",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

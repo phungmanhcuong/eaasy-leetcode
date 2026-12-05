@@ -1,0 +1,34 @@
+{
+  "id": 4104,
+  "slug": "count-valid-substrings-ii",
+  "title": "Count Valid Substrings II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "count-by-end"
+  ],
+  "signature": {
+    "name": "countValidSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "latest_abc_start",
+      "name": "For a substring ending at r, the latest start that still contains a, b, c in order uses the last c up to r, the last b before it, and the last a before that; every start after that a gives a valid substring",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

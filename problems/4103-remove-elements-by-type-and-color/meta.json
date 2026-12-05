@@ -1,0 +1,41 @@
+{
+  "id": 4103,
+  "slug": "remove-elements-by-type-and-color",
+  "title": "Remove Elements by Type and Color",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack"
+  ],
+  "patterns": [
+    "stack-merge"
+  ],
+  "signature": {
+    "name": "canRemoveAll",
+    "params": [
+      {
+        "name": "types",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "colors"
+      },
+      {
+        "type": "integer[]",
+        "name": "groupSize"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_runs",
+      "name": "Treat each element as its (type, colour) pair; push elements on a stack of runs of equal pairs, and remove a run as soon as it reaches its group size; when the stack ends empty, everything can be removed (the order of removals never changes the final result)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

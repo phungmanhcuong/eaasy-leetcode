@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "abac"
+      ],
+      "expected": 9
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "abc"
+      ],
+      "expected": 5
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "ac"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "spread out",
+      "args": [
+        "aabbcc"
+      ],
+      "expected": 17
+    }
+  ]
+}

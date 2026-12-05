@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, "RBR", [[0, 1], [1, 2]]], "expected": 1},
+    {"name": "example 2", "args": [3, "RBR", [[0, 1], [0, 2]]], "expected": 0},
+    {"name": "example 3", "args": [4, "BRRR", [[0, 1], [0, 2], [0, 3]]], "expected": 2},
+    {"name": "example 4", "args": [3, "BBB", [[0, 1], [1, 2]]], "expected": 0},
+    {"name": "one red node", "args": [1, "R", []], "expected": 0}
+  ]
+}

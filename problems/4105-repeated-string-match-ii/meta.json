@@ -1,0 +1,47 @@
+{
+  "id": 4105,
+  "slug": "repeated-string-match-ii",
+  "title": "Repeated String Match II",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "string-matching",
+    "number-theory"
+  ],
+  "patterns": [
+    "periodic-strings"
+  ],
+  "signature": {
+    "name": "repeatedStringMatch",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_one_period",
+      "name": "Both repeated strings are periodic, so b repeated y times appears in a repeated x times starting at offset o exactly when it matches a's pattern for one combined period (lcm of the two lengths) or its full length if shorter, and it still fits; try every offset o below |a|",
+      "time": "O(|a| * lcm(|a|, |b|))",
+      "space": "O(1)"
+    }
+  ]
+}

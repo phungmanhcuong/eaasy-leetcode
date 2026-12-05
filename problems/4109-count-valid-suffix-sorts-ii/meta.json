@@ -1,0 +1,43 @@
+{
+  "id": 4109,
+  "slug": "count-valid-suffix-sorts-ii",
+  "title": "Count Valid Suffix Sorts II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "rolling-hash",
+    "string-matching",
+    "counting",
+    "hash-function"
+  ],
+  "patterns": [
+    "z-function",
+    "sliding-window-counts"
+  ],
+  "signature": {
+    "name": "countSuffix",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "windows_with_lcp",
+      "name": "For a window of target to work, nums and the window must hold the same numbers (sliding counts), the window's part from i must be non-increasing (i at or after the start of its last non-increasing run), and nums must match the window before i (i at most their common prefix length, from the Z-function); count the i in that range",
+      "time": "O(n + m)",
+      "space": "O(n + m + V)"
+    }
+  ]
+}

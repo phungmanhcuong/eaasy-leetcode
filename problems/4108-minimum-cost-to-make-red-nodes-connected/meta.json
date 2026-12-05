@@ -1,0 +1,43 @@
+{
+  "id": 4108,
+  "slug": "minimum-cost-to-make-red-nodes-connected",
+  "title": "Minimum Cost to Make Red Nodes Connected",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-dp-best-connected-subtree"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "string",
+        "name": "colors"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_connected_set",
+      "name": "Turning every red node blue costs the sum of their subtree sizes; keeping a connected set S red changes that by +size for each blue node in S and -size for each red node in S; find the connected set with the smallest change using the classic tree DP (a node plus every child part that helps)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 4106,
+  "slug": "find-mismatched-segments-between-two-strings",
+  "title": "Find Mismatched Segments Between Two Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "findMismatchedSegments",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "collect_runs",
+      "name": "Walk through both strings; every maximal run of positions where the letters differ becomes one pair of substrings",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

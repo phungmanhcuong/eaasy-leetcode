@@ -1,0 +1,38 @@
+{
+  "id": 4107,
+  "slug": "count-valid-suffix-sorts-i",
+  "title": "Count Valid Suffix Sorts I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "prefix-and-suffix-checks"
+  ],
+  "signature": {
+    "name": "countSuffix",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_conditions",
+      "name": "Sorting the suffix from i gives target exactly when the part before i already equals target, target's part from i is non-increasing, and both parts from i hold the same numbers; check each condition with a running prefix flag, a suffix flag, and a count of differences from the right",
+      "time": "O(n)",
+      "space": "O(V)"
+    }
+  ]
+}
