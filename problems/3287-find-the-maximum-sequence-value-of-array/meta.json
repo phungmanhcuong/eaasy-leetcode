@@ -1,0 +1,38 @@
+{
+  "id": 3287,
+  "slug": "find-the-maximum-sequence-value-of-array",
+  "title": "Find the Maximum Sequence Value of Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "reachable-or-values"
+  ],
+  "signature": {
+    "name": "maxValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_suffix_ors",
+      "name": "Values are below 128, so an OR has at most 128 values; for every prefix, list which ORs can be made with exactly k picks, and the same for every suffix; at each split point, try all pairs of a prefix OR and a suffix OR and keep the best XOR",
+      "time": "O(n * k * 128 + n * 128^2)",
+      "space": "O(n * 128)"
+    }
+  ]
+}

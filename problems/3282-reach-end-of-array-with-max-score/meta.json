@@ -1,0 +1,33 @@
+{
+  "id": 3282,
+  "slug": "reach-end-of-array-with-max-score",
+  "title": "Reach End of Array With Max Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-running-max"
+  ],
+  "signature": {
+    "name": "findMaximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jump_to_bigger",
+      "name": "Each step from i costs nums[i] per index passed; so keep using the biggest number seen so far and jump only when a bigger one appears; the total is the sum of the running maximum over all indexes except the last",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

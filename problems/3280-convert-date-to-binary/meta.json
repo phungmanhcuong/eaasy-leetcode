@@ -1,0 +1,33 @@
+{
+  "id": 3280,
+  "slug": "convert-date-to-binary",
+  "title": "Convert Date to Binary",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "string-conversion"
+  ],
+  "signature": {
+    "name": "convertDateToBinary",
+    "params": [
+      {
+        "name": "date",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "to_binary",
+      "name": "Split the date at the dashes, write each part in binary (no leading zeros), and join them with dashes again",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

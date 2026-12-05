@@ -1,0 +1,36 @@
+{
+  "id": 3276,
+  "slug": "select-cells-in-grid-with-maximum-score",
+  "title": "Select Cells in Grid With Maximum Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "matrix",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-rows"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "grid",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "values_then_rows",
+      "name": "Values are small (at most 100) and rows are few (at most 10); go through the values one by one, and keep best[mask] = most score using the rows in mask; a value can be taken from one row that has it and is still free",
+      "time": "O(100 * 2^m * m)",
+      "space": "O(2^m)"
+    }
+  ]
+}

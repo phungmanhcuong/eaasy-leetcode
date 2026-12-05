@@ -1,0 +1,37 @@
+{
+  "id": 3290,
+  "slug": "maximum-multiplication-score",
+  "title": "Maximum Multiplication Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "staged-dp"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_stages",
+      "name": "best[j] = top score after matching the first j numbers of a to chosen indexes of b; for each b[i], from the last stage down, best[j] = max(best[j], best[j - 1] + a[j - 1] * b[i])",
+      "time": "O(4n)",
+      "space": "O(1)"
+    }
+  ]
+}

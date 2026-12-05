@@ -1,0 +1,45 @@
+{
+  "id": 3283,
+  "slug": "maximum-number-of-moves-to-kill-all-pawns",
+  "title": "Maximum Number of Moves to Kill All Pawns",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation",
+    "breadth-first-search",
+    "game-theory",
+    "bitmask"
+  ],
+  "patterns": [
+    "bfs-then-minimax-bitmask"
+  ],
+  "signature": {
+    "name": "maxMoves",
+    "params": [
+      {
+        "name": "kx",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "ky"
+      },
+      {
+        "type": "integer[][]",
+        "name": "positions"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "knight_game",
+      "name": "BFS on the board gives the knight distance between every pair of interesting squares (start and pawns); then a game DP over (pawns left, where the knight is): Alice takes the max over the next pawn, Bob the min; whose turn it is follows from how many pawns are gone",
+      "time": "O(2^p * p^2 + p * 50^2)",
+      "space": "O(2^p * p)"
+    }
+  ]
+}

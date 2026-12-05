@@ -1,0 +1,39 @@
+{
+  "id": 3281,
+  "slug": "maximize-score-of-numbers-in-ranges",
+  "title": "Maximize Score of Numbers in Ranges",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maxPossibleScore",
+    "params": [
+      {
+        "name": "start",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_gap",
+      "name": "Binary search the smallest gap g; to check g, sort the intervals and place each number as early as possible, but at least g after the previous one; g works if every number still fits in its interval",
+      "time": "O(n log n + n log(range))",
+      "space": "O(n)"
+    }
+  ]
+}

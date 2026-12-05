@@ -1,0 +1,37 @@
+{
+  "id": 3277,
+  "slug": "maximum-xor-score-subarray-queries",
+  "title": "Maximum XOR Score Subarray Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp"
+  ],
+  "signature": {
+    "name": "maximumSubarrayXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "range_scores",
+      "name": "The score of a range follows score[i][j] = score[i][j-1] XOR score[i+1][j] (the same rule as Pascal's triangle); fill this table for all ranges, then best[i][j] = max of score[i][j], best[i][j-1], best[i+1][j]; each query is a lookup",
+      "time": "O(n^2 + q)",
+      "space": "O(n^2)"
+    }
+  ]
+}

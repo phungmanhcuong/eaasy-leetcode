@@ -1,0 +1,36 @@
+{
+  "id": 3285,
+  "slug": "find-indices-of-stable-mountains",
+  "title": "Find Indices of Stable Mountains",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "compare-neighbours"
+  ],
+  "signature": {
+    "name": "stableMountains",
+    "params": [
+      {
+        "name": "height",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_left",
+      "name": "Mountain i is stable when the mountain just before it is higher than the threshold",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

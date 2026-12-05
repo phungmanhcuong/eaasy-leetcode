@@ -1,0 +1,34 @@
+{
+  "id": 3289,
+  "slug": "the-two-sneaky-numbers-of-digitville",
+  "title": "The Two Sneaky Numbers of Digitville",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math"
+  ],
+  "patterns": [
+    "count-values"
+  ],
+  "signature": {
+    "name": "getSneakyNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "seen_twice",
+      "name": "Walk once with a set; the numbers that are already in the set are the two that appear twice",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

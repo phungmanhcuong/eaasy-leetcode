@@ -1,0 +1,41 @@
+{
+  "id": 3286,
+  "slug": "find-a-safe-walk-through-a-grid",
+  "title": "Find a Safe Walk Through a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "matrix",
+    "shortest-path"
+  ],
+  "patterns": [
+    "zero-one-bfs"
+  ],
+  "signature": {
+    "name": "findSafeWalk",
+    "params": [
+      {
+        "name": "grid",
+        "type": "list<list<integer>>"
+      },
+      {
+        "type": "integer",
+        "name": "health"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cheapest_path",
+      "name": "Stepping onto an unsafe cell costs 1, a safe cell costs 0; a 0-1 BFS (a deque: cost-0 steps to the front, cost-1 steps to the back) finds the cheapest path; you survive if health minus that cost is at least 1",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3288,
+  "slug": "length-of-the-longest-increasing-path",
+  "title": "Length of the Longest Increasing Path",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "lis-on-two-sides"
+  ],
+  "signature": {
+    "name": "maxPathLength",
+    "params": [
+      {
+        "name": "coordinates",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lis_both_sides",
+      "name": "A path through the given point uses only points below-left of it before it and above-right after it; find the longest increasing chain ending at it (from the points below-left) and starting from it (from the points above-right), each with a sorted LIS",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
