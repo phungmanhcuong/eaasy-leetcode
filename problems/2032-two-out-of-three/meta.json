@@ -1,0 +1,42 @@
+{
+  "id": 2032,
+  "slug": "two-out-of-three",
+  "title": "Two Out of Three",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-in-how-many-sets"
+  ],
+  "signature": {
+    "name": "twoOutOfThree",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums3"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "set_membership",
+      "name": "Turn each array into a set; keep the values that appear in at least two of the three sets",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

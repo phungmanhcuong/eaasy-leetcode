@@ -1,0 +1,42 @@
+{
+  "id": 2019,
+  "slug": "the-score-of-students-solving-math-expression",
+  "title": "The Score of Students Solving Math Expression",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "string",
+    "dynamic-programming",
+    "stack",
+    "memoization"
+  ],
+  "patterns": [
+    "interval-dp-all-possible-results"
+  ],
+  "signature": {
+    "name": "scoreOfStudents",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "answers"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_results",
+      "name": "Evaluate correctly (multiplication first) for 5 points; find every value any bracketing can give with an interval DP (keeping only values up to 1000) for 2 points",
+      "time": "O(k^3 * 1000^2) with k numbers (k <= 16)",
+      "space": "O(k^2 * 1000)"
+    }
+  ]
+}

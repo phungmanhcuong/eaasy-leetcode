@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1543 problems solved.
+1555 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1549,3 +1549,15 @@
 | 2013 | [Detect Squares](../problems/2013-detect-squares/README.md) | Medium | Store how many times each point was added; for a query, every stored point on a diagonal (equal x and y distance, not zero) fixes a square, and the other two corners' counts multiply | local tests only |
 | 2014 | [Longest Subsequence Repeated k Times](../problems/2014-longest-subsequence-repeated-k-times/README.md) | Hard | Only letters that appear at least k times can be used, and the answer has at most n / k letters; grow candidate strings letter by letter (BFS), keeping those whose k-fold repeat is a subsequence; the last level holds the longest, take the largest | local tests only |
 | 2016 | [Maximum Difference Between Increasing Elements](../problems/2016-maximum-difference-between-increasing-elements/README.md) | Easy | Keep the smallest value so far; each later bigger value gives a candidate difference | local tests only |
+| 2017 | [Grid Game](../problems/2017-grid-game/README.md) | Medium | The first robot goes down at some column i; the second robot then gets either the top row after i or the bottom row before i; try every i and keep the smallest of those maxima | local tests only |
+| 2018 | [Check if Word Can Be Placed In Crossword](../problems/2018-check-if-word-can-be-placed-in-crossword/README.md) | Medium | Every maximal run of non-'#' cells in a row or column is a slot; the word fits a slot of the same length if each cell is empty or already the right letter, reading forwards or backwards | local tests only |
+| 2019 | [The Score of Students Solving Math Expression](../problems/2019-the-score-of-students-solving-math-expression/README.md) | Hard | Evaluate correctly (multiplication first) for 5 points; find every value any bracketing can give with an interval DP (keeping only values up to 1000) for 2 points | local tests only |
+| 2022 | [Convert 1D Array Into 2D Array](../problems/2022-convert-1d-array-into-2d-array/README.md) | Easy | If m * n differs from the length, return empty; otherwise element i goes to row i / n, column i % n | local tests only |
+| 2023 | [Number of Pairs of Strings With Concatenation Equal to Target](../problems/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/README.md) | Medium | Count the strings; for every way to cut the target into a prefix and a suffix, add count(prefix) * count(suffix), minus the pairs that would use the same string twice | local tests only |
+| 2024 | [Maximize the Confusion of an Exam](../problems/2024-maximize-the-confusion-of-an-exam/README.md) | Medium | For each letter (T and F), find the longest window with at most k of the other letter (those get flipped); take the better | local tests only |
+| 2025 | [Maximum Number of Ways to Partition an Array](../problems/2025-maximum-number-of-ways-to-partition-an-array/README.md) | Hard | A split works when 2 * prefix = total; changing nums[i] by d shifts prefixes after i; keep counts of (2 * prefix - total) for splits before and after i, and look up d and -d | local tests only |
+| 2027 | [Minimum Moves to Convert String](../problems/2027-minimum-moves-to-convert-string/README.md) | Easy | Scan; at the first 'X', use one move covering it and the next two characters, then skip them | local tests only |
+| 2028 | [Find Missing Observations](../problems/2028-find-missing-observations/README.md) | Medium | The missing rolls must add up to mean * (m + n) - known sum; it is possible when that is between n and 6n; give each roll total / n and the remainder one extra each | local tests only |
+| 2029 | [Stone Game IX](../problems/2029-stone-game-ix/README.md) | Medium | Only stone values mod 3 matter; with an even number of multiples of 3, Alice wins iff both other remainders appear; with an odd number, Alice wins iff their counts differ by more than 2 | local tests only |
+| 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../problems/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | Hard | Build the smallest subsequence with a stack; pop a bigger top only if enough letters remain to still reach length k and, if the top is `letter`, enough copies of `letter` remain; push the letter only when the room is right | local tests only |
+| 2032 | [Two Out of Three](../problems/2032-two-out-of-three/README.md) | Easy | Turn each array into a set; keep the values that appear in at least two of the three sets | local tests only |

@@ -1,0 +1,39 @@
+{
+  "id": 2024,
+  "slug": "maximize-the-confusion-of-an-exam",
+  "title": "Maximize the Confusion of an Exam",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-at-most-k-others"
+  ],
+  "signature": {
+    "name": "maxConsecutiveAnswers",
+    "params": [
+      {
+        "name": "answerKey",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_per_letter",
+      "name": "For each letter (T and F), find the longest window with at most k of the other letter (those get flipped); take the better",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

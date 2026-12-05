@@ -1,0 +1,39 @@
+{
+  "id": 2023,
+  "slug": "number-of-pairs-of-strings-with-concatenation-equal-to-target",
+  "title": "Number of Pairs of Strings With Concatenation Equal to Target",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-prefix-and-suffix-matches"
+  ],
+  "signature": {
+    "name": "numOfPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_suffix_counts",
+      "name": "Count the strings; for every way to cut the target into a prefix and a suffix, add count(prefix) * count(suffix), minus the pairs that would use the same string twice",
+      "time": "O(n + |target|^2)",
+      "space": "O(n)"
+    }
+  ]
+}

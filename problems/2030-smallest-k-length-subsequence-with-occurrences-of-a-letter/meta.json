@@ -1,0 +1,47 @@
+{
+  "id": 2030,
+  "slug": "smallest-k-length-subsequence-with-occurrences-of-a-letter",
+  "title": "Smallest K-Length Subsequence With Occurrences of a Letter",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-with-constraints"
+  ],
+  "signature": {
+    "name": "smallestSubsequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "character",
+        "name": "letter"
+      },
+      {
+        "type": "integer",
+        "name": "repetition"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_with_letter_budget",
+      "name": "Build the smallest subsequence with a stack; pop a bigger top only if enough letters remain to still reach length k and, if the top is `letter`, enough copies of `letter` remain; push the letter only when the room is right",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

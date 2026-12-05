@@ -1,0 +1,42 @@
+{
+  "id": 2028,
+  "slug": "find-missing-observations",
+  "title": "Find Missing Observations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "spread-a-total-evenly"
+  ],
+  "signature": {
+    "name": "missingRolls",
+    "params": [
+      {
+        "name": "rolls",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "mean"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "spread_evenly",
+      "name": "The missing rolls must add up to mean * (m + n) - known sum; it is possible when that is between n and 6n; give each roll total / n and the remainder one extra each",
+      "time": "O(m + n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2018,
+  "slug": "check-if-word-can-be-placed-in-crossword",
+  "title": "Check if Word Can Be Placed In Crossword",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-every-slot"
+  ],
+  "signature": {
+    "name": "placeWordInCrossword",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      },
+      {
+        "type": "string",
+        "name": "word"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "slots_both_ways",
+      "name": "Every maximal run of non-'#' cells in a row or column is a slot; the word fits a slot of the same length if each cell is empty or already the right letter, reading forwards or backwards",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

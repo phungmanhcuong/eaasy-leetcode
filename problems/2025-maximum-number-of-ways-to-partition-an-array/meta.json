@@ -1,0 +1,40 @@
+{
+  "id": 2025,
+  "slug": "maximum-number-of-ways-to-partition-an-array",
+  "title": "Maximum Number of Ways to Partition an Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-with-two-count-maps"
+  ],
+  "signature": {
+    "name": "waysToPartition",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_right_maps",
+      "name": "A split works when 2 * prefix = total; changing nums[i] by d shifts prefixes after i; keep counts of (2 * prefix - total) for splits before and after i, and look up d and -d",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

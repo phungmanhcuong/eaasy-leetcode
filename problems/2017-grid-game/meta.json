@@ -1,0 +1,34 @@
+{
+  "id": 2017,
+  "slug": "grid-game",
+  "title": "Grid Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-sums-of-two-rows"
+  ],
+  "signature": {
+    "name": "gridGame",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_turning_column",
+      "name": "The first robot goes down at some column i; the second robot then gets either the top row after i or the bottom row before i; try every i and keep the smallest of those maxima",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

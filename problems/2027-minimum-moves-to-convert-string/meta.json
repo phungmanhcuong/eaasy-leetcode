@@ -1,0 +1,33 @@
+{
+  "id": 2027,
+  "slug": "minimum-moves-to-convert-string",
+  "title": "Minimum Moves to Convert String",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-cover-from-the-left"
+  ],
+  "signature": {
+    "name": "minimumMoves",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cover_three",
+      "name": "Scan; at the first 'X', use one move covering it and the next two characters, then skip them",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

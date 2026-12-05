@@ -1,0 +1,42 @@
+{
+  "id": 2022,
+  "slug": "convert-1d-array-into-2d-array",
+  "title": "Convert 1D Array Into 2D Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "reshape"
+  ],
+  "signature": {
+    "name": "construct2DArray",
+    "params": [
+      {
+        "name": "original",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reshape",
+      "name": "If m * n differs from the length, return empty; otherwise element i goes to row i / n, column i % n",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

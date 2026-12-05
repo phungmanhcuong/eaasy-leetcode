@@ -1,0 +1,39 @@
+{
+  "id": 2029,
+  "slug": "stone-game-ix",
+  "title": "Stone Game IX",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "minimax-algorithm",
+    "counting",
+    "game-theory",
+    "nim-game",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-by-remainder-counts"
+  ],
+  "signature": {
+    "name": "stoneGameIX",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_rule",
+      "name": "Only stone values mod 3 matter; with an even number of multiples of 3, Alice wins iff both other remainders appear; with an odd number, Alice wins iff their counts differ by more than 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
