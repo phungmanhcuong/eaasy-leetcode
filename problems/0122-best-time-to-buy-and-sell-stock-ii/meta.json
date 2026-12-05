@@ -1,0 +1,41 @@
+{
+  "id": 122,
+  "slug": "best-time-to-buy-and-sell-stock-ii",
+  "title": "Best Time to Buy and Sell Stock II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-sum-of-gains",
+    "state-machine-dp"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_of_rises",
+      "name": "Greedy: add every day-to-day rise",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hold_cash_states",
+      "name": "Two states: holding a share or not",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

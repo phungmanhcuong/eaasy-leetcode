@@ -1,0 +1,40 @@
+{
+  "id": 125,
+  "slug": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-opposite-ends",
+    "string-filtering"
+  ],
+  "signature": {
+    "name": "isPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Two pointers, skipping what does not count",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "filter_reverse",
+      "name": "Clean the string, compare with its reverse",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

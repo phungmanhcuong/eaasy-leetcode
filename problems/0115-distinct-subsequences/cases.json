@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["rabbbit", "rabbit"], "expected": 3},
+    {"name": "example 2", "args": ["babgbag", "bag"], "expected": 5},
+    {"name": "equal strings", "args": ["abc", "abc"], "expected": 1},
+    {"name": "t longer than s", "args": ["ab", "abc"], "expected": 0},
+    {"name": "letter absent", "args": ["abc", "d"], "expected": 0},
+    {"name": "single letter, several times", "args": ["aaa", "a"], "expected": 3},
+    {"name": "choose two of three", "args": ["aaa", "aa"], "expected": 3},
+    {"name": "choose two of four", "args": ["aaaa", "aa"], "expected": 6},
+    {"name": "order matters", "args": ["ba", "ab"], "expected": 0},
+    {"name": "one letter each", "args": ["a", "a"], "expected": 1},
+    {"name": "interleaved", "args": ["abab", "ab"], "expected": 3},
+    {"name": "repeated letters in t (the update direction matters)", "args": ["aabb", "ab"], "expected": 4},
+    {"name": "longer", "args": ["aaaaaaaaaa", "aaaaa"], "expected": 252}
+  ]
+}

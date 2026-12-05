@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[7, 1, 5, 3, 6, 4]], "expected": 5},
+    {"name": "example 2, falling prices", "args": [[7, 6, 4, 3, 1]], "expected": 0},
+    {"name": "one day", "args": [[5]], "expected": 0},
+    {"name": "two days, rising", "args": [[1, 2]], "expected": 1},
+    {"name": "two days, falling", "args": [[2, 1]], "expected": 0},
+    {"name": "flat", "args": [[3, 3, 3]], "expected": 0},
+    {"name": "the highest price comes before the lowest", "args": [[9, 8, 1, 2]], "expected": 1},
+    {"name": "best trade does not use the global minimum", "args": [[3, 8, 1, 4]], "expected": 5},
+    {"name": "rising all the way", "args": [[1, 2, 3, 4, 5]], "expected": 4},
+    {"name": "zeros", "args": [[0, 0, 5, 0]], "expected": 5},
+    {"name": "a late lower minimum with a larger gain", "args": [[4, 7, 2, 9]], "expected": 7}
+  ]
+}

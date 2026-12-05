@@ -1,0 +1,41 @@
+{
+  "id": 119,
+  "slug": "pascals-triangle-ii",
+  "title": "Pascal's Triangle II",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "pascal-triangle",
+    "rolling-array",
+    "combinatorics"
+  ],
+  "signature": {
+    "name": "getRow",
+    "params": [
+      {
+        "name": "rowIndex",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "in_place_row",
+      "name": "One array, updated right to left",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "binomial_row",
+      "name": "Along the row with the ratio formula",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

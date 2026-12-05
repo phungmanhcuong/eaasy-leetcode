@@ -1,0 +1,38 @@
+{
+  "id": 124,
+  "slug": "binary-tree-maximum-path-sum",
+  "title": "Binary Tree Maximum Path Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-recursion-bottom-up",
+    "return-value-plus-flag",
+    "tree-path"
+  ],
+  "signature": {
+    "name": "maxPathSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "postorder_gain",
+      "name": "Postorder: best downward arm per node, best bend tracked on the side",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

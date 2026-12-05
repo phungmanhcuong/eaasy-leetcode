@@ -1,0 +1,52 @@
+{
+  "id": 109,
+  "slug": "convert-sorted-list-to-binary-search-tree",
+  "title": "Convert Sorted List to Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "divide-and-conquer",
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-build",
+    "fast-slow-pointers",
+    "inorder-simulation",
+    "balanced-bst"
+  ],
+  "signature": {
+    "name": "sortedListToBST",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_build",
+      "name": "Build in inorder while walking the list once",
+      "time": "O(n)",
+      "space": "O(log n) stack"
+    },
+    {
+      "file": "slow_fast_middle",
+      "name": "Find the middle with slow and fast pointers, recurse on both halves",
+      "time": "O(n log n)",
+      "space": "O(log n) stack"
+    },
+    {
+      "file": "to_array",
+      "name": "Copy to an array, then problem 108",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

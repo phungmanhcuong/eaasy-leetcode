@@ -1,0 +1,41 @@
+{
+  "id": 120,
+  "slug": "triangle",
+  "title": "Triangle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "triangle-dp",
+    "bottom-up-dp",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "minimumTotal",
+    "params": [
+      {
+        "name": "triangle",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bottom_up",
+      "name": "From the last row upwards, one array",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "top_down_memo",
+      "name": "Recursion from the top with memo",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

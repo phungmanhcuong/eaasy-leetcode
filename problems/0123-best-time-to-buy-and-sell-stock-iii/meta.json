@@ -1,0 +1,40 @@
+{
+  "id": 123,
+  "slug": "best-time-to-buy-and-sell-stock-iii",
+  "title": "Best Time to Buy and Sell Stock III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "state-machine-dp",
+    "prefix-suffix-best"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_states",
+      "name": "Four running states: buy1, sell1, buy2, sell2",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "left_right_split",
+      "name": "Best single trade before each day + best after it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

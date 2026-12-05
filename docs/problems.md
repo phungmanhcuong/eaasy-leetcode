@@ -2,7 +2,7 @@
 
 # Problems by number
 
-114 problems solved.
+124 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -113,10 +113,20 @@
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) | Medium | Recursion with a value-to-index map, roots taken from the back; One pass from the back with a stop value | local tests only |
 | 107 | [Binary Tree Level Order Traversal II](../problems/0107-binary-tree-level-order-traversal-ii/README.md) | Medium | Level order, then reverse the list of levels; Depth-first with the depth, then reverse | local tests only |
 | 108 | [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) | Easy | The middle element becomes the root, recursively | local tests only |
+| 109 | [Convert Sorted List to Binary Search Tree](../problems/0109-convert-sorted-list-to-binary-search-tree/README.md) | Medium | Build in inorder while walking the list once; Find the middle with slow and fast pointers, recurse on both halves; Copy to an array, then problem 108 | local tests only |
 | 110 | [Balanced Binary Tree](../problems/0110-balanced-binary-tree/README.md) | Easy | One pass: height, or a marker for 'not balanced'; Check each node with a separate height computation | local tests only |
 | 111 | [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) | Easy | Breadth-first: stop at the first leaf; Recursion, with care for one-child nodes | local tests only |
 | 112 | [Path Sum](../problems/0112-path-sum/README.md) | Easy | Recursion: subtract the node's value on the way down; Loop with a stack of (node, remaining sum) | local tests only |
 | 113 | [Path Sum II](../problems/0113-path-sum-ii/README.md) | Medium | Depth-first with one shared path, copied at the leaves; Loop with a stack of (node, remaining sum, path) | local tests only |
 | 114 | [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) | Medium | Rewire in place: hang the right subtree under the left subtree's last node; Recursion in reverse preorder with a 'next' pointer; Preorder with a stack, linking as it goes | local tests only |
+| 115 | [Distinct Subsequences](../problems/0115-distinct-subsequences/README.md) | Hard | Count per prefix of t, updated right to left; Full table over prefixes of s and t | local tests only |
+| 118 | [Pascal's Triangle](../problems/0118-pascals-triangle/README.md) | Easy | Each row from the row above; Each row from the binomial formula | local tests only |
+| 119 | [Pascal's Triangle II](../problems/0119-pascals-triangle-ii/README.md) | Easy | One array, updated right to left; Along the row with the ratio formula | local tests only |
+| 120 | [Triangle](../problems/0120-triangle/README.md) | Medium | From the last row upwards, one array; Recursion from the top with memo | local tests only |
+| 121 | [Best Time to Buy and Sell Stock](../problems/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | One pass: cheapest price so far; Maximum subarray of the daily changes | local tests only |
+| 122 | [Best Time to Buy and Sell Stock II](../problems/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Greedy: add every day-to-day rise; Two states: holding a share or not | local tests only |
+| 123 | [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Four running states: buy1, sell1, buy2, sell2; Best single trade before each day + best after it | local tests only |
+| 124 | [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) | Hard | Postorder: best downward arm per node, best bend tracked on the side | local tests only |
+| 125 | [Valid Palindrome](../problems/0125-valid-palindrome/README.md) | Easy | Two pointers, skipping what does not count; Clean the string, compare with its reverse | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |

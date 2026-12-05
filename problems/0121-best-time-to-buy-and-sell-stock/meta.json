@@ -1,0 +1,41 @@
+{
+  "id": 121,
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "running-minimum",
+    "kadane",
+    "one-pass-greedy"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_min",
+      "name": "One pass: cheapest price so far",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "kadane_on_differences",
+      "name": "Maximum subarray of the daily changes",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

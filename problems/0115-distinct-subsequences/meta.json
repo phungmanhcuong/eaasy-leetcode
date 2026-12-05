@@ -1,0 +1,45 @@
+{
+  "id": 115,
+  "slug": "distinct-subsequences",
+  "title": "Distinct Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "counting-dp",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "numDistinct",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_one_row",
+      "name": "Count per prefix of t, updated right to left",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_table",
+      "name": "Full table over prefixes of s and t",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
