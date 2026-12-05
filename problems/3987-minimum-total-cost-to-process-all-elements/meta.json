@@ -1,0 +1,39 @@
+{
+  "id": 3987,
+  "slug": "minimum-total-cost-to-process-all-elements",
+  "title": "Minimum Total Cost to Process All Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation",
+    "arithmetic-series"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_refills",
+      "name": "Refills are only allowed when short, and each one adds k, so the number of refills is fixed: before each number, add just enough refills (ceil of the shortfall / k); with T refills in total the cost is 1 + 2 + ... + T = T(T + 1)/2 mod 10^9 + 7",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

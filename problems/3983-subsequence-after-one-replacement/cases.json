@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["cat", "chat"], "expected": true},
+    {"name": "example 2", "args": ["plane", "apple"], "expected": false},
+    {"name": "one change fixes it", "args": ["abz", "xaybc"], "expected": true},
+    {"name": "s longer than t", "args": ["abc", "ab"], "expected": false},
+    {"name": "single letter", "args": ["q", "a"], "expected": true}
+  ]
+}

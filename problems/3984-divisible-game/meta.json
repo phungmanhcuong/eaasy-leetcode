@@ -1,0 +1,37 @@
+{
+  "id": 3984,
+  "slug": "divisible-game",
+  "title": "Divisible Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "primes-dominate",
+    "kadane"
+  ],
+  "signature": {
+    "name": "divisibleGame",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_prime",
+      "name": "If k divides a number, so does each prime factor of k, so a prime always scores at least as well as any multiple of it; try every prime factor of the numbers (plus the smallest prime dividing none), score each with Kadane, and keep the best (smallest prime on a tie)",
+      "time": "O(P * n + n sqrt(V))",
+      "space": "O(P)"
+    }
+  ]
+}

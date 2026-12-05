@@ -1,0 +1,37 @@
+{
+  "id": 3983,
+  "slug": "subsequence-after-one-replacement",
+  "title": "Subsequence After One Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "prefix-and-suffix-matching"
+  ],
+  "signature": {
+    "name": "canMakeSubsequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_both_sides",
+      "name": "Match s greedily into t from the left (where each prefix of s ends) and from the right (where each suffix of s can start); replacing s[i] works when the prefix before it ends before the suffix after it starts, leaving room for one more letter",
+      "time": "O(|s| + |t|)",
+      "space": "O(|s|)"
+    }
+  ]
+}

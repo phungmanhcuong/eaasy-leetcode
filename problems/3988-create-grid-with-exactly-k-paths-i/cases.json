@@ -1,0 +1,12 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [2, 3, 2], "expected": ["...", "#.."]},
+    {"name": "example 2", "args": [3, 3, 4], "expected": ["..#", "...", "#.."]},
+    {"name": "example 3", "args": [1, 4, 2], "expected": []},
+    {"name": "two by two, three paths", "args": [2, 2, 3], "expected": []},
+    {"name": "two by three, four paths", "args": [2, 3, 4], "expected": []},
+    {"name": "tall and narrow", "args": [5, 2, 4], "expected": [".#", ".#", "..", "..", ".."]},
+    {"name": "one path", "args": [10, 10, 1], "expected": ["..........", "#########.", "#########.", "#########.", "#########.", "#########.", "#########.", "#########.", "#########.", "#########."]}
+  ]
+}

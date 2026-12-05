@@ -1,0 +1,42 @@
+{
+  "id": 3981,
+  "slug": "count-distinct-ways-to-form-target-from-two-strings",
+  "title": "Count Distinct Ways to Form Target from Two Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "interleaveCharacters",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_index_dp",
+      "name": "ways[a][b] = ways to build the target so far where the last letter taken from word1 is at index a - 1 and from word2 at index b - 1 (0 = none yet); the next target letter comes from a later matching index of either word, and prefix sums make each step O(|word1| * |word2|)",
+      "time": "O(T * L1 * L2)",
+      "space": "O(L1 * L2)"
+    }
+  ]
+}

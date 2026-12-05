@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3040 problems solved.
+3048 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3046,3 +3046,11 @@
 | 3978 | [Unique Middle Element](../problems/3978-unique-middle-element/README.md) | Easy | Count how many times the middle number appears; it must be exactly once | local tests only |
 | 3979 | [Maximum Valid Pair Sum](../problems/3979-maximum-valid-pair-sum/README.md) | Medium | For each j, the best partner is the largest number among indices 0 .. j - k; keep that running maximum as j moves right | local tests only |
 | 3980 | [Minimum Operations to Transform Binary String](../problems/3980-minimum-operations-to-transform-binary-string/README.md) | Medium | A set adds one 1 and a clear removes two, so total moves = (1s in s2) - (1s in s1) + 3 * (clears); every spot that must go from 1 to 0 needs a clear touching it, so cover those spots with as few neighbouring pairs as possible, greedily from the left | local tests only |
+| 3981 | [Count Distinct Ways to Form Target from Two Strings](../problems/3981-count-distinct-ways-to-form-target-from-two-strings/README.md) | Hard | ways[a][b] = ways to build the target so far where the last letter taken from word1 is at index a - 1 and from word2 at index b - 1 (0 = none yet); the next target letter comes from a later matching index of either word, and prefix sums make each step O(|word1| * |word2|) | local tests only |
+| 3982 | [Sum of Integers with Maximum Digit Range](../problems/3982-sum-of-integers-with-maximum-digit-range/README.md) | Easy | Compute each number's largest digit minus smallest digit, find the largest such range, and add the numbers that have it | local tests only |
+| 3983 | [Subsequence After One Replacement](../problems/3983-subsequence-after-one-replacement/README.md) | Medium | Match s greedily into t from the left (where each prefix of s ends) and from the right (where each suffix of s can start); replacing s[i] works when the prefix before it ends before the suffix after it starts, leaving room for one more letter | local tests only |
+| 3984 | [Divisible Game](../problems/3984-divisible-game/README.md) | Medium | If k divides a number, so does each prime factor of k, so a prime always scores at least as well as any multiple of it; try every prime factor of the numbers (plus the smallest prime dividing none), score each with Kadane, and keep the best (smallest prime on a tie) | local tests only |
+| 3985 | [Palindromic Subarray Sum](../problems/3985-palindromic-subarray-sum/README.md) | Hard | All numbers are positive, so around each center the longest palindrome also has the largest sum; Manacher's algorithm finds the longest palindrome around every center in O(n), and prefix sums give each one's total | local tests only |
+| 3986 | [Number of Elapsed Seconds Between Two Times](../problems/3986-number-of-elapsed-seconds-between-two-times/README.md) | Easy | Turn each time into seconds since midnight (hours * 3600 + minutes * 60 + seconds) and subtract | local tests only |
+| 3987 | [Minimum Total Cost to Process All Elements](../problems/3987-minimum-total-cost-to-process-all-elements/README.md) | Medium | Refills are only allowed when short, and each one adds k, so the number of refills is fixed: before each number, add just enough refills (ceil of the shortfall / k); with T refills in total the cost is 1 + 2 + ... + T = T(T + 1)/2 mod 10^9 + 7 | local tests only |
+| 3988 | [Create Grid With Exactly K Paths I](../problems/3988-create-grid-with-exactly-k-paths-i/README.md) | Medium | Keep the top row free and let the path drop to the second row at any of k columns, then follow the second row and the right column; if the grid is too narrow, do the same down the first two columns; a 3 x 3 grid with k = 4 uses a fixed pattern, and anything else is impossible | local tests only |

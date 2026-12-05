@@ -1,0 +1,33 @@
+{
+  "id": 3982,
+  "slug": "sum-of-integers-with-maximum-digit-range",
+  "title": "Sum of Integers with Maximum Digit Range",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digit-counting"
+  ],
+  "signature": {
+    "name": "maxDigitRange",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "range_per_number",
+      "name": "Compute each number's largest digit minus smallest digit, find the largest such range, and add the numbers that have it",
+      "time": "O(n * digits)",
+      "space": "O(n)"
+    }
+  ]
+}

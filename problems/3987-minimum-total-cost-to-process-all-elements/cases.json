@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        4
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          1,
+          7,
+          14
+        ],
+        4
+      ],
+      "expected": 15
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        10
+      ],
+      "expected": 0
+    },
+    {
+      "name": "many refills",
+      "args": [
+        [
+          1000000000,
+          1000000000,
+          1000000000
+        ],
+        1
+      ],
+      "expected": 231
+    }
+  ]
+}

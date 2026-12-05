@@ -1,0 +1,43 @@
+{
+  "id": 3988,
+  "slug": "create-grid-with-exactly-k-paths-i",
+  "title": "Create Grid With Exactly K Paths I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "matrix",
+    "combinatorics"
+  ],
+  "patterns": [
+    "construction"
+  ],
+  "signature": {
+    "name": "createGrid",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "staircase_choices",
+      "name": "Keep the top row free and let the path drop to the second row at any of k columns, then follow the second row and the right column; if the grid is too narrow, do the same down the first two columns; a 3 x 3 grid with k = 4 uses a fixed pattern, and anything else is impossible",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

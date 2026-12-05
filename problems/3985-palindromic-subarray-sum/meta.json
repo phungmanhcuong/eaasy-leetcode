@@ -1,0 +1,35 @@
+{
+  "id": 3985,
+  "slug": "palindromic-subarray-sum",
+  "title": "Palindromic Subarray Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "hash-function",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "manacher"
+  ],
+  "signature": {
+    "name": "getSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "manacher_sums",
+      "name": "All numbers are positive, so around each center the longest palindrome also has the largest sum; Manacher's algorithm finds the longest palindrome around every center in O(n), and prefix sums give each one's total",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

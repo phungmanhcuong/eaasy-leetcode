@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          4,
+          6,
+          8
+        ]
+      ],
+      "expected": 36
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          1
+        ]
+      ],
+      "expected": 1000000005
+    },
+    {
+      "name": "three wins",
+      "args": [
+        [
+          9,
+          2,
+          3,
+          2,
+          27
+        ]
+      ],
+      "expected": 105
+    },
+    {
+      "name": "no even numbers",
+      "args": [
+        [
+          5,
+          7
+        ]
+      ],
+      "expected": 49
+    }
+  ]
+}
