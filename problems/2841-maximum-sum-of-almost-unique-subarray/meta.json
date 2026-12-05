@@ -1,0 +1,42 @@
+{
+  "id": 2841,
+  "slug": "maximum-sum-of-almost-unique-subarray",
+  "title": "Maximum Sum of Almost Unique Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_counts",
+      "name": "Slide a window of length k; keep its sum and the count of each value (so we know how many different values it has); keep the best sum among windows with at least m different values",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

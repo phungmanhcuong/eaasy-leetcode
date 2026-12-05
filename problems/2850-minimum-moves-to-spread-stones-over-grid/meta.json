@@ -1,0 +1,37 @@
+{
+  "id": 2850,
+  "slug": "minimum-moves-to-spread-stones-over-grid",
+  "title": "Minimum Moves to Spread Stones Over Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "matrix",
+    "bitmask"
+  ],
+  "patterns": [
+    "try-all-matchings"
+  ],
+  "signature": {
+    "name": "minimumMoves",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_matchings",
+      "name": "List one entry per extra stone and one per empty cell (at most 8 each); try every way to match them and add the grid distances; keep the cheapest",
+      "time": "O(8!)",
+      "space": "O(8)"
+    }
+  ]
+}

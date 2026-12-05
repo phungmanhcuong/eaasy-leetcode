@@ -1,0 +1,35 @@
+{
+  "id": 2844,
+  "slug": "minimum-operations-to-make-a-special-number",
+  "title": "Minimum Operations to Make a Special Number",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "greedy",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-each-ending"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "endings",
+      "name": "A number divisible by 25 ends in 00, 25, 50 or 75 (or is 0); for each ending, find its two digits as far right as possible and delete everything after and between; also try deleting all digits except a 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

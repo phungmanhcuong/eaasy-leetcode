@@ -1,0 +1,38 @@
+{
+  "id": 2840,
+  "slug": "check-if-strings-can-be-made-equal-with-operations-ii",
+  "title": "Check if Strings Can be Made Equal With Operations II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "compare-by-parity-of-index"
+  ],
+  "signature": {
+    "name": "checkStrings",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_counts",
+      "name": "Swapping two positions with an even distance never moves a letter between even and odd positions, and can sort each group freely; so count letters on even positions and on odd positions in both strings and compare",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2842,
+  "slug": "count-k-subsequences-of-a-string-with-maximum-beauty",
+  "title": "Count K-Subsequences of a String With Maximum Beauty",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "greedy",
+    "sorting",
+    "combinatorics",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "greedy-plus-combinations"
+  ],
+  "signature": {
+    "name": "countKSubsequencesWithMaxBeauty",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_frequencies",
+      "name": "The best beauty uses the k letters with the highest counts; letters with a count above the cut-off are forced, and among the letters tied at the cut-off we choose how many we still need (a binomial coefficient); each chosen letter can be any of its copies",
+      "time": "O(n + 26 log 26)",
+      "space": "O(26)"
+    }
+  ]
+}

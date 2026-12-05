@@ -1,0 +1,48 @@
+{
+  "id": 2849,
+  "slug": "determine-if-a-cell-is-reachable-at-a-given-time",
+  "title": "Determine if a Cell Is Reachable at a Given Time",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "king-moves-distance"
+  ],
+  "signature": {
+    "name": "isReachableAtTime",
+    "params": [
+      {
+        "name": "sx",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "sy"
+      },
+      {
+        "type": "integer",
+        "name": "fx"
+      },
+      {
+        "type": "integer",
+        "name": "fy"
+      },
+      {
+        "type": "integer",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chebyshev",
+      "name": "Moving one step in any of 8 directions, the fewest steps is max(|dx|, |dy|); any later time also works by wasting steps, except that standing still for exactly 1 second is impossible",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2845,
+  "slug": "count-of-interesting-subarrays",
+  "title": "Count of Interesting Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-count-with-remainders"
+  ],
+  "signature": {
+    "name": "countInterestingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "modulo"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_remainders",
+      "name": "Let p be how many numbers so far have nums[i] % modulo == k; a subarray is interesting when (p_right - p_left) % modulo == k; count earlier prefixes by p % modulo and look up the one we need",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

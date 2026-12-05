@@ -1,0 +1,44 @@
+{
+  "id": 2851,
+  "slug": "string-transformation",
+  "title": "String Transformation",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "string-matching"
+  ],
+  "patterns": [
+    "rotations",
+    "counting-with-a-formula"
+  ],
+  "signature": {
+    "name": "numberOfWays",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotation_formula",
+      "name": "Every operation is a rotation by 1..n-1 places; count the rotations that turn s into t with KMP; the number of k-step sequences that end at a given total rotation has a closed formula ((n - 1)^k +/- ...) / n",
+      "time": "O(n + log k)",
+      "space": "O(n)"
+    }
+  ]
+}

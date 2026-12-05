@@ -1,0 +1,44 @@
+{
+  "id": 2846,
+  "slug": "minimum-edge-weight-equilibrium-queries-in-a-tree",
+  "title": "Minimum Edge Weight Equilibrium Queries in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "lca-with-prefix-counts"
+  ],
+  "signature": {
+    "name": "minOperationsQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lca_counts",
+      "name": "Root the tree; for each node count, per weight 1..26, the edges with that weight on its path from the root; a query path's counts are cnt[u] + cnt[v] - 2 cnt[lca]; keep the most common weight and change the rest",
+      "time": "O((n + q) * (26 + log n))",
+      "space": "O(n * 26)"
+    }
+  ]
+}

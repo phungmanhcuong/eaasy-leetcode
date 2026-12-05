@@ -1,0 +1,37 @@
+{
+  "id": 2843,
+  "slug": "count-symmetric-integers",
+  "title": "  Count Symmetric Integers",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-each-number"
+  ],
+  "signature": {
+    "name": "countSymmetricIntegers",
+    "params": [
+      {
+        "name": "low",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "high"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_halves",
+      "name": "Go through every number in the range; keep those with an even number of digits whose first half and second half have the same digit sum",
+      "time": "O((high - low) * d)",
+      "space": "O(d)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2848,
+  "slug": "points-that-intersect-with-cars",
+  "title": "Points That Intersect With Cars",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "mark-covered-points"
+  ],
+  "signature": {
+    "name": "numberOfPoints",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mark_points",
+      "name": "Points go only up to 100, so mark every point covered by some car and count the marks",
+      "time": "O(n * 100)",
+      "space": "O(100)"
+    }
+  ]
+}

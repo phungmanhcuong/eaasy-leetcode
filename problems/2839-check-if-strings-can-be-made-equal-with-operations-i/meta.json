@@ -1,0 +1,36 @@
+{
+  "id": 2839,
+  "slug": "check-if-strings-can-be-made-equal-with-operations-i",
+  "title": "Check if Strings Can be Made Equal With Operations I",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "compare-by-parity-of-index"
+  ],
+  "signature": {
+    "name": "canBeEqual",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "even_odd_letters",
+      "name": "A swap of i and i + 2 never moves a letter between even and odd positions; so the even-position letters must match as a group, and the odd-position letters too",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
