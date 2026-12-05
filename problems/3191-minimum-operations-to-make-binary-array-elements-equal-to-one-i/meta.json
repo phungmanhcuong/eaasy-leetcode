@@ -1,0 +1,36 @@
+{
+  "id": 3191,
+  "slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+  "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "queue",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "greedy-flip-from-the-left"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flip_three",
+      "name": "Walk from the left; the first 0 can only be fixed by flipping the window that starts at it, so flip those 3; if a 0 is left in the last two places, it is impossible",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

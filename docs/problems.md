@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2400 problems solved.
+2410 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2406,3 +2406,13 @@
 | 3184 | [Count Pairs That Form a Complete Day I](../problems/3184-count-pairs-that-form-a-complete-day-i/README.md) | Easy | The list is tiny, so check every pair: their hours must add up to a multiple of 24 | local tests only |
 | 3185 | [Count Pairs That Form a Complete Day II](../problems/3185-count-pairs-that-form-a-complete-day-ii/README.md) | Medium | Only the remainder mod 24 matters; for each number, count the earlier numbers whose remainder completes it to a multiple of 24 | local tests only |
 | 3186 | [Maximum Total Damage With Spell Casting](../problems/3186-maximum-total-damage-with-spell-casting/README.md) | Medium | Group equal values (using one means using all its copies); sort the distinct values; best[i] = max(skip value i, take all its damage plus the best for values more than 2 below it) | local tests only |
+| 3187 | [Peaks in Array](../problems/3187-peaks-in-array/README.md) | Hard | Mark each position that is a peak; a Fenwick tree counts the marks in a range; an update can only change the peak status of the changed position and its two neighbours, so recheck those three | local tests only |
+| 3190 | [Find Minimum Operations to Make All Elements Divisible by Three](../problems/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/README.md) | Easy | A number not divisible by 3 is always one step away (add or subtract 1); count those numbers | local tests only |
+| 3191 | [Minimum Operations to Make Binary Array Elements Equal to One I](../problems/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/README.md) | Medium | Walk from the left; the first 0 can only be fixed by flipping the window that starts at it, so flip those 3; if a 0 is left in the last two places, it is impossible | local tests only |
+| 3192 | [Minimum Operations to Make Binary Array Elements Equal to One II](../problems/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii/README.md) | Medium | Flipping a suffix changes everything after it; walk left to right remembering whether the current value is flipped; each time the real value is 0, flip from here | local tests only |
+| 3193 | [Count the Number of Inversions](../problems/3193-count-the-number-of-inversions/README.md) | Hard | Build the permutation one element at a time; the new element can sit at any rank among the first i + 1, adding 0..i inversions; ways[j] = permutations of the prefix with j inversions; at each required end, keep only the required count | local tests only |
+| 3194 | [Minimum Average of Smallest and Largest Elements](../problems/3194-minimum-average-of-smallest-and-largest-elements/README.md) | Easy | Each round takes the smallest and largest remaining numbers; sort once and pair the two ends moving inwards; keep the smallest average | local tests only |
+| 3195 | [Find the Minimum Area to Cover All Ones I](../problems/3195-find-the-minimum-area-to-cover-all-ones-i/README.md) | Medium | Find the lowest and highest row and column that contain a 1; the rectangle they span is the smallest one that covers all 1s | local tests only |
+| 3196 | [Maximize Total Cost of Alternating Subarrays](../problems/3196-maximize-total-cost-of-alternating-subarrays/README.md) | Medium | Inside a piece the signs go +, -, +, ...; a new piece always starts with +; keep the best total when the current number got + and when it got -; a + can follow anything, a - only follows a + | local tests only |
+| 3197 | [Find the Minimum Area to Cover All Ones II](../problems/3197-find-the-minimum-area-to-cover-all-ones-ii/README.md) | Hard | Three non-overlapping rectangles can always be separated by straight cuts in one of 6 shapes (three strips across, three strips down, or one cut and then a cut of one side); try every cut position for every shape and add the bounding boxes of the 1s in each part | local tests only |
+| 3200 | [Maximum Height of a Triangle](../problems/3200-maximum-height-of-a-triangle/README.md) | Easy | Rows need 1, 2, 3, ... balls and must alternate colours; try starting with red and with blue, and keep adding rows while the needed colour still has enough balls | local tests only |

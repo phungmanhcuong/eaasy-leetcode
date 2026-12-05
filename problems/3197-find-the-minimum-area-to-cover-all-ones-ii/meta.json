@@ -1,0 +1,34 @@
+{
+  "id": 3197,
+  "slug": "find-the-minimum-area-to-cover-all-ones-ii",
+  "title": "Find the Minimum Area to Cover All Ones II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "matrix",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-split-shape"
+  ],
+  "signature": {
+    "name": "minimumSum",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "six_shapes",
+      "name": "Three non-overlapping rectangles can always be separated by straight cuts in one of 6 shapes (three strips across, three strips down, or one cut and then a cut of one side); try every cut position for every shape and add the bounding boxes of the 1s in each part",
+      "time": "O(m * n * (m + n) * m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

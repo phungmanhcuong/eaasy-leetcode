@@ -1,0 +1,37 @@
+{
+  "id": 3193,
+  "slug": "count-the-number-of-inversions",
+  "title": "Count the Number of Inversions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "inversion-count-dp"
+  ],
+  "signature": {
+    "name": "numberOfPermutations",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "requirements"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inversions_dp",
+      "name": "Build the permutation one element at a time; the new element can sit at any rank among the first i + 1, adding 0..i inversions; ways[j] = permutations of the prefix with j inversions; at each required end, keep only the required count",
+      "time": "O(n * C * n)",
+      "space": "O(C)"
+    }
+  ]
+}

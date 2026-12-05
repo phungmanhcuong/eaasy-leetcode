@@ -1,0 +1,33 @@
+{
+  "id": 3190,
+  "slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
+  "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "count"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_not_divisible",
+      "name": "A number not divisible by 3 is always one step away (add or subtract 1); count those numbers",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

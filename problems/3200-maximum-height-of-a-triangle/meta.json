@@ -1,0 +1,37 @@
+{
+  "id": 3200,
+  "slug": "maximum-height-of-a-triangle",
+  "title": "Maximum Height of a Triangle",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-both-starts"
+  ],
+  "signature": {
+    "name": "maxHeightOfTriangle",
+    "params": [
+      {
+        "name": "red",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "blue"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_both_colours",
+      "name": "Rows need 1, 2, 3, ... balls and must alternate colours; try starting with red and with blue, and keep adding rows while the needed colour still has enough balls",
+      "time": "O(sqrt(red + blue))",
+      "space": "O(1)"
+    }
+  ]
+}

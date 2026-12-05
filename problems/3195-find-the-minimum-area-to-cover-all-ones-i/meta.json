@@ -1,0 +1,33 @@
+{
+  "id": 3195,
+  "slug": "find-the-minimum-area-to-cover-all-ones-i",
+  "title": "Find the Minimum Area to Cover All Ones I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "bounding-box"
+  ],
+  "signature": {
+    "name": "minimumArea",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bounding_box",
+      "name": "Find the lowest and highest row and column that contain a 1; the rectangle they span is the smallest one that covers all 1s",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

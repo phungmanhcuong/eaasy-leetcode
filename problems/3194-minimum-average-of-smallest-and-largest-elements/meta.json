@@ -1,0 +1,34 @@
+{
+  "id": 3194,
+  "slug": "minimum-average-of-smallest-and-largest-elements",
+  "title": "Minimum Average of Smallest and Largest Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-pair-ends"
+  ],
+  "signature": {
+    "name": "minimumAverage",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_ends",
+      "name": "Each round takes the smallest and largest remaining numbers; sort once and pair the two ends moving inwards; keep the smallest average",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

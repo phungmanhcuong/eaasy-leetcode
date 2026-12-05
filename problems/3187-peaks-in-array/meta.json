@@ -1,0 +1,38 @@
+{
+  "id": 3187,
+  "slug": "peaks-in-array",
+  "title": "Peaks in Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "fenwick-of-flags"
+  ],
+  "signature": {
+    "name": "countOfPeaks",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "peak_flags",
+      "name": "Mark each position that is a peak; a Fenwick tree counts the marks in a range; an update can only change the peak status of the changed position and its two neighbours, so recheck those three",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

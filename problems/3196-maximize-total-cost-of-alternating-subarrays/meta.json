@@ -1,0 +1,33 @@
+{
+  "id": 3196,
+  "slug": "maximize-total-cost-of-alternating-subarrays",
+  "title": "Maximize Total Cost of Alternating Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-state-dp"
+  ],
+  "signature": {
+    "name": "maximumTotalCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sign_dp",
+      "name": "Inside a piece the signs go +, -, +, ...; a new piece always starts with +; keep the best total when the current number got + and when it got -; a + can follow anything, a - only follows a +",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
