@@ -1,0 +1,42 @@
+{
+  "id": 3473,
+  "slug": "sum-of-k-subarrays-with-length-at-least-m",
+  "title": "Sum of K Subarrays With Length at Least M",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-running-max"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "k_pieces",
+      "name": "best[t][i] = largest sum of t pieces inside the first i numbers; the t-th piece ends at i and starts at some j <= i - m, so keep the running max of best[t-1][j] - prefix[j]",
+      "time": "O(k * n)",
+      "space": "O(n)"
+    }
+  ]
+}

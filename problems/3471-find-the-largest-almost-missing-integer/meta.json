@@ -1,0 +1,37 @@
+{
+  "id": 3471,
+  "slug": "find-the-largest-almost-missing-integer",
+  "title": "Find the Largest Almost Missing Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "case-analysis"
+  ],
+  "signature": {
+    "name": "largestInteger",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ends_only",
+      "name": "If k = n every number is in the one window; if k = 1, numbers that appear once qualify; otherwise a number in the middle is in at least two windows, so only the first and last numbers can qualify, and only if they appear nowhere else",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

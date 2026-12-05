@@ -1,0 +1,39 @@
+{
+  "id": 3470,
+  "slug": "permutations-iv",
+  "title": "Permutations IV",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "combinatorics",
+    "enumeration"
+  ],
+  "patterns": [
+    "kth-by-counting"
+  ],
+  "signature": {
+    "name": "permute",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_skip",
+      "name": "Build the answer one position at a time; for each candidate number (smallest first), count the alternating arrangements of the rest, which is (odds left)! * (evens left)! when the counts fit; skip whole groups while k is larger than their count",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

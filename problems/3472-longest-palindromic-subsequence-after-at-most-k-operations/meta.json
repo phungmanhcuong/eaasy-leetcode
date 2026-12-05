@@ -1,0 +1,37 @@
+{
+  "id": 3472,
+  "slug": "longest-palindromic-subsequence-after-at-most-k-operations",
+  "title": "Longest Palindromic Subsequence After at Most K Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp-with-budget"
+  ],
+  "signature": {
+    "name": "longestPalindromicSubsequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lps_with_budget",
+      "name": "Longest palindromic subsequence DP with an extra budget: best[i][j][c] = longest one inside s[i..j] using at most c operations; matching the two ends costs the shorter way round the alphabet between their letters",
+      "time": "O(n^2 * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

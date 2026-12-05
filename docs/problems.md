@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2620 problems solved.
+2625 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2626,3 +2626,8 @@
 | 3467 | [Transform Array by Parity](../problems/3467-transform-array-by-parity/README.md) | Easy | Count the even numbers; the answer is that many 0s followed by 1s for the rest | local tests only |
 | 3468 | [Find the Number of Copy Arrays](../problems/3468-find-the-number-of-copy-arrays/README.md) | Medium | A copy keeps the same differences, so it is the original shifted by one amount c; each position limits c to a range; count the whole numbers in the overlap of all those ranges | local tests only |
 | 3469 | [Find Minimum Cost to Remove Array Elements](../problems/3469-find-minimum-cost-to-remove-array-elements/README.md) | Medium | The front of the array is always one kept number plus everything from some index i on; state (kept index, i); each step removes two of the three front numbers in one of three ways, paying the larger; fewer than three left means removing all | local tests only |
+| 3470 | [Permutations IV](../problems/3470-permutations-iv/README.md) | Hard | Build the answer one position at a time; for each candidate number (smallest first), count the alternating arrangements of the rest, which is (odds left)! * (evens left)! when the counts fit; skip whole groups while k is larger than their count | local tests only |
+| 3471 | [Find the Largest Almost Missing Integer](../problems/3471-find-the-largest-almost-missing-integer/README.md) | Easy | If k = n every number is in the one window; if k = 1, numbers that appear once qualify; otherwise a number in the middle is in at least two windows, so only the first and last numbers can qualify, and only if they appear nowhere else | local tests only |
+| 3472 | [Longest Palindromic Subsequence After at Most K Operations](../problems/3472-longest-palindromic-subsequence-after-at-most-k-operations/README.md) | Medium | Longest palindromic subsequence DP with an extra budget: best[i][j][c] = longest one inside s[i..j] using at most c operations; matching the two ends costs the shorter way round the alphabet between their letters | local tests only |
+| 3473 | [Sum of K Subarrays With Length at Least M](../problems/3473-sum-of-k-subarrays-with-length-at-least-m/README.md) | Medium | best[t][i] = largest sum of t pieces inside the first i numbers; the t-th piece ends at i and starts at some j <= i - m, so keep the running max of best[t-1][j] - prefix[j] | local tests only |
+| 3474 | [Lexicographically Smallest Generated String](../problems/3474-lexicographically-smallest-generated-string/README.md) | Hard | Write str2 at every 'T' position (a clash means no answer) and fill the rest with 'a'; then for each 'F' position whose window still equals str2, change the last free letter of that window to 'b' | local tests only |

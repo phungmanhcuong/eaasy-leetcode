@@ -1,0 +1,38 @@
+{
+  "id": 3474,
+  "slug": "lexicographically-smallest-generated-string",
+  "title": "Lexicographically Smallest Generated String",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "greedy",
+    "string-matching"
+  ],
+  "patterns": [
+    "greedy-string-building"
+  ],
+  "signature": {
+    "name": "generateString",
+    "params": [
+      {
+        "name": "str1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "str2"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "place_then_break",
+      "name": "Write str2 at every 'T' position (a clash means no answer) and fill the rest with 'a'; then for each 'F' position whose window still equals str2, change the last free letter of that window to 'b'",
+      "time": "O(n * m)",
+      "space": "O(n + m)"
+    }
+  ]
+}
