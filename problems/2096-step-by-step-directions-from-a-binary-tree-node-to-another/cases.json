@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 1, 2, 3, null, 6, 4], 3, 6], "expected": "UURL"},
+    {"name": "example 2", "args": [[2, 1], 2, 1], "expected": "L"},
+    {"name": "up only", "args": [[1, 2, 3, 4], 4, 1], "expected": "UU"}
+  ]
+}

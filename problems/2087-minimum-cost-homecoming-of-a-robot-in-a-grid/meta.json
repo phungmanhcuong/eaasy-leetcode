@@ -1,0 +1,45 @@
+{
+  "id": 2087,
+  "slug": "minimum-cost-homecoming-of-a-robot-in-a-grid",
+  "title": "Minimum Cost Homecoming of a Robot in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "costs-do-not-depend-on-the-route"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "startPos",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "homePos"
+      },
+      {
+        "type": "integer[]",
+        "name": "rowCosts"
+      },
+      {
+        "type": "integer[]",
+        "name": "colCosts"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_crossed_lines",
+      "name": "Any shortest route crosses each row and column between start and home exactly once, and detours only add cost; add the costs of the rows and columns entered on the way",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

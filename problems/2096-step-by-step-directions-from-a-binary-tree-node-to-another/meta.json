@@ -1,0 +1,46 @@
+{
+  "id": 2096,
+  "slug": "step-by-step-directions-from-a-binary-tree-node-to-another",
+  "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "binary-lifting",
+    "lowest-common-ancestor"
+  ],
+  "patterns": [
+    "paths-from-the-root",
+    "common-prefix"
+  ],
+  "signature": {
+    "name": "getDirections",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer",
+        "name": "startValue"
+      },
+      {
+        "type": "integer",
+        "name": "destValue"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "root_paths",
+      "name": "Write the path from the root to each of the two nodes as L/R letters; drop the part they share; climb up ('U') for every remaining letter of the start path, then follow the rest of the destination path",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

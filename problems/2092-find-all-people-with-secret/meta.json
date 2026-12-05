@@ -1,0 +1,44 @@
+{
+  "id": 2092,
+  "slug": "find-all-people-with-secret",
+  "title": "Find All People With Secret",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "union-find-per-time-step-with-reset"
+  ],
+  "signature": {
+    "name": "findAllPeople",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "meetings"
+      },
+      {
+        "type": "integer",
+        "name": "firstPerson"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_by_time",
+      "name": "Sort meetings by time; for each time, join the people who meet in a union-find; afterwards, people at that time who are not connected to person 0 are reset (the secret did not reach them then)",
+      "time": "O(m log m + n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2089,
+  "slug": "find-target-indices-after-sorting-array",
+  "title": "Find Target Indices After Sorting Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "count-instead-of-sort"
+  ],
+  "signature": {
+    "name": "targetIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_smaller",
+      "name": "After sorting, the target takes the places right after all smaller numbers; count the smaller ones and the equal ones",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

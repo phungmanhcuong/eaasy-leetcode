@@ -1,0 +1,39 @@
+{
+  "id": 2085,
+  "slug": "count-common-words-with-one-occurrence",
+  "title": "Count Common Words With One Occurrence",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-in-two-lists"
+  ],
+  "signature": {
+    "name": "countWords",
+    "params": [
+      {
+        "name": "words1",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "words2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_counters",
+      "name": "Count the words of each list; count the words that appear exactly once in both",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

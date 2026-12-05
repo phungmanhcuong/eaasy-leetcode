@@ -1,0 +1,33 @@
+{
+  "id": 2091,
+  "slug": "removing-minimum-and-maximum-from-array",
+  "title": "Removing Minimum and Maximum From Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "three-cases"
+  ],
+  "signature": {
+    "name": "minimumDeletions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_ways",
+      "name": "With the minimum and maximum at positions i <= j: delete both from the front (j + 1), both from the back (n - i), or one from each side (i + 1 + n - j); take the smallest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

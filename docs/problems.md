@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1591 problems solved.
+1603 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1597,3 +1597,15 @@
 | 2078 | [Two Furthest Houses With Different Colors](../problems/2078-two-furthest-houses-with-different-colors/README.md) | Easy | The farthest pair always uses the first or the last house: take the farthest house with a different color from the first, and from the last | local tests only |
 | 2079 | [Watering Plants](../problems/2079-watering-plants/README.md) | Medium | Walk plant by plant; if the can holds too little for the next plant, walk back to the river (i steps) and return (i + 1 steps), then water it | local tests only |
 | 2080 | [Range Frequency Queries](../problems/2080-range-frequency-queries/README.md) | Medium | Store the sorted list of positions for each value; a query counts that value's positions inside [left, right] with two binary searches | local tests only |
+| 2081 | [Sum of k-Mirror Numbers](../problems/2081-sum-of-k-mirror-numbers/README.md) | Hard | Build base-10 palindromes in increasing order from their first half (shorter lengths first); keep those that also read the same in base k, until n are found | local tests only |
+| 2085 | [Count Common Words With One Occurrence](../problems/2085-count-common-words-with-one-occurrence/README.md) | Easy | Count the words of each list; count the words that appear exactly once in both | local tests only |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](../problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Medium | Go left to right; a hamster already fed by a bucket on its left is skipped; otherwise put a bucket on its right if possible (it may also feed the next hamster), else on its left, else return -1 | local tests only |
+| 2087 | [Minimum Cost Homecoming of a Robot in a Grid](../problems/2087-minimum-cost-homecoming-of-a-robot-in-a-grid/README.md) | Medium | Any shortest route crosses each row and column between start and home exactly once, and detours only add cost; add the costs of the rows and columns entered on the way | local tests only |
+| 2088 | [Count Fertile Pyramids in a Land](../problems/2088-count-fertile-pyramids-in-a-land/README.md) | Hard | For each cell, the tallest pyramid with its top there is 1 + the smallest of the three tallest pyramids starting one row below (left, middle, right); a top with height h gives h - 1 pyramids; do it again upside down | local tests only |
+| 2089 | [Find Target Indices After Sorting Array](../problems/2089-find-target-indices-after-sorting-array/README.md) | Easy | After sorting, the target takes the places right after all smaller numbers; count the smaller ones and the equal ones | local tests only |
+| 2090 | [K Radius Subarray Averages](../problems/2090-k-radius-subarray-averages/README.md) | Medium | Slide a window of size 2k + 1, keeping its sum (64-bit); the centre gets sum / (2k + 1); indexes without k neighbours on both sides get -1 | local tests only |
+| 2091 | [Removing Minimum and Maximum From Array](../problems/2091-removing-minimum-and-maximum-from-array/README.md) | Medium | With the minimum and maximum at positions i <= j: delete both from the front (j + 1), both from the back (n - i), or one from each side (i + 1 + n - j); take the smallest | local tests only |
+| 2092 | [Find All People With Secret](../problems/2092-find-all-people-with-secret/README.md) | Hard | Sort meetings by time; for each time, join the people who meet in a union-find; afterwards, people at that time who are not connected to person 0 are reset (the secret did not reach them then) | local tests only |
+| 2094 | [Finding 3-Digit Even Numbers](../problems/2094-finding-3-digit-even-numbers/README.md) | Easy | Try every even number from 100 to 998; keep it if the digits it needs are available in the counts | local tests only |
+| 2095 | [Delete the Middle Node of a Linked List](../problems/2095-delete-the-middle-node-of-a-linked-list/README.md) | Medium | Move a slow pointer one step and a fast pointer two steps, starting the fast one ahead, so the slow one stops just before the middle; unlink the middle | local tests only |
+| 2096 | [Step-By-Step Directions From a Binary Tree Node to Another](../problems/2096-step-by-step-directions-from-a-binary-tree-node-to-another/README.md) | Medium | Write the path from the root to each of the two nodes as L/R letters; drop the part they share; climb up ('U') for every remaining letter of the start path, then follow the rest of the destination path | local tests only |

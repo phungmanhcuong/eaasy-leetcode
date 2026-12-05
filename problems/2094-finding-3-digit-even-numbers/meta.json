@@ -1,0 +1,36 @@
+{
+  "id": 2094,
+  "slug": "finding-3-digit-even-numbers",
+  "title": "Finding 3-Digit Even Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "recursion",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-answer"
+  ],
+  "signature": {
+    "name": "findEvenNumbers",
+    "params": [
+      {
+        "name": "digits",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_number",
+      "name": "Try every even number from 100 to 998; keep it if the digits it needs are available in the counts",
+      "time": "O(450 * 10)",
+      "space": "O(1)"
+    }
+  ]
+}

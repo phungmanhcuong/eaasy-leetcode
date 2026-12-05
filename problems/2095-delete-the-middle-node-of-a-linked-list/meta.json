@@ -1,0 +1,33 @@
+{
+  "id": 2095,
+  "slug": "delete-the-middle-node-of-a-linked-list",
+  "title": "Delete the Middle Node of a Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "fast-and-slow-pointers"
+  ],
+  "signature": {
+    "name": "deleteMiddle",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fast_slow",
+      "name": "Move a slow pointer one step and a fast pointer two steps, starting the fast one ahead, so the slow one stops just before the middle; unlink the middle",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

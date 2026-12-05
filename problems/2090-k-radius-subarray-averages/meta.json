@@ -1,0 +1,37 @@
+{
+  "id": 2090,
+  "slug": "k-radius-subarray-averages",
+  "title": "K Radius Subarray Averages",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window"
+  ],
+  "signature": {
+    "name": "getAverages",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_sum",
+      "name": "Slide a window of size 2k + 1, keeping its sum (64-bit); the centre gets sum / (2k + 1); indexes without k neighbours on both sides get -1",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

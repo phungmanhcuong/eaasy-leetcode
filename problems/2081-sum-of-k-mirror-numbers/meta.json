@@ -1,0 +1,37 @@
+{
+  "id": 2081,
+  "slug": "sum-of-k-mirror-numbers",
+  "title": "Sum of k-Mirror Numbers",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "generate-palindromes-in-order"
+  ],
+  "signature": {
+    "name": "kMirror",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_palindromes",
+      "name": "Build base-10 palindromes in increasing order from their first half (shorter lengths first); keep those that also read the same in base k, until n are found",
+      "time": "O(number of palindromes tried * digits)",
+      "space": "O(1)"
+    }
+  ]
+}

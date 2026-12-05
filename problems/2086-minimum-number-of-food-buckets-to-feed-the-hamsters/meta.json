@@ -1,0 +1,34 @@
+{
+  "id": 2086,
+  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-place-to-the-right"
+  ],
+  "signature": {
+    "name": "minimumBuckets",
+    "params": [
+      {
+        "name": "hamsters",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bucket_right_first",
+      "name": "Go left to right; a hamster already fed by a bucket on its left is skipped; otherwise put a bucket on its right if possible (it may also feed the next hamster), else on its left, else return -1",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

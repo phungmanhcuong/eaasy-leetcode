@@ -1,0 +1,34 @@
+{
+  "id": 2088,
+  "slug": "count-fertile-pyramids-in-a-land",
+  "title": "Count Fertile Pyramids in a Land",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "dp-largest-shape-at-each-cell"
+  ],
+  "signature": {
+    "name": "countPyramids",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pyramid_heights",
+      "name": "For each cell, the tallest pyramid with its top there is 1 + the smallest of the three tallest pyramids starting one row below (left, middle, right); a top with height h gives h - 1 pyramids; do it again upside down",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
