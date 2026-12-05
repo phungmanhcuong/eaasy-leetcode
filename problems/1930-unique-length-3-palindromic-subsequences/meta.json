@@ -1,0 +1,35 @@
+{
+  "id": 1930,
+  "slug": "unique-length-3-palindromic-subsequences",
+  "title": "Unique Length-3 Palindromic Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "first-and-last-of-each-letter"
+  ],
+  "signature": {
+    "name": "countPalindromicSubsequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "outer_letter",
+      "name": "A palindrome of length 3 is x?x: for each letter x, count the different letters between its first and last copy",
+      "time": "O(26 * n)",
+      "space": "O(26)"
+    }
+  ]
+}

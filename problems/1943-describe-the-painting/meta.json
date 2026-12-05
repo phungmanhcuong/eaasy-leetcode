@@ -1,0 +1,35 @@
+{
+  "id": 1943,
+  "slug": "describe-the-painting",
+  "title": "Describe the Painting",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sweep-line-with-change-points"
+  ],
+  "signature": {
+    "name": "splitPainting",
+    "params": [
+      {
+        "name": "segments",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<list<long>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_changes",
+      "name": "Record +colour at each start and -colour at each end (a sorted map of change points); sweep, and between two change points with a non-zero total output a segment",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1931,
+  "slug": "painting-a-grid-with-three-different-colors",
+  "title": "Painting a Grid With Three Different Colors",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "graph-coloring"
+  ],
+  "patterns": [
+    "column-patterns-and-transitions"
+  ],
+  "signature": {
+    "name": "colorTheGrid",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_states",
+      "name": "List every valid colouring of one column (no equal neighbours); for each pair, check they can sit side by side; then count column by column",
+      "time": "O(n * S^2) for S valid columns (at most 48)",
+      "space": "O(S^2)"
+    }
+  ]
+}

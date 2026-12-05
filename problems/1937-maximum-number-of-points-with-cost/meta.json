@@ -1,0 +1,34 @@
+{
+  "id": 1937,
+  "slug": "maximum-number-of-points-with-cost",
+  "title": "Maximum Number of Points with Cost",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "row-dp-with-left-and-right-sweeps"
+  ],
+  "signature": {
+    "name": "maxPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweeps",
+      "name": "For each new row, the best previous value for column c is max over j of (prev[j] - |c - j|); compute it with a left-to-right sweep and a right-to-left sweep",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1941,
+  "slug": "check-if-all-characters-have-equal-number-of-occurrences",
+  "title": "Check if All Characters Have Equal Number of Occurrences",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-compare"
+  ],
+  "signature": {
+    "name": "areOccurrencesEqual",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "same_counts",
+      "name": "Count each letter; all counts must be the same",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

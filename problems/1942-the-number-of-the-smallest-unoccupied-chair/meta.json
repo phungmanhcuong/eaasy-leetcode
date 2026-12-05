@@ -1,0 +1,39 @@
+{
+  "id": 1942,
+  "slug": "the-number-of-the-smallest-unoccupied-chair",
+  "title": "The Number of the Smallest Unoccupied Chair",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heap-of-free-chairs",
+    "sweep-arrivals"
+  ],
+  "signature": {
+    "name": "smallestChair",
+    "params": [
+      {
+        "type": "integer[][]",
+        "name": "times"
+      },
+      {
+        "type": "integer",
+        "name": "targetFriend"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_chairs_heap",
+      "name": "Go through friends by arrival time; first free every chair whose friend has left (heap by leaving time); then give the smallest free chair (min-heap, or the next new one)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

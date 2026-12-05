@@ -1,0 +1,39 @@
+{
+  "id": 1932,
+  "slug": "merge-bsts-to-create-single-bst",
+  "title": "Merge BSTs to Create Single BST",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "root-is-the-tree-no-leaf-points-to",
+    "bst-check-with-bounds"
+  ],
+  "signature": {
+    "name": "canMerge",
+    "params": [
+      {
+        "name": "trees",
+        "type": "list<TreeNode>"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "glue_from_the_root",
+      "name": "The final root is the only root value that is not a leaf value of another tree; walk down from it, replacing each leaf by the tree whose root has that value, checking BST bounds; every tree must be used once",
+      "time": "O(number of nodes)",
+      "space": "O(number of nodes)"
+    }
+  ]
+}

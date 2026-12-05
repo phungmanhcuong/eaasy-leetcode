@@ -1,0 +1,43 @@
+{
+  "id": 1928,
+  "slug": "minimum-cost-to-reach-destination-in-time",
+  "title": "Minimum Cost to Reach Destination in Time",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "graph",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dp-over-time-and-city"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "maxTime",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "passingFees"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_time_city",
+      "name": "best[t][v] = cheapest fees to stand in city v after exactly t minutes; fill t from 0 up, trying every road; answer the cheapest best[t][n-1] for t up to maxTime",
+      "time": "O(maxTime * E)",
+      "space": "O(maxTime * n)"
+    }
+  ]
+}

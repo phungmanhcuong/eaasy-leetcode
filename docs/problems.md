@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1476 problems solved.
+1488 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1482,3 +1482,15 @@
 | 1925 | [Count Square Sum Triples](../problems/1925-count-square-sum-triples/README.md) | Easy | For every pair a, b check whether a^2 + b^2 is a perfect square c^2 with c <= n | local tests only |
 | 1926 | [Nearest Exit from Entrance in Maze](../problems/1926-nearest-exit-from-entrance-in-maze/README.md) | Medium | BFS from the entrance; the first border cell reached (other than the entrance) is the nearest exit | local tests only |
 | 1927 | [Sum Game](../problems/1927-sum-game/README.md) | Medium | If the number of '?' is odd, Alice moves last and wins; otherwise Bob wins exactly when (left sum - right sum) equals 9/2 times (right '?' - left '?') | local tests only |
+| 1928 | [Minimum Cost to Reach Destination in Time](../problems/1928-minimum-cost-to-reach-destination-in-time/README.md) | Hard | best[t][v] = cheapest fees to stand in city v after exactly t minutes; fill t from 0 up, trying every road; answer the cheapest best[t][n-1] for t up to maxTime | local tests only |
+| 1929 | [Concatenation of Array](../problems/1929-concatenation-of-array/README.md) | Easy | Write the array twice in a row | local tests only |
+| 1930 | [Unique Length-3 Palindromic Subsequences](../problems/1930-unique-length-3-palindromic-subsequences/README.md) | Medium | A palindrome of length 3 is x?x: for each letter x, count the different letters between its first and last copy | local tests only |
+| 1931 | [Painting a Grid With Three Different Colors](../problems/1931-painting-a-grid-with-three-different-colors/README.md) | Hard | List every valid colouring of one column (no equal neighbours); for each pair, check they can sit side by side; then count column by column | local tests only |
+| 1932 | [Merge BSTs to Create Single BST](../problems/1932-merge-bsts-to-create-single-bst/README.md) | Hard | The final root is the only root value that is not a leaf value of another tree; walk down from it, replacing each leaf by the tree whose root has that value, checking BST bounds; every tree must be used once | local tests only |
+| 1935 | [Maximum Number of Words You Can Type](../problems/1935-maximum-number-of-words-you-can-type/README.md) | Easy | Put the broken letters in a set; count words with none of them | local tests only |
+| 1936 | [Add Minimum Number of Rungs](../problems/1936-add-minimum-number-of-rungs/README.md) | Medium | For each gap between rungs (starting from the floor at 0), add (gap - 1) / dist new rungs | local tests only |
+| 1937 | [Maximum Number of Points with Cost](../problems/1937-maximum-number-of-points-with-cost/README.md) | Medium | For each new row, the best previous value for column c is max over j of (prev[j] - |c - j|); compute it with a left-to-right sweep and a right-to-left sweep | local tests only |
+| 1938 | [Maximum Genetic Difference Query](../problems/1938-maximum-genetic-difference-query/README.md) | Hard | Group queries by node; walk the tree with a DFS keeping a bit trie of the values on the current root path (insert on the way down, remove on the way up); answer each node's queries from the trie | local tests only |
+| 1941 | [Check if All Characters Have Equal Number of Occurrences](../problems/1941-check-if-all-characters-have-equal-number-of-occurrences/README.md) | Easy | Count each letter; all counts must be the same | local tests only |
+| 1942 | [The Number of the Smallest Unoccupied Chair](../problems/1942-the-number-of-the-smallest-unoccupied-chair/README.md) | Medium | Go through friends by arrival time; first free every chair whose friend has left (heap by leaving time); then give the smallest free chair (min-heap, or the next new one) | local tests only |
+| 1943 | [Describe the Painting](../problems/1943-describe-the-painting/README.md) | Medium | Record +colour at each start and -colour at each end (a sorted map of change points); sweep, and between two change points with a non-zero total output a segment | local tests only |

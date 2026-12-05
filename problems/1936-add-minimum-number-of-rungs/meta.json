@@ -1,0 +1,37 @@
+{
+  "id": 1936,
+  "slug": "add-minimum-number-of-rungs",
+  "title": "Add Minimum Number of Rungs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "count-gaps"
+  ],
+  "signature": {
+    "name": "addRungs",
+    "params": [
+      {
+        "name": "rungs",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "dist"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gap_division",
+      "name": "For each gap between rungs (starting from the floor at 0), add (gap - 1) / dist new rungs",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

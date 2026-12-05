@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 4], [2, 3], [4, 6]], 1], "expected": 1},
+    {"name": "example 2", "args": [[[3, 10], [1, 5], [2, 6]], 0], "expected": 2},
+    {"name": "a chair freed exactly on arrival", "args": [[[1, 2], [2, 3]], 1], "expected": 0}
+  ]
+}

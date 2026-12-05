@@ -1,0 +1,37 @@
+{
+  "id": 1935,
+  "slug": "maximum-number-of-words-you-can-type",
+  "title": "Maximum Number of Words You Can Type",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "set-of-broken-letters"
+  ],
+  "signature": {
+    "name": "canBeTypedWords",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "brokenLetters"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "broken_set",
+      "name": "Put the broken letters in a set; count words with none of them",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}
