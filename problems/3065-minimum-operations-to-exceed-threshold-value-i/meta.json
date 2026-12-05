@@ -1,0 +1,36 @@
+{
+  "id": 3065,
+  "slug": "minimum-operations-to-exceed-threshold-value-i",
+  "title": "Minimum Operations to Exceed Threshold Value I",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "count"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_small",
+      "name": "Each operation removes the smallest number, so exactly the numbers below k must go; count them",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

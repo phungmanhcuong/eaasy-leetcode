@@ -1,0 +1,38 @@
+{
+  "id": 3067,
+  "slug": "count-pairs-of-connectable-servers-in-a-weighted-tree-network",
+  "title": "Count Pairs of Connectable Servers in a Weighted Tree Network",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "count-per-branch"
+  ],
+  "signature": {
+    "name": "countPairsOfConnectableServers",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "signalSpeed"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "branch_counts",
+      "name": "Try every server as the middle one; walk into each of its branches and count the servers whose distance is divisible by signalSpeed; pairs must come from two different branches, so add each branch's count times the total of the earlier branches",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

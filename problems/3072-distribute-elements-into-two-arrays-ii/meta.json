@@ -1,0 +1,35 @@
+{
+  "id": 3072,
+  "slug": "distribute-elements-into-two-arrays-ii",
+  "title": "Distribute Elements Into Two Arrays II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-indexed-tree",
+    "segment-tree",
+    "simulation"
+  ],
+  "patterns": [
+    "fenwick-count-greater"
+  ],
+  "signature": {
+    "name": "resultArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_fenwicks",
+      "name": "Each list needs 'how many of my numbers are bigger than x'; keep one Fenwick tree per list over the sorted values, so each question and each insert is O(log n)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

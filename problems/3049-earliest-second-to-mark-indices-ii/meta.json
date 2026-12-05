@@ -1,0 +1,39 @@
+{
+  "id": 3049,
+  "slug": "earliest-second-to-mark-indices-ii",
+  "title": "Earliest Second to Mark Indices II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "binary-search-plus-heap"
+  ],
+  "signature": {
+    "name": "earliestSecondToMarkIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "changeIndices"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_with_heap",
+      "name": "Binary search t; to check t, go backwards through the seconds: at an index's first appearance, try the 'set to 0' move (it needs a later spare second to mark); a min-heap keeps the chosen indices, and when there are too few spare seconds we give up the one that saves the least; then check the total time",
+      "time": "O(m log m * log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 3076,
+  "slug": "shortest-uncommon-substring-in-an-array",
+  "title": "Shortest Uncommon Substring in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "count-substrings-across-strings"
+  ],
+  "signature": {
+    "name": "shortestSubstrings",
+    "params": [
+      {
+        "name": "arr",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "substring_owners",
+      "name": "For every substring, count how many different strings contain it; for each string, its answer is its shortest (then alphabetically smallest) substring found in only one string",
+      "time": "O(n * L^3)",
+      "space": "O(n * L^2)"
+    }
+  ]
+}

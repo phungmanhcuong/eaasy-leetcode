@@ -1,0 +1,38 @@
+{
+  "id": 3074,
+  "slug": "apple-redistribution-into-boxes",
+  "title": "Apple Redistribution into Boxes",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-biggest-first"
+  ],
+  "signature": {
+    "name": "minimumBoxes",
+    "params": [
+      {
+        "name": "apple",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "capacity"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_boxes",
+      "name": "Apples can be split freely, so use the biggest boxes first until their total capacity holds all apples",
+      "time": "O(m log m)",
+      "space": "O(m)"
+    }
+  ]
+}

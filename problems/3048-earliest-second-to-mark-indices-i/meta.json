@@ -1,0 +1,37 @@
+{
+  "id": 3048,
+  "slug": "earliest-second-to-mark-indices-i",
+  "title": "Earliest Second to Mark Indices I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "earliestSecondToMarkIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "changeIndices"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_last_chance",
+      "name": "If all can be marked by second t, they can by any later second, so binary search t; to check t, mark each index at its last chance (its last appearance up to t), and use every other second to count down; each mark needs its index's count already at 0",
+      "time": "O((n + m) log m)",
+      "space": "O(n)"
+    }
+  ]
+}

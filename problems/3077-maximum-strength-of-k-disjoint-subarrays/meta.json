@@ -1,0 +1,38 @@
+{
+  "id": 3077,
+  "slug": "maximum-strength-of-k-disjoint-subarrays",
+  "title": "Maximum Strength of K Disjoint Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-open-or-closed"
+  ],
+  "signature": {
+    "name": "maximumStrength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "open_closed_dp",
+      "name": "Subarray j gets weight (k - j + 1) with alternating signs; walk the array keeping, for each j, the best total with subarray j still open (the current number is in it) and with j subarrays finished; each number either extends the open subarray or starts subarray j",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3075,
+  "slug": "maximize-happiness-of-selected-children",
+  "title": "Maximize Happiness of Selected Children",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-take-top"
+  ],
+  "signature": {
+    "name": "maximumHappinessSum",
+    "params": [
+      {
+        "name": "happiness",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "happiest_first",
+      "name": "Pick the happiest children first; the i-th child picked has lost i points (but never below 0)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

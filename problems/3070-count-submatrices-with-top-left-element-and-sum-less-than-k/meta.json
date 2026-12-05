@@ -1,0 +1,38 @@
+{
+  "id": 3070,
+  "slug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
+  "title": "Count Submatrices with Top-Left Element and Sum Less Than k",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-prefix-sums"
+  ],
+  "signature": {
+    "name": "countSubmatrices",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_from_corner",
+      "name": "Every counted submatrix starts at the top-left corner, so it is a 2D prefix sum; build them all and count the ones at most k",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

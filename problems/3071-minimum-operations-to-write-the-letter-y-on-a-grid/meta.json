@@ -1,0 +1,35 @@
+{
+  "id": 3071,
+  "slug": "minimum-operations-to-write-the-letter-y-on-a-grid",
+  "title": "Minimum Operations to Write the Letter Y on a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix",
+    "counting"
+  ],
+  "patterns": [
+    "try-all-colour-choices"
+  ],
+  "signature": {
+    "name": "minimumOperationsToWriteY",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_pairs",
+      "name": "Count each value (0, 1, 2) on the Y and off the Y; try every pair of different values for (Y, rest) and count the cells that must change",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3069,
+  "slug": "distribute-elements-into-two-arrays-i",
+  "title": "Distribute Elements Into Two Arrays I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "resultArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_lists",
+      "name": "Follow the rule directly: compare the last numbers of the two lists and append to the one with the bigger last number",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
