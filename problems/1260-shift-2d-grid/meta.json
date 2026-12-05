@@ -1,0 +1,39 @@
+{
+  "id": 1260,
+  "slug": "shift-2d-grid",
+  "title": "Shift 2D Grid",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "flatten-the-grid",
+    "rotate-by-index-arithmetic"
+  ],
+  "signature": {
+    "name": "shiftGrid",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flat_index",
+      "name": "Treat the grid as one list of m * n cells; the cell at position p moves to position (p + k) mod (m * n)",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-959 problems solved.
+969 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -965,3 +965,13 @@
 | 1249 | [Minimum Remove to Make Valid Parentheses](../problems/1249-minimum-remove-to-make-valid-parentheses/README.md) | Medium | Stack of the indices of open brackets; drop every unmatched ')' on the fly and every '(' left on the stack; Left-to-right pass drops unmatched ')'; right-to-left pass drops the surplus '(' | local tests only |
 | 1250 | [Check If It Is a Good Array](../problems/1250-check-if-it-is-a-good-array/README.md) | Hard | An integer combination equal to 1 exists iff the gcd of all numbers is 1 | local tests only |
 | 1252 | [Cells with Odd Values in a Matrix](../problems/1252-cells-with-odd-values-in-a-matrix/README.md) | Easy | Only the parity of increments per row and per column matters; a cell is odd iff exactly one of its row and column was incremented an odd number of times | local tests only |
+| 1253 | [Reconstruct a 2-Row Binary Matrix](../problems/1253-reconstruct-a-2-row-binary-matrix/README.md) | Medium | Columns with sum 2 put a 1 in both rows; columns with sum 1 go to the row that still needs more | local tests only |
+| 1254 | [Number of Closed Islands](../problems/1254-number-of-closed-islands/README.md) | Medium | First flood-fill (and sink) all land connected to the border, then count the remaining land islands | local tests only |
+| 1255 | [Maximum Score Words Formed by Letters](../problems/1255-maximum-score-words-formed-by-letters/README.md) | Hard | For each word decide to skip it or take it if the remaining letters allow; keep the best score | local tests only |
+| 1260 | [Shift 2D Grid](../problems/1260-shift-2d-grid/README.md) | Easy | Treat the grid as one list of m * n cells; the cell at position p moves to position (p + k) mod (m * n) | local tests only |
+| 1261 | [Find Elements in a Contaminated Binary Tree](../problems/1261-find-elements-in-a-contaminated-binary-tree/README.md) | Medium | Restore the values top-down (left child 2x + 1, right child 2x + 2) and keep them in a hash set | local tests only |
+| 1262 | [Greatest Sum Divisible by Three](../problems/1262-greatest-sum-divisible-by-three/README.md) | Medium | Keep the best sum for each remainder 0, 1, 2; every number can be added to each of them; Take everything; if the total leaves remainder r, drop the cheapest one or two numbers that fix it | local tests only |
+| 1263 | [Minimum Moves to Move a Box to Their Target Location](../problems/1263-minimum-moves-to-move-a-box-to-their-target-location/README.md) | Hard | BFS over (box cell, player cell) states counting pushes; walking moves cost 0 and pushes cost 1 (0-1 BFS with a deque) | local tests only |
+| 1266 | [Minimum Time Visiting All Points](../problems/1266-minimum-time-visiting-all-points/README.md) | Easy | With diagonal moves, going from one point to the next takes max(|dx|, |dy|) seconds | local tests only |
+| 1267 | [Count Servers that Communicate](../problems/1267-count-servers-that-communicate/README.md) | Medium | Count servers per row and per column; a server communicates iff its row or its column has at least two | local tests only |
+| 1268 | [Search Suggestions System](../problems/1268-search-suggestions-system/README.md) | Medium | Sort the products; for each typed prefix, binary-search its first position and take up to three products that start with it; Trie whose nodes store the three smallest products passing through them | local tests only |

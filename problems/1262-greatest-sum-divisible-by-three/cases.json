@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 6, 5, 1, 8]], "expected": 18},
+    {"name": "example 2: nothing works", "args": [[4]], "expected": 0},
+    {"name": "example 3", "args": [[1, 2, 3, 4, 4]], "expected": 12},
+    {"name": "already divisible", "args": [[3, 6, 9]], "expected": 18},
+    {"name": "drop two numbers instead of one", "args": [[2, 2, 7]], "expected": 9},
+    {"name": "drop one number instead of two", "args": [[1, 1, 4, 5]], "expected": 9},
+    {"name": "all remainder one", "args": [[1, 1, 1, 1]], "expected": 3},
+    {"name": "single multiple of three", "args": [[3]], "expected": 3}
+  ]
+}

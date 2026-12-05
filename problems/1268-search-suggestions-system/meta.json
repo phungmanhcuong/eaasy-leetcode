@@ -1,0 +1,49 @@
+{
+  "id": 1268,
+  "slug": "search-suggestions-system",
+  "title": "Search Suggestions System",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "binary-search",
+    "trie",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-then-binary-search-for-prefix",
+    "trie-with-top-three",
+    "autocomplete"
+  ],
+  "signature": {
+    "name": "suggestedProducts",
+    "params": [
+      {
+        "name": "products",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "searchWord"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_with_binary_search",
+      "name": "Sort the products; for each typed prefix, binary-search its first position and take up to three products that start with it",
+      "time": "O(n log n + L log n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "trie_with_suggestions",
+      "name": "Trie whose nodes store the three smallest products passing through them",
+      "time": "O(total letters + L)",
+      "space": "O(total letters)"
+    }
+  ]
+}

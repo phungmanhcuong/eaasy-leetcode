@@ -1,0 +1,42 @@
+{
+  "id": 1262,
+  "slug": "greatest-sum-divisible-by-three",
+  "title": "Greatest Sum Divisible by Three",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-over-remainders",
+    "best-sum-per-remainder-class"
+  ],
+  "signature": {
+    "name": "maxSumDivThree",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_remainder",
+      "name": "Keep the best sum for each remainder 0, 1, 2; every number can be added to each of them",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "remove_smallest",
+      "name": "Take everything; if the total leaves remainder r, drop the cheapest one or two numbers that fix it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

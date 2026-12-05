@@ -1,0 +1,37 @@
+{
+  "id": 1263,
+  "slug": "minimum-moves-to-move-a-box-to-their-target-location",
+  "title": "Minimum Moves to Move a Box to Their Target Location",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-over-box-positions",
+    "player-reachability-check",
+    "0-1-bfs-on-pushes"
+  ],
+  "signature": {
+    "name": "minPushBox",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_box_and_player",
+      "name": "BFS over (box cell, player cell) states counting pushes; walking moves cost 0 and pushes cost 1 (0-1 BFS with a deque)",
+      "time": "O((m * n)^2)",
+      "space": "O((m * n)^2)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [2, 1, [1, 1, 1]], "expected": [[1, 1, 0], [0, 0, 1]]},
+    {"name": "example 2: impossible", "args": [2, 3, [2, 2, 1, 1]], "expected": []},
+    {"name": "example 3", "args": [5, 5, [2, 1, 2, 0, 1, 0, 1, 2, 0, 1]], "expected": [[1, 1, 1, 0, 1, 0, 0, 1, 0, 0], [1, 0, 1, 0, 0, 0, 1, 1, 0, 1]]},
+    {"name": "all zeros", "args": [0, 0, [0, 0]], "expected": [[0, 0], [0, 0]]},
+    {"name": "sum mismatch", "args": [1, 1, [1]], "expected": []},
+    {"name": "too many twos for the upper row", "args": [1, 2, [2, 2]], "expected": []},
+    {"name": "only ones", "args": [2, 2, [1, 1, 1, 1]], "expected": [[1, 1, 0, 0], [0, 0, 1, 1]]},
+    {"name": "only twos", "args": [2, 2, [2, 2]], "expected": [[1, 1], [1, 1]]}
+  ]
+}

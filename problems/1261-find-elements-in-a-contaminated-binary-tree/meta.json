@@ -1,0 +1,57 @@
+{
+  "id": 1261,
+  "slug": "find-elements-in-a-contaminated-binary-tree",
+  "title": "Find Elements in a Contaminated Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "design",
+    "binary-tree"
+  ],
+  "patterns": [
+    "rebuild-values-by-heap-numbering",
+    "hash-set-lookup",
+    "design"
+  ],
+  "signature": {
+    "classname": "FindElements",
+    "constructor": {
+      "params": [
+        {
+          "type": "TreeNode",
+          "name": "root"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "target"
+          }
+        ],
+        "name": "find",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "recover_into_set",
+      "name": "Restore the values top-down (left child 2x + 1, right child 2x + 2) and keep them in a hash set",
+      "time": "O(n) build, O(1) per find",
+      "space": "O(n)"
+    }
+  ]
+}

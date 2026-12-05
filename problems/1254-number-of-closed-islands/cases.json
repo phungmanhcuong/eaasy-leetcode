@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 1, 1, 1, 1, 1, 1, 0], [1, 0, 0, 0, 0, 1, 1, 0], [1, 0, 1, 0, 1, 1, 1, 0], [1, 0, 0, 0, 0, 1, 0, 1], [1, 1, 1, 1, 1, 1, 1, 0]]], "expected": 2},
+    {"name": "example 2", "args": [[[0, 0, 1, 0, 0], [0, 1, 0, 1, 0], [0, 1, 1, 1, 0]]], "expected": 1},
+    {"name": "example 3", "args": [[[1, 1, 1, 1, 1, 1, 1], [1, 0, 0, 0, 0, 0, 1], [1, 0, 1, 1, 1, 0, 1], [1, 0, 1, 0, 1, 0, 1], [1, 0, 1, 1, 1, 0, 1], [1, 0, 0, 0, 0, 0, 1], [1, 1, 1, 1, 1, 1, 1]]], "expected": 2},
+    {"name": "all water", "args": [[[1, 1], [1, 1]]], "expected": 0},
+    {"name": "land touches the border", "args": [[[0, 1], [1, 1]]], "expected": 0},
+    {"name": "one enclosed cell", "args": [[[1, 1, 1], [1, 0, 1], [1, 1, 1]]], "expected": 1},
+    {"name": "diagonal contact does not count as water edge", "args": [[[1, 1, 1, 1], [1, 0, 1, 1], [1, 1, 0, 1], [1, 1, 1, 1]]], "expected": 2},
+    {"name": "an island that leaks to the edge", "args": [[[1, 1, 1], [1, 0, 0], [1, 1, 1]]], "expected": 0}
+  ]
+}

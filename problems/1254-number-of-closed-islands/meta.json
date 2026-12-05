@@ -1,0 +1,37 @@
+{
+  "id": 1254,
+  "slug": "number-of-closed-islands",
+  "title": "Number of Closed Islands",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill-from-the-border",
+    "count-components-not-touching-the-edge"
+  ],
+  "signature": {
+    "name": "closedIsland",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sink_border_then_count",
+      "name": "First flood-fill (and sink) all land connected to the border, then count the remaining land islands",
+      "time": "O(rows * cols)",
+      "space": "O(rows * cols)"
+    }
+  ]
+}

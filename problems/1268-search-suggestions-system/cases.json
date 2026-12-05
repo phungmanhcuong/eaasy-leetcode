@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["mobile", "mouse", "moneypot", "monitor", "mousepad"], "mouse"], "expected": [["mobile", "moneypot", "monitor"], ["mobile", "moneypot", "monitor"], ["mouse", "mousepad"], ["mouse", "mousepad"], ["mouse", "mousepad"]]},
+    {"name": "example 2", "args": [["havana"], "havana"], "expected": [["havana"], ["havana"], ["havana"], ["havana"], ["havana"], ["havana"]]},
+    {"name": "no match after a while", "args": [["bags", "baggage", "banner", "box", "cloths"], "bags"], "expected": [["baggage", "bags", "banner"], ["baggage", "bags", "banner"], ["baggage", "bags"], ["bags"]]},
+    {"name": "nothing matches", "args": [["abc"], "xyz"], "expected": [[], [], []]},
+    {"name": "more than three candidates", "args": [["ab", "aa", "ac", "ad"], "a"], "expected": [["aa", "ab", "ac"]]},
+    {"name": "duplicates are kept", "args": [["aa", "aa", "aa", "aa"], "aa"], "expected": [["aa", "aa", "aa"], ["aa", "aa", "aa"]]},
+    {"name": "a product equal to the prefix", "args": [["a", "ab"], "ab"], "expected": [["a", "ab"], ["ab"]]}
+  ]
+}

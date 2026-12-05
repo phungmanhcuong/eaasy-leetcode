@@ -1,0 +1,35 @@
+{
+  "id": 1266,
+  "slug": "minimum-time-visiting-all-points",
+  "title": "Minimum Time Visiting All Points",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "chebyshev-distance",
+    "diagonal-moves"
+  ],
+  "signature": {
+    "name": "minTimeToVisitAllPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_of_max_steps",
+      "name": "With diagonal moves, going from one point to the next takes max(|dx|, |dy|) seconds",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

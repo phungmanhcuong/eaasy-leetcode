@@ -1,0 +1,38 @@
+{
+  "id": 1267,
+  "slug": "count-servers-that-communicate",
+  "title": "Count Servers that Communicate",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix",
+    "counting"
+  ],
+  "patterns": [
+    "row-and-column-counts",
+    "count-cells-not-alone"
+  ],
+  "signature": {
+    "name": "countServers",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_column_counts",
+      "name": "Count servers per row and per column; a server communicates iff its row or its column has at least two",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

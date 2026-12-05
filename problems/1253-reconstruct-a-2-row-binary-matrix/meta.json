@@ -1,0 +1,44 @@
+{
+  "id": 1253,
+  "slug": "reconstruct-a-2-row-binary-matrix",
+  "title": "Reconstruct a 2-Row Binary Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "matrix"
+  ],
+  "patterns": [
+    "greedy-column-filling",
+    "forced-choices-first",
+    "feasibility-by-counts"
+  ],
+  "signature": {
+    "name": "reconstructMatrix",
+    "params": [
+      {
+        "name": "upper",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "lower"
+      },
+      {
+        "type": "integer[]",
+        "name": "colsum"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_columns",
+      "name": "Columns with sum 2 put a 1 in both rows; columns with sum 1 go to the row that still needs more",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

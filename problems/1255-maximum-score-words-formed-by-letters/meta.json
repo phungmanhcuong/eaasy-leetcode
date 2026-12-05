@@ -1,0 +1,48 @@
+{
+  "id": 1255,
+  "slug": "maximum-score-words-formed-by-letters",
+  "title": "Maximum Score Words Formed by Letters",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "counting",
+    "bitmask"
+  ],
+  "patterns": [
+    "subset-search-with-letter-budget",
+    "backtracking-with-counts"
+  ],
+  "signature": {
+    "name": "maxScoreWords",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "character[]",
+        "name": "letters"
+      },
+      {
+        "type": "integer[]",
+        "name": "score"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_over_words",
+      "name": "For each word decide to skip it or take it if the remaining letters allow; keep the best score",
+      "time": "O(2^n * L)",
+      "space": "O(n + 26)"
+    }
+  ]
+}
