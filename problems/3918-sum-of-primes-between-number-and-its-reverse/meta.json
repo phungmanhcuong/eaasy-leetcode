@@ -1,0 +1,33 @@
+{
+  "id": 3918,
+  "slug": "sum-of-primes-between-number-and-its-reverse",
+  "title": "Sum of Primes Between Number and Its Reverse",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "primes-in-range"
+  ],
+  "signature": {
+    "name": "sumOfPrimesInRange",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_then_sum",
+      "name": "Reverse the digits of n, then add up every prime between the smaller and the larger of the two numbers",
+      "time": "O(R sqrt R)",
+      "space": "O(1)"
+    }
+  ]
+}

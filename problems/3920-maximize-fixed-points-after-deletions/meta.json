@@ -1,0 +1,34 @@
+{
+  "id": 3920,
+  "slug": "maximize-fixed-points-after-deletions",
+  "title": "Maximize Fixed Points After Deletions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "two-dimensional-lis"
+  ],
+  "signature": {
+    "name": "maxFixedPoints",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lis_on_shift",
+      "name": "Element nums[i] = v can become a fixed point only if exactly i - v elements before it are deleted (so v <= i); two kept fixed points need increasing values and a shift i - v that never goes down; sort by (shift, value) and take the longest strictly increasing run of values",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

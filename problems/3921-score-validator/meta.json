@@ -1,0 +1,34 @@
+{
+  "id": 3921,
+  "slug": "score-validator",
+  "title": "Score Validator",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "scoreValidator",
+    "params": [
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "process_events",
+      "name": "Go through the events, adding runs and extras to the score and counting wickets, and stop as soon as the wicket count reaches 10",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

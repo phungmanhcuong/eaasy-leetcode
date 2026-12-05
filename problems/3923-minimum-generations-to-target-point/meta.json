@@ -1,0 +1,38 @@
+{
+  "id": 3923,
+  "slug": "minimum-generations-to-target-point",
+  "title": "Minimum Generations to Target Point",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-on-a-small-space"
+  ],
+  "signature": {
+    "name": "minGenerations",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_point_set",
+      "name": "Every coordinate stays between 0 and 6, so at most 343 points ever exist; build each generation from all pairs of different points made so far, and stop when the target appears or nothing new is made",
+      "time": "O(343^3)",
+      "space": "O(343)"
+    }
+  ]
+}

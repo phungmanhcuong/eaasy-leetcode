@@ -1,0 +1,32 @@
+{
+  "id": 3922,
+  "slug": "minimum-flips-to-make-binary-string-coherent",
+  "title": "Minimum Flips to Make Binary String Coherent",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "characterise-the-targets"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_shapes",
+      "name": "A coherent string has at most one 1, or only 1s, or a 1 at both ends with only 0s between; compute the flips for each shape and take the smallest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

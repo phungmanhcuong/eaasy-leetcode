@@ -1,0 +1,32 @@
+{
+  "id": 3917,
+  "slug": "count-indices-with-opposite-parity",
+  "title": "Count Indices With Opposite Parity",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "suffix-counts"
+  ],
+  "signature": {
+    "name": "countOppositeParity",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_from_right",
+      "name": "Walk from the right, counting the odd and even numbers seen; each index's score is the count of the other parity",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

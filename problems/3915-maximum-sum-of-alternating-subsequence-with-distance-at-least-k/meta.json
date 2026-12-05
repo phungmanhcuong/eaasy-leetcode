@@ -1,0 +1,38 @@
+{
+  "id": 3915,
+  "slug": "maximum-sum-of-alternating-subsequence-with-distance-at-least-k",
+  "title": "Maximum Sum of Alternating Subsequence With Distance at Least K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "segment-tree"
+  ],
+  "patterns": [
+    "dp-with-fenwick-max"
+  ],
+  "signature": {
+    "name": "maxAlternatingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_down_fenwick",
+      "name": "up[i] = best sum ending at i after a step up, down[i] after a step down (or i alone); up[i] adds nums[i] to the best down[j] with a smaller value, down[i] to the best up[j] with a larger value, where j <= i - k; two Fenwick trees over values give these maximums as j becomes allowed",
+      "time": "O(n log V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

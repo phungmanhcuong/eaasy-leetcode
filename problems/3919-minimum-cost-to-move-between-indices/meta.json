@@ -1,0 +1,38 @@
+{
+  "id": 3919,
+  "slug": "minimum-cost-to-move-between-indices",
+  "title": "Minimum Cost to Move Between Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-on-a-line"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "step_costs",
+      "name": "Any route from l to r must cross every gap between neighbouring indices in that direction, and crossing one gap costs at least 1 if that cheap 'closest' move exists there, otherwise the gap itself; stepping one index at a time achieves exactly this, so prefix sums of the rightward and leftward step costs answer each query",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

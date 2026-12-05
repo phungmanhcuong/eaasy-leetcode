@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2984 problems solved.
+2992 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2990,3 +2990,11 @@
 | 3912 | [Valid Elements in an Array](../problems/3912-valid-elements-in-an-array/README.md) | Easy | Compute the largest number before each index and after each index; keep a number if it beats everything on its left or everything on its right | local tests only |
 | 3913 | [Sort Vowels by Frequency](../problems/3913-sort-vowels-by-frequency/README.md) | Medium | Count each vowel and note where it first appears; order the vowels by count (high first), then by first appearance; write them back into the vowel positions in that order, each repeated as often as it appears | local tests only |
 | 3914 | [Minimum Operations to Make Array Non Decreasing](../problems/3914-minimum-operations-to-make-array-non-decreasing/README.md) | Medium | Each drop nums[i] > nums[i + 1] must be closed by raising a block that starts at i + 1, which costs at least the drop; raising nums[i + 1 ..] to the end closes it without opening a new one, so the answer is the sum of all drops | local tests only |
+| 3915 | [Maximum Sum of Alternating Subsequence With Distance at Least K](../problems/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k/README.md) | Hard | up[i] = best sum ending at i after a step up, down[i] after a step down (or i alone); up[i] adds nums[i] to the best down[j] with a smaller value, down[i] to the best up[j] with a larger value, where j <= i - k; two Fenwick trees over values give these maximums as j becomes allowed | local tests only |
+| 3917 | [Count Indices With Opposite Parity](../problems/3917-count-indices-with-opposite-parity/README.md) | Easy | Walk from the right, counting the odd and even numbers seen; each index's score is the count of the other parity | local tests only |
+| 3918 | [Sum of Primes Between Number and Its Reverse](../problems/3918-sum-of-primes-between-number-and-its-reverse/README.md) | Medium | Reverse the digits of n, then add up every prime between the smaller and the larger of the two numbers | local tests only |
+| 3919 | [Minimum Cost to Move Between Indices](../problems/3919-minimum-cost-to-move-between-indices/README.md) | Medium | Any route from l to r must cross every gap between neighbouring indices in that direction, and crossing one gap costs at least 1 if that cheap 'closest' move exists there, otherwise the gap itself; stepping one index at a time achieves exactly this, so prefix sums of the rightward and leftward step costs answer each query | local tests only |
+| 3920 | [Maximize Fixed Points After Deletions](../problems/3920-maximize-fixed-points-after-deletions/README.md) | Hard | Element nums[i] = v can become a fixed point only if exactly i - v elements before it are deleted (so v <= i); two kept fixed points need increasing values and a shift i - v that never goes down; sort by (shift, value) and take the longest strictly increasing run of values | local tests only |
+| 3921 | [Score Validator](../problems/3921-score-validator/README.md) | Easy | Go through the events, adding runs and extras to the score and counting wickets, and stop as soon as the wicket count reaches 10 | local tests only |
+| 3922 | [Minimum Flips to Make Binary String Coherent](../problems/3922-minimum-flips-to-make-binary-string-coherent/README.md) | Medium | A coherent string has at most one 1, or only 1s, or a 1 at both ends with only 0s between; compute the flips for each shape and take the smallest | local tests only |
+| 3923 | [Minimum Generations to Target Point](../problems/3923-minimum-generations-to-target-point/README.md) | Medium | Every coordinate stays between 0 and 6, so at most 343 points ever exist; build each generation from all pairs of different points made so far, and stop when the target appears or nothing new is made | local tests only |
