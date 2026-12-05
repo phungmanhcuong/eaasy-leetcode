@@ -1,0 +1,43 @@
+{
+  "id": 488,
+  "slug": "zuma-game",
+  "title": "Zuma Game",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "stack",
+    "breadth-first-search",
+    "memoization"
+  ],
+  "patterns": [
+    "bfs-shortest-path",
+    "state-space-search",
+    "pruned-move-generation",
+    "string-simulation"
+  ],
+  "signature": {
+    "name": "findMinStep",
+    "params": [
+      {
+        "name": "board",
+        "type": "string"
+      },
+      {
+        "name": "hand",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_states",
+      "name": "Breadth-first search over (board, hand) with pruned insertions",
+      "time": "exponential in the hand size (at most 5 balls)",
+      "space": "number of distinct states"
+    }
+  ]
+}

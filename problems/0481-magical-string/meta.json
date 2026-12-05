@@ -1,0 +1,35 @@
+{
+  "id": 481,
+  "slug": "magical-string",
+  "title": "Magical String",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "self-describing-sequence",
+    "two-pointers-generate",
+    "simulation"
+  ],
+  "signature": {
+    "name": "magicalString",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "generate",
+      "name": "Generate the string with a read pointer that says how long each group is",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

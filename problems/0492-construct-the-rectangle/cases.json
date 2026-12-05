@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1, a square", "args": [4], "expected": [2, 2]},
+    {"name": "example 2, a prime", "args": [37], "expected": [37, 1]},
+    {"name": "example 3", "args": [122122], "expected": [427, 286]},
+    {"name": "one", "args": [1], "expected": [1, 1]},
+    {"name": "two", "args": [2], "expected": [2, 1]},
+    {"name": "largest input", "args": [10000000], "expected": [3200, 3125]},
+    {"name": "six", "args": [6], "expected": [3, 2]},
+    {"name": "twelve", "args": [12], "expected": [4, 3]},
+    {"name": "a perfect square", "args": [9], "expected": [3, 3]},
+    {"name": "a large prime", "args": [9999991], "expected": [9999991, 1]},
+    {"name": "one below a square", "args": [99], "expected": [11, 9]}
+  ]
+}

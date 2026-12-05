@@ -1,0 +1,33 @@
+{
+  "id": 492,
+  "slug": "construct-the-rectangle",
+  "title": "Construct the Rectangle",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math-divisors",
+    "search-from-the-square-root"
+  ],
+  "signature": {
+    "name": "constructRectangle",
+    "params": [
+      {
+        "name": "area",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "from_square_root",
+      "name": "Start at floor(sqrt(area)) and go down to the first divisor",
+      "time": "O(sqrt(area))",
+      "space": "O(1)"
+    }
+  ]
+}

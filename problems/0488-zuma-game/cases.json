@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["WRRBBW", "RB"], "expected": -1},
+    {"name": "example 2", "args": ["WWRRBBWW", "WRBRW"], "expected": 2},
+    {"name": "example 3", "args": ["G", "GGGGG"], "expected": 2},
+    {"name": "three insertions", "args": ["RBYYBBRRB", "YRBGB"], "expected": 3},
+    {"name": "not enough balls of the right colour", "args": ["WWBBWBBWW", "BB"], "expected": -1},
+    {"name": "a ball must go between two equal balls of another colour", "args": ["RRWWRRBBRR", "WB"], "expected": 2},
+    {"name": "chain reaction", "args": ["RRYGGYYRRYGGYYRR", "GGBBB"], "expected": 5},
+    {"name": "one insertion clears everything", "args": ["RR", "R"], "expected": 1},
+    {"name": "wrong colour in hand", "args": ["RR", "G"], "expected": -1},
+    {"name": "a cascade from one ball", "args": ["RRGGRR", "G"], "expected": 1},
+    {"name": "two single balls", "args": ["RG", "RRGG"], "expected": 4},
+    {"name": "hand larger than needed", "args": ["WW", "WRBGY"], "expected": 1}
+  ]
+}

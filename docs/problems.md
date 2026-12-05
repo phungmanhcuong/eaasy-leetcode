@@ -2,7 +2,7 @@
 
 # Problems by number
 
-373 problems solved.
+383 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -379,3 +379,13 @@
 | 477 | [Total Hamming Distance](../problems/0477-total-hamming-distance/README.md) | Medium | For each bit position: (numbers with a 1) * (numbers with a 0) pairs differ there; XOR every pair and count the bits | local tests only |
 | 479 | [Largest Palindrome Product](../problems/0479-largest-palindrome-product/README.md) | Hard | Write the factors as 10^n - x and 10^n - y; search x + y upwards and test a discriminant; Build palindromes from the largest left half down and look for an n-digit divisor | local tests only |
 | 480 | [Sliding Window Median](../problems/0480-sliding-window-median/README.md) | Hard | Two heaps as in problem 295, with deletions postponed until an element reaches a top; Keep the window as a sorted array: binary search to insert and remove | local tests only |
+| 481 | [Magical String](../problems/0481-magical-string/README.md) | Medium | Generate the string with a read pointer that says how long each group is | local tests only |
+| 482 | [License Key Formatting](../problems/0482-license-key-formatting/README.md) | Easy | Scan from the right, inserting a dash after every k characters, then reverse; Clean the string; the first group gets the remainder, the others k each | local tests only |
+| 483 | [Smallest Good Base](../problems/0483-smallest-good-base/README.md) | Hard | For every possible number of ones, from the largest down, binary search the base | local tests only |
+| 485 | [Max Consecutive Ones](../problems/0485-max-consecutive-ones/README.md) | Easy | Count the current run, reset at every 0; Remember where the last 0 was; the run length is the distance to it | local tests only |
+| 486 | [Predict the Winner](../problems/0486-predict-the-winner/README.md) | Medium | Interval DP on the best score difference the player to move can secure; The same recurrence, top-down with memo | local tests only |
+| 488 | [Zuma Game](../problems/0488-zuma-game/README.md) | Hard | Breadth-first search over (board, hand) with pruned insertions | local tests only |
+| 491 | [Non-decreasing Subsequences](../problems/0491-non-decreasing-subsequences/README.md) | Medium | Backtracking; at each depth, do not start two branches with the same value; Enumerate all index subsets and collect the valid subsequences in a set | local tests only |
+| 492 | [Construct the Rectangle](../problems/0492-construct-the-rectangle/README.md) | Easy | Start at floor(sqrt(area)) and go down to the first divisor | local tests only |
+| 493 | [Reverse Pairs](../problems/0493-reverse-pairs/README.md) | Hard | Merge sort; before merging, count with two pointers the pairs across the halves; Fenwick tree over the compressed values, counting earlier elements greater than twice the current one | local tests only |
+| 494 | [Target Sum](../problems/0494-target-sum/README.md) | Medium | Reduce to counting subsets with a fixed sum, then a 0/1 knapsack count; DP over the numbers with a map from running total to number of ways | local tests only |

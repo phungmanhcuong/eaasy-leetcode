@@ -1,0 +1,49 @@
+{
+  "id": 494,
+  "slug": "target-sum",
+  "title": "Target Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "subset-sum-count",
+    "zero-one-knapsack",
+    "transform-signs-into-a-subset",
+    "memoized-dfs"
+  ],
+  "signature": {
+    "name": "findTargetSumWays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subset_sum_count",
+      "name": "Reduce to counting subsets with a fixed sum, then a 0/1 knapsack count",
+      "time": "O(n * sum)",
+      "space": "O(sum)"
+    },
+    {
+      "file": "sums_reachable_map",
+      "name": "DP over the numbers with a map from running total to number of ways",
+      "time": "O(n * sum)",
+      "space": "O(sum)"
+    }
+  ]
+}

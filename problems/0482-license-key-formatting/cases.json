@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["5F3Z-2e-9-w", 4], "expected": "5F3Z-2E9W"},
+    {"name": "example 2", "args": ["2-5g-3-J", 2], "expected": "2-5G-3J"},
+    {"name": "one character", "args": ["a", 1], "expected": "A"},
+    {"name": "only dashes", "args": ["---", 3], "expected": ""},
+    {"name": "groups of one, trailing dash", "args": ["a-a-a-a-", 1], "expected": "A-A-A-A"},
+    {"name": "exactly one group", "args": ["abcd", 4], "expected": "ABCD"},
+    {"name": "a short first group", "args": ["abcde", 4], "expected": "A-BCDE"},
+    {"name": "digits and letters", "args": ["2-4A0r7-4k", 3], "expected": "24-A0R-74K"},
+    {"name": "k larger than the content", "args": ["ab-c", 10], "expected": "ABC"},
+    {"name": "leading dashes", "args": ["--a-a-a-a--", 2], "expected": "AA-AA"},
+    {"name": "length a multiple of k: no leading dash", "args": ["aaaa", 2], "expected": "AA-AA"}
+  ]
+}

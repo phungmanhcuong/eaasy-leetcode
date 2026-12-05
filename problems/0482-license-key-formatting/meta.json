@@ -1,0 +1,44 @@
+{
+  "id": 482,
+  "slug": "license-key-formatting",
+  "title": "License Key Formatting",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "string-building-from-the-end",
+    "grouping",
+    "simulation"
+  ],
+  "signature": {
+    "name": "licenseKeyFormatting",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_from_the_end",
+      "name": "Scan from the right, inserting a dash after every k characters, then reverse",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "first_group_by_remainder",
+      "name": "Clean the string; the first group gets the remainder, the others k each",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

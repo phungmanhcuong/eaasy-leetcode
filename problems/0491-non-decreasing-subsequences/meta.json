@@ -1,0 +1,44 @@
+{
+  "id": 491,
+  "slug": "non-decreasing-subsequences",
+  "title": "Non-decreasing Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "backtracking",
+    "subsequence-enumeration",
+    "dedupe-per-recursion-level"
+  ],
+  "signature": {
+    "name": "findSubsequences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_level_set",
+      "name": "Backtracking; at each depth, do not start two branches with the same value",
+      "time": "O(2^n * n)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "bitmask_set",
+      "name": "Enumerate all index subsets and collect the valid subsequences in a set",
+      "time": "O(2^n * n)",
+      "space": "O(2^n * n)"
+    }
+  ]
+}

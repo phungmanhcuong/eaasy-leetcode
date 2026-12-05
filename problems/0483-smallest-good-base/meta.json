@@ -1,0 +1,35 @@
+{
+  "id": 483,
+  "slug": "smallest-good-base",
+  "title": "Smallest Good Base",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "math-geometric-series",
+    "enumerate-the-length",
+    "integer-root-by-binary-search"
+  ],
+  "signature": {
+    "name": "smallestGoodBase",
+    "params": [
+      {
+        "name": "n",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_length",
+      "name": "For every possible number of ones, from the largest down, binary search the base",
+      "time": "O(log^2 n) big steps",
+      "space": "O(1)"
+    }
+  ]
+}

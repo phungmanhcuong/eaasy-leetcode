@@ -1,0 +1,48 @@
+{
+  "id": 493,
+  "slug": "reverse-pairs",
+  "title": "Reverse Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "ordered-set",
+    "treap"
+  ],
+  "patterns": [
+    "merge-sort-counting",
+    "fenwick-tree",
+    "coordinate-compression",
+    "inversions"
+  ],
+  "signature": {
+    "name": "reversePairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_sort",
+      "name": "Merge sort; before merging, count with two pointers the pairs across the halves",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "fenwick_tree",
+      "name": "Fenwick tree over the compressed values, counting earlier elements greater than twice the current one",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

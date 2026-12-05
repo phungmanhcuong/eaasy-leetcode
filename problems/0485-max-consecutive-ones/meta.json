@@ -1,0 +1,39 @@
+{
+  "id": 485,
+  "slug": "max-consecutive-ones",
+  "title": "Max Consecutive Ones",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "run-length-scan",
+    "running-counter"
+  ],
+  "signature": {
+    "name": "findMaxConsecutiveOnes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_count",
+      "name": "Count the current run, reset at every 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "run_boundaries",
+      "name": "Remember where the last 0 was; the run length is the distance to it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

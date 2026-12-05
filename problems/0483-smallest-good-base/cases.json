@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1: 111 in base 3", "args": ["13"], "expected": "3"},
+    {"name": "example 2: 11111 in base 8", "args": ["4681"], "expected": "8"},
+    {"name": "example 3: 11 in base n - 1", "args": ["1000000000000000000"], "expected": "999999999999999999"},
+    {"name": "three: 11 in base 2", "args": ["3"], "expected": "2"},
+    {"name": "seven: 111 in base 2", "args": ["7"], "expected": "2"},
+    {"name": "fifteen", "args": ["15"], "expected": "2"},
+    {"name": "twenty-one: 111 in base 4", "args": ["21"], "expected": "4"},
+    {"name": "thirty-one", "args": ["31"], "expected": "2"},
+    {"name": "2^51 - 1", "args": ["2251799813685247"], "expected": "2"},
+    {"name": "only base n - 1 works", "args": ["727004545306745403"], "expected": "727004545306745402"},
+    {"name": "three ones in a large base", "args": ["470988884881403701"], "expected": "686286299"},
+    {"name": "four: 11 in base 3", "args": ["4"], "expected": "3"},
+    {"name": "2^59 - 1", "args": ["576460752303423487"], "expected": "2"}
+  ]
+}
