@@ -1,0 +1,32 @@
+{
+  "id": 1550,
+  "slug": "three-consecutive-odds",
+  "title": "Three Consecutive Odds",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "run-counter"
+  ],
+  "signature": {
+    "name": "threeConsecutiveOdds",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "odd_run",
+      "name": "Count the current run of odd numbers; answer yes when it reaches 3",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

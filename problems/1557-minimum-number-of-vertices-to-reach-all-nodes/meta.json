@@ -1,0 +1,37 @@
+{
+  "id": 1557,
+  "slug": "minimum-number-of-vertices-to-reach-all-nodes",
+  "title": "Minimum Number of Vertices to Reach All Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "graph",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "in-degree-zero"
+  ],
+  "signature": {
+    "name": "findSmallestSetOfVertices",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "list<list<integer>>",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "no_incoming",
+      "name": "Nodes with no incoming edge must be chosen, and from them every other node can be reached",
+      "time": "O(n + E)",
+      "space": "O(n)"
+    }
+  ]
+}

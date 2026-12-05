@@ -1,0 +1,32 @@
+{
+  "id": 1551,
+  "slug": "minimum-operations-to-make-array-equal",
+  "title": "Minimum Operations to Make Array Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "closed-form-sum"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "formula",
+      "name": "The values 1, 3, 5, … all move to their average n; the moves needed add up to n * n / 4 (rounded down)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

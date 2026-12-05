@@ -1,0 +1,32 @@
+{
+  "id": 1556,
+  "slug": "thousand-separator",
+  "title": "Thousand Separator",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "build-from-the-right-in-groups"
+  ],
+  "signature": {
+    "name": "thousandSeparator",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_by_three",
+      "name": "Write the digits from the right, adding a dot after every third digit",
+      "time": "O(digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

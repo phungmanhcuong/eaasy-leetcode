@@ -1,0 +1,34 @@
+{
+  "id": 1558,
+  "slug": "minimum-numbers-of-function-calls-to-make-target-array",
+  "title": "Minimum Numbers of Function Calls to Make Target Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-bits-and-doublings"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_and_doublings",
+      "name": "Each 1 bit of each number needs its own +1; the doublings are shared by all numbers, so only the longest number's bit length (minus 1) counts",
+      "time": "O(n * 32)",
+      "space": "O(1)"
+    }
+  ]
+}

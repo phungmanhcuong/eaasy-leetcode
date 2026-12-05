@@ -1,0 +1,33 @@
+{
+  "id": 1553,
+  "slug": "minimum-number-of-days-to-eat-n-oranges",
+  "title": "Minimum Number of Days to Eat N Oranges",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "memo-on-divisions-only"
+  ],
+  "signature": {
+    "name": "minDays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_divide",
+      "name": "Eat single oranges only to reach a multiple of 2 or 3, then divide: days(n) = 1 + min(n % 2 + days(n / 2), n % 3 + days(n / 3))",
+      "time": "O(log^2 n)",
+      "space": "O(log^2 n)"
+    }
+  ]
+}

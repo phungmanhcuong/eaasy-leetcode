@@ -1,0 +1,36 @@
+{
+  "id": 1561,
+  "slug": "maximum-number-of-coins-you-can-get",
+  "title": "Maximum Number of Coins You Can Get",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting",
+    "game-theory"
+  ],
+  "patterns": [
+    "sort-and-take-every-second"
+  ],
+  "signature": {
+    "name": "maxCoins",
+    "params": [
+      {
+        "name": "piles",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "second_largest_each_round",
+      "name": "Sort; each round Alice takes the largest, you the next largest, Bob the smallest; so you get every second pile from the top, n/3 times",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

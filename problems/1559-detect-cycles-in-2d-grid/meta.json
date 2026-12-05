@@ -1,0 +1,36 @@
+{
+  "id": 1559,
+  "slug": "detect-cycles-in-2d-grid",
+  "title": "Detect Cycles in 2D Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "union-find-detects-a-cycle"
+  ],
+  "signature": {
+    "name": "containsCycle",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find_cycle",
+      "name": "Join each cell with its right and lower neighbour of the same letter; joining two cells that are already connected closes a cycle",
+      "time": "O(m * n * α)",
+      "space": "O(m * n)"
+    }
+  ]
+}

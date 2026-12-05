@@ -1,0 +1,39 @@
+{
+  "id": 1562,
+  "slug": "find-latest-group-of-size-m",
+  "title": "Find Latest Group of Size M",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "simulation"
+  ],
+  "patterns": [
+    "run-lengths-stored-at-the-ends"
+  ],
+  "signature": {
+    "name": "findLatestStep",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lengths_at_ends",
+      "name": "When a bit turns on, join it with the runs on either side; store each run's length at its two ends and keep a count of runs with length m",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

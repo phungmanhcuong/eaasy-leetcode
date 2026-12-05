@@ -1,0 +1,35 @@
+{
+  "id": 1563,
+  "slug": "stone-game-v",
+  "title": "Stone Game V",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "game-theory"
+  ],
+  "patterns": [
+    "interval-dp-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "stoneGameV",
+    "params": [
+      {
+        "name": "stoneValue",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp",
+      "name": "best[i][j] = Alice's best score on stones i..j: try every split; Bob throws away the heavier part, Alice keeps the lighter part's sum and continues on it",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

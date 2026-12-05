@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1191 problems solved.
+1203 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1197,3 +1197,15 @@
 | 1545 | [Find Kth Bit in Nth Binary String](../problems/1545-find-kth-bit-in-nth-binary-string/README.md) | Medium | The middle bit is 1; the left half is the previous string; a bit in the right half is the inverted mirror bit of the left half | local tests only |
 | 1546 | [Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](../problems/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/README.md) | Medium | Keep the prefix sums seen since the last chosen subarray; as soon as one gives sum target, take it and start over from here | local tests only |
 | 1547 | [Minimum Cost to Cut a Stick](../problems/1547-minimum-cost-to-cut-a-stick/README.md) | Hard | Sort the cuts and add the two ends; best[i][j] = cheapest way to make every cut strictly between points i and j = (points[j] - points[i]) + min over the first cut m of best[i][m] + best[m][j] | local tests only |
+| 1550 | [Three Consecutive Odds](../problems/1550-three-consecutive-odds/README.md) | Easy | Count the current run of odd numbers; answer yes when it reaches 3 | local tests only |
+| 1551 | [Minimum Operations to Make Array Equal](../problems/1551-minimum-operations-to-make-array-equal/README.md) | Medium | The values 1, 3, 5, … all move to their average n; the moves needed add up to n * n / 4 (rounded down) | local tests only |
+| 1552 | [Magnetic Force Between Two Balls](../problems/1552-magnetic-force-between-two-balls/README.md) | Medium | Binary search the smallest allowed gap; for a gap, place balls greedily from the left whenever the gap allows and check that m fit | local tests only |
+| 1553 | [Minimum Number of Days to Eat N Oranges](../problems/1553-minimum-number-of-days-to-eat-n-oranges/README.md) | Hard | Eat single oranges only to reach a multiple of 2 or 3, then divide: days(n) = 1 + min(n % 2 + days(n / 2), n % 3 + days(n / 3)) | local tests only |
+| 1556 | [Thousand Separator](../problems/1556-thousand-separator/README.md) | Easy | Write the digits from the right, adding a dot after every third digit | local tests only |
+| 1557 | [Minimum Number of Vertices to Reach All Nodes](../problems/1557-minimum-number-of-vertices-to-reach-all-nodes/README.md) | Medium | Nodes with no incoming edge must be chosen, and from them every other node can be reached | local tests only |
+| 1558 | [Minimum Numbers of Function Calls to Make Target Array](../problems/1558-minimum-numbers-of-function-calls-to-make-target-array/README.md) | Medium | Each 1 bit of each number needs its own +1; the doublings are shared by all numbers, so only the longest number's bit length (minus 1) counts | local tests only |
+| 1559 | [Detect Cycles in 2D Grid](../problems/1559-detect-cycles-in-2d-grid/README.md) | Medium | Join each cell with its right and lower neighbour of the same letter; joining two cells that are already connected closes a cycle | local tests only |
+| 1560 | [Most Visited Sector in  a Circular Track](../problems/1560-most-visited-sector-in-a-circular-track/README.md) | Easy | Full laps visit every sector equally, so only the stretch from the first start to the final end gets one extra visit | local tests only |
+| 1561 | [Maximum Number of Coins You Can Get](../problems/1561-maximum-number-of-coins-you-can-get/README.md) | Medium | Sort; each round Alice takes the largest, you the next largest, Bob the smallest; so you get every second pile from the top, n/3 times | local tests only |
+| 1562 | [Find Latest Group of Size M](../problems/1562-find-latest-group-of-size-m/README.md) | Medium | When a bit turns on, join it with the runs on either side; store each run's length at its two ends and keep a count of runs with length m | local tests only |
+| 1563 | [Stone Game V](../problems/1563-stone-game-v/README.md) | Hard | best[i][j] = Alice's best score on stones i..j: try every split; Bob throws away the heavier part, Alice keeps the lighter part's sum and continues on it | local tests only |

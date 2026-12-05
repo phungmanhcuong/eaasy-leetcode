@@ -1,0 +1,37 @@
+{
+  "id": 1560,
+  "slug": "most-visited-sector-in-a-circular-track",
+  "title": "Most Visited Sector in  a Circular Track",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "only-start-and-end-matter"
+  ],
+  "signature": {
+    "name": "mostVisited",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "rounds"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "start_to_end",
+      "name": "Full laps visit every sector equally, so only the stretch from the first start to the final end gets one extra visit",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

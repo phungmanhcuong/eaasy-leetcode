@@ -1,0 +1,39 @@
+{
+  "id": 1552,
+  "slug": "magnetic-force-between-two-balls",
+  "title": "Magnetic Force Between Two Balls",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "greedy-placement"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "position",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_min_gap",
+      "name": "Binary search the smallest allowed gap; for a gap, place balls greedily from the left whenever the gap allows and check that m fit",
+      "time": "O(n log n + n log(range))",
+      "space": "O(n)"
+    }
+  ]
+}
