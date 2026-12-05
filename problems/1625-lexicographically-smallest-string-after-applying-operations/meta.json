@@ -1,0 +1,43 @@
+{
+  "id": 1625,
+  "slug": "lexicographically-smallest-string-after-applying-operations",
+  "title": "Lexicographically Smallest String After Applying Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "enumeration"
+  ],
+  "patterns": [
+    "explore-every-reachable-state"
+  ],
+  "signature": {
+    "name": "findLexSmallestString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_all_states",
+      "name": "Only a few strings can ever be reached (10 'add' amounts times n rotations); explore them all with a BFS and keep the smallest",
+      "time": "O(10 * n * n)",
+      "space": "O(10 * n * n)"
+    }
+  ]
+}

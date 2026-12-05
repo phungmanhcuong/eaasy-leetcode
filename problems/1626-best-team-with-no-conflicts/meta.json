@@ -1,0 +1,39 @@
+{
+  "id": 1626,
+  "slug": "best-team-with-no-conflicts",
+  "title": "Best Team With No Conflicts",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "sort-by-one-key-lis-on-the-other"
+  ],
+  "signature": {
+    "name": "bestTeamScore",
+    "params": [
+      {
+        "name": "scores",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "ages"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_then_dp",
+      "name": "Sort players by (age, score); then a team has no conflict when scores never go down along this order; best[i] = largest team score ending with player i",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

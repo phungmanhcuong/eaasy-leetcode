@@ -1,0 +1,40 @@
+{
+  "id": 1621,
+  "slug": "number-of-sets-of-k-non-overlapping-line-segments",
+  "title": "Number of Sets of K Non-Overlapping Line Segments",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "stars-and-bars"
+  ],
+  "signature": {
+    "name": "numberOfSets",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "binomial_formula",
+      "name": "Stretching each segment end gives a one-to-one match with choosing 2k points out of n + k - 1, so the answer is C(n + k - 1, 2k)",
+      "time": "O(n + k)",
+      "space": "O(n + k)"
+    }
+  ]
+}

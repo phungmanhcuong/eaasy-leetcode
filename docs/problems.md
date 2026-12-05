@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1242 problems solved.
+1254 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1248,3 +1248,15 @@
 | 1614 | [Maximum Nesting Depth of the Parentheses](../problems/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Add 1 for '(' and subtract 1 for ')'; the answer is the highest value reached | local tests only |
 | 1615 | [Maximal Network Rank](../problems/1615-maximal-network-rank/README.md) | Medium | Count each city's roads; for every pair the rank is degree(a) + degree(b), minus 1 if a road joins them (it would be counted twice) | local tests only |
 | 1616 | [Split Two Strings to Make Palindrome](../problems/1616-split-two-strings-to-make-palindrome/README.md) | Medium | Match a's start with b's end from the outside in as far as possible; the middle part must then be a palindrome in a or in b; try both (a, b) and (b, a) | local tests only |
+| 1617 | [Count Subtrees With Max Distance Between Cities](../problems/1617-count-subtrees-with-max-distance-between-cities/README.md) | Hard | Precompute all distances (Floyd-Warshall); for each subset of cities, it is a subtree when it holds exactly size - 1 edges; its diameter is the largest distance between two of its cities | local tests only |
+| 1619 | [Mean of Array After Removing Some Elements](../problems/1619-mean-of-array-after-removing-some-elements/README.md) | Easy | Sort, drop the smallest and largest 5% (n / 20 numbers from each end), and average the rest | local tests only |
+| 1620 | [Coordinate With Maximum Network Quality](../problems/1620-coordinate-with-maximum-network-quality/README.md) | Medium | Try every integer point from (0, 0) to (50, 50); add each reachable tower's floor(q / (1 + distance)); keep the best, smallest coordinates on ties | local tests only |
+| 1621 | [Number of Sets of K Non-Overlapping Line Segments](../problems/1621-number-of-sets-of-k-non-overlapping-line-segments/README.md) | Medium | Stretching each segment end gives a one-to-one match with choosing 2k points out of n + k - 1, so the answer is C(n + k - 1, 2k) | local tests only |
+| 1622 | [Fancy Sequence](../problems/1622-fancy-sequence/README.md) | Hard | Keep one global rule value = stored * mul + add; when appending, store the number with that rule undone (using a modular inverse), so later changes apply to everyone at once | local tests only |
+| 1624 | [Largest Substring Between Two Equal Characters](../problems/1624-largest-substring-between-two-equal-characters/README.md) | Easy | Remember where each letter first appeared; at every later copy, the letters strictly between them count i - first - 1 | local tests only |
+| 1625 | [Lexicographically Smallest String After Applying Operations](../problems/1625-lexicographically-smallest-string-after-applying-operations/README.md) | Medium | Only a few strings can ever be reached (10 'add' amounts times n rotations); explore them all with a BFS and keep the smallest | local tests only |
+| 1626 | [Best Team With No Conflicts](../problems/1626-best-team-with-no-conflicts/README.md) | Medium | Sort players by (age, score); then a team has no conflict when scores never go down along this order; best[i] = largest team score ending with player i | local tests only |
+| 1627 | [Graph Connectivity With Threshold](../problems/1627-graph-connectivity-with-threshold/README.md) | Hard | For every z above the threshold, join z with all its multiples; two cities are connected when they end up in the same group | local tests only |
+| 1629 | [Slowest Key](../problems/1629-slowest-key/README.md) | Easy | Each key's press time is the difference with the previous release time; keep the longest, the larger letter on ties | local tests only |
+| 1630 | [Arithmetic Subarrays](../problems/1630-arithmetic-subarrays/README.md) | Medium | For each query, sort the piece and check that all gaps are equal | local tests only |
+| 1631 | [Path With Minimum Effort](../problems/1631-path-with-minimum-effort/README.md) | Medium | Dijkstra's algorithm where a path's cost is its largest height step instead of a sum; the first time the corner comes off the heap, its effort is the answer | local tests only |

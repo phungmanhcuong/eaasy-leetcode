@@ -1,0 +1,42 @@
+{
+  "id": 1630,
+  "slug": "arithmetic-subarrays",
+  "title": "Arithmetic Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "check-each-query-directly"
+  ],
+  "signature": {
+    "name": "checkArithmeticSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "l"
+      },
+      {
+        "type": "integer[]",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_each_query",
+      "name": "For each query, sort the piece and check that all gaps are equal",
+      "time": "O(q * n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

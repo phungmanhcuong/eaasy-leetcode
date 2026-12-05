@@ -1,0 +1,33 @@
+{
+  "id": 1624,
+  "slug": "largest-substring-between-two-equal-characters",
+  "title": "Largest Substring Between Two Equal Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "first-occurrence-per-letter"
+  ],
+  "signature": {
+    "name": "maxLengthBetweenEqualCharacters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_seen",
+      "name": "Remember where each letter first appeared; at every later copy, the letters strictly between them count i - first - 1",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

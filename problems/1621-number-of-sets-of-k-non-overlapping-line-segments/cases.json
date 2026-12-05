@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [4, 2], "expected": 5},
+    {"name": "example 2", "args": [3, 1], "expected": 3},
+    {"name": "example 3", "args": [30, 7], "expected": 796297179},
+    {"name": "smallest", "args": [2, 1], "expected": 1},
+    {"name": "five points, three segments", "args": [5, 3], "expected": 7}
+  ]
+}

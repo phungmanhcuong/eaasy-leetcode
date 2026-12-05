@@ -1,0 +1,41 @@
+{
+  "id": 1617,
+  "slug": "count-subtrees-with-max-distance-between-cities",
+  "title": "Count Subtrees With Max Distance Between Cities",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "enumeration",
+    "bitmask"
+  ],
+  "patterns": [
+    "try-every-subset-of-cities",
+    "all-pairs-distances"
+  ],
+  "signature": {
+    "name": "countSubgraphsForEachDiameter",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subsets_with_floyd",
+      "name": "Precompute all distances (Floyd-Warshall); for each subset of cities, it is a subtree when it holds exactly size - 1 edges; its diameter is the largest distance between two of its cities",
+      "time": "O(2^n * n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

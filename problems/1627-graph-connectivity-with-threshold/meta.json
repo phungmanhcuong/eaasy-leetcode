@@ -1,0 +1,43 @@
+{
+  "id": 1627,
+  "slug": "graph-connectivity-with-threshold",
+  "title": "Graph Connectivity With Threshold",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "union-find",
+    "number-theory"
+  ],
+  "patterns": [
+    "union-multiples-of-each-divisor"
+  ],
+  "signature": {
+    "name": "areConnected",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_multiples",
+      "name": "For every z above the threshold, join z with all its multiples; two cities are connected when they end up in the same group",
+      "time": "O(n log n * α(n) + q)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1629,
+  "slug": "slowest-key",
+  "title": "Slowest Key",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "max-with-tie-break"
+  ],
+  "signature": {
+    "name": "slowestKey",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "releaseTimes"
+      },
+      {
+        "type": "string",
+        "name": "keysPressed"
+      }
+    ],
+    "return": {
+      "type": "character"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "longest_press",
+      "name": "Each key's press time is the difference with the previous release time; keep the longest, the larger letter on ties",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

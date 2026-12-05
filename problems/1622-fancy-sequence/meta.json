@@ -1,0 +1,85 @@
+{
+  "id": 1622,
+  "slug": "fancy-sequence",
+  "title": "Fancy Sequence",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "design",
+    "segment-tree",
+    "number-theory",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "lazy-affine-transform",
+    "modular-inverse"
+  ],
+  "signature": {
+    "classname": "Fancy",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "append",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "inc"
+          }
+        ],
+        "name": "addAll",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "m"
+          }
+        ],
+        "name": "multAll",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "idx"
+          }
+        ],
+        "name": "getIndex",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "global_mul_add",
+      "name": "Keep one global rule value = stored * mul + add; when appending, store the number with that rule undone (using a modular inverse), so later changes apply to everyone at once",
+      "time": "O(1) per call, O(log p) per append",
+      "space": "O(n)"
+    }
+  ]
+}

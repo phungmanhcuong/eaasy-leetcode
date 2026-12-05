@@ -1,0 +1,33 @@
+{
+  "id": 1619,
+  "slug": "mean-of-array-after-removing-some-elements",
+  "title": "Mean of Array After Removing Some Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-trim"
+  ],
+  "signature": {
+    "name": "trimMean",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trim_five_percent",
+      "name": "Sort, drop the smallest and largest 5% (n / 20 numbers from each end), and average the rest",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

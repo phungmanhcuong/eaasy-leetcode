@@ -1,0 +1,37 @@
+{
+  "id": 1620,
+  "slug": "coordinate-with-maximum-network-quality",
+  "title": "Coordinate With Maximum Network Quality",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-grid-point"
+  ],
+  "signature": {
+    "name": "bestCoordinate",
+    "params": [
+      {
+        "name": "towers",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "radius"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_all_points",
+      "name": "Try every integer point from (0, 0) to (50, 50); add each reachable tower's floor(q / (1 + distance)); keep the best, smallest coordinates on ties",
+      "time": "O(51^2 * towers)",
+      "space": "O(1)"
+    }
+  ]
+}

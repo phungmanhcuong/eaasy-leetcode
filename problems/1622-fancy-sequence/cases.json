@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "Fancy",
+        "append",
+        "addAll",
+        "append",
+        "multAll",
+        "getIndex",
+        "addAll",
+        "append",
+        "multAll",
+        "getIndex",
+        "getIndex",
+        "getIndex"
+      ],
+      "args": [
+        [],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          10
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        10,
+        null,
+        null,
+        null,
+        26,
+        34,
+        20
+      ]
+    },
+    {
+      "name": "index out of range",
+      "ops": [
+        "Fancy",
+        "getIndex",
+        "append",
+        "getIndex"
+      ],
+      "args": [
+        [],
+        [
+          0
+        ],
+        [
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "expected": [
+        null,
+        -1,
+        null,
+        -1
+      ]
+    },
+    {
+      "name": "large products wrap around",
+      "ops": [
+        "Fancy",
+        "append",
+        "multAll",
+        "multAll",
+        "multAll",
+        "multAll",
+        "multAll",
+        "getIndex"
+      ],
+      "args": [
+        [],
+        [
+          100
+        ],
+        [
+          100
+        ],
+        [
+          100
+        ],
+        [
+          100
+        ],
+        [
+          100
+        ],
+        [
+          100
+        ],
+        [
+          0
+        ]
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        999993007
+      ]
+    }
+  ]
+}

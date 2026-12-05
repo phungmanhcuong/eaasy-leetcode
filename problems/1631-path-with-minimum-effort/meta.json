@@ -1,0 +1,39 @@
+{
+  "id": 1631,
+  "slug": "path-with-minimum-effort",
+  "title": "Path With Minimum Effort",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "heap-priority-queue",
+    "matrix",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dijkstra-on-the-largest-step"
+  ],
+  "signature": {
+    "name": "minimumEffortPath",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_max_step",
+      "name": "Dijkstra's algorithm where a path's cost is its largest height step instead of a sum; the first time the corner comes off the heap, its effort is the answer",
+      "time": "O(m * n * log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}
