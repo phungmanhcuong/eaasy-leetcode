@@ -1,0 +1,32 @@
+{
+  "id": 3110,
+  "slug": "score-of-a-string",
+  "title": "Score of a String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "compare-neighbours"
+  ],
+  "signature": {
+    "name": "scoreOfString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "neighbour_gaps",
+      "name": "Add up the absolute difference of the letter codes of every two neighbours",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

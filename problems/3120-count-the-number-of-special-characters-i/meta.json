@@ -1,0 +1,33 @@
+{
+  "id": 3120,
+  "slug": "count-the-number-of-special-characters-i",
+  "title": "Count the Number of Special Characters I",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "two-sets"
+  ],
+  "signature": {
+    "name": "numberOfSpecialChars",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "both_cases",
+      "name": "Count the letters that appear both in lowercase and in uppercase",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

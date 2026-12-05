@@ -1,0 +1,40 @@
+{
+  "id": 3123,
+  "slug": "find-edges-in-shortest-paths",
+  "title": "Find Edges in Shortest Paths",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-from-both-ends"
+  ],
+  "signature": {
+    "name": "findAnswer",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_dijkstras",
+      "name": "Run Dijkstra from node 0 and from node n - 1; an edge (u, v, w) is on some shortest path when dist0[u] + w + distEnd[v] (or the other way round) equals the shortest distance",
+      "time": "O((n + m) log m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

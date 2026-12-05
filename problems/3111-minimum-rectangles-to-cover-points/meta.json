@@ -1,0 +1,38 @@
+{
+  "id": 3111,
+  "slug": "minimum-rectangles-to-cover-points",
+  "title": "Minimum Rectangles to Cover Points",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-cover-from-the-left"
+  ],
+  "signature": {
+    "name": "minRectanglesToCoverPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "w"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cover_left_first",
+      "name": "Height does not matter; sort the x values; the leftmost uncovered point must be covered, so start a rectangle there and let it reach x + w",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

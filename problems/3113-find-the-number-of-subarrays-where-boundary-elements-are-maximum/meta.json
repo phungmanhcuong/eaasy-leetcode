@@ -1,0 +1,35 @@
+{
+  "id": 3113,
+  "slug": "find-the-number-of-subarrays-where-boundary-elements-are-maximum",
+  "title": "Find the Number of Subarrays Where Boundary Elements Are Maximum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-with-counts"
+  ],
+  "signature": {
+    "name": "numberOfSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_counts",
+      "name": "Keep a stack of values that go down, each with how many times it has been seen since a bigger value; a new number throws away smaller values, and if it matches the top, each earlier copy forms one more good subarray with it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

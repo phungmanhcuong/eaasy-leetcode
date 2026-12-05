@@ -1,0 +1,41 @@
+{
+  "id": 3116,
+  "slug": "kth-smallest-amount-with-single-denomination-combination",
+  "title": "Kth Smallest Amount With Single Denomination Combination",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "bit-manipulation",
+    "combinatorics",
+    "number-theory"
+  ],
+  "patterns": [
+    "binary-search-with-inclusion-exclusion"
+  ],
+  "signature": {
+    "name": "findKthSmallest",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_and_count",
+      "name": "Binary search the answer x; count the amounts up to x that are a multiple of at least one coin using inclusion-exclusion over subsets of coins (with the lcm of each subset)",
+      "time": "O(2^c * c * log(answer))",
+      "space": "O(2^c)"
+    }
+  ]
+}

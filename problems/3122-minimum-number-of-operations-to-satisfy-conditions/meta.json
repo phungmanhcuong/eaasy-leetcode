@@ -1,0 +1,34 @@
+{
+  "id": 3122,
+  "slug": "minimum-number-of-operations-to-satisfy-conditions",
+  "title": "Minimum Number of Operations to Satisfy Conditions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "dp-over-columns"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_dp",
+      "name": "Every column becomes one value, and neighbouring columns must differ; for each column and value, the cost is the cells to change; best[c][v] = cost + the best previous column with a different value",
+      "time": "O(m * n + n * 100)",
+      "space": "O(10)"
+    }
+  ]
+}

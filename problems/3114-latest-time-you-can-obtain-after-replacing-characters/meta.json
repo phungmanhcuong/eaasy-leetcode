@@ -1,0 +1,33 @@
+{
+  "id": 3114,
+  "slug": "latest-time-you-can-obtain-after-replacing-characters",
+  "title": "Latest Time You Can Obtain After Replacing Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-all-candidates"
+  ],
+  "signature": {
+    "name": "findLatestTime",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "latest_first",
+      "name": "There are only 720 times from 11:59 down to 00:00; try them from the latest and return the first one that fits the pattern",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

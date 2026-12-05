@@ -1,0 +1,43 @@
+{
+  "id": 3112,
+  "slug": "minimum-time-to-visit-disappearing-nodes",
+  "title": "Minimum Time to Visit Disappearing Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-with-deadlines"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "disappear"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_deadline",
+      "name": "Plain Dijkstra from node 0, but only accept an arrival time at a node if it is earlier than that node's disappear time",
+      "time": "O((n + m) log m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3121,
+  "slug": "count-the-number-of-special-characters-ii",
+  "title": "Count the Number of Special Characters II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "first-and-last-positions"
+  ],
+  "signature": {
+    "name": "numberOfSpecialChars",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_lower_first_upper",
+      "name": "A letter is special when its last lowercase copy comes before its first uppercase copy; record both positions for every letter and compare",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

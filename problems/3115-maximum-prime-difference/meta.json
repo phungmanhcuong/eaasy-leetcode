@@ -1,0 +1,35 @@
+{
+  "id": 3115,
+  "slug": "maximum-prime-difference",
+  "title": "Maximum Prime Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory",
+    "primality-test"
+  ],
+  "patterns": [
+    "first-and-last"
+  ],
+  "signature": {
+    "name": "maximumPrimeDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_last_prime",
+      "name": "The biggest index distance between two primes is from the first prime to the last prime",
+      "time": "O(n sqrt(V))",
+      "space": "O(1)"
+    }
+  ]
+}

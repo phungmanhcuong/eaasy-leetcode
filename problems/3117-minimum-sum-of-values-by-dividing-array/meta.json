@@ -1,0 +1,41 @@
+{
+  "id": 3117,
+  "slug": "minimum-sum-of-values-by-dividing-array",
+  "title": "Minimum Sum of Values by Dividing Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "bit-manipulation",
+    "segment-tree",
+    "queue"
+  ],
+  "patterns": [
+    "dp-with-and-states"
+  ],
+  "signature": {
+    "name": "minimumValueSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "andValues"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "and_states",
+      "name": "Walk the array keeping, for each (piece number, AND of the open piece), the cheapest total so far; each number joins the open piece, and if the AND then equals the target, the piece may close and add this number's value; only a few AND values exist at each point",
+      "time": "O(n * m * log V)",
+      "space": "O(m * log V)"
+    }
+  ]
+}

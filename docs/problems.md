@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2341 problems solved.
+2353 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2347,3 +2347,15 @@
 | 3106 | [Lexicographically Smallest String After Operations With Constraint](../problems/3106-lexicographically-smallest-string-after-operations-with-constraint/README.md) | Medium | Earlier letters matter most; walk from the left: if the budget can turn this letter into 'a' (going either way around the alphabet), do it; otherwise lower it as far as the budget allows and stop | local tests only |
 | 3107 | [Minimum Operations to Make Median of Array Equal to K](../problems/3107-minimum-operations-to-make-median-of-array-equal-to-k/README.md) | Medium | Sort; the median is the middle number (the upper one for even length); if it is below k, raise it and every bigger-index number still below k; if above, lower it and every smaller-index number still above k | local tests only |
 | 3108 | [Minimum Cost Walk in Weighted Graph](../problems/3108-minimum-cost-walk-in-weighted-graph/README.md) | Hard | A walk may repeat edges, and AND can only drop bits, so the best walk uses every edge of its connected group; with union-find, keep the AND of all edge weights per group; answer 0 for the same node, -1 for different groups | local tests only |
+| 3110 | [Score of a String](../problems/3110-score-of-a-string/README.md) | Easy | Add up the absolute difference of the letter codes of every two neighbours | local tests only |
+| 3111 | [Minimum Rectangles to Cover Points](../problems/3111-minimum-rectangles-to-cover-points/README.md) | Medium | Height does not matter; sort the x values; the leftmost uncovered point must be covered, so start a rectangle there and let it reach x + w | local tests only |
+| 3112 | [Minimum Time to Visit Disappearing Nodes](../problems/3112-minimum-time-to-visit-disappearing-nodes/README.md) | Medium | Plain Dijkstra from node 0, but only accept an arrival time at a node if it is earlier than that node's disappear time | local tests only |
+| 3113 | [Find the Number of Subarrays Where Boundary Elements Are Maximum](../problems/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum/README.md) | Hard | Keep a stack of values that go down, each with how many times it has been seen since a bigger value; a new number throws away smaller values, and if it matches the top, each earlier copy forms one more good subarray with it | local tests only |
+| 3114 | [Latest Time You Can Obtain After Replacing Characters](../problems/3114-latest-time-you-can-obtain-after-replacing-characters/README.md) | Easy | There are only 720 times from 11:59 down to 00:00; try them from the latest and return the first one that fits the pattern | local tests only |
+| 3115 | [Maximum Prime Difference](../problems/3115-maximum-prime-difference/README.md) | Medium | The biggest index distance between two primes is from the first prime to the last prime | local tests only |
+| 3116 | [Kth Smallest Amount With Single Denomination Combination](../problems/3116-kth-smallest-amount-with-single-denomination-combination/README.md) | Hard | Binary search the answer x; count the amounts up to x that are a multiple of at least one coin using inclusion-exclusion over subsets of coins (with the lcm of each subset) | local tests only |
+| 3117 | [Minimum Sum of Values by Dividing Array](../problems/3117-minimum-sum-of-values-by-dividing-array/README.md) | Hard | Walk the array keeping, for each (piece number, AND of the open piece), the cheapest total so far; each number joins the open piece, and if the AND then equals the target, the piece may close and add this number's value; only a few AND values exist at each point | local tests only |
+| 3120 | [Count the Number of Special Characters I](../problems/3120-count-the-number-of-special-characters-i/README.md) | Easy | Count the letters that appear both in lowercase and in uppercase | local tests only |
+| 3121 | [Count the Number of Special Characters II](../problems/3121-count-the-number-of-special-characters-ii/README.md) | Medium | A letter is special when its last lowercase copy comes before its first uppercase copy; record both positions for every letter and compare | local tests only |
+| 3122 | [Minimum Number of Operations to Satisfy Conditions](../problems/3122-minimum-number-of-operations-to-satisfy-conditions/README.md) | Medium | Every column becomes one value, and neighbouring columns must differ; for each column and value, the cost is the cells to change; best[c][v] = cost + the best previous column with a different value | local tests only |
+| 3123 | [Find Edges in Shortest Paths](../problems/3123-find-edges-in-shortest-paths/README.md) | Hard | Run Dijkstra from node 0 and from node n - 1; an edge (u, v, w) is on some shortest path when dist0[u] + w + distEnd[v] (or the other way round) equals the shortest distance | local tests only |
