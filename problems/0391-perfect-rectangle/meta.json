@@ -1,0 +1,39 @@
+{
+  "id": 391,
+  "slug": "perfect-rectangle",
+  "title": "Perfect Rectangle",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry",
+    "sweep-line"
+  ],
+  "patterns": [
+    "geometry-invariants",
+    "corner-parity",
+    "area-check",
+    "hash-set-toggle"
+  ],
+  "signature": {
+    "name": "isRectangleCover",
+    "params": [
+      {
+        "name": "rectangles",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "area_and_corners",
+      "name": "Total area equals the bounding box, and every point except the four outer corners appears an even number of times",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

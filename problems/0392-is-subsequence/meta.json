@@ -1,0 +1,46 @@
+{
+  "id": 392,
+  "slug": "is-subsequence",
+  "title": "Is Subsequence",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-pointers-two-sequences",
+    "greedy-earliest-match",
+    "binary-search-in-index-lists"
+  ],
+  "signature": {
+    "name": "isSubsequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Greedy scan: match each character of s at its earliest possible position in t",
+      "time": "O(len(t))",
+      "space": "O(1)"
+    },
+    {
+      "file": "index_lists_binary_search",
+      "name": "Positions of each letter in t, then binary search for the next position",
+      "time": "O(len(t)) to build, O(len(s) log len(t)) per query",
+      "space": "O(len(t))"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 389,
+  "slug": "find-the-difference",
+  "title": "Find the Difference",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "xor-cancellation",
+    "sum-difference",
+    "hash-map-counts"
+  ],
+  "signature": {
+    "name": "findTheDifference",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor",
+      "name": "XOR all characters of both strings: the pairs cancel",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sum_difference",
+      "name": "Difference of the two sums of character codes",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

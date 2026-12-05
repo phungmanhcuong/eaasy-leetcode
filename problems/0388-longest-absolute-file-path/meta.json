@@ -1,0 +1,36 @@
+{
+  "id": 388,
+  "slug": "longest-absolute-file-path",
+  "title": "Longest Absolute File Path",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "stack-by-depth",
+    "string-parsing",
+    "path-prefix-lengths"
+  ],
+  "signature": {
+    "name": "lengthLongestPath",
+    "params": [
+      {
+        "name": "input",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "length_per_depth",
+      "name": "Keep the path length at each depth; a line at depth d extends the length at depth d - 1",
+      "time": "O(n)",
+      "space": "O(depth)"
+    }
+  ]
+}

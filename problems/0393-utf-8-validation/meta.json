@@ -1,0 +1,35 @@
+{
+  "id": 393,
+  "slug": "utf-8-validation",
+  "title": "UTF-8 Validation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "state-machine-parsing",
+    "prefix-code"
+  ],
+  "signature": {
+    "name": "validUtf8",
+    "params": [
+      {
+        "name": "data",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_continuations",
+      "name": "Read the lead byte's length from its high bits, then expect that many continuation bytes",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

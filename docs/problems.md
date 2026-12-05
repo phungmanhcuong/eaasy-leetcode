@@ -2,7 +2,7 @@
 
 # Problems by number
 
-289 problems solved.
+299 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -295,3 +295,13 @@
 | 377 | [Combination Sum IV](../problems/0377-combination-sum-iv/README.md) | Medium | DP over totals: ways(t) = sum of ways(t - x) over the numbers; The same recurrence with a memo, visiting only reachable totals | local tests only |
 | 378 | [Kth Smallest Element in a Sorted Matrix](../problems/0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Binary search on the value, counting entries <= mid along a staircase; Merge the sorted rows with a min-heap, k pops | local tests only |
 | 383 | [Ransom Note](../problems/0383-ransom-note/README.md) | Easy | Count the magazine's letters, then spend them on the note; Compare the two letter counts as multisets | local tests only |
+| 386 | [Lexicographical Numbers](../problems/0386-lexicographical-numbers/README.md) | Medium | Compute each next number from the current one: go deeper, else move to the next sibling; Preorder traversal of the digit tree | local tests only |
+| 387 | [First Unique Character in a String](../problems/0387-first-unique-character-in-a-string/README.md) | Easy | Count every letter, then find the first index whose letter has count 1; One pass over the string recording positions, then a pass over the 26 letters | local tests only |
+| 388 | [Longest Absolute File Path](../problems/0388-longest-absolute-file-path/README.md) | Medium | Keep the path length at each depth; a line at depth d extends the length at depth d - 1 | local tests only |
+| 389 | [Find the Difference](../problems/0389-find-the-difference/README.md) | Easy | XOR all characters of both strings: the pairs cancel; Difference of the two sums of character codes | local tests only |
+| 390 | [Elimination Game](../problems/0390-elimination-game/README.md) | Medium | Track the first remaining number, the step and the count; Recurrence: f(n) = 2 * (n/2 + 1 - f(n/2)) | local tests only |
+| 391 | [Perfect Rectangle](../problems/0391-perfect-rectangle/README.md) | Hard | Total area equals the bounding box, and every point except the four outer corners appears an even number of times | local tests only |
+| 392 | [Is Subsequence](../problems/0392-is-subsequence/README.md) | Easy | Greedy scan: match each character of s at its earliest possible position in t; Positions of each letter in t, then binary search for the next position | local tests only |
+| 393 | [UTF-8 Validation](../problems/0393-utf-8-validation/README.md) | Medium | Read the lead byte's length from its high bits, then expect that many continuation bytes | local tests only |
+| 394 | [Decode String](../problems/0394-decode-string/README.md) | Medium | One stack of (text before the bracket, repeat count); Recursive descent: a function that decodes until the matching ']' | local tests only |
+| 395 | [Longest Substring with At Least K Repeating Characters](../problems/0395-longest-substring-with-at-least-k-repeating-characters/README.md) | Medium | Split at the letters that occur fewer than k times and recurse on the pieces; For each target number of distinct letters, a sliding window | local tests only |

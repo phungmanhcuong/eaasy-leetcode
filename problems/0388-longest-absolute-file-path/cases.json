@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["dir\n\tsubdir1\n\tsubdir2\n\t\tfile.ext"], "expected": 20},
+    {"name": "example 2", "args": ["dir\n\tsubdir1\n\t\tfile1.ext\n\t\tsubsubdir1\n\tsubdir2\n\t\tsubsubdir2\n\t\t\tfile2.ext"], "expected": 32},
+    {"name": "example 3, no file", "args": ["a"], "expected": 0},
+    {"name": "example 4, files at the root", "args": ["file1.txt\nfile2.txt\nlongfile.txt"], "expected": 12},
+    {"name": "a single file", "args": ["a.txt"], "expected": 5},
+    {"name": "spaces are part of a name, not indentation", "args": ["dir\n    file.txt"], "expected": 12},
+    {"name": "directories only", "args": ["a\n\tb\n\t\tc"], "expected": 0},
+    {"name": "file in a directory and a file at the root", "args": ["a\n\tb.txt\nc.d"], "expected": 7},
+    {"name": "two files in one directory", "args": ["dir\n\tfile.txt\n\tfile2.txt"], "expected": 13},
+    {"name": "back to a shallower level after a deep directory", "args": ["a\n\taa\n\t\taaa\n\tb.x"], "expected": 5},
+    {"name": "a deep directory without files does not count", "args": ["a\n\taaaaaaaaaaaaaaaaaaaa\n\tb.x"], "expected": 5},
+    {"name": "second root is longer", "args": ["a\n\tf.x\nlongdirectory\n\tg.y"], "expected": 17}
+  ]
+}

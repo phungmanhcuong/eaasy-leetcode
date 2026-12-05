@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1: a 2-byte character and a 1-byte character", "args": [[197, 130, 1]], "expected": true},
+    {"name": "example 2: third byte is not a continuation", "args": [[235, 140, 4]], "expected": false},
+    {"name": "one ASCII byte", "args": [[0]], "expected": true},
+    {"name": "11111111 is never valid", "args": [[255]], "expected": false},
+    {"name": "a continuation byte with no lead byte", "args": [[145]], "expected": false},
+    {"name": "a 4-byte character", "args": [[240, 162, 138, 147]], "expected": true},
+    {"name": "a 4-byte character cut short", "args": [[240, 162, 138]], "expected": false},
+    {"name": "a 5-byte lead (11111000) is not allowed", "args": [[248, 130, 130, 130, 130]], "expected": false},
+    {"name": "smallest 2-byte pattern", "args": [[192, 128]], "expected": true},
+    {"name": "a 3-byte lead alone", "args": [[237]], "expected": false},
+    {"name": "several characters", "args": [[228, 189, 160, 229, 165, 189, 13, 10]], "expected": true},
+    {"name": "too many continuation bytes", "args": [[197, 130, 130]], "expected": false},
+    {"name": "only the lowest 8 bits count", "args": [[453, 386, 257]], "expected": true},
+    {"name": "largest ASCII byte", "args": [[127]], "expected": true}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 387,
+  "slug": "first-unique-character-in-a-string",
+  "title": "First Unique Character in a String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "queue",
+    "counting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "counting-array",
+    "two-pass-scan"
+  ],
+  "signature": {
+    "name": "firstUniqChar",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_scan",
+      "name": "Count every letter, then find the first index whose letter has count 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "first_index_per_letter",
+      "name": "One pass over the string recording positions, then a pass over the 26 letters",
+      "time": "O(n + 26)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcd", "abcde"], "expected": "e"},
+    {"name": "example 2, empty s", "args": ["", "y"], "expected": "y"},
+    {"name": "the added letter already occurs", "args": ["a", "aa"], "expected": "a"},
+    {"name": "added in the middle of the shuffle", "args": ["ae", "aea"], "expected": "a"},
+    {"name": "shuffled", "args": ["abc", "bxca"], "expected": "x"},
+    {"name": "all the same letter", "args": ["zz", "zzz"], "expected": "z"},
+    {"name": "added at the front", "args": ["hello", "qhello"], "expected": "q"},
+    {"name": "many repeats", "args": ["aabbcc", "abcabcb"], "expected": "b"}
+  ]
+}

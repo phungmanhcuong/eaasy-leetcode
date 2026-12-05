@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abc", "ahbgdc"], "expected": true},
+    {"name": "example 2", "args": ["axc", "ahbgdc"], "expected": false},
+    {"name": "empty s", "args": ["", "abc"], "expected": true},
+    {"name": "empty t", "args": ["abc", ""], "expected": false},
+    {"name": "both empty", "args": ["", ""], "expected": true},
+    {"name": "s longer than t", "args": ["aaaa", "aaa"], "expected": false},
+    {"name": "spread out", "args": ["ace", "abcde"], "expected": true},
+    {"name": "right letters, wrong order", "args": ["aec", "abcde"], "expected": false},
+    {"name": "single letter in the middle", "args": ["b", "abc"], "expected": true},
+    {"name": "equal strings", "args": ["abc", "abc"], "expected": true},
+    {"name": "reversed", "args": ["ab", "ba"], "expected": false},
+    {"name": "repeated letters need separate positions", "args": ["aab", "ab"], "expected": false},
+    {"name": "repeated letters available", "args": ["aab", "xaxaxb"], "expected": true}
+  ]
+}

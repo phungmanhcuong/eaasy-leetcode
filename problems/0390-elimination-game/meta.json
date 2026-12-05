@@ -1,0 +1,41 @@
+{
+  "id": 390,
+  "slug": "elimination-game",
+  "title": "Elimination Game",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "recursion"
+  ],
+  "patterns": [
+    "math-simulation-of-state",
+    "arithmetic-progression",
+    "josephus-style-recurrence"
+  ],
+  "signature": {
+    "name": "lastRemaining",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "track_head",
+      "name": "Track the first remaining number, the step and the count",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "mirror_recurrence",
+      "name": "Recurrence: f(n) = 2 * (n/2 + 1 - f(n/2))",
+      "time": "O(log n)",
+      "space": "O(log n) stack"
+    }
+  ]
+}

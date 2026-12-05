@@ -1,0 +1,42 @@
+{
+  "id": 394,
+  "slug": "decode-string",
+  "title": "Decode String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "stack-for-nesting",
+    "recursive-descent",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "decodeString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "One stack of (text before the bracket, repeat count)",
+      "time": "O(length of the output)",
+      "space": "O(length of the output)"
+    },
+    {
+      "file": "recursive_descent",
+      "name": "Recursive descent: a function that decodes until the matching ']'",
+      "time": "O(length of the output)",
+      "space": "O(length of the output)"
+    }
+  ]
+}

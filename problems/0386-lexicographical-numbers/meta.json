@@ -1,0 +1,41 @@
+{
+  "id": 386,
+  "slug": "lexicographical-numbers",
+  "title": "Lexicographical Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "trie"
+  ],
+  "patterns": [
+    "trie-order-traversal",
+    "dfs-preorder",
+    "iterative-successor"
+  ],
+  "signature": {
+    "name": "lexicalOrder",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative_successor",
+      "name": "Compute each next number from the current one: go deeper, else move to the next sibling",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "dfs_preorder",
+      "name": "Preorder traversal of the digit tree",
+      "time": "O(n)",
+      "space": "O(log n) stack"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 395,
+  "slug": "longest-substring-with-at-least-k-repeating-characters",
+  "title": "Longest Substring with At Least K Repeating Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "divide-and-conquer",
+    "sliding-window"
+  ],
+  "patterns": [
+    "divide-and-conquer-on-bad-characters",
+    "sliding-window-by-distinct-count",
+    "hash-map-counts"
+  ],
+  "signature": {
+    "name": "longestSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "divide_and_conquer",
+      "name": "Split at the letters that occur fewer than k times and recurse on the pieces",
+      "time": "O(26 * n)",
+      "space": "O(26) levels of recursion"
+    },
+    {
+      "file": "window_per_distinct_count",
+      "name": "For each target number of distinct letters, a sliding window",
+      "time": "O(26 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

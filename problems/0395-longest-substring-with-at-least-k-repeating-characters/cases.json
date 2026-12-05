@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aaabb", 3], "expected": 3},
+    {"name": "example 2", "args": ["ababbc", 2], "expected": 5},
+    {"name": "k = 1, one letter", "args": ["a", 1], "expected": 1},
+    {"name": "k larger than the string", "args": ["a", 2], "expected": 0},
+    {"name": "a rare letter splits everything", "args": ["ababacb", 3], "expected": 0},
+    {"name": "the whole string", "args": ["aaabbb", 3], "expected": 6},
+    {"name": "valid piece in the middle", "args": ["bbaaacbd", 3], "expected": 3},
+    {"name": "all letters different", "args": ["weitong", 2], "expected": 0},
+    {"name": "a piece becomes invalid after the split", "args": ["aacbbbdc", 2], "expected": 3},
+    {"name": "k = 1: everything qualifies", "args": ["abcde", 1], "expected": 5},
+    {"name": "second-level split needed", "args": ["aaabbbcdaaabbb", 3], "expected": 6},
+    {"name": "long valid run with two letters", "args": ["ababababab", 5], "expected": 10}
+  ]
+}
