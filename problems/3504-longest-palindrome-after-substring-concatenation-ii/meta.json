@@ -1,0 +1,38 @@
+{
+  "id": 3504,
+  "slug": "longest-palindrome-after-substring-concatenation-ii",
+  "title": "Longest Palindrome After Substring Concatenation II",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "mirror-match-plus-palindrome"
+  ],
+  "signature": {
+    "name": "longestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_and_middle",
+      "name": "Same as part I: A + P + B with B = A reversed and the middle palindrome next to A in s or next to B in t; the O(n * m) match table is fast enough for 1000 letters",
+      "time": "O(n * m + n^2 + m^2)",
+      "space": "O(n * m)"
+    }
+  ]
+}

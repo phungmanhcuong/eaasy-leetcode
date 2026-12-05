@@ -1,0 +1,45 @@
+{
+  "id": 3505,
+  "slug": "minimum-operations-to-make-elements-within-k-subarrays-equal",
+  "title": "Minimum Operations to Make Elements Within K Subarrays Equal",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "dynamic-programming",
+    "sliding-window",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sliding-median-then-dp"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "median_cost_then_pick",
+      "name": "Making a window equal is cheapest at its median, costing the sum of distances to it; slide a window of size x with two Fenwick trees (counts and sums by value) to get every window's cost; then best[j][i] = least cost of j windows inside the first i numbers",
+      "time": "O(n log n + k * n)",
+      "space": "O(n)"
+    }
+  ]
+}

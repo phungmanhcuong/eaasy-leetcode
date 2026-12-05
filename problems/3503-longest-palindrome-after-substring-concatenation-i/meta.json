@@ -1,0 +1,39 @@
+{
+  "id": 3503,
+  "slug": "longest-palindrome-after-substring-concatenation-i",
+  "title": "Longest Palindrome After Substring Concatenation I",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming",
+    "enumeration"
+  ],
+  "patterns": [
+    "mirror-match-plus-palindrome"
+  ],
+  "signature": {
+    "name": "longestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_and_middle",
+      "name": "The palindrome is A + P + B where B is A reversed (A from s, B from t) and the middle P is a palindrome that sits right after A in s or right before B in t; a table of how long s backwards matches t forwards, plus the longest palindrome starting / ending at each spot, gives every option",
+      "time": "O(n * m + n^2 + m^2)",
+      "space": "O(n * m)"
+    }
+  ]
+}

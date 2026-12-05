@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2645 problems solved.
+2649 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2650,4 +2650,8 @@
 | 3498 | [Reverse Degree of a String](../problems/3498-reverse-degree-of-a-string/README.md) | Easy | Add up (reversed alphabet position) * (1-based position in the string) over all letters; 'a' is worth 26 and 'z' is worth 1 | local tests only |
 | 3499 | [Maximize Active Section with Trade I](../problems/3499-maximize-active-section-with-trade-i/README.md) | Medium | Removing a block of 1s that sits between two blocks of 0s joins them, and the joined block then turns into 1s; so the gain is the size of two neighbouring 0 blocks; answer = number of 1s + the best such pair | local tests only |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](../problems/3500-minimum-cost-to-divide-array-into-subarrays/README.md) | Hard | The k * i part of each cost can be rewritten: every cut adds k times the cost of everything after it; with that, best[r] = min over l of best[l] + prefixNums[r] * (cost of l..r) + k * (cost from l to the end) | local tests only |
+| 3501 | [Maximize Active Section with Trade II](../problems/3501-maximize-active-section-with-trade-ii/README.md) | Hard | As in Trade I, the gain is two neighbouring 0 blocks, now counted only inside the query range; the blocks at the two ends of the range are cut short, the ones in between are whole, so check the two end pairs directly and get the best whole pair with a sparse table | local tests only |
 | 3502 | [Minimum Cost to Reach Every Position](../problems/3502-minimum-cost-to-reach-every-position/README.md) | Easy | To reach position i you pay one person at or before i to swap with you, then move back for free; so the answer for i is the smallest cost among positions 0..i | local tests only |
+| 3503 | [Longest Palindrome After Substring Concatenation I](../problems/3503-longest-palindrome-after-substring-concatenation-i/README.md) | Medium | The palindrome is A + P + B where B is A reversed (A from s, B from t) and the middle P is a palindrome that sits right after A in s or right before B in t; a table of how long s backwards matches t forwards, plus the longest palindrome starting / ending at each spot, gives every option | local tests only |
+| 3504 | [Longest Palindrome After Substring Concatenation II](../problems/3504-longest-palindrome-after-substring-concatenation-ii/README.md) | Hard | Same as part I: A + P + B with B = A reversed and the middle palindrome next to A in s or next to B in t; the O(n * m) match table is fast enough for 1000 letters | local tests only |
+| 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](../problems/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md) | Hard | Making a window equal is cheapest at its median, costing the sum of distances to it; slide a window of size x with two Fenwick trees (counts and sums by value) to get every window's cost; then best[j][i] = least cost of j windows inside the first i numbers | local tests only |

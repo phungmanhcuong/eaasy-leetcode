@@ -1,0 +1,39 @@
+{
+  "id": 3501,
+  "slug": "maximize-active-section-with-trade-ii",
+  "title": "Maximize Active Section with Trade II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "binary-search",
+    "segment-tree"
+  ],
+  "patterns": [
+    "blocks-with-range-max"
+  ],
+  "signature": {
+    "name": "maxActiveSectionsAfterTrade",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "clipped_blocks",
+      "name": "As in Trade I, the gain is two neighbouring 0 blocks, now counted only inside the query range; the blocks at the two ends of the range are cut short, the ones in between are whole, so check the two end pairs directly and get the best whole pair with a sparse table",
+      "time": "O((n + q) log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}
