@@ -1,0 +1,53 @@
+{
+  "id": 114,
+  "slug": "flatten-binary-tree-to-linked-list",
+  "title": "Flatten Binary Tree to Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "stack",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-rewiring",
+    "morris-traversal",
+    "reverse-preorder"
+  ],
+  "signature": {
+    "name": "flatten",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "morris_like",
+      "name": "Rewire in place: hang the right subtree under the left subtree's last node",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "reverse_preorder",
+      "name": "Recursion in reverse preorder with a 'next' pointer",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "stack_preorder",
+      "name": "Preorder with a stack, linking as it goes",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

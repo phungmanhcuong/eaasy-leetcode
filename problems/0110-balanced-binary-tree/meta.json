@@ -1,0 +1,41 @@
+{
+  "id": 110,
+  "slug": "balanced-binary-tree",
+  "title": "Balanced Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-bottom-up",
+    "return-value-plus-flag"
+  ],
+  "signature": {
+    "name": "isBalanced",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bottom_up",
+      "name": "One pass: height, or a marker for 'not balanced'",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "top_down",
+      "name": "Check each node with a separate height computation",
+      "time": "O(n log n) balanced, O(n^2) worst",
+      "space": "O(h) stack"
+    }
+  ]
+}

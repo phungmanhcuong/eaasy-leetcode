@@ -2,7 +2,7 @@
 
 # Problems by number
 
-105 problems solved.
+114 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -109,5 +109,14 @@
 | 102 | [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) | Medium | Breadth-first with a queue, one level per loop pass; Depth-first, carrying the depth | local tests only |
 | 103 | [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Level order, write every other level from the back; Depth-first, append or prepend by depth parity | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) | Medium | Recursion with a value-to-index map of the inorder; One pass over both lists with a stop value | local tests only |
+| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) | Medium | Recursion with a value-to-index map, roots taken from the back; One pass from the back with a stop value | local tests only |
+| 107 | [Binary Tree Level Order Traversal II](../problems/0107-binary-tree-level-order-traversal-ii/README.md) | Medium | Level order, then reverse the list of levels; Depth-first with the depth, then reverse | local tests only |
+| 108 | [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) | Easy | The middle element becomes the root, recursively | local tests only |
+| 110 | [Balanced Binary Tree](../problems/0110-balanced-binary-tree/README.md) | Easy | One pass: height, or a marker for 'not balanced'; Check each node with a separate height computation | local tests only |
+| 111 | [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) | Easy | Breadth-first: stop at the first leaf; Recursion, with care for one-child nodes | local tests only |
+| 112 | [Path Sum](../problems/0112-path-sum/README.md) | Easy | Recursion: subtract the node's value on the way down; Loop with a stack of (node, remaining sum) | local tests only |
+| 113 | [Path Sum II](../problems/0113-path-sum-ii/README.md) | Medium | Depth-first with one shared path, copied at the leaves; Loop with a stack of (node, remaining sum, path) | local tests only |
+| 114 | [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) | Medium | Rewire in place: hang the right subtree under the left subtree's last node; Recursion in reverse preorder with a 'next' pointer; Preorder with a stack, linking as it goes | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 9, 20, null, null, 15, 7]], "expected": 2},
+    {"name": "example 2, a chain has no shortcut", "args": [[2, null, 3, null, 4, null, 5, null, 6]], "expected": 5},
+    {"name": "empty tree", "args": [[]], "expected": 0},
+    {"name": "one node", "args": [[1]], "expected": 1},
+    {"name": "root with one child: the root is not a leaf", "args": [[1, 2]], "expected": 2},
+    {"name": "root with only a right child", "args": [[1, null, 2]], "expected": 2},
+    {"name": "full tree", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": 3},
+    {"name": "shallow leaf on the right", "args": [[1, 2, 3, 4, 5]], "expected": 2},
+    {"name": "one-child node in the middle", "args": [[1, 2, 3, 4, null, null, 5]], "expected": 3},
+    {"name": "deep left, shallow right", "args": [[1, 2, 3, 4, null, null, null, 5]], "expected": 2}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 9, 20, null, null, 15, 7]], "expected": [[15, 7], [9, 20], [3]]},
+    {"name": "example 2, one node", "args": [[1]], "expected": [[1]]},
+    {"name": "example 3, empty tree", "args": [[]], "expected": []},
+    {"name": "full tree", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": [[4, 5, 6, 7], [2, 3], [1]]},
+    {"name": "left chain", "args": [[1, 2, null, 3]], "expected": [[3], [2], [1]]},
+    {"name": "uneven depths: deepest level first, each level left to right", "args": [[1, 2, 3, 4, null, null, 5, 6]], "expected": [[6], [4, 5], [2, 3], [1]]}
+  ]
+}

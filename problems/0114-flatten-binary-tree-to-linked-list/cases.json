@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 5, 3, 4, null, 6]], "expected": [1, null, 2, null, 3, null, 4, null, 5, null, 6]},
+    {"name": "example 2, empty tree", "args": [[]], "expected": []},
+    {"name": "example 3, one node", "args": [[0]], "expected": [0]},
+    {"name": "already a right chain", "args": [[1, null, 2, null, 3]], "expected": [1, null, 2, null, 3]},
+    {"name": "left chain", "args": [[1, 2, null, 3]], "expected": [1, null, 2, null, 3]},
+    {"name": "only a left child", "args": [[1, 2]], "expected": [1, null, 2]},
+    {"name": "full tree", "args": [[1, 2, 5, 3, 4, 6, 7]], "expected": [1, null, 2, null, 3, null, 4, null, 5, null, 6, null, 7]},
+    {"name": "left subtree's last node is deep on its right", "args": [[1, 2, 6, 3, null, null, null, null, 4, null, 5]], "expected": [1, null, 2, null, 3, null, 4, null, 5, null, 6]},
+    {"name": "zig-zag", "args": [[1, 2, null, null, 3, 4]], "expected": [1, null, 2, null, 3, null, 4]}
+  ]
+}

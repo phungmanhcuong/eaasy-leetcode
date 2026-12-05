@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 9, 20, null, null, 15, 7]], "expected": true},
+    {"name": "example 2", "args": [[1, 2, 2, 3, 3, null, null, 4, 4]], "expected": false},
+    {"name": "example 3, empty tree", "args": [[]], "expected": true},
+    {"name": "one node", "args": [[1]], "expected": true},
+    {"name": "two nodes", "args": [[1, 2]], "expected": true},
+    {"name": "chain of three", "args": [[1, 2, null, 3]], "expected": false},
+    {"name": "root looks fine, a subtree is not balanced", "args": [[1, 2, 3, 4, null, null, 5, 6, null, null, 7]], "expected": false},
+    {"name": "heights differ by exactly one everywhere", "args": [[1, 2, 3, 4, 5, null, null, 6]], "expected": false},
+    {"name": "balanced with a ragged last level", "args": [[1, 2, 3, 4, null, null, 5]], "expected": true},
+    {"name": "full tree", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": true},
+    {"name": "right chain of three", "args": [[1, null, 2, null, 3]], "expected": false}
+  ]
+}

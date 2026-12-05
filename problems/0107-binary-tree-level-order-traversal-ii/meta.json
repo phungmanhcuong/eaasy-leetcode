@@ -1,0 +1,42 @@
+{
+  "id": 107,
+  "slug": "binary-tree-level-order-traversal-ii",
+  "title": "Binary Tree Level Order Traversal II",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-by-level",
+    "tree-traversal"
+  ],
+  "signature": {
+    "name": "levelOrderBottom",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_reverse",
+      "name": "Level order, then reverse the list of levels",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_depth",
+      "name": "Depth-first with the depth, then reverse",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

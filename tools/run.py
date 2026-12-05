@@ -139,7 +139,12 @@ def pick_result(cases: dict, sig: dict, res: dict):
             return []
         return res["value"]
     if mode.startswith("arg:"):
-        return res["args"][int(mode[4:])]
+        idx = int(mode[4:])
+        value = res["args"][idx]
+        params = sig.get("params", [])
+        if value is None and idx < len(params) and params[idx]["type"] in ("ListNode", "TreeNode"):
+            return []  # an empty list or tree
+        return value
     if mode.startswith("prefix:"):  # the return value k and the first k items of that argument
         k = res["value"]
         return {"k": k, "items": res["args"][int(mode[7:])][:k]}

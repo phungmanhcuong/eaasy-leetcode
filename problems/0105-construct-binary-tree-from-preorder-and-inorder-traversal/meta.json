@@ -1,0 +1,50 @@
+{
+  "id": 105,
+  "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+  "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-build",
+    "divide-and-conquer",
+    "hash-map-lookup",
+    "traversal-orders"
+  ],
+  "signature": {
+    "name": "buildTree",
+    "params": [
+      {
+        "name": "preorder",
+        "type": "integer[]"
+      },
+      {
+        "name": "inorder",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "TreeNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_index_map",
+      "name": "Recursion with a value-to-index map of the inorder",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "one_pass_bound",
+      "name": "One pass over both lists with a stop value",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[algorithm-x](#algorithm-x) (3) · [array](#array) (47) · [backtracking](#backtracking) (16) · [binary-search](#binary-search) (7) · [binary-search-tree](#binary-search-tree) (3) · [binary-tree](#binary-tree) (9) · [bit-manipulation](#bit-manipulation) (5) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (5) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (6) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (3) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (20) · [greedy](#greedy) (4) · [hash-table](#hash-table) (13) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (12) · [manacher](#manacher) (1) · [math](#math) (18) · [matrix](#matrix) (11) · [memoization](#memoization) (1) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (8) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (8) · [stack](#stack) (7) · [string](#string) (30) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (9) · [trie](#trie) (1) · [two-pointers](#two-pointers) (18) · [z-algorithm](#z-algorithm) (1)
+[algorithm-x](#algorithm-x) (3) · [array](#array) (50) · [backtracking](#backtracking) (17) · [binary-search](#binary-search) (7) · [binary-search-tree](#binary-search-tree) (4) · [binary-tree](#binary-tree) (18) · [bit-manipulation](#bit-manipulation) (5) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (8) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (11) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (6) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (20) · [greedy](#greedy) (4) · [hash-table](#hash-table) (15) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (13) · [manacher](#manacher) (1) · [math](#math) (18) · [matrix](#matrix) (11) · [memoization](#memoization) (1) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (8) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (8) · [stack](#stack) (8) · [string](#string) (30) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (18) · [trie](#trie) (1) · [two-pointers](#two-pointers) (18) · [z-algorithm](#z-algorithm) (1)
 
 ## algorithm-x
 
@@ -60,6 +60,9 @@ Topics are LeetCode's own tags.
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
 - 88. [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) (Easy)
 - 90. [Subsets II](../problems/0090-subsets-ii/README.md) (Medium)
+- 105. [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) (Medium)
+- 106. [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) (Medium)
+- 108. [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## backtracking
@@ -80,6 +83,7 @@ Topics are LeetCode's own tags.
 - 90. [Subsets II](../problems/0090-subsets-ii/README.md) (Medium)
 - 93. [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) (Medium)
 - 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
+- 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
 
 ## binary-search
 
@@ -96,6 +100,7 @@ Topics are LeetCode's own tags.
 - 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
 - 96. [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) (Medium)
 - 98. [Validate Binary Search Tree](../problems/0098-validate-binary-search-tree/README.md) (Medium)
+- 108. [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) (Easy)
 
 ## binary-tree
 
@@ -108,6 +113,15 @@ Topics are LeetCode's own tags.
 - 102. [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) (Medium)
 - 103. [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) (Medium)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
+- 105. [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) (Medium)
+- 106. [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) (Medium)
+- 107. [Binary Tree Level Order Traversal II](../problems/0107-binary-tree-level-order-traversal-ii/README.md) (Medium)
+- 108. [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) (Easy)
+- 110. [Balanced Binary Tree](../problems/0110-balanced-binary-tree/README.md) (Easy)
+- 111. [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) (Easy)
+- 112. [Path Sum](../problems/0112-path-sum/README.md) (Easy)
+- 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
+- 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 
 ## bit-manipulation
 
@@ -134,6 +148,9 @@ Topics are LeetCode's own tags.
 - 102. [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) (Medium)
 - 103. [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) (Medium)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
+- 107. [Binary Tree Level Order Traversal II](../problems/0107-binary-tree-level-order-traversal-ii/README.md) (Medium)
+- 111. [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) (Easy)
+- 112. [Path Sum](../problems/0112-path-sum/README.md) (Easy)
 
 ## bubble-sort
 
@@ -155,6 +172,11 @@ Topics are LeetCode's own tags.
 - 100. [Same Tree](../problems/0100-same-tree/README.md) (Easy)
 - 101. [Symmetric Tree](../problems/0101-symmetric-tree/README.md) (Easy)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
+- 110. [Balanced Binary Tree](../problems/0110-balanced-binary-tree/README.md) (Easy)
+- 111. [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) (Easy)
+- 112. [Path Sum](../problems/0112-path-sum/README.md) (Easy)
+- 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
+- 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 
 ## design
 
@@ -165,6 +187,9 @@ Topics are LeetCode's own tags.
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
 - 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 - 53. [Maximum Subarray](../problems/0053-maximum-subarray/README.md) (Medium)
+- 105. [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) (Medium)
+- 106. [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) (Medium)
+- 108. [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) (Easy)
 
 ## doubly-linked-list
 
@@ -214,6 +239,8 @@ Topics are LeetCode's own tags.
 - 49. [Group Anagrams](../problems/0049-group-anagrams/README.md) (Medium)
 - 73. [Set Matrix Zeroes](../problems/0073-set-matrix-zeroes/README.md) (Medium)
 - 76. [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) (Hard)
+- 105. [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) (Medium)
+- 106. [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## heap-priority-queue
@@ -237,6 +264,7 @@ Topics are LeetCode's own tags.
 - 83. [Remove Duplicates from Sorted List](../problems/0083-remove-duplicates-from-sorted-list/README.md) (Easy)
 - 86. [Partition List](../problems/0086-partition-list/README.md) (Medium)
 - 92. [Reverse Linked List II](../problems/0092-reverse-linked-list-ii/README.md) (Medium)
+- 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## manacher
@@ -350,6 +378,7 @@ Topics are LeetCode's own tags.
 - 84. [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) (Hard)
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
+- 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 
 ## string
 
@@ -403,6 +432,15 @@ Topics are LeetCode's own tags.
 - 102. [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) (Medium)
 - 103. [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) (Medium)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
+- 105. [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) (Medium)
+- 106. [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) (Medium)
+- 107. [Binary Tree Level Order Traversal II](../problems/0107-binary-tree-level-order-traversal-ii/README.md) (Medium)
+- 108. [Convert Sorted Array to Binary Search Tree](../problems/0108-convert-sorted-array-to-binary-search-tree/README.md) (Easy)
+- 110. [Balanced Binary Tree](../problems/0110-balanced-binary-tree/README.md) (Easy)
+- 111. [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) (Easy)
+- 112. [Path Sum](../problems/0112-path-sum/README.md) (Easy)
+- 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
+- 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 
 ## trie
 

@@ -1,0 +1,39 @@
+{
+  "id": 108,
+  "slug": "convert-sorted-array-to-binary-search-tree",
+  "title": "Convert Sorted Array to Binary Search Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-build",
+    "divide-and-conquer",
+    "balanced-bst"
+  ],
+  "signature": {
+    "name": "sortedArrayToBST",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "TreeNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "middle_as_root",
+      "name": "The middle element becomes the root, recursively",
+      "time": "O(n)",
+      "space": "O(log n) stack"
+    }
+  ]
+}

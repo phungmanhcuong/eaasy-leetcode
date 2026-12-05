@@ -1,0 +1,43 @@
+{
+  "id": 111,
+  "slug": "minimum-depth-of-binary-tree",
+  "title": "Minimum Depth of Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-by-level",
+    "tree-recursion-bottom-up",
+    "shortest-path-unweighted"
+  ],
+  "signature": {
+    "name": "minDepth",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_first_leaf",
+      "name": "Breadth-first: stop at the first leaf",
+      "time": "O(n), often far less",
+      "space": "O(w)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion, with care for one-child nodes",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

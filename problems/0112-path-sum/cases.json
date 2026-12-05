@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 4, 8, 11, null, 13, 4, 7, 2, null, null, null, 1], 22], "expected": true},
+    {"name": "example 2", "args": [[1, 2, 3], 5], "expected": false},
+    {"name": "example 3, empty tree and target 0", "args": [[], 0], "expected": false},
+    {"name": "one node, equal", "args": [[7], 7], "expected": true},
+    {"name": "one node, different", "args": [[7], 8], "expected": false},
+    {"name": "the sum is reached at an inner node, not at a leaf", "args": [[1, 2], 1], "expected": false},
+    {"name": "path must end at a leaf", "args": [[1, 2, null, 3], 3], "expected": false},
+    {"name": "negative values", "args": [[-2, null, -3], -5], "expected": true},
+    {"name": "passing the target and coming back with negatives", "args": [[1, -2, 3], -1], "expected": true},
+    {"name": "target 0 with a non-empty tree", "args": [[0], 0], "expected": true},
+    {"name": "right branch", "args": [[1, 2, 3], 4], "expected": true},
+    {"name": "no early stop when the sum overshoots", "args": [[10, 5, null, -20], -5], "expected": true}
+  ]
+}

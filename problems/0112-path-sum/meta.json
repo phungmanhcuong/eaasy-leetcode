@@ -1,0 +1,46 @@
+{
+  "id": 112,
+  "slug": "path-sum",
+  "title": "Path Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-top-down",
+    "root-to-leaf-path"
+  ],
+  "signature": {
+    "name": "hasPathSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "targetSum",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion: subtract the node's value on the way down",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "iterative",
+      "name": "Loop with a stack of (node, remaining sum)",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

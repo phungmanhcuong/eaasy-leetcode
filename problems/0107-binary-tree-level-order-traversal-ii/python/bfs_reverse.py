@@ -1,0 +1,8 @@
+class Solution:
+    def levelOrderBottom(self, root: Optional[TreeNode]) -> List[List[int]]:
+        res = []
+        level = [root] if root else []
+        while level:
+            res.append([node.val for node in level])
+            level = [child for node in level for child in (node.left, node.right) if child]
+        return res[::-1]  # top-down levels, turned around once at the end
