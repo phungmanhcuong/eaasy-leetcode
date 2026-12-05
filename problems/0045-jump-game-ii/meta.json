@@ -1,0 +1,42 @@
+{
+  "id": 45,
+  "slug": "jump-game-ii",
+  "title": "Jump Game II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-reach",
+    "bfs-by-level",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "jump",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_levels",
+      "name": "Greedy: jump when the current reach is used up",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp",
+      "name": "Fewest jumps to each index",
+      "time": "O(n^2) worst case",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 3, 1, 1, 4]], "expected": 2},
+    {"name": "example 2", "args": [[2, 3, 0, 1, 4]], "expected": 2},
+    {"name": "one cell, already there", "args": [[0]], "expected": 0},
+    {"name": "two cells", "args": [[1, 0]], "expected": 1},
+    {"name": "one big jump", "args": [[5, 1, 1, 1, 1]], "expected": 1},
+    {"name": "all ones", "args": [[1, 1, 1, 1]], "expected": 3},
+    {"name": "the longest first jump is not the best", "args": [[3, 4, 1, 1, 1, 1, 0]], "expected": 3},
+    {"name": "jump lands exactly on the end", "args": [[2, 1, 1]], "expected": 1},
+    {"name": "reach far beyond the end", "args": [[10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]], "expected": 1},
+    {"name": "zeros that are jumped over", "args": [[4, 0, 0, 0, 2, 0, 1]], "expected": 2},
+    {"name": "seven cells", "args": [[1, 2, 1, 1, 1]], "expected": 3}
+  ]
+}

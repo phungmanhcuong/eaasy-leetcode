@@ -1,0 +1,49 @@
+{
+  "id": 46,
+  "slug": "permutations",
+  "title": "Permutations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "permutations",
+    "swap-in-place"
+  ],
+  "signature": {
+    "name": "permute",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "colsize": "size_1",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_used",
+      "name": "Backtracking with a used[] array",
+      "time": "O(n * n!)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "swap_in_place",
+      "name": "Backtracking by swapping in place",
+      "time": "O(n * n!)",
+      "space": "O(n) stack"
+    },
+    {
+      "file": "next_permutation",
+      "name": "Sort, then step with next-permutation",
+      "time": "O(n * n!)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

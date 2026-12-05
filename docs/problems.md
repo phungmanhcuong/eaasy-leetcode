@@ -2,7 +2,7 @@
 
 # Problems by number
 
-48 problems solved.
+57 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -50,6 +50,15 @@
 | 42 | [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) | Hard | Two pointers with running maxima; Highest wall to the left and to the right of each cell; Monotonic stack, fill layer by layer | local tests only |
 | 43 | [Multiply Strings](../problems/0043-multiply-strings/README.md) | Medium | Collect digit products by position, then carry; School method: one shifted row per digit, added up | local tests only |
 | 44 | [Wildcard Matching](../problems/0044-wildcard-matching/README.md) | Hard | Greedy with a return point at the last star; Table over (text position, pattern position), one row kept | local tests only |
+| 45 | [Jump Game II](../problems/0045-jump-game-ii/README.md) | Medium | Greedy: jump when the current reach is used up; Fewest jumps to each index | local tests only |
+| 46 | [Permutations](../problems/0046-permutations/README.md) | Medium | Backtracking with a used[] array; Backtracking by swapping in place; Sort, then step with next-permutation | local tests only |
+| 47 | [Permutations II](../problems/0047-permutations-ii/README.md) | Medium | Sort, backtrack, skip a duplicate whose twin is unused; Backtrack over distinct values with remaining counts | local tests only |
+| 48 | [Rotate Image](../problems/0048-rotate-image/README.md) | Medium | Transpose, then reverse each row; Rotate four cells at a time, ring by ring | local tests only |
+| 49 | [Group Anagrams](../problems/0049-group-anagrams/README.md) | Medium | Group by the sorted letters; Group by the letter counts | local tests only |
+| 50 | [Pow(x, n)](../problems/0050-powx-n/README.md) | Medium | Square and multiply, bit by bit; Recursion on n / 2 | local tests only |
+| 53 | [Maximum Subarray](../problems/0053-maximum-subarray/README.md) | Medium | Kadane: best sum ending at each index; Prefix sums: current prefix minus the smallest earlier prefix; Divide and conquer with four values per segment | local tests only |
+| 54 | [Spiral Matrix](../problems/0054-spiral-matrix/README.md) | Medium | Four boundaries that move inwards; Walk with a direction vector and shrinking run lengths | local tests only |
+| 55 | [Jump Game](../problems/0055-jump-game/README.md) | Medium | Greedy: furthest index reachable so far; From the back: move the goal to the last good index | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |

@@ -1,0 +1,41 @@
+{
+  "id": 55,
+  "slug": "jump-game",
+  "title": "Jump Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-reach",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "canJump",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_reach",
+      "name": "Greedy: furthest index reachable so far",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "backward_goal",
+      "name": "From the back: move the goal to the last good index",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "check": "any_order_deep",
+  "cases": [
+    {"name": "example 1", "args": [["eat", "tea", "tan", "ate", "nat", "bat"]], "expected": [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]},
+    {"name": "example 2, one empty string", "args": [[""]], "expected": [[""]]},
+    {"name": "example 3, one letter", "args": [["a"]], "expected": [["a"]]},
+    {"name": "equal strings stay as separate entries", "args": [["ab", "ab", "ba"]], "expected": [["ab", "ab", "ba"]]},
+    {"name": "several empty strings", "args": [["", "", "a"]], "expected": [["", ""], ["a"]]},
+    {"name": "same letters, different counts", "args": [["aab", "abb", "aba"]], "expected": [["aab", "aba"], ["abb"]]},
+    {"name": "no anagrams at all", "args": [["abc", "def", "ghi"]], "expected": [["abc"], ["def"], ["ghi"]]},
+    {"name": "different lengths", "args": [["a", "aa", "aaa"]], "expected": [["a"], ["aa"], ["aaa"]]},
+    {"name": "counts above nine (a naive digit key would collide)", "args": [["bbbbbbbbbbb", "abbbbbbbbbb", "bbbbbbbbbba", "aaaaaaaaaaab"]], "expected": [["bbbbbbbbbbb"], ["abbbbbbbbbb", "bbbbbbbbbba"], ["aaaaaaaaaaab"]]}
+  ]
+}

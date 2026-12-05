@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[1, 1, 2]], "expected": [[1, 1, 2], [1, 2, 1], [2, 1, 1]]},
+    {"name": "example 2, no duplicates", "args": [[1, 2, 3]], "expected": [[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]},
+    {"name": "all equal", "args": [[2, 2, 2]], "expected": [[2, 2, 2]]},
+    {"name": "one value", "args": [[1]], "expected": [[1]]},
+    {"name": "two pairs", "args": [[1, 1, 2, 2]], "expected": [[1, 1, 2, 2], [1, 2, 1, 2], [1, 2, 2, 1], [2, 1, 1, 2], [2, 1, 2, 1], [2, 2, 1, 1]]},
+    {"name": "unsorted input with duplicates", "args": [[3, 3, 0, 3]], "expected": [[0, 3, 3, 3], [3, 0, 3, 3], [3, 3, 0, 3], [3, 3, 3, 0]]},
+    {"name": "duplicates not adjacent in the input", "args": [[2, 1, 2]], "expected": [[1, 2, 2], [2, 1, 2], [2, 2, 1]]},
+    {"name": "negatives", "args": [[-1, -1, 0]], "expected": [[-1, -1, 0], [-1, 0, -1], [0, -1, -1]]}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 50,
+  "slug": "powx-n",
+  "title": "Pow(x, n)",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "recursion"
+  ],
+  "patterns": [
+    "doubling",
+    "fast-exponentiation",
+    "divide-and-conquer"
+  ],
+  "signature": {
+    "name": "myPow",
+    "params": [
+      {
+        "name": "x",
+        "type": "double"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Square and multiply, bit by bit",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion on n / 2",
+      "time": "O(log n)",
+      "space": "O(log n) stack"
+    }
+  ]
+}

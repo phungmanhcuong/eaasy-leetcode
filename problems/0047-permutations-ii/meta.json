@@ -1,0 +1,44 @@
+{
+  "id": 47,
+  "slug": "permutations-ii",
+  "title": "Permutations II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "sorting"
+  ],
+  "patterns": [
+    "backtracking",
+    "permutations",
+    "skip-duplicates"
+  ],
+  "signature": {
+    "name": "permuteUnique",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "colsize": "size_1",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_skip",
+      "name": "Sort, backtrack, skip a duplicate whose twin is unused",
+      "time": "O(n * n!) worst case",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "backtracking_counts",
+      "name": "Backtrack over distinct values with remaining counts",
+      "time": "O(n * results)",
+      "space": "O(n) besides the output"
+    }
+  ]
+}

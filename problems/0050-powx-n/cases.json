@@ -1,0 +1,19 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [2.0, 10], "expected": 1024.0},
+    {"name": "example 2", "args": [2.1, 3], "expected": 9.261},
+    {"name": "example 3, negative exponent", "args": [2.0, -2], "expected": 0.25},
+    {"name": "exponent 0", "args": [5.5, 0], "expected": 1.0},
+    {"name": "exponent 1", "args": [-3.0, 1], "expected": -3.0},
+    {"name": "negative base, odd exponent", "args": [-2.0, 3], "expected": -8.0},
+    {"name": "negative base, even exponent", "args": [-2.0, 4], "expected": 16.0},
+    {"name": "smallest exponent (its negation does not fit in int)", "args": [1.0, -2147483648], "expected": 1.0},
+    {"name": "smallest exponent, base -1", "args": [-1.0, -2147483648], "expected": 1.0},
+    {"name": "largest exponent, base -1", "args": [-1.0, 2147483647], "expected": -1.0},
+    {"name": "base 0", "args": [0.0, 5], "expected": 0.0},
+    {"name": "underflow to 0", "args": [0.5, 2147483647], "expected": 0.0},
+    {"name": "small base, large negative exponent stays finite", "args": [2.0, -30], "expected": 9.313225746154785e-10},
+    {"name": "odd exponent", "args": [3.0, 5], "expected": 243.0}
+  ]
+}

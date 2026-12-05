@@ -1,0 +1,44 @@
+{
+  "id": 54,
+  "slug": "spiral-matrix",
+  "title": "Spiral Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "matrix-traversal",
+    "boundary-shrinking",
+    "direction-vectors"
+  ],
+  "signature": {
+    "name": "spiralOrder",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "size": "size_1 * col_size_1",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_boundaries",
+      "name": "Four boundaries that move inwards",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "direction_steps",
+      "name": "Walk with a direction vector and shrinking run lengths",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

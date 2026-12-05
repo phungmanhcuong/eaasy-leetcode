@@ -1,0 +1,46 @@
+{
+  "id": 48,
+  "slug": "rotate-image",
+  "title": "Rotate Image",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "matrix"
+  ],
+  "patterns": [
+    "matrix-transform",
+    "transpose-and-reflect",
+    "four-way-cycle",
+    "in-place-array"
+  ],
+  "signature": {
+    "name": "rotate",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "transpose_reverse",
+      "name": "Transpose, then reverse each row",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    },
+    {
+      "file": "four_way_swap",
+      "name": "Rotate four cells at a time, ring by ring",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

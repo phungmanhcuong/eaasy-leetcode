@@ -1,0 +1,43 @@
+{
+  "id": 49,
+  "slug": "group-anagrams",
+  "title": "Group Anagrams",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-map-grouping",
+    "canonical-key"
+  ],
+  "signature": {
+    "name": "groupAnagrams",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_key",
+      "name": "Group by the sorted letters",
+      "time": "O(n * k log k)",
+      "space": "O(n * k)"
+    },
+    {
+      "file": "count_key",
+      "name": "Group by the letter counts",
+      "time": "O(n * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

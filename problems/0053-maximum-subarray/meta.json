@@ -1,0 +1,49 @@
+{
+  "id": 53,
+  "slug": "maximum-subarray",
+  "title": "Maximum Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane",
+    "linear-dp",
+    "divide-and-conquer",
+    "prefix-sum"
+  ],
+  "signature": {
+    "name": "maxSubArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kadane",
+      "name": "Kadane: best sum ending at each index",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_min",
+      "name": "Prefix sums: current prefix minus the smallest earlier prefix",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "divide_conquer",
+      "name": "Divide and conquer with four values per segment",
+      "time": "O(n)",
+      "space": "O(log n) stack"
+    }
+  ]
+}
