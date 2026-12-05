@@ -1,0 +1,40 @@
+{
+  "id": 1318,
+  "slug": "minimum-flips-to-make-a-or-b-equal-to-c",
+  "title": "Minimum Flips to Make a OR b Equal to c",
+  "difficulty": "Medium",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-by-bit-case-analysis"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_bit",
+      "name": "Look at each bit: if c's bit is 1, need one flip when both a and b are 0; if c's bit is 0, flip every 1 in a and b",
+      "time": "O(bits)",
+      "space": "O(1)"
+    }
+  ]
+}

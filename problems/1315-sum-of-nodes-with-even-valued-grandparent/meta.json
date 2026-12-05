@@ -1,0 +1,35 @@
+{
+  "id": 1315,
+  "slug": "sum-of-nodes-with-even-valued-grandparent",
+  "title": "Sum of Nodes with Even-Valued Grandparent",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "pass-parent-and-grandparent-down"
+  ],
+  "signature": {
+    "name": "sumEvenGrandparent",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "carry_ancestors",
+      "name": "Walk the tree carrying the parent's and grandparent's values; add the node when the grandparent is even",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

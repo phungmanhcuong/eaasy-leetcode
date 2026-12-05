@@ -1,0 +1,39 @@
+{
+  "id": 1314,
+  "slug": "matrix-block-sum",
+  "title": "Matrix Block Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-prefix-sums",
+    "clamped-rectangle-sum"
+  ],
+  "signature": {
+    "name": "matrixBlockSum",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_sums",
+      "name": "Build 2D prefix sums once; each block sum is one rectangle query with its corners clamped to the grid",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

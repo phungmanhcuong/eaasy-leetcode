@@ -1,0 +1,11 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [2], "expected": [1, 1]},
+    {"name": "example 2", "args": [11], "expected": [2, 9]},
+    {"name": "ten", "args": [10], "expected": [1, 9]},
+    {"name": "a round hundred", "args": [100], "expected": [1, 99]},
+    {"name": "zeros inside", "args": [1010], "expected": [11, 999]},
+    {"name": "large", "args": [10000], "expected": [1, 9999]}
+  ]
+}

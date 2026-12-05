@@ -1,0 +1,32 @@
+{
+  "id": 1313,
+  "slug": "decompress-run-length-encoded-list",
+  "title": "Decompress Run-Length Encoded List",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "run-length-decoding"
+  ],
+  "signature": {
+    "name": "decompressRLElist",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expand_pairs",
+      "name": "Read the array two numbers at a time: (count, value), and write value count times",
+      "time": "O(output size)",
+      "space": "O(output size)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 1316,
+  "slug": "distinct-echo-substrings",
+  "title": "Distinct Echo Substrings",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "trie",
+    "rolling-hash",
+    "suffix-array",
+    "hash-function",
+    "suffix-automaton",
+    "suffix-tree"
+  ],
+  "patterns": [
+    "rolling-hash-substring-comparison",
+    "distinct-strings-in-a-set"
+  ],
+  "signature": {
+    "name": "distinctEchoSubstrings",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rolling_hash_pairs",
+      "name": "For every start and half-length compare the two halves with prefix hashes; store distinct echo strings by hash",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "direct_compare",
+      "name": "Compare the two halves directly and keep the distinct strings in a set",
+      "time": "O(n^3)",
+      "space": "O(n^2)",
+      "judge": "slow"
+    }
+  ]
+}

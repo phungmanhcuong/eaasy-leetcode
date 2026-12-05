@@ -1,0 +1,39 @@
+{
+  "id": 1310,
+  "slug": "xor-queries-of-a-subarray",
+  "title": "XOR Queries of a Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-xor",
+    "range-query-in-constant-time"
+  ],
+  "signature": {
+    "name": "xorQueries",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_xor",
+      "name": "Keep prefix XORs; the XOR of a range is the XOR of two prefixes",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

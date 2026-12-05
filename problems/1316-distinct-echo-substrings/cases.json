@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcabcabc"], "expected": 3},
+    {"name": "example 2", "args": ["leetcodeleetcode"], "expected": 2},
+    {"name": "one letter", "args": ["a"], "expected": 0},
+    {"name": "all equal", "args": ["aaaa"], "expected": 2},
+    {"name": "no echo", "args": ["abcd"], "expected": 0},
+    {"name": "overlapping echoes", "args": ["abab"], "expected": 1},
+    {"name": "several sizes", "args": ["aabaab"], "expected": 2}
+  ]
+}

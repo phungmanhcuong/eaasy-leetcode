@@ -2,7 +2,7 @@
 
 # Problems by number
 
-999 problems solved.
+1009 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1005,3 +1005,13 @@
 | 1306 | [Jump Game III](../problems/1306-jump-game-iii/README.md) | Medium | BFS from the start index; from i you can go to i + arr[i] or i - arr[i]; stop when a zero is reached | local tests only |
 | 1307 | [Verbal Arithmetic Puzzle](../problems/1307-verbal-arithmetic-puzzle/README.md) | Hard | Give every letter a weight (its place values in the words minus in the result); find distinct digits making the weighted sum zero, pruning when the rest cannot cancel the sum | local tests only |
 | 1309 | [Decrypt String from Alphabet to Integer Mapping](../problems/1309-decrypt-string-from-alphabet-to-integer-mapping/README.md) | Easy | Scan left to right: if a '#' follows two characters later, read two digits, otherwise one | local tests only |
+| 1310 | [XOR Queries of a Subarray](../problems/1310-xor-queries-of-a-subarray/README.md) | Medium | Keep prefix XORs; the XOR of a range is the XOR of two prefixes | local tests only |
+| 1311 | [Get Watched Videos by Your Friends](../problems/1311-get-watched-videos-by-your-friends/README.md) | Medium | BFS from you to find the friends at exactly the given level; count their videos and sort by (count, name) | local tests only |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](../problems/1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | Insertions needed = length - longest palindromic subsequence, which is the LCS of the string and its reverse; Interval DP: equal ends cost nothing, otherwise insert a copy of one end | local tests only |
+| 1313 | [Decompress Run-Length Encoded List](../problems/1313-decompress-run-length-encoded-list/README.md) | Easy | Read the array two numbers at a time: (count, value), and write value count times | local tests only |
+| 1314 | [Matrix Block Sum](../problems/1314-matrix-block-sum/README.md) | Medium | Build 2D prefix sums once; each block sum is one rectangle query with its corners clamped to the grid | local tests only |
+| 1315 | [Sum of Nodes with Even-Valued Grandparent](../problems/1315-sum-of-nodes-with-even-valued-grandparent/README.md) | Medium | Walk the tree carrying the parent's and grandparent's values; add the node when the grandparent is even | local tests only |
+| 1316 | [Distinct Echo Substrings](../problems/1316-distinct-echo-substrings/README.md) | Hard | For every start and half-length compare the two halves with prefix hashes; store distinct echo strings by hash; Compare the two halves directly and keep the distinct strings in a set | local tests only |
+| 1317 | [Convert Integer to the Sum of Two No-Zero Integers](../problems/1317-convert-integer-to-the-sum-of-two-no-zero-integers/README.md) | Easy | Try a = 1, 2, ...; return the first split where neither a nor n - a contains a zero | local tests only |
+| 1318 | [Minimum Flips to Make a OR b Equal to c](../problems/1318-minimum-flips-to-make-a-or-b-equal-to-c/README.md) | Medium | Look at each bit: if c's bit is 1, need one flip when both a and b are 0; if c's bit is 0, flip every 1 in a and b | local tests only |
+| 1319 | [Number of Operations to Make Network Connected](../problems/1319-number-of-operations-to-make-network-connected/README.md) | Medium | If there are fewer than n - 1 cables it is impossible; otherwise the answer is (number of connected groups) - 1 | local tests only |

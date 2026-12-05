@@ -1,0 +1,50 @@
+{
+  "id": 1311,
+  "slug": "get-watched-videos-by-your-friends",
+  "title": "Get Watched Videos by Your Friends",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "bfs-to-exact-distance",
+    "count-then-sort-by-two-keys"
+  ],
+  "signature": {
+    "name": "watchedVideosByFriends",
+    "params": [
+      {
+        "name": "watchedVideos",
+        "type": "list<list<string>>"
+      },
+      {
+        "type": "integer[][]",
+        "name": "friends"
+      },
+      {
+        "type": "integer",
+        "name": "id"
+      },
+      {
+        "type": "integer",
+        "name": "level"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "bfs_level_then_sort",
+      "name": "BFS from you to find the friends at exactly the given level; count their videos and sort by (count, name)",
+      "time": "O(n + e + V log V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1312,
+  "slug": "minimum-insertion-steps-to-make-a-string-palindrome",
+  "title": "Minimum Insertion Steps to Make a String Palindrome",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp-on-a-string",
+    "n-minus-longest-palindromic-subsequence"
+  ],
+  "signature": {
+    "name": "minInsertions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lps_via_lcs",
+      "name": "Insertions needed = length - longest palindromic subsequence, which is the LCS of the string and its reverse",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "interval_dp",
+      "name": "Interval DP: equal ends cost nothing, otherwise insert a copy of one end",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}
