@@ -1,0 +1,37 @@
+{
+  "id": 1486,
+  "slug": "xor-operation-in-an-array",
+  "title": "XOR Operation in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "simulate-xor"
+  ],
+  "signature": {
+    "name": "xorOperation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_all",
+      "name": "XOR the n numbers start, start + 2, start + 4, …",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

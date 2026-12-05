@@ -1,0 +1,36 @@
+{
+  "id": 1488,
+  "slug": "avoid-flood-in-the-city",
+  "title": "Avoid Flood in The City",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-sorted-dry-days"
+  ],
+  "signature": {
+    "name": "avoidFlood",
+    "params": [
+      {
+        "name": "rains",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dry_days_sorted",
+      "name": "Keep the dry days in a sorted set; when a full lake gets rain again, dry it on the first dry day after its last rain",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1135 problems solved.
+1147 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1141,3 +1141,15 @@
 | 1471 | [The k Strongest Values in an Array](../problems/1471-the-k-strongest-values-in-an-array/README.md) | Medium | Sort, find the median, then take from both ends with two pointers: the end farther from the median is stronger | local tests only |
 | 1472 | [Design Browser History](../problems/1472-design-browser-history/README.md) | Medium | Keep the pages in a list with a current position and a last-valid position; visiting cuts off the forward history | local tests only |
 | 1473 | [Paint House III](../problems/1473-paint-house-iii/README.md) | Hard | cost[colour][groups] after each house; a house with the same colour as the previous keeps the group count, a different colour adds one | local tests only |
+| 1475 | [Final Prices With a Special Discount in a Shop](../problems/1475-final-prices-with-a-special-discount-in-a-shop/README.md) | Easy | Keep a stack of items still waiting for their discount; a new price pays the discount for every waiting item that costs at least as much | local tests only |
+| 1476 | [Subrectangle Queries](../problems/1476-subrectangle-queries/README.md) | Medium | Do not change the grid; keep a list of updates and, when reading a cell, use the newest update that covers it | local tests only |
+| 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](../problems/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/README.md) | Medium | Slide a window to find every subarray with sum target; remember the shortest one ending at or before each index; pair each new one with the best one that ends before it starts | local tests only |
+| 1478 | [Allocate Mailboxes](../problems/1478-allocate-mailboxes/README.md) | Hard | Sort the houses; one mailbox for a block of houses goes at the block's median; best[i][k] = cheapest way to serve the first i houses with k mailboxes | local tests only |
+| 1480 | [Running Sum of 1d Array](../problems/1480-running-sum-of-1d-array/README.md) | Easy | Each output value is the previous output value plus the current number | local tests only |
+| 1481 | [Least Number of Unique Integers after K Removals](../problems/1481-least-number-of-unique-integers-after-k-removals/README.md) | Medium | Count each number; remove whole groups starting with the rarest numbers while k allows | local tests only |
+| 1482 | [Minimum Number of Days to Make m Bouquets](../problems/1482-minimum-number-of-days-to-make-m-bouquets/README.md) | Medium | Binary search the day; on a given day, walk the garden counting bloomed runs of k flowers; check whether m bouquets fit | local tests only |
+| 1483 | [Kth Ancestor of a Tree Node](../problems/1483-kth-ancestor-of-a-tree-node/README.md) | Hard | Store each node's 2^j-th ancestor for every j; answer a query by jumping along the set bits of k | local tests only |
+| 1486 | [XOR Operation in an Array](../problems/1486-xor-operation-in-an-array/README.md) | Easy | XOR the n numbers start, start + 2, start + 4, … | local tests only |
+| 1487 | [Making File Names Unique](../problems/1487-making-file-names-unique/README.md) | Medium | Map each name to the next suffix number to try; for a taken name, count up from there until name(k) is free, and remember where you stopped | local tests only |
+| 1488 | [Avoid Flood in The City](../problems/1488-avoid-flood-in-the-city/README.md) | Medium | Keep the dry days in a sorted set; when a full lake gets rain again, dry it on the first dry day after its last rain | local tests only |
+| 1489 | [Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](../problems/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/README.md) | Hard | Find the MST weight; an edge is critical if leaving it out makes the MST heavier (or impossible); otherwise it is pseudo-critical if forcing it in keeps the MST weight | local tests only |

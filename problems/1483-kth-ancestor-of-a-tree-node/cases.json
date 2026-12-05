@@ -1,0 +1,91 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "TreeAncestor",
+        "getKthAncestor",
+        "getKthAncestor",
+        "getKthAncestor"
+      ],
+      "args": [
+        [
+          7,
+          [
+            -1,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2
+          ]
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "expected": [
+        null,
+        1,
+        0,
+        -1
+      ]
+    },
+    {
+      "name": "a long chain",
+      "ops": [
+        "TreeAncestor",
+        "getKthAncestor",
+        "getKthAncestor",
+        "getKthAncestor",
+        "getKthAncestor"
+      ],
+      "args": [
+        [
+          6,
+          [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        null,
+        0,
+        2,
+        -1,
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 1476,
+  "slug": "subrectangle-queries",
+  "title": "Subrectangle Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "design",
+    "matrix"
+  ],
+  "patterns": [
+    "log-of-updates-checked-newest-first",
+    "design"
+  ],
+  "signature": {
+    "classname": "SubrectangleQueries",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[][]",
+          "name": "rectangle"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "row1"
+          },
+          {
+            "type": "integer",
+            "name": "col1"
+          },
+          {
+            "type": "integer",
+            "name": "row2"
+          },
+          {
+            "type": "integer",
+            "name": "col2"
+          },
+          {
+            "type": "integer",
+            "name": "newValue"
+          }
+        ],
+        "name": "updateSubrectangle",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "row"
+          },
+          {
+            "type": "integer",
+            "name": "col"
+          }
+        ],
+        "name": "getValue",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "update_log",
+      "name": "Do not change the grid; keep a list of updates and, when reading a cell, use the newest update that covers it",
+      "time": "O(1) update, O(updates) read",
+      "space": "O(updates)"
+    }
+  ]
+}

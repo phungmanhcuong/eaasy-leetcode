@@ -1,0 +1,34 @@
+{
+  "id": 1487,
+  "slug": "making-file-names-unique",
+  "title": "Making File Names Unique",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "next-free-suffix-per-name"
+  ],
+  "signature": {
+    "name": "getFolderNames",
+    "params": [
+      {
+        "name": "names",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "next_suffix_map",
+      "name": "Map each name to the next suffix number to try; for a taken name, count up from there until name(k) is free, and remember where you stopped",
+      "time": "O(n + total suffix tries)",
+      "space": "O(n)"
+    }
+  ]
+}

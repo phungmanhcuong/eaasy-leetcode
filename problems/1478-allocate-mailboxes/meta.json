@@ -1,0 +1,40 @@
+{
+  "id": 1478,
+  "slug": "allocate-mailboxes",
+  "title": "Allocate Mailboxes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "median-minimises-distance",
+    "partition-dp"
+  ],
+  "signature": {
+    "name": "minDistance",
+    "params": [
+      {
+        "name": "houses",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_groups_with_median",
+      "name": "Sort the houses; one mailbox for a block of houses goes at the block's median; best[i][k] = cheapest way to serve the first i houses with k mailboxes",
+      "time": "O(n^2 * k)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1480,
+  "slug": "running-sum-of-1d-array",
+  "title": "Running Sum of 1d Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum"
+  ],
+  "signature": {
+    "name": "runningSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "running_total",
+      "name": "Each output value is the previous output value plus the current number",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

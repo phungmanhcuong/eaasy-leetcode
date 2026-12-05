@@ -1,0 +1,41 @@
+{
+  "id": 1482,
+  "slug": "minimum-number-of-days-to-make-m-bouquets",
+  "title": "Minimum Number of Days to Make m Bouquets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minDays",
+    "params": [
+      {
+        "name": "bloomDay",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_the_day",
+      "name": "Binary search the day; on a given day, walk the garden counting bloomed runs of k flowers; check whether m bouquets fit",
+      "time": "O(n log(max day))",
+      "space": "O(1)"
+    }
+  ]
+}

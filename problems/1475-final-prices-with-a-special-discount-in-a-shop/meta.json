@@ -1,0 +1,34 @@
+{
+  "id": 1475,
+  "slug": "final-prices-with-a-special-discount-in-a-shop",
+  "title": "Final Prices With a Special Discount in a Shop",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "next-smaller-or-equal-with-a-stack"
+  ],
+  "signature": {
+    "name": "finalPrices",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_waiting",
+      "name": "Keep a stack of items still waiting for their discount; a new price pays the discount for every waiting item that costs at least as much",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

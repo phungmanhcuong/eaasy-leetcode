@@ -1,0 +1,40 @@
+{
+  "id": 1481,
+  "slug": "least-number-of-unique-integers-after-k-removals",
+  "title": "Least Number of Unique Integers after K Removals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "remove-the-rarest-first"
+  ],
+  "signature": {
+    "name": "findLeastNumOfUniqueInts",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rarest_first",
+      "name": "Count each number; remove whole groups starting with the rarest numbers while k allows",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

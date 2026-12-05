@@ -1,0 +1,9 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [5, [[0, 1, 1], [1, 2, 1], [2, 3, 2], [0, 3, 2], [0, 4, 3], [3, 4, 3], [1, 4, 6]]], "expected": [[0, 1], [2, 3, 4, 5]]},
+    {"name": "example 2", "args": [4, [[0, 1, 1], [1, 2, 1], [2, 3, 1], [0, 3, 1]]], "expected": [[], [0, 1, 2, 3]]},
+    {"name": "a tree: every edge is critical", "args": [3, [[0, 1, 5], [1, 2, 7]]], "expected": [[0, 1], []]},
+    {"name": "a heavy extra edge", "args": [3, [[0, 1, 1], [1, 2, 1], [0, 2, 5]]], "expected": [[0, 1], []]}
+  ]
+}

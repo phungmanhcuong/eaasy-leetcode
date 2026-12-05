@@ -1,0 +1,43 @@
+{
+  "id": 1489,
+  "slug": "find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree",
+  "title": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "union-find",
+    "graph",
+    "sorting",
+    "minimum-spanning-tree",
+    "strongly-connected-component",
+    "prims-algorithm",
+    "kruskals-algorithm",
+    "boruvkas-algorithm"
+  ],
+  "patterns": [
+    "kruskal-with-forced-and-banned-edges"
+  ],
+  "signature": {
+    "name": "findCriticalAndPseudoCriticalEdges",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kruskal_each_edge",
+      "name": "Find the MST weight; an edge is critical if leaving it out makes the MST heavier (or impossible); otherwise it is pseudo-critical if forcing it in keeps the MST weight",
+      "time": "O(E^2 * α(V))",
+      "space": "O(V + E)"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1483,
+  "slug": "kth-ancestor-of-a-tree-node",
+  "title": "Kth Ancestor of a Tree Node",
+  "difficulty": "Hard",
+  "topics": [
+    "binary-search",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "design",
+    "binary-lifting"
+  ],
+  "patterns": [
+    "binary-lifting"
+  ],
+  "signature": {
+    "classname": "TreeAncestor",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        },
+        {
+          "name": "parent",
+          "type": "integer[]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "node"
+          },
+          {
+            "type": "integer",
+            "name": "k"
+          }
+        ],
+        "name": "getKthAncestor",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "binary_lifting",
+      "name": "Store each node's 2^j-th ancestor for every j; answer a query by jumping along the set bits of k",
+      "time": "O(n log n) to build, O(log n) per query",
+      "space": "O(n log n)"
+    }
+  ]
+}

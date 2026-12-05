@@ -1,0 +1,41 @@
+{
+  "id": 1477,
+  "slug": "find-two-non-overlapping-sub-arrays-each-with-target-sum",
+  "title": "Find Two Non-overlapping Sub-arrays Each With Target Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "best-window-ending-before-each-index",
+    "sliding-window-positive-numbers"
+  ],
+  "signature": {
+    "name": "minSumOfLengths",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_before_and_window",
+      "name": "Slide a window to find every subarray with sum target; remember the shortest one ending at or before each index; pair each new one with the best one that ends before it starts",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
