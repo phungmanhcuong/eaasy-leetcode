@@ -1,0 +1,34 @@
+{
+  "id": 2163,
+  "slug": "minimum-difference-in-sums-after-removal-of-elements",
+  "title": "Minimum Difference in Sums After Removal of Elements",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heaps-for-prefix-and-suffix-best-k"
+  ],
+  "signature": {
+    "name": "minimumDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_heaps",
+      "name": "Pick a cut point; the first part comes from the left of it and should be the n smallest there, the second from the right and should be the n largest there; a max-heap gives the smallest-n sum for every prefix, a min-heap the largest-n sum for every suffix",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

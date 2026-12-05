@@ -1,0 +1,37 @@
+{
+  "id": 2169,
+  "slug": "count-operations-to-obtain-zero",
+  "title": "Count Operations to Obtain Zero",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "euclid-with-division"
+  ],
+  "signature": {
+    "name": "countOperations",
+    "params": [
+      {
+        "name": "num1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "num2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtract_in_bulk",
+      "name": "Subtracting the smaller from the larger again and again is Euclid's algorithm; do many subtractions at once with division and count them",
+      "time": "O(log max)",
+      "space": "O(1)"
+    }
+  ]
+}

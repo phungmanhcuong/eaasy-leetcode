@@ -1,0 +1,36 @@
+{
+  "id": 2171,
+  "slug": "removing-minimum-number-of-magic-beans",
+  "title": "Removing Minimum Number of Magic Beans",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sort-and-try-each-level"
+  ],
+  "signature": {
+    "name": "minimumRemoval",
+    "params": [
+      {
+        "name": "beans",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_level",
+      "name": "Sort the bags; if the bags that stay are cut down to the size of bag i, every smaller bag is emptied; the beans kept are size[i] * (number of bags from i on); remove total minus the best kept",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

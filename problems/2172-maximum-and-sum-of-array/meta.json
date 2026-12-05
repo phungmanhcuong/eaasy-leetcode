@@ -1,0 +1,39 @@
+{
+  "id": 2172,
+  "slug": "maximum-and-sum-of-array",
+  "title": "Maximum AND Sum of Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-slots"
+  ],
+  "signature": {
+    "name": "maximumANDSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "numSlots"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "slot_mask_dp",
+      "name": "Treat each slot as two places (2 * numSlots places, at most 18); dp over the mask of used places: the next number goes into any free place, earning number AND slot",
+      "time": "O(2^(2s) * 2s)",
+      "space": "O(2^(2s))"
+    }
+  ]
+}

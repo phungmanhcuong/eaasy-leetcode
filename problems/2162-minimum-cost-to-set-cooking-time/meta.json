@@ -1,0 +1,45 @@
+{
+  "id": 2162,
+  "slug": "minimum-cost-to-set-cooking-time",
+  "title": "Minimum Cost to Set Cooking Time",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-both-ways-to-write-it"
+  ],
+  "signature": {
+    "name": "minCostSetTime",
+    "params": [
+      {
+        "name": "startAt",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "moveCost"
+      },
+      {
+        "type": "integer",
+        "name": "pushCost"
+      },
+      {
+        "type": "integer",
+        "name": "targetSeconds"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_ways",
+      "name": "A time can be typed as m minutes and s seconds, or as m - 1 minutes and s + 60 seconds; for each way that fits in 4 digits (minutes and seconds at most 99), price the typing and keep the cheaper",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

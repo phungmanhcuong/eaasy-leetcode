@@ -1,0 +1,33 @@
+{
+  "id": 2165,
+  "slug": "smallest-value-of-the-rearranged-number",
+  "title": "Smallest Value of the Rearranged Number",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "sorting"
+  ],
+  "patterns": [
+    "arrange-digits"
+  ],
+  "signature": {
+    "name": "smallestNumber",
+    "params": [
+      {
+        "name": "num",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "arrange_digits",
+      "name": "Positive: digits from small to large, but swap the first non-zero digit to the front; negative: digits from large to small (that is the most negative); zero stays zero",
+      "time": "O(d log d)",
+      "space": "O(d)"
+    }
+  ]
+}

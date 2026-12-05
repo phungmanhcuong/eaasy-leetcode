@@ -1,0 +1,101 @@
+{
+  "id": 2166,
+  "slug": "design-bitset",
+  "title": "Design Bitset",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "design"
+  ],
+  "patterns": [
+    "lazy-flip-flag",
+    "design"
+  ],
+  "signature": {
+    "classname": "Bitset",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "size"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "idx"
+          }
+        ],
+        "name": "fix",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "idx"
+          }
+        ],
+        "name": "unfix",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "flip",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "all",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [],
+        "name": "one",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [],
+        "name": "count",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "toString",
+        "return": {
+          "type": "string"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "flip_flag",
+      "name": "Store the bits and a 'flipped' flag; a bit's real value is stored XOR flipped; keep the count of 1s, so flip just swaps the count with size - count",
+      "time": "O(1) per call, O(size) for toString",
+      "space": "O(size)"
+    }
+  ]
+}

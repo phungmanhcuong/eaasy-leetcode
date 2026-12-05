@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1656 problems solved.
+1668 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1662,3 +1662,15 @@
 | 2157 | [Groups of Strings](../problems/2157-groups-of-strings/README.md) | Hard | Each word is a set of letters (a bitmask); join words whose masks differ by one added or removed letter; for 'replace one letter', join each word to a helper key 'mask with one letter removed', so two words meet there if they share it | local tests only |
 | 2160 | [Minimum Sum of Four Digit Number After Splitting Digits](../problems/2160-minimum-sum-of-four-digit-number-after-splitting-digits/README.md) | Easy | Sort the four digits a <= b <= c <= d; the two smallest go in the tens places: (10a + c) + (10b + d) | local tests only |
 | 2161 | [Partition Array According to Given Pivot](../problems/2161-partition-array-according-to-given-pivot/README.md) | Medium | Collect the numbers smaller than the pivot, equal to it, and bigger than it, each in their original order, and join the three groups | local tests only |
+| 2162 | [Minimum Cost to Set Cooking Time](../problems/2162-minimum-cost-to-set-cooking-time/README.md) | Medium | A time can be typed as m minutes and s seconds, or as m - 1 minutes and s + 60 seconds; for each way that fits in 4 digits (minutes and seconds at most 99), price the typing and keep the cheaper | local tests only |
+| 2163 | [Minimum Difference in Sums After Removal of Elements](../problems/2163-minimum-difference-in-sums-after-removal-of-elements/README.md) | Hard | Pick a cut point; the first part comes from the left of it and should be the n smallest there, the second from the right and should be the n largest there; a max-heap gives the smallest-n sum for every prefix, a min-heap the largest-n sum for every suffix | local tests only |
+| 2164 | [Sort Even and Odd Indices Independently](../problems/2164-sort-even-and-odd-indices-independently/README.md) | Easy | Take the numbers at even places and sort them up; take the numbers at odd places and sort them down; put them back | local tests only |
+| 2165 | [Smallest Value of the Rearranged Number](../problems/2165-smallest-value-of-the-rearranged-number/README.md) | Medium | Positive: digits from small to large, but swap the first non-zero digit to the front; negative: digits from large to small (that is the most negative); zero stays zero | local tests only |
+| 2166 | [Design Bitset](../problems/2166-design-bitset/README.md) | Medium | Store the bits and a 'flipped' flag; a bit's real value is stored XOR flipped; keep the count of 1s, so flip just swaps the count with size - count | local tests only |
+| 2167 | [Minimum Time to Remove All Cars Containing Illegal Goods](../problems/2167-minimum-time-to-remove-all-cars-containing-illegal-goods/README.md) | Hard | Some prefix is removed from the left end (cost 1 each), some suffix from the right end (cost 1 each), and the cars in between one by one (cost 2 each); left[i] = cheapest way to clean cars 0..i using left removals or single removals; add the right end cost (n - 1 - i) and take the minimum | local tests only |
+| 2169 | [Count Operations to Obtain Zero](../problems/2169-count-operations-to-obtain-zero/README.md) | Easy | Subtracting the smaller from the larger again and again is Euclid's algorithm; do many subtractions at once with division and count them | local tests only |
+| 2170 | [Minimum Operations to Make the Array Alternating](../problems/2170-minimum-operations-to-make-the-array-alternating/README.md) | Medium | Even places must all become one value and odd places another, different value; keep the most common value of each group (or its second most common if the two clash); everything else changes | local tests only |
+| 2171 | [Removing Minimum Number of Magic Beans](../problems/2171-removing-minimum-number-of-magic-beans/README.md) | Medium | Sort the bags; if the bags that stay are cut down to the size of bag i, every smaller bag is emptied; the beans kept are size[i] * (number of bags from i on); remove total minus the best kept | local tests only |
+| 2172 | [Maximum AND Sum of Array](../problems/2172-maximum-and-sum-of-array/README.md) | Hard | Treat each slot as two places (2 * numSlots places, at most 18); dp over the mask of used places: the next number goes into any free place, earning number AND slot | local tests only |
+| 2176 | [Count Equal and Divisible Pairs in an Array](../problems/2176-count-equal-and-divisible-pairs-in-an-array/README.md) | Easy | Check every pair i < j: equal values and i * j divisible by k | local tests only |
+| 2177 | [Find Three Consecutive Integers That Sum to a Given Number](../problems/2177-find-three-consecutive-integers-that-sum-to-a-given-number/README.md) | Medium | (x - 1) + x + (x + 1) = 3x, so num must be divisible by 3 and x = num / 3 | local tests only |

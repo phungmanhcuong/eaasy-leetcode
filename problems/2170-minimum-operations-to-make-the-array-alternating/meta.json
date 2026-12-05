@@ -1,0 +1,35 @@
+{
+  "id": 2170,
+  "slug": "minimum-operations-to-make-the-array-alternating",
+  "title": "Minimum Operations to Make the Array Alternating",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "top-two-counts-per-group"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_two_counts",
+      "name": "Even places must all become one value and odd places another, different value; keep the most common value of each group (or its second most common if the two clash); everything else changes",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

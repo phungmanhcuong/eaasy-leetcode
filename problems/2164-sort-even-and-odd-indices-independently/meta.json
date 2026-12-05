@@ -1,0 +1,34 @@
+{
+  "id": 2164,
+  "slug": "sort-even-and-odd-indices-independently",
+  "title": "Sort Even and Odd Indices Independently",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-two-sub-sequences"
+  ],
+  "signature": {
+    "name": "sortEvenOdd",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "sort_each_half",
+      "name": "Take the numbers at even places and sort them up; take the numbers at odd places and sort them down; put them back",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

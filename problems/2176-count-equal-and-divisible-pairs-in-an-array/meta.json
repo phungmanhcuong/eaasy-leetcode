@@ -1,0 +1,36 @@
+{
+  "id": 2176,
+  "slug": "count-equal-and-divisible-pairs-in-an-array",
+  "title": "Count Equal and Divisible Pairs in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "check-every-pair"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_pairs",
+      "name": "Check every pair i < j: equal values and i * j divisible by k",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2167,
+  "slug": "minimum-time-to-remove-all-cars-containing-illegal-goods",
+  "title": "Minimum Time to Remove All Cars Containing Illegal Goods",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "prefix-dp-plus-suffix"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_cost_dp",
+      "name": "Some prefix is removed from the left end (cost 1 each), some suffix from the right end (cost 1 each), and the cars in between one by one (cost 2 each); left[i] = cheapest way to clean cars 0..i using left removals or single removals; add the right end cost (n - 1 - i) and take the minimum",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
