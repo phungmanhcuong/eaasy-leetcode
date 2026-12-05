@@ -1,0 +1,33 @@
+{
+  "id": 1646,
+  "slug": "get-maximum-in-generated-array",
+  "title": "Get Maximum in Generated Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-the-rule"
+  ],
+  "signature": {
+    "name": "getMaximumGenerated",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_array",
+      "name": "Build the array with the given rule (even index: copy, odd index: sum of two) and take the largest value",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1647,
+  "slug": "minimum-deletions-to-make-character-frequencies-unique",
+  "title": "Minimum Deletions to Make Character Frequencies Unique",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-lower-to-the-next-free-count"
+  ],
+  "signature": {
+    "name": "minDeletions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lower_until_free",
+      "name": "Go through the letter counts from largest to smallest; lower each count until it is below the previous one (or 0), counting the deletions",
+      "time": "O(n + 26 log 26)",
+      "space": "O(26)"
+    }
+  ]
+}

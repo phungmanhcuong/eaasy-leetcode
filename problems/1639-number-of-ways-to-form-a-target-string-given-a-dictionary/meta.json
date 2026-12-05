@@ -1,0 +1,39 @@
+{
+  "id": 1639,
+  "slug": "number-of-ways-to-form-a-target-string-given-a-dictionary",
+  "title": "Number of Ways to Form a Target String Given a Dictionary",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "column-letter-counts",
+    "dp-over-target-and-column"
+  ],
+  "signature": {
+    "name": "numWays",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_columns",
+      "name": "Count how many words have each letter in each column; ways[i] = ways to build the first i target letters using the columns seen so far; each column either is skipped or supplies the next letter",
+      "time": "O(columns * target + words * columns)",
+      "space": "O(26 * columns + target)"
+    }
+  ]
+}

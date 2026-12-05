@@ -1,0 +1,38 @@
+{
+  "id": 1632,
+  "slug": "rank-transform-of-a-matrix",
+  "title": "Rank Transform of a Matrix",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "union-find",
+    "graph",
+    "topological-sort",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "process-values-in-order",
+    "union-equal-values-in-a-line"
+  ],
+  "signature": {
+    "name": "matrixRankTransform",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_groups_union",
+      "name": "Handle cells from the smallest value up; equal values in the same row or column must share a rank, so join them with union-find; each group's rank is 1 + the highest rank already used in any of its rows or columns",
+      "time": "O(m * n * log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

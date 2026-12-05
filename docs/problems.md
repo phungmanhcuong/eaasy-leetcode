@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1254 problems solved.
+1266 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1260,3 +1260,15 @@
 | 1629 | [Slowest Key](../problems/1629-slowest-key/README.md) | Easy | Each key's press time is the difference with the previous release time; keep the longest, the larger letter on ties | local tests only |
 | 1630 | [Arithmetic Subarrays](../problems/1630-arithmetic-subarrays/README.md) | Medium | For each query, sort the piece and check that all gaps are equal | local tests only |
 | 1631 | [Path With Minimum Effort](../problems/1631-path-with-minimum-effort/README.md) | Medium | Dijkstra's algorithm where a path's cost is its largest height step instead of a sum; the first time the corner comes off the heap, its effort is the answer | local tests only |
+| 1632 | [Rank Transform of a Matrix](../problems/1632-rank-transform-of-a-matrix/README.md) | Hard | Handle cells from the smallest value up; equal values in the same row or column must share a rank, so join them with union-find; each group's rank is 1 + the highest rank already used in any of its rows or columns | local tests only |
+| 1636 | [Sort Array by Increasing Frequency](../problems/1636-sort-array-by-increasing-frequency/README.md) | Easy | Count each value; sort by (count ascending, value descending) | local tests only |
+| 1637 | [Widest Vertical Area Between Two Points Containing No Points](../problems/1637-widest-vertical-area-between-two-points-containing-no-points/README.md) | Easy | Only x matters; sort the x values and return the largest gap between neighbours | local tests only |
+| 1638 | [Count Substrings That Differ by One Character](../problems/1638-count-substrings-that-differ-by-one-character/README.md) | Medium | For each pair of positions where s and t differ, count the equal letters running left and right; that mismatch is the single difference of (left + 1) * (right + 1) substring pairs | local tests only |
+| 1639 | [Number of Ways to Form a Target String Given a Dictionary](../problems/1639-number-of-ways-to-form-a-target-string-given-a-dictionary/README.md) | Hard | Count how many words have each letter in each column; ways[i] = ways to build the first i target letters using the columns seen so far; each column either is skipped or supplies the next letter | local tests only |
+| 1640 | [Check Array Formation Through Concatenation](../problems/1640-check-array-formation-through-concatenation/README.md) | Easy | Map each piece by its first number; walk arr, find the piece that must start here, and check it matches | local tests only |
+| 1641 | [Count Sorted Vowel Strings](../problems/1641-count-sorted-vowel-strings/README.md) | Medium | A sorted vowel string is fixed by how many of each vowel it has, so count the ways to split n into 5 parts: C(n + 4, 4) | local tests only |
+| 1642 | [Furthest Building You Can Reach](../problems/1642-furthest-building-you-can-reach/README.md) | Medium | Give each climb a ladder at first, keeping ladder climbs in a min-heap; when there are too many, pay the smallest ladder climb with bricks; stop when bricks run out | local tests only |
+| 1643 | [Kth Smallest Instructions](../problems/1643-kth-smallest-instructions/README.md) | Hard | At each step, the strings starting with H number C(h - 1 + v, v); if k fits in that block write H, otherwise skip the block and write V | local tests only |
+| 1646 | [Get Maximum in Generated Array](../problems/1646-get-maximum-in-generated-array/README.md) | Easy | Build the array with the given rule (even index: copy, odd index: sum of two) and take the largest value | local tests only |
+| 1647 | [Minimum Deletions to Make Character Frequencies Unique](../problems/1647-minimum-deletions-to-make-character-frequencies-unique/README.md) | Medium | Go through the letter counts from largest to smallest; lower each count until it is below the previous one (or 0), counting the deletions | local tests only |
+| 1648 | [Sell Diminishing-Valued Colored Balls](../problems/1648-sell-diminishing-valued-colored-balls/README.md) | Medium | Binary search the lowest price we sell down to; sell everything above it with arithmetic-series sums, then the remaining orders at that price | local tests only |

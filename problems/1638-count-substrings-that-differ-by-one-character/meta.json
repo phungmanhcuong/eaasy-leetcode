@@ -1,0 +1,39 @@
+{
+  "id": 1638,
+  "slug": "count-substrings-that-differ-by-one-character",
+  "title": "Count Substrings That Differ by One Character",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "enumeration"
+  ],
+  "patterns": [
+    "expand-around-the-single-mismatch"
+  ],
+  "signature": {
+    "name": "countSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "around_the_mismatch",
+      "name": "For each pair of positions where s and t differ, count the equal letters running left and right; that mismatch is the single difference of (left + 1) * (right + 1) substring pairs",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

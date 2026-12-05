@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[4, 2, 7, 6, 9, 14, 12], 5, 1], "expected": 4},
+    {"name": "example 2", "args": [[4, 12, 2, 7, 3, 18, 20, 3, 19], 10, 2], "expected": 7},
+    {"name": "example 3", "args": [[14, 3, 19, 3], 17, 0], "expected": 3},
+    {"name": "only going down", "args": [[5, 4, 3], 0, 0], "expected": 2},
+    {"name": "stuck at the start", "args": [[1, 5], 3, 0], "expected": 0}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1641,
+  "slug": "count-sorted-vowel-strings",
+  "title": "Count Sorted Vowel Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "stars-and-bars"
+  ],
+  "signature": {
+    "name": "countVowelStrings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "choose_formula",
+      "name": "A sorted vowel string is fixed by how many of each vowel it has, so count the ways to split n into 5 parts: C(n + 4, 4)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

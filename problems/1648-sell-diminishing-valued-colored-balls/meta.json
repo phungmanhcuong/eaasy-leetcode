@@ -1,0 +1,42 @@
+{
+  "id": 1648,
+  "slug": "sell-diminishing-valued-colored-balls",
+  "title": "Sell Diminishing-Valued Colored Balls",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "binary-search-the-price-floor",
+    "arithmetic-series-sums"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "inventory",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "orders"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "price_floor",
+      "name": "Binary search the lowest price we sell down to; sell everything above it with arithmetic-series sums, then the remaining orders at that price",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

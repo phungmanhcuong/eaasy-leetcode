@@ -1,0 +1,39 @@
+{
+  "id": 1643,
+  "slug": "kth-smallest-instructions",
+  "title": "Kth Smallest Instructions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "kth-in-order-by-counting-blocks"
+  ],
+  "signature": {
+    "name": "kthSmallestPath",
+    "params": [
+      {
+        "name": "destination",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_skip",
+      "name": "At each step, the strings starting with H number C(h - 1 + v, v); if k fits in that block write H, otherwise skip the block and write V",
+      "time": "O((h + v)^2) for the binomials",
+      "space": "O((h + v)^2)"
+    }
+  ]
+}

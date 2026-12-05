@@ -1,0 +1,42 @@
+{
+  "id": 1642,
+  "slug": "furthest-building-you-can-reach",
+  "title": "Furthest Building You Can Reach",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-keep-ladders-for-the-biggest-climbs"
+  ],
+  "signature": {
+    "name": "furthestBuilding",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "bricks"
+      },
+      {
+        "type": "integer",
+        "name": "ladders"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_of_ladder_climbs",
+      "name": "Give each climb a ladder at first, keeping ladder climbs in a min-heap; when there are too many, pay the smallest ladder climb with bricks; stop when bricks run out",
+      "time": "O(n log ladders)",
+      "space": "O(ladders)"
+    }
+  ]
+}
