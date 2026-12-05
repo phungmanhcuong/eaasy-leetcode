@@ -11,6 +11,9 @@ its last position on the path. The window start only moves forward as we go deep
 
 **Lengths.** With the distance from the root to each depth, a window's length is one subtraction.
 
+**Fewest nodes.** Edges can have length 0. Then a shorter window (starting lower) can have the same length. Distances never go down along the
+path, so a binary search finds the last depth with the same distance as the window start; starting there gives the fewest nodes.
+
 **Going back up.** When the DFS leaves a node, restore the old position of its value.
 
 **Deep trees.** The tree can be a long chain, so the DFS uses its own stack instead of recursion.

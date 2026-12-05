@@ -32,7 +32,7 @@ class Solution {
             dist[d] = f[4];
             int start = Math.max((int) f[3], last[nums[v]] + 1); // the window cannot hold the value twice
             long len = dist[d] - dist[start];
-            int nodes = d - start + 1;
+            int nodes = d - shortestStart(dist, start, d) + 1; // skip zero-length edges at the top
             if (len > bestLen || (len == bestLen && nodes < bestNodes)) {
                 bestLen = len;
                 bestNodes = nodes;
@@ -46,5 +46,20 @@ class Solution {
             }
         }
         return new int[] {(int) bestLen, bestNodes};
+    }
+
+    /** The last depth in [start, d] whose distance equals dist[start] (dist never decreases along the path). */
+    private int shortestStart(long[] dist, int start, int d) {
+        int lo = start;
+        int hi = d;
+        while (lo < hi) {
+            int mid = (lo + hi + 1) / 2;
+            if (dist[mid] == dist[start]) {
+                lo = mid;
+            } else {
+                hi = mid - 1;
+            }
+        }
+        return lo;
     }
 }

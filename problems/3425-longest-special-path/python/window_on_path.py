@@ -20,7 +20,8 @@ class Solution:
                 continue
             dist[d] = far
             start = max(start, last.get(nums[v], -1) + 1)  # the window cannot hold the value twice
-            best = max(best, (far - dist[start], -(d - start + 1)))
+            top = bisect_right(dist, dist[start], start, d + 1) - 1  # skip zero-length edges at the top
+            best = max(best, (far - dist[start], -(d - top + 1)))
             stack.append((-1, nums[v], last.get(nums[v]), 0, 0))
             last[nums[v]] = d
             for u, w in adj[v]:

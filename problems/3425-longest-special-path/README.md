@@ -23,6 +23,9 @@ its last position on the path. The window start only moves forward as we go deep
 
 **Lengths.** With the distance from the root to each depth, a window's length is one subtraction.
 
+**Fewest nodes.** Edges can have length 0. Then a shorter window (starting lower) can have the same length. Distances never go down along the
+path, so a binary search finds the last depth with the same distance as the window start; starting there gives the fewest nodes.
+
 **Going back up.** When the DFS leaves a node, restore the old position of its value.
 
 **Deep trees.** The tree can be a long chain, so the DFS uses its own stack instead of recursion.
@@ -70,7 +73,7 @@ class Solution {
             dist[d] = f[4];
             int start = Math.max((int) f[3], last[nums[v]] + 1); // the window cannot hold the value twice
             long len = dist[d] - dist[start];
-            int nodes = d - start + 1;
+            int nodes = d - shortestStart(dist, start, d) + 1; // skip zero-length edges at the top
             if (len > bestLen || (len == bestLen && nodes < bestNodes)) {
                 bestLen = len;
                 bestNodes = nodes;
@@ -84,6 +87,21 @@ class Solution {
             }
         }
         return new int[] {(int) bestLen, bestNodes};
+    }
+
+    /** The last depth in [start, d] whose distance equals dist[start] (dist never decreases along the path). */
+    private int shortestStart(long[] dist, int start, int d) {
+        int lo = start;
+        int hi = d;
+        while (lo < hi) {
+            int mid = (lo + hi + 1) / 2;
+            if (dist[mid] == dist[start]) {
+                lo = mid;
+            } else {
+                hi = mid - 1;
+            }
+        }
+        return lo;
     }
 }
 ```
@@ -113,7 +131,8 @@ class Solution:
                 continue
             dist[d] = far
             start = max(start, last.get(nums[v], -1) + 1)  # the window cannot hold the value twice
-            best = max(best, (far - dist[start], -(d - start + 1)))
+            top = bisect_right(dist, dist[start], start, d + 1) - 1  # skip zero-length edges at the top
+            best = max(best, (far - dist[start], -(d - top + 1)))
             stack.append((-1, nums[v], last.get(nums[v]), 0, 0))
             last[nums[v]] = d
             for u, w in adj[v]:
