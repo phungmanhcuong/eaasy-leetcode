@@ -1,0 +1,41 @@
+{
+  "id": 2359,
+  "slug": "find-closest-node-to-given-two-nodes",
+  "title": "Find Closest Node to Given Two Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "walk-a-functional-graph"
+  ],
+  "signature": {
+    "name": "closestMeetingNode",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "node1"
+      },
+      {
+        "type": "integer",
+        "name": "node2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_walks",
+      "name": "Each node has at most one outgoing edge, so the path from a node is a simple walk: record the distance to every node from node1, then from node2; pick the node with the smallest larger distance (smallest index on ties)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

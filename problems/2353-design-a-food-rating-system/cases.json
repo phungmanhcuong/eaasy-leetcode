@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "FoodRatings",
+        "highestRated",
+        "highestRated",
+        "changeRating",
+        "highestRated",
+        "changeRating",
+        "highestRated"
+      ],
+      "args": [
+        [
+          [
+            "kimchi",
+            "miso",
+            "sushi",
+            "moussaka",
+            "ramen",
+            "bulgogi"
+          ],
+          [
+            "korean",
+            "japanese",
+            "japanese",
+            "greek",
+            "japanese",
+            "korean"
+          ],
+          [
+            9,
+            12,
+            8,
+            15,
+            14,
+            7
+          ]
+        ],
+        [
+          "korean"
+        ],
+        [
+          "japanese"
+        ],
+        [
+          "sushi",
+          16
+        ],
+        [
+          "japanese"
+        ],
+        [
+          "ramen",
+          16
+        ],
+        [
+          "japanese"
+        ]
+      ],
+      "expected": [
+        null,
+        "kimchi",
+        "ramen",
+        null,
+        "sushi",
+        null,
+        "ramen"
+      ]
+    },
+    {
+      "name": "rating goes down",
+      "ops": [
+        "FoodRatings",
+        "changeRating",
+        "highestRated"
+      ],
+      "args": [
+        [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "x",
+            "x"
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          "a",
+          1
+        ],
+        [
+          "x"
+        ]
+      ],
+      "expected": [
+        null,
+        null,
+        "b"
+      ]
+    }
+  ]
+}

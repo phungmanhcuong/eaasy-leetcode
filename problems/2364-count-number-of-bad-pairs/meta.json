@@ -1,0 +1,36 @@
+{
+  "id": 2364,
+  "slug": "count-number-of-bad-pairs",
+  "title": "Count Number of Bad Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "count-the-opposite",
+    "rewrite-the-condition"
+  ],
+  "signature": {
+    "name": "countBadPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "good_pairs_by_key",
+      "name": "A pair is good when j - i = nums[j] - nums[i], i.e. nums[i] - i = nums[j] - j; count good pairs by that key and subtract them from all pairs",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

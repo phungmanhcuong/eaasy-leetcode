@@ -1,0 +1,35 @@
+{
+  "id": 2352,
+  "slug": "equal-row-and-column-pairs",
+  "title": "Equal Row and Column Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "count-rows-as-keys"
+  ],
+  "signature": {
+    "name": "equalPairs",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_counts",
+      "name": "Count each row (as a tuple); for each column, add how many rows equal it",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

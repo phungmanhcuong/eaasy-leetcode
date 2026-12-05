@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1802 problems solved.
+1814 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1808,3 +1808,15 @@
 | 2344 | [Minimum Deletions to Make Array Divisible](../problems/2344-minimum-deletions-to-make-array-divisible/README.md) | Hard | A number divides every value of numsDivide exactly when it divides their gcd; sort nums and delete everything before the first number that divides the gcd | local tests only |
 | 2347 | [Best Poker Hand](../problems/2347-best-poker-hand/README.md) | Easy | Check the hands from best to worst: all suits equal (Flush), a rank three or more times, a rank twice, otherwise High Card | local tests only |
 | 2348 | [Number of Zero-Filled Subarrays](../problems/2348-number-of-zero-filled-subarrays/README.md) | Medium | Track the length of the current run of zeros; each zero ends that many all-zero subarrays | local tests only |
+| 2349 | [Design a Number Container System](../problems/2349-design-a-number-container-system/README.md) | Medium | Keep index -> number, and for each number the set of its indexes in sorted order; change moves an index from one set to another; find reads the smallest index of the number's set | local tests only |
+| 2350 | [Shortest Impossible Sequence of Rolls](../problems/2350-shortest-impossible-sequence-of-rolls/README.md) | Hard | Walk the rolls collecting different values; each time all k values have appeared, one more 'round' is complete and you start a new set; with r complete rounds every sequence of length r exists, so the answer is r + 1 | local tests only |
+| 2351 | [First Letter to Appear Twice](../problems/2351-first-letter-to-appear-twice/README.md) | Easy | Walk the string with a set of letters seen; the first letter already in the set is the answer | local tests only |
+| 2352 | [Equal Row and Column Pairs](../problems/2352-equal-row-and-column-pairs/README.md) | Medium | Count each row (as a tuple); for each column, add how many rows equal it | local tests only |
+| 2353 | [Design a Food Rating System](../problems/2353-design-a-food-rating-system/README.md) | Medium | Keep each food's rating and cuisine; per cuisine keep the foods ordered by (highest rating, smallest name); a rating change removes and re-adds the food | local tests only |
+| 2354 | [Number of Excellent Pairs](../problems/2354-number-of-excellent-pairs/README.md) | Hard | bits(a OR b) + bits(a AND b) = bits(a) + bits(b); so only each distinct number's bit count matters: count numbers per bit count and add up the bucket pairs whose sum is at least k | local tests only |
+| 2357 | [Make Array Zero by Subtracting Equal Amounts](../problems/2357-make-array-zero-by-subtracting-equal-amounts/README.md) | Easy | Each operation removes the smallest remaining positive value from everything; so the count is the number of different positive values | local tests only |
+| 2358 | [Maximum Number of Groups Entering a Competition](../problems/2358-maximum-number-of-groups-entering-a-competition/README.md) | Medium | Sort students; groups of sizes 1, 2, 3, ... with the smallest grades in the first group always work; so find the largest k with 1 + 2 + ... + k <= n | local tests only |
+| 2359 | [Find Closest Node to Given Two Nodes](../problems/2359-find-closest-node-to-given-two-nodes/README.md) | Medium | Each node has at most one outgoing edge, so the path from a node is a simple walk: record the distance to every node from node1, then from node2; pick the node with the smallest larger distance (smallest index on ties) | local tests only |
+| 2360 | [Longest Cycle in a Graph](../problems/2360-longest-cycle-in-a-graph/README.md) | Hard | Walk from every unvisited node, stamping each node with the step at which it was reached in this walk; reaching a node stamped in the same walk closes a cycle whose length is the difference of the stamps | local tests only |
+| 2363 | [Merge Similar Items](../problems/2363-merge-similar-items/README.md) | Easy | Add up the weights per value from both lists in a sorted map; return the entries in increasing value order | local tests only |
+| 2364 | [Count Number of Bad Pairs](../problems/2364-count-number-of-bad-pairs/README.md) | Medium | A pair is good when j - i = nums[j] - nums[i], i.e. nums[i] - i = nums[j] - j; count good pairs by that key and subtract them from all pairs | local tests only |

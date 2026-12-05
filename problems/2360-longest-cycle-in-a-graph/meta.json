@@ -1,0 +1,37 @@
+{
+  "id": 2360,
+  "slug": "longest-cycle-in-a-graph",
+  "title": "Longest Cycle in a Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort",
+    "kosarajus-algorithm",
+    "tarjans-scc-algorithm"
+  ],
+  "patterns": [
+    "functional-graph-cycles"
+  ],
+  "signature": {
+    "name": "longestCycle",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "timestamps",
+      "name": "Walk from every unvisited node, stamping each node with the step at which it was reached in this walk; reaching a node stamped in the same walk closes a cycle whose length is the difference of the stamps",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

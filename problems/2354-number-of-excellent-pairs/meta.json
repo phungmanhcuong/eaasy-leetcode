@@ -1,0 +1,40 @@
+{
+  "id": 2354,
+  "slug": "number-of-excellent-pairs",
+  "title": "Number of Excellent Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-count-identity",
+    "count-by-bucket"
+  ],
+  "signature": {
+    "name": "countExcellentPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bucket_by_bits",
+      "name": "bits(a OR b) + bits(a AND b) = bits(a) + bits(b); so only each distinct number's bit count matters: count numbers per bit count and add up the bucket pairs whose sum is at least k",
+      "time": "O(n + 30^2)",
+      "space": "O(n)"
+    }
+  ]
+}

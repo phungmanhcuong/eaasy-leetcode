@@ -1,0 +1,79 @@
+{
+  "id": 2353,
+  "slug": "design-a-food-rating-system",
+  "title": "Design a Food Rating System",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-set-per-group",
+    "design"
+  ],
+  "signature": {
+    "classname": "FoodRatings",
+    "constructor": {
+      "params": [
+        {
+          "type": "string[]",
+          "name": "foods"
+        },
+        {
+          "name": "cuisines",
+          "type": "string[]"
+        },
+        {
+          "name": "ratings",
+          "type": "integer[]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "food"
+          },
+          {
+            "type": "integer",
+            "name": "newRating"
+          }
+        ],
+        "name": "changeRating",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "cuisine"
+          }
+        ],
+        "name": "highestRated",
+        "return": {
+          "type": "string"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "sorted_per_cuisine",
+      "name": "Keep each food's rating and cuisine; per cuisine keep the foods ordered by (highest rating, smallest name); a rating change removes and re-adds the food",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 2, 3, -1], 0, 1], "expected": 2},
+    {"name": "example 2", "args": [[1, 2, -1], 0, 2], "expected": 2},
+    {"name": "no meeting", "args": [[-1, -1], 0, 1], "expected": -1},
+    {"name": "both on a cycle", "args": [[1, 0], 0, 1], "expected": 0}
+  ]
+}

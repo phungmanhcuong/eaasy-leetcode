@@ -1,0 +1,38 @@
+{
+  "id": 2350,
+  "slug": "shortest-impossible-sequence-of-rolls",
+  "title": "Shortest Impossible Sequence of Rolls",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-count-complete-sets"
+  ],
+  "signature": {
+    "name": "shortestSequence",
+    "params": [
+      {
+        "name": "rolls",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "complete_rounds",
+      "name": "Walk the rolls collecting different values; each time all k values have appeared, one more 'round' is complete and you start a new set; with r complete rounds every sequence of length r exists, so the answer is r + 1",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

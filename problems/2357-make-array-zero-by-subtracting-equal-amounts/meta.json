@@ -1,0 +1,37 @@
+{
+  "id": 2357,
+  "slug": "make-array-zero-by-subtracting-equal-amounts",
+  "title": "Make Array Zero by Subtracting Equal Amounts",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "count-distinct"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_positive",
+      "name": "Each operation removes the smallest remaining positive value from everything; so the count is the number of different positive values",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2358,
+  "slug": "maximum-number-of-groups-entering-a-competition",
+  "title": "Maximum Number of Groups Entering a Competition",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy"
+  ],
+  "patterns": [
+    "triangular-numbers"
+  ],
+  "signature": {
+    "name": "maximumGroups",
+    "params": [
+      {
+        "name": "grades",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "triangle_count",
+      "name": "Sort students; groups of sizes 1, 2, 3, ... with the smallest grades in the first group always work; so find the largest k with 1 + 2 + ... + k <= n",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}

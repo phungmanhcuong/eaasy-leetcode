@@ -1,0 +1,35 @@
+{
+  "id": 2351,
+  "slug": "first-letter-to-appear-twice",
+  "title": "First Letter to Appear Twice",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "counting"
+  ],
+  "patterns": [
+    "seen-set"
+  ],
+  "signature": {
+    "name": "repeatedCharacter",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_repeat",
+      "name": "Walk the string with a set of letters seen; the first letter already in the set is the answer",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

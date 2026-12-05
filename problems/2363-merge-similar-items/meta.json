@@ -1,0 +1,39 @@
+{
+  "id": 2363,
+  "slug": "merge-similar-items",
+  "title": "Merge Similar Items",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "merge-by-key"
+  ],
+  "signature": {
+    "name": "mergeSimilarItems",
+    "params": [
+      {
+        "type": "integer[][]",
+        "name": "items1"
+      },
+      {
+        "type": "integer[][]",
+        "name": "items2"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_by_value",
+      "name": "Add up the weights per value from both lists in a sorted map; return the entries in increasing value order",
+      "time": "O((n + m) log(n + m))",
+      "space": "O(n + m)"
+    }
+  ]
+}

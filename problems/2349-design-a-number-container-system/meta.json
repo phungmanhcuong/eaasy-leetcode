@@ -1,0 +1,64 @@
+{
+  "id": 2349,
+  "slug": "design-a-number-container-system",
+  "title": "Design a Number Container System",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "map-plus-sorted-index-sets",
+    "design"
+  ],
+  "signature": {
+    "classname": "NumberContainers",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          },
+          {
+            "type": "integer",
+            "name": "number"
+          }
+        ],
+        "name": "change",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "number"
+          }
+        ],
+        "name": "find",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "sorted_indexes",
+      "name": "Keep index -> number, and for each number the set of its indexes in sorted order; change moves an index from one set to another; find reads the smallest index of the number's set",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}
