@@ -1,0 +1,40 @@
+{
+  "id": 3809,
+  "slug": "best-reachable-tower",
+  "title": "Best Reachable Tower",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "bestTower",
+    "params": [
+      {
+        "name": "towers",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "center"
+      },
+      {
+        "type": "integer",
+        "name": "radius"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_in_range",
+      "name": "Keep the reachable tower (Manhattan distance at most radius) with the highest quality, breaking ties by the smaller coordinates",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 3801,
+  "slug": "minimum-cost-to-merge-sorted-lists",
+  "title": "Minimum Cost to Merge Sorted Lists",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "subset-dp"
+  ],
+  "signature": {
+    "name": "minMergeCost",
+    "params": [
+      {
+        "name": "lists",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_by_subsets",
+      "name": "Whatever the order, a merged group of lists always has the same length and median; so best[S] = cheapest way to merge the lists in set S into one = the best split of S into two groups, each merged first, plus the cost of merging those two",
+      "time": "O(3^k + 2^k * total)",
+      "space": "O(2^k)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2888 problems solved.
+2896 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2894,3 +2894,11 @@
 | 3798 | [Largest Even Number](../problems/3798-largest-even-number/README.md) | Easy | An even number made of 1s and 2s must end in 2, and a longer string of these digits is always bigger; so keep everything up to the last 2 | local tests only |
 | 3799 | [Word Squares II](../problems/3799-word-squares-ii/README.md) | Medium | There are at most 15 words, so try every ordered choice of 4 different words as top, left, right and bottom, keep those whose four corners match, and sort them | local tests only |
 | 3800 | [Minimum Cost to Make Two Binary Strings Equal](../problems/3800-minimum-cost-to-make-two-binary-strings-equal/README.md) | Medium | Only positions where s and t differ matter: type A (s has 0) and type B (s has 1); an A and a B can be fixed together by one swap inside s (or two flips); two of the same type need a cross swap to turn one into the other type first, then a swap (or two flips); one leftover costs a flip; pair As with Bs first | local tests only |
+| 3801 | [Minimum Cost to Merge Sorted Lists](../problems/3801-minimum-cost-to-merge-sorted-lists/README.md) | Hard | Whatever the order, a merged group of lists always has the same length and median; so best[S] = cheapest way to merge the lists in set S into one = the best split of S into two groups, each merged first, plus the cost of merging those two | local tests only |
+| 3803 | [Count Residue Prefixes](../problems/3803-count-residue-prefixes/README.md) | Easy | Walk through the string keeping the set of letters seen; a prefix counts when the number of different letters equals its length mod 3 | local tests only |
+| 3804 | [Number of Centered Subarrays](../problems/3804-number-of-centered-subarrays/README.md) | Medium | From each start, grow the subarray keeping its sum and the set of its values; it counts when the sum is one of those values | local tests only |
+| 3805 | [Count Caesar Cipher Pairs](../problems/3805-count-caesar-cipher-pairs/README.md) | Medium | Two words are similar exactly when shifting each so its first letter is 'a' gives the same word; count the words per shifted form and add c * (c - 1) / 2 for each form | local tests only |
+| 3806 | [Maximum Bitwise AND After Increment Operations](../problems/3806-maximum-bitwise-and-after-increment-operations/README.md) | Hard | Build the answer from the highest bit down; to test adding a bit, find for each number the cost to raise it to the smallest value containing all wanted bits, and check that the m cheapest costs fit in k | local tests only |
+| 3809 | [Best Reachable Tower](../problems/3809-best-reachable-tower/README.md) | Medium | Keep the reachable tower (Manhattan distance at most radius) with the highest quality, breaking ties by the smaller coordinates | local tests only |
+| 3810 | [Minimum Operations to Reach Target Array](../problems/3810-minimum-operations-to-reach-target-array/README.md) | Medium | One operation on value x fixes every spot that currently holds x (spots already right stay right); so the answer is the number of different values found at spots where nums and target differ | local tests only |
+| 3811 | [Number of Alternating XOR Partitions](../problems/3811-number-of-alternating-xor-partitions/README.md) | Medium | A block (j, i] has XOR prefix[i] ^ prefix[j]; count partitions ending at i with an odd or even number of blocks, looking up earlier prefixes with the needed XOR in two maps (one per parity) | local tests only |

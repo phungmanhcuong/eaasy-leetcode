@@ -1,0 +1,43 @@
+{
+  "id": 3811,
+  "slug": "number-of-alternating-xor-partitions",
+  "title": "Number of Alternating XOR Partitions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "prefix-xor-dp"
+  ],
+  "signature": {
+    "name": "alternatingXOR",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target1"
+      },
+      {
+        "type": "integer",
+        "name": "target2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_partition_counts",
+      "name": "A block (j, i] has XOR prefix[i] ^ prefix[j]; count partitions ending at i with an odd or even number of blocks, looking up earlier prefixes with the needed XOR in two maps (one per parity)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3804,
+  "slug": "number-of-centered-subarrays",
+  "title": "Number of Centered Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "centeredSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_with_set",
+      "name": "From each start, grow the subarray keeping its sum and the set of its values; it counts when the sum is one of those values",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

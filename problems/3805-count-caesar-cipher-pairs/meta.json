@@ -1,0 +1,36 @@
+{
+  "id": 3805,
+  "slug": "count-caesar-cipher-pairs",
+  "title": "Count Caesar Cipher Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "normalise-then-count"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shift_to_a",
+      "name": "Two words are similar exactly when shifting each so its first letter is 'a' gives the same word; count the words per shifted form and add c * (c - 1) / 2 for each form",
+      "time": "O(n * m)",
+      "space": "O(n * m)"
+    }
+  ]
+}

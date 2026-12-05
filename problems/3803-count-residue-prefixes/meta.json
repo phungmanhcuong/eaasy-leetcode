@@ -1,0 +1,33 @@
+{
+  "id": 3803,
+  "slug": "count-residue-prefixes",
+  "title": "Count Residue Prefixes",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "residuePrefixes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_prefixes",
+      "name": "Walk through the string keeping the set of letters seen; a prefix counts when the number of different letters equals its length mod 3",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

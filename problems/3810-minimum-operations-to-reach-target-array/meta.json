@@ -1,0 +1,38 @@
+{
+  "id": 3810,
+  "slug": "minimum-operations-to-reach-target-array",
+  "title": "Minimum Operations to Reach Target Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy"
+  ],
+  "patterns": [
+    "count-distinct"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_wrong_values",
+      "name": "One operation on value x fixes every spot that currently holds x (spots already right stay right); so the answer is the number of different values found at spots where nums and target differ",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

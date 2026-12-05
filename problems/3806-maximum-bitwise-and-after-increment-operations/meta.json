@@ -1,0 +1,43 @@
+{
+  "id": 3806,
+  "slug": "maximum-bitwise-and-after-increment-operations",
+  "title": "Maximum Bitwise AND After Increment Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-bit-by-bit"
+  ],
+  "signature": {
+    "name": "maximumAND",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_from_the_top",
+      "name": "Build the answer from the highest bit down; to test adding a bit, find for each number the cost to raise it to the smallest value containing all wanted bits, and check that the m cheapest costs fit in k",
+      "time": "O(31 * n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
