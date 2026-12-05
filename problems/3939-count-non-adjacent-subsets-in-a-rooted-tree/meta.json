@@ -1,0 +1,43 @@
+{
+  "id": 3939,
+  "slug": "count-non-adjacent-subsets-in-a-rooted-tree",
+  "title": "Count Non Adjacent Subsets in a Rooted Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-dp-with-remainders"
+  ],
+  "signature": {
+    "name": "countValidSubsets",
+    "params": [
+      {
+        "name": "parent",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "take_or_skip_by_remainder",
+      "name": "For each node keep two tables over sum mod k: subsets of its subtree that skip it and that take it; a child joins its parent by combining remainders, where a taken parent can only use the child's 'skip' table; the answer is the remainder-0 count at the root minus the empty set",
+      "time": "O(n * k^2)",
+      "space": "O(n * k)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 3940,
+  "slug": "limit-occurrences-in-sorted-array",
+  "title": "Limit Occurrences in Sorted Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "limitOccurrences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_first_k",
+      "name": "The array is sorted, so equal numbers sit together; keep a number only if fewer than k copies of it have been kept so far (comparing with the element k places back in the output)",
+      "time": "O(n)",
+      "space": "O(1) extra"
+    }
+  ]
+}

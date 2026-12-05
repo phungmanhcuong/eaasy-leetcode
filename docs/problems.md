@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3000 problems solved.
+3008 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3006,3 +3006,11 @@
 | 3931 | [Check Adjacent Digit Differences](../problems/3931-check-adjacent-digit-differences/README.md) | Easy | Compare each pair of neighbouring digits; fail as soon as two differ by more than 2 | local tests only |
 | 3932 | [Count K-th Roots in a Range](../problems/3932-count-k-th-roots-in-a-range/README.md) | Medium | The k-th powers up to v are 0^k, 1^k, ..., f^k with f = the whole k-th root of v; so count = (root of r) - (root of l - 1), with the root computed from a floating guess and fixed up with exact checks | local tests only |
 | 3933 | [Largest Local Values in a Matrix II](../problems/3933-largest-local-values-in-a-matrix-ii/README.md) | Medium | Build a 2D sparse table for rectangle maximums; the area a cell checks (a square without its four corners) is two overlapping rectangles, so each cell needs two O(1) maximum queries | local tests only |
+| 3934 | [Smallest Unique Subarray](../problems/3934-smallest-unique-subarray/README.md) | Hard | If some subarray of length L appears only once, adding one more element to it gives a subarray of length L + 1 that also appears once; so the answer can be binary-searched, and each length is tested by counting all its subarrays with a rolling hash (two moduli) | local tests only |
+| 3936 | [Minimum Swaps to Move Zeros to End](../problems/3936-minimum-swaps-to-move-zeros-to-end/README.md) | Easy | With z zeros, the last z places must hold the zeros; each non-zero number sitting there swaps with a zero from the front, so the answer is the number of non-zero numbers in the last z places | local tests only |
+| 3937 | [Minimum Operations to Make Array Modulo Alternating I](../problems/3937-minimum-operations-to-make-array-modulo-alternating-i/README.md) | Medium | For every remainder r, add up the cost of moving each even-index number to remainder r (the shorter way around, up or down), and the same for odd indices; then try every pair of different remainders | local tests only |
+| 3938 | [Maximum Path Intersection Sum in a Grid](../problems/3938-maximum-path-intersection-sum-in-a-grid/README.md) | Medium | The two paths can only overlap in one straight piece: part of a row (both move right) or part of a column (one goes down while the other goes up); any such piece of 2 or more cells can be arranged, and a single cell only away from the border; so take the best row or column run of length at least 2 (Kadane) and the best inner cell | local tests only |
+| 3939 | [Count Non Adjacent Subsets in a Rooted Tree](../problems/3939-count-non-adjacent-subsets-in-a-rooted-tree/README.md) | Hard | For each node keep two tables over sum mod k: subsets of its subtree that skip it and that take it; a child joins its parent by combining remainders, where a taken parent can only use the child's 'skip' table; the answer is the remainder-0 count at the root minus the empty set | local tests only |
+| 3940 | [Limit Occurrences in Sorted Array](../problems/3940-limit-occurrences-in-sorted-array/README.md) | Easy | The array is sorted, so equal numbers sit together; keep a number only if fewer than k copies of it have been kept so far (comparing with the element k places back in the output) | local tests only |
+| 3941 | [Password Strength](../problems/3941-password-strength/README.md) | Medium | Put the characters in a set, then add 1, 2, 3 or 5 points for each distinct character depending on its kind | local tests only |
+| 3942 | [Minimum Operations to Sort a Permutation](../problems/3942-minimum-operations-to-sort-a-permutation/README.md) | Medium | Every reachable array is a rotation of nums or of nums reversed, so describe it by (direction, starting offset): only 2n states; BFS over them with the two moves, and stop at a state that reads 0, 1, ..., n - 1 | local tests only |

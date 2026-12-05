@@ -1,0 +1,33 @@
+{
+  "id": 3941,
+  "slug": "password-strength",
+  "title": "Password Strength",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "distinct-characters"
+  ],
+  "signature": {
+    "name": "passwordStrength",
+    "params": [
+      {
+        "name": "password",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "score_distinct",
+      "name": "Put the characters in a set, then add 1, 2, 3 or 5 points for each distinct character depending on its kind",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

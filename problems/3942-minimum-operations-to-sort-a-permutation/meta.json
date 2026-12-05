@@ -1,0 +1,32 @@
+{
+  "id": 3942,
+  "slug": "minimum-operations-to-sort-a-permutation",
+  "title": "Minimum Operations to Sort a Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "bfs-over-few-states"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_rotations",
+      "name": "Every reachable array is a rotation of nums or of nums reversed, so describe it by (direction, starting offset): only 2n states; BFS over them with the two moves, and stop at a state that reads 0, 1, ..., n - 1",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

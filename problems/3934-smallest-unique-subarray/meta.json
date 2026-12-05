@@ -1,0 +1,38 @@
+{
+  "id": 3934,
+  "slug": "smallest-unique-subarray",
+  "title": "Smallest Unique Subarray",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "rolling-hash",
+    "suffix-array",
+    "hash-function"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "rolling-hash"
+  ],
+  "signature": {
+    "name": "smallestUniqueSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_length_with_hash",
+      "name": "If some subarray of length L appears only once, adding one more element to it gives a subarray of length L + 1 that also appears once; so the answer can be binary-searched, and each length is tested by counting all its subarrays with a rolling hash (two moduli)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

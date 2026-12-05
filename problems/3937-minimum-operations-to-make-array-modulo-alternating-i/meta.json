@@ -1,0 +1,37 @@
+{
+  "id": 3937,
+  "slug": "minimum-operations-to-make-array-modulo-alternating-i",
+  "title": "Minimum Operations to Make Array Modulo Alternating I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-pair-of-targets"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cost_per_remainder",
+      "name": "For every remainder r, add up the cost of moving each even-index number to remainder r (the shorter way around, up or down), and the same for odd indices; then try every pair of different remainders",
+      "time": "O(n * k + k^2)",
+      "space": "O(k)"
+    }
+  ]
+}

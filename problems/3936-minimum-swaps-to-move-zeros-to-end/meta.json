@@ -1,0 +1,33 @@
+{
+  "id": 3936,
+  "slug": "minimum-swaps-to-move-zeros-to-end",
+  "title": "Minimum Swaps to Move Zeros to End",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "count-misplaced"
+  ],
+  "signature": {
+    "name": "minimumSwaps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_misplaced",
+      "name": "With z zeros, the last z places must hold the zeros; each non-zero number sitting there swaps with a zero from the front, so the answer is the number of non-zero numbers in the last z places",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
