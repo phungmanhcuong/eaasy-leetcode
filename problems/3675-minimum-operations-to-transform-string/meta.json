@@ -1,0 +1,33 @@
+{
+  "id": 3675,
+  "slug": "minimum-operations-to-transform-string",
+  "title": "Minimum Operations to Transform String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_letter_wraps",
+      "name": "Shifting the smallest letter (other than 'a') forward carries every bigger letter along when it catches up, so the steps needed are the distance from that smallest letter around to 'a'",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

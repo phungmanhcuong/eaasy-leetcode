@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2774 problems solved.
+2782 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2778,5 +2778,13 @@
 | 3658 | [GCD of Odd and Even Sums](../problems/3658-gcd-of-odd-and-even-sums/README.md) | Easy | The first n odd numbers add up to n^2 and the first n even numbers to n(n + 1); their gcd is n, since n and n + 1 share no factor | local tests only |
 | 3659 | [Partition Array Into K-Distinct Groups](../problems/3659-partition-array-into-k-distinct-groups/README.md) | Medium | There must be n / k groups of k numbers; it works exactly when n is divisible by k and no value appears more than n / k times (each group can hold one copy) | local tests only |
 | 3660 | [Jump Game IX](../problems/3660-jump-game-ix/README.md) | Medium | From i you can reach the largest value before it, and you can cross to the right side exactly when that prefix maximum is bigger than the smallest value after i; so going from the right, ans[i] = ans[i + 1] if prefixMax[i] > suffixMin[i + 1], else prefixMax[i] | local tests only |
+| 3661 | [Maximum Walls Destroyed by Robots](../problems/3661-maximum-walls-destroyed-by-robots/README.md) | Hard | Sort the robots; each shoots left or right, and its bullet stops before the next robot; DP over the robots with the direction of the last one, counting walls in each range with binary search and subtracting walls counted twice when a right shot and the next left shot overlap | local tests only |
 | 3663 | [Find The Least Frequent Digit](../problems/3663-find-the-least-frequent-digit/README.md) | Easy | Count each digit of n; among the digits that appear, return the one with the smallest count (the smaller digit on a tie) | local tests only |
 | 3664 | [Two-Letter Card Game](../problems/3664-two-letter-card-game/README.md) | Medium | Only cards with x matter: 'x?' cards, '?x' cards and 'xx' cards; two 'x?' cards pair if their other letters differ, and an 'xx' card pairs with any 'x?' or '?x'; for each way to share the 'xx' cards between the two sides, each side matches as many of its cards as possible with them (taking from its most common letter) and pairs the rest among themselves | local tests only |
+| 3665 | [Twisted Mirror Path Count](../problems/3665-twisted-mirror-path-count/README.md) | Medium | Count paths cell by cell, keeping how many arrive moving right and how many arrive moving down; an empty cell lets you leave either way, while a mirror sends right-movers down and down-movers right | local tests only |
+| 3666 | [Minimum Operations to Equalize Binary String](../problems/3666-minimum-operations-to-equalize-binary-string/README.md) | Hard | With t operations there are t * k flips in total; each 0 needs an odd number of flips and each 1 an even number, all at most t; that works when t * k >= zeros, t * k - zeros is even, and the flips fit within those limits; try t = 0, 1, 2, ... up to a safe bound | local tests only |
+| 3668 | [Restore Finishing Order](../problems/3668-restore-finishing-order/README.md) | Easy | Put the friends in a set and walk the finishing order, keeping only the friends | local tests only |
+| 3669 | [Balanced K-Factor Decomposition](../problems/3669-balanced-k-factor-decomposition/README.md) | Medium | Try every way to write n as a product of k factors in non-decreasing order (each factor is a divisor of what is left and at least the previous one); keep the one with the smallest max - min | local tests only |
+| 3670 | [Maximum Product of Two Integers With No Common Bits](../problems/3670-maximum-product-of-two-integers-with-no-common-bits/README.md) | Medium | For every bit mask, find the largest number in nums whose bits all lie inside the mask (sum-over-subsets DP); then each number x pairs best with the largest number inside the bits x does not use | local tests only |
+| 3674 | [Minimum Operations to Equalize Array](../problems/3674-minimum-operations-to-equalize-array/README.md) | Easy | If all numbers are already equal, nothing is needed; otherwise one operation on the whole array sets every number to the AND of all of them | local tests only |
+| 3675 | [Minimum Operations to Transform String](../problems/3675-minimum-operations-to-transform-string/README.md) | Medium | Shifting the smallest letter (other than 'a') forward carries every bigger letter along when it catches up, so the steps needed are the distance from that smallest letter around to 'a' | local tests only |

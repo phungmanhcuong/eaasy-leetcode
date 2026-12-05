@@ -1,0 +1,34 @@
+{
+  "id": 3670,
+  "slug": "maximum-product-of-two-integers-with-no-common-bits",
+  "title": "Maximum Product of Two Integers With No Common Bits",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "sum-over-subsets-dp"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_submask",
+      "name": "For every bit mask, find the largest number in nums whose bits all lie inside the mask (sum-over-subsets DP); then each number x pairs best with the largest number inside the bits x does not use",
+      "time": "O(n + B * 2^B)",
+      "space": "O(2^B)"
+    }
+  ]
+}

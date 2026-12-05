@@ -1,0 +1,43 @@
+{
+  "id": 3661,
+  "slug": "maximum-walls-destroyed-by-robots",
+  "title": "Maximum Walls Destroyed by Robots",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-left-or-right"
+  ],
+  "signature": {
+    "name": "maxWalls",
+    "params": [
+      {
+        "name": "robots",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "distance"
+      },
+      {
+        "type": "integer[]",
+        "name": "walls"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_or_right_dp",
+      "name": "Sort the robots; each shoots left or right, and its bullet stops before the next robot; DP over the robots with the direction of the last one, counting walls in each range with binary search and subtracting walls counted twice when a right shot and the next left shot overlap",
+      "time": "O((n + w) log w)",
+      "space": "O(n)"
+    }
+  ]
+}

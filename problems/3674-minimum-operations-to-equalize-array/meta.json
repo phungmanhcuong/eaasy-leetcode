@@ -1,0 +1,34 @@
+{
+  "id": 3674,
+  "slug": "minimum-operations-to-equalize-array",
+  "title": "Minimum Operations to Equalize Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "brainteaser"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_or_one",
+      "name": "If all numbers are already equal, nothing is needed; otherwise one operation on the whole array sets every number to the AND of all of them",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

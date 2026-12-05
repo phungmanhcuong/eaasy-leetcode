@@ -1,0 +1,37 @@
+{
+  "id": 3668,
+  "slug": "restore-finishing-order",
+  "title": "Restore Finishing Order",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "filter-in-order"
+  ],
+  "signature": {
+    "name": "recoverOrder",
+    "params": [
+      {
+        "name": "order",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "friends"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_friends",
+      "name": "Put the friends in a set and walk the finishing order, keeping only the friends",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

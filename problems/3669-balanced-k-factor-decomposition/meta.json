@@ -1,0 +1,38 @@
+{
+  "id": 3669,
+  "slug": "balanced-k-factor-decomposition",
+  "title": "Balanced K-Factor Decomposition",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "backtracking",
+    "number-theory"
+  ],
+  "patterns": [
+    "backtracking-over-divisors"
+  ],
+  "signature": {
+    "name": "minDifference",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "factors_in_order",
+      "name": "Try every way to write n as a product of k factors in non-decreasing order (each factor is a divisor of what is left and at least the previous one); keep the one with the smallest max - min",
+      "time": "O(d^(k-1))",
+      "space": "O(k)"
+    }
+  ]
+}

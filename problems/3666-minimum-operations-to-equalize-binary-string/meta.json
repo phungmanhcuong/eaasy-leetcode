@@ -1,0 +1,40 @@
+{
+  "id": 3666,
+  "slug": "minimum-operations-to-equalize-binary-string",
+  "title": "Minimum Operations to Equalize Binary String",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "breadth-first-search",
+    "union-find",
+    "ordered-set"
+  ],
+  "patterns": [
+    "parity-and-capacity"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_count",
+      "name": "With t operations there are t * k flips in total; each 0 needs an odd number of flips and each 1 an even number, all at most t; that works when t * k >= zeros, t * k - zeros is even, and the flips fit within those limits; try t = 0, 1, 2, ... up to a safe bound",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

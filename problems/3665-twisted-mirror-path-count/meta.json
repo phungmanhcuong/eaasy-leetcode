@@ -1,0 +1,34 @@
+{
+  "id": 3665,
+  "slug": "twisted-mirror-path-count",
+  "title": "Twisted Mirror Path Count",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-with-direction"
+  ],
+  "signature": {
+    "name": "uniquePaths",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "paths_with_mirrors",
+      "name": "Count paths cell by cell, keeping how many arrive moving right and how many arrive moving down; an empty cell lets you leave either way, while a mirror sends right-movers down and down-movers right",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

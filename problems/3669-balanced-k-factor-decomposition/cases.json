@@ -1,0 +1,9 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [100, 2], "expected": [10, 10]},
+    {"name": "example 2", "args": [44, 3], "expected": [2, 2, 11]},
+    {"name": "prime", "args": [7, 3], "expected": [1, 1, 7]},
+    {"name": "many factors", "args": [64, 3], "expected": [4, 4, 4]}
+  ]
+}
