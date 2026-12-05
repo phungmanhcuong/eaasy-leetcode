@@ -1,0 +1,43 @@
+{
+  "id": 898,
+  "slug": "bitwise-ors-of-subarrays",
+  "title": "Bitwise ORs of Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "set-of-ors-ending-at-each-position",
+    "monotone-bit-growth",
+    "small-frontier"
+  ],
+  "signature": {
+    "name": "subarrayBitwiseORs",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "frontier_of_ors",
+      "name": "Keep the set of ORs of all subarrays ending at the current index; it has at most about 30 members",
+      "time": "O(n * log(max))",
+      "space": "O(n * log(max))"
+    },
+    {
+      "file": "all_subarrays",
+      "name": "Extend every start index and collect the ORs",
+      "time": "O(n^2)",
+      "space": "O(distinct results)",
+      "judge": "slow"
+    }
+  ]
+}

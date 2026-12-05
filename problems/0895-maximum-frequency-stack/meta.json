@@ -1,0 +1,74 @@
+{
+  "id": 895,
+  "slug": "maximum-frequency-stack",
+  "title": "Maximum Frequency Stack",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "stack",
+    "design",
+    "ordered-set"
+  ],
+  "patterns": [
+    "stack-per-frequency",
+    "frequency-map-with-max-pointer",
+    "design"
+  ],
+  "signature": {
+    "classname": "FreqStack",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "push",
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "name": "pop",
+        "params": [],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_per_frequency",
+      "name": "A count per value and one stack per frequency level; pop from the highest non-empty level",
+      "time": "O(1) per operation",
+      "space": "O(n)"
+    },
+    {
+      "file": "max_heap_with_timestamps",
+      "name": "Max-heap of (frequency at push time, push time, value)",
+      "time": "O(log n) per operation",
+      "space": "O(n)"
+    }
+  ]
+}

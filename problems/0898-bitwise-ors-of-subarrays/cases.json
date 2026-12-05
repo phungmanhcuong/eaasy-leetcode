@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          0
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "name": "all equal",
+      "args": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "zeros",
+      "args": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "one contains the other",
+      "args": [
+        [
+          3,
+          11
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "one to four",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "a zero between values",
+      "args": [
+        [
+          4,
+          0,
+          2
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "powers of two",
+      "args": [
+        [
+          1,
+          2,
+          4,
+          8,
+          16
+        ]
+      ],
+      "expected": 15
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 1, 3]], "expected": 6},
+    {"name": "example 2: one element", "args": [[2]], "expected": 0},
+    {"name": "two elements", "args": [[1, 2]], "expected": 1},
+    {"name": "equal elements", "args": [[3, 3]], "expected": 0},
+    {"name": "fifty elements", "args": [[5, 69, 89, 92, 31, 16, 25, 45, 63, 40, 16, 56, 24, 40, 75, 82, 40, 12, 50, 62, 92, 44, 67, 38, 92, 22, 91, 24, 26, 21, 100, 42, 23, 56, 64, 43, 95, 76, 84, 79, 89, 4, 16, 94, 16, 77, 92, 9, 30, 13]], "expected": 857876214},
+    {"name": "four elements", "args": [[1, 2, 3, 4]], "expected": 23},
+    {"name": "unsorted with duplicates", "args": [[5, 1, 5, 1]], "expected": 36},
+    {"name": "large values", "args": [[100000, 1]], "expected": 99999}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [7], "expected": [[0, 0, 0, null, null, 0, 0, null, null, 0, 0], [0, 0, 0, null, null, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, null, null, null, null, 0, 0], [0, 0, 0, 0, 0, null, null, 0, 0]]},
+    {"name": "example 2", "args": [3], "expected": [[0, 0, 0]]},
+    {"name": "one node", "args": [1], "expected": [[0]]},
+    {"name": "an even count is impossible", "args": [2], "expected": []},
+    {"name": "five nodes", "args": [5], "expected": [[0, 0, 0, null, null, 0, 0], [0, 0, 0, 0, 0]]},
+    {"name": "four nodes", "args": [4], "expected": []}
+  ]
+}

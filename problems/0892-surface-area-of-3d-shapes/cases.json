@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": 34
+    },
+    {
+      "name": "example 2: a hole in the middle",
+      "args": [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "expected": 32
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      ],
+      "expected": 46
+    },
+    {
+      "name": "one tower of two cubes",
+      "args": [
+        [
+          [
+            2
+          ]
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "nothing",
+      "args": [
+        [
+          [
+            0
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "two towers touching only at a corner",
+      "args": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "name": "one cube",
+      "args": [
+        [
+          [
+            1
+          ]
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "name": "two cubes side by side",
+      "args": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 10
+    }
+  ]
+}

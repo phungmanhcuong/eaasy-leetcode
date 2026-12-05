@@ -1,0 +1,44 @@
+{
+  "id": 894,
+  "slug": "all-possible-full-binary-trees",
+  "title": "All Possible Full Binary Trees",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "recursion",
+    "memoization",
+    "binary-tree"
+  ],
+  "patterns": [
+    "build-all-structures-by-size",
+    "memoized-recursion-on-left-size",
+    "catalan-structures"
+  ],
+  "signature": {
+    "name": "allPossibleFBT",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<TreeNode>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_by_size",
+      "name": "Recursively: the root, a full tree of l nodes on the left and one of n - 1 - l on the right, for every odd l",
+      "time": "O(C * n) where C is the number of trees",
+      "space": "O(C * n)"
+    },
+    {
+      "file": "bottom_up_by_size",
+      "name": "The same table filled for sizes 1, 3, 5, ... in order",
+      "time": "O(C * n)",
+      "space": "O(C * n)"
+    }
+  ]
+}

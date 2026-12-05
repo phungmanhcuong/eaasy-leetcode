@@ -1,0 +1,39 @@
+{
+  "id": 896,
+  "slug": "monotonic-array",
+  "title": "Monotonic Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "single-pass-two-flags",
+    "monotonicity-check"
+  ],
+  "signature": {
+    "name": "isMonotonic",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_flags",
+      "name": "Track whether a rise and whether a fall has been seen",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "compare_with_direction",
+      "name": "Take the direction from the two ends, then check every step against it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

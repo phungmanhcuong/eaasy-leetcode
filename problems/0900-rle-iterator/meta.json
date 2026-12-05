@@ -1,0 +1,66 @@
+{
+  "id": 900,
+  "slug": "rle-iterator",
+  "title": "RLE Iterator",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "design",
+    "counting",
+    "iterator"
+  ],
+  "patterns": [
+    "iterator-over-run-length-encoding",
+    "consume-counts-lazily",
+    "design"
+  ],
+  "signature": {
+    "classname": "RLEIterator",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "encoding"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "next",
+        "params": [
+          {
+            "type": "integer",
+            "name": "n"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "pointer_and_remaining",
+      "name": "Keep an index into the encoding and consume counts in place, never expanding the sequence",
+      "time": "amortised O(1) per call, O(runs) in total",
+      "space": "O(1) besides the encoding"
+    }
+  ]
+}

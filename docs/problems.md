@@ -2,7 +2,7 @@
 
 # Problems by number
 
-701 problems solved.
+711 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -707,3 +707,13 @@
 | 888 | [Fair Candy Swap](../problems/0888-fair-candy-swap/README.md) | Easy | The two boxes must differ by half the difference of the totals; look the partner up in a set; Sort both arrays and walk two pointers towards the required difference | local tests only |
 | 889 | [Construct Binary Tree from Preorder and Postorder Traversal](../problems/0889-construct-binary-tree-from-preorder-and-postorder-traversal/README.md) | Medium | The second preorder value is the left child's root; its position in postorder gives the size of the left subtree; Read preorder creating nodes; a node is finished when its value comes up in postorder | local tests only |
 | 890 | [Find and Replace Pattern](../problems/0890-find-and-replace-pattern/README.md) | Medium | Build the letter mapping in both directions and reject any conflict; Normalise every string to the list of first-occurrence indices of its letters and compare | local tests only |
+| 891 | [Sum of Subsequence Widths](../problems/0891-sum-of-subsequence-widths/README.md) | Hard | Sort; element i is the maximum of 2^i subsequences and the minimum of 2^(n-1-i); The same sum regrouped: (a[i] - a[n-1-i]) * 2^i | local tests only |
+| 892 | [Surface Area of 3D Shapes](../problems/0892-surface-area-of-3d-shapes/README.md) | Easy | Each tower contributes 4h + 2 faces; subtract twice the overlap with each neighbour; For each tower add top, bottom and the part of each side that rises above the neighbour | local tests only |
+| 893 | [Groups of Special-Equivalent Strings](../problems/0893-groups-of-special-equivalent-strings/README.md) | Medium | Signature: the sorted letters at even positions followed by the sorted letters at odd positions; Signature: 52 letter counts (26 for even positions, 26 for odd positions) | local tests only |
+| 894 | [All Possible Full Binary Trees](../problems/0894-all-possible-full-binary-trees/README.md) | Medium | Recursively: the root, a full tree of l nodes on the left and one of n - 1 - l on the right, for every odd l; The same table filled for sizes 1, 3, 5, ... in order | local tests only |
+| 895 | [Maximum Frequency Stack](../problems/0895-maximum-frequency-stack/README.md) | Hard | A count per value and one stack per frequency level; pop from the highest non-empty level; Max-heap of (frequency at push time, push time, value) | local tests only |
+| 896 | [Monotonic Array](../problems/0896-monotonic-array/README.md) | Easy | Track whether a rise and whether a fall has been seen; Take the direction from the two ends, then check every step against it | local tests only |
+| 897 | [Increasing Order Search Tree](../problems/0897-increasing-order-search-tree/README.md) | Easy | Inorder traversal that appends each node to the right of the previously visited one; Collect the values in order, then build a new right-leaning chain | local tests only |
+| 898 | [Bitwise ORs of Subarrays](../problems/0898-bitwise-ors-of-subarrays/README.md) | Medium | Keep the set of ORs of all subarrays ending at the current index; it has at most about 30 members; Extend every start index and collect the ORs | local tests only |
+| 899 | [Orderly Queue](../problems/0899-orderly-queue/README.md) | Hard | k = 1: the smallest rotation; k >= 2: any order is reachable, so sort | local tests only |
+| 900 | [RLE Iterator](../problems/0900-rle-iterator/README.md) | Medium | Keep an index into the encoding and consume counts in place, never expanding the sequence | local tests only |

@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 3, 6, 2, 4, null, 8, 1, null, null, null, 7, 9]], "expected": [1, null, 2, null, 3, null, 4, null, 5, null, 6, null, 7, null, 8, null, 9]},
+    {"name": "example 2", "args": [[5, 1, 7]], "expected": [1, null, 5, null, 7]},
+    {"name": "one node", "args": [[1]], "expected": [1]},
+    {"name": "a left child", "args": [[2, 1]], "expected": [1, null, 2]},
+    {"name": "already a right chain", "args": [[1, null, 2]], "expected": [1, null, 2]},
+    {"name": "a left chain", "args": [[3, 2, null, 1]], "expected": [1, null, 2, null, 3]},
+    {"name": "zig-zag", "args": [[4, 1, null, null, 3, 2]], "expected": [1, null, 2, null, 3, null, 4]}
+  ]
+}

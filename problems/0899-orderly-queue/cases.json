@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["cba", 1], "expected": "acb"},
+    {"name": "example 2", "args": ["baaca", 3], "expected": "aaabc"},
+    {"name": "one letter", "args": ["a", 1], "expected": "a"},
+    {"name": "two letters, k = 1", "args": ["ba", 1], "expected": "ab"},
+    {"name": "k = 2 sorts", "args": ["dcba", 2], "expected": "abcd"},
+    {"name": "six letters, k = 2", "args": ["xxqjzq", 2], "expected": "jqqxxz"},
+    {"name": "already the smallest rotation", "args": ["abab", 1], "expected": "abab"},
+    {"name": "k = 1 cannot sort", "args": ["dcba", 1], "expected": "adcb"},
+    {"name": "k equal to the length", "args": ["cab", 3], "expected": "abc"},
+    {"name": "ties between rotations", "args": ["bcabca", 1], "expected": "abcabc"}
+  ]
+}

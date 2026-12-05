@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["FreqStack", "push", "push", "push", "push", "push", "push", "pop", "pop", "pop", "pop"],
+     "args": [[], [5], [7], [5], [7], [4], [5], [], [], [], []],
+     "expected": [null, null, null, null, null, null, null, 5, 7, 5, 4]},
+    {"name": "all different: an ordinary stack",
+     "ops": ["FreqStack", "push", "push", "push", "pop", "pop", "pop"],
+     "args": [[], [1], [2], [3], [], [], []],
+     "expected": [null, null, null, null, 3, 2, 1]},
+    {"name": "one value only",
+     "ops": ["FreqStack", "push", "push", "push", "pop", "pop", "pop"],
+     "args": [[], [9], [9], [9], [], [], []],
+     "expected": [null, null, null, null, 9, 9, 9]},
+    {"name": "pushes between pops",
+     "ops": ["FreqStack", "push", "push", "push", "pop", "push", "push", "pop", "pop", "pop", "pop"],
+     "args": [[], [1], [1], [2], [], [2], [1], [], [], [], []],
+     "expected": [null, null, null, null, 1, null, null, 1, 2, 2, 1]},
+    {"name": "a tie in frequency goes to the most recent push",
+     "ops": ["FreqStack", "push", "push", "push", "push", "pop", "pop", "pop", "pop"],
+     "args": [[], [4], [0], [4], [0], [], [], [], []],
+     "expected": [null, null, null, null, null, 0, 4, 0, 4]}
+  ]
+}

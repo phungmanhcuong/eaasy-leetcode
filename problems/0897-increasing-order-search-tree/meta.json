@@ -1,0 +1,44 @@
+{
+  "id": 897,
+  "slug": "increasing-order-search-tree",
+  "title": "Increasing Order Search Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "inorder-relinking",
+    "previous-node-pointer",
+    "tree-to-list"
+  ],
+  "signature": {
+    "name": "increasingBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_relink",
+      "name": "Inorder traversal that appends each node to the right of the previously visited one",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "collect_then_build",
+      "name": "Collect the values in order, then build a new right-leaning chain",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

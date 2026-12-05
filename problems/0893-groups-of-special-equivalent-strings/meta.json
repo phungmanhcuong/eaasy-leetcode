@@ -1,0 +1,43 @@
+{
+  "id": 893,
+  "slug": "groups-of-special-equivalent-strings",
+  "title": "Groups of Special-Equivalent Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "canonical-form-per-equivalence-class",
+    "sort-even-and-odd-positions",
+    "hash-set-of-signatures"
+  ],
+  "signature": {
+    "name": "numSpecialEquivGroups",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_even_odd_signature",
+      "name": "Signature: the sorted letters at even positions followed by the sorted letters at odd positions",
+      "time": "O(words * L log L)",
+      "space": "O(words * L)"
+    },
+    {
+      "file": "letter_counts_signature",
+      "name": "Signature: 52 letter counts (26 for even positions, 26 for odd positions)",
+      "time": "O(words * L)",
+      "space": "O(words)"
+    }
+  ]
+}

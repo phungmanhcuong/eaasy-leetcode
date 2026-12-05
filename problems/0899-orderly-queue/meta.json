@@ -1,0 +1,41 @@
+{
+  "id": 899,
+  "slug": "orderly-queue",
+  "title": "Orderly Queue",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "sorting",
+    "lexicographically-minimal-string-rotation"
+  ],
+  "patterns": [
+    "case-analysis-on-k",
+    "smallest-rotation",
+    "adjacent-swaps-generate-all-permutations"
+  ],
+  "signature": {
+    "name": "orderlyQueue",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotation_or_sort",
+      "name": "k = 1: the smallest rotation; k >= 2: any order is reachable, so sort",
+      "time": "O(n^2) for k = 1, O(n log n) otherwise",
+      "space": "O(n)"
+    }
+  ]
+}

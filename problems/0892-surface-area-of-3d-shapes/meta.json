@@ -1,0 +1,43 @@
+{
+  "id": 892,
+  "slug": "surface-area-of-3d-shapes",
+  "title": "Surface Area of 3D Shapes",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "matrix"
+  ],
+  "patterns": [
+    "count-faces-minus-hidden-contacts",
+    "grid-neighbour-overlap",
+    "perimeter-in-3d"
+  ],
+  "signature": {
+    "name": "surfaceArea",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "towers_minus_contacts",
+      "name": "Each tower contributes 4h + 2 faces; subtract twice the overlap with each neighbour",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    },
+    {
+      "file": "exposed_sides_per_tower",
+      "name": "For each tower add top, bottom and the part of each side that rises above the neighbour",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

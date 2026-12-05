@@ -1,0 +1,42 @@
+{
+  "id": 891,
+  "slug": "sum-of-subsequence-widths",
+  "title": "Sum of Subsequence Widths",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-count-contributions",
+    "element-as-max-and-as-min",
+    "powers-of-two-modulo"
+  ],
+  "signature": {
+    "name": "sumSubseqWidths",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contribution_after_sorting",
+      "name": "Sort; element i is the maximum of 2^i subsequences and the minimum of 2^(n-1-i)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "paired_differences",
+      "name": "The same sum regrouped: (a[i] - a[n-1-i]) * 2^i",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}
