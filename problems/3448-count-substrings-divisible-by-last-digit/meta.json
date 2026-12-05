@@ -1,0 +1,33 @@
+{
+  "id": 3448,
+  "slug": "count-substrings-divisible-by-last-digit",
+  "title": "Count Substrings Divisible By Last Digit",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "remainder-counts"
+  ],
+  "signature": {
+    "name": "countSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainders_per_divisor",
+      "name": "For each divisor d from 1 to 9, keep how many substrings ending at the current position have each remainder mod d; adding a digit maps remainder r to (10r + digit) mod d; when the new digit is c, add the count of remainder 0 mod c",
+      "time": "O(n * 45)",
+      "space": "O(45)"
+    }
+  ]
+}

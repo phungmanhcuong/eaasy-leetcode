@@ -1,0 +1,37 @@
+{
+  "id": 3447,
+  "slug": "assign-elements-to-groups-with-constraints",
+  "title": "Assign Elements to Groups with Constraints",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "sieve-over-multiples"
+  ],
+  "signature": {
+    "name": "assignElements",
+    "params": [
+      {
+        "name": "groups",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "elements"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mark_multiples",
+      "name": "For each element value (first time it appears, in index order), mark every multiple of it up to the largest group with that index if it has none yet; each group then reads its own entry",
+      "time": "O(M log M + n + m)",
+      "space": "O(M)"
+    }
+  ]
+}

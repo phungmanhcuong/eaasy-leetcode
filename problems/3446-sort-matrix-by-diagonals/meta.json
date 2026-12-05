@@ -1,0 +1,34 @@
+{
+  "id": 3446,
+  "slug": "sort-matrix-by-diagonals",
+  "title": "Sort Matrix by Diagonals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "group-by-diagonal"
+  ],
+  "signature": {
+    "name": "sortMatrix",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_each_diagonal",
+      "name": "Cells on one diagonal share i - j; collect each diagonal, sort it (descending when i - j >= 0, the bottom-left part; ascending otherwise), and write it back in order",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2)"
+    }
+  ]
+}

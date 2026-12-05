@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "cdcd"
+      ],
+      "expected": "cccc"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "aca"
+      ],
+      "expected": "aaa"
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "bc"
+      ],
+      "expected": ""
+    },
+    {
+      "name": "two runs",
+      "args": [
+        "aaazzzb"
+      ],
+      "expected": "aaazzzz"
+    },
+    {
+      "name": "tie goes to the smaller letter",
+      "args": [
+        "abcd"
+      ],
+      "expected": "bbbb"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3438,
+  "slug": "find-valid-pair-of-adjacent-digits-in-string",
+  "title": "Find Valid Pair of Adjacent Digits in String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-scan"
+  ],
+  "signature": {
+    "name": "findValidPair",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_scan",
+      "name": "Count each digit; then return the first neighbour pair of two different digits where each digit appears exactly as many times as its own value",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

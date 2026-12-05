@@ -1,0 +1,46 @@
+{
+  "id": 3439,
+  "slug": "reschedule-meetings-for-maximum-free-time-i",
+  "title": "Reschedule Meetings for Maximum Free Time I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window"
+  ],
+  "signature": {
+    "name": "maxFreeTime",
+    "params": [
+      {
+        "name": "eventTime",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[]",
+        "name": "startTime"
+      },
+      {
+        "type": "integer[]",
+        "name": "endTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_k_plus_one_gaps",
+      "name": "Moving k meetings (keeping their order) can push the free time between them together, so k + 1 neighbouring gaps merge into one; the answer is the largest sum of k + 1 neighbouring gaps",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

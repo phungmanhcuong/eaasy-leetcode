@@ -1,0 +1,39 @@
+{
+  "id": 3445,
+  "slug": "maximum-difference-between-even-and-odd-frequency-ii",
+  "title": "Maximum Difference Between Even and Odd Frequency II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "sliding-window",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-parity-states"
+  ],
+  "signature": {
+    "name": "maxDifference",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_and_parity",
+      "name": "Try every pair of digits (a, b); for a substring (l, r], count(a) must be odd and count(b) even and non-zero; walk r, add start positions l once they are at least k back and have fewer b's than r, and keep the smallest (count a - count b) at l for each parity pair",
+      "time": "O(25 * n)",
+      "space": "O(n)"
+    }
+  ]
+}

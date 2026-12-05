@@ -1,0 +1,41 @@
+{
+  "id": 3444,
+  "slug": "minimum-increments-for-target-multiples-in-an-array",
+  "title": "Minimum Increments for Target Multiples in an Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "number-theory",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp"
+  ],
+  "signature": {
+    "name": "minimumIncrements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subset_lcm_dp",
+      "name": "There are at most 4 targets; for each number and each set of targets, the cost to make the number a multiple of all of them is the step up to the next multiple of their lcm; a DP over the numbers keeps the least cost for every set of targets already covered",
+      "time": "O(n * 3^t)",
+      "space": "O(2^t)"
+    }
+  ]
+}

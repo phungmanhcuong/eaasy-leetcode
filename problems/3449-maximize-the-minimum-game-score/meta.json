@@ -1,0 +1,38 @@
+{
+  "id": 3449,
+  "slug": "maximize-the-minimum-game-score",
+  "title": "Maximize the Minimum Game Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_and_bounce",
+      "name": "Binary search the smallest score X; index i needs ceil(X / points[i]) visits; walk left to right, step onto each index once, and make up any missing visits by bouncing to the next index and back (2 moves each, which also gives the next index a visit); count the moves",
+      "time": "O(n log(m * max))",
+      "space": "O(1)"
+    }
+  ]
+}

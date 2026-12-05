@@ -1,0 +1,39 @@
+{
+  "id": 3443,
+  "slug": "maximum-manhattan-distance-after-k-changes",
+  "title": "Maximum Manhattan Distance After K Changes",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "try-each-direction-pair"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_corners",
+      "name": "Pick which two directions count as good (4 choices, e.g. north and east); walking the string, the distance after each step is good - bad, and each change turns one bad step into a good one (+2), so take good - bad + 2 * min(k, bad)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

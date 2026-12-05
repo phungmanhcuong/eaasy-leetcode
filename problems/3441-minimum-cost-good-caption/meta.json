@@ -1,0 +1,33 @@
+{
+  "id": 3441,
+  "slug": "minimum-cost-good-caption",
+  "title": "Minimum Cost Good Caption",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-from-the-end-then-greedy"
+  ],
+  "signature": {
+    "name": "minCostGoodCaption",
+    "params": [
+      {
+        "name": "caption",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_dp",
+      "name": "best[i][c][l] = least cost for positions i.. when position i gets letter c and its run so far has length l (1, 2, or 3+); a new letter may start only after a run of 3+; then build the answer from the left, always taking the smallest letter that keeps the least cost",
+      "time": "O(n * 26 * 3)",
+      "space": "O(n * 26 * 3)"
+    }
+  ]
+}

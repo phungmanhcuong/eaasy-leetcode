@@ -1,0 +1,42 @@
+{
+  "id": 3440,
+  "slug": "reschedule-meetings-for-maximum-free-time-ii",
+  "title": "Reschedule Meetings for Maximum Free Time II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "enumeration"
+  ],
+  "patterns": [
+    "prefix-and-suffix-max"
+  ],
+  "signature": {
+    "name": "maxFreeTime",
+    "params": [
+      {
+        "name": "eventTime",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "startTime"
+      },
+      {
+        "type": "integer[]",
+        "name": "endTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "move_one_meeting",
+      "name": "Try moving each meeting: its two neighbouring gaps always join; if some other gap is long enough to hold the meeting, its own time is freed too; prefix and suffix maximums of the gaps answer that check in O(1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
