@@ -1,0 +1,41 @@
+{
+  "id": 1125,
+  "slug": "smallest-sufficient-team",
+  "title": "Smallest Sufficient Team",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-covered-skills",
+    "set-cover-with-small-universe",
+    "store-the-team-as-a-bitmask"
+  ],
+  "signature": {
+    "name": "smallestSufficientTeam",
+    "params": [
+      {
+        "name": "req_skills",
+        "type": "string[]"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "people"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_over_skill_masks",
+      "name": "DP over the set of covered skills: for every reachable set keep a smallest team that covers it",
+      "time": "O(people * 2^skills)",
+      "space": "O(2^skills)"
+    }
+  ]
+}

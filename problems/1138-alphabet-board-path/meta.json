@@ -1,0 +1,35 @@
+{
+  "id": 1138,
+  "slug": "alphabet-board-path",
+  "title": "Alphabet Board Path",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "grid-coordinates-from-letter-index",
+    "move-order-to-avoid-missing-cells",
+    "manhattan-path"
+  ],
+  "signature": {
+    "name": "alphabetBoardPath",
+    "params": [
+      {
+        "name": "target",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_left_before_down_right",
+      "name": "Move between letter cells with the moves ordered up, left, down, right, so that the row containing only z is never crossed sideways",
+      "time": "O(len * 9)",
+      "space": "O(len)"
+    }
+  ]
+}

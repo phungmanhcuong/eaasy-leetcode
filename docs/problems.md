@@ -2,7 +2,7 @@
 
 # Problems by number
 
-890 problems solved.
+900 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -896,3 +896,13 @@
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](../problems/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) | Medium | Assign each bracket to group (its nesting depth mod 2): both groups stay valid and the depth is halved | local tests only |
 | 1122 | [Relative Sort Array](../problems/1122-relative-sort-array/README.md) | Easy | Count the values (0..1000); emit them in the order of arr2, then the rest in ascending order; Sort with the key (rank in arr2, value): elements absent from arr2 get the largest rank | local tests only |
 | 1123 | [Lowest Common Ancestor of Deepest Leaves](../problems/1123-lowest-common-ancestor-of-deepest-leaves/README.md) | Medium | Post-order returning (height, answer of the subtree): equal heights make the node itself the answer, otherwise the deeper side's answer is passed up | local tests only |
+| 1124 | [Longest Well-Performing Interval](../problems/1124-longest-well-performing-interval/README.md) | Medium | Score +1 / -1 per day; the longest interval ending today starts right after the first day whose prefix score is one lower; Prefix sums with a decreasing stack of left candidates, scanned from the right | local tests only |
+| 1125 | [Smallest Sufficient Team](../problems/1125-smallest-sufficient-team/README.md) | Hard | DP over the set of covered skills: for every reachable set keep a smallest team that covers it | local tests only |
+| 1128 | [Number of Equivalent Domino Pairs](../problems/1128-number-of-equivalent-domino-pairs/README.md) | Easy | Normalise each domino to (smaller, larger); every earlier domino with the same key forms a pair | local tests only |
+| 1129 | [Shortest Path with Alternating Colors](../problems/1129-shortest-path-with-alternating-colors/README.md) | Medium | BFS over (node, colour of the last edge): the next edge must have the other colour | local tests only |
+| 1130 | [Minimum Cost Tree From Leaf Values](../problems/1130-minimum-cost-tree-from-leaf-values/README.md) | Medium | Decreasing stack: a leaf that is not larger than its right neighbour is removed at the cost of itself times its smaller neighbour; Interval DP: split the leaves into a left and a right subtree; the root costs the product of the two maxima | local tests only |
+| 1131 | [Maximum of Absolute Value Expression](../problems/1131-maximum-of-absolute-value-expression/README.md) | Medium | For each of the four sign patterns compute max - min of (s1 * a[i] + s2 * b[i] + i) | local tests only |
+| 1137 | [N-th Tribonacci Number](../problems/1137-n-th-tribonacci-number/README.md) | Easy | Iterate the recurrence keeping only the last three values | local tests only |
+| 1138 | [Alphabet Board Path](../problems/1138-alphabet-board-path/README.md) | Medium | Move between letter cells with the moves ordered up, left, down, right, so that the row containing only z is never crossed sideways | local tests only |
+| 1139 | [Largest 1-Bordered Square](../problems/1139-largest-1-bordered-square/README.md) | Medium | Precompute, for every cell, the run of ones ending there to the left and upwards; test each cell as the bottom-right corner | local tests only |
+| 1140 | [Stone Game II](../problems/1140-stone-game-ii/README.md) | Medium | DP over (start index, M): the player to move takes x piles and gets the suffix total minus the opponent's best from there | local tests only |

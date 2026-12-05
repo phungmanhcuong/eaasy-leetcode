@@ -1,0 +1,13 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [["java", "nodejs", "reactjs"], [["java"], ["nodejs"], ["nodejs", "reactjs"]]], "expected": [0, 2]},
+    {"name": "example 2", "args": [["algorithms", "math", "java", "reactjs", "csharp", "aws"], [["algorithms", "math", "java"], ["algorithms", "math", "reactjs"], ["java", "csharp", "aws"], ["reactjs", "csharp"], ["csharp", "math"], ["aws", "java"]]], "expected": [1, 2]},
+    {"name": "one person has everything", "args": [["a", "b"], [["a"], ["b"], ["a", "b"]]], "expected": [2]},
+    {"name": "one skill", "args": [["a"], [["a"]]], "expected": [0]},
+    {"name": "everyone is needed", "args": [["a", "b", "c"], [["a"], ["b"], ["c"]]], "expected": [0, 1, 2]},
+    {"name": "people without skills", "args": [["a", "b"], [[], ["a"], [], ["b"]]], "expected": [1, 3]},
+    {"name": "greedy by most skills is not optimal", "args": [["a", "b", "c", "d", "e", "f"], [["a", "b", "c", "d"], ["a", "b", "e"], ["c", "d", "f"]]], "expected": [1, 2]},
+    {"name": "duplicated skill sets", "args": [["x", "y"], [["x"], ["x"], ["y"], ["y"]]], "expected": [0, 2]}
+  ]
+}

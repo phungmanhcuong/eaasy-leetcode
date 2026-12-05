@@ -1,0 +1,36 @@
+{
+  "id": 1139,
+  "slug": "largest-1-bordered-square",
+  "title": "Largest 1-Bordered Square",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "consecutive-ones-to-the-left-and-up",
+    "try-side-lengths-from-the-bottom-right-corner",
+    "grid-prefix-counts"
+  ],
+  "signature": {
+    "name": "largest1BorderedSquare",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_left_and_up",
+      "name": "Precompute, for every cell, the run of ones ending there to the left and upwards; test each cell as the bottom-right corner",
+      "time": "O(R * C * min(R, C))",
+      "space": "O(R * C)"
+    }
+  ]
+}

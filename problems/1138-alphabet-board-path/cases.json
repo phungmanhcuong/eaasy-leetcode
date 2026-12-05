@@ -1,0 +1,14 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["leet"], "expected": "DDR!UURRR!!DDD!"},
+    {"name": "example 2", "args": ["code"], "expected": "RR!DDRR!UUL!R!"},
+    {"name": "just a", "args": ["a"], "expected": "!"},
+    {"name": "to z", "args": ["z"], "expected": "DDDDD!"},
+    {"name": "from z to the right side", "args": ["ze"], "expected": "DDDDD!UUUUURRRR!"},
+    {"name": "to z from the right side", "args": ["ez"], "expected": "RRRR!LLLLDDDDD!"},
+    {"name": "repeated letter", "args": ["zz"], "expected": "DDDDD!!"},
+    {"name": "next to z", "args": ["yzy"], "expected": "DDDDRRRR!LLLLD!URRRR!"},
+    {"name": "z in the middle", "args": ["azb"], "expected": "!DDDDD!UUUUUR!"}
+  ]
+}

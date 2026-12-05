@@ -1,0 +1,44 @@
+{
+  "id": 1124,
+  "slug": "longest-well-performing-interval",
+  "title": "Longest Well-Performing Interval",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "stack",
+    "monotonic-stack",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-of-plus-minus-one",
+    "first-occurrence-of-each-prefix-value",
+    "longest-subarray-with-positive-sum"
+  ],
+  "signature": {
+    "name": "longestWPI",
+    "params": [
+      {
+        "name": "hours",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_occurrence_of_score",
+      "name": "Score +1 / -1 per day; the longest interval ending today starts right after the first day whose prefix score is one lower",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "decreasing_stack",
+      "name": "Prefix sums with a decreasing stack of left candidates, scanned from the right",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          2,
+          7,
+          9,
+          4,
+          4
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          100
+        ]
+      ],
+      "expected": 104
+    },
+    {
+      "name": "one pile",
+      "args": [
+        [
+          7
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "name": "two piles: take both",
+      "args": [
+        [
+          3,
+          9
+        ]
+      ],
+      "expected": 12
+    },
+    {
+      "name": "three piles",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "equal piles",
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "a large pile late",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          100
+        ]
+      ],
+      "expected": 101
+    },
+    {
+      "name": "a large pile early",
+      "args": [
+        [
+          100,
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": 101
+    },
+    {
+      "name": "six piles",
+      "args": [
+        [
+          8,
+          9,
+          5,
+          4,
+          5,
+          4,
+          1
+        ]
+      ],
+      "expected": 18
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1140,
+  "slug": "stone-game-ii",
+  "title": "Stone Game II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "minimax-algorithm",
+    "prefix-sum",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-dp-on-suffix-and-parameter",
+    "maximise-own-total-as-suffix-minus-opponent",
+    "minimax"
+  ],
+  "signature": {
+    "name": "stoneGameII",
+    "params": [
+      {
+        "name": "piles",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_suffix_and_m",
+      "name": "DP over (start index, M): the player to move takes x piles and gets the suffix total minus the opponent's best from there",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

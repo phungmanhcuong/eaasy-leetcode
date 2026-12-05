@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4], [-1, 4, 5, 6]], "expected": 13},
+    {"name": "example 2", "args": [[1, -2, -5, 0, 10], [0, -2, -1, -7, -4]], "expected": 20},
+    {"name": "two elements", "args": [[1, 1], [1, 1]], "expected": 1},
+    {"name": "opposite trends", "args": [[10, 0], [0, 10]], "expected": 21},
+    {"name": "all equal: only the index distance", "args": [[5, 5, 5], [7, 7, 7]], "expected": 2},
+    {"name": "negative values", "args": [[-3, -8], [-1, -6]], "expected": 11},
+    {"name": "the best pair is not the two ends", "args": [[0, 100, 0], [0, 100, 0]], "expected": 201},
+    {"name": "large values", "args": [[1000000, -1000000], [1000000, -1000000]], "expected": 4000001}
+  ]
+}

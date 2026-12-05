@@ -1,0 +1,39 @@
+{
+  "id": 1131,
+  "slug": "maximum-of-absolute-value-expression",
+  "title": "Maximum of Absolute Value Expression",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "remove-absolute-values-by-sign-cases",
+    "max-minus-min-of-a-linear-form",
+    "manhattan-distance-trick"
+  ],
+  "signature": {
+    "name": "maxAbsValExpr",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_sign_patterns",
+      "name": "For each of the four sign patterns compute max - min of (s1 * a[i] + s2 * b[i] + i)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

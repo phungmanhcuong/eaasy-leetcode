@@ -1,0 +1,45 @@
+{
+  "id": 1130,
+  "slug": "minimum-cost-tree-from-leaf-values",
+  "title": "Minimum Cost Tree From Leaf Values",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "greedy",
+    "monotonic-stack",
+    "cartesian-tree"
+  ],
+  "patterns": [
+    "monotonic-stack-greedy-removal",
+    "interval-dp",
+    "remove-the-smallest-leaf-with-its-smaller-neighbour"
+  ],
+  "signature": {
+    "name": "mctFromLeafValues",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack",
+      "name": "Decreasing stack: a leaf that is not larger than its right neighbour is removed at the cost of itself times its smaller neighbour",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "interval_dp",
+      "name": "Interval DP: split the leaves into a left and a right subtree; the root costs the product of the two maxima",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

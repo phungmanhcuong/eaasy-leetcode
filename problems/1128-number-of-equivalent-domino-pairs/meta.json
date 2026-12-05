@@ -1,0 +1,35 @@
+{
+  "id": 1128,
+  "slug": "number-of-equivalent-domino-pairs",
+  "title": "Number of Equivalent Domino Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "canonical-unordered-pair",
+    "count-pairs-among-equals"
+  ],
+  "signature": {
+    "name": "numEquivDominoPairs",
+    "params": [
+      {
+        "name": "dominoes",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_canonical_key",
+      "name": "Normalise each domino to (smaller, larger); every earlier domino with the same key forms a pair",
+      "time": "O(n)",
+      "space": "O(1) (at most 45 keys)"
+    }
+  ]
+}

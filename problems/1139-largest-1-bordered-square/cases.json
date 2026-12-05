@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 1, 1], [1, 0, 1], [1, 1, 1]]], "expected": 9},
+    {"name": "example 2", "args": [[[1, 1, 0, 0]]], "expected": 1},
+    {"name": "all zeros", "args": [[[0, 0], [0, 0]]], "expected": 0},
+    {"name": "one cell", "args": [[[1]]], "expected": 1},
+    {"name": "full square", "args": [[[1, 1], [1, 1]]], "expected": 4},
+    {"name": "a broken border", "args": [[[1, 1, 1], [1, 0, 1], [1, 0, 1]]], "expected": 1},
+    {"name": "a bordered square inside a larger grid", "args": [[[0, 0, 0, 0], [0, 1, 1, 1], [0, 1, 0, 1], [0, 1, 1, 1]]], "expected": 9},
+    {"name": "the interior does not matter", "args": [[[1, 1, 1, 1], [1, 0, 0, 1], [1, 0, 0, 1], [1, 1, 1, 1]]], "expected": 16},
+    {"name": "rectangular grid", "args": [[[1, 1, 1, 0, 1], [1, 1, 1, 1, 1], [1, 1, 1, 0, 0]]], "expected": 9},
+    {"name": "two by two only", "args": [[[1, 1, 0], [1, 1, 1], [0, 1, 0]]], "expected": 4}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[9, 9, 6, 0, 6, 6, 9]], "expected": 3},
+    {"name": "example 2: no tiring day", "args": [[6, 6, 6]], "expected": 0},
+    {"name": "one tiring day", "args": [[9]], "expected": 1},
+    {"name": "all tiring", "args": [[9, 9, 9]], "expected": 3},
+    {"name": "exactly eight hours is not tiring", "args": [[8, 9]], "expected": 1},
+    {"name": "tiring days at both ends", "args": [[9, 6, 9]], "expected": 3},
+    {"name": "the best interval is in the middle", "args": [[6, 6, 9, 9, 6, 9, 6, 6, 6]], "expected": 5},
+    {"name": "a tie is not enough", "args": [[6, 9, 9, 6]], "expected": 3},
+    {"name": "starts with many easy days", "args": [[6, 6, 6, 9, 9, 9, 9]], "expected": 7}
+  ]
+}

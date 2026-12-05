@@ -1,0 +1,43 @@
+{
+  "id": 1129,
+  "slug": "shortest-path-with-alternating-colors",
+  "title": "Shortest Path with Alternating Colors",
+  "difficulty": "Medium",
+  "topics": [
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "bfs-with-extra-state",
+    "node-plus-last-edge-colour",
+    "layered-graph"
+  ],
+  "signature": {
+    "name": "shortestAlternatingPaths",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "redEdges"
+      },
+      {
+        "type": "integer[][]",
+        "name": "blueEdges"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_node_and_colour",
+      "name": "BFS over (node, colour of the last edge): the next edge must have the other colour",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    }
+  ]
+}

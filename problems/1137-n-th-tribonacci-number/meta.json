@@ -1,0 +1,35 @@
+{
+  "id": 1137,
+  "slug": "n-th-tribonacci-number",
+  "title": "N-th Tribonacci Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "linear-recurrence-with-rolling-variables",
+    "dp-with-three-predecessors"
+  ],
+  "signature": {
+    "name": "tribonacci",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rolling_three",
+      "name": "Iterate the recurrence keeping only the last three values",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
