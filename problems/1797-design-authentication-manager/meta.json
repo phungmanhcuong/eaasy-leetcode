@@ -1,0 +1,85 @@
+{
+  "id": 1797,
+  "slug": "design-authentication-manager",
+  "title": "Design Authentication Manager",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "design",
+    "doubly-linked-list"
+  ],
+  "patterns": [
+    "map-of-expiry-times",
+    "design"
+  ],
+  "signature": {
+    "classname": "AuthenticationManager",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "timeToLive"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "tokenId"
+          },
+          {
+            "type": "integer",
+            "name": "currentTime"
+          }
+        ],
+        "name": "generate",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "tokenId"
+          },
+          {
+            "type": "integer",
+            "name": "currentTime"
+          }
+        ],
+        "name": "renew",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "currentTime"
+          }
+        ],
+        "name": "countUnexpiredTokens",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "expiry_map",
+      "name": "Keep each token's expiry time in a map; renew only tokens still alive; count tokens whose expiry is after the current time",
+      "time": "O(1) per generate and renew, O(tokens) per count",
+      "space": "O(tokens)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1799,
+  "slug": "maximize-score-after-n-operations",
+  "title": "Maximize Score After N Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "number-theory",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-used-numbers"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_dp_pairs",
+      "name": "dp[used] = best score after pairing the numbers in `used`; the next operation number is (pairs so far) + 1; try every pair of unused numbers",
+      "time": "O(2^(2n) * (2n)^2)",
+      "space": "O(2^(2n))"
+    }
+  ]
+}

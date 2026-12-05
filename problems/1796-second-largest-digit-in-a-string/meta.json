@@ -1,0 +1,33 @@
+{
+  "id": 1796,
+  "slug": "second-largest-digit-in-a-string",
+  "title": "Second Largest Digit in a String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "track-top-two"
+  ],
+  "signature": {
+    "name": "secondHighest",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_largest_digits",
+      "name": "Scan the digits keeping the largest and the second largest different digit",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[10, 20, 30, 5, 10, 50]], "expected": 65},
+    {"name": "example 2", "args": [[10, 20, 30, 40, 50]], "expected": 150},
+    {"name": "example 3", "args": [[12, 17, 15, 13, 10, 11, 12]], "expected": 33},
+    {"name": "decreasing", "args": [[100, 10, 1]], "expected": 100},
+    {"name": "equal numbers break a run", "args": [[3, 3, 3]], "expected": 3}
+  ]
+}

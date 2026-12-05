@@ -1,0 +1,41 @@
+{
+  "id": 1793,
+  "slug": "maximum-score-of-a-good-subarray",
+  "title": "Maximum Score of a Good Subarray",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "stack",
+    "monotonic-stack",
+    "cartesian-tree"
+  ],
+  "patterns": [
+    "grow-from-k-toward-the-larger-side"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expand_from_k",
+      "name": "Start with just index k; repeatedly extend toward the neighbour with the larger value, tracking the smallest value so far and the best min * length",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

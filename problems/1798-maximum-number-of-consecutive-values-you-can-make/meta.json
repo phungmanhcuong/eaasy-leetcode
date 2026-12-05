@@ -1,0 +1,34 @@
+{
+  "id": 1798,
+  "slug": "maximum-number-of-consecutive-values-you-can-make",
+  "title": "Maximum Number of Consecutive Values You Can Make",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sorted-coins-reachable-range"
+  ],
+  "signature": {
+    "name": "getMaximumConsecutive",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_reach",
+      "name": "Sort the coins; if every value 0..reach can be made and the next coin is at most reach + 1, everything up to reach + coin can be made; stop at the first gap",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

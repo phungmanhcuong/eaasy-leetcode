@@ -1,0 +1,32 @@
+{
+  "id": 1800,
+  "slug": "maximum-ascending-subarray-sum",
+  "title": "Maximum Ascending Subarray Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "running-sum-that-resets"
+  ],
+  "signature": {
+    "name": "maxAscendingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reset_on_drop",
+      "name": "Keep the sum of the current increasing run; restart it when a number is not bigger than the one before; track the best",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

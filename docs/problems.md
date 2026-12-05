@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1374 problems solved.
+1380 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1380,3 +1380,9 @@
 | 1790 | [Check if One String Swap Can Make Strings Equal](../problems/1790-check-if-one-string-swap-can-make-strings-equal/README.md) | Easy | List the positions where the strings differ; the answer is yes for 0 differences, or for exactly 2 that are each other's letters swapped | local tests only |
 | 1791 | [Find Center of Star Graph](../problems/1791-find-center-of-star-graph/README.md) | Easy | The centre is on every edge, so it is the node the first two edges share | local tests only |
 | 1792 | [Maximum Average Pass Ratio](../problems/1792-maximum-average-pass-ratio/README.md) | Medium | Each extra student goes to the class whose pass ratio would rise the most, (p + 1) / (t + 1) - p / t; a max-heap keeps that class on top | local tests only |
+| 1793 | [Maximum Score of a Good Subarray](../problems/1793-maximum-score-of-a-good-subarray/README.md) | Hard | Start with just index k; repeatedly extend toward the neighbour with the larger value, tracking the smallest value so far and the best min * length | local tests only |
+| 1796 | [Second Largest Digit in a String](../problems/1796-second-largest-digit-in-a-string/README.md) | Easy | Scan the digits keeping the largest and the second largest different digit | local tests only |
+| 1797 | [Design Authentication Manager](../problems/1797-design-authentication-manager/README.md) | Medium | Keep each token's expiry time in a map; renew only tokens still alive; count tokens whose expiry is after the current time | local tests only |
+| 1798 | [Maximum Number of Consecutive Values You Can Make](../problems/1798-maximum-number-of-consecutive-values-you-can-make/README.md) | Medium | Sort the coins; if every value 0..reach can be made and the next coin is at most reach + 1, everything up to reach + coin can be made; stop at the first gap | local tests only |
+| 1799 | [Maximize Score After N Operations](../problems/1799-maximize-score-after-n-operations/README.md) | Hard | dp[used] = best score after pairing the numbers in `used`; the next operation number is (pairs so far) + 1; try every pair of unused numbers | local tests only |
+| 1800 | [Maximum Ascending Subarray Sum](../problems/1800-maximum-ascending-subarray-sum/README.md) | Easy | Keep the sum of the current increasing run; restart it when a number is not bigger than the one before; track the best | local tests only |
