@@ -1,0 +1,41 @@
+{
+  "id": 639,
+  "slug": "decode-ways-ii",
+  "title": "Decode Ways II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp",
+    "counting-with-wildcards",
+    "case-analysis-per-pair"
+  ],
+  "signature": {
+    "name": "numDecodings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_two_variables",
+      "name": "DP with two rolling values; count the ways for one character and for a pair",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "The same recurrence top-down",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

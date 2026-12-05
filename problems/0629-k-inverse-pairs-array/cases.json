@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, 0], "expected": 1},
+    {"name": "example 2", "args": [3, 1], "expected": 2},
+    {"name": "one element", "args": [1, 0], "expected": 1},
+    {"name": "two elements, one inversion", "args": [2, 1], "expected": 1},
+    {"name": "the maximum number of inversions", "args": [3, 3], "expected": 1},
+    {"name": "more inversions than possible", "args": [3, 4], "expected": 0},
+    {"name": "four elements, two inversions", "args": [4, 2], "expected": 5},
+    {"name": "four elements, three inversions", "args": [4, 3], "expected": 6},
+    {"name": "five elements, five inversions", "args": [5, 5], "expected": 22},
+    {"name": "ten elements", "args": [10, 5], "expected": 1068},
+    {"name": "largest input", "args": [1000, 1000], "expected": 663677020, "skip": ["dp_direct_sum"]},
+    {"name": "k = 0 for a large n", "args": [1000, 0], "expected": 1}
+  ]
+}

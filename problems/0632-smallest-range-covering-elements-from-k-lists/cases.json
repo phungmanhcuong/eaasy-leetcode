@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[4, 10, 15, 24, 26], [0, 9, 12, 20], [5, 18, 22, 30]]], "expected": [20, 24]},
+    {"name": "example 2", "args": [[[1, 2, 3], [1, 2, 3], [1, 2, 3]]], "expected": [1, 1]},
+    {"name": "one list, one element", "args": [[[1]]], "expected": [1, 1]},
+    {"name": "duplicates inside the lists", "args": [[[10, 10], [11, 11]]], "expected": [10, 11]},
+    {"name": "three short lists", "args": [[[1, 5], [2, 3], [4, 8]]], "expected": [3, 5]},
+    {"name": "negative values", "args": [[[-5, -4], [-3, 0]]], "expected": [-4, -3]},
+    {"name": "one list: any single element, the smallest wins the tie", "args": [[[3, 7, 9]]], "expected": [3, 3]},
+    {"name": "tie between two ranges: the one that starts first", "args": [[[1, 10], [2, 11]]], "expected": [1, 2]},
+    {"name": "a common value", "args": [[[1, 4, 9], [4, 20], [0, 4]]], "expected": [4, 4]},
+    {"name": "lists of different lengths", "args": [[[1, 2, 3, 4, 5, 6, 7, 8], [100], [50, 99]]], "expected": [8, 100]}
+  ]
+}

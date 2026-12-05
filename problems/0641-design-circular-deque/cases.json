@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["MyCircularDeque", "insertLast", "insertLast", "insertFront", "insertFront", "getRear", "isFull", "deleteLast", "insertFront", "getFront"],
+     "args": [[3], [1], [2], [3], [4], [], [], [], [4], []],
+     "expected": [null, true, true, true, false, 2, true, true, true, 4]},
+    {"name": "operations on an empty deque",
+     "ops": ["MyCircularDeque", "getFront", "getRear", "deleteFront", "deleteLast", "isEmpty", "isFull"],
+     "args": [[2], [], [], [], [], [], []],
+     "expected": [null, -1, -1, false, false, true, false]},
+    {"name": "capacity 1",
+     "ops": ["MyCircularDeque", "insertFront", "insertLast", "getFront", "getRear", "deleteLast", "insertLast", "getFront", "isFull"],
+     "args": [[1], [5], [6], [], [], [], [7], [], []],
+     "expected": [null, true, false, 5, 5, true, true, 7, true]},
+    {"name": "only the front end",
+     "ops": ["MyCircularDeque", "insertFront", "insertFront", "insertFront", "getFront", "getRear", "deleteFront", "getFront", "deleteFront", "deleteFront", "isEmpty"],
+     "args": [[3], [1], [2], [3], [], [], [], [], [], [], []],
+     "expected": [null, true, true, true, 3, 1, true, 2, true, true, true]},
+    {"name": "wrapping in both directions",
+     "ops": ["MyCircularDeque", "insertFront", "insertLast", "deleteFront", "insertLast", "deleteFront", "insertLast", "getFront", "getRear", "insertFront", "getFront"],
+     "args": [[3], [1], [2], [], [3], [], [4], [], [], [0], []],
+     "expected": [null, true, true, true, true, true, true, 3, 4, true, 0]},
+    {"name": "used as a queue",
+     "ops": ["MyCircularDeque", "insertLast", "insertLast", "deleteFront", "insertLast", "deleteFront", "getFront", "getRear"],
+     "args": [[2], [1], [2], [], [3], [], [], []],
+     "expected": [null, true, true, true, true, true, 3, 3]},
+    {"name": "used as a stack",
+     "ops": ["MyCircularDeque", "insertLast", "insertLast", "deleteLast", "getRear", "deleteLast", "isEmpty"],
+     "args": [[4], [7], [8], [], [], [], []],
+     "expected": [null, true, true, true, 7, true, true]}
+  ]
+}

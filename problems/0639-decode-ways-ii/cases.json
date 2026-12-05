@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["*"], "expected": 9},
+    {"name": "example 2", "args": ["1*"], "expected": 18},
+    {"name": "example 3", "args": ["2*"], "expected": 15},
+    {"name": "two stars", "args": ["**"], "expected": 96},
+    {"name": "a lone zero", "args": ["0"], "expected": 0},
+    {"name": "star before zero", "args": ["*0"], "expected": 2},
+    {"name": "ten", "args": ["10"], "expected": 1},
+    {"name": "one digit", "args": ["1"], "expected": 1},
+    {"name": "three stars", "args": ["***"], "expected": 999},
+    {"name": "mixed", "args": ["*1*1*0"], "expected": 404},
+    {"name": "a star after 3", "args": ["3*"], "expected": 9},
+    {"name": "star then a small digit", "args": ["*6"], "expected": 11},
+    {"name": "star then a large digit", "args": ["*7"], "expected": 10},
+    {"name": "zero after 3 is impossible", "args": ["30"], "expected": 0},
+    {"name": "a long string with many stars", "args": ["7*9*3*6*3*0*5*4*9*7*3*7*1*8*3*2*0*0*6*"], "expected": 196465252}
+  ]
+}

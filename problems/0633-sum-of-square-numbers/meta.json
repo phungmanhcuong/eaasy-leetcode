@@ -1,0 +1,42 @@
+{
+  "id": 633,
+  "slug": "sum-of-square-numbers",
+  "title": "Sum of Square Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "two-pointers",
+    "binary-search"
+  ],
+  "patterns": [
+    "two-pointers-converging",
+    "number-theory-sum-of-two-squares",
+    "integer-overflow"
+  ],
+  "signature": {
+    "name": "judgeSquareSum",
+    "params": [
+      {
+        "name": "c",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Two pointers a from 0 and b from sqrt(c), moving by comparing a^2 + b^2 with c",
+      "time": "O(sqrt(c))",
+      "space": "O(1)"
+    },
+    {
+      "file": "fermat_theorem",
+      "name": "Fermat: every prime of the form 4k + 3 must divide c an even number of times",
+      "time": "O(sqrt(c))",
+      "space": "O(1)"
+    }
+  ]
+}

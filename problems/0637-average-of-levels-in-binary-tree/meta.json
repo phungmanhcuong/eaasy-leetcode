@@ -1,0 +1,43 @@
+{
+  "id": 637,
+  "slug": "average-of-levels-in-binary-tree",
+  "title": "Average of Levels in Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-level-order",
+    "aggregate-per-level",
+    "integer-overflow"
+  ],
+  "signature": {
+    "name": "averageOfLevels",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<double>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_levels",
+      "name": "Breadth-first search; average each level",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_sum_and_count",
+      "name": "Depth-first search collecting a sum and a count per depth",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 640,
+  "slug": "solve-the-equation",
+  "title": "Solve the Equation",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "simulation",
+    "linear-algebra"
+  ],
+  "patterns": [
+    "string-parsing",
+    "collect-coefficients",
+    "linear-equation"
+  ],
+  "signature": {
+    "name": "solveEquation",
+    "params": [
+      {
+        "name": "equation",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "collect_coefficients",
+      "name": "Scan both sides collecting the coefficient of x and the constant; solve a * x = b",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

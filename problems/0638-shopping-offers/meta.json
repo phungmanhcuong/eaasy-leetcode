@@ -1,0 +1,49 @@
+{
+  "id": 638,
+  "slug": "shopping-offers",
+  "title": "Shopping Offers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "memoization",
+    "bitmask",
+    "knapsack-problem",
+    "complete-knapsack"
+  ],
+  "patterns": [
+    "memoized-dfs-over-remaining-needs",
+    "bundle-purchases",
+    "state-as-tuple"
+  ],
+  "signature": {
+    "name": "shoppingOffers",
+    "params": [
+      {
+        "name": "price",
+        "type": "list<integer>"
+      },
+      {
+        "name": "special",
+        "type": "list<list<integer>>"
+      },
+      {
+        "name": "needs",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_over_needs",
+      "name": "Depth-first search with a memo on the remaining needs: buy singly, or apply any offer that fits",
+      "time": "O(states * offers * n)",
+      "space": "O(states)"
+    }
+  ]
+}

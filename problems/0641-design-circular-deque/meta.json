@@ -1,0 +1,115 @@
+{
+  "id": 641,
+  "slug": "design-circular-deque",
+  "title": "Design Circular Deque",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "linked-list",
+    "design",
+    "queue"
+  ],
+  "patterns": [
+    "circular-buffer",
+    "modular-index-arithmetic",
+    "doubly-linked-list",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyCircularDeque",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "k"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "insertFront"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "insertLast"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "deleteFront"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "deleteLast"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "getFront"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "getRear"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "isEmpty"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "isFull"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "array_ring",
+      "name": "Fixed array with a head index and a count; both ends move with modular arithmetic",
+      "time": "O(1) per operation",
+      "space": "O(k)"
+    },
+    {
+      "file": "doubly_linked_list",
+      "name": "Doubly linked list with two sentinels and a size limit",
+      "time": "O(1) per operation",
+      "space": "O(k)"
+    }
+  ]
+}

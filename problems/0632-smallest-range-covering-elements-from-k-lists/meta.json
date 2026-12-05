@@ -1,0 +1,45 @@
+{
+  "id": 632,
+  "slug": "smallest-range-covering-elements-from-k-lists",
+  "title": "Smallest Range Covering Elements from K Lists",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sliding-window",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heap-k-way-merge",
+    "sliding-window-over-merged-lists",
+    "cover-all-groups"
+  ],
+  "signature": {
+    "name": "smallestRange",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_of_heads",
+      "name": "Min-heap with one element per list, tracking the current maximum",
+      "time": "O(N log k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "merged_sliding_window",
+      "name": "Merge all (value, list) pairs, then the smallest window that covers every list",
+      "time": "O(N log N)",
+      "space": "O(N)"
+    }
+  ]
+}

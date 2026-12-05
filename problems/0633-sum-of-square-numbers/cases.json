@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5], "expected": true},
+    {"name": "example 2", "args": [3], "expected": false},
+    {"name": "zero", "args": [0], "expected": true},
+    {"name": "one", "args": [1], "expected": true},
+    {"name": "two", "args": [2], "expected": true},
+    {"name": "a square", "args": [4], "expected": true},
+    {"name": "six", "args": [6], "expected": false},
+    {"name": "large, representable", "args": [2147483600], "expected": true},
+    {"name": "one million", "args": [1000000], "expected": true},
+    {"name": "seven", "args": [7], "expected": false},
+    {"name": "a prime of the form 4k + 3, squared", "args": [9], "expected": true},
+    {"name": "3 times a square", "args": [12], "expected": false},
+    {"name": "largest int", "args": [2147483647], "expected": false},
+    {"name": "a prime of the form 4k + 1", "args": [13], "expected": true},
+    {"name": "product with an odd power of 3", "args": [45], "expected": true}
+  ]
+}

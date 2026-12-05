@@ -1,0 +1,39 @@
+{
+  "id": 636,
+  "slug": "exclusive-time-of-functions",
+  "title": "Exclusive Time of Functions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack"
+  ],
+  "patterns": [
+    "stack-as-call-stack",
+    "interval-accounting",
+    "log-parsing"
+  ],
+  "signature": {
+    "name": "exclusiveTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "logs",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "call_stack",
+      "name": "Simulate the call stack; between two log lines the function on top was running",
+      "time": "O(L)",
+      "space": "O(depth)"
+    }
+  ]
+}

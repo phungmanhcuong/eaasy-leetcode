@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["x+5-3+x=6+x-2"], "expected": "x=2"},
+    {"name": "example 2", "args": ["x=x"], "expected": "Infinite solutions"},
+    {"name": "example 3", "args": ["2x=x"], "expected": "x=0"},
+    {"name": "negative solution", "args": ["2x+3x-6x=x+2"], "expected": "x=-1"},
+    {"name": "no solution", "args": ["x=x+2"], "expected": "No solution"},
+    {"name": "leading minus", "args": ["-x=-1"], "expected": "x=1"},
+    {"name": "zero coefficient written out", "args": ["0x=0"], "expected": "Infinite solutions"},
+    {"name": "x on the right", "args": ["1+1=x"], "expected": "x=2"},
+    {"name": "two-digit numbers", "args": ["3x=33+22+11"], "expected": "x=22"},
+    {"name": "x twice", "args": ["x+x=4"], "expected": "x=2"},
+    {"name": "minus x equals a constant", "args": ["-x=1"], "expected": "x=-1"},
+    {"name": "0x on the right", "args": ["0=0x"], "expected": "Infinite solutions"},
+    {"name": "two-digit coefficient", "args": ["99x=99"], "expected": "x=1"},
+    {"name": "constant on the left", "args": ["2=-x"], "expected": "x=-2"},
+    {"name": "0x with a non-zero constant", "args": ["0x=5"], "expected": "No solution"}
+  ]
+}

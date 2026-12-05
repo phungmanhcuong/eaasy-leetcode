@@ -1,0 +1,46 @@
+{
+  "id": 629,
+  "slug": "k-inverse-pairs-array",
+  "title": "K Inverse Pairs Array",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "counting-dp",
+    "sliding-window-sum-over-dp-row",
+    "inversions",
+    "insert-the-largest-element"
+  ],
+  "signature": {
+    "name": "kInversePairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_window_sum",
+      "name": "DP over n with a sliding window sum over the previous row",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "dp_direct_sum",
+      "name": "The same recurrence, summing the window explicitly",
+      "time": "O(n * k * min(n, k))",
+      "space": "O(k)",
+      "judge": "slow"
+    }
+  ]
+}

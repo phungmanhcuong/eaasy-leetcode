@@ -1,0 +1,44 @@
+{
+  "id": 630,
+  "slug": "course-schedule-iii",
+  "title": "Course Schedule III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-regret",
+    "sort-by-deadline",
+    "max-heap-swap-out"
+  ],
+  "signature": {
+    "name": "scheduleCourse",
+    "params": [
+      {
+        "name": "courses",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "deadline_heap",
+      "name": "Take courses by deadline; when time runs over, drop the longest course taken so far",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_min_time",
+      "name": "DP: least total time to complete j courses among those seen (sorted by deadline)",
+      "time": "O(n^2)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

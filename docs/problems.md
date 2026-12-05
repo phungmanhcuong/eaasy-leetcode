@@ -2,7 +2,7 @@
 
 # Problems by number
 
-471 problems solved.
+481 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -477,3 +477,13 @@
 | 623 | [Add One Row to Tree](../problems/0623-add-one-row-to-tree/README.md) | Medium | Breadth-first search down to depth - 1, then give every node there two new children; Depth-first search carrying the current depth | local tests only |
 | 624 | [Maximum Distance in Arrays](../problems/0624-maximum-distance-in-arrays/README.md) | Medium | Keep the smallest first element and the largest last element seen in earlier arrays; Compare the ends of every pair of arrays | local tests only |
 | 628 | [Maximum Product of Three Numbers](../problems/0628-maximum-product-of-three-numbers/README.md) | Easy | One pass tracking the three largest and the two smallest values; Sort; the answer is the product of the last three or of the first two with the last | local tests only |
+| 629 | [K Inverse Pairs Array](../problems/0629-k-inverse-pairs-array/README.md) | Hard | DP over n with a sliding window sum over the previous row; The same recurrence, summing the window explicitly | local tests only |
+| 630 | [Course Schedule III](../problems/0630-course-schedule-iii/README.md) | Hard | Take courses by deadline; when time runs over, drop the longest course taken so far; DP: least total time to complete j courses among those seen (sorted by deadline) | local tests only |
+| 632 | [Smallest Range Covering Elements from K Lists](../problems/0632-smallest-range-covering-elements-from-k-lists/README.md) | Hard | Min-heap with one element per list, tracking the current maximum; Merge all (value, list) pairs, then the smallest window that covers every list | local tests only |
+| 633 | [Sum of Square Numbers](../problems/0633-sum-of-square-numbers/README.md) | Medium | Two pointers a from 0 and b from sqrt(c), moving by comparing a^2 + b^2 with c; Fermat: every prime of the form 4k + 3 must divide c an even number of times | local tests only |
+| 636 | [Exclusive Time of Functions](../problems/0636-exclusive-time-of-functions/README.md) | Medium | Simulate the call stack; between two log lines the function on top was running | local tests only |
+| 637 | [Average of Levels in Binary Tree](../problems/0637-average-of-levels-in-binary-tree/README.md) | Easy | Breadth-first search; average each level; Depth-first search collecting a sum and a count per depth | local tests only |
+| 638 | [Shopping Offers](../problems/0638-shopping-offers/README.md) | Medium | Depth-first search with a memo on the remaining needs: buy singly, or apply any offer that fits | local tests only |
+| 639 | [Decode Ways II](../problems/0639-decode-ways-ii/README.md) | Hard | DP with two rolling values; count the ways for one character and for a pair; The same recurrence top-down | local tests only |
+| 640 | [Solve the Equation](../problems/0640-solve-the-equation/README.md) | Medium | Scan both sides collecting the coefficient of x and the constant; solve a * x = b | local tests only |
+| 641 | [Design Circular Deque](../problems/0641-design-circular-deque/README.md) | Medium | Fixed array with a head index and a count; both ends move with modular arithmetic; Doubly linked list with two sentinels and a size limit | local tests only |
