@@ -1,0 +1,106 @@
+{
+  "id": 707,
+  "slug": "design-linked-list",
+  "title": "Design Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "design"
+  ],
+  "patterns": [
+    "linked-list-with-sentinel",
+    "doubly-linked-list",
+    "index-validation",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyLinkedList",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        },
+        "name": "get"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "addAtHead"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "addAtTail"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          },
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "addAtIndex"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "deleteAtIndex"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "singly_with_sentinel",
+      "name": "Singly linked list with a sentinel head and a size counter",
+      "time": "O(index) per operation",
+      "space": "O(n)"
+    },
+    {
+      "file": "doubly_with_two_sentinels",
+      "name": "Doubly linked list with head and tail sentinels; walk from the nearer end",
+      "time": "O(min(index, n - index)) per operation",
+      "space": "O(n)"
+    }
+  ]
+}

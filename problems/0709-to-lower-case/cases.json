@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["Hello"], "expected": "hello"},
+    {"name": "example 2, already lower case", "args": ["here"], "expected": "here"},
+    {"name": "example 3, all upper case", "args": ["LOVELY"], "expected": "lovely"},
+    {"name": "punctuation is unchanged", "args": ["al&phaBET"], "expected": "al&phabet"},
+    {"name": "digits", "args": ["123"], "expected": "123"},
+    {"name": "one letter", "args": ["A"], "expected": "a"},
+    {"name": "characters next to the letter ranges", "args": ["Z@[`{z"], "expected": "z@[`{z"},
+    {"name": "spaces", "args": ["Hello World"], "expected": "hello world"}
+  ]
+}

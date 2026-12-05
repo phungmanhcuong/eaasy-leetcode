@@ -1,0 +1,80 @@
+{
+  "id": 710,
+  "slug": "random-pick-with-blacklist",
+  "title": "Random Pick with Blacklist",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "binary-search",
+    "sorting",
+    "randomized"
+  ],
+  "patterns": [
+    "remap-blocked-values-to-the-tail",
+    "uniform-random-over-allowed-set",
+    "binary-search-kth-allowed",
+    "design"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "name": "n",
+          "type": "integer"
+        },
+        {
+          "name": "blacklist",
+          "type": "integer[]"
+        },
+        {
+          "type": "integer",
+          "name": "blacklistSize",
+          "lang": "c",
+          "value": "size_2"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "pick",
+        "params": [],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "remap_to_tail",
+      "name": "Draw from [0, n - b); blacklisted numbers in that range are mapped to allowed numbers in the tail",
+      "time": "O(b) build, O(1) pick",
+      "space": "O(b)"
+    },
+    {
+      "file": "kth_allowed_binary_search",
+      "name": "Draw a rank r and binary-search the sorted blacklist for the r-th allowed number",
+      "time": "O(b log b) build, O(log b) pick",
+      "space": "O(b)"
+    }
+  ]
+}

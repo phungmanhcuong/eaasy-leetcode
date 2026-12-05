@@ -1,0 +1,45 @@
+{
+  "id": 704,
+  "slug": "binary-search",
+  "title": "Binary Search",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search",
+    "loop-invariant",
+    "closed-vs-half-open-interval"
+  ],
+  "signature": {
+    "name": "search",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closed_interval",
+      "name": "Classic search on the closed interval [lo, hi] with three-way comparison",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "lower_bound",
+      "name": "Find the first position whose value is >= target (half-open interval), then check it",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

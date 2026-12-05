@@ -1,0 +1,84 @@
+{
+  "id": 706,
+  "slug": "design-hashmap",
+  "title": "Design HashMap",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "linked-list",
+    "design",
+    "hash-function"
+  ],
+  "patterns": [
+    "hash-table-with-chaining",
+    "key-value-pairs-in-buckets",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyHashMap",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          },
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "put"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        },
+        "name": "get"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "remove"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "chained_buckets",
+      "name": "Array of buckets holding (key, value) pairs",
+      "time": "O(1) average per operation",
+      "space": "O(buckets + keys)"
+    },
+    {
+      "file": "direct_address",
+      "name": "An array indexed by the key, with -1 for absent",
+      "time": "O(1) per operation",
+      "space": "O(key range)"
+    }
+  ]
+}

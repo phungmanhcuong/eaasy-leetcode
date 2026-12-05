@@ -1,0 +1,39 @@
+{
+  "id": 709,
+  "slug": "to-lower-case",
+  "title": "To Lower Case",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "ascii-arithmetic",
+    "character-mapping"
+  ],
+  "signature": {
+    "name": "toLowerCase",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ascii_offset",
+      "name": "Add 32 to every character between 'A' and 'Z'",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "library_call",
+      "name": "The library function",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

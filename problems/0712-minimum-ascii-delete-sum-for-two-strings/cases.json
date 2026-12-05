@@ -1,0 +1,92 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "sea",
+        "eat"
+      ],
+      "expected": 231
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "delete",
+        "leet"
+      ],
+      "expected": 403
+    },
+    {
+      "name": "equal single letters",
+      "args": [
+        "a",
+        "a"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "different single letters",
+      "args": [
+        "a",
+        "b"
+      ],
+      "expected": 195
+    },
+    {
+      "name": "equal strings",
+      "args": [
+        "abc",
+        "abc"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "swapped letters: keep the more expensive one",
+      "args": [
+        "ab",
+        "ba"
+      ],
+      "expected": 194
+    },
+    {
+      "name": "one string is a subsequence of the other",
+      "args": [
+        "abcde",
+        "ace"
+      ],
+      "expected": 198
+    },
+    {
+      "name": "nothing in common",
+      "args": [
+        "abc",
+        "xyz"
+      ],
+      "expected": 657
+    },
+    {
+      "name": "a choice between two common subsequences",
+      "args": [
+        "zaa",
+        "aaz"
+      ],
+      "expected": 244
+    },
+    {
+      "name": "repeated letters",
+      "args": [
+        "aaaa",
+        "aa"
+      ],
+      "expected": 194
+    },
+    {
+      "name": "the heaviest common subsequence is not the longest",
+      "args": [
+        "aaaaazzzz",
+        "zzzzaaaaa"
+      ],
+      "expected": 970
+    }
+  ]
+}

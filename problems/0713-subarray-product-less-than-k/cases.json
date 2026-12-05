@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[10, 5, 2, 6], 100], "expected": 8},
+    {"name": "example 2, k = 0", "args": [[1, 2, 3], 0], "expected": 0},
+    {"name": "k = 1: nothing is strictly smaller", "args": [[1, 1, 1], 1], "expected": 0},
+    {"name": "all ones", "args": [[1, 1, 1], 2], "expected": 6},
+    {"name": "only one element qualifies", "args": [[57, 44, 92, 28, 66, 60, 37, 33, 52, 38, 29, 76, 8, 75, 22], 18], "expected": 1},
+    {"name": "one element equal to k", "args": [[10], 10], "expected": 0},
+    {"name": "one element below k", "args": [[10], 11], "expected": 1},
+    {"name": "every subarray qualifies", "args": [[1, 2, 3], 7], "expected": 6},
+    {"name": "an element larger than k splits the array", "args": [[2, 3, 100, 2, 3], 10], "expected": 6},
+    {"name": "ones around larger values", "args": [[1, 1, 5, 1, 1], 5], "expected": 6}
+  ]
+}

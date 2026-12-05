@@ -1,0 +1,48 @@
+{
+  "id": 713,
+  "slug": "subarray-product-less-than-k",
+  "title": "Subarray Product Less Than K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "variable-sliding-window",
+    "count-subarrays-ending-at-right",
+    "product-window"
+  ],
+  "signature": {
+    "name": "numSubarrayProductLessThanK",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sliding_window",
+      "name": "Grow the window to the right, shrink from the left while the product is too large; add the window length",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "extend_from_each_start",
+      "name": "From every start extend while the product stays below k",
+      "time": "O(n^2) worst case",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

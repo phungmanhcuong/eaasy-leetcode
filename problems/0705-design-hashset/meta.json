@@ -1,0 +1,80 @@
+{
+  "id": 705,
+  "slug": "design-hashset",
+  "title": "Design HashSet",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "linked-list",
+    "design",
+    "hash-function"
+  ],
+  "patterns": [
+    "hash-table-with-chaining",
+    "direct-address-table",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyHashSet",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "remove"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "contains"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "chained_buckets",
+      "name": "Array of buckets (lists); the key's remainder selects the bucket",
+      "time": "O(1) average per operation",
+      "space": "O(buckets + keys)"
+    },
+    {
+      "file": "direct_address",
+      "name": "A boolean array indexed by the key itself",
+      "time": "O(1) per operation",
+      "space": "O(key range)"
+    }
+  ]
+}

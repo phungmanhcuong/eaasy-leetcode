@@ -1,0 +1,46 @@
+{
+  "id": 712,
+  "slug": "minimum-ascii-delete-sum-for-two-strings",
+  "title": "Minimum ASCII Delete Sum for Two Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "longest-common-subsequence"
+  ],
+  "patterns": [
+    "two-string-dp",
+    "edit-distance-family",
+    "weighted-lcs"
+  ],
+  "signature": {
+    "name": "minimumDeleteSum",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_delete_cost",
+      "name": "DP on prefixes: the cheapest deletions that make the two prefixes equal",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "max_common_ascii",
+      "name": "Keep the common subsequence with the largest ASCII sum; delete everything else",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

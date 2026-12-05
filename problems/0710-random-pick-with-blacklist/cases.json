@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [7, [2, 3, 5]], "expected": "uniform"},
+    {"name": "no blacklist", "args": [3, []], "expected": "uniform"},
+    {"name": "one number allowed", "args": [1, []], "expected": "uniform"},
+    {"name": "only the last number allowed", "args": [4, [0, 1, 2]], "expected": "uniform"},
+    {"name": "only the first number allowed", "args": [4, [3, 1, 2]], "expected": "uniform"},
+    {"name": "blacklist entirely in the tail", "args": [6, [4, 5]], "expected": "uniform"},
+    {"name": "blacklist entirely at the front", "args": [6, [0, 1]], "expected": "uniform"},
+    {"name": "blacklist on both sides of the cut", "args": [10, [8, 1, 9, 4, 6]], "expected": "uniform"},
+    {"name": "a huge range with a few blocked numbers", "args": [1000000000, [0, 999999999, 500000000, 1]], "expected": "valid"}
+  ]
+}

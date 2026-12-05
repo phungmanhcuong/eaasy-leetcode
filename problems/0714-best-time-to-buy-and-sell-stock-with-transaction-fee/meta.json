@@ -1,0 +1,46 @@
+{
+  "id": 714,
+  "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "state-machine-dp",
+    "hold-or-cash",
+    "greedy-with-adjusted-buy-price"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      },
+      {
+        "name": "fee",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hold_and_cash",
+      "name": "Two running values: best profit while holding a share and while holding none",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "greedy_effective_buy",
+      "name": "Greedy: track an effective buy price (price + fee); sell on any gain and keep the option to sell higher for free",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

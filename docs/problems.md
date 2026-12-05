@@ -2,7 +2,7 @@
 
 # Problems by number
 
-531 problems solved.
+541 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -537,3 +537,13 @@
 | 699 | [Falling Squares](../problems/0699-falling-squares/README.md) | Hard | For each square, rest it on the highest earlier square that overlaps it; Coordinate compression and a segment tree with range-maximum query and range assignment | local tests only |
 | 700 | [Search in a Binary Search Tree](../problems/0700-search-in-a-binary-search-tree/README.md) | Easy | Walk down from the root, going left or right by comparison; The same as a recursion | local tests only |
 | 701 | [Insert into a Binary Search Tree](../problems/0701-insert-into-a-binary-search-tree/README.md) | Medium | Recursion that returns the subtree with the value inserted; Walk down to the null link where the value belongs and attach a leaf | local tests only |
+| 703 | [Kth Largest Element in a Stream](../problems/0703-kth-largest-element-in-a-stream/README.md) | Easy | Keep the k largest values in a min-heap; its top is the k-th largest; Keep all values sorted; insert with binary search and read position k from the end | local tests only |
+| 704 | [Binary Search](../problems/0704-binary-search/README.md) | Easy | Classic search on the closed interval [lo, hi] with three-way comparison; Find the first position whose value is >= target (half-open interval), then check it | local tests only |
+| 705 | [Design HashSet](../problems/0705-design-hashset/README.md) | Easy | Array of buckets (lists); the key's remainder selects the bucket; A boolean array indexed by the key itself | local tests only |
+| 706 | [Design HashMap](../problems/0706-design-hashmap/README.md) | Easy | Array of buckets holding (key, value) pairs; An array indexed by the key, with -1 for absent | local tests only |
+| 707 | [Design Linked List](../problems/0707-design-linked-list/README.md) | Medium | Singly linked list with a sentinel head and a size counter; Doubly linked list with head and tail sentinels; walk from the nearer end | local tests only |
+| 709 | [To Lower Case](../problems/0709-to-lower-case/README.md) | Easy | Add 32 to every character between 'A' and 'Z'; The library function | local tests only |
+| 710 | [Random Pick with Blacklist](../problems/0710-random-pick-with-blacklist/README.md) | Hard | Draw from [0, n - b); blacklisted numbers in that range are mapped to allowed numbers in the tail; Draw a rank r and binary-search the sorted blacklist for the r-th allowed number | local tests only |
+| 712 | [Minimum ASCII Delete Sum for Two Strings](../problems/0712-minimum-ascii-delete-sum-for-two-strings/README.md) | Medium | DP on prefixes: the cheapest deletions that make the two prefixes equal; Keep the common subsequence with the largest ASCII sum; delete everything else | local tests only |
+| 713 | [Subarray Product Less Than K](../problems/0713-subarray-product-less-than-k/README.md) | Medium | Grow the window to the right, shrink from the left while the product is too large; add the window length; From every start extend while the product stays below k | local tests only |
+| 714 | [Best Time to Buy and Sell Stock with Transaction Fee](../problems/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md) | Medium | Two running values: best profit while holding a share and while holding none; Greedy: track an effective buy price (price + fee); sell on any gain and keep the option to sell higher for free | local tests only |

@@ -1,0 +1,84 @@
+{
+  "id": 703,
+  "slug": "kth-largest-element-in-a-stream",
+  "title": "Kth Largest Element in a Stream",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "design",
+    "binary-search-tree",
+    "heap-priority-queue",
+    "binary-tree",
+    "data-stream"
+  ],
+  "patterns": [
+    "min-heap-of-size-k",
+    "streaming-order-statistic",
+    "design"
+  ],
+  "signature": {
+    "classname": "KthLargest",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "k"
+        },
+        {
+          "type": "integer[]",
+          "name": "nums"
+        },
+        {
+          "type": "integer",
+          "name": "numsSize",
+          "lang": "c",
+          "value": "size_2"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "add",
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "starts",
+        "type": "integer[]"
+      },
+      {
+        "name": "ends",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>",
+      "dealloc": true
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "min_heap_of_size_k",
+      "name": "Keep the k largest values in a min-heap; its top is the k-th largest",
+      "time": "O(log k) per add",
+      "space": "O(k)"
+    },
+    {
+      "file": "sorted_list_insert",
+      "name": "Keep all values sorted; insert with binary search and read position k from the end",
+      "time": "O(n) per add (shifting)",
+      "space": "O(n)"
+    }
+  ]
+}
