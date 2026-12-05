@@ -1,0 +1,38 @@
+{
+  "id": 2269,
+  "slug": "find-the-k-beauty-of-a-number",
+  "title": "Find the K-Beauty of a Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-windows"
+  ],
+  "signature": {
+    "name": "divisorSubstrings",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_windows",
+      "name": "Take every k-digit window of the number; count the ones that are not 0 and divide the number",
+      "time": "O(d * k)",
+      "space": "O(d)"
+    }
+  ]
+}

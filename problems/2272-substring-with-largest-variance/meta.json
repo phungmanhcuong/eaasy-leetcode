@@ -1,0 +1,35 @@
+{
+  "id": 2272,
+  "slug": "substring-with-largest-variance",
+  "title": "Substring With Largest Variance",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "enumeration"
+  ],
+  "patterns": [
+    "kadane-for-each-pair"
+  ],
+  "signature": {
+    "name": "largestVariance",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kadane_per_pair",
+      "name": "Fix the most common letter a and the least common b; count a as +1 and b as -1 and find the best substring sum that contains at least one b, with a Kadane-style scan; try every pair",
+      "time": "O(26^2 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

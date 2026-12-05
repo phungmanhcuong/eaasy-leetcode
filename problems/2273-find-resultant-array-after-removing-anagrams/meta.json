@@ -1,0 +1,35 @@
+{
+  "id": 2273,
+  "slug": "find-resultant-array-after-removing-anagrams",
+  "title": "Find Resultant Array After Removing Anagrams",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "compare-with-the-last-kept"
+  ],
+  "signature": {
+    "name": "removeAnagrams",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_key",
+      "name": "Keep a word unless it is an anagram of the last kept word (compare their sorted letters)",
+      "time": "O(n * L log L)",
+      "space": "O(n * L)"
+    }
+  ]
+}

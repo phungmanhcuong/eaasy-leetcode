@@ -1,0 +1,34 @@
+{
+  "id": 2262,
+  "slug": "total-appeal-of-a-string",
+  "title": "Total Appeal of A String",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-contribution-of-each-position"
+  ],
+  "signature": {
+    "name": "appealSum",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_occurrence_counts",
+      "name": "Give each letter's appeal point to its first copy inside a substring; the letter at i is the first copy in every substring that starts after its previous copy and ends at or after i: (i - last) * (n - i) substrings",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

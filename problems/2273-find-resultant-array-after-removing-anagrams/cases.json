@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["abba", "baba", "bbaa", "cd", "cd"]], "expected": ["abba", "cd"]},
+    {"name": "example 2", "args": [["a", "b", "c", "d", "e"]], "expected": ["a", "b", "c", "d", "e"]},
+    {"name": "anagrams not next to each other", "args": [["ab", "c", "ba"]], "expected": ["ab", "c", "ba"]}
+  ]
+}

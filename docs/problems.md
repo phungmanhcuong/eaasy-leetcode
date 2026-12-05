@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1735 problems solved.
+1747 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1741,3 +1741,15 @@
 | 2259 | [Remove Digit From Number to Maximize Result](../problems/2259-remove-digit-from-number-to-maximize-result/README.md) | Easy | Try removing each copy of the digit and keep the largest result (all results have the same length, so comparing them as strings works) | local tests only |
 | 2260 | [Minimum Consecutive Cards to Pick Up](../problems/2260-minimum-consecutive-cards-to-pick-up/README.md) | Medium | Remember where each value was last seen; when it appears again, the cards from there to here contain a pair; keep the shortest | local tests only |
 | 2261 | [K Divisible Elements Subarrays](../problems/2261-k-divisible-elements-subarrays/README.md) | Medium | For each start, extend the subarray while it has at most k numbers divisible by p; walk a trie keyed by the numbers at the same time; each new trie node is a new distinct subarray | local tests only |
+| 2262 | [Total Appeal of A String](../problems/2262-total-appeal-of-a-string/README.md) | Hard | Give each letter's appeal point to its first copy inside a substring; the letter at i is the first copy in every substring that starts after its previous copy and ends at or after i: (i - last) * (n - i) substrings | local tests only |
+| 2264 | [Largest 3-Same-Digit Number in String](../problems/2264-largest-3-same-digit-number-in-string/README.md) | Easy | Look at every window of 3 characters; keep the largest digit that fills a whole window | local tests only |
+| 2265 | [Count Nodes Equal to Average of Subtree](../problems/2265-count-nodes-equal-to-average-of-subtree/README.md) | Medium | Each node returns the sum and the number of nodes in its subtree (children first); a node counts if its value equals sum / count, rounded down | local tests only |
+| 2266 | [Count Number of Texts](../problems/2266-count-number-of-texts/README.md) | Medium | ways[i] = the number of messages for the first i key presses; the last letter used 1, 2, 3 (or 4 for keys 7 and 9) equal presses, so add ways[i - j] for each length j that fits | local tests only |
+| 2267 | [ Check if There Is a Valid Parentheses String Path](../problems/2267-check-if-there-is-a-valid-parentheses-string-path/README.md) | Hard | For each cell, keep every possible balance (open minus close brackets) of a path from the top-left to it, never below 0; the answer is whether balance 0 is possible at the bottom-right | local tests only |
+| 2269 | [Find the K-Beauty of a Number](../problems/2269-find-the-k-beauty-of-a-number/README.md) | Easy | Take every k-digit window of the number; count the ones that are not 0 and divide the number | local tests only |
+| 2270 | [Number of Ways to Split Array](../problems/2270-number-of-ways-to-split-array/README.md) | Medium | Keep the sum of the left part as you go; the right part is the total minus it; count the split points where left is at least right | local tests only |
+| 2271 | [Maximum White Tiles Covered by a Carpet](../problems/2271-maximum-white-tiles-covered-by-a-carpet/README.md) | Medium | Sort the tile ranges; a best carpet can start where a range starts; slide over the ranges: whole ranges inside the carpet add fully, the last one only partly | local tests only |
+| 2272 | [Substring With Largest Variance](../problems/2272-substring-with-largest-variance/README.md) | Hard | Fix the most common letter a and the least common b; count a as +1 and b as -1 and find the best substring sum that contains at least one b, with a Kadane-style scan; try every pair | local tests only |
+| 2273 | [Find Resultant Array After Removing Anagrams](../problems/2273-find-resultant-array-after-removing-anagrams/README.md) | Easy | Keep a word unless it is an anagram of the last kept word (compare their sorted letters) | local tests only |
+| 2274 | [Maximum Consecutive Floors Without Special Floors](../problems/2274-maximum-consecutive-floors-without-special-floors/README.md) | Medium | Sort the special floors; the answer is the biggest gap: below the first special floor, between two neighbours, or above the last | local tests only |
+| 2275 | [Largest Combination With Bitwise AND Greater Than Zero](../problems/2275-largest-combination-with-bitwise-and-greater-than-zero/README.md) | Medium | An AND is above 0 when all chosen numbers share some bit; for each bit, count the numbers that have it; the answer is the largest count | local tests only |

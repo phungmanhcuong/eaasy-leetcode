@@ -1,0 +1,33 @@
+{
+  "id": 2270,
+  "slug": "number-of-ways-to-split-array",
+  "title": "Number of Ways to Split Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "waysToSplitArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_sum",
+      "name": "Keep the sum of the left part as you go; the right part is the total minus it; count the split points where left is at least right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2275,
+  "slug": "largest-combination-with-bitwise-and-greater-than-zero",
+  "title": "Largest Combination With Bitwise AND Greater Than Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "counting"
+  ],
+  "patterns": [
+    "count-per-bit"
+  ],
+  "signature": {
+    "name": "largestCombination",
+    "params": [
+      {
+        "name": "candidates",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bits",
+      "name": "An AND is above 0 when all chosen numbers share some bit; for each bit, count the numbers that have it; the answer is the largest count",
+      "time": "O(24 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

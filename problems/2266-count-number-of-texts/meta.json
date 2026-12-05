@@ -1,0 +1,35 @@
+{
+  "id": 2266,
+  "slug": "count-number-of-texts",
+  "title": "Count Number of Texts",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-ways-to-split"
+  ],
+  "signature": {
+    "name": "countTexts",
+    "params": [
+      {
+        "name": "pressedKeys",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ways_dp",
+      "name": "ways[i] = the number of messages for the first i key presses; the last letter used 1, 2, 3 (or 4 for keys 7 and 9) equal presses, so add ways[i - j] for each length j that fits",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

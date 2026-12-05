@@ -1,0 +1,32 @@
+{
+  "id": 2264,
+  "slug": "largest-3-same-digit-number-in-string",
+  "title": "Largest 3-Same-Digit Number in String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "scan-windows"
+  ],
+  "signature": {
+    "name": "largestGoodInteger",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_in_a_row",
+      "name": "Look at every window of 3 characters; keep the largest digit that fills a whole window",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2265,
+  "slug": "count-nodes-equal-to-average-of-subtree",
+  "title": "Count Nodes Equal to Average of Subtree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "post-order-sums"
+  ],
+  "signature": {
+    "name": "averageOfSubtree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "sum_and_count",
+      "name": "Each node returns the sum and the number of nodes in its subtree (children first); a node counts if its value equals sum / count, rounded down",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

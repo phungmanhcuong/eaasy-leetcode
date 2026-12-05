@@ -1,0 +1,41 @@
+{
+  "id": 2274,
+  "slug": "maximum-consecutive-floors-without-special-floors",
+  "title": "Maximum Consecutive Floors Without Special Floors",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-check-gaps"
+  ],
+  "signature": {
+    "name": "maxConsecutive",
+    "params": [
+      {
+        "name": "bottom",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "top"
+      },
+      {
+        "type": "integer[]",
+        "name": "special"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_gap",
+      "name": "Sort the special floors; the answer is the biggest gap: below the first special floor, between two neighbours, or above the last",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

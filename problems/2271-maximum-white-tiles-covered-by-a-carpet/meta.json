@@ -1,0 +1,41 @@
+{
+  "id": 2271,
+  "slug": "maximum-white-tiles-covered-by-a-carpet",
+  "title": "Maximum White Tiles Covered by a Carpet",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sliding-window",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-over-intervals"
+  ],
+  "signature": {
+    "name": "maximumWhiteTiles",
+    "params": [
+      {
+        "name": "tiles",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "carpetLen"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "start_at_tile_start",
+      "name": "Sort the tile ranges; a best carpet can start where a range starts; slide over the ranges: whole ranges inside the carpet add fully, the last one only partly",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}
