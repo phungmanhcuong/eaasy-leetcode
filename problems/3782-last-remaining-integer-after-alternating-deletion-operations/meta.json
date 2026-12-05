@@ -1,0 +1,33 @@
+{
+  "id": 3782,
+  "slug": "last-remaining-integer-after-alternating-deletion-operations",
+  "title": "Last Remaining Integer After Alternating Deletion Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "recursion"
+  ],
+  "patterns": [
+    "simulate-the-first-element"
+  ],
+  "signature": {
+    "name": "lastInteger",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "track_head",
+      "name": "The numbers left always form an evenly spaced list; keep its first number, the gap and the count; deleting every second number doubles the gap, and the first number only changes when deleting from the right with an even count",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

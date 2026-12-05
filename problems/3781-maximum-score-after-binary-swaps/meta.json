@@ -1,0 +1,39 @@
+{
+  "id": 3781,
+  "slug": "maximum-score-after-binary-swaps",
+  "title": "Maximum Score After Binary Swaps",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-heap"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_spot_so_far",
+      "name": "A '1' can only move left past '0's, so each '1' may take any position at or before its own; go left to right putting every position's number into a max-heap, and at each '1' take the biggest number still unclaimed",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 3786,
+  "slug": "total-sum-of-interaction-cost-in-tree-groups",
+  "title": "Total Sum of Interaction Cost in Tree Groups",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "edge-contribution-per-group"
+  ],
+  "signature": {
+    "name": "interactionCosts",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "group"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_per_edge",
+      "name": "The distance between two nodes is the number of edges on their path; an edge lies on the path of every same-group pair split by it, which is (group members below it) * (group members above it); add that over every edge and every group",
+      "time": "O(n * G)",
+      "space": "O(n * G)"
+    }
+  ]
+}

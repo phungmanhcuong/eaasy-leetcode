@@ -1,0 +1,39 @@
+{
+  "id": 3784,
+  "slug": "minimum-deletion-cost-to-make-all-characters-equal",
+  "title": "Minimum Deletion Cost to Make All Characters Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "keep-the-best-group"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_costliest_letter",
+      "name": "Exactly one letter survives; deleting everything else costs the total minus the cost of that letter's copies, so keep the letter whose copies cost the most",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

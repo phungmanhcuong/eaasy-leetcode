@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2870 problems solved.
+2877 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2874,5 +2874,12 @@
 | 3774 | [Absolute Difference Between Maximum and Minimum K Elements](../problems/3774-absolute-difference-between-maximum-and-minimum-k-elements/README.md) | Easy | Sort; add the k largest numbers, subtract the k smallest, and take the absolute value | local tests only |
 | 3775 | [Reverse Words With Same Vowel Count](../problems/3775-reverse-words-with-same-vowel-count/README.md) | Medium | Count the vowels of the first word; reverse every later word with the same vowel count and leave the rest | local tests only |
 | 3776 | [Minimum Moves to Balance Circular Array](../problems/3776-minimum-moves-to-balance-circular-array/README.md) | Medium | At most one spot is negative; it must receive what it lacks, and a unit from distance d costs d moves; take units from the spots at distance 1 on both sides, then distance 2, and so on around the circle | local tests only |
+| 3777 | [Minimum Deletions to Make Alternating Substring](../problems/3777-minimum-deletions-to-make-alternating-substring/README.md) | Hard | To make a range alternate you must delete one letter from every pair of equal neighbours inside it; keep a Fenwick tree that marks each equal neighbour pair, update the two pairs around a flipped letter, and sum the marks in a range | local tests only |
 | 3779 | [Minimum Number of Operations to Have Distinct Elements](../problems/3779-minimum-number-of-operations-to-have-distinct-elements/README.md) | Medium | Scan from the right while the numbers stay different; the first repeat found, at index i, must be removed, which takes i / 3 + 1 removals of three | local tests only |
 | 3780 | [Maximum Sum of Three Numbers Divisible by Three](../problems/3780-maximum-sum-of-three-numbers-divisible-by-three/README.md) | Medium | A sum of three numbers is divisible by 3 when their remainders are (0,0,0), (1,1,1), (2,2,2) or (0,1,2); keep the three largest numbers of each remainder and try those four patterns | local tests only |
+| 3781 | [Maximum Score After Binary Swaps](../problems/3781-maximum-score-after-binary-swaps/README.md) | Medium | A '1' can only move left past '0's, so each '1' may take any position at or before its own; go left to right putting every position's number into a max-heap, and at each '1' take the biggest number still unclaimed | local tests only |
+| 3782 | [Last Remaining Integer After Alternating Deletion Operations](../problems/3782-last-remaining-integer-after-alternating-deletion-operations/README.md) | Hard | The numbers left always form an evenly spaced list; keep its first number, the gap and the count; deleting every second number doubles the gap, and the first number only changes when deleting from the right with an even count | local tests only |
+| 3783 | [Mirror Distance of an Integer](../problems/3783-mirror-distance-of-an-integer/README.md) | Easy | Reverse the digits of n and return the absolute difference | local tests only |
+| 3784 | [Minimum Deletion Cost to Make All Characters Equal](../problems/3784-minimum-deletion-cost-to-make-all-characters-equal/README.md) | Medium | Exactly one letter survives; deleting everything else costs the total minus the cost of that letter's copies, so keep the letter whose copies cost the most | local tests only |
+| 3785 | [Minimum Swaps to Avoid Forbidden Values](../problems/3785-minimum-swaps-to-avoid-forbidden-values/README.md) | Hard | It is possible only if no value has more copies in nums than spots where it is not forbidden; the bad spots must all move, a swap fixes at most two of them, and two bad spots holding the same value cannot fix each other, so the answer is max(ceil(bad / 2), largest number of bad spots with one value) | local tests only |
+| 3786 | [Total Sum of Interaction Cost in Tree Groups](../problems/3786-total-sum-of-interaction-cost-in-tree-groups/README.md) | Hard | The distance between two nodes is the number of edges on their path; an edge lies on the path of every same-group pair split by it, which is (group members below it) * (group members above it); add that over every edge and every group | local tests only |

@@ -1,0 +1,37 @@
+{
+  "id": 3777,
+  "slug": "minimum-deletions-to-make-alternating-substring",
+  "title": "Minimum Deletions to Make Alternating Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "segment-tree"
+  ],
+  "patterns": [
+    "fenwick-point-update"
+  ],
+  "signature": {
+    "name": "minDeletions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "equal_neighbour_pairs",
+      "name": "To make a range alternate you must delete one letter from every pair of equal neighbours inside it; keep a Fenwick tree that marks each equal neighbour pair, update the two pairs around a flipped letter, and sum the marks in a range",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

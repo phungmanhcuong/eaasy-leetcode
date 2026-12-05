@@ -1,0 +1,39 @@
+{
+  "id": 3785,
+  "slug": "minimum-swaps-to-avoid-forbidden-values",
+  "title": "Minimum Swaps to Avoid Forbidden Values",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "counting-bound"
+  ],
+  "signature": {
+    "name": "minSwaps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "forbidden"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_and_biggest_group",
+      "name": "It is possible only if no value has more copies in nums than spots where it is not forbidden; the bad spots must all move, a swap fixes at most two of them, and two bad spots holding the same value cannot fix each other, so the answer is max(ceil(bad / 2), largest number of bad spots with one value)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

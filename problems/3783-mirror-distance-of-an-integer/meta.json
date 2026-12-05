@@ -1,0 +1,32 @@
+{
+  "id": 3783,
+  "slug": "mirror-distance-of-an-integer",
+  "title": "Mirror Distance of an Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "mirrorDistance",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "minus_reverse",
+      "name": "Reverse the digits of n and return the absolute difference",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}
