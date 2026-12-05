@@ -1,0 +1,33 @@
+{
+  "id": 3315,
+  "slug": "construct-the-minimum-bitwise-array-ii",
+  "title": "Construct the Minimum Bitwise Array II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-trick"
+  ],
+  "signature": {
+    "name": "minBitwiseArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trailing_ones",
+      "name": "Same as 3314 for bigger numbers: clear the highest bit of the block of trailing 1s of x; x = 2 has no answer",
+      "time": "O(n log x)",
+      "space": "O(1)"
+    }
+  ]
+}

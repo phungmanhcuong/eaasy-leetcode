@@ -1,0 +1,33 @@
+{
+  "id": 3314,
+  "slug": "construct-the-minimum-bitwise-array-i",
+  "title": "Construct the Minimum Bitwise Array I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-trick"
+  ],
+  "signature": {
+    "name": "minBitwiseArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trailing_ones",
+      "name": "a OR (a + 1) fills in the lowest 0 bit of a; so to get x, take x and clear the highest bit of its block of trailing 1s; x = 2 (no trailing 1s) has no answer",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

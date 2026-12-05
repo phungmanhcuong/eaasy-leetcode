@@ -1,0 +1,33 @@
+{
+  "id": 3320,
+  "slug": "count-the-number-of-winning-sequences",
+  "title": "Count The Number of Winning Sequences",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-with-score-difference"
+  ],
+  "signature": {
+    "name": "countWinningSequences",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "round_dp",
+      "name": "Go round by round, keeping for each (Bob's last creature, Bob's points minus Alice's points) how many sequences get there; Bob may not repeat his last creature; at the end count the states where Bob is ahead",
+      "time": "O(n^2 * 9)",
+      "space": "O(n * 3)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 3316,
+  "slug": "find-maximum-removals-from-source-string",
+  "title": "Find Maximum Removals From Source String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "subsequence-dp"
+  ],
+  "signature": {
+    "name": "maxRemovals",
+    "params": [
+      {
+        "name": "source",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "pattern"
+      },
+      {
+        "type": "integer[]",
+        "name": "targetIndices"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_pattern_dp",
+      "name": "best[j] = most removable indexes used while matching the first j letters of pattern; for each source letter, either it is used for the pattern (when it matches) or it is free to remove (score 1 if it is a target index)",
+      "time": "O(n * m)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3309,
+  "slug": "maximum-possible-number-by-binary-concatenation",
+  "title": "Maximum Possible Number by Binary Concatenation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-order"
+  ],
+  "signature": {
+    "name": "maxGoodNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "six_orders",
+      "name": "Only 3 numbers, so try all 6 orders: glue their binary forms together and keep the biggest result",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

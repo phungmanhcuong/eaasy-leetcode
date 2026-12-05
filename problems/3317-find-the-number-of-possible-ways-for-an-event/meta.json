@@ -1,0 +1,42 @@
+{
+  "id": 3317,
+  "slug": "find-the-number-of-possible-ways-for-an-event",
+  "title": "Find the Number of Possible Ways for an Event",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "counting-onto-functions"
+  ],
+  "signature": {
+    "name": "numberOfWays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stages_used",
+      "name": "Choose how many stages k end up with performers: pick the stages C(x, k), spread the n performers onto exactly those k stages (onto counts via DP), and give each band a score y^k; add over k",
+      "time": "O(n * x)",
+      "space": "O(n * x)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 3310,
+  "slug": "remove-methods-from-project",
+  "title": "Remove Methods From Project",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "graph-reachability"
+  ],
+  "signature": {
+    "name": "remainingMethods",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "invocations"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reach_from_k",
+      "name": "Mark every method reachable from k as suspicious; if any other method calls a suspicious one, nothing can be removed; otherwise remove all suspicious methods",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3311,
+  "slug": "construct-2d-grid-matching-graph-layout",
+  "title": "Construct 2D Grid Matching Graph Layout",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "graph",
+    "matrix"
+  ],
+  "patterns": [
+    "rebuild-grid-from-degrees"
+  ],
+  "signature": {
+    "name": "constructGridLayout",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_by_row",
+      "name": "Corners have the fewest neighbours; build the first row from a corner by always stepping to the unused neighbour with the fewest neighbours, stopping at the next corner; every later cell is the one unused neighbour of the cell above it",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    }
+  ]
+}

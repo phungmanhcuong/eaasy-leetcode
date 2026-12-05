@@ -1,0 +1,39 @@
+{
+  "id": 3319,
+  "slug": "k-th-largest-perfect-subtree-size-in-binary-tree",
+  "title": "K-th Largest Perfect Subtree Size in Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "sorting",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-postorder"
+  ],
+  "signature": {
+    "name": "kthLargestPerfectSubtree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "perfect_heights",
+      "name": "From the leaves up, a node's subtree is perfect when both children's subtrees are perfect and of the same height; collect the sizes (2^(h+1) - 1) of all perfect subtrees, sort them, and return the k-th largest",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 3321,
+  "slug": "find-x-sum-of-all-k-long-subarrays-ii",
+  "title": "Find X-Sum of All K-Long Subarrays II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "two-sorted-sets-sliding-window"
+  ],
+  "signature": {
+    "name": "findXSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_and_rest",
+      "name": "Keep the window's (count, value) pairs split into two sorted sets: the top x and the rest, with the sum of the top; when a count changes, take the pair out, put the new one in, and move pairs between the sets until the top again holds the x best",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

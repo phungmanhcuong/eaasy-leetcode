@@ -1,0 +1,45 @@
+{
+  "id": 3312,
+  "slug": "sorted-gcd-pair-queries",
+  "title": "Sorted GCD Pair Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "binary-search",
+    "combinatorics",
+    "counting",
+    "number-theory",
+    "prefix-sum",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "count-gcds-by-multiples"
+  ],
+  "signature": {
+    "name": "gcdValues",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "long[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_counts",
+      "name": "Count pairs whose gcd is exactly g, from the biggest g down: pairs where both numbers are multiples of g, minus pairs with gcd 2g, 3g, ...; prefix sums of these counts then answer 'which gcd is at sorted position q' with a binary search",
+      "time": "O(M log M + q log M)",
+      "space": "O(M)"
+    }
+  ]
+}

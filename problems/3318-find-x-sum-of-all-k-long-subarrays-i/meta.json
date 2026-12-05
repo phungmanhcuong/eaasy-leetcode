@@ -1,0 +1,43 @@
+{
+  "id": 3318,
+  "slug": "find-x-sum-of-all-k-long-subarrays-i",
+  "title": "Find X-Sum of All K-Long Subarrays I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "count-per-window"
+  ],
+  "signature": {
+    "name": "findXSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_each_window",
+      "name": "For each window, count the values, keep the x values with the highest count (bigger value first on ties), and add up count times value for those",
+      "time": "O(n * k log k)",
+      "space": "O(k)"
+    }
+  ]
+}
