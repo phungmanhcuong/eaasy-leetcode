@@ -1,0 +1,43 @@
+{
+  "id": 730,
+  "slug": "count-different-palindromic-subsequences",
+  "title": "Count Different Palindromic Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp",
+    "count-distinct-subsequences",
+    "inclusion-exclusion-on-ends",
+    "small-alphabet"
+  ],
+  "signature": {
+    "name": "countPalindromicSubsequences",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp_equal_ends",
+      "name": "Interval DP: inclusion-exclusion when the ends differ; when they are equal, double the inside and correct for inner copies of the letter",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "per_letter_outermost_pair",
+      "name": "For each letter take its outermost occurrences in the interval as the outer pair and recurse inside",
+      "time": "O(4 * n^2)",
+      "space": "O(n^2)",
+      "judge": "slow"
+    }
+  ]
+}

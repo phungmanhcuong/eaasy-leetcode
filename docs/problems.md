@@ -2,7 +2,7 @@
 
 # Problems by number
 
-551 problems solved.
+561 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -557,3 +557,13 @@
 | 724 | [Find Pivot Index](../problems/0724-find-pivot-index/README.md) | Easy | One running left sum; the right sum is total - left - nums[i]; Explicit prefix sums; compare the sum before i with the sum after i | local tests only |
 | 725 | [Split Linked List in Parts](../problems/0725-split-linked-list-in-parts/README.md) | Medium | Count the nodes; each part gets n / k nodes and the first n % k parts one more; cut the links; The same sizes, building new lists instead of cutting the input | local tests only |
 | 726 | [Number of Atoms](../problems/0726-number-of-atoms/README.md) | Hard | Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down; Right to left with a stack of multipliers: every atom is counted once with the product in force | local tests only |
+| 728 | [Self Dividing Numbers](../problems/0728-self-dividing-numbers/README.md) | Easy | Peel the digits off with % 10 and test each one; The same test on the decimal string | local tests only |
+| 729 | [My Calendar I](../problems/0729-my-calendar-i/README.md) | Medium | Keep all bookings in a list; a new one is rejected if it overlaps any of them; Keep bookings sorted by start; only the neighbours before and after can overlap | local tests only |
+| 730 | [Count Different Palindromic Subsequences](../problems/0730-count-different-palindromic-subsequences/README.md) | Hard | Interval DP: inclusion-exclusion when the ends differ; when they are equal, double the inside and correct for inner copies of the letter; For each letter take its outermost occurrences in the interval as the outer pair and recurse inside | local tests only |
+| 731 | [My Calendar II](../problems/0731-my-calendar-ii/README.md) | Medium | Two lists: all bookings, and the regions that are already double-booked; Ordered map of +1 / -1 changes; add the booking, sweep, and undo it if the count reaches 3 | local tests only |
+| 732 | [My Calendar III](../problems/0732-my-calendar-iii/README.md) | Hard | Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count; Segment tree over [0, 10^9] created on demand: add 1 on a range, read the global maximum | local tests only |
+| 733 | [Flood Fill](../problems/0733-flood-fill/README.md) | Easy | Depth-first fill with an explicit stack; recolouring marks a cell as visited; Breadth-first fill with a queue | local tests only |
+| 735 | [Asteroid Collision](../problems/0735-asteroid-collision/README.md) | Medium | Stack of surviving asteroids; a left-mover fights the right-movers on top; The same, using the front of the input array as the stack | local tests only |
+| 736 | [Parse Lisp Expression](../problems/0736-parse-lisp-expression/README.md) | Hard | Tokenise, then evaluate recursively with a stack of scopes for let-bindings | local tests only |
+| 738 | [Monotone Increasing Digits](../problems/0738-monotone-increasing-digits/README.md) | Medium | Scan from the right: at every descent decrement the left digit and turn everything after it into 9; Build left to right: the largest digit whose repetition to the end still fits under n | local tests only |
+| 739 | [Daily Temperatures](../problems/0739-daily-temperatures/README.md) | Medium | Stack of days still waiting for a warmer day; a warmer day resolves them; Fill the answers from the right, jumping along the answers already known | local tests only |

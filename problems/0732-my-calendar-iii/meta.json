@@ -1,0 +1,72 @@
+{
+  "id": 732,
+  "slug": "my-calendar-iii",
+  "title": "My Calendar III",
+  "difficulty": "Hard",
+  "topics": [
+    "binary-search",
+    "design",
+    "segment-tree",
+    "prefix-sum",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sweep-line-difference-map",
+    "dynamic-segment-tree-range-add-max",
+    "maximum-overlap",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyCalendarThree",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "book",
+        "params": [
+          {
+            "type": "integer",
+            "name": "startTime"
+          },
+          {
+            "type": "integer",
+            "name": "endTime"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "starts",
+        "type": "integer[]"
+      },
+      {
+        "name": "ends",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_line_counts",
+      "name": "Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count",
+      "time": "O(n) per booking",
+      "space": "O(n)"
+    },
+    {
+      "file": "dynamic_segment_tree",
+      "name": "Segment tree over [0, 10^9] created on demand: add 1 on a range, read the global maximum",
+      "time": "O(log C) per booking",
+      "space": "O(n log C)"
+    }
+  ]
+}

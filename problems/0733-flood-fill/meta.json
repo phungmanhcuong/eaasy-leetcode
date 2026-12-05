@@ -1,0 +1,55 @@
+{
+  "id": 733,
+  "slug": "flood-fill",
+  "title": "Flood Fill",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-flood-fill",
+    "dfs-bfs-on-a-grid",
+    "visited-by-recolouring"
+  ],
+  "signature": {
+    "name": "floodFill",
+    "params": [
+      {
+        "name": "image",
+        "type": "integer[][]"
+      },
+      {
+        "name": "sr",
+        "type": "integer"
+      },
+      {
+        "name": "sc",
+        "type": "integer"
+      },
+      {
+        "name": "color",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_stack",
+      "name": "Depth-first fill with an explicit stack; recolouring marks a cell as visited",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "bfs_queue",
+      "name": "Breadth-first fill with a queue",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

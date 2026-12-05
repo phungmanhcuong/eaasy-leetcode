@@ -1,0 +1,42 @@
+{
+  "id": 735,
+  "slug": "asteroid-collision",
+  "title": "Asteroid Collision",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-simulation",
+    "collision-resolution",
+    "monotonic-like-stack"
+  ],
+  "signature": {
+    "name": "asteroidCollision",
+    "params": [
+      {
+        "name": "asteroids",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "Stack of surviving asteroids; a left-mover fights the right-movers on top",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "in_place_write_index",
+      "name": "The same, using the front of the input array as the stack",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

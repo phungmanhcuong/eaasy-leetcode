@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["MyCalendarThree", "book", "book", "book", "book", "book", "book"],
+     "args": [[], [10, 20], [50, 60], [10, 40], [5, 15], [5, 10], [25, 55]],
+     "expected": [null, 1, 1, 2, 3, 3, 3]},
+    {"name": "the same slot repeatedly",
+     "ops": ["MyCalendarThree", "book", "book", "book", "book"],
+     "args": [[], [1, 2], [1, 2], [1, 2], [2, 3]],
+     "expected": [null, 1, 2, 3, 3]},
+    {"name": "touching events do not stack",
+     "ops": ["MyCalendarThree", "book", "book", "book", "book"],
+     "args": [[], [1, 5], [5, 9], [9, 12], [4, 10]],
+     "expected": [null, 1, 1, 1, 2]},
+    {"name": "nested events",
+     "ops": ["MyCalendarThree", "book", "book", "book", "book", "book"],
+     "args": [[], [1, 100], [10, 90], [20, 80], [30, 70], [95, 99]],
+     "expected": [null, 1, 2, 3, 4, 4]},
+    {"name": "large coordinates",
+     "ops": ["MyCalendarThree", "book", "book", "book"],
+     "args": [[], [0, 1000000000], [999999999, 1000000000], [0, 1]],
+     "expected": [null, 1, 2, 2]}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 728,
+  "slug": "self-dividing-numbers",
+  "title": "Self Dividing Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digit-extraction",
+    "filter-a-range"
+  ],
+  "signature": {
+    "name": "selfDividingNumbers",
+    "params": [
+      {
+        "name": "left",
+        "type": "integer"
+      },
+      {
+        "name": "right",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_arithmetic",
+      "name": "Peel the digits off with % 10 and test each one",
+      "time": "O((right - left) * digits)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "digit_string",
+      "name": "The same test on the decimal string",
+      "time": "O((right - left) * digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

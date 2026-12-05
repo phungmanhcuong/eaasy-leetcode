@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [10], "expected": 9},
+    {"name": "example 2: already monotone", "args": [1234], "expected": 1234},
+    {"name": "example 3: the decrement cascades", "args": [332], "expected": 299},
+    {"name": "zero", "args": [0], "expected": 0},
+    {"name": "one digit", "args": [9], "expected": 9},
+    {"name": "one hundred", "args": [100], "expected": 99},
+    {"name": "descent at the end", "args": [120], "expected": 119},
+    {"name": "largest input", "args": [1000000000], "expected": 999999999},
+    {"name": "equal digits", "args": [11], "expected": 11},
+    {"name": "two digits, descending", "args": [21], "expected": 19},
+    {"name": "cascade over equal digits", "args": [1332], "expected": 1299},
+    {"name": "descent near the front", "args": [989998], "expected": 899999},
+    {"name": "strictly decreasing", "args": [54321], "expected": 49999},
+    {"name": "a plateau before the descent", "args": [668841], "expected": 667999}
+  ]
+}

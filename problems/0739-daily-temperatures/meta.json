@@ -1,0 +1,42 @@
+{
+  "id": 739,
+  "slug": "daily-temperatures",
+  "title": "Daily Temperatures",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "next-greater-element",
+    "jump-pointers-from-the-right"
+  ],
+  "signature": {
+    "name": "dailyTemperatures",
+    "params": [
+      {
+        "name": "temperatures",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack",
+      "name": "Stack of days still waiting for a warmer day; a warmer day resolves them",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "jump_from_the_right",
+      "name": "Fill the answers from the right, jumping along the answers already known",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

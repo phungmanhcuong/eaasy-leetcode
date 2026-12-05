@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 10, -5]], "expected": [5, 10]},
+    {"name": "example 2: equal sizes destroy each other", "args": [[8, -8]], "expected": []},
+    {"name": "example 3: a chain of collisions", "args": [[10, 2, -5]], "expected": [10]},
+    {"name": "moving apart: no collision", "args": [[-2, -1, 1, 2]], "expected": [-2, -1, 1, 2]},
+    {"name": "one right-mover destroyed by the first of three", "args": [[1, -2, -2, -2]], "expected": [-2, -2, -2]},
+    {"name": "a right-mover between left-movers", "args": [[-2, -2, 1, -2]], "expected": [-2, -2, -2]},
+    {"name": "two equal pairs", "args": [[5, -5, 5, -5]], "expected": []},
+    {"name": "equal pair, then left-movers pass", "args": [[1, -1, -2, -2]], "expected": [-2, -2]},
+    {"name": "left then right: they never meet", "args": [[-5, 5]], "expected": [-5, 5]},
+    {"name": "a big left-mover clears everything", "args": [[1, 2, 3, -10]], "expected": [-10]},
+    {"name": "a left-mover stopped after destroying two", "args": [[9, 3, 2, -5, 4]], "expected": [9, 4]},
+    {"name": "one asteroid", "args": [[7]], "expected": [7]}
+  ]
+}

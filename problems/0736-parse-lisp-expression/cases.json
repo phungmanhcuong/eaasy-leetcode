@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1: inner scope shadows the outer one", "args": ["(let x 2 (mult x (let x 3 y 4 (add x y))))"], "expected": 14},
+    {"name": "example 2: sequential assignment", "args": ["(let x 3 x 2 x)"], "expected": 2},
+    {"name": "example 3: a binding uses earlier bindings", "args": ["(let x 1 y 2 x (add x y) (add x y))"], "expected": 5},
+    {"name": "plain add", "args": ["(add 1 2)"], "expected": 3},
+    {"name": "nested operators", "args": ["(mult 3 (add 2 3))"], "expected": 15},
+    {"name": "let with an expression body", "args": ["(let x 2 (mult x 5))"], "expected": 10},
+    {"name": "the outer value is restored after the inner let", "args": ["(let x 2 (add (let x 3 (let x 4 x)) x))"], "expected": 6},
+    {"name": "names with digits", "args": ["(let a1 3 b2 (add a1 1) b2)"], "expected": 4},
+    {"name": "a negative literal as the body", "args": ["(let x 7 -12)"], "expected": -12},
+    {"name": "a variable bound to a variable", "args": ["(let x -2 y x y)"], "expected": -2},
+    {"name": "a let as a bound value", "args": ["(let x (let y 5 (add y 1)) (mult x x))"], "expected": 36},
+    {"name": "a variable from two scopes up", "args": ["(let x 2 (let y 3 (let z 4 (add x (mult y z)))))"], "expected": 14}
+  ]
+}

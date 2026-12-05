@@ -1,0 +1,71 @@
+{
+  "id": 729,
+  "slug": "my-calendar-i",
+  "title": "My Calendar I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "design",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "interval-overlap-test",
+    "sorted-starts-with-neighbour-check",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyCalendar",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "book",
+        "params": [
+          {
+            "type": "integer",
+            "name": "startTime"
+          },
+          {
+            "type": "integer",
+            "name": "endTime"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "starts",
+        "type": "integer[]"
+      },
+      {
+        "name": "ends",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "linear_scan",
+      "name": "Keep all bookings in a list; a new one is rejected if it overlaps any of them",
+      "time": "O(n) per booking",
+      "space": "O(n)"
+    },
+    {
+      "file": "sorted_starts",
+      "name": "Keep bookings sorted by start; only the neighbours before and after can overlap",
+      "time": "O(log n) to locate (Java TreeMap: O(log n) total)",
+      "space": "O(n)"
+    }
+  ]
+}

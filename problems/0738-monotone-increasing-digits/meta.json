@@ -1,0 +1,41 @@
+{
+  "id": 738,
+  "slug": "monotone-increasing-digits",
+  "title": "Monotone Increasing Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-on-digits",
+    "first-violation-then-nines",
+    "largest-number-with-property-below-n"
+  ],
+  "signature": {
+    "name": "monotoneIncreasingDigits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "decrement_and_fill_nines",
+      "name": "Scan from the right: at every descent decrement the left digit and turn everything after it into 9",
+      "time": "O(d)",
+      "space": "O(d)"
+    },
+    {
+      "file": "build_greedily",
+      "name": "Build left to right: the largest digit whose repetition to the end still fits under n",
+      "time": "O(d * 10)",
+      "space": "O(1)"
+    }
+  ]
+}

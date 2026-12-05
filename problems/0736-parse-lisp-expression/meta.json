@@ -1,0 +1,37 @@
+{
+  "id": 736,
+  "slug": "parse-lisp-expression",
+  "title": "Parse Lisp Expression",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "recursive-descent-parser",
+    "scope-chain",
+    "tokenizer"
+  ],
+  "signature": {
+    "name": "evaluate",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_descent_scopes",
+      "name": "Tokenise, then evaluate recursively with a stack of scopes for let-bindings",
+      "time": "O(n * depth) for variable lookups",
+      "space": "O(n)"
+    }
+  ]
+}

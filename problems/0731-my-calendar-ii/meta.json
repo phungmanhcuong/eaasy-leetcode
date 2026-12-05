@@ -1,0 +1,72 @@
+{
+  "id": 731,
+  "slug": "my-calendar-ii",
+  "title": "My Calendar II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "design",
+    "segment-tree",
+    "prefix-sum",
+    "ordered-set"
+  ],
+  "patterns": [
+    "interval-overlap-bookkeeping",
+    "sweep-line-difference-map",
+    "design"
+  ],
+  "signature": {
+    "classname": "MyCalendarTwo",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "book",
+        "params": [
+          {
+            "type": "integer",
+            "name": "startTime"
+          },
+          {
+            "type": "integer",
+            "name": "endTime"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "starts",
+        "type": "integer[]"
+      },
+      {
+        "name": "ends",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "bookings_and_overlaps",
+      "name": "Two lists: all bookings, and the regions that are already double-booked",
+      "time": "O(n) per booking",
+      "space": "O(n)"
+    },
+    {
+      "file": "sweep_line_counts",
+      "name": "Ordered map of +1 / -1 changes; add the booking, sweep, and undo it if the count reaches 3",
+      "time": "O(n) per booking",
+      "space": "O(n)"
+    }
+  ]
+}
