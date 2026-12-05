@@ -1,0 +1,40 @@
+{
+  "id": 2458,
+  "slug": "height-of-binary-tree-after-subtree-removal-queries",
+  "title": "Height of Binary Tree After Subtree Removal Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "depth-plus-height-top-two-per-level"
+  ],
+  "signature": {
+    "name": "treeQueries",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_two_per_depth",
+      "name": "For each node, depth + height is the longest root path through it; the tree's height without v's subtree is the best such value among the other nodes at v's depth (or depth(v) - 1 if none); keep the top two per depth",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

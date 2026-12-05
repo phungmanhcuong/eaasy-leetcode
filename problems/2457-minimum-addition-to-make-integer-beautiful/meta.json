@@ -1,0 +1,37 @@
+{
+  "id": 2457,
+  "slug": "minimum-addition-to-make-integer-beautiful",
+  "title": "Minimum Addition to Make Integer Beautiful",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "round-up-digit-by-digit"
+  ],
+  "signature": {
+    "name": "makeIntegerBeautiful",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "round_up",
+      "name": "Adding to n only lowers its digit sum by making trailing digits roll over to 0; so round n up to the next multiple of 10, then 100, then 1000, ... until the digit sum is small enough",
+      "time": "O(log^2 n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [36.50], "expected": [309.65, 97.7]},
+    {"name": "example 2", "args": [122.11], "expected": [395.26, 251.798]}
+  ]
+}

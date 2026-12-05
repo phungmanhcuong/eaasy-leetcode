@@ -1,0 +1,38 @@
+{
+  "id": 2463,
+  "slug": "minimum-total-distance-traveled",
+  "title": "Minimum Total Distance Traveled",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-sorted-robots-and-factories"
+  ],
+  "signature": {
+    "name": "minimumTotalDistance",
+    "params": [
+      {
+        "name": "robot",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer[][]",
+        "name": "factory"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_over_factories",
+      "name": "Sort both; in a best plan, each factory fixes a consecutive group of robots; best[j][i] = least distance to fix the first i robots with the first j factories, trying every group size up to the factory's limit",
+      "time": "O(m * n * limit)",
+      "space": "O(n)"
+    }
+  ]
+}

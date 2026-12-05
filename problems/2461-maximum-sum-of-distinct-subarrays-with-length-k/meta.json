@@ -1,0 +1,38 @@
+{
+  "id": 2461,
+  "slug": "maximum-sum-of-distinct-subarrays-with-length-k",
+  "title": "Maximum Sum of Distinct Subarrays With Length K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-counts"
+  ],
+  "signature": {
+    "name": "maximumSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_counts",
+      "name": "Slide a window of length k, keeping its sum and a count of each value; it qualifies when it holds k different values",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

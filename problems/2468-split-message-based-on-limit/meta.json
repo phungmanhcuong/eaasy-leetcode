@@ -1,0 +1,37 @@
+{
+  "id": 2468,
+  "slug": "split-message-based-on-limit",
+  "title": "Split Message Based on Limit",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-part-counts-in-order"
+  ],
+  "signature": {
+    "name": "splitMessage",
+    "params": [
+      {
+        "name": "message",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_part_count",
+      "name": "Try part counts k = 1, 2, 3, ...: part a carries the suffix '<a/k>', so it holds limit - 3 - digits(a) - digits(k) letters; keep the running total of those capacities and stop at the first k that fits the message; then cut",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

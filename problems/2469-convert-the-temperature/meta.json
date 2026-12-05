@@ -1,0 +1,32 @@
+{
+  "id": 2469,
+  "slug": "convert-the-temperature",
+  "title": "Convert the Temperature",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "formula"
+  ],
+  "signature": {
+    "name": "convertTemperature",
+    "params": [
+      {
+        "name": "celsius",
+        "type": "double"
+      }
+    ],
+    "return": {
+      "type": "double[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "formulas",
+      "name": "Kelvin = Celsius + 273.15, Fahrenheit = Celsius * 1.80 + 32.00",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

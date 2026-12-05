@@ -1,0 +1,43 @@
+{
+  "id": 2462,
+  "slug": "total-cost-to-hire-k-workers",
+  "title": "Total Cost to Hire K Workers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "heap-over-both-ends"
+  ],
+  "signature": {
+    "name": "totalCost",
+    "params": [
+      {
+        "name": "costs",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "candidates"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_end_heap",
+      "name": "Keep the first `candidates` and last `candidates` workers in one heap ordered by (cost, index); each round hire the top, then refill from the side it came from",
+      "time": "O((k + c) log c)",
+      "space": "O(c)"
+    }
+  ]
+}

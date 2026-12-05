@@ -1,0 +1,44 @@
+{
+  "id": 2456,
+  "slug": "most-popular-video-creator",
+  "title": "Most Popular Video Creator",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "group-totals-with-tie-breaks"
+  ],
+  "signature": {
+    "name": "mostPopularCreator",
+    "params": [
+      {
+        "name": "creators",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "ids"
+      },
+      {
+        "type": "integer[]",
+        "name": "views"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "totals_and_best_video",
+      "name": "For each creator, add up their views and remember their best video (most views, then the smallest id); return every creator with the highest total, with their best video",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 2467,
+  "slug": "most-profitable-path-in-a-tree",
+  "title": "Most Profitable Path in a Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "tree-two-walkers"
+  ],
+  "signature": {
+    "name": "mostProfitablePath",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "bob"
+      },
+      {
+        "type": "integer[]",
+        "name": "amount"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bob_times_then_alice_dfs",
+      "name": "Bob's route to the root is fixed: record when he reaches each node on it; then walk Alice from the root, taking the full amount where she arrives first, half where they arrive together, nothing where Bob was earlier; keep the best total at a leaf",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

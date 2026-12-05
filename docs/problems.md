@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1890 problems solved.
+1902 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1896,3 +1896,15 @@
 | 2453 | [Destroy Sequential Targets](../problems/2453-destroy-sequential-targets/README.md) | Medium | A machine seeded at x destroys every target with the same remainder mod space that is at least x; so group targets by remainder, pick the biggest group, and seed it at its smallest member (the smallest such value on ties) | local tests only |
 | 2454 | [Next Greater Element IV](../problems/2454-next-greater-element-iv/README.md) | Hard | One stack holds indexes still waiting for their first bigger number, a second holds those waiting for their second; a new number answers the second stack, then moves the smaller ones from the first stack (in order) onto the second | local tests only |
 | 2455 | [Average Value of Even Numbers That Are Divisible by Three](../problems/2455-average-value-of-even-numbers-that-are-divisible-by-three/README.md) | Easy | Even and divisible by 3 means divisible by 6; average those numbers, rounded down (0 if there are none) | local tests only |
+| 2456 | [Most Popular Video Creator](../problems/2456-most-popular-video-creator/README.md) | Medium | For each creator, add up their views and remember their best video (most views, then the smallest id); return every creator with the highest total, with their best video | local tests only |
+| 2457 | [Minimum Addition to Make Integer Beautiful](../problems/2457-minimum-addition-to-make-integer-beautiful/README.md) | Medium | Adding to n only lowers its digit sum by making trailing digits roll over to 0; so round n up to the next multiple of 10, then 100, then 1000, ... until the digit sum is small enough | local tests only |
+| 2458 | [Height of Binary Tree After Subtree Removal Queries](../problems/2458-height-of-binary-tree-after-subtree-removal-queries/README.md) | Hard | For each node, depth + height is the longest root path through it; the tree's height without v's subtree is the best such value among the other nodes at v's depth (or depth(v) - 1 if none); keep the top two per depth | local tests only |
+| 2460 | [Apply Operations to an Array](../problems/2460-apply-operations-to-an-array/README.md) | Easy | Go left to right: when two neighbours are equal, double the first and zero the second; then move every non-zero number to the front, keeping their order | local tests only |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](../problems/2461-maximum-sum-of-distinct-subarrays-with-length-k/README.md) | Medium | Slide a window of length k, keeping its sum and a count of each value; it qualifies when it holds k different values | local tests only |
+| 2462 | [Total Cost to Hire K Workers](../problems/2462-total-cost-to-hire-k-workers/README.md) | Medium | Keep the first `candidates` and last `candidates` workers in one heap ordered by (cost, index); each round hire the top, then refill from the side it came from | local tests only |
+| 2463 | [Minimum Total Distance Traveled](../problems/2463-minimum-total-distance-traveled/README.md) | Hard | Sort both; in a best plan, each factory fixes a consecutive group of robots; best[j][i] = least distance to fix the first i robots with the first j factories, trying every group size up to the factory's limit | local tests only |
+| 2465 | [Number of Distinct Averages](../problems/2465-number-of-distinct-averages/README.md) | Easy | Removing the smallest and largest each time pairs the sorted array's ends: i with n - 1 - i; count the different sums (same as different averages) | local tests only |
+| 2466 | [Count Ways To Build Good Strings](../problems/2466-count-ways-to-build-good-strings/README.md) | Medium | ways[len] = the number of strings of that length: the last block is either `zero` zeros or `one` ones, so ways[len] = ways[len - zero] + ways[len - one]; add up the lengths from low to high | local tests only |
+| 2467 | [Most Profitable Path in a Tree](../problems/2467-most-profitable-path-in-a-tree/README.md) | Medium | Bob's route to the root is fixed: record when he reaches each node on it; then walk Alice from the root, taking the full amount where she arrives first, half where they arrive together, nothing where Bob was earlier; keep the best total at a leaf | local tests only |
+| 2468 | [Split Message Based on Limit](../problems/2468-split-message-based-on-limit/README.md) | Hard | Try part counts k = 1, 2, 3, ...: part a carries the suffix '<a/k>', so it holds limit - 3 - digits(a) - digits(k) letters; keep the running total of those capacities and stop at the first k that fits the message; then cut | local tests only |
+| 2469 | [Convert the Temperature](../problems/2469-convert-the-temperature/README.md) | Easy | Kelvin = Celsius + 273.15, Fahrenheit = Celsius * 1.80 + 32.00 | local tests only |

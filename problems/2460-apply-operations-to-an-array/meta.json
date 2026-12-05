@@ -1,0 +1,34 @@
+{
+  "id": 2460,
+  "slug": "apply-operations-to-an-array",
+  "title": "Apply Operations to an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-then-compact"
+  ],
+  "signature": {
+    "name": "applyOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_then_shift",
+      "name": "Go left to right: when two neighbours are equal, double the first and zero the second; then move every non-zero number to the front, keeping their order",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

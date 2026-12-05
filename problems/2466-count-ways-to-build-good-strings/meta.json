@@ -1,0 +1,44 @@
+{
+  "id": 2466,
+  "slug": "count-ways-to-build-good-strings",
+  "title": "Count Ways To Build Good Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-ways-to-build-length"
+  ],
+  "signature": {
+    "name": "countGoodStrings",
+    "params": [
+      {
+        "name": "low",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "high"
+      },
+      {
+        "type": "integer",
+        "name": "zero"
+      },
+      {
+        "type": "integer",
+        "name": "one"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ways_by_length",
+      "name": "ways[len] = the number of strings of that length: the last block is either `zero` zeros or `one` ones, so ways[len] = ways[len - zero] + ways[len - one]; add up the lengths from low to high",
+      "time": "O(high)",
+      "space": "O(high)"
+    }
+  ]
+}

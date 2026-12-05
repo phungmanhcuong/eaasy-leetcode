@@ -1,0 +1,35 @@
+{
+  "id": 2465,
+  "slug": "number-of-distinct-averages",
+  "title": "Number of Distinct Averages",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-pair-ends"
+  ],
+  "signature": {
+    "name": "distinctAverages",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_ends",
+      "name": "Removing the smallest and largest each time pairs the sorted array's ends: i with n - 1 - i; count the different sums (same as different averages)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
