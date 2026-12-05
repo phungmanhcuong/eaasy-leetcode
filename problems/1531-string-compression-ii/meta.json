@@ -1,0 +1,38 @@
+{
+  "id": 1531,
+  "slug": "string-compression-ii",
+  "title": "String Compression II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-keep-a-run-or-delete",
+    "run-length-cost"
+  ],
+  "signature": {
+    "name": "getLengthOfOptimalCompression",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_group_from_here",
+      "name": "best[i][k] = shortest encoding of s[i:] with k deletions left: delete s[i], or make s[i] start a group and extend it over later equal letters, deleting the different letters in between",
+      "time": "O(n^2 * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

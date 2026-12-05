@@ -1,0 +1,37 @@
+{
+  "id": 1518,
+  "slug": "water-bottles",
+  "title": "Water Bottles",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-exchange"
+  ],
+  "signature": {
+    "name": "numWaterBottles",
+    "params": [
+      {
+        "name": "numBottles",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "numExchange"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_exchange",
+      "name": "Drink everything, then keep trading empties for full bottles while you have enough",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

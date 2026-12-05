@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1167 problems solved.
+1179 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1173,3 +1173,15 @@
 | 1513 | [Number of Substrings With Only 1s](../problems/1513-number-of-substrings-with-only-1s/README.md) | Medium | Each 1 ends as many all-ones substrings as the length of the current run of 1s | local tests only |
 | 1514 | [Path with Maximum Probability](../problems/1514-path-with-maximum-probability/README.md) | Medium | Dijkstra's algorithm with a max-heap: multiplying by a probability never increases it, so the first time a node is taken from the heap its probability is final | local tests only |
 | 1515 | [Best Position for a Service Centre](../problems/1515-best-position-for-a-service-centre/README.md) | Hard | The total distance is a convex function of the centre; ternary-search x, and for each x ternary-search the best y | local tests only |
+| 1518 | [Water Bottles](../problems/1518-water-bottles/README.md) | Easy | Drink everything, then keep trading empties for full bottles while you have enough | local tests only |
+| 1519 | [Number of Nodes in the Sub-Tree With the Same Label](../problems/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/README.md) | Medium | Each subtree reports a count of every letter; a node adds its children's counts to its own; the answer is the count of the node's own letter | local tests only |
+| 1520 | [Maximum Number of Non-Overlapping Substrings](../problems/1520-maximum-number-of-non-overlapping-substrings/README.md) | Hard | For each letter build the smallest substring that contains every copy of every letter inside it; keep the valid ones and pick them greedily by earliest end | local tests only |
+| 1521 | [Find a Value of a Mysterious Function Closest to Target](../problems/1521-find-a-value-of-a-mysterious-function-closest-to-target/README.md) | Hard | Keep the set of AND values of all subarrays ending at the current index (at most about 20, since each step can only switch bits off); check each against the target | local tests only |
+| 1523 | [Count Odd Numbers in an Interval Range](../problems/1523-count-odd-numbers-in-an-interval-range/README.md) | Easy | Odd numbers from 1 to x: (x + 1) / 2; subtract the ones below low | local tests only |
+| 1524 | [Number of Sub-arrays With Odd Sum](../problems/1524-number-of-sub-arrays-with-odd-sum/README.md) | Medium | A subarray sum is odd when the two prefix sums around it have different parity; count odd and even prefixes as you go | local tests only |
+| 1525 | [Number of Good Ways to Split a String](../problems/1525-number-of-good-ways-to-split-a-string/README.md) | Medium | Count distinct letters in every prefix and every suffix; a split is good when the two counts match | local tests only |
+| 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](../problems/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/README.md) | Hard | The first value needs that many operations; after that, only each rise above the previous value needs new operations | local tests only |
+| 1528 | [Shuffle String](../problems/1528-shuffle-string/README.md) | Easy | Put character i at position indices[i] | local tests only |
+| 1529 | [Minimum Suffix Flips](../problems/1529-minimum-suffix-flips/README.md) | Medium | Each flip changes everything to its right, so a flip is needed exactly where the target differs from the bit before it (starting from 0) | local tests only |
+| 1530 | [Number of Good Leaf Nodes Pairs](../problems/1530-number-of-good-leaf-nodes-pairs/README.md) | Medium | Each subtree reports how many leaves it has at each distance (up to the limit); at a node, pair left leaves with right leaves whose distances add up to at most the limit | local tests only |
+| 1531 | [String Compression II](../problems/1531-string-compression-ii/README.md) | Hard | best[i][k] = shortest encoding of s[i:] with k deletions left: delete s[i], or make s[i] start a group and extend it over later equal letters, deleting the different letters in between | local tests only |

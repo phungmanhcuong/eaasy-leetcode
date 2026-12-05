@@ -1,0 +1,36 @@
+{
+  "id": 1523,
+  "slug": "count-odd-numbers-in-an-interval-range",
+  "title": "Count Odd Numbers in an Interval Range",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "count-with-a-formula"
+  ],
+  "signature": {
+    "name": "countOdds",
+    "params": [
+      {
+        "name": "low",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "high"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "odd_count_formula",
+      "name": "Odd numbers from 1 to x: (x + 1) / 2; subtract the ones below low",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

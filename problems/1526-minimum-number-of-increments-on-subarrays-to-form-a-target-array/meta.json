@@ -1,0 +1,36 @@
+{
+  "id": 1526,
+  "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",
+  "title": "Minimum Number of Increments on Subarrays to Form a Target Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "count-the-rises"
+  ],
+  "signature": {
+    "name": "minNumberOperations",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_of_rises",
+      "name": "The first value needs that many operations; after that, only each rise above the previous value needs new operations",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

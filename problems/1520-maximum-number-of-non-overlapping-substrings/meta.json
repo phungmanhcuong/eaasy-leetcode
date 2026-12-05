@@ -1,0 +1,36 @@
+{
+  "id": 1520,
+  "slug": "maximum-number-of-non-overlapping-substrings",
+  "title": "Maximum Number of Non-Overlapping Substrings",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "closed-intervals-per-letter",
+    "greedy-earliest-end"
+  ],
+  "signature": {
+    "name": "maxNumOfSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_intervals_greedy",
+      "name": "For each letter build the smallest substring that contains every copy of every letter inside it; keep the valid ones and pick them greedily by earliest end",
+      "time": "O(26 * n)",
+      "space": "O(26)"
+    }
+  ]
+}

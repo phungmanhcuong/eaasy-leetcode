@@ -1,0 +1,37 @@
+{
+  "id": 1528,
+  "slug": "shuffle-string",
+  "title": "Shuffle String",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "place-by-index"
+  ],
+  "signature": {
+    "name": "restoreString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "indices"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "place_by_index",
+      "name": "Put character i at position indices[i]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

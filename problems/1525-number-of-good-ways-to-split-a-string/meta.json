@@ -1,0 +1,36 @@
+{
+  "id": 1525,
+  "slug": "number-of-good-ways-to-split-a-string",
+  "title": "Number of Good Ways to Split a String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-distinct-counts"
+  ],
+  "signature": {
+    "name": "numSplits",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_right_distinct",
+      "name": "Count distinct letters in every prefix and every suffix; a split is good when the two counts match",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

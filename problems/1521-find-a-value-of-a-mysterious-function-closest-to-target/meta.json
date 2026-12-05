@@ -1,0 +1,40 @@
+{
+  "id": 1521,
+  "slug": "find-a-value-of-a-mysterious-function-closest-to-target",
+  "title": "Find a Value of a Mysterious Function Closest to Target",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "bit-manipulation",
+    "segment-tree",
+    "sparse-table"
+  ],
+  "patterns": [
+    "few-distinct-ands-ending-here"
+  ],
+  "signature": {
+    "name": "closestToTarget",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "and_values_ending_here",
+      "name": "Keep the set of AND values of all subarrays ending at the current index (at most about 20, since each step can only switch bits off); check each against the target",
+      "time": "O(n * 20)",
+      "space": "O(20)"
+    }
+  ]
+}

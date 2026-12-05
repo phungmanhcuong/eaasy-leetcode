@@ -1,0 +1,33 @@
+{
+  "id": 1529,
+  "slug": "minimum-suffix-flips",
+  "title": "Minimum Suffix Flips",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "count-changes-from-left"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "target",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_changes",
+      "name": "Each flip changes everything to its right, so a flip is needed exactly where the target differs from the bit before it (starting from 0)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

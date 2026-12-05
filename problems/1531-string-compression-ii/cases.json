@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aaabcccd", 2], "expected": 4},
+    {"name": "example 2", "args": ["aabbaa", 2], "expected": 2},
+    {"name": "example 3", "args": ["aaaaaaaaaaa", 0], "expected": 3},
+    {"name": "no repeats", "args": ["abc", 0], "expected": 3},
+    {"name": "delete everything", "args": ["a", 1], "expected": 0},
+    {"name": "crossing 10", "args": ["aaaaaaaaaab", 1], "expected": 3},
+    {"name": "join two runs", "args": ["aaabaaa", 1], "expected": 2}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1519,
+  "slug": "number-of-nodes-in-the-sub-tree-with-the-same-label",
+  "title": "Number of Nodes in the Sub-Tree With the Same Label",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "counting",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "subtree-letter-counts-bottom-up"
+  ],
+  "signature": {
+    "name": "countSubTrees",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "string",
+        "name": "labels"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "post_order_counts",
+      "name": "Each subtree reports a count of every letter; a node adds its children's counts to its own; the answer is the count of the node's own letter",
+      "time": "O(26 * n)",
+      "space": "O(26 * n)"
+    }
+  ]
+}

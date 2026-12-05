@@ -1,0 +1,39 @@
+{
+  "id": 1530,
+  "slug": "number-of-good-leaf-nodes-pairs",
+  "title": "Number of Good Leaf Nodes Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "subtree-returns-leaf-depth-counts"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer",
+        "name": "distance"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "leaf_distance_counts",
+      "name": "Each subtree reports how many leaves it has at each distance (up to the limit); at a node, pair left leaves with right leaves whose distances add up to at most the limit",
+      "time": "O(n * distance^2)",
+      "space": "O(n * distance)"
+    }
+  ]
+}
