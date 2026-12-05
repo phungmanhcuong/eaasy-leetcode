@@ -23,6 +23,9 @@ All notable changes to this project are documented here. The format follows
 - Problems 801 to 1000: all 200 free algorithm problems in that range (650 solution files, 1,736 cases):
   games with cycles solved by retrograde analysis, subset DP over orderings, interval DP, digit DP, random
   sampling checked statistically, and geometry kept in integer arithmetic.
+- Problems 1001 to 1200: all 118 free algorithm problems in that range (304 solution files, 1,042 cases):
+  bridges by low-link DFS, a segment tree of majority candidates, rolling-hash search, recursive-descent
+  parsers, and bounded search on a grid too large to store.
 - Adapters for problems whose input is not a plain value (cycles, shared tails, random pointers, graphs, `next`
   pointers); see `docs/cases-format.md`.
 - `tools/review_packet.py`: builds a review prompt for a set of problems, optionally with planted errors to

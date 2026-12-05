@@ -143,7 +143,7 @@
       "expected": 2
     },
     {
-      "name": "not enough candidates",
+      "name": "lower the first element and raise the last",
       "args": [
         [
           9,
@@ -158,7 +158,7 @@
       "expected": 2
     },
     {
-      "name": "keep a later large value by lowering the front",
+      "name": "a single candidate is not enough",
       "args": [
         [
           7,
