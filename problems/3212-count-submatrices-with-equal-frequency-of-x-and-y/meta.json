@@ -1,0 +1,34 @@
+{
+  "id": 3212,
+  "slug": "count-submatrices-with-equal-frequency-of-x-and-y",
+  "title": "Count Submatrices With Equal Frequency of X and Y",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-prefix-sums"
+  ],
+  "signature": {
+    "name": "numberOfSubmatrices",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_prefix_sums",
+      "name": "Every counted submatrix is a block starting at the top-left corner; keep 2D prefix counts of X and of Y and count the blocks with equal counts and at least one X",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

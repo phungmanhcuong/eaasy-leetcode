@@ -1,0 +1,33 @@
+{
+  "id": 3206,
+  "slug": "alternating-groups-i",
+  "title": "Alternating Groups I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "circular-neighbours"
+  ],
+  "signature": {
+    "name": "numberOfAlternatingGroups",
+    "params": [
+      {
+        "name": "colors",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_middle",
+      "name": "Every tile is the middle of one group of 3 (the circle wraps around); count the middles that differ from both neighbours",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 3202,
+  "slug": "find-the-maximum-length-of-valid-subsequence-ii",
+  "title": "Find the Maximum Length of Valid Subsequence II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-last-two-remainders"
+  ],
+  "signature": {
+    "name": "maximumLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_pairs",
+      "name": "A valid subsequence alternates between two remainders a and b (mod k); best[a][b] = longest one ending with remainder b whose previous remainder is a; each number with remainder r extends best[r][a] for every a",
+      "time": "O(n * k)",
+      "space": "O(k^2)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2410 problems solved.
+2422 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2416,3 +2416,15 @@
 | 3196 | [Maximize Total Cost of Alternating Subarrays](../problems/3196-maximize-total-cost-of-alternating-subarrays/README.md) | Medium | Inside a piece the signs go +, -, +, ...; a new piece always starts with +; keep the best total when the current number got + and when it got -; a + can follow anything, a - only follows a + | local tests only |
 | 3197 | [Find the Minimum Area to Cover All Ones II](../problems/3197-find-the-minimum-area-to-cover-all-ones-ii/README.md) | Hard | Three non-overlapping rectangles can always be separated by straight cuts in one of 6 shapes (three strips across, three strips down, or one cut and then a cut of one side); try every cut position for every shape and add the bounding boxes of the 1s in each part | local tests only |
 | 3200 | [Maximum Height of a Triangle](../problems/3200-maximum-height-of-a-triangle/README.md) | Easy | Rows need 1, 2, 3, ... balls and must alternate colours; try starting with red and with blue, and keep adding rows while the needed colour still has enough balls | local tests only |
+| 3201 | [Find the Maximum Length of Valid Subsequence I](../problems/3201-find-the-maximum-length-of-valid-subsequence-i/README.md) | Medium | The sum of neighbours is always even or always odd, so the subsequence is all even, all odd, or alternates even/odd; count the first two directly and build the longest alternating one greedily | local tests only |
+| 3202 | [Find the Maximum Length of Valid Subsequence II](../problems/3202-find-the-maximum-length-of-valid-subsequence-ii/README.md) | Medium | A valid subsequence alternates between two remainders a and b (mod k); best[a][b] = longest one ending with remainder b whose previous remainder is a; each number with remainder r extends best[r][a] for every a | local tests only |
+| 3203 | [Find Minimum Diameter After Merging Two Trees](../problems/3203-find-minimum-diameter-after-merging-two-trees/README.md) | Hard | Join the two trees at their centres; the new longest path is the bigger old diameter, or half of each diameter (rounded up) plus the new edge | local tests only |
+| 3206 | [Alternating Groups I](../problems/3206-alternating-groups-i/README.md) | Easy | Every tile is the middle of one group of 3 (the circle wraps around); count the middles that differ from both neighbours | local tests only |
+| 3207 | [Maximum Points After Enemy Battles](../problems/3207-maximum-points-after-enemy-battles/README.md) | Medium | Points only come from the weakest enemy (cheapest to beat again and again); energy comes from absorbing every other enemy; if you cannot beat the weakest even once, the answer is 0 | local tests only |
+| 3208 | [Alternating Groups II](../problems/3208-alternating-groups-ii/README.md) | Medium | Walk around the circle once plus k - 1 extra tiles, keeping the length of the current alternating run; every time the run is at least k at a tile that ends a window, count one group | local tests only |
+| 3209 | [Number of Subarrays With AND Value of K](../problems/3209-number-of-subarrays-with-and-value-of-k/README.md) | Hard | For each end position, the ANDs of all subarrays ending there take at most about 30 values; keep them with how many starts give each value, and add the count for value k | local tests only |
+| 3210 | [Find the Encrypted String](../problems/3210-find-the-encrypted-string/README.md) | Easy | Each letter is replaced by the letter k places after it (wrapping around), which is the string rotated left by k | local tests only |
+| 3211 | [Generate Binary Strings Without Adjacent Zeros](../problems/3211-generate-binary-strings-without-adjacent-zeros/README.md) | Medium | Build the strings one character at a time: a 1 can always be added, a 0 only if the previous character is not 0 | local tests only |
+| 3212 | [Count Submatrices With Equal Frequency of X and Y](../problems/3212-count-submatrices-with-equal-frequency-of-x-and-y/README.md) | Medium | Every counted submatrix is a block starting at the top-left corner; keep 2D prefix counts of X and of Y and count the blocks with equal counts and at least one X | local tests only |
+| 3213 | [Construct String with Minimum Cost](../problems/3213-construct-string-with-minimum-cost/README.md) | Hard | best[i] = cheapest cost to build the first i letters; group the words by length (there are few different lengths) and, from each i, look up the next piece of each length in a map of word -> cheapest cost | local tests only |
+| 3216 | [Lexicographically Smallest String After a Swap](../problems/3216-lexicographically-smallest-string-after-a-swap/README.md) | Easy | Find the first pair of neighbours with the same parity where the left digit is bigger; swapping that pair makes the string smallest; if there is none, keep it as is | local tests only |

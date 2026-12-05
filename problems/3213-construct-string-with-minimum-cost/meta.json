@@ -1,0 +1,43 @@
+{
+  "id": 3213,
+  "slug": "construct-string-with-minimum-cost",
+  "title": "Construct String with Minimum Cost",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "suffix-array"
+  ],
+  "patterns": [
+    "dp-with-few-word-lengths"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "target",
+        "type": "string"
+      },
+      {
+        "type": "string[]",
+        "name": "words"
+      },
+      {
+        "type": "integer[]",
+        "name": "costs"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "length_groups",
+      "name": "best[i] = cheapest cost to build the first i letters; group the words by length (there are few different lengths) and, from each i, look up the next piece of each length in a map of word -> cheapest cost",
+      "time": "O(n * L)",
+      "space": "O(n + total)"
+    }
+  ]
+}

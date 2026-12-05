@@ -1,0 +1,37 @@
+{
+  "id": 3208,
+  "slug": "alternating-groups-ii",
+  "title": "Alternating Groups II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "circular-run-length"
+  ],
+  "signature": {
+    "name": "numberOfAlternatingGroups",
+    "params": [
+      {
+        "name": "colors",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_over_circle",
+      "name": "Walk around the circle once plus k - 1 extra tiles, keeping the length of the current alternating run; every time the run is at least k at a tile that ends a window, count one group",
+      "time": "O(n + k)",
+      "space": "O(1)"
+    }
+  ]
+}

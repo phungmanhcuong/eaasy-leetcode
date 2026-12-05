@@ -1,0 +1,37 @@
+{
+  "id": 3207,
+  "slug": "maximum-points-after-enemy-battles",
+  "title": "Maximum Points After Enemy Battles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-formula"
+  ],
+  "signature": {
+    "name": "maximumPoints",
+    "params": [
+      {
+        "name": "enemyEnergies",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "currentEnergy"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weakest_enemy",
+      "name": "Points only come from the weakest enemy (cheapest to beat again and again); energy comes from absorbing every other enemy; if you cannot beat the weakest even once, the answer is 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3203,
+  "slug": "find-minimum-diameter-after-merging-two-trees",
+  "title": "Find Minimum Diameter After Merging Two Trees",
+  "difficulty": "Hard",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "tree-diameter"
+  ],
+  "signature": {
+    "name": "minimumDiameterAfterMerge",
+    "params": [
+      {
+        "name": "edges1",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_centres",
+      "name": "Join the two trees at their centres; the new longest path is the bigger old diameter, or half of each diameter (rounded up) plus the new edge",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

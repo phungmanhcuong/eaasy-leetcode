@@ -1,0 +1,36 @@
+{
+  "id": 3210,
+  "slug": "find-the-encrypted-string",
+  "title": "Find the Encrypted String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "rotation"
+  ],
+  "signature": {
+    "name": "getEncryptedString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotate_left",
+      "name": "Each letter is replaced by the letter k places after it (wrapping around), which is the string rotated left by k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

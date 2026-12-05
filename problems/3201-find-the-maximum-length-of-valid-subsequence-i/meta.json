@@ -1,0 +1,33 @@
+{
+  "id": 3201,
+  "slug": "find-the-maximum-length-of-valid-subsequence-i",
+  "title": "Find the Maximum Length of Valid Subsequence I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "three-candidates"
+  ],
+  "signature": {
+    "name": "maximumLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_patterns",
+      "name": "The sum of neighbours is always even or always odd, so the subsequence is all even, all odd, or alternates even/odd; count the first two directly and build the longest alternating one greedily",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

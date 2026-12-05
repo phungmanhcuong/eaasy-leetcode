@@ -1,0 +1,34 @@
+{
+  "id": 3211,
+  "slug": "generate-binary-strings-without-adjacent-zeros",
+  "title": "Generate Binary Strings Without Adjacent Zeros",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "backtracking"
+  ],
+  "signature": {
+    "name": "validStrings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_strings",
+      "name": "Build the strings one character at a time: a 1 can always be added, a 0 only if the previous character is not 0",
+      "time": "O(output)",
+      "space": "O(n)"
+    }
+  ]
+}
