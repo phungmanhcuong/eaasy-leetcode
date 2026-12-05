@@ -1,0 +1,41 @@
+{
+  "id": 819,
+  "slug": "most-common-word",
+  "title": "Most Common Word",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "text-normalisation",
+    "word-frequency",
+    "hash-set-of-excluded-words"
+  ],
+  "signature": {
+    "name": "mostCommonWord",
+    "params": [
+      {
+        "name": "paragraph",
+        "type": "string"
+      },
+      {
+        "name": "banned",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "normalise_and_count",
+      "name": "Lower-case, turn every non-letter into a separator, count the words that are not banned",
+      "time": "O(n + b)",
+      "space": "O(n + b)"
+    }
+  ]
+}

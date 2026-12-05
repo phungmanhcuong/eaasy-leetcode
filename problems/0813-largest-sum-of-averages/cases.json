@@ -1,0 +1,13 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [[9, 1, 2, 3, 9], 3], "expected": 20.0},
+    {"name": "example 2", "args": [[1, 2, 3, 4, 5, 6, 7], 4], "expected": 20.5},
+    {"name": "one element", "args": [[5], 1], "expected": 5.0},
+    {"name": "every element its own group", "args": [[1, 2], 2], "expected": 3.0},
+    {"name": "one group", "args": [[1, 2], 1], "expected": 1.5},
+    {"name": "seven elements, four groups", "args": [[4, 1, 7, 5, 6, 2, 3], 4], "expected": 18.166666666666668},
+    {"name": "k larger than useful is still fine", "args": [[3, 3, 3], 3], "expected": 9.0},
+    {"name": "large values at both ends", "args": [[100, 1, 1, 1, 100], 3], "expected": 201.0}
+  ]
+}

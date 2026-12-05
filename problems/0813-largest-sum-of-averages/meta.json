@@ -1,0 +1,46 @@
+{
+  "id": 813,
+  "slug": "largest-sum-of-averages",
+  "title": "Largest Sum of Averages",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "partition-dp",
+    "prefix-sums",
+    "split-into-at-most-k-groups"
+  ],
+  "signature": {
+    "name": "largestSumOfAverages",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "partition_dp",
+      "name": "DP over (number of groups, prefix length), trying every position of the last cut",
+      "time": "O(k * n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "memo_first_group",
+      "name": "Top-down: choose the first group, then solve the rest with one group fewer",
+      "time": "O(k * n^2)",
+      "space": "O(k * n)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 814,
+  "slug": "binary-tree-pruning",
+  "title": "Binary Tree Pruning",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "postorder-prune",
+    "recursion-returns-new-subtree",
+    "subtree-predicate"
+  ],
+  "signature": {
+    "name": "pruneTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "postorder_prune",
+      "name": "Prune both children first; a node with value 0 and no remaining children disappears",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

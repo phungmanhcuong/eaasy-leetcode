@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["(123)"], "expected": ["(1, 2.3)", "(1, 23)", "(1.2, 3)", "(12, 3)"]},
+    {"name": "example 2: leading zeros", "args": ["(0123)"], "expected": ["(0, 1.23)", "(0, 12.3)", "(0, 123)", "(0.1, 2.3)", "(0.1, 23)", "(0.12, 3)"]},
+    {"name": "example 3", "args": ["(00011)"], "expected": ["(0, 0.011)", "(0.001, 1)"]},
+    {"name": "trailing zeros", "args": ["(100)"], "expected": ["(10, 0)"]},
+    {"name": "two zeros", "args": ["(00)"], "expected": ["(0, 0)"]},
+    {"name": "two digits", "args": ["(10)"], "expected": ["(1, 0)"]},
+    {"name": "no valid reading", "args": ["(000)"], "expected": []},
+    {"name": "a zero in the middle", "args": ["(101)"], "expected": ["(1, 0.1)", "(10, 1)"]}
+  ]
+}

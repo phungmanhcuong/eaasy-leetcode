@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["Bob hit a ball, the hit BALL flew far after it was hit.", ["hit"]], "expected": "ball"},
+    {"name": "example 2", "args": ["a.", []], "expected": "a"},
+    {"name": "commas without spaces", "args": ["a, a, a, a, b,b,b,c, c", ["a"]], "expected": "b"},
+    {"name": "mixed case and several banned words", "args": ["Bob. hIt, baLl", ["bob", "hit"]], "expected": "ball"},
+    {"name": "punctuation at both ends", "args": ["!!Hello, hello? WORLD;", ["world"]], "expected": "hello"},
+    {"name": "an apostrophe separates words", "args": ["it's its its", []], "expected": "its"},
+    {"name": "the most frequent word is banned", "args": ["the the the cat cat dog", ["the"]], "expected": "cat"}
+  ]
+}

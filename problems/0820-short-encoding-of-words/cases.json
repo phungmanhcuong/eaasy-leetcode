@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["time", "me", "bell"]], "expected": 10},
+    {"name": "example 2", "args": [["t"]], "expected": 2},
+    {"name": "the suffix comes first", "args": [["me", "time"]], "expected": 5},
+    {"name": "duplicates", "args": [["time", "time"]], "expected": 5},
+    {"name": "nothing shared", "args": [["a", "b", "c"]], "expected": 6},
+    {"name": "a chain of suffixes", "args": [["abc", "bc", "c"]], "expected": 4},
+    {"name": "a letter inside the word is not a suffix", "args": [["feipyxx", "e"]], "expected": 10},
+    {"name": "two words share a suffix word", "args": [["atime", "time", "btime"]], "expected": 12},
+    {"name": "a prefix is not a suffix", "args": [["time", "tim"]], "expected": 9}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 815,
+  "slug": "bus-routes",
+  "title": "Bus Routes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-on-bipartite-stop-route-graph",
+    "visit-each-route-once",
+    "shortest-path-in-transfers"
+  ],
+  "signature": {
+    "name": "numBusesToDestination",
+    "params": [
+      {
+        "name": "routes",
+        "type": "integer[][]"
+      },
+      {
+        "name": "source",
+        "type": "integer"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_over_stops",
+      "name": "BFS over stops; boarding any unused route at a stop reaches all its stops with one more bus",
+      "time": "O(total stops on all routes)",
+      "space": "O(total stops)"
+    },
+    {
+      "file": "bfs_over_routes",
+      "name": "Graph of routes (edges between routes sharing a stop); BFS from the routes through the source",
+      "time": "O(R^2 * L) to build",
+      "space": "O(R^2)"
+    }
+  ]
+}

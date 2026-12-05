@@ -1,0 +1,11 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["9001 discuss.leetcode.com"]], "expected": ["9001 leetcode.com", "9001 discuss.leetcode.com", "9001 com"]},
+    {"name": "example 2", "args": [["900 google.mail.com", "50 yahoo.com", "1 intel.mail.com", "5 wiki.org"]], "expected": ["901 mail.com", "50 yahoo.com", "900 google.mail.com", "5 wiki.org", "5 org", "1 intel.mail.com", "951 com"]},
+    {"name": "two levels", "args": [["1 a.b"]], "expected": ["1 a.b", "1 b"]},
+    {"name": "the same domain twice", "args": [["3 x.com", "4 x.com"]], "expected": ["7 x.com", "7 com"]},
+    {"name": "a domain and its own parent", "args": [["10 mail.com", "2 web.mail.com"]], "expected": ["12 mail.com", "12 com", "2 web.mail.com"]},
+    {"name": "different top-level domains", "args": [["1 a.com", "1 a.org"]], "expected": ["1 a.com", "1 com", "1 a.org", "1 org"]}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 817,
+  "slug": "linked-list-components",
+  "title": "Linked List Components",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "linked-list"
+  ],
+  "patterns": [
+    "hash-set-membership",
+    "count-run-starts",
+    "linked-list-scan"
+  ],
+  "signature": {
+    "name": "numComponents",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_run_ends",
+      "name": "Walk the list; a component ends at a node in the set whose successor is not in the set",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 816,
+  "slug": "ambiguous-coordinates",
+  "title": "Ambiguous Coordinates",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "enumeration"
+  ],
+  "patterns": [
+    "enumerate-split-points",
+    "validity-rules-for-numbers",
+    "cartesian-product-of-options"
+  ],
+  "signature": {
+    "name": "ambiguousCoordinates",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_and_place_decimal",
+      "name": "Try every split into two parts; for each part list the valid ways to write it with or without a decimal point",
+      "time": "O(n^3)",
+      "space": "O(n^3) for the output"
+    }
+  ]
+}

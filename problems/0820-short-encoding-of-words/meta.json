@@ -1,0 +1,43 @@
+{
+  "id": 820,
+  "slug": "short-encoding-of-words",
+  "title": "Short Encoding of Words",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "suffix-elimination-with-a-set",
+    "trie-of-reversed-words",
+    "shared-suffixes"
+  ],
+  "signature": {
+    "name": "minimumLengthEncoding",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_proper_suffixes",
+      "name": "Put all words in a set and delete every proper suffix of every word; what remains must be written out",
+      "time": "O(total letters * L)",
+      "space": "O(total letters)"
+    },
+    {
+      "file": "reversed_trie_leaves",
+      "name": "Insert the reversed words into a trie; only the words ending at leaves are needed",
+      "time": "O(total letters)",
+      "space": "O(total letters)"
+    }
+  ]
+}

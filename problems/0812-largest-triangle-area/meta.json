@@ -1,0 +1,37 @@
+{
+  "id": 812,
+  "slug": "largest-triangle-area",
+  "title": "Largest Triangle Area",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "polygons"
+  ],
+  "patterns": [
+    "shoelace-formula",
+    "enumerate-triples",
+    "cross-product"
+  ],
+  "signature": {
+    "name": "largestTriangleArea",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_triples_shoelace",
+      "name": "Compute the area of every triple of points with the cross product",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

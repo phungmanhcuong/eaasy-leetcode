@@ -2,7 +2,7 @@
 
 # Problems by number
 
-621 problems solved.
+631 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -627,3 +627,13 @@
 | 808 | [Soup Servings](../problems/0808-soup-servings/README.md) | Medium | Memoised recursion on the remaining amounts in units of 25 ml; return 1 beyond a cut-off; The same recurrence filled bottom-up | local tests only |
 | 809 | [Expressive Words](../problems/0809-expressive-words/README.md) | Medium | Walk both strings run by run; the runs must have the same letter and compatible lengths; Run-length encode both strings and compare the encodings | local tests only |
 | 810 | [Chalkboard XOR Game](../problems/0810-chalkboard-xor-game/README.md) | Hard | Alice wins exactly when the XOR is already 0 or the count of numbers is even; Game search over subsets (reference for small inputs) | local tests only |
+| 811 | [Subdomain Visit Count](../problems/0811-subdomain-visit-count/README.md) | Medium | Add each count to the full domain and to every suffix that starts after a dot | local tests only |
+| 812 | [Largest Triangle Area](../problems/0812-largest-triangle-area/README.md) | Easy | Compute the area of every triple of points with the cross product | local tests only |
+| 813 | [Largest Sum of Averages](../problems/0813-largest-sum-of-averages/README.md) | Medium | DP over (number of groups, prefix length), trying every position of the last cut; Top-down: choose the first group, then solve the rest with one group fewer | local tests only |
+| 814 | [Binary Tree Pruning](../problems/0814-binary-tree-pruning/README.md) | Medium | Prune both children first; a node with value 0 and no remaining children disappears | local tests only |
+| 815 | [Bus Routes](../problems/0815-bus-routes/README.md) | Hard | BFS over stops; boarding any unused route at a stop reaches all its stops with one more bus; Graph of routes (edges between routes sharing a stop); BFS from the routes through the source | local tests only |
+| 816 | [Ambiguous Coordinates](../problems/0816-ambiguous-coordinates/README.md) | Medium | Try every split into two parts; for each part list the valid ways to write it with or without a decimal point | local tests only |
+| 817 | [Linked List Components](../problems/0817-linked-list-components/README.md) | Medium | Walk the list; a component ends at a node in the set whose successor is not in the set | local tests only |
+| 818 | [Race Car](../problems/0818-race-car/README.md) | Hard | DP over positions: drive past the target and come back, or stop short, reverse a little, and continue; Breadth-first search over (position, speed) states within a bounded range | local tests only |
+| 819 | [Most Common Word](../problems/0819-most-common-word/README.md) | Easy | Lower-case, turn every non-letter into a separator, count the words that are not banned | local tests only |
+| 820 | [Short Encoding of Words](../problems/0820-short-encoding-of-words/README.md) | Medium | Put all words in a set and delete every proper suffix of every word; what remains must be written out; Insert the reversed words into a trie; only the words ending at leaves are needed | local tests only |
