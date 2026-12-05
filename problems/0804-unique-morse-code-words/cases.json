@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["gin", "zen", "gig", "msg"]], "expected": 2},
+    {"name": "example 2", "args": [["a"]], "expected": 1},
+    {"name": "duplicate words", "args": [["a", "a"]], "expected": 1},
+    {"name": "two different letters", "args": [["e", "t"]], "expected": 2},
+    {"name": "same letters in a different order", "args": [["ab", "ba"]], "expected": 2},
+    {"name": "different words, same code", "args": [["i", "ee"]], "expected": 1},
+    {"name": "three words, one code", "args": [["s", "ie", "eee", "ei"]], "expected": 1}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 806,
+  "slug": "number-of-lines-to-write-string",
+  "title": "Number of Lines To Write String",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "simulation",
+    "greedy-line-filling"
+  ],
+  "signature": {
+    "name": "numberOfLines",
+    "params": [
+      {
+        "name": "widths",
+        "type": "integer[]"
+      },
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_lines",
+      "name": "Write letter by letter, starting a new line when the next letter would exceed 100",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 802,
+  "slug": "find-eventual-safe-states",
+  "title": "Find Eventual Safe States",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort",
+    "kosarajus-algorithm",
+    "tarjans-scc-algorithm"
+  ],
+  "patterns": [
+    "reverse-graph-topological-sort",
+    "dfs-three-colours",
+    "nodes-not-reaching-a-cycle"
+  ],
+  "signature": {
+    "name": "eventualSafeNodes",
+    "params": [
+      {
+        "name": "graph",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_topological",
+      "name": "Peel terminal nodes on the reversed graph: a node is safe when all its out-edges lead to safe nodes",
+      "time": "O(V + E)",
+      "space": "O(V + E)"
+    },
+    {
+      "file": "dfs_three_colours",
+      "name": "DFS with states unvisited / on the stack / safe; reaching a node on the stack means a cycle",
+      "time": "O(V + E)",
+      "space": "O(V)"
+    }
+  ]
+}

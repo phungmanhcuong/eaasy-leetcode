@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[3, 0, 8, 4], [2, 4, 5, 7], [9, 2, 6, 3], [0, 3, 1, 0]]], "expected": 35},
+    {"name": "example 2: all zero", "args": [[[0, 0, 0], [0, 0, 0], [0, 0, 0]]], "expected": 0},
+    {"name": "one building", "args": [[[5]]], "expected": 0},
+    {"name": "two by two", "args": [[[1, 2], [3, 4]]], "expected": 1},
+    {"name": "all equal", "args": [[[7, 7], [7, 7]]], "expected": 0},
+    {"name": "one tall building", "args": [[[9, 0, 0], [0, 0, 0], [0, 0, 0]]], "expected": 0},
+    {"name": "a tall diagonal", "args": [[[5, 0, 0], [0, 5, 0], [0, 0, 5]]], "expected": 30}
+  ]
+}

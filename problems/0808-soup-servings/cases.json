@@ -1,0 +1,15 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [50], "expected": 0.625},
+    {"name": "example 2", "args": [100], "expected": 0.71875},
+    {"name": "no soup at all", "args": [0], "expected": 0.5},
+    {"name": "one millilitre", "args": [1], "expected": 0.625},
+    {"name": "one serving unit", "args": [25], "expected": 0.625},
+    {"name": "three units", "args": [75], "expected": 0.65625},
+    {"name": "two hundred", "args": [200], "expected": 0.796875},
+    {"name": "beyond the cut-off", "args": [5000], "expected": 1.0},
+    {"name": "largest input", "args": [1000000000], "expected": 1.0},
+    {"name": "not a multiple of 25", "args": [101], "expected": 0.7421875}
+  ]
+}

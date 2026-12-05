@@ -2,7 +2,7 @@
 
 # Problems by number
 
-611 problems solved.
+621 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -617,3 +617,13 @@
 | 797 | [All Paths From Source to Target](../problems/0797-all-paths-from-source-to-target/README.md) | Medium | Depth-first search with one shared path: append, recurse, remove; Queue of partial paths, each extended by every next node | local tests only |
 | 798 | [Smallest Rotation with Highest Score](../problems/0798-smallest-rotation-with-highest-score/README.md) | Hard | Each element loses its point on one interval of rotations; mark the interval starts in a difference array; Compute the score of every rotation directly | local tests only |
 | 799 | [Champagne Tower](../problems/0799-champagne-tower/README.md) | Medium | Track the amount that arrives at every glass; what exceeds one cup is split between the two glasses below; The same with a single row updated from right to left | local tests only |
+| 801 | [Minimum Swaps To Make Sequences Increasing](../problems/0801-minimum-swaps-to-make-sequences-increasing/README.md) | Hard | Two rolling values: fewest swaps with position i kept, and with position i swapped; Top-down over (index, was the previous position swapped) | local tests only |
+| 802 | [Find Eventual Safe States](../problems/0802-find-eventual-safe-states/README.md) | Medium | Peel terminal nodes on the reversed graph: a node is safe when all its out-edges lead to safe nodes; DFS with states unvisited / on the stack / safe; reaching a node on the stack means a cycle | local tests only |
+| 803 | [Bricks Falling When Hit](../problems/0803-bricks-falling-when-hit/README.md) | Hard | Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell; After every hit, flood-fill from the top row and drop whatever is not reached | local tests only |
+| 804 | [Unique Morse Code Words](../problems/0804-unique-morse-code-words/README.md) | Easy | Translate every word and count the distinct translations | local tests only |
+| 805 | [Split Array With Same Average](../problems/0805-split-array-with-same-average/README.md) | Hard | For each subset size k up to n/2 keep the set of reachable sums; look for sum = total * k / n; Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves | local tests only |
+| 806 | [Number of Lines To Write String](../problems/0806-number-of-lines-to-write-string/README.md) | Easy | Write letter by letter, starting a new line when the next letter would exceed 100 | local tests only |
+| 807 | [Max Increase to Keep City Skyline](../problems/0807-max-increase-to-keep-city-skyline/README.md) | Medium | Each building can grow up to the smaller of its row maximum and its column maximum | local tests only |
+| 808 | [Soup Servings](../problems/0808-soup-servings/README.md) | Medium | Memoised recursion on the remaining amounts in units of 25 ml; return 1 beyond a cut-off; The same recurrence filled bottom-up | local tests only |
+| 809 | [Expressive Words](../problems/0809-expressive-words/README.md) | Medium | Walk both strings run by run; the runs must have the same letter and compatible lengths; Run-length encode both strings and compare the encodings | local tests only |
+| 810 | [Chalkboard XOR Game](../problems/0810-chalkboard-xor-game/README.md) | Hard | Alice wins exactly when the XOR is already 0 or the count of numbers is even; Game search over subsets (reference for small inputs) | local tests only |

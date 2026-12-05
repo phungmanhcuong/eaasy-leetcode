@@ -1,0 +1,42 @@
+{
+  "id": 808,
+  "slug": "soup-servings",
+  "title": "Soup Servings",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "probability-and-statistics"
+  ],
+  "patterns": [
+    "probability-dp",
+    "scale-the-units",
+    "answer-converges-cut-off-large-inputs"
+  ],
+  "signature": {
+    "name": "soupServings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_probability",
+      "name": "Memoised recursion on the remaining amounts in units of 25 ml; return 1 beyond a cut-off",
+      "time": "O(1) (bounded by the cut-off: about 200 x 200 states)",
+      "space": "O(1)"
+    },
+    {
+      "file": "table_probability",
+      "name": "The same recurrence filled bottom-up",
+      "time": "O(1) (bounded by the cut-off)",
+      "space": "O(1)"
+    }
+  ]
+}

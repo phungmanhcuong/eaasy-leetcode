@@ -1,0 +1,46 @@
+{
+  "id": 809,
+  "slug": "expressive-words",
+  "title": "Expressive Words",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "run-length-comparison",
+    "two-pointers-over-groups",
+    "string-stretching"
+  ],
+  "signature": {
+    "name": "expressiveWords",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_runs",
+      "name": "Walk both strings run by run; the runs must have the same letter and compatible lengths",
+      "time": "O(total length)",
+      "space": "O(1)"
+    },
+    {
+      "file": "run_length_encode",
+      "name": "Run-length encode both strings and compare the encodings",
+      "time": "O(total length)",
+      "space": "O(length)"
+    }
+  ]
+}

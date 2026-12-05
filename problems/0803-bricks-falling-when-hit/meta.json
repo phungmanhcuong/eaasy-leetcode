@@ -1,0 +1,47 @@
+{
+  "id": 803,
+  "slug": "bricks-falling-when-hit",
+  "title": "Bricks Falling When Hit",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "reverse-time-union-find",
+    "offline-queries",
+    "component-size-attached-to-a-virtual-node"
+  ],
+  "signature": {
+    "name": "hitBricks",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "name": "hits",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_union_find",
+      "name": "Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell",
+      "time": "O((m * n + h) * alpha)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "simulate_each_hit",
+      "name": "After every hit, flood-fill from the top row and drop whatever is not reached",
+      "time": "O(h * m * n)",
+      "space": "O(m * n)",
+      "judge": "slow"
+    }
+  ]
+}

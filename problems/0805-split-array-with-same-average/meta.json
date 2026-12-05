@@ -1,0 +1,46 @@
+{
+  "id": 805,
+  "slug": "split-array-with-same-average",
+  "title": "Split Array With Same Average",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "meet-in-the-middle",
+    "bitmask"
+  ],
+  "patterns": [
+    "subset-sum-with-count",
+    "meet-in-the-middle",
+    "average-preserving-split"
+  ],
+  "signature": {
+    "name": "splitArraySameAverage",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sums_by_subset_size",
+      "name": "For each subset size k up to n/2 keep the set of reachable sums; look for sum = total * k / n",
+      "time": "O(n^2 * distinct sums)",
+      "space": "O(n * distinct sums)"
+    },
+    {
+      "file": "meet_in_the_middle",
+      "name": "Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves",
+      "time": "O(2^(n/2))",
+      "space": "O(2^(n/2))"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 810,
+  "slug": "chalkboard-xor-game",
+  "title": "Chalkboard XOR Game",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation",
+    "brainteaser",
+    "game-theory",
+    "zero-sum-game",
+    "impartial-game"
+  ],
+  "patterns": [
+    "game-theory-parity-argument",
+    "xor-invariant",
+    "strategy-existence-proof"
+  ],
+  "signature": {
+    "name": "xorGame",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_and_parity",
+      "name": "Alice wins exactly when the XOR is already 0 or the count of numbers is even",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_minimax",
+      "name": "Game search over subsets (reference for small inputs)",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)",
+      "judge": "slow"
+    }
+  ]
+}

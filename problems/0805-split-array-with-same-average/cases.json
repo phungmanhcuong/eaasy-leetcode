@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5, 6, 7, 8]], "expected": true},
+    {"name": "example 2", "args": [[3, 1]], "expected": false},
+    {"name": "one element cannot be split", "args": [[1]], "expected": false},
+    {"name": "two equal elements", "args": [[5, 5]], "expected": true},
+    {"name": "the middle element alone", "args": [[1, 2, 3]], "expected": true},
+    {"name": "zeros", "args": [[0, 0]], "expected": true},
+    {"name": "two different elements", "args": [[1, 3]], "expected": false},
+    {"name": "nine elements", "args": [[2, 0, 5, 6, 16, 12, 15, 12, 4]], "expected": true},
+    {"name": "five elements, no split", "args": [[6, 8, 18, 3, 1]], "expected": false},
+    {"name": "thirty elements, no split", "args": [[60, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]], "expected": false},
+    {"name": "the split needs three elements on one side", "args": [[1, 5, 9, 3, 7, 11]], "expected": true},
+    {"name": "all equal", "args": [[7, 7, 7, 7, 7]], "expected": true}
+  ]
+}

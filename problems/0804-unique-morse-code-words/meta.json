@@ -1,0 +1,35 @@
+{
+  "id": 804,
+  "slug": "unique-morse-code-words",
+  "title": "Unique Morse Code Words",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "hash-set-of-canonical-forms",
+    "string-encoding"
+  ],
+  "signature": {
+    "name": "uniqueMorseRepresentations",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "set_of_codes",
+      "name": "Translate every word and count the distinct translations",
+      "time": "O(total letters)",
+      "space": "O(total letters)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 801,
+  "slug": "minimum-swaps-to-make-sequences-increasing",
+  "title": "Minimum Swaps To Make Sequences Increasing",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-state-dp-keep-or-swap",
+    "linear-dp",
+    "paired-sequences"
+  ],
+  "signature": {
+    "name": "minSwap",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_swap_dp",
+      "name": "Two rolling values: fewest swaps with position i kept, and with position i swapped",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Top-down over (index, was the previous position swapped)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

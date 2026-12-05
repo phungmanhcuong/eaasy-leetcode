@@ -1,0 +1,36 @@
+{
+  "id": 807,
+  "slug": "max-increase-to-keep-city-skyline",
+  "title": "Max Increase to Keep City Skyline",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "matrix"
+  ],
+  "patterns": [
+    "row-and-column-maxima",
+    "matrix-precomputation",
+    "independent-cell-bounds"
+  ],
+  "signature": {
+    "name": "maxIncreaseKeepingSkyline",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_and_column_maxima",
+      "name": "Each building can grow up to the smaller of its row maximum and its column maximum",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

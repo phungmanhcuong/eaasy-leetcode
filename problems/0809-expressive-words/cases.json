@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["heeellooo", ["hello", "hi", "helo"]], "expected": 1},
+    {"name": "example 2", "args": ["zzzzzyyyyy", ["zzyy", "zy", "zyy"]], "expected": 3},
+    {"name": "the word is shorter by a whole letter", "args": ["abcd", ["abc"]], "expected": 0},
+    {"name": "the word has more copies than s", "args": ["aaa", ["aaaa"]], "expected": 0},
+    {"name": "a group of three can come from one, two or three", "args": ["aaa", ["a", "aa", "aaa"]], "expected": 3},
+    {"name": "equal strings", "args": ["abcd", ["abcd"]], "expected": 1},
+    {"name": "a group of two cannot be created by stretching", "args": ["aab", ["ab", "aab"]], "expected": 1},
+    {"name": "many candidates", "args": ["dddiiiinnssssssoooo", ["dinnssoo", "ddinso", "ddiinnso", "ddiinnssoo", "ddiinso", "dinsoo", "ddiinsso", "dinssoo", "dinso"]], "expected": 3},
+    {"name": "extra letters at the end of the word", "args": ["aaa", ["aaab", "ab"]], "expected": 0}
+  ]
+}
