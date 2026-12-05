@@ -20,6 +20,9 @@ All notable changes to this project are documented here. The format follows
 - Problems 601 to 800: all 150 free algorithm problems in that range (570 solution files, 1,466 cases):
   interval and calendar designs, tries, shortest paths, parsers (Lisp expressions, polynomials, chemical
   formulas), and constructive problems checked by property instead of by one expected output.
+- Problems 801 to 1000: all 200 free algorithm problems in that range (650 solution files, 1,736 cases):
+  games with cycles solved by retrograde analysis, subset DP over orderings, interval DP, digit DP, random
+  sampling checked statistically, and geometry kept in integer arithmetic.
 - Adapters for problems whose input is not a plain value (cycles, shared tails, random pointers, graphs, `next`
   pointers); see `docs/cases-format.md`.
 - `tools/review_packet.py`: builds a review prompt for a set of problems, optionally with planted errors to
