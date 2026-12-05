@@ -1,0 +1,70 @@
+{
+  "id": 380,
+  "slug": "insert-delete-getrandom-o1",
+  "title": "Insert Delete GetRandom O(1)",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "design",
+    "randomized"
+  ],
+  "patterns": [
+    "hash-map-plus-array",
+    "swap-with-last-delete",
+    "design",
+    "uniform-random"
+  ],
+  "signature": {
+    "classname": "RandomizedSet",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "insert",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "remove"
+      },
+      {
+        "params": [],
+        "name": "getRandom",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "map_and_array",
+      "name": "Array of values + map from value to its index; delete by swapping with the last",
+      "time": "O(1) average per operation",
+      "space": "O(n)"
+    }
+  ]
+}

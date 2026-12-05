@@ -1,0 +1,71 @@
+{
+  "id": 381,
+  "slug": "insert-delete-getrandom-o1-duplicates-allowed",
+  "title": "Insert Delete GetRandom O(1) - Duplicates allowed",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "design",
+    "randomized"
+  ],
+  "patterns": [
+    "hash-map-plus-array",
+    "swap-with-last-delete",
+    "index-sets",
+    "design",
+    "uniform-random"
+  ],
+  "signature": {
+    "classname": "RandomizedCollection",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "insert"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "remove"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "getRandom"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "map_of_index_sets",
+      "name": "Array of values + map from value to the set of its indices",
+      "time": "O(1) average per operation",
+      "space": "O(n)"
+    }
+  ]
+}

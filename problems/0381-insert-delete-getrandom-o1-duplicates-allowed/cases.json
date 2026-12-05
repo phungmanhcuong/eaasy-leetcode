@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "args": [["RandomizedCollection", "insert", "insert", "insert", "getRandom", "remove", "getRandom"], [[], [1], [1], [2], [], [1], []]],
+     "expected": [null, true, false, true, "ok", true, "ok", "proportional"]},
+    {"name": "a value with two copies must be drawn twice as often",
+     "args": [["RandomizedCollection", "insert", "insert", "insert"], [[], [1], [1], [2]]],
+     "expected": [null, true, false, true, "proportional"]},
+    {"name": "removing the value that also sits in the last cell",
+     "args": [["RandomizedCollection", "insert", "insert", "insert", "insert", "insert", "remove", "remove", "remove"], [[], [4], [3], [4], [2], [4], [4], [4], [4]]],
+     "expected": [null, true, true, false, true, false, true, true, true, "proportional"]},
+    {"name": "remove a missing value, remove twice",
+     "args": [["RandomizedCollection", "insert", "remove", "remove", "remove", "insert"], [[], [1], [2], [1], [1], [1]]],
+     "expected": [null, true, false, true, false, true, "proportional"]},
+    {"name": "all copies of one value",
+     "args": [["RandomizedCollection", "insert", "insert", "insert", "remove", "getRandom"], [[], [9], [9], [9], [9], []]],
+     "expected": [null, true, false, false, true, "ok", "proportional"]},
+    {"name": "mixed counts at the end",
+     "args": [["RandomizedCollection", "insert", "insert", "insert", "insert", "remove", "insert"], [[], [0], [1], [0], [1], [0], [2]]],
+     "expected": [null, true, true, false, false, true, true, "proportional"]},
+    {"name": "empty at the end",
+     "args": [["RandomizedCollection", "insert", "insert", "remove", "remove"], [[], [5], [5], [5], [5]]],
+     "expected": [null, true, false, true, true, "proportional"]},
+    {"name": "remove a value whose only copy is in the last cell",
+     "args": [["RandomizedCollection", "insert", "insert", "insert", "remove", "remove", "getRandom"], [[], [1], [1], [2], [2], [1], []]],
+     "expected": [null, true, false, true, true, true, "ok", "proportional"]}
+  ]
+}

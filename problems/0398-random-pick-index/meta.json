@@ -1,0 +1,78 @@
+{
+  "id": 398,
+  "slug": "random-pick-index",
+  "title": "Random Pick Index",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "reservoir-sampling",
+    "randomized"
+  ],
+  "patterns": [
+    "reservoir-sampling",
+    "hash-map-of-index-lists",
+    "uniform-random",
+    "design"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "constructor": {
+      "params": [
+        {
+          "name": "nums",
+          "type": "integer[]"
+        },
+        {
+          "type": "integer",
+          "name": "numsSize",
+          "lang": "c",
+          "value": "size_1"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "pick",
+        "params": [
+          {
+            "name": "target",
+            "type": "integer"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "index_lists",
+      "name": "Map each value to the list of its indices; pick a random entry",
+      "time": "O(n) to build, O(1) per pick",
+      "space": "O(n)"
+    },
+    {
+      "file": "reservoir_sampling",
+      "name": "Reservoir sampling over the positions that hold the target",
+      "time": "O(n) per pick",
+      "space": "O(1) extra"
+    }
+  ]
+}

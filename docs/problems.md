@@ -2,7 +2,7 @@
 
 # Problems by number
 
-308 problems solved.
+313 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -298,7 +298,11 @@
 | 376 | [Wiggle Subsequence](../problems/0376-wiggle-subsequence/README.md) | Medium | Two counters: longest wiggle ending with a rise and ending with a fall; DP over pairs of indices | local tests only |
 | 377 | [Combination Sum IV](../problems/0377-combination-sum-iv/README.md) | Medium | DP over totals: ways(t) = sum of ways(t - x) over the numbers; The same recurrence with a memo, visiting only reachable totals | local tests only |
 | 378 | [Kth Smallest Element in a Sorted Matrix](../problems/0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Binary search on the value, counting entries <= mid along a staircase; Merge the sorted rows with a min-heap, k pops | local tests only |
+| 380 | [Insert Delete GetRandom O(1)](../problems/0380-insert-delete-getrandom-o1/README.md) | Medium | Array of values + map from value to its index; delete by swapping with the last | local tests only |
+| 381 | [Insert Delete GetRandom O(1) - Duplicates allowed](../problems/0381-insert-delete-getrandom-o1-duplicates-allowed/README.md) | Hard | Array of values + map from value to the set of its indices | local tests only |
+| 382 | [Linked List Random Node](../problems/0382-linked-list-random-node/README.md) | Medium | Reservoir sampling: the i-th node replaces the choice with probability 1/i; Copy the values into an array once, then pick a random index | local tests only |
 | 383 | [Ransom Note](../problems/0383-ransom-note/README.md) | Easy | Count the magazine's letters, then spend them on the note; Compare the two letter counts as multisets | local tests only |
+| 384 | [Shuffle an Array](../problems/0384-shuffle-an-array/README.md) | Medium | Fisher-Yates: position i receives a random element from positions i..n-1; Give every element a random key and sort by the keys | local tests only |
 | 385 | [Mini Parser](../problems/0385-mini-parser/README.md) | Medium | One pass with a stack of the lists that are still open; Recursive descent: parse one value, calling itself for inner lists | local tests only |
 | 386 | [Lexicographical Numbers](../problems/0386-lexicographical-numbers/README.md) | Medium | Compute each next number from the current one: go deeper, else move to the next sibling; Preorder traversal of the digit tree | local tests only |
 | 387 | [First Unique Character in a String](../problems/0387-first-unique-character-in-a-string/README.md) | Easy | Count every letter, then find the first index whose letter has count 1; One pass over the string recording positions, then a pass over the 26 letters | local tests only |
@@ -312,5 +316,6 @@
 | 395 | [Longest Substring with At Least K Repeating Characters](../problems/0395-longest-substring-with-at-least-k-repeating-characters/README.md) | Medium | Split at the letters that occur fewer than k times and recurse on the pieces; For each target number of distinct letters, a sliding window | local tests only |
 | 396 | [Rotate Function](../problems/0396-rotate-function/README.md) | Medium | F(k) = F(k-1) + sum - n * (the element that moves to the front); Compute every F(k) from its definition | local tests only |
 | 397 | [Integer Replacement](../problems/0397-integer-replacement/README.md) | Medium | Greedy on the last two bits: remove as many trailing ones as possible; Recursion on the definition with a memo | local tests only |
+| 398 | [Random Pick Index](../problems/0398-random-pick-index/README.md) | Medium | Map each value to the list of its indices; pick a random entry; Reservoir sampling over the positions that hold the target | local tests only |
 | 399 | [Evaluate Division](../problems/0399-evaluate-division/README.md) | Medium | Union-find where every node stores its ratio to the root; Graph with edge weights a/b; each query is a search multiplying along the path | local tests only |
 | 400 | [Nth Digit](../problems/0400-nth-digit/README.md) | Medium | Skip whole blocks of 1-digit, 2-digit, ... numbers, then locate the number and the digit; Write the numbers out until the n-th digit is reached | local tests only |

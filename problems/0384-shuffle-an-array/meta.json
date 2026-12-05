@@ -1,0 +1,62 @@
+{
+  "id": 384,
+  "slug": "shuffle-an-array",
+  "title": "Shuffle an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "design",
+    "randomized"
+  ],
+  "patterns": [
+    "fisher-yates-shuffle",
+    "uniform-random",
+    "design"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "nums"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [],
+        "name": "reset",
+        "return": {
+          "type": "integer[]"
+        }
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer[]"
+        },
+        "name": "shuffle"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "fisher_yates",
+      "name": "Fisher-Yates: position i receives a random element from positions i..n-1",
+      "time": "O(n) per shuffle",
+      "space": "O(n)"
+    },
+    {
+      "file": "random_keys",
+      "name": "Give every element a random key and sort by the keys",
+      "time": "O(n log n) per shuffle",
+      "space": "O(n)"
+    }
+  ]
+}

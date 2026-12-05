@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 3, 3], [3, 1]], "expected": "uniform"},
+    {"name": "one element", "args": [[1], [1]], "expected": "uniform"},
+    {"name": "two copies", "args": [[7, 7], [7]], "expected": "uniform"},
+    {"name": "interleaved targets", "args": [[1, 2, 1, 2, 1], [1, 2]], "expected": "uniform"},
+    {"name": "copies at both ends", "args": [[5, 4, 5], [4, 5]], "expected": "uniform"},
+    {"name": "negative values", "args": [[-1, -1, 0, -1], [-1, 0]], "expected": "uniform"}
+  ]
+}

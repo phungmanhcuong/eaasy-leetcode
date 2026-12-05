@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "args": [["RandomizedSet", "insert", "remove", "insert", "getRandom", "remove", "insert", "getRandom"], [[], [1], [2], [2], [], [1], [2], []]],
+     "expected": [null, true, false, true, "ok", true, false, "ok", "uniform"]},
+    {"name": "remove from the middle",
+     "args": [["RandomizedSet", "insert", "insert", "insert", "remove", "getRandom"], [[], [1], [2], [3], [2], []]],
+     "expected": [null, true, true, true, true, "ok", "uniform"]},
+    {"name": "remove the only element, insert it again",
+     "args": [["RandomizedSet", "insert", "remove", "insert", "getRandom"], [[], [5], [5], [5], []]],
+     "expected": [null, true, true, true, "ok", "uniform"]},
+    {"name": "duplicate insert, duplicate remove, zero and negative values",
+     "args": [["RandomizedSet", "insert", "insert", "remove", "remove", "insert", "insert"], [[], [7], [7], [7], [7], [0], [-1]]],
+     "expected": [null, true, false, true, false, true, true, "uniform"]},
+    {"name": "remove the first and the last",
+     "args": [["RandomizedSet", "insert", "insert", "insert", "insert", "remove", "remove", "getRandom"], [[], [10], [20], [30], [40], [10], [40], []]],
+     "expected": [null, true, true, true, true, true, true, "ok", "uniform"]},
+    {"name": "empty at the end",
+     "args": [["RandomizedSet", "insert", "remove"], [[], [1], [1]]],
+     "expected": [null, true, true, "uniform"]},
+    {"name": "the last element is removed while others remain",
+     "args": [["RandomizedSet", "insert", "insert", "insert", "remove", "insert", "remove", "getRandom"], [[], [1], [2], [3], [3], [4], [1], []]],
+     "expected": [null, true, true, true, true, true, true, "ok", "uniform"]}
+  ]
+}

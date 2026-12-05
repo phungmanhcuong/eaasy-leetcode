@@ -12,6 +12,9 @@ All notable changes to this project are documented here. The format follows
   (`tools/gen_docs.py`), and GitHub Actions.
 - Problems 1 to 200: all 176 free algorithm problems in that range, each in Java and Python with several
   approaches and an explanation (754 solution files, 4,051 cases).
+- Problems 201 to 400: all 137 free algorithm problems in that range (530 solution files, 3,007 cases). Iterator,
+  codec, hidden-API and randomised designs run through adapters; random results are checked for uniformity with a
+  tolerance of 7 % over 10,000 expected draws per outcome.
 - Adapters for problems whose input is not a plain value (cycles, shared tails, random pointers, graphs, `next`
   pointers); see `docs/cases-format.md`.
 - `tools/review_packet.py`: builds a review prompt for a set of problems, optionally with planted errors to

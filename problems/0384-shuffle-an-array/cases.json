@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1: all six orders equally likely", "args": [[1, 2, 3]], "expected": "ok"},
+    {"name": "one element", "args": [[1]], "expected": "ok"},
+    {"name": "two elements", "args": [[1, 2]], "expected": "ok"},
+    {"name": "five elements: every value equally likely at each position", "args": [[4, 5, 6, 7, 8]], "expected": "ok"},
+    {"name": "negative and large values", "args": [[-6, 10, 184]], "expected": "ok"},
+    {"name": "four elements", "args": [[0, 1, 2, 3]], "expected": "ok"}
+  ]
+}
