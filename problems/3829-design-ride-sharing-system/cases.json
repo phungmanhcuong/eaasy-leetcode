@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "basic", "ops": ["RideSharingSystem", "addRider", "addDriver", "addRider", "matchDriverWithRider", "addDriver", "cancelRider", "matchDriverWithRider", "matchDriverWithRider"], "args": [[], [3], [2], [1], [], [5], [3], [], []], "expected": [null, null, null, null, [2, 3], null, null, [5, 1], [-1, -1]]},
+    {"name": "cancelled rider is skipped", "ops": ["RideSharingSystem", "addRider", "addRider", "cancelRider", "addDriver", "matchDriverWithRider", "cancelRider", "matchDriverWithRider"], "args": [[], [8], [6], [8], [4], [], [6], []], "expected": [null, null, null, null, null, [4, 6], null, [-1, -1]]}
+  ]
+}

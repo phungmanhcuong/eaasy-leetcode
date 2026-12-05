@@ -1,0 +1,34 @@
+{
+  "id": 3823,
+  "slug": "reverse-letters-then-special-characters-in-a-string",
+  "title": "Reverse Letters Then Special Characters in a String",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "two-pointers"
+  ],
+  "signature": {
+    "name": "reverseByType",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_each_kind",
+      "name": "Collect the letters and the special characters separately, then refill each kind's positions from the end of its own list",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

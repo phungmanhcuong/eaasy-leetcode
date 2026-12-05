@@ -1,0 +1,78 @@
+{
+  "id": 3829,
+  "slug": "design-ride-sharing-system",
+  "title": "Design Ride Sharing System",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "queue",
+    "data-stream"
+  ],
+  "patterns": [
+    "queues-with-lazy-removal"
+  ],
+  "signature": {
+    "classname": "RideSharingSystem",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "riderId"
+          }
+        ],
+        "name": "addRider",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "driverId"
+          }
+        ],
+        "name": "addDriver",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "matchDriverWithRider",
+        "return": {
+          "type": "integer[]"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "riderId"
+          }
+        ],
+        "name": "cancelRider",
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "two_queues",
+      "name": "Keep riders and drivers in two queues in arrival order; a cancelled rider is marked and skipped when it reaches the front",
+      "time": "O(1) amortised per call",
+      "space": "O(calls)"
+    }
+  ]
+}

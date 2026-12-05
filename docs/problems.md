@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2904 problems solved.
+2912 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2910,3 +2910,11 @@
 | 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](../problems/3818-minimum-prefix-removal-to-make-array-strictly-increasing/README.md) | Medium | Find the longest strictly increasing run at the end of the array; everything before it must be removed | local tests only |
 | 3819 | [Rotate Non Negative Elements](../problems/3819-rotate-non-negative-elements/README.md) | Medium | Collect the non-negative numbers in order, rotate that list left by k mod its length, and write it back into the same positions | local tests only |
 | 3820 | [Pythagorean Distance Nodes in a Tree](../problems/3820-pythagorean-distance-nodes-in-a-tree/README.md) | Medium | BFS from x, from y and from z to get every node's three distances; a node is special when the sorted distances a <= b <= c satisfy a^2 + b^2 = c^2 | local tests only |
+| 3821 | [Find Nth Smallest Integer With K One Bits](../problems/3821-find-nth-smallest-integer-with-k-one-bits/README.md) | Hard | Decide bits from the top: with b lower bits free and k ones still to place, C(b, k) numbers leave this bit at 0; if n is larger than that, set the bit, subtract the count and place one fewer one | local tests only |
+| 3823 | [Reverse Letters Then Special Characters in a String](../problems/3823-reverse-letters-then-special-characters-in-a-string/README.md) | Easy | Collect the letters and the special characters separately, then refill each kind's positions from the end of its own list | local tests only |
+| 3824 | [Minimum K to Reduce Array Within Limit](../problems/3824-minimum-k-to-reduce-array-within-limit/README.md) | Medium | With a bigger k, the operations needed (sum of ceil(x / k)) go down while k^2 goes up; so the condition is monotone and a binary search finds the smallest k | local tests only |
+| 3825 | [Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND](../problems/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and/README.md) | Medium | An AND is non-zero exactly when one bit is set in every chosen number; so for each bit, take the numbers with that bit and find their longest strictly increasing subsequence (patience sorting); the best over all bits is the answer | local tests only |
+| 3826 | [Minimum Partition Score](../problems/3826-minimum-partition-score/README.md) | Hard | dp[g][i] = best score for the first i numbers in g pieces; the best place for the last cut never moves left when i grows or when g shrinks (the cost of a piece grows faster than linearly in its sum), so each search range is squeezed between two known cuts (Knuth's trick) | local tests only |
+| 3827 | [Count Monobit Integers](../problems/3827-count-monobit-integers/README.md) | Easy | Only 0 and the numbers 1, 3, 7, 15, ... (all bits 1) qualify; count those that are at most n | local tests only |
+| 3828 | [Final Element After Subarray Deletions](../problems/3828-final-element-after-subarray-deletions/README.md) | Medium | Alice can end the game at once by removing everything except the first or the last number; after any other move of hers, one original end is still an end and Bob can keep the smaller end; so the answer is max(first, last) | local tests only |
+| 3829 | [Design Ride Sharing System](../problems/3829-design-ride-sharing-system/README.md) | Medium | Keep riders and drivers in two queues in arrival order; a cancelled rider is marked and skipped when it reaches the front | local tests only |

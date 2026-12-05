@@ -1,0 +1,33 @@
+{
+  "id": 3827,
+  "slug": "count-monobit-integers",
+  "title": "Count Monobit Integers",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "enumerate-shapes"
+  ],
+  "signature": {
+    "name": "countMonobit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_ones_numbers",
+      "name": "Only 0 and the numbers 1, 3, 7, 15, ... (all bits 1) qualify; count those that are at most n",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

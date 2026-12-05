@@ -1,0 +1,38 @@
+{
+  "id": 3821,
+  "slug": "find-nth-smallest-integer-with-k-one-bits",
+  "title": "Find Nth Smallest Integer With K One Bits",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "combinatorics"
+  ],
+  "patterns": [
+    "counting-with-binomials"
+  ],
+  "signature": {
+    "name": "nthSmallest",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_by_bit_counting",
+      "name": "Decide bits from the top: with b lower bits free and k ones still to place, C(b, k) numbers leave this bit at 0; if n is larger than that, set the bit, subtract the count and place one fewer one",
+      "time": "O(50)",
+      "space": "O(50^2)"
+    }
+  ]
+}

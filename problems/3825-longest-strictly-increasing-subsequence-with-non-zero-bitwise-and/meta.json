@@ -1,0 +1,35 @@
+{
+  "id": 3825,
+  "slug": "longest-strictly-increasing-subsequence-with-non-zero-bitwise-and",
+  "title": "Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "lis-per-bit"
+  ],
+  "signature": {
+    "name": "longestSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lis_for_each_bit",
+      "name": "An AND is non-zero exactly when one bit is set in every chosen number; so for each bit, take the numbers with that bit and find their longest strictly increasing subsequence (patience sorting); the best over all bits is the answer",
+      "time": "O(30 * n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

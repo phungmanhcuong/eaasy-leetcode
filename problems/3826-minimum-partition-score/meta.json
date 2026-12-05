@@ -1,0 +1,42 @@
+{
+  "id": 3826,
+  "slug": "minimum-partition-score",
+  "title": "Minimum Partition Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "dynamic-programming",
+    "queue",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "partition-dp-with-monotone-split"
+  ],
+  "signature": {
+    "name": "minPartitionScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotone_split_dp",
+      "name": "dp[g][i] = best score for the first i numbers in g pieces; the best place for the last cut never moves left when i grows or when g shrinks (the cost of a piece grows faster than linearly in its sum), so each search range is squeezed between two known cuts (Knuth's trick)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

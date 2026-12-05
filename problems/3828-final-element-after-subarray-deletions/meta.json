@@ -1,0 +1,35 @@
+{
+  "id": 3828,
+  "slug": "final-element-after-subarray-deletions",
+  "title": "Final Element After Subarray Deletions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "brainteaser",
+    "game-theory"
+  ],
+  "patterns": [
+    "game-observation"
+  ],
+  "signature": {
+    "name": "finalElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "better_end",
+      "name": "Alice can end the game at once by removing everything except the first or the last number; after any other move of hers, one original end is still an end and Bob can keep the smaller end; so the answer is max(first, last)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

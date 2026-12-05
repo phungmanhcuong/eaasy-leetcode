@@ -1,0 +1,33 @@
+{
+  "id": 3824,
+  "slug": "minimum-k-to-reduce-array-within-limit",
+  "title": "Minimum K to Reduce Array Within Limit",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-answer"
+  ],
+  "signature": {
+    "name": "minimumK",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_k",
+      "name": "With a bigger k, the operations needed (sum of ceil(x / k)) go down while k^2 goes up; so the condition is monotone and a binary search finds the smallest k",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}
