@@ -1,0 +1,33 @@
+{
+  "id": 1342,
+  "slug": "number-of-steps-to-reduce-a-number-to-zero",
+  "title": "Number of Steps to Reduce a Number to Zero",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "simulate-or-count-bits"
+  ],
+  "signature": {
+    "name": "numberOfSteps",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate",
+      "name": "Halve when even, subtract one when odd, and count the steps",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

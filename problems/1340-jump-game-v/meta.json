@@ -1,0 +1,39 @@
+{
+  "id": 1340,
+  "slug": "jump-game-v",
+  "title": "Jump Game V",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-on-a-dag-ordered-by-height",
+    "memoised-dfs"
+  ],
+  "signature": {
+    "name": "maxJumps",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_dfs",
+      "name": "best(i) = 1 + max best(j) over the indices reachable from i; jumps only go to lower bars, so there are no cycles",
+      "time": "O(n * d)",
+      "space": "O(n)"
+    }
+  ]
+}

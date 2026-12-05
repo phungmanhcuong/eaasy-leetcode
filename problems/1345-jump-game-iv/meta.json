@@ -1,0 +1,35 @@
+{
+  "id": 1345,
+  "slug": "jump-game-iv",
+  "title": "Jump Game IV",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-with-group-teleports",
+    "clear-a-group-after-using-it"
+  ],
+  "signature": {
+    "name": "minJumps",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_clear_groups",
+      "name": "BFS over indices; neighbours are i - 1, i + 1 and every index with the same value; empty a value's list after using it once",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

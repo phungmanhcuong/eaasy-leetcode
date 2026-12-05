@@ -1,0 +1,38 @@
+{
+  "id": 1347,
+  "slug": "minimum-number-of-steps-to-make-two-strings-anagram",
+  "title": "Minimum Number of Steps to Make Two Strings Anagram",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "letter-count-difference"
+  ],
+  "signature": {
+    "name": "minSteps",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_surplus",
+      "name": "Count letters of s minus letters of t; the sum of the positive differences is the number of letters to change",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

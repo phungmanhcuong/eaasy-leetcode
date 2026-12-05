@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[100, -23, -23, 404, 100, 23, 23, 23, 3, 404]], "expected": 3},
+    {"name": "example 2: one element", "args": [[7]], "expected": 0},
+    {"name": "example 3: teleport straight to the end", "args": [[7, 6, 9, 6, 9, 6, 9, 7]], "expected": 1},
+    {"name": "no equal values", "args": [[1, 2, 3, 4]], "expected": 3},
+    {"name": "two elements", "args": [[1, 2]], "expected": 1},
+    {"name": "a teleport then a step back", "args": [[5, 1, 2, 5, 9]], "expected": 2}
+  ]
+}

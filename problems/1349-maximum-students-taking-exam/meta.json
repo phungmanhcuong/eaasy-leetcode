@@ -1,0 +1,47 @@
+{
+  "id": 1349,
+  "slug": "maximum-students-taking-exam",
+  "title": "Maximum Students Taking Exam",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "matrix",
+    "bitmask",
+    "maximum-flow",
+    "maximum-matching",
+    "bipartite-graph",
+    "edmonds-karp-algorithm",
+    "mpm-algorithm",
+    "push-relabel-algorithm",
+    "minimum-cut",
+    "matching-graph",
+    "flow-network",
+    "dinics-algorithm"
+  ],
+  "patterns": [
+    "row-by-row-bitmask-dp",
+    "no-cheating-neighbours"
+  ],
+  "signature": {
+    "name": "maxStudents",
+    "params": [
+      {
+        "name": "seats",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_masks_dp",
+      "name": "Each row's seating is a bitmask; DP over rows keeps the best total for each mask, checking seats, neighbours in the row, and the diagonals to the row above",
+      "time": "O(m * 4^n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1020 problems solved.
+1033 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1026,3 +1026,16 @@
 | 1332 | [Remove Palindromic Subsequences](../problems/1332-remove-palindromic-subsequences/README.md) | Easy | If the string is a palindrome remove it in one step; otherwise remove all a's, then all b's: two steps | local tests only |
 | 1333 | [Filter Restaurants by Vegan-Friendly, Price and Distance](../problems/1333-filter-restaurants-by-vegan-friendly-price-and-distance/README.md) | Medium | Keep restaurants meeting the three conditions, sort by rating then id (both largest first), return the ids | local tests only |
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](../problems/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/README.md) | Medium | Floyd-Warshall gives every pairwise shortest distance; count the cities within the threshold and pick the smallest count (largest index on ties) | local tests only |
+| 1335 | [Minimum Difficulty of a Job Schedule](../problems/1335-minimum-difficulty-of-a-job-schedule/README.md) | Hard | best[day][i] = least difficulty to finish the first i jobs in that many days; the last day takes a run of jobs and costs its hardest job | local tests only |
+| 1337 | [The K Weakest Rows in a Matrix](../problems/1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | Count the soldiers in each row (binary search for the first 0) and sort rows by (soldiers, index) | local tests only |
+| 1338 | [Reduce Array Size to The Half](../problems/1338-reduce-array-size-to-the-half/README.md) | Medium | Count each value; remove values from the most frequent down until at least half the array is gone | local tests only |
+| 1339 | [Maximum Product of Splitted Binary Tree](../problems/1339-maximum-product-of-splitted-binary-tree/README.md) | Medium | Compute every subtree sum; cutting above a subtree with sum s gives s * (total - s); take the largest before applying the modulus | local tests only |
+| 1340 | [Jump Game V](../problems/1340-jump-game-v/README.md) | Hard | best(i) = 1 + max best(j) over the indices reachable from i; jumps only go to lower bars, so there are no cycles | local tests only |
+| 1342 | [Number of Steps to Reduce a Number to Zero](../problems/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | Easy | Halve when even, subtract one when odd, and count the steps | local tests only |
+| 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](../problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/README.md) | Medium | Slide a window of size k, keeping its sum; count windows whose sum is at least k * threshold | local tests only |
+| 1344 | [Angle Between Hands of a Clock](../problems/1344-angle-between-hands-of-a-clock/README.md) | Medium | Minute hand: 6 degrees per minute; hour hand: 30 degrees per hour plus 0.5 per minute; take the smaller of the two angles between them | local tests only |
+| 1345 | [Jump Game IV](../problems/1345-jump-game-iv/README.md) | Hard | BFS over indices; neighbours are i - 1, i + 1 and every index with the same value; empty a value's list after using it once | local tests only |
+| 1346 | [Check If N and Its Double Exist](../problems/1346-check-if-n-and-its-double-exist/README.md) | Easy | For each value check whether its double or (if even) its half was seen before | local tests only |
+| 1347 | [Minimum Number of Steps to Make Two Strings Anagram](../problems/1347-minimum-number-of-steps-to-make-two-strings-anagram/README.md) | Medium | Count letters of s minus letters of t; the sum of the positive differences is the number of letters to change | local tests only |
+| 1348 | [Tweet Counts Per Frequency](../problems/1348-tweet-counts-per-frequency/README.md) | Medium | Keep each tweet name's times; for a query, cut the range into chunks and count the times falling in each chunk | local tests only |
+| 1349 | [Maximum Students Taking Exam](../problems/1349-maximum-students-taking-exam/README.md) | Hard | Each row's seating is a bitmask; DP over rows keeps the best total for each mask, checking seats, neighbours in the row, and the diagonals to the row above | local tests only |

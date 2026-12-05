@@ -1,0 +1,79 @@
+{
+  "id": 1348,
+  "slug": "tweet-counts-per-frequency",
+  "title": "Tweet Counts Per Frequency",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "binary-search",
+    "design",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-timestamps-per-name",
+    "bucket-by-interval",
+    "design"
+  ],
+  "signature": {
+    "classname": "TweetCounts",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "tweetName"
+          },
+          {
+            "type": "integer",
+            "name": "time"
+          }
+        ],
+        "name": "recordTweet",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "freq"
+          },
+          {
+            "type": "string",
+            "name": "tweetName"
+          },
+          {
+            "type": "integer",
+            "name": "startTime"
+          },
+          {
+            "type": "integer",
+            "name": "endTime"
+          }
+        ],
+        "name": "getTweetCountsPerFrequency",
+        "return": {
+          "type": "list<integer>"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "sorted_times_buckets",
+      "name": "Keep each tweet name's times; for a query, cut the range into chunks and count the times falling in each chunk",
+      "time": "O(log n) per record, O(k + chunks) per query",
+      "space": "O(n)"
+    }
+  ]
+}

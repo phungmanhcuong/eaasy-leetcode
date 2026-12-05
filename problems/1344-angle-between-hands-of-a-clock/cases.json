@@ -1,0 +1,11 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [12, 30], "expected": 165.0},
+    {"name": "example 2", "args": [3, 30], "expected": 75.0},
+    {"name": "example 3", "args": [3, 15], "expected": 7.5},
+    {"name": "twelve o'clock", "args": [12, 0], "expected": 0.0},
+    {"name": "six o'clock", "args": [6, 0], "expected": 180.0},
+    {"name": "the other way round is shorter", "args": [1, 57], "expected": 76.5}
+  ]
+}

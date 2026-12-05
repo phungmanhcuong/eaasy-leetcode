@@ -1,0 +1,41 @@
+{
+  "id": 1337,
+  "slug": "the-k-weakest-rows-in-a-matrix",
+  "title": "The K Weakest Rows in a Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "count-ones-by-binary-search",
+    "sort-by-two-keys"
+  ],
+  "signature": {
+    "name": "kWeakestRows",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_sort",
+      "name": "Count the soldiers in each row (binary search for the first 0) and sort rows by (soldiers, index)",
+      "time": "O(m log n + m log m)",
+      "space": "O(m)"
+    }
+  ]
+}

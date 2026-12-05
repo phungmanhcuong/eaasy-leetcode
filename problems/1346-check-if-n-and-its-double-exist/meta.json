@@ -1,0 +1,37 @@
+{
+  "id": 1346,
+  "slug": "check-if-n-and-its-double-exist",
+  "title": "Check If N and Its Double Exist",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-set-of-seen-values",
+    "watch-out-for-zero"
+  ],
+  "signature": {
+    "name": "checkIfExist",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "seen_set",
+      "name": "For each value check whether its double or (if even) its half was seen before",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

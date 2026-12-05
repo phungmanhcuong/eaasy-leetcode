@@ -1,0 +1,37 @@
+{
+  "id": 1344,
+  "slug": "angle-between-hands-of-a-clock",
+  "title": "Angle Between Hands of a Clock",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "clock-geometry",
+    "smaller-of-two-angles"
+  ],
+  "signature": {
+    "name": "angleClock",
+    "params": [
+      {
+        "name": "hour",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "minutes"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hand_angles",
+      "name": "Minute hand: 6 degrees per minute; hour hand: 30 degrees per hour plus 0.5 per minute; take the smaller of the two angles between them",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

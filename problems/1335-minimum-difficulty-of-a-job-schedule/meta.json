@@ -1,0 +1,38 @@
+{
+  "id": 1335,
+  "slug": "minimum-difficulty-of-a-job-schedule",
+  "title": "Minimum Difficulty of a Job Schedule",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "split-into-d-consecutive-parts",
+    "dp-with-running-maximum"
+  ],
+  "signature": {
+    "name": "minDifficulty",
+    "params": [
+      {
+        "name": "jobDifficulty",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_days_and_prefix",
+      "name": "best[day][i] = least difficulty to finish the first i jobs in that many days; the last day takes a run of jobs and costs its hardest job",
+      "time": "O(d * n^2)",
+      "space": "O(n)"
+    }
+  ]
+}
