@@ -1,0 +1,43 @@
+{
+  "id": 3965,
+  "slug": "finish-time-of-tasks-i",
+  "title": "Finish Time of Tasks I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-post-order"
+  ],
+  "signature": {
+    "name": "finishTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "baseTime"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "children_first",
+      "name": "Order the tasks so children come before parents (reverse BFS order), then apply the rule: a leaf finishes at its base time, a parent at latest + (latest - earliest) + its base time",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

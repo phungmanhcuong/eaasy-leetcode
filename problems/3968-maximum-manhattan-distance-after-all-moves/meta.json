@@ -1,0 +1,34 @@
+{
+  "id": 3968,
+  "slug": "maximum-manhattan-distance-after-all-moves",
+  "title": "Maximum Manhattan Distance After All Moves",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "moves",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_moves_add_one",
+      "name": "Apply the fixed moves to get (x, y); every '_' can step away from the origin along an axis, adding exactly 1, so the answer is |x| + |y| + (number of '_')",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

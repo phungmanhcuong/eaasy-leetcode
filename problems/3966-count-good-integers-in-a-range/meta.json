@@ -1,0 +1,41 @@
+{
+  "id": 3966,
+  "slug": "count-good-integers-in-a-range",
+  "title": "Count Good Integers in a Range",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "goodIntegers",
+    "params": [
+      {
+        "name": "l",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "r"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "adjacent_digit_dp",
+      "name": "Count good numbers up to x with a digit DP that remembers the previous digit (or that the number has not started); the answer is count(r) - count(l - 1)",
+      "time": "O(16 * 11 * 10)",
+      "space": "O(16 * 11)"
+    }
+  ]
+}

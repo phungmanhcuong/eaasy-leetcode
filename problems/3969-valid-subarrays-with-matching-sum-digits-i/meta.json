@@ -1,0 +1,40 @@
+{
+  "id": 3969,
+  "slug": "valid-subarrays-with-matching-sum-digits-i",
+  "title": "Valid Subarrays With Matching Sum Digits I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "countValidSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_sum",
+      "name": "From each start, grow the subarray keeping its sum; it counts when the last digit (sum % 10) and the first digit (divide by 10 until one digit is left) both equal x",
+      "time": "O(n^2 * 13)",
+      "space": "O(1)"
+    }
+  ]
+}

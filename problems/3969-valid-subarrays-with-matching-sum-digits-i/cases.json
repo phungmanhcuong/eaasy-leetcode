@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          100,
+          1
+        ],
+        1
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1
+        ],
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "big sums",
+      "args": [
+        [
+          1000000000,
+          1000000000,
+          1000000000,
+          2
+        ],
+        2
+      ],
+      "expected": 2
+    }
+  ]
+}

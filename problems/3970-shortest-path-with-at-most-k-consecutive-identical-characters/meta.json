@@ -1,0 +1,47 @@
+{
+  "id": 3970,
+  "slug": "shortest-path-with-at-most-k-consecutive-identical-characters",
+  "title": "Shortest Path With At Most K Consecutive Identical Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-on-expanded-states"
+  ],
+  "signature": {
+    "name": "shortestPath",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "string",
+        "name": "labels"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_with_run_length",
+      "name": "Make a state (node, length of the current run of equal labels, at most k); moving to a node with the same label adds 1 to the run, another label resets it to 1; Dijkstra over these n * k states from (0, 1)",
+      "time": "O((n + m) k log(n k))",
+      "space": "O(n k)"
+    }
+  ]
+}

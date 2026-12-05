@@ -1,0 +1,42 @@
+{
+  "id": 3962,
+  "slug": "maximum-subarray-sum-after-at-most-k-swaps",
+  "title": "Maximum Subarray Sum After at Most K Swaps",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "binary-indexed-tree",
+    "sorting",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "fenwick-order-statistics"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "windows_with_fenwick",
+      "name": "For a window, the best swaps trade its smallest numbers for the largest numbers outside, one pair at a time, while the outside number is bigger (and at most k times); grow each window one number at a time, keep its numbers in a Fenwick tree over value ranks, and binary-search how many trades pay off",
+      "time": "O(n^2 log^2 n)",
+      "space": "O(n)"
+    }
+  ]
+}

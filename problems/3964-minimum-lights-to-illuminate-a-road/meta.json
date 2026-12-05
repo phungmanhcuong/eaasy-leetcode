@@ -1,0 +1,33 @@
+{
+  "id": 3964,
+  "slug": "minimum-lights-to-illuminate-a-road",
+  "title": "Minimum Lights to Illuminate a Road",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array"
+  ],
+  "signature": {
+    "name": "minLights",
+    "params": [
+      {
+        "name": "lights",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cover_dark_runs",
+      "name": "Mark what the existing bulbs light with a difference array; each dark stretch of length L needs ceil(L / 3) new bulbs, since one new bulb lights 3 neighbouring spots",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

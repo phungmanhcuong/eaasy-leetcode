@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3024 problems solved.
+3032 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3030,3 +3030,11 @@
 | 3959 | [Check Good Integer](../problems/3959-check-good-integer/README.md) | Easy | Go through the digits adding d*d - d, and compare the total with 50 | local tests only |
 | 3960 | [Frequency Balance Subarray](../problems/3960-frequency-balance-subarray/README.md) | Medium | From each start, grow the subarray keeping each value's count and how many values have each count; it is balanced when it has one value, or exactly two counts f and 2f | local tests only |
 | 3961 | [Maximize Sum of Device Ratings](../problems/3961-maximize-sum-of-device-ratings/README.md) | Medium | A device can do no better than its second-smallest unit (by giving its smallest away), and whichever device ends up with the overall smallest unit is stuck at that value; so send every device's smallest unit to the device with the smallest second-smallest unit: total = overall minimum + sum of second-smallests - their minimum (with one unit per device, nothing helps) | local tests only |
+| 3962 | [Maximum Subarray Sum After at Most K Swaps](../problems/3962-maximum-subarray-sum-after-at-most-k-swaps/README.md) | Hard | For a window, the best swaps trade its smallest numbers for the largest numbers outside, one pair at a time, while the outside number is bigger (and at most k times); grow each window one number at a time, keep its numbers in a Fenwick tree over value ranks, and binary-search how many trades pay off | local tests only |
+| 3963 | [Create Grid With Exactly One Path](../problems/3963-create-grid-with-exactly-one-path/README.md) | Easy | Leave only the top row and the right column free and block every other cell; the only path goes right along the top, then down the right side | local tests only |
+| 3964 | [Minimum Lights to Illuminate a Road](../problems/3964-minimum-lights-to-illuminate-a-road/README.md) | Medium | Mark what the existing bulbs light with a difference array; each dark stretch of length L needs ceil(L / 3) new bulbs, since one new bulb lights 3 neighbouring spots | local tests only |
+| 3965 | [Finish Time of Tasks I](../problems/3965-finish-time-of-tasks-i/README.md) | Medium | Order the tasks so children come before parents (reverse BFS order), then apply the rule: a leaf finishes at its base time, a parent at latest + (latest - earliest) + its base time | local tests only |
+| 3966 | [Count Good Integers in a Range](../problems/3966-count-good-integers-in-a-range/README.md) | Hard | Count good numbers up to x with a digit DP that remembers the previous digit (or that the number has not started); the answer is count(r) - count(l - 1) | local tests only |
+| 3968 | [Maximum Manhattan Distance After All Moves](../problems/3968-maximum-manhattan-distance-after-all-moves/README.md) | Medium | Apply the fixed moves to get (x, y); every '_' can step away from the origin along an axis, adding exactly 1, so the answer is |x| + |y| + (number of '_') | local tests only |
+| 3969 | [Valid Subarrays With Matching Sum Digits I](../problems/3969-valid-subarrays-with-matching-sum-digits-i/README.md) | Medium | From each start, grow the subarray keeping its sum; it counts when the last digit (sum % 10) and the first digit (divide by 10 until one digit is left) both equal x | local tests only |
+| 3970 | [Shortest Path With At Most K Consecutive Identical Characters](../problems/3970-shortest-path-with-at-most-k-consecutive-identical-characters/README.md) | Medium | Make a state (node, length of the current run of equal labels, at most k); moving to a node with the same label adds 1 to the run, another label resets it to 1; Dijkstra over these n * k states from (0, 1) | local tests only |
