@@ -1,0 +1,36 @@
+{
+  "id": 3816,
+  "slug": "lexicographically-smallest-string-after-deleting-duplicate-characters",
+  "title": "Lexicographically Smallest String After Deleting Duplicate Characters",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-with-spares"
+  ],
+  "signature": {
+    "name": "lexSmallestAfterDeletion",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_with_spares",
+      "name": "Build the answer on a stack; before pushing a letter, pop bigger letters from the top as long as another copy of them is still kept or still coming; at the end, drop letters from the top while they have another copy left (a shorter prefix is smaller)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

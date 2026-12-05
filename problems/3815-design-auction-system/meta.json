@@ -1,0 +1,103 @@
+{
+  "id": 3815,
+  "slug": "design-auction-system",
+  "title": "Design Auction System",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "heap-with-lazy-removal"
+  ],
+  "signature": {
+    "classname": "AuctionSystem",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "userId"
+          },
+          {
+            "type": "integer",
+            "name": "itemId"
+          },
+          {
+            "type": "integer",
+            "name": "bidAmount"
+          }
+        ],
+        "name": "addBid",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "userId"
+          },
+          {
+            "type": "integer",
+            "name": "itemId"
+          },
+          {
+            "type": "integer",
+            "name": "newAmount"
+          }
+        ],
+        "name": "updateBid",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "userId"
+          },
+          {
+            "type": "integer",
+            "name": "itemId"
+          }
+        ],
+        "name": "removeBid",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "itemId"
+          }
+        ],
+        "name": "getHighestBidder",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "lazy_heaps",
+      "name": "Keep the current bids in a map from (user, item) to amount, and one max-heap per item ordered by (amount, user); every add or update pushes a new entry, and a query drops heap entries that no longer match the map",
+      "time": "O(log n) per call (amortised)",
+      "space": "O(calls)"
+    }
+  ]
+}

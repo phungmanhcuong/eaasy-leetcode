@@ -1,0 +1,48 @@
+{
+  "id": 3812,
+  "slug": "minimum-edge-toggles-on-a-tree",
+  "title": "Minimum Edge Toggles on a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "graph",
+    "topological-sort",
+    "sorting"
+  ],
+  "patterns": [
+    "tree-parity"
+  ],
+  "signature": {
+    "name": "minimumFlips",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "string",
+        "name": "start"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtree_parity",
+      "name": "Toggling an edge twice does nothing, so each edge is used at most once; the edge above a node must be used exactly when its subtree holds an odd number of nodes that need flipping; this fixes the answer, and it is impossible if the whole tree has an odd count",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

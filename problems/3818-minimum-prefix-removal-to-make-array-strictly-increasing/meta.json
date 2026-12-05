@@ -1,0 +1,32 @@
+{
+  "id": 3818,
+  "slug": "minimum-prefix-removal-to-make-array-strictly-increasing",
+  "title": "Minimum Prefix Removal to Make Array Strictly Increasing",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-from-the-right"
+  ],
+  "signature": {
+    "name": "minimumPrefixLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_increasing_tail",
+      "name": "Find the longest strictly increasing run at the end of the array; everything before it must be removed",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 3820,
+  "slug": "pythagorean-distance-nodes-in-a-tree",
+  "title": "Pythagorean Distance Nodes in a Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-from-three-nodes"
+  ],
+  "signature": {
+    "name": "specialNodes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      },
+      {
+        "type": "integer",
+        "name": "z"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_bfs",
+      "name": "BFS from x, from y and from z to get every node's three distances; a node is special when the sorted distances a <= b <= c satisfy a^2 + b^2 = c^2",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

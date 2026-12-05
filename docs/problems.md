@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2896 problems solved.
+2904 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2902,3 +2902,11 @@
 | 3809 | [Best Reachable Tower](../problems/3809-best-reachable-tower/README.md) | Medium | Keep the reachable tower (Manhattan distance at most radius) with the highest quality, breaking ties by the smaller coordinates | local tests only |
 | 3810 | [Minimum Operations to Reach Target Array](../problems/3810-minimum-operations-to-reach-target-array/README.md) | Medium | One operation on value x fixes every spot that currently holds x (spots already right stay right); so the answer is the number of different values found at spots where nums and target differ | local tests only |
 | 3811 | [Number of Alternating XOR Partitions](../problems/3811-number-of-alternating-xor-partitions/README.md) | Medium | A block (j, i] has XOR prefix[i] ^ prefix[j]; count partitions ending at i with an odd or even number of blocks, looking up earlier prefixes with the needed XOR in two maps (one per parity) | local tests only |
+| 3812 | [Minimum Edge Toggles on a Tree](../problems/3812-minimum-edge-toggles-on-a-tree/README.md) | Hard | Toggling an edge twice does nothing, so each edge is used at most once; the edge above a node must be used exactly when its subtree holds an odd number of nodes that need flipping; this fixes the answer, and it is impossible if the whole tree has an odd count | local tests only |
+| 3813 | [Vowel-Consonant Score](../problems/3813-vowel-consonant-score/README.md) | Easy | Count vowels and consonants (ignoring spaces and digits); the score is vowels / consonants rounded down, or 0 with no consonants | local tests only |
+| 3814 | [Maximum Capacity Within Budget](../problems/3814-maximum-capacity-within-budget/README.md) | Medium | Sort machines by cost; for each machine, the best partner is the highest capacity among cheaper-or-equal earlier machines whose cost keeps the total under budget (binary search plus a prefix maximum); also try machines alone | local tests only |
+| 3815 | [Design Auction System](../problems/3815-design-auction-system/README.md) | Medium | Keep the current bids in a map from (user, item) to amount, and one max-heap per item ordered by (amount, user); every add or update pushes a new entry, and a query drops heap entries that no longer match the map | local tests only |
+| 3816 | [Lexicographically Smallest String After Deleting Duplicate Characters](../problems/3816-lexicographically-smallest-string-after-deleting-duplicate-characters/README.md) | Hard | Build the answer on a stack; before pushing a letter, pop bigger letters from the top as long as another copy of them is still kept or still coming; at the end, drop letters from the top while they have another copy left (a shorter prefix is smaller) | local tests only |
+| 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](../problems/3818-minimum-prefix-removal-to-make-array-strictly-increasing/README.md) | Medium | Find the longest strictly increasing run at the end of the array; everything before it must be removed | local tests only |
+| 3819 | [Rotate Non Negative Elements](../problems/3819-rotate-non-negative-elements/README.md) | Medium | Collect the non-negative numbers in order, rotate that list left by k mod its length, and write it back into the same positions | local tests only |
+| 3820 | [Pythagorean Distance Nodes in a Tree](../problems/3820-pythagorean-distance-nodes-in-a-tree/README.md) | Medium | BFS from x, from y and from z to get every node's three distances; a node is special when the sorted distances a <= b <= c satisfy a^2 + b^2 = c^2 | local tests only |

@@ -1,0 +1,43 @@
+{
+  "id": 3814,
+  "slug": "maximum-capacity-within-budget",
+  "title": "Maximum Capacity Within Budget",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-prefix-max"
+  ],
+  "signature": {
+    "name": "maxCapacity",
+    "params": [
+      {
+        "name": "costs",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "capacity"
+      },
+      {
+        "type": "integer",
+        "name": "budget"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_partner_below",
+      "name": "Sort machines by cost; for each machine, the best partner is the highest capacity among cheaper-or-equal earlier machines whose cost keeps the total under budget (binary search plus a prefix maximum); also try machines alone",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

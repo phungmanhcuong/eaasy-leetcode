@@ -1,0 +1,33 @@
+{
+  "id": 3813,
+  "slug": "vowel-consonant-score",
+  "title": "Vowel-Consonant Score",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "count-letters"
+  ],
+  "signature": {
+    "name": "vowelConsonantScore",
+    "params": [
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_divide",
+      "name": "Count vowels and consonants (ignoring spaces and digits); the score is vowels / consonants rounded down, or 0 with no consonants",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

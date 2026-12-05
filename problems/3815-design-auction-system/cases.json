@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "basic", "ops": ["AuctionSystem", "addBid", "addBid", "getHighestBidder", "updateBid", "getHighestBidder", "removeBid", "getHighestBidder", "getHighestBidder"], "args": [[], [1, 7, 5], [2, 7, 6], [7], [1, 7, 8], [7], [1, 7], [7], [3]], "expected": [null, null, null, 2, null, 1, null, 2, -1]},
+    {"name": "tie goes to the higher user", "ops": ["AuctionSystem", "addBid", "addBid", "getHighestBidder", "addBid", "getHighestBidder"], "args": [[], [4, 1, 10], [9, 1, 10], [1], [9, 1, 3], [1]], "expected": [null, null, null, 9, null, 4]}
+  ]
+}

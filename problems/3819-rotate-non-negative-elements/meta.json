@@ -1,0 +1,37 @@
+{
+  "id": 3819,
+  "slug": "rotate-non-negative-elements",
+  "title": "Rotate Non Negative Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "rotate-a-subset"
+  ],
+  "signature": {
+    "name": "rotateElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotate_kept_values",
+      "name": "Collect the non-negative numbers in order, rotate that list left by k mod its length, and write it back into the same positions",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
