@@ -33,7 +33,7 @@
     {
       "file": "window_per_offset",
       "name": "Sliding window over words, one pass per offset",
-      "time": "O(n * L)",
+      "time": "O((n + m) * L)",
       "space": "O(m * L)"
     },
     {

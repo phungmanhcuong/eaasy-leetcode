@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sliding window over words, one pass per offset | O(n * L) | O(m * L) | [code](java/window_per_offset.java) · not submitted | [code](python/window_per_offset.py) · not submitted |
+| 1 | Sliding window over words, one pass per offset | O((n + m) * L) | O(m * L) | [code](java/window_per_offset.java) · not submitted | [code](python/window_per_offset.py) · not submitted |
 | 2 | Count the words at every start | O(n * m * L) | O(m * L) | [code](java/check_every_start.java) · not submitted | [code](python/check_every_start.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -41,7 +41,8 @@ For each offset, step through the text `L` characters at a time:
 - window holds `m` words: record `left`.
 
 **Complexity.** Each offset handles about `n / L` tokens, each added and removed once, and cutting a token costs
-O(L): O(L · (n / L) · L) = O(n · L) time. Space O(m · L) for the maps.
+O(L): O(L · (n / L) · L) = O(n · L) for the windows, plus O(m · L) to count the `m` words once:
+O((n + m) · L) in total. Space O(m · L) for the maps.
 
 **Choose it when** asked this question; it is the version that passes comfortably at the limits (n = 10⁴,
 5000 words).
@@ -125,8 +126,9 @@ class Solution:
 
 For every start index cut `m` tokens and count them, stopping at the first unknown or surplus word.
 
-**Complexity.** O(n · m · L) in the worst case. It is accepted on LeetCode in Java, and is the reference version
-for tests.
+**Complexity.** O(n · m · L) in the worst case: with a text of 10⁴ equal letters and 5000 one-letter words that
+is about 25 million map operations. Whether that passes LeetCode's time limit has not been checked by a submit
+(see the verdict in the table above once it is there); it is the reference version for local tests.
 
 **Choose it when** inputs are small; it has no offsets to get wrong.
 

@@ -1,6 +1,6 @@
 class Solution:
     def longestValidParentheses(self, s: str) -> int:
-        def scan(text: str, opener: str) -> int:
+        def scan(text: Iterable[str], opener: str) -> int:
             open_count = close_count = best = 0
             for c in text:
                 if c == opener:
@@ -14,4 +14,4 @@ class Solution:
             return best
 
         # left to right "(" opens; right to left ")" opens
-        return max(scan(s, "("), scan(s[::-1], ")"))
+        return max(scan(s, "("), scan(reversed(s), ")"))  # reversed() walks backwards without copying
