@@ -1,0 +1,38 @@
+{
+  "id": 3729,
+  "slug": "count-distinct-subarrays-divisible-by-k-in-sorted-array",
+  "title": "Count Distinct Subarrays Divisible by K in Sorted Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-remainders-minus-repeats"
+  ],
+  "signature": {
+    "name": "numGoodSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_remove_copies",
+      "name": "Count all subarrays with sum divisible by k using prefix remainders; in a sorted array, equal subarrays can only sit inside one run of equal numbers, so for each run subtract the extra copies of each length whose sum is divisible by k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

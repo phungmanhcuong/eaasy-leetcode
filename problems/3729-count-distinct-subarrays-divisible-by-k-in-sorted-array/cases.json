@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        3
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        6
+      ],
+      "expected": 2
+    },
+    {
+      "name": "runs and mixes",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        2
+      ],
+      "expected": 6
+    }
+  ]
+}

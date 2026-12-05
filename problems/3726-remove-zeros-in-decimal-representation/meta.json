@@ -1,0 +1,33 @@
+{
+  "id": 3726,
+  "slug": "remove-zeros-in-decimal-representation",
+  "title": "Remove Zeros in Decimal Representation",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "removeZeros",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_nonzero_digits",
+      "name": "Rebuild the number from its digits, skipping every 0",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

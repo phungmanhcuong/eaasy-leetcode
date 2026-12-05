@@ -1,0 +1,38 @@
+{
+  "id": 3734,
+  "slug": "lexicographically-smallest-palindromic-permutation-greater-than-target",
+  "title": "Lexicographically Smallest Palindromic Permutation Greater Than Target",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "next-greater-arrangement"
+  ],
+  "signature": {
+    "name": "lexPalindromicPermutation",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "half_then_mirror",
+      "name": "A palindrome is fixed by its first half (and the middle letter); first try the half equal to target's first half, then, going left, copy target for i letters, raise letter i to the smallest bigger letter left, and sort the rest; the first that works is the smallest answer",
+      "time": "O(26 * n)",
+      "space": "O(26 * n)"
+    }
+  ]
+}

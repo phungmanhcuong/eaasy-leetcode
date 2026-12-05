@@ -1,0 +1,37 @@
+{
+  "id": 3733,
+  "slug": "minimum-time-to-complete-all-deliveries",
+  "title": "Minimum Time to Complete All Deliveries",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-time"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "name": "d",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_hours",
+      "name": "Binary search the time T; drone i can work in T - T / r_i of the hours, and the two drones together can use every hour except those when both are recharging (multiples of lcm(r1, r2)); T works if each drone has enough hours and together they have enough",
+      "time": "O(log answer)",
+      "space": "O(1)"
+    }
+  ]
+}

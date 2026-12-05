@@ -1,0 +1,34 @@
+{
+  "id": 3727,
+  "slug": "maximum-alternating-sum-of-squares",
+  "title": "Maximum Alternating Sum of Squares",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-after-sorting"
+  ],
+  "signature": {
+    "name": "maxAlternatingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "big_squares_on_plus",
+      "name": "Order does not matter except which squares get a plus sign; ceil(n / 2) spots are added, so give them the largest squares and subtract the rest",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

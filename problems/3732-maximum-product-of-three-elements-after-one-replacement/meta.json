@@ -1,0 +1,35 @@
+{
+  "id": 3732,
+  "slug": "maximum-product-of-three-elements-after-one-replacement",
+  "title": "Maximum Product of Three Elements After One Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_biggest_magnitudes",
+      "name": "The replaced number can be 100000 or -100000, so the product is 100000 times the product of the other two (with the sign chosen to make it positive); pick the two numbers with the largest absolute values",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
