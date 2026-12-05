@@ -1,0 +1,40 @@
+{
+  "id": 1449,
+  "slug": "form-largest-integer-with-digits-that-add-up-to-target",
+  "title": "Form Largest Integer With Digits That Add up to Target",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "complete-knapsack"
+  ],
+  "patterns": [
+    "unbounded-knapsack-maximise-digit-count",
+    "rebuild-greedily-from-the-largest-digit"
+  ],
+  "signature": {
+    "name": "largestNumber",
+    "params": [
+      {
+        "name": "cost",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "most_digits_then_greedy",
+      "name": "most[t] = most digits whose costs add up to exactly t; then build the answer from the left, choosing the largest digit that keeps the rest reachable",
+      "time": "O(9 * target)",
+      "space": "O(target)"
+    }
+  ]
+}

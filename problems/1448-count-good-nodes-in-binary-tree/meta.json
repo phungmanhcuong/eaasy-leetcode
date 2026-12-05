@@ -1,0 +1,35 @@
+{
+  "id": 1448,
+  "slug": "count-good-nodes-in-binary-tree",
+  "title": "Count Good Nodes in Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "carry-the-path-maximum-down"
+  ],
+  "signature": {
+    "name": "goodNodes",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "carry_max",
+      "name": "Walk down the tree carrying the largest value on the path so far; a node is good if it is at least that value",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

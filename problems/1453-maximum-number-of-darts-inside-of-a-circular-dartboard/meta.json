@@ -1,0 +1,39 @@
+{
+  "id": 1453,
+  "slug": "maximum-number-of-darts-inside-of-a-circular-dartboard",
+  "title": "Maximum Number of Darts Inside of a Circular Dartboard",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "circles-through-two-points",
+    "candidate-centres"
+  ],
+  "signature": {
+    "name": "numPoints",
+    "params": [
+      {
+        "name": "darts",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "circles_through_pairs",
+      "name": "Some best circle has two darts on its edge (or holds just one dart); try both circles of radius r through every pair of darts and count the darts inside",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1451,
+  "slug": "rearrange-words-in-a-sentence",
+  "title": "Rearrange Words in a Sentence",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "stable-sort-by-length"
+  ],
+  "signature": {
+    "name": "arrangeWords",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stable_sort",
+      "name": "Lower-case the first word, sort the words by length with a stable sort (equal lengths keep their order), capitalise the new first word",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

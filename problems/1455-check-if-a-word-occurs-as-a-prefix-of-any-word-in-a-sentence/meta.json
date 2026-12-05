@@ -1,0 +1,38 @@
+{
+  "id": 1455,
+  "slug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+  "title": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "string-matching"
+  ],
+  "patterns": [
+    "prefix-check-per-word"
+  ],
+  "signature": {
+    "name": "isPrefixOfWord",
+    "params": [
+      {
+        "name": "sentence",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "searchWord"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_prefix_word",
+      "name": "Split the sentence and return the 1-based index of the first word that starts with searchWord",
+      "time": "O(total length)",
+      "space": "O(n)"
+    }
+  ]
+}

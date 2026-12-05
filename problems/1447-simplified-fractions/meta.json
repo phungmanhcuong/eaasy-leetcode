@@ -1,0 +1,36 @@
+{
+  "id": 1447,
+  "slug": "simplified-fractions",
+  "title": "Simplified Fractions",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd-for-lowest-terms"
+  ],
+  "signature": {
+    "name": "simplifiedFractions",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_check",
+      "name": "List every numerator/denominator pair with denominator up to n and keep those whose gcd is 1",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2) for the output"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1446,
+  "slug": "consecutive-characters",
+  "title": "Consecutive Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "longest-run"
+  ],
+  "signature": {
+    "name": "maxPower",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_runs",
+      "name": "Walk the string, counting the current run of equal letters; keep the longest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

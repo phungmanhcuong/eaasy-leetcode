@@ -29,9 +29,8 @@ into 9.
 - If it is already 1, it cannot get smaller; and changing other 1s would also change the first digit. So look
   for the first later digit that is neither 0 nor 1, and turn it (and its copies) into 0.
 
-**Watch the "every copy" rule.** In `9288`, turning the first non-9 digit `2` into 9 gives `9988`... but the
-largest first choice is the first non-9 digit from the left, and here that is `2`. Each rule above already
-considers the copies.
+**Example.** For `9288`: the first digit that is not 9 is `2`, so the largest result is `9988`. The first
+digit is 9 (not 1), so every 9 becomes 1 for the smallest result: `1288`. The difference is `8700`.
 
 ## Approaches
 

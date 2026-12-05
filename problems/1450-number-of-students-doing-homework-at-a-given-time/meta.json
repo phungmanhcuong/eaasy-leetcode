@@ -1,0 +1,40 @@
+{
+  "id": 1450,
+  "slug": "number-of-students-doing-homework-at-a-given-time",
+  "title": "Number of Students Doing Homework at a Given Time",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "interval-contains-point"
+  ],
+  "signature": {
+    "name": "busyStudent",
+    "params": [
+      {
+        "name": "startTime",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "endTime"
+      },
+      {
+        "type": "integer",
+        "name": "queryTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_covering",
+      "name": "Count students whose start time is at most the query time and whose end time is at least it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1458,
+  "slug": "max-dot-product-of-two-subsequences",
+  "title": "Max Dot Product of Two Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "longest-common-subsequence"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "non-empty-requirement"
+  ],
+  "signature": {
+    "name": "maxDotProduct",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "dp_two_sequences",
+      "name": "best[i][j] over prefixes: skip nums1[i], skip nums2[j], or pair them (starting fresh if the earlier best is negative)",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

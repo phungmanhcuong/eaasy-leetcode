@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["leetcode", "google", "facebook"], ["google", "microsoft"], ["google", "facebook"], ["google"], ["amazon"]]], "expected": [0, 1, 4]},
+    {"name": "example 2", "args": [[["leetcode", "google", "facebook"], ["leetcode", "amazon"], ["facebook", "google"]]], "expected": [0, 1]},
+    {"name": "example 3", "args": [[["leetcode"], ["google"], ["facebook"], ["amazon"]]], "expected": [0, 1, 2, 3]},
+    {"name": "a chain of subsets", "args": [[["a"], ["a", "b"], ["a", "b", "c"]]], "expected": [2]}
+  ]
+}

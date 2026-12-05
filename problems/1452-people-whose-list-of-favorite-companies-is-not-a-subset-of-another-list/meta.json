@@ -1,0 +1,34 @@
+{
+  "id": 1452,
+  "slug": "people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list",
+  "title": "People Whose List of Favorite Companies Is Not a Subset of Another List",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "subset-test-with-sets"
+  ],
+  "signature": {
+    "name": "peopleIndexes",
+    "params": [
+      {
+        "type": "list<list<string>>",
+        "name": "favoriteCompanies"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "set_subset_check",
+      "name": "Turn each list into a set; keep person i if their set is not a subset of anyone else's set",
+      "time": "O(n^2 * m)",
+      "space": "O(n * m)"
+    }
+  ]
+}

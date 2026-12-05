@@ -1,0 +1,36 @@
+{
+  "id": 1457,
+  "slug": "pseudo-palindromic-paths-in-a-binary-tree",
+  "title": "Pseudo-Palindromic Paths in a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "bit-manipulation",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "parity-mask-along-root-to-leaf-paths"
+  ],
+  "signature": {
+    "name": "pseudoPalindromicPaths",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "path_parity_mask",
+      "name": "Carry a bitmask of digit parities down the tree; at a leaf the path can form a palindrome iff at most one bit is set",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

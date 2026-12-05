@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1111 problems solved.
+1123 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1117,3 +1117,15 @@
 | 1442 | [Count Triplets That Can Form Two Arrays of Equal XOR](../problems/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/README.md) | Medium | a == b exactly when the XOR of arr[i..k] is 0, i.e. prefix[i] == prefix[k+1]; every such pair gives k - i choices of j; Try every (i, k) with XOR 0 over arr[i..k]; add k - i | local tests only |
 | 1443 | [Minimum Time to Collect All Apples in a Tree](../problems/1443-minimum-time-to-collect-all-apples-in-a-tree/README.md) | Medium | An edge must be walked (twice) iff the subtree below it holds an apple; count those edges with a post-order pass | local tests only |
 | 1444 | [Number of Ways of Cutting a Pizza](../problems/1444-number-of-ways-of-cutting-a-pizza/README.md) | Hard | The remaining piece is always the bottom-right part from (r, c); ways[k][r][c] tries every cut whose cut-off part has an apple, using 2D suffix counts | local tests only |
+| 1446 | [Consecutive Characters](../problems/1446-consecutive-characters/README.md) | Easy | Walk the string, counting the current run of equal letters; keep the longest | local tests only |
+| 1447 | [Simplified Fractions](../problems/1447-simplified-fractions/README.md) | Medium | List every numerator/denominator pair with denominator up to n and keep those whose gcd is 1 | local tests only |
+| 1448 | [Count Good Nodes in Binary Tree](../problems/1448-count-good-nodes-in-binary-tree/README.md) | Medium | Walk down the tree carrying the largest value on the path so far; a node is good if it is at least that value | local tests only |
+| 1449 | [Form Largest Integer With Digits That Add up to Target](../problems/1449-form-largest-integer-with-digits-that-add-up-to-target/README.md) | Hard | most[t] = most digits whose costs add up to exactly t; then build the answer from the left, choosing the largest digit that keeps the rest reachable | local tests only |
+| 1450 | [Number of Students Doing Homework at a Given Time](../problems/1450-number-of-students-doing-homework-at-a-given-time/README.md) | Easy | Count students whose start time is at most the query time and whose end time is at least it | local tests only |
+| 1451 | [Rearrange Words in a Sentence](../problems/1451-rearrange-words-in-a-sentence/README.md) | Medium | Lower-case the first word, sort the words by length with a stable sort (equal lengths keep their order), capitalise the new first word | local tests only |
+| 1452 | [People Whose List of Favorite Companies Is Not a Subset of Another List](../problems/1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/README.md) | Medium | Turn each list into a set; keep person i if their set is not a subset of anyone else's set | local tests only |
+| 1453 | [Maximum Number of Darts Inside of a Circular Dartboard](../problems/1453-maximum-number-of-darts-inside-of-a-circular-dartboard/README.md) | Hard | Some best circle has two darts on its edge (or holds just one dart); try both circles of radius r through every pair of darts and count the darts inside | local tests only |
+| 1455 | [Check If a Word Occurs As a Prefix of Any Word in a Sentence](../problems/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/README.md) | Easy | Split the sentence and return the 1-based index of the first word that starts with searchWord | local tests only |
+| 1456 | [Maximum Number of Vowels in a Substring of Given Length](../problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Slide a window of length k, adding the vowel that enters and removing the one that leaves | local tests only |
+| 1457 | [Pseudo-Palindromic Paths in a Binary Tree](../problems/1457-pseudo-palindromic-paths-in-a-binary-tree/README.md) | Medium | Carry a bitmask of digit parities down the tree; at a leaf the path can form a palindrome iff at most one bit is set | local tests only |
+| 1458 | [Max Dot Product of Two Subsequences](../problems/1458-max-dot-product-of-two-subsequences/README.md) | Hard | best[i][j] over prefixes: skip nums1[i], skip nums2[j], or pair them (starting fresh if the earlier best is negative) | local tests only |
