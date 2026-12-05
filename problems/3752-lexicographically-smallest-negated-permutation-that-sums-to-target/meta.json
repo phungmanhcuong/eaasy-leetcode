@@ -1,0 +1,40 @@
+{
+  "id": 3752,
+  "slug": "lexicographically-smallest-negated-permutation-that-sums-to-target",
+  "title": "Lexicographically Smallest Negated Permutation that Sums to Target",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "two-pointers",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-subset-sum"
+  ],
+  "signature": {
+    "name": "lexSmallestNegatedPerm",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "long",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "negate_biggest_first",
+      "name": "Negating a set S changes the sum from n(n+1)/2 to n(n+1)/2 - 2 * sum(S), so S must add up to a fixed amount; take numbers into S from n downwards while they fit (this makes the most negative numbers as big as possible), then list S's numbers negated from largest to smallest, then the rest in increasing order",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

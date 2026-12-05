@@ -1,0 +1,36 @@
+{
+  "id": 3757,
+  "slug": "number-of-effective-subsequences",
+  "title": "Number of Effective Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "combinatorics"
+  ],
+  "patterns": [
+    "inclusion-exclusion-over-bits"
+  ],
+  "signature": {
+    "name": "countEffective",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_inclusion_exclusion",
+      "name": "Removing a set lowers the total OR exactly when it takes every number that has some bit of the OR; count those sets with inclusion-exclusion over groups of bits, where a sum-over-subsets table gives how many numbers avoid a group",
+      "time": "O(n + B * 2^B)",
+      "space": "O(2^B)"
+    }
+  ]
+}

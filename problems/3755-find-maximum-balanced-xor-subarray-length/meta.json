@@ -1,0 +1,35 @@
+{
+  "id": 3755,
+  "slug": "find-maximum-balanced-xor-subarray-length",
+  "title": "Find Maximum Balanced XOR Subarray Length",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-state-in-a-map"
+  ],
+  "signature": {
+    "name": "maxBalancedSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_and_balance",
+      "name": "A subarray works when its XOR is 0 and it has as many even as odd numbers; both are differences of running values, so remember the first index of each (running XOR, evens - odds) pair and measure from it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

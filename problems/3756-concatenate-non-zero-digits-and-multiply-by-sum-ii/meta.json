@@ -1,0 +1,38 @@
+{
+  "id": 3756,
+  "slug": "concatenate-non-zero-digits-and-multiply-by-sum-ii",
+  "title": "Concatenate Non-Zero Digits and Multiply by Sum II",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-hashes"
+  ],
+  "signature": {
+    "name": "sumAndMultiply",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_numbers",
+      "name": "Keep, for every prefix, the number formed by its non-zero digits (mod 10^9 + 7), how many non-zero digits it has, and their sum; a range's number is prefix[r] - prefix[l] * 10^(count difference), like a rolling hash",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

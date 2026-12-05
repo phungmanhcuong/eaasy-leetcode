@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2849 problems solved.
+2853 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2853,5 +2853,9 @@
 | 3748 | [Count Stable Subarrays](../problems/3748-count-stable-subarrays/README.md) | Hard | A non-decreasing subarray ending at j can start anywhere in j's run; precompute where each run starts and prefix sums of run lengths; in a query, the indexes in the run holding l only count back to l (a simple series), and the rest use the prefix sums | local tests only |
 | 3750 | [Minimum Number of Flips to Reverse Binary String](../problems/3750-minimum-number-of-flips-to-reverse-binary-string/README.md) | Easy | Write n in binary, reverse that bit string, and count the positions where the two differ | local tests only |
 | 3751 | [Total Waviness of Numbers in Range I](../problems/3751-total-waviness-of-numbers-in-range-i/README.md) | Medium | The range is small: for every number, count digits that are strictly bigger or strictly smaller than both neighbours | local tests only |
+| 3752 | [Lexicographically Smallest Negated Permutation that Sums to Target](../problems/3752-lexicographically-smallest-negated-permutation-that-sums-to-target/README.md) | Medium | Negating a set S changes the sum from n(n+1)/2 to n(n+1)/2 - 2 * sum(S), so S must add up to a fixed amount; take numbers into S from n downwards while they fit (this makes the most negative numbers as big as possible), then list S's numbers negated from largest to smallest, then the rest in increasing order | local tests only |
 | 3753 | [Total Waviness of Numbers in Range II](../problems/3753-total-waviness-of-numbers-in-range-ii/README.md) | Hard | Count total waviness up to x with a digit DP that remembers the last two digits; each new digit decides whether the previous digit was a peak or a valley; the DP returns both how many numbers continue and how much waviness they add; the answer is F(num2) - F(num1 - 1) | local tests only |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](../problems/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | Easy | Join the non-zero digits into a number x, add them up, and return x times that sum | local tests only |
+| 3755 | [Find Maximum Balanced XOR Subarray Length](../problems/3755-find-maximum-balanced-xor-subarray-length/README.md) | Medium | A subarray works when its XOR is 0 and it has as many even as odd numbers; both are differences of running values, so remember the first index of each (running XOR, evens - odds) pair and measure from it | local tests only |
+| 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../problems/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Medium | Keep, for every prefix, the number formed by its non-zero digits (mod 10^9 + 7), how many non-zero digits it has, and their sum; a range's number is prefix[r] - prefix[l] * 10^(count difference), like a rolling hash | local tests only |
+| 3757 | [Number of Effective Subsequences](../problems/3757-number-of-effective-subsequences/README.md) | Hard | Removing a set lowers the total OR exactly when it takes every number that has some bit of the OR; count those sets with inclusion-exclusion over groups of bits, where a sum-over-subsets table gives how many numbers avoid a group | local tests only |
