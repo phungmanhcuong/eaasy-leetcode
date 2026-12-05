@@ -1,0 +1,73 @@
+{
+  "id": 1206,
+  "slug": "design-skiplist",
+  "title": "Design Skiplist",
+  "difficulty": "Hard",
+  "topics": [
+    "linked-list",
+    "design"
+  ],
+  "patterns": [
+    "skip-list",
+    "randomised-levels",
+    "search-path-of-predecessors",
+    "design"
+  ],
+  "signature": {
+    "classname": "Skiplist",
+    "maxbytesperline": 160000,
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "target"
+          }
+        ],
+        "name": "search",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "erase",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "skiplist",
+      "name": "Towers of forward pointers with random heights; every operation first finds, on each level, the last node smaller than the target",
+      "time": "O(log n) expected per operation",
+      "space": "O(n) expected"
+    }
+  ]
+}

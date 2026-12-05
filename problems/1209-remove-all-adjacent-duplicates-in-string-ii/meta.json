@@ -1,0 +1,39 @@
+{
+  "id": 1209,
+  "slug": "remove-all-adjacent-duplicates-in-string-ii",
+  "title": "Remove All Adjacent Duplicates in String II",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack-of-runs",
+    "cascade-removal",
+    "count-per-character"
+  ],
+  "signature": {
+    "name": "removeDuplicates",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_counts",
+      "name": "Stack of (character, run length): extend the top run or push a new one; a run that reaches k disappears",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

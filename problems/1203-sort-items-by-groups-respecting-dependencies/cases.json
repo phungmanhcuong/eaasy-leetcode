@@ -1,0 +1,15 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [8, 2, [-1, -1, 1, 0, 0, 1, 0, -1], [[], [6], [5], [6], [3, 6], [], [], []]], "expected": [6, 3, 4, 1, 5, 2, 0, 7]},
+    {"name": "example 2: a cycle between groups", "args": [8, 2, [-1, -1, 1, 0, 0, 1, 0, -1], [[], [6], [5], [6], [3], [], [4], []]], "expected": []},
+    {"name": "one item", "args": [1, 1, [-1], [[]]], "expected": [0]},
+    {"name": "no dependencies", "args": [3, 1, [0, -1, 0], [[], [], []]], "expected": [0, 2, 1]},
+    {"name": "a cycle between items", "args": [2, 1, [0, 0], [[1], [0]]], "expected": []},
+    {"name": "a dependency inside a group", "args": [3, 1, [0, 0, 0], [[2], [0], []]], "expected": [2, 0, 1]},
+    {"name": "groups must stay together", "args": [4, 2, [0, 1, 0, 1], [[], [], [1], []]], "expected": [1, 3, 0, 2]},
+    {"name": "contiguity makes it impossible", "args": [4, 2, [0, 1, 0, 1], [[1], [], [], [2]]], "expected": []},
+    {"name": "ungrouped items between groups", "args": [5, 2, [0, -1, 1, -1, 0], [[1], [2], [], [0], []]], "expected": [2, 1, 0, 4, 3]},
+    {"name": "self dependency", "args": [2, 1, [-1, -1], [[0], []]], "expected": []}
+  ]
+}

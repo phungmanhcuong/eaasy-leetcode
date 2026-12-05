@@ -1,0 +1,44 @@
+{
+  "id": 1202,
+  "slug": "smallest-string-with-swaps",
+  "title": "Smallest String With Swaps",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "sorting"
+  ],
+  "patterns": [
+    "union-find-components-of-positions",
+    "sort-within-each-component",
+    "swaps-generate-all-permutations"
+  ],
+  "signature": {
+    "name": "smallestStringWithSwaps",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "list<list<integer>>",
+        "name": "pairs"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find_and_sort_groups",
+      "name": "Union the swappable positions; inside each component sort the characters and write them back in increasing position",
+      "time": "O((n + p) * alpha(n) + n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

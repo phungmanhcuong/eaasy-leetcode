@@ -1,0 +1,34 @@
+{
+  "id": 1207,
+  "slug": "unique-number-of-occurrences",
+  "title": "Unique Number of Occurrences",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-then-compare-counts",
+    "set-of-frequencies"
+  ],
+  "signature": {
+    "name": "uniqueOccurrences",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counts_must_be_distinct",
+      "name": "Count the occurrences of every value and check that all the counts are different",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

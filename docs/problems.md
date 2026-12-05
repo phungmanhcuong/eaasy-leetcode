@@ -2,7 +2,7 @@
 
 # Problems by number
 
-929 problems solved.
+939 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -935,3 +935,13 @@
 | 1191 | [K-Concatenation Maximum Sum](../problems/1191-k-concatenation-maximum-sum/README.md) | Medium | Best subarray of two copies; if the array sum is positive, add it for each of the remaining k - 2 copies; max(best inside one copy, best suffix + best prefix + (k - 2) * max(total, 0)) | local tests only |
 | 1192 | [Critical Connections in a Network](../problems/1192-critical-connections-in-a-network/README.md) | Hard | DFS with discovery times and low-links (explicit stack): a tree edge (p, u) is a bridge iff low[u] > disc[p] | local tests only |
 | 1200 | [Minimum Absolute Difference](../problems/1200-minimum-absolute-difference/README.md) | Easy | Sort; the minimum difference is between neighbours; collect every neighbouring pair that attains it | local tests only |
+| 1201 | [Ugly Number III](../problems/1201-ugly-number-iii/README.md) | Medium | Binary search the value x; the number of multiples of a, b or c up to x comes from inclusion-exclusion with least common multiples | local tests only |
+| 1202 | [Smallest String With Swaps](../problems/1202-smallest-string-with-swaps/README.md) | Medium | Union the swappable positions; inside each component sort the characters and write them back in increasing position | local tests only |
+| 1203 | [Sort Items by Groups Respecting Dependencies](../problems/1203-sort-items-by-groups-respecting-dependencies/README.md) | Hard | Give every ungrouped item its own group; sort the groups topologically, sort the items topologically, and list each group's items in item order | local tests only |
+| 1206 | [Design Skiplist](../problems/1206-design-skiplist/README.md) | Hard | Towers of forward pointers with random heights; every operation first finds, on each level, the last node smaller than the target | local tests only |
+| 1207 | [Unique Number of Occurrences](../problems/1207-unique-number-of-occurrences/README.md) | Easy | Count the occurrences of every value and check that all the counts are different | local tests only |
+| 1208 | [Get Equal Substrings Within Budget](../problems/1208-get-equal-substrings-within-budget/README.md) | Medium | Sliding window over the per-position change costs: shrink while the total exceeds the budget | local tests only |
+| 1209 | [Remove All Adjacent Duplicates in String II](../problems/1209-remove-all-adjacent-duplicates-in-string-ii/README.md) | Medium | Stack of (character, run length): extend the top run or push a new one; a run that reaches k disappears | local tests only |
+| 1210 | [Minimum Moves to Reach Target with Rotations](../problems/1210-minimum-moves-to-reach-target-with-rotations/README.md) | Hard | BFS over (row, column of the tail, orientation) with four kinds of moves | local tests only |
+| 1217 | [Minimum Cost to Move Chips to The Same Position](../problems/1217-minimum-cost-to-move-chips-to-the-same-position/README.md) | Easy | Moving by 2 is free, so all chips of one parity can be gathered at no cost; pay 1 for each chip of the smaller parity class | local tests only |
+| 1218 | [Longest Arithmetic Subsequence of Given Difference](../problems/1218-longest-arithmetic-subsequence-of-given-difference/README.md) | Medium | One pass with a map: the best chain ending with value x is one longer than the best chain ending with x - difference | local tests only |

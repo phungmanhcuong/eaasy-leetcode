@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcd", "bcdf", 3], "expected": 3},
+    {"name": "example 2", "args": ["abcd", "cdef", 3], "expected": 1},
+    {"name": "example 3: budget zero", "args": ["abcd", "acde", 0], "expected": 1},
+    {"name": "identical strings", "args": ["abc", "abc", 0], "expected": 3},
+    {"name": "nothing affordable", "args": ["a", "z", 5], "expected": 0},
+    {"name": "everything affordable", "args": ["abc", "bcd", 10], "expected": 3},
+    {"name": "an expensive position splits the string", "args": ["aaaza", "aaaaa", 2], "expected": 3},
+    {"name": "the best window is at the end", "args": ["zzabc", "aaabc", 1], "expected": 3},
+    {"name": "costs in both directions", "args": ["krrgw", "zjxss", 19], "expected": 2}
+  ]
+}

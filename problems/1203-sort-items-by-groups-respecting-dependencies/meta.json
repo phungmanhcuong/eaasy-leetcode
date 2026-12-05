@@ -1,0 +1,50 @@
+{
+  "id": 1203,
+  "slug": "sort-items-by-groups-respecting-dependencies",
+  "title": "Sort Items by Groups Respecting Dependencies",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "two-level-topological-sort",
+    "items-and-groups",
+    "kahn-algorithm"
+  ],
+  "signature": {
+    "name": "sortItems",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer[]",
+        "name": "group"
+      },
+      {
+        "type": "list<list<integer>>",
+        "name": "beforeItems"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_topological_sorts",
+      "name": "Give every ungrouped item its own group; sort the groups topologically, sort the items topologically, and list each group's items in item order",
+      "time": "O(n + m + edges)",
+      "space": "O(n + m + edges)"
+    }
+  ]
+}

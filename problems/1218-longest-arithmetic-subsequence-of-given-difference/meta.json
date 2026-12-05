@@ -1,0 +1,40 @@
+{
+  "id": 1218,
+  "slug": "longest-arithmetic-subsequence-of-given-difference",
+  "title": "Longest Arithmetic Subsequence of Given Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-keyed-by-last-value",
+    "hash-map-of-chain-lengths",
+    "fixed-step-chain"
+  ],
+  "signature": {
+    "name": "longestSubsequence",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "difference"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chain_length_by_value",
+      "name": "One pass with a map: the best chain ending with value x is one longer than the best chain ending with x - difference",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

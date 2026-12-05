@@ -1,0 +1,53 @@
+{
+  "id": 1201,
+  "slug": "ugly-number-iii",
+  "title": "Ugly Number III",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search",
+    "combinatorics",
+    "number-theory",
+    "least-common-multiple",
+    "euclidean-algorithm",
+    "greatest-common-divisor",
+    "inclusion-exclusion-principle"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "inclusion-exclusion-with-lcm",
+    "count-multiples-up-to-x"
+  ],
+  "signature": {
+    "name": "nthUglyNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_with_inclusion_exclusion",
+      "name": "Binary search the value x; the number of multiples of a, b or c up to x comes from inclusion-exclusion with least common multiples",
+      "time": "O(log(max answer))",
+      "space": "O(1)"
+    }
+  ]
+}

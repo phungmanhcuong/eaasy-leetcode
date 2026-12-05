@@ -1,0 +1,36 @@
+{
+  "id": 1210,
+  "slug": "minimum-moves-to-reach-target-with-rotations",
+  "title": "Minimum Moves to Reach Target with Rotations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-with-orientation-state",
+    "shortest-path-on-configurations",
+    "rigid-body-moves"
+  ],
+  "signature": {
+    "name": "minimumMoves",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_position_and_orientation",
+      "name": "BFS over (row, column of the tail, orientation) with four kinds of moves",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

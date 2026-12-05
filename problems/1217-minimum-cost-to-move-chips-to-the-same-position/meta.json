@@ -1,0 +1,35 @@
+{
+  "id": 1217,
+  "slug": "minimum-cost-to-move-chips-to-the-same-position",
+  "title": "Minimum Cost to Move Chips to The Same Position",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "parity-classes",
+    "free-moves-within-a-class"
+  ],
+  "signature": {
+    "name": "minCostToMoveChips",
+    "params": [
+      {
+        "name": "position",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_parities",
+      "name": "Moving by 2 is free, so all chips of one parity can be gathered at no cost; pay 1 for each chip of the smaller parity class",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

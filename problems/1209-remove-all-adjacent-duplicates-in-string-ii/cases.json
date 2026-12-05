@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1: nothing to remove", "args": ["abcd", 2], "expected": "abcd"},
+    {"name": "example 2", "args": ["deeedbbcccbdaa", 3], "expected": "aa"},
+    {"name": "example 3", "args": ["pbbcggttciiippooaais", 2], "expected": "ps"},
+    {"name": "everything cancels", "args": ["aaa", 3], "expected": ""},
+    {"name": "a run longer than k leaves a remainder", "args": ["aaaa", 3], "expected": "a"},
+    {"name": "two full groups in one run", "args": ["aaaaaa", 3], "expected": ""},
+    {"name": "a cascade joins runs across a removed group", "args": ["abbbaa", 3], "expected": ""},
+    {"name": "one letter", "args": ["z", 2], "expected": "z"},
+    {"name": "k larger than every run", "args": ["aabbcc", 3], "expected": "aabbcc"}
+  ]
+}
