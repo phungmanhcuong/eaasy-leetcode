@@ -1,0 +1,41 @@
+{
+  "id": 1703,
+  "slug": "minimum-adjacent-swaps-for-k-consecutive-ones",
+  "title": "Minimum Adjacent Swaps for K Consecutive Ones",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "gather-around-the-median",
+    "shifted-positions",
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "median_window",
+      "name": "Take the positions of the ones and subtract their index (so 'side by side' becomes 'equal'); for every k consecutive ones, the cheapest gathering point is their median; prefix sums give each window's cost in O(1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

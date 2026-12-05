@@ -1,0 +1,39 @@
+{
+  "id": 1700,
+  "slug": "number-of-students-unable-to-eat-lunch",
+  "title": "Number of Students Unable to Eat Lunch",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "stack",
+    "queue",
+    "simulation"
+  ],
+  "patterns": [
+    "count-preferences"
+  ],
+  "signature": {
+    "name": "countStudents",
+    "params": [
+      {
+        "name": "students",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "sandwiches"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_wishes",
+      "name": "Only the counts of each preference matter; serve sandwiches from the top while someone still wants the top one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

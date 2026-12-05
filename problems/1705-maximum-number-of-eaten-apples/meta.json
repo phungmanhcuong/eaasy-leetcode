@@ -1,0 +1,38 @@
+{
+  "id": 1705,
+  "slug": "maximum-number-of-eaten-apples",
+  "title": "Maximum Number of Eaten Apples",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "eat-the-one-that-rots-first"
+  ],
+  "signature": {
+    "name": "eatenApples",
+    "params": [
+      {
+        "name": "apples",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "days"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_by_rot_day",
+      "name": "Keep the apples you have in a min-heap by the day they rot; each day add the new apples, throw away rotten ones, and eat one from the batch that rots soonest",
+      "time": "O((n + days) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

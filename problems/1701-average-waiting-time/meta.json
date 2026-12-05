@@ -1,0 +1,33 @@
+{
+  "id": 1701,
+  "slug": "average-waiting-time",
+  "title": "Average Waiting Time",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-a-single-server"
+  ],
+  "signature": {
+    "name": "averageWaitingTime",
+    "params": [
+      {
+        "name": "customers",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chef_clock",
+      "name": "Keep the time the chef becomes free; each customer starts at max(arrival, that time) and waits until their order is done",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

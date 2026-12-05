@@ -1,0 +1,33 @@
+{
+  "id": 1702,
+  "slug": "maximum-binary-string-after-change",
+  "title": "Maximum Binary String After Change",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "what-the-operations-can-reach"
+  ],
+  "signature": {
+    "name": "maximumBinaryString",
+    "params": [
+      {
+        "name": "binary",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_zero_left",
+      "name": "Ones before the first zero stay; all the zeros can be gathered and turned into ones except one, which ends at position first_zero + zeros - 1",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

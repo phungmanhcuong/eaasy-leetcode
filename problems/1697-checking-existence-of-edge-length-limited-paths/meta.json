@@ -1,0 +1,45 @@
+{
+  "id": 1697,
+  "slug": "checking-existence-of-edge-length-limited-paths",
+  "title": "Checking Existence of Edge Length Limited Paths",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "union-find",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "offline-queries-sorted-by-limit",
+    "union-find"
+  ],
+  "signature": {
+    "name": "distanceLimitedPathsExist",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edgeList"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "offline_union",
+      "name": "Sort the queries by their limit and the edges by length; for each query, first join every edge shorter than its limit, then check whether the two nodes are in the same group",
+      "time": "O((E + Q) log + (E + Q) α(n))",
+      "space": "O(n + Q)"
+    }
+  ]
+}

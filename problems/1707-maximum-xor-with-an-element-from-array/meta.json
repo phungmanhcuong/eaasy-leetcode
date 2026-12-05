@@ -1,0 +1,39 @@
+{
+  "id": 1707,
+  "slug": "maximum-xor-with-an-element-from-array",
+  "title": "Maximum XOR With an Element From Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "trie"
+  ],
+  "patterns": [
+    "offline-queries-sorted-by-limit",
+    "binary-trie-for-max-xor"
+  ],
+  "signature": {
+    "name": "maximizeXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "offline_trie",
+      "name": "Sort the numbers and the queries by their limit; insert numbers up to each limit into a bit trie, then walk the trie taking the opposite bit whenever possible",
+      "time": "O((n + q) * 30 + sort)",
+      "space": "O(n * 30)"
+    }
+  ]
+}

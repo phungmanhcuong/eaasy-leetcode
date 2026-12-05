@@ -1,0 +1,34 @@
+{
+  "id": 1706,
+  "slug": "where-will-the-ball-fall",
+  "title": "Where Will the Ball Fall",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-each-ball"
+  ],
+  "signature": {
+    "name": "findBall",
+    "params": [
+      {
+        "type": "integer[][]",
+        "name": "grid"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "drop_each_ball",
+      "name": "Drop each ball row by row: a board sends it right (1) or left (-1); it gets stuck at a wall or a V shape",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

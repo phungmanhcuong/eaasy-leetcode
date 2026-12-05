@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1302 problems solved.
+1314 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1308,3 +1308,15 @@
 | 1694 | [Reformat Phone Number](../problems/1694-reformat-phone-number/README.md) | Easy | Keep only the digits; take blocks of 3 while more than 4 digits remain; finish with 2 + 2 for four digits, or one block of 2 or 3 | local tests only |
 | 1695 | [Maximum Erasure Value](../problems/1695-maximum-erasure-value/README.md) | Medium | Grow a window to the right; when a value repeats, shrink from the left until it is unique again; track the largest window sum | local tests only |
 | 1696 | [Jump Game VI](../problems/1696-jump-game-vi/README.md) | Medium | best[i] = nums[i] + the best of the previous k positions; a decreasing deque gives that maximum in O(1) | local tests only |
+| 1697 | [Checking Existence of Edge Length Limited Paths](../problems/1697-checking-existence-of-edge-length-limited-paths/README.md) | Hard | Sort the queries by their limit and the edges by length; for each query, first join every edge shorter than its limit, then check whether the two nodes are in the same group | local tests only |
+| 1700 | [Number of Students Unable to Eat Lunch](../problems/1700-number-of-students-unable-to-eat-lunch/README.md) | Easy | Only the counts of each preference matter; serve sandwiches from the top while someone still wants the top one | local tests only |
+| 1701 | [Average Waiting Time](../problems/1701-average-waiting-time/README.md) | Medium | Keep the time the chef becomes free; each customer starts at max(arrival, that time) and waits until their order is done | local tests only |
+| 1702 | [Maximum Binary String After Change](../problems/1702-maximum-binary-string-after-change/README.md) | Medium | Ones before the first zero stay; all the zeros can be gathered and turned into ones except one, which ends at position first_zero + zeros - 1 | local tests only |
+| 1703 | [Minimum Adjacent Swaps for K Consecutive Ones](../problems/1703-minimum-adjacent-swaps-for-k-consecutive-ones/README.md) | Hard | Take the positions of the ones and subtract their index (so 'side by side' becomes 'equal'); for every k consecutive ones, the cheapest gathering point is their median; prefix sums give each window's cost in O(1) | local tests only |
+| 1704 | [Determine if String Halves Are Alike](../problems/1704-determine-if-string-halves-are-alike/README.md) | Easy | Count vowels in the first half and in the second half and compare | local tests only |
+| 1705 | [Maximum Number of Eaten Apples](../problems/1705-maximum-number-of-eaten-apples/README.md) | Medium | Keep the apples you have in a min-heap by the day they rot; each day add the new apples, throw away rotten ones, and eat one from the batch that rots soonest | local tests only |
+| 1706 | [Where Will the Ball Fall](../problems/1706-where-will-the-ball-fall/README.md) | Medium | Drop each ball row by row: a board sends it right (1) or left (-1); it gets stuck at a wall or a V shape | local tests only |
+| 1707 | [Maximum XOR With an Element From Array](../problems/1707-maximum-xor-with-an-element-from-array/README.md) | Hard | Sort the numbers and the queries by their limit; insert numbers up to each limit into a bit trie, then walk the trie taking the opposite bit whenever possible | local tests only |
+| 1710 | [Maximum Units on a Truck](../problems/1710-maximum-units-on-a-truck/README.md) | Easy | Load the box types with the most units per box first, until the truck is full | local tests only |
+| 1711 | [Count Good Meals](../problems/1711-count-good-meals/README.md) | Medium | For each dish, look up how many earlier dishes complete it to each power of two (up to 2^21) | local tests only |
+| 1712 | [Ways to Split Array Into Three Subarrays](../problems/1712-ways-to-split-array-into-three-subarrays/README.md) | Medium | For each end of the left part, the middle part's end must lie in a range found by two binary searches on the prefix sums | local tests only |

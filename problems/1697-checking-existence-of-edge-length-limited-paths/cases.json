@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, [[0, 1, 2], [1, 2, 4], [2, 0, 8], [1, 0, 16]], [[0, 1, 2], [0, 2, 5]]], "expected": [false, true]},
+    {"name": "example 2", "args": [5, [[0, 1, 10], [1, 2, 5], [2, 3, 9], [3, 4, 13]], [[0, 4, 14], [1, 4, 13]]], "expected": [true, false]},
+    {"name": "no edges", "args": [2, [], [[0, 1, 100]]], "expected": [false]},
+    {"name": "limit is strict", "args": [2, [[0, 1, 5]], [[0, 1, 5], [0, 1, 6]]], "expected": [false, true]}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1710,
+  "slug": "maximum-units-on-a-truck",
+  "title": "Maximum Units on a Truck",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-best-value-first"
+  ],
+  "signature": {
+    "name": "maximumUnits",
+    "params": [
+      {
+        "name": "boxTypes",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "truckSize"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "most_units_first",
+      "name": "Load the box types with the most units per box first, until the truck is full",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

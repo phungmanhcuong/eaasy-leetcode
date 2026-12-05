@@ -1,0 +1,33 @@
+{
+  "id": 1711,
+  "slug": "count-good-meals",
+  "title": "Count Good Meals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "two-sum-against-each-power-of-two"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "deliciousness",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "powers_of_two",
+      "name": "For each dish, look up how many earlier dishes complete it to each power of two (up to 2^21)",
+      "time": "O(22 * n)",
+      "space": "O(n)"
+    }
+  ]
+}

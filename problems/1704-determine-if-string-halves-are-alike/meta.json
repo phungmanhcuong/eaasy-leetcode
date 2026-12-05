@@ -1,0 +1,33 @@
+{
+  "id": 1704,
+  "slug": "determine-if-string-halves-are-alike",
+  "title": "Determine if String Halves Are Alike",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-in-each-half"
+  ],
+  "signature": {
+    "name": "halvesAreAlike",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "vowel_halves",
+      "name": "Count vowels in the first half and in the second half and compare",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

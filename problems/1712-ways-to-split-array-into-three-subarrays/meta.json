@@ -1,0 +1,35 @@
+{
+  "id": 1712,
+  "slug": "ways-to-split-array-into-three-subarrays",
+  "title": "Ways to Split Array Into Three Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-and-binary-search-for-a-range"
+  ],
+  "signature": {
+    "name": "waysToSplit",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_middle",
+      "name": "For each end of the left part, the middle part's end must lie in a range found by two binary searches on the prefix sums",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
