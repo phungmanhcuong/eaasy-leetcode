@@ -2,7 +2,7 @@
 
 # Problems by number
 
-601 problems solved.
+611 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -607,3 +607,13 @@
 | 787 | [Cheapest Flights Within K Stops](../problems/0787-cheapest-flights-within-k-stops/README.md) | Medium | k + 1 rounds of Bellman-Ford, each round relaxing from a copy of the previous round; Dijkstra over (cost, city, flights used), revisiting a city only with fewer flights | local tests only |
 | 788 | [Rotated Digits](../problems/0788-rotated-digits/README.md) | Medium | Test the digits of every number: none of 3, 4, 7 and at least one of 2, 5, 6, 9; The state of x follows from the state of x / 10 and the last digit | local tests only |
 | 789 | [Escape The Ghosts](../problems/0789-escape-the-ghosts/README.md) | Medium | You escape exactly when you are strictly closer to the target than every ghost | local tests only |
+| 790 | [Domino and Tromino Tiling](../problems/0790-domino-and-tromino-tiling/README.md) | Medium | DP with two states per column: fully covered, and covered with one cell sticking out; The collapsed recurrence f(n) = 2 f(n-1) + f(n-3) | local tests only |
+| 791 | [Custom Sort String](../problems/0791-custom-sort-string/README.md) | Medium | Count the letters of s; emit them in the order given, then the letters that the order does not mention; Sort the letters of s by their position in the order | local tests only |
+| 792 | [Number of Matching Subsequences](../problems/0792-number-of-matching-subsequences/README.md) | Medium | Bucket every word by the letter it waits for; one pass over s advances the words in the matching bucket; Index the positions of each letter in s; match each word by jumping with binary search | local tests only |
+| 793 | [Preimage Size of Factorial Zeroes Function](../problems/0793-preimage-size-of-factorial-zeroes-function/README.md) | Hard | Binary search the smallest x with at least k trailing zeros; the answer is 5 if it has exactly k, else 0; Count of x with zeros(x) <= k minus count with zeros(x) <= k - 1 | local tests only |
+| 794 | [Valid Tic-Tac-Toe State](../problems/0794-valid-tic-tac-toe-state/README.md) | Medium | Check the piece counts and who may have won, by the turn order; Generate every board reachable in a real game and look the given one up | local tests only |
+| 795 | [Number of Subarrays with Bounded Maximum](../problems/0795-number-of-subarrays-with-bounded-maximum/README.md) | Medium | One pass tracking the last element greater than right and the last element at least left; Count subarrays with maximum <= right and subtract those with maximum <= left - 1 | local tests only |
+| 796 | [Rotate String](../problems/0796-rotate-string/README.md) | Easy | Same length, and goal occurs in s + s; Compare goal with each of the n rotations | local tests only |
+| 797 | [All Paths From Source to Target](../problems/0797-all-paths-from-source-to-target/README.md) | Medium | Depth-first search with one shared path: append, recurse, remove; Queue of partial paths, each extended by every next node | local tests only |
+| 798 | [Smallest Rotation with Highest Score](../problems/0798-smallest-rotation-with-highest-score/README.md) | Hard | Each element loses its point on one interval of rotations; mark the interval starts in a difference array; Compute the score of every rotation directly | local tests only |
+| 799 | [Champagne Tower](../problems/0799-champagne-tower/README.md) | Medium | Track the amount that arrives at every glass; what exceeds one cup is split between the two glasses below; The same with a single row updated from right to left | local tests only |

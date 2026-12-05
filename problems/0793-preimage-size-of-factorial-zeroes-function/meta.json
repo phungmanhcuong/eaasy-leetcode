@@ -1,0 +1,41 @@
+{
+  "id": 793,
+  "slug": "preimage-size-of-factorial-zeroes-function",
+  "title": "Preimage Size of Factorial Zeroes Function",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-monotone-function",
+    "trailing-zeros-of-factorial",
+    "answer-is-0-or-5"
+  ],
+  "signature": {
+    "name": "preimageSizeFZF",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_then_check",
+      "name": "Binary search the smallest x with at least k trailing zeros; the answer is 5 if it has exactly k, else 0",
+      "time": "O(log^2 k)",
+      "space": "O(1)"
+    },
+    {
+      "file": "difference_of_bounds",
+      "name": "Count of x with zeros(x) <= k minus count with zeros(x) <= k - 1",
+      "time": "O(log^2 k)",
+      "space": "O(1)"
+    }
+  ]
+}

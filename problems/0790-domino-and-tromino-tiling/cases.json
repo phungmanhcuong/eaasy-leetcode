@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3], "expected": 5},
+    {"name": "example 2", "args": [1], "expected": 1},
+    {"name": "two columns", "args": [2], "expected": 2},
+    {"name": "four columns", "args": [4], "expected": 11},
+    {"name": "five columns", "args": [5], "expected": 24},
+    {"name": "six columns", "args": [6], "expected": 53},
+    {"name": "seven columns", "args": [7], "expected": 117},
+    {"name": "thirty columns", "args": [30], "expected": 312342182},
+    {"name": "largest input", "args": [1000], "expected": 979232805}
+  ]
+}

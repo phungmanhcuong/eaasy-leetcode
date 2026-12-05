@@ -1,0 +1,49 @@
+{
+  "id": 795,
+  "slug": "number-of-subarrays-with-bounded-maximum",
+  "title": "Number of Subarrays with Bounded Maximum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "count-subarrays-by-right-end",
+    "at-most-minus-at-most",
+    "last-position-markers"
+  ],
+  "signature": {
+    "name": "numSubarrayBoundedMax",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "left",
+        "type": "integer"
+      },
+      {
+        "name": "right",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_positions",
+      "name": "One pass tracking the last element greater than right and the last element at least left",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "at_most_difference",
+      "name": "Count subarrays with maximum <= right and subtract those with maximum <= left - 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

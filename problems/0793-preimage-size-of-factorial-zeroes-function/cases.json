@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [0], "expected": 5},
+    {"name": "example 2: skipped at 25!", "args": [5], "expected": 0},
+    {"name": "example 3", "args": [3], "expected": 5},
+    {"name": "one zero", "args": [1], "expected": 5},
+    {"name": "six zeros", "args": [6], "expected": 5},
+    {"name": "largest input", "args": [1000000000], "expected": 5},
+    {"name": "skipped at 50!", "args": [11], "expected": 0},
+    {"name": "skipped at 125! (two values are skipped)", "args": [30], "expected": 0},
+    {"name": "the other value skipped at 125!", "args": [29], "expected": 0},
+    {"name": "just after a skip", "args": [31], "expected": 5},
+    {"name": "four zeros", "args": [4], "expected": 5}
+  ]
+}

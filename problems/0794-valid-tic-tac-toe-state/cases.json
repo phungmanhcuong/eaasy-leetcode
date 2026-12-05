@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1: O cannot move first", "args": [["O  ", "   ", "   "]], "expected": false},
+    {"name": "example 2: X moved twice in a row", "args": [["XOX", " X ", "   "]], "expected": false},
+    {"name": "example 3", "args": [["XOX", "O O", "XOX"]], "expected": true},
+    {"name": "both players have three in a row", "args": [["XXX", "   ", "OOO"]], "expected": false},
+    {"name": "empty board", "args": [["   ", "   ", "   "]], "expected": true},
+    {"name": "X wins with one more piece", "args": [["XXX", "OO ", "   "]], "expected": true},
+    {"name": "O wins with equal counts", "args": [["OOO", "XX ", "X  "]], "expected": true},
+    {"name": "X has won but O moved afterwards", "args": [["XXX", "OO ", "O  "]], "expected": false},
+    {"name": "both win in columns", "args": [["XO ", "XO ", "XO "]], "expected": false},
+    {"name": "O has won but X moved afterwards", "args": [["OOO", "XX ", "XX "]], "expected": false},
+    {"name": "X wins with two lines at once on the last move", "args": [["XOX", "OXO", "XOX"]], "expected": true},
+    {"name": "too many X", "args": [["XX ", "   ", "   "]], "expected": false},
+    {"name": "a full board without a winner", "args": [["XOX", "XOO", "OXX"]], "expected": true}
+  ]
+}

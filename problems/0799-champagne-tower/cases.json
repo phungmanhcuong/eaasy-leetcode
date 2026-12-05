@@ -1,0 +1,16 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [1, 1, 1], "expected": 0.0},
+    {"name": "example 2", "args": [2, 1, 1], "expected": 0.5},
+    {"name": "example 3: far more than needed", "args": [100000009, 33, 17], "expected": 1.0},
+    {"name": "nothing poured", "args": [0, 0, 0], "expected": 0.0},
+    {"name": "exactly one cup", "args": [1, 0, 0], "expected": 1.0},
+    {"name": "edge glass of the third row", "args": [4, 2, 0], "expected": 0.25},
+    {"name": "middle glass of the third row", "args": [4, 2, 1], "expected": 0.5},
+    {"name": "the middle fills first", "args": [6, 2, 1], "expected": 1.0},
+    {"name": "seventh row", "args": [25, 6, 1], "expected": 0.1875},
+    {"name": "the top glass with plenty poured", "args": [1000, 0, 0], "expected": 1.0},
+    {"name": "a row that the champagne does not reach", "args": [3, 5, 2], "expected": 0.0}
+  ]
+}

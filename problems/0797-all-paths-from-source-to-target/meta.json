@@ -1,0 +1,44 @@
+{
+  "id": 797,
+  "slug": "all-paths-from-source-to-target",
+  "title": "All Paths From Source to Target",
+  "difficulty": "Medium",
+  "topics": [
+    "backtracking",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "dfs-backtracking-on-a-dag",
+    "enumerate-all-paths",
+    "path-copy-on-arrival"
+  ],
+  "signature": {
+    "name": "allPathsSourceTarget",
+    "params": [
+      {
+        "name": "graph",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_backtracking",
+      "name": "Depth-first search with one shared path: append, recurse, remove",
+      "time": "O(2^n * n)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "bfs_of_partial_paths",
+      "name": "Queue of partial paths, each extended by every next node",
+      "time": "O(2^n * n)",
+      "space": "O(2^n * n)"
+    }
+  ]
+}

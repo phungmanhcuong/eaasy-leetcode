@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcde", "cdeab"], "expected": true},
+    {"name": "example 2", "args": ["abcde", "abced"], "expected": false},
+    {"name": "one letter", "args": ["a", "a"], "expected": true},
+    {"name": "two letters swapped", "args": ["ab", "ba"], "expected": true},
+    {"name": "different lengths", "args": ["aa", "a"], "expected": false},
+    {"name": "rotation by zero", "args": ["abc", "abc"], "expected": true},
+    {"name": "repeated letters", "args": ["bbbacddceeb", "ceebbbbacdd"], "expected": true},
+    {"name": "a reversal is not a rotation", "args": ["abcd", "dcba"], "expected": false},
+    {"name": "goal occurs in s + s but is shorter", "args": ["abcabc", "bca"], "expected": false}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 790,
+  "slug": "domino-and-tromino-tiling",
+  "title": "Domino and Tromino Tiling",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "tiling-dp",
+    "profile-states",
+    "linear-recurrence"
+  ],
+  "signature": {
+    "name": "numTilings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "full_and_partial_states",
+      "name": "DP with two states per column: fully covered, and covered with one cell sticking out",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "single_recurrence",
+      "name": "The collapsed recurrence f(n) = 2 f(n-1) + f(n-3)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

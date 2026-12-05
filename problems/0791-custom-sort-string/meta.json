@@ -1,0 +1,46 @@
+{
+  "id": 791,
+  "slug": "custom-sort-string",
+  "title": "Custom Sort String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "counting-sort-by-custom-order",
+    "sort-with-rank-key",
+    "permutation-with-constraint"
+  ],
+  "signature": {
+    "name": "customSortString",
+    "params": [
+      {
+        "name": "order",
+        "type": "string"
+      },
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_emit",
+      "name": "Count the letters of s; emit them in the order given, then the letters that the order does not mention",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sort_by_rank",
+      "name": "Sort the letters of s by their position in the order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

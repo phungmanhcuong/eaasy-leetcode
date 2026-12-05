@@ -1,0 +1,41 @@
+{
+  "id": 794,
+  "slug": "valid-tic-tac-toe-state",
+  "title": "Valid Tic-Tac-Toe State",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "rule-validation",
+    "counting-and-win-detection",
+    "reachable-state-enumeration"
+  ],
+  "signature": {
+    "name": "validTicTacToe",
+    "params": [
+      {
+        "name": "board",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_win_rules",
+      "name": "Check the piece counts and who may have won, by the turn order",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "enumerate_reachable_boards",
+      "name": "Generate every board reachable in a real game and look the given one up",
+      "time": "O(number of reachable boards) once",
+      "space": "O(number of reachable boards)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 798,
+  "slug": "smallest-rotation-with-highest-score",
+  "title": "Smallest Rotation with Highest Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array-over-rotations",
+    "interval-contribution-per-element",
+    "circular-shift"
+  ],
+  "signature": {
+    "name": "bestRotation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_array",
+      "name": "Each element loses its point on one interval of rotations; mark the interval starts in a difference array",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "score_every_rotation",
+      "name": "Compute the score of every rotation directly",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

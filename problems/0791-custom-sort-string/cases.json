@@ -1,0 +1,69 @@
+{
+  "check": "custom",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "cba",
+        "abcd"
+      ],
+      "expected": "cbad"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "bcafg",
+        "abcd"
+      ],
+      "expected": "bcad"
+    },
+    {
+      "name": "repeated letters",
+      "args": [
+        "abc",
+        "cccbbbaaa"
+      ],
+      "expected": "aaabbbccc"
+    },
+    {
+      "name": "a letter twice",
+      "args": [
+        "kqep",
+        "pekeq"
+      ],
+      "expected": "kqeep"
+    },
+    {
+      "name": "only one ordered letter",
+      "args": [
+        "z",
+        "abcz"
+      ],
+      "expected": "zabc"
+    },
+    {
+      "name": "no letter of s is in the order",
+      "args": [
+        "abc",
+        "xyz"
+      ],
+      "expected": "xyz"
+    },
+    {
+      "name": "one letter",
+      "args": [
+        "a",
+        "a"
+      ],
+      "expected": "a"
+    },
+    {
+      "name": "a long string, four ordered letters",
+      "args": [
+        "hucw",
+        "utzoampdgkalexslxoqfkdjoczajxtuhqyxvlfatmptqdsochtdzgypsfkgqwbgqbcamdqnqztaqhqanirikahtmalzqjjxtqfnh"
+      ],
+      "expected": "hhhhhuucccwaaaaaaaaabbdddddeffffggggiijjjjkkkkllllmmmmnnnoooopppqqqqqqqqqqqrsssttttttttvxxxxxyyzzzzz"
+    }
+  ]
+}

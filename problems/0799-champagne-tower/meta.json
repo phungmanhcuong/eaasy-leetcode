@@ -1,0 +1,48 @@
+{
+  "id": 799,
+  "slug": "champagne-tower",
+  "title": "Champagne Tower",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "simulation-row-by-row",
+    "pascal-triangle-like-dp",
+    "overflow-propagation"
+  ],
+  "signature": {
+    "name": "champagneTower",
+    "params": [
+      {
+        "name": "poured",
+        "type": "integer"
+      },
+      {
+        "name": "query_row",
+        "type": "integer"
+      },
+      {
+        "name": "query_glass",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_rows",
+      "name": "Track the amount that arrives at every glass; what exceeds one cup is split between the two glasses below",
+      "time": "O(row^2)",
+      "space": "O(row^2)"
+    },
+    {
+      "file": "one_row_in_place",
+      "name": "The same with a single row updated from right to left",
+      "time": "O(row^2)",
+      "space": "O(row)"
+    }
+  ]
+}

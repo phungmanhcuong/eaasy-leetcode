@@ -17,6 +17,9 @@ All notable changes to this project are documented here. The format follows
   tolerance of 7 % over 10,000 expected draws per outcome.
 - Problems 401 to 600: all 148 free algorithm problems in that range (N-ary and quad trees, a multilevel list,
   codecs and eight randomised designs through adapters).
+- Problems 601 to 800: all 150 free algorithm problems in that range (570 solution files, 1,466 cases):
+  interval and calendar designs, tries, shortest paths, parsers (Lisp expressions, polynomials, chemical
+  formulas), and constructive problems checked by property instead of by one expected output.
 - Adapters for problems whose input is not a plain value (cycles, shared tails, random pointers, graphs, `next`
   pointers); see `docs/cases-format.md`.
 - `tools/review_packet.py`: builds a review prompt for a set of problems, optionally with planted errors to

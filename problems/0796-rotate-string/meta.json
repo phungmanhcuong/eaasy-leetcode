@@ -1,0 +1,44 @@
+{
+  "id": 796,
+  "slug": "rotate-string",
+  "title": "Rotate String",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "string-matching"
+  ],
+  "patterns": [
+    "rotation-is-substring-of-doubled-string",
+    "string-search"
+  ],
+  "signature": {
+    "name": "rotateString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "goal",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "doubled_string_contains",
+      "name": "Same length, and goal occurs in s + s",
+      "time": "O(n) with a linear search (O(n^2) naive)",
+      "space": "O(n)"
+    },
+    {
+      "file": "try_every_rotation",
+      "name": "Compare goal with each of the n rotations",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

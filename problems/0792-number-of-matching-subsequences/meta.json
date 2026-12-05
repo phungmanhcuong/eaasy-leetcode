@@ -1,0 +1,50 @@
+{
+  "id": 792,
+  "slug": "number-of-matching-subsequences",
+  "title": "Number of Matching Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "binary-search",
+    "dynamic-programming",
+    "trie",
+    "sorting"
+  ],
+  "patterns": [
+    "many-patterns-one-text",
+    "waiting-lists-by-next-character",
+    "binary-search-on-positions"
+  ],
+  "signature": {
+    "name": "numMatchingSubseq",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "waiting_buckets",
+      "name": "Bucket every word by the letter it waits for; one pass over s advances the words in the matching bucket",
+      "time": "O(|s| + total length of the words)",
+      "space": "O(number of words)"
+    },
+    {
+      "file": "positions_binary_search",
+      "name": "Index the positions of each letter in s; match each word by jumping with binary search",
+      "time": "O(|s| + total length * log |s|)",
+      "space": "O(|s|)"
+    }
+  ]
+}

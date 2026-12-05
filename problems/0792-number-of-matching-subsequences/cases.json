@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcde", ["a", "bb", "acd", "ace"]], "expected": 3},
+    {"name": "example 2", "args": ["dsahjpjauf", ["ahjpjau", "ja", "ahbwzgqnuk", "tnmlanowax"]], "expected": 2},
+    {"name": "duplicate words count separately", "args": ["a", ["a", "a", "b"]], "expected": 2},
+    {"name": "more copies of a letter than s has", "args": ["aaa", ["a", "aa", "aaa", "aaaa"]], "expected": 3},
+    {"name": "order matters", "args": ["abcabc", ["cba", "acb", "bca", "ccc"]], "expected": 2},
+    {"name": "no word matches", "args": ["xyz", ["a", "zy", "xx"]], "expected": 0},
+    {"name": "the whole string", "args": ["leetcode", ["leetcode", "lcd", "ee", "edoc"]], "expected": 3},
+    {"name": "many equal words", "args": ["abab", ["ab", "ab", "ab", "ba", "bb", "aa"]], "expected": 6}
+  ]
+}
