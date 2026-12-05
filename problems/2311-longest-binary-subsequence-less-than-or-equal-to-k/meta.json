@@ -1,0 +1,39 @@
+{
+  "id": 2311,
+  "slug": "longest-binary-subsequence-less-than-or-equal-to-k",
+  "title": "Longest Binary Subsequence Less Than or Equal to K",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "memoization"
+  ],
+  "patterns": [
+    "greedy-take-cheap-bits-first"
+  ],
+  "signature": {
+    "name": "longestSubsequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zeros_and_low_ones",
+      "name": "Every 0 can be kept (it never adds value); then take 1s from the right end while the value stays at most k, since 1s further right add less",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

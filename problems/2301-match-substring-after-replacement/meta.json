@@ -1,0 +1,43 @@
+{
+  "id": 2301,
+  "slug": "match-substring-after-replacement",
+  "title": "Match Substring After Replacement",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "string-matching"
+  ],
+  "patterns": [
+    "check-every-start-with-a-lookup-table"
+  ],
+  "signature": {
+    "name": "matchReplacement",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "sub"
+      },
+      {
+        "type": "character[][]",
+        "name": "mappings"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "allowed_table",
+      "name": "Store which letter swaps are allowed in a table; try every start in s and check each letter of sub: equal, or an allowed swap",
+      "time": "O(n * m)",
+      "space": "O(1)"
+    }
+  ]
+}

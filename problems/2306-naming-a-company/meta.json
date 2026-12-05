@@ -1,0 +1,36 @@
+{
+  "id": 2306,
+  "slug": "naming-a-company",
+  "title": "Naming a Company",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "group-by-first-letter-and-count-overlaps"
+  ],
+  "signature": {
+    "name": "distinctNames",
+    "params": [
+      {
+        "name": "ideas",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_groups",
+      "name": "Group the words by first letter, keeping the rest of each word; for two first letters a and b, a swap works for suffixes that are in a's group but not b's, and the other way round; add 2 * (only in a) * (only in b) for every pair of letters",
+      "time": "O(n * L + 26^2 * n)",
+      "space": "O(n * L)"
+    }
+  ]
+}

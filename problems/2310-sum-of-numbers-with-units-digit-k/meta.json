@@ -1,0 +1,39 @@
+{
+  "id": 2310,
+  "slug": "sum-of-numbers-with-units-digit-k",
+  "title": "Sum of Numbers With Units Digit K",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "greedy",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-small-counts"
+  ],
+  "signature": {
+    "name": "minimumNumbers",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_last_digit",
+      "name": "Only the last digits matter: with c numbers, their sum ends in the last digit of c * k, and the rest can be made up with tens; try c = 1..10 (the last digits repeat after 10) and check c * k <= num",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

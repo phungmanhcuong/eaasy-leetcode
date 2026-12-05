@@ -1,0 +1,37 @@
+{
+  "id": 2303,
+  "slug": "calculate-amount-paid-in-taxes",
+  "title": "Calculate Amount Paid in Taxes",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "walk-the-brackets"
+  ],
+  "signature": {
+    "name": "calculateTax",
+    "params": [
+      {
+        "name": "brackets",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "income"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bracket_by_bracket",
+      "name": "Go through the brackets in order; the income between the previous upper bound and this one (capped at the income) is taxed at this bracket's percent",
+      "time": "O(brackets)",
+      "space": "O(1)"
+    }
+  ]
+}

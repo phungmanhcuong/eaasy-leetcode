@@ -1,0 +1,40 @@
+{
+  "id": 2305,
+  "slug": "fair-distribution-of-cookies",
+  "title": "Fair Distribution of Cookies",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "backtracking-with-pruning"
+  ],
+  "signature": {
+    "name": "distributeCookies",
+    "params": [
+      {
+        "name": "cookies",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "assign_bags",
+      "name": "Give the bags out one by one to each child (at most 8 bags), keeping the best unfairness found; stop a branch once a child already has more than the best; skip children with the same total so equal branches are not repeated",
+      "time": "O(k^n) worst case, much less with pruning",
+      "space": "O(n + k)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2312,
+  "slug": "selling-pieces-of-wood",
+  "title": "Selling Pieces of Wood",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "dp-over-rectangle-sizes"
+  ],
+  "signature": {
+    "name": "sellingWood",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "prices"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_per_size",
+      "name": "best[h][w] = most money for an h x w piece: sell it as is (if there is a price), or cut it once horizontally or vertically and add the best of the two parts",
+      "time": "O(m * n * (m + n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

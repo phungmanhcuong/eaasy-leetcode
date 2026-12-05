@@ -1,0 +1,38 @@
+{
+  "id": 2304,
+  "slug": "minimum-path-cost-in-a-grid",
+  "title": "Minimum Path Cost in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-row-by-row"
+  ],
+  "signature": {
+    "name": "minPathCost",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "moveCost"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_dp",
+      "name": "cost[c] = cheapest path ending at column c of the current row; for the next row, try coming from every column of this row, paying the move cost plus the new cell's value",
+      "time": "O(m * n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

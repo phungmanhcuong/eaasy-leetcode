@@ -1,0 +1,39 @@
+{
+  "id": 2302,
+  "slug": "count-subarrays-with-score-less-than-k",
+  "title": "Count Subarrays With Score Less Than K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-count-subarrays"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window",
+      "name": "Numbers are positive, so a window's score only grows when it gets wider; for each right end, shrink from the left until sum * length < k; every start in the window gives a good subarray",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

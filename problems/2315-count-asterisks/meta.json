@@ -1,0 +1,32 @@
+{
+  "id": 2315,
+  "slug": "count-asterisks",
+  "title": "Count Asterisks",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "toggle-a-flag"
+  ],
+  "signature": {
+    "name": "countAsterisks",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inside_flag",
+      "name": "Walk the string with a flag that flips at every '|'; count the '*' while the flag says we are outside a pair",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

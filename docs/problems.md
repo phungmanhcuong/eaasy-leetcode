@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1766 problems solved.
+1778 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1772,3 +1772,15 @@
 | 2296 | [Design a Text Editor](../problems/2296-design-a-text-editor/README.md) | Hard | Keep the text left of the cursor and the text right of it (stored backwards) as two stacks; typing and deleting touch only the left stack, and moving the cursor moves letters between the stacks | local tests only |
 | 2299 | [Strong Password Checker II](../problems/2299-strong-password-checker-ii/README.md) | Easy | Check each rule in turn: length at least 8, a lowercase letter, an uppercase letter, a digit, a special character, and no two equal characters next to each other | local tests only |
 | 2300 | [Successful Pairs of Spells and Potions](../problems/2300-successful-pairs-of-spells-and-potions/README.md) | Medium | Sort the potions; for each spell, the strong enough potions are those at least ceil(success / spell): binary search where they start | local tests only |
+| 2301 | [Match Substring After Replacement](../problems/2301-match-substring-after-replacement/README.md) | Hard | Store which letter swaps are allowed in a table; try every start in s and check each letter of sub: equal, or an allowed swap | local tests only |
+| 2302 | [Count Subarrays With Score Less Than K](../problems/2302-count-subarrays-with-score-less-than-k/README.md) | Hard | Numbers are positive, so a window's score only grows when it gets wider; for each right end, shrink from the left until sum * length < k; every start in the window gives a good subarray | local tests only |
+| 2303 | [Calculate Amount Paid in Taxes](../problems/2303-calculate-amount-paid-in-taxes/README.md) | Easy | Go through the brackets in order; the income between the previous upper bound and this one (capped at the income) is taxed at this bracket's percent | local tests only |
+| 2304 | [Minimum Path Cost in a Grid](../problems/2304-minimum-path-cost-in-a-grid/README.md) | Medium | cost[c] = cheapest path ending at column c of the current row; for the next row, try coming from every column of this row, paying the move cost plus the new cell's value | local tests only |
+| 2305 | [Fair Distribution of Cookies](../problems/2305-fair-distribution-of-cookies/README.md) | Medium | Give the bags out one by one to each child (at most 8 bags), keeping the best unfairness found; stop a branch once a child already has more than the best; skip children with the same total so equal branches are not repeated | local tests only |
+| 2306 | [Naming a Company](../problems/2306-naming-a-company/README.md) | Hard | Group the words by first letter, keeping the rest of each word; for two first letters a and b, a swap works for suffixes that are in a's group but not b's, and the other way round; add 2 * (only in a) * (only in b) for every pair of letters | local tests only |
+| 2309 | [Greatest English Letter in Upper and Lower Case](../problems/2309-greatest-english-letter-in-upper-and-lower-case/README.md) | Easy | Record which letters appear; go from Z down to A and return the first letter that appears in both cases | local tests only |
+| 2310 | [Sum of Numbers With Units Digit K](../problems/2310-sum-of-numbers-with-units-digit-k/README.md) | Medium | Only the last digits matter: with c numbers, their sum ends in the last digit of c * k, and the rest can be made up with tens; try c = 1..10 (the last digits repeat after 10) and check c * k <= num | local tests only |
+| 2311 | [Longest Binary Subsequence Less Than or Equal to K](../problems/2311-longest-binary-subsequence-less-than-or-equal-to-k/README.md) | Medium | Every 0 can be kept (it never adds value); then take 1s from the right end while the value stays at most k, since 1s further right add less | local tests only |
+| 2312 | [Selling Pieces of Wood](../problems/2312-selling-pieces-of-wood/README.md) | Hard | best[h][w] = most money for an h x w piece: sell it as is (if there is a price), or cut it once horizontally or vertically and add the best of the two parts | local tests only |
+| 2315 | [Count Asterisks](../problems/2315-count-asterisks/README.md) | Easy | Walk the string with a flag that flips at every '|'; count the '*' while the flag says we are outside a pair | local tests only |
+| 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](../problems/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/README.md) | Medium | Find the size of each connected group (union-find); a node can't reach anyone outside its own group, so add up size * (nodes in groups already counted) as you go | local tests only |
