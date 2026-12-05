@@ -1,0 +1,36 @@
+{
+  "id": 3627,
+  "slug": "maximum-median-sum-of-subsequences-of-size-3",
+  "title": "Maximum Median Sum of Subsequences of Size 3",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting",
+    "game-theory"
+  ],
+  "patterns": [
+    "greedy-after-sorting"
+  ],
+  "signature": {
+    "name": "maximumMedianSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "every_second_large",
+      "name": "Sort from big to small; each group of 3 needs one number bigger than its median and can use the smallest number as the third, so the medians are the 2nd, 4th, 6th, ... largest numbers, n / 3 of them",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

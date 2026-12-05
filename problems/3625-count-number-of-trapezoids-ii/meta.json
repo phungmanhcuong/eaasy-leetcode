@@ -1,0 +1,35 @@
+{
+  "id": 3625,
+  "slug": "count-number-of-trapezoids-ii",
+  "title": "Count Number of Trapezoids II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "count-by-slope"
+  ],
+  "signature": {
+    "name": "countTrapezoids",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parallel_segments",
+      "name": "Every pair of points is a segment; a trapezoid is two parallel segments on different lines, so count pairs with the same slope minus pairs on the same line; parallelograms are counted twice, so subtract them once: they are pairs of segments with the same midpoint (as diagonals) that are not on the same line",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

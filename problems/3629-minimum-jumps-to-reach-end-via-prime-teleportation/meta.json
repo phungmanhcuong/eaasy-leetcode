@@ -1,0 +1,36 @@
+{
+  "id": 3629,
+  "slug": "minimum-jumps-to-reach-end-via-prime-teleportation",
+  "title": "Minimum Jumps to Reach End via Prime Teleportation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "breadth-first-search",
+    "number-theory"
+  ],
+  "patterns": [
+    "bfs-with-teleports"
+  ],
+  "signature": {
+    "name": "minJumps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_by_prime",
+      "name": "BFS over indexes with steps to i - 1 and i + 1; from a prime value p you may also jump to every index whose value p divides; do that only the first time p is used (later uses cannot be shorter), using lists of indexes per prime factor",
+      "time": "O(n log V + V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

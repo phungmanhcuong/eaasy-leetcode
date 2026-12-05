@@ -1,0 +1,36 @@
+{
+  "id": 3630,
+  "slug": "partition-array-for-maximum-xor-and-and",
+  "title": "Partition Array for Maximum XOR and AND",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "subsets-plus-xor-basis"
+  ],
+  "signature": {
+    "name": "maximizeXorAndXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "and_set_then_basis",
+      "name": "Try every set B for the AND part; the rest R (XOR T) splits into A and C with XOR(A) + XOR(C) = T + 2 * (XOR(A) with T's bits cleared), so find the largest XOR of R's numbers restricted to the bits where T is 0, using a linear basis",
+      "time": "O(2^n * n * B)",
+      "space": "O(2^n)"
+    }
+  ]
+}

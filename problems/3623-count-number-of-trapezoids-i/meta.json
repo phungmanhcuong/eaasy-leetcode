@@ -1,0 +1,35 @@
+{
+  "id": 3623,
+  "slug": "count-number-of-trapezoids-i",
+  "title": "Count Number of Trapezoids I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "count-pairs-of-groups"
+  ],
+  "signature": {
+    "name": "countTrapezoids",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_per_row",
+      "name": "Group the points by height; a trapezoid takes 2 points from one height and 2 from another, so add up (pairs at height a) * (pairs at height b) over all pairs of heights, using a running sum",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

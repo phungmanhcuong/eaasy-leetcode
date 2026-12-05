@@ -1,0 +1,35 @@
+{
+  "id": 3628,
+  "slug": "maximum-number-of-subsequences-after-one-inserting",
+  "title": "Maximum Number of Subsequences After One Inserting",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "count-subsequences"
+  ],
+  "signature": {
+    "name": "numOfSubsequences",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_insert",
+      "name": "Count 'LCT' subsequences with running counts; then try the three useful inserts: an 'L' at the very start adds the number of 'CT' pairs, a 'T' at the very end adds the number of 'LC' pairs, and a 'C' at the best spot adds (L's before) * (T's after)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

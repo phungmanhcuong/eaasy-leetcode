@@ -1,0 +1,39 @@
+{
+  "id": 3624,
+  "slug": "number-of-integers-with-popcount-depth-equal-to-k-ii",
+  "title": "Number of Integers With Popcount-Depth Equal to K II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "fenwick-per-class"
+  ],
+  "signature": {
+    "name": "popcountDepth",
+    "params": [
+      {
+        "name": "nums",
+        "type": "long[]"
+      },
+      {
+        "type": "long[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "depth_fenwicks",
+      "name": "Each number has a small popcount depth (0 to 5 matter); keep one Fenwick tree per depth over the positions; a count query reads one tree, and an update moves a position from its old depth's tree to the new one",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

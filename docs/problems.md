@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2742 problems solved.
+2749 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2748,3 +2748,10 @@
 | 3620 | [Network Recovery Pathways](../problems/3620-network-recovery-pathways/README.md) | Hard | Binary search the path score X; keep only edges costing at least X between online nodes; in that DAG, the cheapest path from 0 to n - 1 (found in topological order) must cost at most k | local tests only |
 | 3621 | [Number of Integers With Popcount-Depth Equal to K I](../problems/3621-number-of-integers-with-popcount-depth-equal-to-k-i/README.md) | Hard | A number's depth is 1 + the depth of its bit count (and 1 has depth 0), so for each bit count c whose depth is k - 1, count the numbers up to n with exactly c set bits (combinatorics on n's bits); k = 1 must leave out the number 1 itself | local tests only |
 | 3622 | [Check Divisibility by Digit Sum and Product](../problems/3622-check-divisibility-by-digit-sum-and-product/README.md) | Easy | Add up the digits and multiply them, then check whether n is divisible by their sum | local tests only |
+| 3623 | [Count Number of Trapezoids I](../problems/3623-count-number-of-trapezoids-i/README.md) | Medium | Group the points by height; a trapezoid takes 2 points from one height and 2 from another, so add up (pairs at height a) * (pairs at height b) over all pairs of heights, using a running sum | local tests only |
+| 3624 | [Number of Integers With Popcount-Depth Equal to K II](../problems/3624-number-of-integers-with-popcount-depth-equal-to-k-ii/README.md) | Hard | Each number has a small popcount depth (0 to 5 matter); keep one Fenwick tree per depth over the positions; a count query reads one tree, and an update moves a position from its old depth's tree to the new one | local tests only |
+| 3625 | [Count Number of Trapezoids II](../problems/3625-count-number-of-trapezoids-ii/README.md) | Hard | Every pair of points is a segment; a trapezoid is two parallel segments on different lines, so count pairs with the same slope minus pairs on the same line; parallelograms are counted twice, so subtract them once: they are pairs of segments with the same midpoint (as diagonals) that are not on the same line | local tests only |
+| 3627 | [Maximum Median Sum of Subsequences of Size 3](../problems/3627-maximum-median-sum-of-subsequences-of-size-3/README.md) | Medium | Sort from big to small; each group of 3 needs one number bigger than its median and can use the smallest number as the third, so the medians are the 2nd, 4th, 6th, ... largest numbers, n / 3 of them | local tests only |
+| 3628 | [Maximum Number of Subsequences After One Inserting](../problems/3628-maximum-number-of-subsequences-after-one-inserting/README.md) | Medium | Count 'LCT' subsequences with running counts; then try the three useful inserts: an 'L' at the very start adds the number of 'CT' pairs, a 'T' at the very end adds the number of 'LC' pairs, and a 'C' at the best spot adds (L's before) * (T's after) | local tests only |
+| 3629 | [Minimum Jumps to Reach End via Prime Teleportation](../problems/3629-minimum-jumps-to-reach-end-via-prime-teleportation/README.md) | Medium | BFS over indexes with steps to i - 1 and i + 1; from a prime value p you may also jump to every index whose value p divides; do that only the first time p is used (later uses cannot be shorter), using lists of indexes per prime factor | local tests only |
+| 3630 | [Partition Array for Maximum XOR and AND](../problems/3630-partition-array-for-maximum-xor-and-and/README.md) | Hard | Try every set B for the AND part; the rest R (XOR T) splits into A and C with XOR(A) + XOR(C) = T + 2 * (XOR(A) with T's bits cleared), so find the largest XOR of R's numbers restricted to the bits where T is 0, using a linear basis | local tests only |
