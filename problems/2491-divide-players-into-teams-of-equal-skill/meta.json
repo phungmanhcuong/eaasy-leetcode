@@ -1,0 +1,35 @@
+{
+  "id": 2491,
+  "slug": "divide-players-into-teams-of-equal-skill",
+  "title": "Divide Players Into Teams of Equal Skill",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-pair-ends"
+  ],
+  "signature": {
+    "name": "dividePlayers",
+    "params": [
+      {
+        "name": "skill",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_ends",
+      "name": "Every team must have skill total / (n / 2); after sorting, the weakest must team with the strongest, and so on inwards; fail if any pair has the wrong sum, otherwise add up the products",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

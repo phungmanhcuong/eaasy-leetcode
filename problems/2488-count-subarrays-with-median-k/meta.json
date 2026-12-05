@@ -1,0 +1,38 @@
+{
+  "id": 2488,
+  "slug": "count-subarrays-with-median-k",
+  "title": "Count Subarrays With Median K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "balance-counting-around-a-point"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_counts",
+      "name": "Count bigger as +1 and smaller as -1; a subarray containing k has median k when its balance is 0 (odd length) or 1 (even length); count the balances of all left extensions, then match each right extension",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

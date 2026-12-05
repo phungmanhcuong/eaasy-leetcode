@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1914 problems solved.
+1926 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1920,3 +1920,15 @@
 | 2483 | [Minimum Penalty for a Shop](../problems/2483-minimum-penalty-for-a-shop/README.md) | Medium | Start with closing at hour 0 (penalty = number of Y's); moving the closing hour past a Y lowers the penalty by 1, past an N raises it by 1; keep the earliest hour with the smallest penalty | local tests only |
 | 2484 | [Count Palindromic Subsequences](../problems/2484-count-palindromic-subsequences/README.md) | Hard | A palindrome of length 5 is ab?ba; for each middle position, multiply how many 'ab' subsequences are on its left by how many 'ba' are on its right, for all 100 digit pairs; keep those pair counts with running tables | local tests only |
 | 2485 | [Find the Pivot Integer](../problems/2485-find-the-pivot-integer/README.md) | Easy | 1 + ... + x = x + ... + n means x^2 = n(n + 1) / 2; check whether that number is a perfect square | local tests only |
+| 2486 | [Append Characters to String to Make Subsequence](../problems/2486-append-characters-to-string-to-make-subsequence/README.md) | Medium | Walk s and match as much of t as possible from its start (a subsequence); the letters of t not matched must be added at the end | local tests only |
+| 2487 | [Remove Nodes From Linked List](../problems/2487-remove-nodes-from-linked-list/README.md) | Medium | Keep a stack of kept nodes whose values never increase; a new node removes every smaller node before it; finally link the stack's nodes in order | local tests only |
+| 2488 | [Count Subarrays With Median K](../problems/2488-count-subarrays-with-median-k/README.md) | Hard | Count bigger as +1 and smaller as -1; a subarray containing k has median k when its balance is 0 (odd length) or 1 (even length); count the balances of all left extensions, then match each right extension | local tests only |
+| 2490 | [Circular Sentence](../problems/2490-circular-sentence/README.md) | Easy | Every space joins two words: the letters on both sides must match; and the last letter must match the first | local tests only |
+| 2491 | [Divide Players Into Teams of Equal Skill](../problems/2491-divide-players-into-teams-of-equal-skill/README.md) | Medium | Every team must have skill total / (n / 2); after sorting, the weakest must team with the strongest, and so on inwards; fail if any pair has the wrong sum, otherwise add up the products | local tests only |
+| 2492 | [Minimum Score of a Path Between Two Cities](../problems/2492-minimum-score-of-a-path-between-two-cities/README.md) | Medium | A path may repeat roads, so it can visit any road in the part of the map that city 1 belongs to (city n is in it too); the answer is the smallest road weight in that part | local tests only |
+| 2493 | [Divide Nodes Into the Maximum Number of Groups](../problems/2493-divide-nodes-into-the-maximum-number-of-groups/README.md) | Hard | Groups must alternate along every edge, so each connected part must be bipartite (no odd cycle, else -1); a part's best group count is the most BFS levels from any of its nodes; add the parts | local tests only |
+| 2496 | [Maximum Value of a String in an Array](../problems/2496-maximum-value-of-a-string-in-an-array/README.md) | Easy | A string of digits only is worth its number; anything else is worth its length; take the largest | local tests only |
+| 2497 | [Maximum Star Sum of a Graph](../problems/2497-maximum-star-sum-of-a-graph/README.md) | Medium | A star is a centre plus up to k of its neighbours; for each centre, add its value and its k biggest positive neighbour values; take the best centre | local tests only |
+| 2498 | [Frog Jump II](../problems/2498-frog-jump-ii/README.md) | Medium | Go out on the stones at even places and come back on the odd ones (or the reverse); then the longest jump is the biggest gap between stones two apart | local tests only |
+| 2499 | [Minimum Total Cost to Make Arrays Unequal](../problems/2499-minimum-total-cost-to-make-arrays-unequal/README.md) | Hard | Positions where nums1 equals nums2 must be swapped, and they can be swapped among themselves for the sum of their indexes, unless one value fills more than half of them; then add the cheapest other positions that hold neither value of that kind, or return -1 | local tests only |
+| 2500 | [Delete Greatest Value in Each Row](../problems/2500-delete-greatest-value-in-each-row/README.md) | Easy | Each round removes every row's current largest; sorting each row lines those up in columns, so the answer is the sum of each column's maximum | local tests only |

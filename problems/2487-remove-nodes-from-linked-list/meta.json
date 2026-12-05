@@ -1,0 +1,35 @@
+{
+  "id": 2487,
+  "slug": "remove-nodes-from-linked-list",
+  "title": "Remove Nodes From Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "stack",
+    "recursion",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-on-a-list"
+  ],
+  "signature": {
+    "name": "removeNodes",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "decreasing_stack",
+      "name": "Keep a stack of kept nodes whose values never increase; a new node removes every smaller node before it; finally link the stack's nodes in order",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

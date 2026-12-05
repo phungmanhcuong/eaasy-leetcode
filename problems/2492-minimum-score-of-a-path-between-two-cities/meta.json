@@ -1,0 +1,39 @@
+{
+  "id": 2492,
+  "slug": "minimum-score-of-a-path-between-two-cities",
+  "title": "Minimum Score of a Path Between Two Cities",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "smallest-edge-in-a-component"
+  ],
+  "signature": {
+    "name": "minScore",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "roads"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "component_min_edge",
+      "name": "A path may repeat roads, so it can visit any road in the part of the map that city 1 belongs to (city n is in it too); the answer is the smallest road weight in that part",
+      "time": "O(n + E)",
+      "space": "O(n + E)"
+    }
+  ]
+}

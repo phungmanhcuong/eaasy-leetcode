@@ -1,0 +1,36 @@
+{
+  "id": 2500,
+  "slug": "delete-greatest-value-in-each-row",
+  "title": "Delete Greatest Value in Each Row",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "sort-rows-then-columns"
+  ],
+  "signature": {
+    "name": "deleteGreatestValue",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_columns",
+      "name": "Each round removes every row's current largest; sorting each row lines those up in columns, so the answer is the sum of each column's maximum",
+      "time": "O(m * n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

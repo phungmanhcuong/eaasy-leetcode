@@ -1,0 +1,39 @@
+{
+  "id": 2493,
+  "slug": "divide-nodes-into-the-maximum-number-of-groups",
+  "title": "Divide Nodes Into the Maximum Number of Groups",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "bipartite-check-plus-bfs-depth"
+  ],
+  "signature": {
+    "name": "magnificentSets",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_from_every_node",
+      "name": "Groups must alternate along every edge, so each connected part must be bipartite (no odd cycle, else -1); a part's best group count is the most BFS levels from any of its nodes; add the parts",
+      "time": "O(n * (n + E))",
+      "space": "O(n + E)"
+    }
+  ]
+}

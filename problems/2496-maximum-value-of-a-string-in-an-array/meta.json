@@ -1,0 +1,33 @@
+{
+  "id": 2496,
+  "slug": "maximum-value-of-a-string-in-an-array",
+  "title": "Maximum Value of a String in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "value-by-rule"
+  ],
+  "signature": {
+    "name": "maximumValue",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_rule",
+      "name": "A string of digits only is worth its number; anything else is worth its length; take the largest",
+      "time": "O(total length)",
+      "space": "O(1)"
+    }
+  ]
+}

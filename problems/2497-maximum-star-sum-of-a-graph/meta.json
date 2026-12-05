@@ -1,0 +1,44 @@
+{
+  "id": 2497,
+  "slug": "maximum-star-sum-of-a-graph",
+  "title": "Maximum Star Sum of a Graph",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "graph",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "top-k-per-node"
+  ],
+  "signature": {
+    "name": "maxStarSum",
+    "params": [
+      {
+        "name": "vals",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_neighbours",
+      "name": "A star is a centre plus up to k of its neighbours; for each centre, add its value and its k biggest positive neighbour values; take the best centre",
+      "time": "O(n + E log E)",
+      "space": "O(n + E)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2490,
+  "slug": "circular-sentence",
+  "title": "Circular Sentence",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "check-neighbours"
+  ],
+  "signature": {
+    "name": "isCircularSentence",
+    "params": [
+      {
+        "name": "sentence",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_joins",
+      "name": "Every space joins two words: the letters on both sides must match; and the last letter must match the first",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
