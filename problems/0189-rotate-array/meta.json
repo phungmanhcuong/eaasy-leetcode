@@ -1,0 +1,55 @@
+{
+  "id": 189,
+  "slug": "rotate-array",
+  "title": "Rotate Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "two-pointers"
+  ],
+  "patterns": [
+    "three-reversals",
+    "cyclic-replacement",
+    "in-place-array"
+  ],
+  "signature": {
+    "name": "rotate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_reversals",
+      "name": "Three reversals",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "cyclic_replacement",
+      "name": "Follow the cycles",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "extra_array",
+      "name": "Copy through a second array",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

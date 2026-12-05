@@ -1,0 +1,88 @@
+{
+  "id": 146,
+  "slug": "lru-cache",
+  "title": "LRU Cache",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "design",
+    "doubly-linked-list"
+  ],
+  "patterns": [
+    "hash-map-plus-linked-list",
+    "design",
+    "ordered-map"
+  ],
+  "signature": {
+    "classname": "LRUCache",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "capacity"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "get",
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "name": "put",
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          },
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_map_linked_list",
+      "name": "Hash map + doubly linked list, written out",
+      "time": "O(1) per call",
+      "space": "O(capacity)"
+    },
+    {
+      "file": "ordered_map",
+      "name": "The library's ordered map",
+      "time": "O(1) per call",
+      "space": "O(capacity)"
+    }
+  ]
+}

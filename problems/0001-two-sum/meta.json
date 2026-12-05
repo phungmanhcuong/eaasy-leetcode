@@ -1,0 +1,52 @@
+{
+  "id": 1,
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "hash-map-lookup",
+    "two-pointers"
+  ],
+  "signature": {
+    "name": "twoSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]",
+      "size": 2
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "hash_map",
+      "name": "Hash map, one pass",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort, then two pointers",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Brute force, every pair",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

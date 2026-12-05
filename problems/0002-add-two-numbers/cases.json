@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 4, 3], [5, 6, 4]], "expected": [7, 0, 8]},
+    {"name": "example 2, zeros", "args": [[0], [0]], "expected": [0]},
+    {"name": "example 3, carry runs past the end", "args": [[9, 9, 9, 9, 9, 9, 9], [9, 9, 9, 9]], "expected": [8, 9, 9, 9, 0, 0, 0, 1]},
+    {"name": "different lengths", "args": [[1], [9, 9]], "expected": [0, 0, 1]},
+    {"name": "final carry only", "args": [[5], [5]], "expected": [0, 1]},
+    {"name": "no carry", "args": [[1, 2, 3], [4, 5, 6]], "expected": [5, 7, 9]}
+  ]
+}

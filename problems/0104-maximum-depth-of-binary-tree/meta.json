@@ -1,0 +1,48 @@
+{
+  "id": 104,
+  "slug": "maximum-depth-of-binary-tree",
+  "title": "Maximum Depth of Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-bottom-up",
+    "bfs-by-level"
+  ],
+  "signature": {
+    "name": "maxDepth",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion: 1 + deeper side",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "bfs_levels",
+      "name": "Breadth-first, count the levels",
+      "time": "O(n)",
+      "space": "O(w), the widest level"
+    },
+    {
+      "file": "dfs_stack",
+      "name": "Depth-first with an explicit stack",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

@@ -1,29 +1,9 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-securitysdk.log
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-nbproject/private/
 build/
-nbbuild/
-dist/
-nbdist/
-application-local.properties
-antx.properties.local
-dependency-reduced-pom.xml
-
+__pycache__/
+*.pyc
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
 .env
-postgres-data

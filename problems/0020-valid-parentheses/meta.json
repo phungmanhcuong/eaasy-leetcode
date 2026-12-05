@@ -1,0 +1,41 @@
+{
+  "id": 20,
+  "slug": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "stack",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "stack",
+    "matching-pairs"
+  ],
+  "signature": {
+    "name": "isValid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "Stack of expected closers",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "replace_pairs",
+      "name": "Remove inner pairs until nothing changes",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

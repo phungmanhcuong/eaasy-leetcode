@@ -1,0 +1,44 @@
+{
+  "id": 15,
+  "slug": "3sum",
+  "title": "3Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-two-pointers",
+    "k-sum",
+    "skip-duplicates"
+  ],
+  "signature": {
+    "name": "threeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "colsize": 3,
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort, fix one value, two pointers",
+      "time": "O(n^2)",
+      "space": "O(log n) to O(n) for the sort"
+    },
+    {
+      "file": "hash_set",
+      "name": "Fix one value, hash set for the pair",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

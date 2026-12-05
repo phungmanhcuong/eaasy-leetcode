@@ -1,0 +1,12 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[2, 7, 11, 15], 9], "expected": [0, 1]},
+    {"name": "example 2", "args": [[3, 2, 4], 6], "expected": [1, 2]},
+    {"name": "example 3, equal values", "args": [[3, 3], 6], "expected": [0, 1]},
+    {"name": "negative numbers", "args": [[-1, -2, -3, -4, -5], -8], "expected": [2, 4]},
+    {"name": "zero target", "args": [[0, 4, 3, 0], 0], "expected": [0, 3]},
+    {"name": "half of target appears once", "args": [[3, 2, 4, 9], 6], "expected": [1, 2]},
+    {"name": "large values", "args": [[1000000000, -1000000000, 999999999, 1], 1000000000], "expected": [2, 3]}
+  ]
+}

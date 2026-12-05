@@ -1,0 +1,49 @@
+{
+  "id": 2,
+  "slug": "add-two-numbers",
+  "title": "Add Two Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "math",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "dummy-head",
+    "digit-by-digit-arithmetic"
+  ],
+  "signature": {
+    "name": "addTwoNumbers",
+    "params": [
+      {
+        "name": "l1",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "l2",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "One pass with a carry",
+      "time": "O(max(m, n))",
+      "space": "O(1) extra"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion with a carry",
+      "time": "O(max(m, n))",
+      "space": "O(max(m, n)) stack"
+    }
+  ]
+}

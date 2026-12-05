@@ -1,0 +1,62 @@
+{
+  "id": 26,
+  "slug": "remove-duplicates-from-sorted-array",
+  "title": "Remove Duplicates from Sorted Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pointers-read-write",
+    "in-place-compaction"
+  ],
+  "signature": {
+    "name": "removeDuplicates",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "output": {
+      "paramindex": 0,
+      "size": "ret"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "c",
+      "csharp",
+      "javascript",
+      "ruby",
+      "swift",
+      "golang",
+      "python3",
+      "scala",
+      "kotlin",
+      "rust",
+      "php",
+      "typescript",
+      "dart"
+    ]
+  },
+  "approaches": [
+    {
+      "file": "read_write",
+      "name": "Read pointer and write pointer",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "keep_at_most_k",
+      "name": "General form: keep at most k copies",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

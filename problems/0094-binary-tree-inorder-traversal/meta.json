@@ -1,0 +1,50 @@
+{
+  "id": 94,
+  "slug": "binary-tree-inorder-traversal",
+  "title": "Binary Tree Inorder Traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-traversal",
+    "explicit-stack",
+    "morris-traversal"
+  ],
+  "signature": {
+    "name": "inorderTraversal",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "iterative_stack",
+      "name": "Loop with an explicit stack",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "morris",
+      "name": "Morris traversal (threads, no stack)",
+      "time": "O(n)",
+      "space": "O(1) extra"
+    }
+  ]
+}

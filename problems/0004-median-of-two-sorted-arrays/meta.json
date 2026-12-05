@@ -1,0 +1,52 @@
+{
+  "id": 4,
+  "slug": "median-of-two-sorted-arrays",
+  "title": "Median of Two Sorted Arrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer"
+  ],
+  "patterns": [
+    "binary-search-on-partition",
+    "merge",
+    "k-th-of-two-sorted"
+  ],
+  "signature": {
+    "name": "findMedianSortedArrays",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "partition_binary_search",
+      "name": "Binary search on the cut of the shorter array",
+      "time": "O(log min(m, n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "kth_element",
+      "name": "k-th element, dropping k/2 per step",
+      "time": "O(log(m + n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "merge_to_middle",
+      "name": "Merge until the middle",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}
