@@ -1,0 +1,42 @@
+{
+  "id": 3845,
+  "slug": "maximum-subarray-xor-with-bounded-range",
+  "title": "Maximum Subarray XOR with Bounded Range",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "trie",
+    "queue",
+    "sliding-window",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "sliding-window-with-xor-trie"
+  ],
+  "signature": {
+    "name": "maxXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_trie",
+      "name": "For each right end, the valid left ends form a window that only moves right (deques give the window's max and min); a subarray's XOR is P[r + 1] ^ P[l], so keep the prefix XORs of the window's left ends in a binary trie with counts and ask it for the best partner",
+      "time": "O(n * 15)",
+      "space": "O(n * 15)"
+    }
+  ]
+}

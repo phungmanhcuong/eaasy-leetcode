@@ -1,0 +1,38 @@
+{
+  "id": 3849,
+  "slug": "maximum-bitwise-xor-after-rearrangement",
+  "title": "Maximum Bitwise XOR After Rearrangement",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "greedy-from-the-top-bit"
+  ],
+  "signature": {
+    "name": "maximumXor",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_bits",
+      "name": "Count the ones and zeros of t; going from the left, give each position the bit that makes the XOR 1 (the opposite of s's bit) while any is left, otherwise the other bit",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3847,
+  "slug": "find-the-score-difference-in-a-game",
+  "title": "Find the Score Difference in a Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "scoreDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_turns",
+      "name": "Track who is active; before each game, swap on an odd score and swap again on every 6th game; add the score to the active player",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

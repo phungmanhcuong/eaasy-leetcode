@@ -1,0 +1,35 @@
+{
+  "id": 3842,
+  "slug": "toggle-light-bulbs",
+  "title": "Toggle Light Bulbs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "simulation"
+  ],
+  "patterns": [
+    "parity-count"
+  ],
+  "signature": {
+    "name": "toggleLightBulbs",
+    "params": [
+      {
+        "name": "bulbs",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "toggle_array",
+      "name": "Flip a boolean per bulb for each press, then list the bulbs left on",
+      "time": "O(n + 100)",
+      "space": "O(100)"
+    }
+  ]
+}

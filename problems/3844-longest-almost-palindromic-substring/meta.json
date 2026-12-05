@@ -1,0 +1,34 @@
+{
+  "id": 3844,
+  "slug": "longest-almost-palindromic-substring",
+  "title": "Longest Almost-Palindromic Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "expand-around-center"
+  ],
+  "signature": {
+    "name": "almostPalindromic",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expand_with_one_skip",
+      "name": "From every center, grow a palindrome; where it first stops, skip one character on the left or on the right and keep growing; the longest result over all centers is the answer",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

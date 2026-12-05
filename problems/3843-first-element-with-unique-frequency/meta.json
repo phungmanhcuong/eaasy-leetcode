@@ -1,0 +1,34 @@
+{
+  "id": 3843,
+  "slug": "first-element-with-unique-frequency",
+  "title": "First Element with Unique Frequency",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-of-counts"
+  ],
+  "signature": {
+    "name": "firstUniqueFreq",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "frequency_of_frequency",
+      "name": "Count each value, then count how many values share each count; return the first value (left to right) whose count no other value has",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

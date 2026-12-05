@@ -1,0 +1,33 @@
+{
+  "id": 3848,
+  "slug": "check-digitorial-permutation",
+  "title": "Check Digitorial Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "invariant-under-reordering"
+  ],
+  "signature": {
+    "name": "isDigitorialPermutation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_digit_multisets",
+      "name": "The sum of digit factorials is the same for every reordering of n; so compute it once and check whether it uses exactly the same digits as n",
+      "time": "O(digits log digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

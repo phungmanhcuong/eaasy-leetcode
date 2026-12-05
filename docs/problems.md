@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2920 problems solved.
+2928 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2926,3 +2926,11 @@
 | 3838 | [Weighted Word Mapping](../problems/3838-weighted-word-mapping/README.md) | Easy | Add up each word's letter weights, take the sum mod 26, and map 0 to 'z', 1 to 'y', ..., 25 to 'a' | local tests only |
 | 3839 | [Number of Prefix Connected Groups](../problems/3839-number-of-prefix-connected-groups/README.md) | Medium | Words with the same first k letters form one group; count the words per prefix (skipping words shorter than k) and count the prefixes shared by at least two words | local tests only |
 | 3840 | [House Robber V](../problems/3840-house-robber-v/README.md) | Medium | Track the best total when house i is robbed and when it is skipped; robbing i may follow a robbed i - 1 only if their colours differ | local tests only |
+| 3841 | [Palindromic Path Queries in a Tree](../problems/3841-palindromic-path-queries-in-a-tree/README.md) | Hard | A path can be rearranged into a palindrome when at most one letter appears an odd number of times; keep for each node the odd/even letter mask of the root-to-node path; a path's mask is mask(u) ^ mask(v) ^ letter(lca); an update flips one letter for a whole subtree, which is a range XOR on the Euler tour (Fenwick tree) | local tests only |
+| 3842 | [Toggle Light Bulbs](../problems/3842-toggle-light-bulbs/README.md) | Easy | Flip a boolean per bulb for each press, then list the bulbs left on | local tests only |
+| 3843 | [First Element with Unique Frequency](../problems/3843-first-element-with-unique-frequency/README.md) | Medium | Count each value, then count how many values share each count; return the first value (left to right) whose count no other value has | local tests only |
+| 3844 | [Longest Almost-Palindromic Substring](../problems/3844-longest-almost-palindromic-substring/README.md) | Medium | From every center, grow a palindrome; where it first stops, skip one character on the left or on the right and keep growing; the longest result over all centers is the answer | local tests only |
+| 3845 | [Maximum Subarray XOR with Bounded Range](../problems/3845-maximum-subarray-xor-with-bounded-range/README.md) | Hard | For each right end, the valid left ends form a window that only moves right (deques give the window's max and min); a subarray's XOR is P[r + 1] ^ P[l], so keep the prefix XORs of the window's left ends in a binary trie with counts and ask it for the best partner | local tests only |
+| 3847 | [Find the Score Difference in a Game](../problems/3847-find-the-score-difference-in-a-game/README.md) | Medium | Track who is active; before each game, swap on an odd score and swap again on every 6th game; add the score to the active player | local tests only |
+| 3848 | [Check Digitorial Permutation](../problems/3848-check-digitorial-permutation/README.md) | Medium | The sum of digit factorials is the same for every reordering of n; so compute it once and check whether it uses exactly the same digits as n | local tests only |
+| 3849 | [Maximum Bitwise XOR After Rearrangement](../problems/3849-maximum-bitwise-xor-after-rearrangement/README.md) | Medium | Count the ones and zeros of t; going from the left, give each position the bit that makes the XOR 1 (the opposite of s's bit) while any is left, otherwise the other bit | local tests only |

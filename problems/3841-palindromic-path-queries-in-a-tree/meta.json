@@ -1,0 +1,52 @@
+{
+  "id": 3841,
+  "slug": "palindromic-path-queries-in-a-tree",
+  "title": "Palindromic Path Queries in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "divide-and-conquer",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "euler-tour-with-fenwick",
+    "parity-bitmask"
+  ],
+  "signature": {
+    "name": "palindromePath",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      },
+      {
+        "type": "string[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_masks_on_tour",
+      "name": "A path can be rearranged into a palindrome when at most one letter appears an odd number of times; keep for each node the odd/even letter mask of the root-to-node path; a path's mask is mask(u) ^ mask(v) ^ letter(lca); an update flips one letter for a whole subtree, which is a range XOR on the Euler tour (Fenwick tree)",
+      "time": "O((n + q) log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}

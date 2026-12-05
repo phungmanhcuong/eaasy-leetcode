@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "abca"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "abba"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "zzabba"
+      ],
+      "expected": 5
+    },
+    {
+      "name": "two letters",
+      "args": [
+        "ab"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "skip in the middle",
+      "args": [
+        "xabcxba"
+      ],
+      "expected": 6
+    }
+  ]
+}
