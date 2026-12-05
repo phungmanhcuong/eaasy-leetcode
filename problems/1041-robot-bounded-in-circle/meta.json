@@ -1,0 +1,42 @@
+{
+  "id": 1041,
+  "slug": "robot-bounded-in-circle",
+  "title": "Robot Bounded In Circle",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-one-cycle",
+    "displacement-and-heading-invariant",
+    "periodic-motion"
+  ],
+  "signature": {
+    "name": "isRobotBounded",
+    "params": [
+      {
+        "name": "instructions",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_cycle",
+      "name": "Run the instructions once: the path is bounded iff the robot is back at the origin or no longer faces north",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "four_cycles",
+      "name": "Run the instructions four times and test whether the robot is back at the origin",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

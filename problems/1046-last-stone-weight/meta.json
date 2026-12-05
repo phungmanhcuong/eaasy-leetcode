@@ -1,0 +1,34 @@
+{
+  "id": 1046,
+  "slug": "last-stone-weight",
+  "title": "Last Stone Weight",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "max-heap-simulation",
+    "repeated-extraction-of-the-two-largest"
+  ],
+  "signature": {
+    "name": "lastStoneWeight",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_heap",
+      "name": "Max-heap: repeatedly remove the two heaviest stones and push back their difference",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

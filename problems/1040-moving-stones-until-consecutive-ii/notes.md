@@ -21,17 +21,19 @@ max = max( free cells in [s[1], s[n−1]],  free cells in [s[0], s[n−2]] )
 stones as possible already: slide a window of length `n` over the sorted positions (two pointers). If the
 window holds `k` stones, `n − k` stones must be moved in, and in general `n − k` moves suffice.
 
-**The one exception.** If `n − 1` stones are **already consecutive** and the remaining stone is outside
-(not adjacent), the window count says 1 move, but the lone stone cannot be placed at the free end of the
-block: it would still be an endpoint. Two moves are needed (first move the block's far end stone inward...
-more precisely: move the block's outer stone to leave a hole, then fill it), unless the outside stone is
-exactly two cells away, in which case one move fills the hole after... the window containing all `n`
-positions already covers that case with `k = n − 1` and a span of `n`.
+**The one exception.** Suppose `n − 1` stones are already consecutive and the remaining stone lies outside,
+more than one free cell away. The window count says 1 move, but the only free cell next to the block is its
+outer end, and a stone placed there would still be an endpoint: not allowed. Two moves are needed: move the
+block's far end stone next to the lone stone's side so that a hole appears, then fill the hole with the lone
+stone.
 
 ```text
 window with n − 1 stones spanning exactly n − 1 cells  →  2 moves
 any other window                                       →  n − (stones inside)
 ```
+
+If the lone stone is exactly two cells from the block, another window (spanning `n` cells and holding all
+but one stone) gives the correct answer 1, and the minimum over all windows picks it up.
 
 **Technique.** Sorting plus a sliding window over **positions** (window length measured in coordinates, not
 in elements): 2009 (minimum operations to make the array continuous) is the same window without the

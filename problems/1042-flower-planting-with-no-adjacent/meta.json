@@ -1,0 +1,41 @@
+{
+  "id": 1042,
+  "slug": "flower-planting-with-no-adjacent",
+  "title": "Flower Planting With No Adjacent",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "graph-coloring"
+  ],
+  "patterns": [
+    "greedy-graph-colouring",
+    "bounded-degree",
+    "adjacency-list"
+  ],
+  "signature": {
+    "name": "gardenNoAdj",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "paths",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_colouring",
+      "name": "Colour the gardens one by one with any flower type not used by an already coloured neighbour",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abbaca"], "expected": "ca"},
+    {"name": "example 2", "args": ["azxxzy"], "expected": "ay"},
+    {"name": "nothing to remove", "args": ["abc"], "expected": "abc"},
+    {"name": "everything cancels", "args": ["abba"], "expected": ""},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "three equal letters", "args": ["aaa"], "expected": "a"},
+    {"name": "four equal letters", "args": ["aaaa"], "expected": ""},
+    {"name": "a cascade", "args": ["abccbaxyyz"], "expected": "xz"}
+  ]
+}

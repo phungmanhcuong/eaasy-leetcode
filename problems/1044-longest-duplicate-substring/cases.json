@@ -1,0 +1,14 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["banana"], "expected": "ana"},
+    {"name": "example 2: no duplicate", "args": ["abcd"], "expected": ""},
+    {"name": "overlapping occurrences", "args": ["aaaaa"], "expected": "aaaa"},
+    {"name": "two letters", "args": ["aa"], "expected": "a"},
+    {"name": "repeated block", "args": ["abcabcabc"], "expected": "abcabc"},
+    {"name": "duplicate at both ends", "args": ["xyzqwxyz"], "expected": "xyz"},
+    {"name": "several candidates of the same length", "args": ["abxabyab"], "expected": "ab"},
+    {"name": "long repeat inside", "args": ["mississippi"], "expected": "issi"},
+    {"name": "different letters only", "args": ["ab"], "expected": ""}
+  ]
+}

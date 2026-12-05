@@ -1,0 +1,42 @@
+{
+  "id": 1052,
+  "slug": "grumpy-bookstore-owner",
+  "title": "Grumpy Bookstore Owner",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window",
+    "base-plus-best-window-gain"
+  ],
+  "signature": {
+    "name": "maxSatisfied",
+    "params": [
+      {
+        "name": "customers",
+        "type": "integer[]"
+      },
+      {
+        "name": "grumpy",
+        "type": "integer[]"
+      },
+      {
+        "name": "minutes",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "base_plus_best_window",
+      "name": "Customers already satisfied, plus the window of the given length that recovers the most grumpy-minute customers",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

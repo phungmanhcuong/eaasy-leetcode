@@ -1,0 +1,37 @@
+{
+  "id": 1049,
+  "slug": "last-stone-weight-ii",
+  "title": "Last Stone Weight II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "reduce-to-partition",
+    "subset-sum-dp",
+    "minimise-difference-of-two-groups"
+  ],
+  "signature": {
+    "name": "lastStoneWeightII",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subset_sum_reachable",
+      "name": "The result is |sum(A) - sum(B)| for some split into two groups: find the reachable subset sum closest to half of the total",
+      "time": "O(n * S)",
+      "space": "O(S)"
+    }
+  ]
+}

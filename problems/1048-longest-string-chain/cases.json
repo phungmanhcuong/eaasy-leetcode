@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["a", "b", "ba", "bca", "bda", "bdca"]], "expected": 4},
+    {"name": "example 2", "args": [["xbc", "pcxbcf", "xb", "cxbc", "pcxbc"]], "expected": 5},
+    {"name": "example 3: no chain", "args": [["abcd", "dbqca"]], "expected": 1},
+    {"name": "one word", "args": [["a"]], "expected": 1},
+    {"name": "same length words", "args": [["ab", "cd", "ef"]], "expected": 1},
+    {"name": "insertion at the front, middle and end", "args": [["b", "ab", "abc", "axbc"]], "expected": 4},
+    {"name": "a gap in the lengths breaks the chain", "args": [["a", "abc"]], "expected": 1},
+    {"name": "letters must keep their order", "args": [["ab", "bca"]], "expected": 1},
+    {"name": "two chains, the longer wins", "args": [["a", "ab", "x", "xy", "xyz", "wxyz"]], "expected": 4}
+  ]
+}

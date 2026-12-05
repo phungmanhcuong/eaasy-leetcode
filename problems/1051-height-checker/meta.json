@@ -1,0 +1,42 @@
+{
+  "id": 1051,
+  "slug": "height-checker",
+  "title": "Height Checker",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "counting-sort",
+    "bubble-sort"
+  ],
+  "patterns": [
+    "compare-with-sorted-copy",
+    "counting-sort-for-small-range"
+  ],
+  "signature": {
+    "name": "heightChecker",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_with_sorted",
+      "name": "Sort a copy and count the positions that differ",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "counting_sort",
+      "name": "Counting sort over the heights 1..100: walk the expected order without building it",
+      "time": "O(n + H)",
+      "space": "O(H)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1043,
+  "slug": "partition-array-for-maximum-sum",
+  "title": "Partition Array for Maximum Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "partition-dp-over-prefixes",
+    "last-block-of-bounded-length",
+    "running-maximum"
+  ],
+  "signature": {
+    "name": "maxSumAfterPartitioning",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_last_block",
+      "name": "DP over prefixes: try every length 1..k for the last block, tracking its maximum",
+      "time": "O(n * k)",
+      "space": "O(n)"
+    }
+  ]
+}

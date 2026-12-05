@@ -1,0 +1,39 @@
+{
+  "id": 1048,
+  "slug": "longest-string-chain",
+  "title": "Longest String Chain",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "string",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-over-words-sorted-by-length",
+    "predecessor-by-deleting-one-letter",
+    "hash-map-dp"
+  ],
+  "signature": {
+    "name": "longestStrChain",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_deleting_a_letter",
+      "name": "Process the words by increasing length; a word's chain is one longer than the best chain of any word obtained by deleting one letter",
+      "time": "O(n * L^2)",
+      "space": "O(n * L)"
+    }
+  ]
+}

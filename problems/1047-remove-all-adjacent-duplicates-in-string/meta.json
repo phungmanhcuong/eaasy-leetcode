@@ -1,0 +1,34 @@
+{
+  "id": 1047,
+  "slug": "remove-all-adjacent-duplicates-in-string",
+  "title": "Remove All Adjacent Duplicates In String",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack-cancellation-of-adjacent-pairs",
+    "string-as-a-stack"
+  ],
+  "signature": {
+    "name": "removeDuplicates",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "Use the result as a stack: a character equal to the top removes it, any other character is pushed",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

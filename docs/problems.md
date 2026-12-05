@@ -2,7 +2,7 @@
 
 # Problems by number
 
-851 problems solved.
+861 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -857,3 +857,13 @@
 | 1038 | [Binary Search Tree to Greater Sum Tree](../problems/1038-binary-search-tree-to-greater-sum-tree/README.md) | Medium | Visit the nodes from the largest to the smallest (right, node, left) keeping a running sum | local tests only |
 | 1039 | [Minimum Score Triangulation of Polygon](../problems/1039-minimum-score-triangulation-of-polygon/README.md) | Medium | Interval DP: the edge (i, j) belongs to exactly one triangle; try every apex k between them; The same recurrence with memoised recursion | local tests only |
 | 1040 | [Moving Stones Until Consecutive II](../problems/1040-moving-stones-until-consecutive-ii/README.md) | Medium | Maximum: give up the smaller outer gap, then use every other free cell. Minimum: the fullest window of n consecutive positions, with one special case | local tests only |
+| 1041 | [Robot Bounded In Circle](../problems/1041-robot-bounded-in-circle/README.md) | Medium | Run the instructions once: the path is bounded iff the robot is back at the origin or no longer faces north; Run the instructions four times and test whether the robot is back at the origin | local tests only |
+| 1042 | [Flower Planting With No Adjacent](../problems/1042-flower-planting-with-no-adjacent/README.md) | Medium | Colour the gardens one by one with any flower type not used by an already coloured neighbour | local tests only |
+| 1043 | [Partition Array for Maximum Sum](../problems/1043-partition-array-for-maximum-sum/README.md) | Medium | DP over prefixes: try every length 1..k for the last block, tracking its maximum | local tests only |
+| 1044 | [Longest Duplicate Substring](../problems/1044-longest-duplicate-substring/README.md) | Hard | Binary search the length; a rolling hash (with verification) finds a repeated substring of a fixed length | local tests only |
+| 1046 | [Last Stone Weight](../problems/1046-last-stone-weight/README.md) | Easy | Max-heap: repeatedly remove the two heaviest stones and push back their difference | local tests only |
+| 1047 | [Remove All Adjacent Duplicates In String](../problems/1047-remove-all-adjacent-duplicates-in-string/README.md) | Easy | Use the result as a stack: a character equal to the top removes it, any other character is pushed | local tests only |
+| 1048 | [Longest String Chain](../problems/1048-longest-string-chain/README.md) | Medium | Process the words by increasing length; a word's chain is one longer than the best chain of any word obtained by deleting one letter | local tests only |
+| 1049 | [Last Stone Weight II](../problems/1049-last-stone-weight-ii/README.md) | Medium | The result is |sum(A) - sum(B)| for some split into two groups: find the reachable subset sum closest to half of the total | local tests only |
+| 1051 | [Height Checker](../problems/1051-height-checker/README.md) | Easy | Sort a copy and count the positions that differ; Counting sort over the heights 1..100: walk the expected order without building it | local tests only |
+| 1052 | [Grumpy Bookstore Owner](../problems/1052-grumpy-bookstore-owner/README.md) | Medium | Customers already satisfied, plus the window of the given length that recovers the most grumpy-minute customers | local tests only |

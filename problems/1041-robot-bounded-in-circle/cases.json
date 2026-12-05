@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["GGLLGG"], "expected": true},
+    {"name": "example 2", "args": ["GG"], "expected": false},
+    {"name": "example 3", "args": ["GL"], "expected": true},
+    {"name": "only turns", "args": ["L"], "expected": true},
+    {"name": "a full turn, then forward", "args": ["LLLLG"], "expected": false},
+    {"name": "right turn square", "args": ["GR"], "expected": true},
+    {"name": "returns to the origin facing north", "args": ["GLGLGLGL"], "expected": true},
+    {"name": "drifts sideways facing north", "args": ["GLGRG"], "expected": false},
+    {"name": "half turn", "args": ["GRRG"], "expected": true},
+    {"name": "moves away, ends facing east", "args": ["GGRGGLGGR"], "expected": true}
+  ]
+}

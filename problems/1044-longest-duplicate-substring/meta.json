@@ -1,0 +1,43 @@
+{
+  "id": 1044,
+  "slug": "longest-duplicate-substring",
+  "title": "Longest Duplicate Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "binary-search",
+    "sliding-window",
+    "rolling-hash",
+    "suffix-array",
+    "hash-function",
+    "suffix-automaton",
+    "suffix-tree",
+    "z-algorithm",
+    "boyer-moore-string-search-algorithm"
+  ],
+  "patterns": [
+    "binary-search-on-length",
+    "rolling-hash",
+    "monotone-existence"
+  ],
+  "signature": {
+    "name": "longestDupSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_rolling_hash",
+      "name": "Binary search the length; a rolling hash (with verification) finds a repeated substring of a fixed length",
+      "time": "O(n log n) expected",
+      "space": "O(n)"
+    }
+  ]
+}

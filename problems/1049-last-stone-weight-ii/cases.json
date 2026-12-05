@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 7, 4, 1, 8, 1]], "expected": 1},
+    {"name": "example 2", "args": [[31, 26, 33, 21, 40]], "expected": 5},
+    {"name": "one stone", "args": [[7]], "expected": 7},
+    {"name": "two equal", "args": [[4, 4]], "expected": 0},
+    {"name": "two different", "args": [[10, 3]], "expected": 7},
+    {"name": "perfect split", "args": [[1, 2, 3]], "expected": 0},
+    {"name": "odd total", "args": [[1, 1, 1]], "expected": 1},
+    {"name": "one heavy stone", "args": [[100, 1, 1, 1]], "expected": 97},
+    {"name": "greedy by heaviest pairs is not optimal", "args": [[8, 7, 6, 5]], "expected": 0}
+  ]
+}
