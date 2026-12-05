@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["00110110", 2], "expected": true},
+    {"name": "example 2", "args": ["0110", 1], "expected": true},
+    {"name": "example 3", "args": ["0110", 2], "expected": false},
+    {"name": "too short", "args": ["0", 2], "expected": false},
+    {"name": "all codes of 3", "args": ["0001110100", 3], "expected": true}
+  ]
+}

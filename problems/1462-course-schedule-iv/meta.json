@@ -1,0 +1,44 @@
+{
+  "id": 1462,
+  "slug": "course-schedule-iv",
+  "title": "Course Schedule IV",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort"
+  ],
+  "patterns": [
+    "transitive-closure",
+    "reachability-table"
+  ],
+  "signature": {
+    "name": "checkIfPrerequisite",
+    "params": [
+      {
+        "name": "numCourses",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "prerequisites"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closure_table",
+      "name": "Build a table reach[a][b] (a must come before b) with Floyd-Warshall style closure; answer each query by looking it up",
+      "time": "O(n^3 + q)",
+      "space": "O(n^2)"
+    }
+  ]
+}

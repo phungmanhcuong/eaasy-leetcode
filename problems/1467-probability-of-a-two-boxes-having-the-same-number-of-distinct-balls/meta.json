@@ -1,0 +1,38 @@
+{
+  "id": 1467,
+  "slug": "probability-of-a-two-boxes-having-the-same-number-of-distinct-balls",
+  "title": "Probability of a Two Boxes Having The Same Number of Distinct Balls",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "backtracking",
+    "combinatorics",
+    "probability-and-statistics"
+  ],
+  "patterns": [
+    "count-splits-by-colour",
+    "probability-as-a-ratio-of-counts"
+  ],
+  "signature": {
+    "name": "getProbability",
+    "params": [
+      {
+        "name": "balls",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "colour_by_colour",
+      "name": "Decide for each colour how many balls go to box 1; count the ways with binomial coefficients; probability = good ways / all ways",
+      "time": "O(product of (count + 1))",
+      "space": "O(k)"
+    }
+  ]
+}

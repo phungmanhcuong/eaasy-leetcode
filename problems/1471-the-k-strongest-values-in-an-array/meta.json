@@ -1,0 +1,38 @@
+{
+  "id": 1471,
+  "slug": "the-k-strongest-values-in-an-array",
+  "title": "The k Strongest Values in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-distance-from-median"
+  ],
+  "signature": {
+    "name": "getStrongest",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_after_sort",
+      "name": "Sort, find the median, then take from both ends with two pointers: the end farther from the median is stronger",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

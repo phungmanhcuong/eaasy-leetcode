@@ -1,0 +1,38 @@
+{
+  "id": 1460,
+  "slug": "make-two-arrays-equal-by-reversing-subarrays",
+  "title": "Make Two Arrays Equal by Reversing Subarrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "same-multiset"
+  ],
+  "signature": {
+    "name": "canBeEqual",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_counts",
+      "name": "Reversing pieces can sort any array, so the arrays can be made equal exactly when they hold the same numbers with the same counts",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

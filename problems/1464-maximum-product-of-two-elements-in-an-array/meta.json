@@ -1,0 +1,34 @@
+{
+  "id": 1464,
+  "slug": "maximum-product-of-two-elements-in-an-array",
+  "title": "Maximum Product of Two Elements in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "two-largest-values"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_two",
+      "name": "Find the two largest numbers in one pass; the answer is (largest - 1) * (second largest - 1)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 1465,
+  "slug": "maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts",
+  "title": "Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "largest-gap-in-each-direction"
+  ],
+  "signature": {
+    "name": "maxArea",
+    "params": [
+      {
+        "name": "h",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "w"
+      },
+      {
+        "type": "integer[]",
+        "name": "horizontalCuts"
+      },
+      {
+        "type": "integer[]",
+        "name": "verticalCuts"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_gaps",
+      "name": "Sort the cuts; the biggest piece uses the biggest gap between horizontal cuts and the biggest gap between vertical cuts (edges included)",
+      "time": "O(h log h + v log v)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

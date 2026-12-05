@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1123 problems solved.
+1135 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1129,3 +1129,15 @@
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](../problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md) | Medium | Slide a window of length k, adding the vowel that enters and removing the one that leaves | local tests only |
 | 1457 | [Pseudo-Palindromic Paths in a Binary Tree](../problems/1457-pseudo-palindromic-paths-in-a-binary-tree/README.md) | Medium | Carry a bitmask of digit parities down the tree; at a leaf the path can form a palindrome iff at most one bit is set | local tests only |
 | 1458 | [Max Dot Product of Two Subsequences](../problems/1458-max-dot-product-of-two-subsequences/README.md) | Hard | best[i][j] over prefixes: skip nums1[i], skip nums2[j], or pair them (starting fresh if the earlier best is negative) | local tests only |
+| 1460 | [Make Two Arrays Equal by Reversing Subarrays](../problems/1460-make-two-arrays-equal-by-reversing-subarrays/README.md) | Easy | Reversing pieces can sort any array, so the arrays can be made equal exactly when they hold the same numbers with the same counts | local tests only |
+| 1461 | [Check If a String Contains All Binary Codes of Size K](../problems/1461-check-if-a-string-contains-all-binary-codes-of-size-k/README.md) | Medium | Slide a window of k bits, keeping its value as a number; collect the values in a set and check there are 2^k of them | local tests only |
+| 1462 | [Course Schedule IV](../problems/1462-course-schedule-iv/README.md) | Medium | Build a table reach[a][b] (a must come before b) with Floyd-Warshall style closure; answer each query by looking it up | local tests only |
+| 1463 | [Cherry Pickup II](../problems/1463-cherry-pickup-ii/README.md) | Hard | Both robots move down one row at a time; state = (column of robot 1, column of robot 2); try all 9 move pairs; count a shared cell once | local tests only |
+| 1464 | [Maximum Product of Two Elements in an Array](../problems/1464-maximum-product-of-two-elements-in-an-array/README.md) | Easy | Find the two largest numbers in one pass; the answer is (largest - 1) * (second largest - 1) | local tests only |
+| 1465 | [Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](../problems/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/README.md) | Medium | Sort the cuts; the biggest piece uses the biggest gap between horizontal cuts and the biggest gap between vertical cuts (edges included) | local tests only |
+| 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](../problems/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/README.md) | Medium | Walk the tree from city 0 using roads in both directions; every road we walk in its own direction points away from 0 and must be turned | local tests only |
+| 1467 | [Probability of a Two Boxes Having The Same Number of Distinct Balls](../problems/1467-probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/README.md) | Hard | Decide for each colour how many balls go to box 1; count the ways with binomial coefficients; probability = good ways / all ways | local tests only |
+| 1470 | [Shuffle the Array](../problems/1470-shuffle-the-array/README.md) | Easy | Take x1, y1, x2, y2, … by reading index i and index i + n together | local tests only |
+| 1471 | [The k Strongest Values in an Array](../problems/1471-the-k-strongest-values-in-an-array/README.md) | Medium | Sort, find the median, then take from both ends with two pointers: the end farther from the median is stronger | local tests only |
+| 1472 | [Design Browser History](../problems/1472-design-browser-history/README.md) | Medium | Keep the pages in a list with a current position and a last-valid position; visiting cuts off the forward history | local tests only |
+| 1473 | [Paint House III](../problems/1473-paint-house-iii/README.md) | Hard | cost[colour][groups] after each house; a house with the same colour as the previous keeps the group count, a different colour adds one | local tests only |

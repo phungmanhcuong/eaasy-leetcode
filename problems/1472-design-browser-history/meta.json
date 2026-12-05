@@ -1,0 +1,79 @@
+{
+  "id": 1472,
+  "slug": "design-browser-history",
+  "title": "Design Browser History",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "linked-list",
+    "stack",
+    "design",
+    "doubly-linked-list",
+    "data-stream"
+  ],
+  "patterns": [
+    "array-with-a-current-position",
+    "design"
+  ],
+  "signature": {
+    "classname": "BrowserHistory",
+    "constructor": {
+      "params": [
+        {
+          "type": "string",
+          "name": "homepage"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "url"
+          }
+        ],
+        "name": "visit",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "steps"
+          }
+        ],
+        "name": "back",
+        "return": {
+          "type": "string"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "steps"
+          }
+        ],
+        "name": "forward",
+        "return": {
+          "type": "string"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "list_and_pointer",
+      "name": "Keep the pages in a list with a current position and a last-valid position; visiting cuts off the forward history",
+      "time": "O(1) per call",
+      "space": "O(pages)"
+    }
+  ]
+}

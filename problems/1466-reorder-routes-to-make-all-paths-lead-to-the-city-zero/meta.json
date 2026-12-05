@@ -1,0 +1,38 @@
+{
+  "id": 1466,
+  "slug": "reorder-routes-to-make-all-paths-lead-to-the-city-zero",
+  "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "count-edges-pointing-the-wrong-way"
+  ],
+  "signature": {
+    "name": "minReorder",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "connections"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_from_zero",
+      "name": "Walk the tree from city 0 using roads in both directions; every road we walk in its own direction points away from 0 and must be turned",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

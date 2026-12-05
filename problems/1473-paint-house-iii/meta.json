@@ -1,0 +1,49 @@
+{
+  "id": 1473,
+  "slug": "paint-house-iii",
+  "title": "Paint House III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-house-colour-and-neighbourhoods"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "houses",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "cost"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_house_colour_groups",
+      "name": "cost[colour][groups] after each house; a house with the same colour as the previous keeps the group count, a different colour adds one",
+      "time": "O(m * n^2 * target)",
+      "space": "O(n * target)"
+    }
+  ]
+}

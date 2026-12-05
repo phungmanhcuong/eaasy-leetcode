@@ -1,0 +1,35 @@
+{
+  "id": 1463,
+  "slug": "cherry-pickup-ii",
+  "title": "Cherry Pickup II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "two-walkers-move-together",
+    "dp-row-by-row"
+  ],
+  "signature": {
+    "name": "cherryPickup",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_both_robots",
+      "name": "Both robots move down one row at a time; state = (column of robot 1, column of robot 2); try all 9 move pairs; count a shared cell once",
+      "time": "O(rows * cols^2 * 9)",
+      "space": "O(cols^2)"
+    }
+  ]
+}

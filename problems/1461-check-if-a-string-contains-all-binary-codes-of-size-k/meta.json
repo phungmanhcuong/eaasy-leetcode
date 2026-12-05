@@ -1,0 +1,42 @@
+{
+  "id": 1461,
+  "slug": "check-if-a-string-contains-all-binary-codes-of-size-k",
+  "title": "Check If a String Contains All Binary Codes of Size K",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "rolling-hash",
+    "hash-function",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "rolling-window-of-bits",
+    "set-of-codes"
+  ],
+  "signature": {
+    "name": "hasAllCodes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rolling_code",
+      "name": "Slide a window of k bits, keeping its value as a number; collect the values in a set and check there are 2^k of them",
+      "time": "O(n)",
+      "space": "O(2^k)"
+    }
+  ]
+}
