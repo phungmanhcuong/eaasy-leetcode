@@ -1,0 +1,38 @@
+{
+  "id": 2039,
+  "slug": "the-time-when-the-network-becomes-idle",
+  "title": "The Time When the Network Becomes Idle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "bfs-distances-then-formula"
+  ],
+  "signature": {
+    "name": "networkBecomesIdle",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "patience"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_then_last_resend",
+      "name": "BFS gives each server's distance d to the master; the reply arrives after 2d seconds; the last resend happens at the last multiple of patience before that; the server goes quiet after last resend + 2d; take the latest + 1",
+      "time": "O(n + E)",
+      "space": "O(n + E)"
+    }
+  ]
+}

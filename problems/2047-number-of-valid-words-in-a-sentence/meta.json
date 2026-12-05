@@ -1,0 +1,32 @@
+{
+  "id": 2047,
+  "slug": "number-of-valid-words-in-a-sentence",
+  "title": "Number of Valid Words in a Sentence",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "validate-each-token"
+  ],
+  "signature": {
+    "name": "countValidWords",
+    "params": [
+      {
+        "name": "sentence",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "token_rules",
+      "name": "Split by spaces; a token is a word if it has no digits, at most one hyphen with letters on both sides, and at most one punctuation mark at the very end",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

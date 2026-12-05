@@ -1,0 +1,74 @@
+{
+  "id": 2034,
+  "slug": "stock-price-fluctuation",
+  "title": "Stock Price Fluctuation ",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "data-stream",
+    "ordered-set"
+  ],
+  "patterns": [
+    "map-plus-sorted-counts",
+    "design"
+  ],
+  "signature": {
+    "classname": "StockPrice",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "timestamp"
+          },
+          {
+            "type": "integer",
+            "name": "price"
+          }
+        ],
+        "name": "update",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "current",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "maximum",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "minimum",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "map_and_counts",
+      "name": "Keep timestamp -> price, the latest timestamp, and a sorted count of every current price (fixing it when a timestamp is corrected)",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

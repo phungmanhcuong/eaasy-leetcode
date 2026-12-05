@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1555 problems solved.
+1567 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1561,3 +1561,15 @@
 | 2029 | [Stone Game IX](../problems/2029-stone-game-ix/README.md) | Medium | Only stone values mod 3 matter; with an even number of multiples of 3, Alice wins iff both other remainders appear; with an odd number, Alice wins iff their counts differ by more than 2 | local tests only |
 | 2030 | [Smallest K-Length Subsequence With Occurrences of a Letter](../problems/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter/README.md) | Hard | Build the smallest subsequence with a stack; pop a bigger top only if enough letters remain to still reach length k and, if the top is `letter`, enough copies of `letter` remain; push the letter only when the room is right | local tests only |
 | 2032 | [Two Out of Three](../problems/2032-two-out-of-three/README.md) | Easy | Turn each array into a set; keep the values that appear in at least two of the three sets | local tests only |
+| 2033 | [Minimum Operations to Make a Uni-Value Grid](../problems/2033-minimum-operations-to-make-a-uni-value-grid/README.md) | Medium | All values must share the same remainder mod x (else -1); then move everything to the median, each step being x | local tests only |
+| 2034 | [Stock Price Fluctuation ](../problems/2034-stock-price-fluctuation/README.md) | Medium | Keep timestamp -> price, the latest timestamp, and a sorted count of every current price (fixing it when a timestamp is corrected) | local tests only |
+| 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](../problems/2035-partition-array-into-two-arrays-to-minimize-sum-difference/README.md) | Hard | Split the array in two halves; for each half list subset sums grouped by how many elements were taken; a left choice of k elements pairs with a right choice of n - k, and binary search finds the right sum closest to half the total | local tests only |
+| 2037 | [Minimum Number of Moves to Seat Everyone](../problems/2037-minimum-number-of-moves-to-seat-everyone/README.md) | Easy | Sort seats and students; pair them in order; add the distances | local tests only |
+| 2038 | [Remove Colored Pieces if Both Neighbors are the Same Color](../problems/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color/README.md) | Medium | A move never changes what the other player can do, so count each player's possible moves: every 'AAA' window for Alice and 'BBB' for Bob; Alice wins if she has more | local tests only |
+| 2039 | [The Time When the Network Becomes Idle](../problems/2039-the-time-when-the-network-becomes-idle/README.md) | Medium | BFS gives each server's distance d to the master; the reply arrives after 2d seconds; the last resend happens at the last multiple of patience before that; the server goes quiet after last resend + 2d; take the latest + 1 | local tests only |
+| 2040 | [Kth Smallest Product of Two Sorted Arrays](../problems/2040-kth-smallest-product-of-two-sorted-arrays/README.md) | Hard | Binary search the product value; count pairs with product at most it by binary searching nums2 for each a in nums1 (direction depends on the sign of a) | local tests only |
+| 2042 | [Check if Numbers Are Ascending in a Sentence](../problems/2042-check-if-numbers-are-ascending-in-a-sentence/README.md) | Easy | Split by spaces; for each token that is a number, check it is bigger than the previous number | local tests only |
+| 2043 | [Simple Bank System](../problems/2043-simple-bank-system/README.md) | Medium | Keep the balances; each operation checks the account numbers (1 to n) and the money available before changing anything | local tests only |
+| 2044 | [Count Number of Maximum Bitwise-OR Subsets](../problems/2044-count-number-of-maximum-bitwise-or-subsets/README.md) | Medium | The best OR is the OR of everything; count the subsets (at most 2^16) that reach it | local tests only |
+| 2045 | [Second Minimum Time to Reach Destination](../problems/2045-second-minimum-time-to-reach-destination/README.md) | Hard | BFS keeping the shortest and second-shortest number of edges to each node; all edges take the same time, so the second-fastest path is the one with the second-smallest edge count; then walk that many edges, waiting at red lights | local tests only |
+| 2047 | [Number of Valid Words in a Sentence](../problems/2047-number-of-valid-words-in-a-sentence/README.md) | Easy | Split by spaces; a token is a word if it has no digits, at most one hyphen with letters on both sides, and at most one punctuation mark at the very end | local tests only |

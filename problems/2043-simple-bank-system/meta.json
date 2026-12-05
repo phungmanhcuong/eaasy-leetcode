@@ -1,0 +1,93 @@
+{
+  "id": 2043,
+  "slug": "simple-bank-system",
+  "title": "Simple Bank System",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "simulation"
+  ],
+  "patterns": [
+    "validate-then-update",
+    "design"
+  ],
+  "signature": {
+    "classname": "Bank",
+    "constructor": {
+      "params": [
+        {
+          "type": "long[]",
+          "name": "balance"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "account1"
+          },
+          {
+            "type": "integer",
+            "name": "account2"
+          },
+          {
+            "type": "long",
+            "name": "money"
+          }
+        ],
+        "name": "transfer",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "account"
+          },
+          {
+            "type": "long",
+            "name": "money"
+          }
+        ],
+        "name": "deposit",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "account"
+          },
+          {
+            "type": "long",
+            "name": "money"
+          }
+        ],
+        "name": "withdraw",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "checked_operations",
+      "name": "Keep the balances; each operation checks the account numbers (1 to n) and the money available before changing anything",
+      "time": "O(1) per call",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2044,
+  "slug": "count-number-of-maximum-bitwise-or-subsets",
+  "title": "Count Number of Maximum Bitwise-OR Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset"
+  ],
+  "signature": {
+    "name": "countMaxOrSubsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_subsets",
+      "name": "The best OR is the OR of everything; count the subsets (at most 2^16) that reach it",
+      "time": "O(2^n * n)",
+      "space": "O(1)"
+    }
+  ]
+}

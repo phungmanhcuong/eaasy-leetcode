@@ -1,0 +1,39 @@
+{
+  "id": 2033,
+  "slug": "minimum-operations-to-make-a-uni-value-grid",
+  "title": "Minimum Operations to Make a Uni-Value Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "median-minimises-distance"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "median_steps",
+      "name": "All values must share the same remainder mod x (else -1); then move everything to the median, each step being x",
+      "time": "O(mn log(mn))",
+      "space": "O(mn)"
+    }
+  ]
+}

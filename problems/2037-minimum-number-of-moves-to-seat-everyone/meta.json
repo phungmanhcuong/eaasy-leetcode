@@ -1,0 +1,39 @@
+{
+  "id": 2037,
+  "slug": "minimum-number-of-moves-to-seat-everyone",
+  "title": "Minimum Number of Moves to Seat Everyone",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "counting-sort"
+  ],
+  "patterns": [
+    "sort-both-and-pair"
+  ],
+  "signature": {
+    "name": "minMovesToSeat",
+    "params": [
+      {
+        "name": "seats",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "students"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_pairs",
+      "name": "Sort seats and students; pair them in order; add the distances",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2042,
+  "slug": "check-if-numbers-are-ascending-in-a-sentence",
+  "title": "Check if Numbers Are Ascending in a Sentence",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "scan-tokens"
+  ],
+  "signature": {
+    "name": "areNumbersAscending",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_numbers",
+      "name": "Split by spaces; for each token that is a number, check it is bigger than the previous number",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 2035,
+  "slug": "partition-array-into-two-arrays-to-minimize-sum-difference",
+  "title": "Partition Array Into Two Arrays to Minimize Sum Difference",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "dynamic-programming",
+    "bit-manipulation",
+    "meet-in-the-middle",
+    "sorting",
+    "ordered-set",
+    "bitmask"
+  ],
+  "patterns": [
+    "meet-in-the-middle-by-count"
+  ],
+  "signature": {
+    "name": "minimumDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halves_by_count",
+      "name": "Split the array in two halves; for each half list subset sums grouped by how many elements were taken; a left choice of k elements pairs with a right choice of n - k, and binary search finds the right sum closest to half the total",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2038,
+  "slug": "remove-colored-pieces-if-both-neighbors-are-the-same-color",
+  "title": "Remove Colored Pieces if Both Neighbors are the Same Color",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "greedy",
+    "game-theory"
+  ],
+  "patterns": [
+    "count-independent-moves"
+  ],
+  "signature": {
+    "name": "winnerOfGame",
+    "params": [
+      {
+        "name": "colors",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_triples",
+      "name": "A move never changes what the other player can do, so count each player's possible moves: every 'AAA' window for Alice and 'BBB' for Bob; Alice wins if she has more",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

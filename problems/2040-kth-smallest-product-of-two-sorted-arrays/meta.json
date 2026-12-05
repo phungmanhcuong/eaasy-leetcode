@@ -1,0 +1,42 @@
+{
+  "id": 2040,
+  "slug": "kth-smallest-product-of-two-sorted-arrays",
+  "title": "Kth Smallest Product of Two Sorted Arrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "count-pairs-below-a-value"
+  ],
+  "signature": {
+    "name": "kthSmallestProduct",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_product",
+      "name": "Binary search the product value; count pairs with product at most it by binary searching nums2 for each a in nums1 (direction depends on the sign of a)",
+      "time": "O(n log m log range)",
+      "space": "O(1)"
+    }
+  ]
+}

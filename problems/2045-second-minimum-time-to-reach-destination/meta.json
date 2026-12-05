@@ -1,0 +1,49 @@
+{
+  "id": 2045,
+  "slug": "second-minimum-time-to-reach-destination",
+  "title": "Second Minimum Time to Reach Destination",
+  "difficulty": "Hard",
+  "topics": [
+    "breadth-first-search",
+    "graph",
+    "shortest-path",
+    "dijkstra",
+    "k-shortest-path"
+  ],
+  "patterns": [
+    "bfs-second-shortest-length",
+    "simulate-traffic-lights"
+  ],
+  "signature": {
+    "name": "secondMinimum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "time"
+      },
+      {
+        "type": "integer",
+        "name": "change"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_distances",
+      "name": "BFS keeping the shortest and second-shortest number of edges to each node; all edges take the same time, so the second-fastest path is the one with the second-smallest edge count; then walk that many edges, waiting at red lights",
+      "time": "O(n + E)",
+      "space": "O(n + E)"
+    }
+  ]
+}
