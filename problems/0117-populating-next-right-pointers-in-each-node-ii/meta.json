@@ -1,0 +1,63 @@
+{
+  "id": 117,
+  "slug": "populating-next-right-pointers-in-each-node-ii",
+  "title": "Populating Next Right Pointers in Each Node II",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-level-linking",
+    "use-built-links",
+    "dummy-head",
+    "bfs-by-level"
+  ],
+  "signature": {
+    "name": "connect",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "csharp",
+      "javascript",
+      "python3",
+      "golang",
+      "swift",
+      "kotlin",
+      "ruby",
+      "c",
+      "scala",
+      "php",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class _Node {\n    val: number\n    left: _Node | null\n    right: _Node | null\n    next: _Node | null\n\n    constructor(val?: number, left?: _Node, right?: _Node, next?: _Node) {\n        this.val = (val===undefined ? 0 : val)\n        this.left = (left===undefined ? null : left)\n        this.right = (right===undefined ? null : right)\n        this.next = (next===undefined ? null : next)\n    }\n}\n"
+  },
+  "approaches": [
+    {
+      "file": "dummy_head_per_level",
+      "name": "Walk each linked level, building the next level's list behind a dummy head",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "bfs_queue",
+      "name": "Level order with a queue",
+      "time": "O(n)",
+      "space": "O(w)"
+    }
+  ]
+}

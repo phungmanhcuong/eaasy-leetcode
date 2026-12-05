@@ -2,7 +2,7 @@
 
 # Problems by number
 
-169 problems solved.
+176 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -121,6 +121,8 @@
 | 113 | [Path Sum II](../problems/0113-path-sum-ii/README.md) | Medium | Depth-first with one shared path, copied at the leaves; Loop with a stack of (node, remaining sum, path) | local tests only |
 | 114 | [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) | Medium | Rewire in place: hang the right subtree under the left subtree's last node; Recursion in reverse preorder with a 'next' pointer; Preorder with a stack, linking as it goes | local tests only |
 | 115 | [Distinct Subsequences](../problems/0115-distinct-subsequences/README.md) | Hard | Count per prefix of t, updated right to left; Full table over prefixes of s and t | local tests only |
+| 116 | [Populating Next Right Pointers in Each Node](../problems/0116-populating-next-right-pointers-in-each-node/README.md) | Medium | Use the next pointers of each finished level to link the level below; Recursion: link the two children and the child across the gap; Level order with a queue | local tests only |
+| 117 | [Populating Next Right Pointers in Each Node II](../problems/0117-populating-next-right-pointers-in-each-node-ii/README.md) | Medium | Walk each linked level, building the next level's list behind a dummy head; Level order with a queue | local tests only |
 | 118 | [Pascal's Triangle](../problems/0118-pascals-triangle/README.md) | Easy | Each row from the row above; Each row from the binomial formula | local tests only |
 | 119 | [Pascal's Triangle II](../problems/0119-pascals-triangle-ii/README.md) | Easy | One array, updated right to left; Along the row with the ratio formula | local tests only |
 | 120 | [Triangle](../problems/0120-triangle/README.md) | Medium | From the last row upwards, one array; Recursion from the top with memo | local tests only |
@@ -136,12 +138,16 @@
 | 130 | [Surrounded Regions](../problems/0130-surrounded-regions/README.md) | Medium | Flood fill from the border, then flip the rest; Union-find with one node for 'connected to the border' | local tests only |
 | 131 | [Palindrome Partitioning](../problems/0131-palindrome-partitioning/README.md) | Medium | Backtracking over cut positions, palindrome test by a precomputed table; Backtracking, testing each piece directly | local tests only |
 | 132 | [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) | Hard | Expand around each centre and relax the cut count at its right end; Palindrome table, then fewest cuts per prefix | local tests only |
+| 133 | [Clone Graph](../problems/0133-clone-graph/README.md) | Medium | Depth-first search with a map from original to copy; Breadth-first search with the same map | local tests only |
 | 134 | [Gas Station](../problems/0134-gas-station/README.md) | Medium | One pass: restart after the station where the tank ran dry; Start right after the lowest point of the running balance | local tests only |
 | 135 | [Candy](../problems/0135-candy/README.md) | Hard | Left-to-right pass, right-to-left pass, take the maximum; One pass counting rising and falling slopes | local tests only |
 | 136 | [Single Number](../problems/0136-single-number/README.md) | Easy | XOR of everything; Hash set: add on first sight, remove on second | local tests only |
 | 137 | [Single Number II](../problems/0137-single-number-ii/README.md) | Medium | Count each bit position modulo 3; Two bit masks as a per-bit counter modulo 3; Count with a hash map | local tests only |
+| 138 | [Copy List with Random Pointer](../problems/0138-copy-list-with-random-pointer/README.md) | Medium | Hash map from each original node to its copy; Weave the copies into the list, set random pointers, unweave | local tests only |
 | 139 | [Word Break](../problems/0139-word-break/README.md) | Medium | Can each prefix be segmented? Try every last word; Recursion from each position with memo | local tests only |
 | 140 | [Word Break II](../problems/0140-word-break-ii/README.md) | Hard | Recursion that returns all sentences of a suffix, with memo; Reachability table first, then backtracking over good positions only | local tests only |
+| 141 | [Linked List Cycle](../problems/0141-linked-list-cycle/README.md) | Easy | Floyd's two pointers (tortoise and hare); Hash set of visited nodes | local tests only |
+| 142 | [Linked List Cycle II](../problems/0142-linked-list-cycle-ii/README.md) | Medium | Floyd: meet inside the cycle, then walk from the head; Hash set: the first node seen twice | local tests only |
 | 143 | [Reorder List](../problems/0143-reorder-list/README.md) | Medium | Find the middle, reverse the second half, weave the halves; Put the nodes in an array, relink from both ends | local tests only |
 | 144 | [Binary Tree Preorder Traversal](../problems/0144-binary-tree-preorder-traversal/README.md) | Easy | Recursion; Loop with a stack: push right, then left; Morris traversal (threads, no stack) | local tests only |
 | 145 | [Binary Tree Postorder Traversal](../problems/0145-binary-tree-postorder-traversal/README.md) | Easy | Recursion; Preorder with the children swapped, then reversed; One stack with a 'last visited' pointer (true postorder) | local tests only |
@@ -155,6 +161,7 @@
 | 153 | [Find Minimum in Rotated Sorted Array](../problems/0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Binary search: compare the middle with the right end; Linear scan for the drop | local tests only |
 | 154 | [Find Minimum in Rotated Sorted Array II](../problems/0154-find-minimum-in-rotated-sorted-array-ii/README.md) | Hard | Binary search; when the middle equals the right end, drop the right end; Linear scan for the drop | local tests only |
 | 155 | [Min Stack](../problems/0155-min-stack/README.md) | Medium | Each entry stores the value and the minimum so far; A second stack that holds only the minima; One stack of differences to the current minimum | local tests only |
+| 160 | [Intersection of Two Linked Lists](../problems/0160-intersection-of-two-linked-lists/README.md) | Easy | Two pointers that switch lists at the end; Measure both lists, skip the difference, walk together; Hash set of the first list's nodes | local tests only |
 | 162 | [Find Peak Element](../problems/0162-find-peak-element/README.md) | Medium | Binary search: walk uphill; Linear scan for the first descent | local tests only |
 | 164 | [Maximum Gap](../problems/0164-maximum-gap/README.md) | Medium | Buckets of width (max - min) / (n - 1): only gaps between buckets matter; Radix sort, then scan; Comparison sort, then scan | local tests only |
 | 165 | [Compare Version Numbers](../problems/0165-compare-version-numbers/README.md) | Medium | Split on dots, compare part by part (missing parts count as 0); Parse both strings in step, without splitting | local tests only |

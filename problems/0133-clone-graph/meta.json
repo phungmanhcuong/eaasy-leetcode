@@ -1,0 +1,63 @@
+{
+  "id": 133,
+  "slug": "clone-graph",
+  "title": "Clone Graph",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "graph-traversal",
+    "hash-map-old-to-new",
+    "deep-copy",
+    "dfs",
+    "bfs"
+  ],
+  "signature": {
+    "name": "cloneGraph",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "csharp",
+      "javascript",
+      "python3",
+      "golang",
+      "swift",
+      "kotlin",
+      "ruby",
+      "c",
+      "scala",
+      "php",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class _Node {\n    val: number\n    neighbors: _Node[]\n\n    constructor(val?: number, neighbors?: _Node[]) {\n        this.val = (val===undefined ? 0 : val)\n        this.neighbors = (neighbors===undefined ? [] : neighbors)\n    }\n}\n"
+  },
+  "approaches": [
+    {
+      "file": "dfs_map",
+      "name": "Depth-first search with a map from original to copy",
+      "time": "O(V + E)",
+      "space": "O(V)"
+    },
+    {
+      "file": "bfs_map",
+      "name": "Breadth-first search with the same map",
+      "time": "O(V + E)",
+      "space": "O(V)"
+    }
+  ]
+}

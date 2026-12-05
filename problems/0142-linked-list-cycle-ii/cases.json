@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1, cycle starts at index 1", "args": [[3, 2, 0, -4], 1], "expected": 1},
+    {"name": "example 2, cycle starts at the head", "args": [[1, 2], 0], "expected": 0},
+    {"name": "example 3, no cycle", "args": [[1], -1], "expected": -1},
+    {"name": "empty list", "args": [[], -1], "expected": -1},
+    {"name": "one node linked to itself", "args": [[1], 0], "expected": 0},
+    {"name": "long list, no cycle", "args": [[1, 2, 3, 4, 5], -1], "expected": -1},
+    {"name": "cycle is the last node only", "args": [[1, 2, 3, 4], 3], "expected": 3},
+    {"name": "long tail, short cycle", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 8], "expected": 8},
+    {"name": "short tail, long cycle", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 1], "expected": 1},
+    {"name": "tail longer than several laps of the cycle", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9], 6], "expected": 6},
+    {"name": "equal values (identity, not value, decides)", "args": [[1, 1, 1, 1, 1], 2], "expected": 2},
+    {"name": "two nodes, no cycle", "args": [[1, 2], -1], "expected": -1}
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": 160,
+  "slug": "intersection-of-two-linked-lists",
+  "title": "Intersection of Two Linked Lists",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pointers-switch-lists",
+    "linked-list",
+    "length-alignment",
+    "hash-set-seen"
+  ],
+  "signature": {
+    "name": "getIntersectionNode",
+    "params": [
+      {
+        "name": "intersectVal",
+        "type": "integer"
+      },
+      {
+        "name": "listA",
+        "type": "ListNode"
+      },
+      {
+        "name": "listB",
+        "type": "ListNode"
+      },
+      {
+        "name": "skipA",
+        "type": "integer"
+      },
+      {
+        "name": "skipB",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "c",
+      "csharp",
+      "javascript",
+      "golang",
+      "python3",
+      "swift",
+      "ruby",
+      "kotlin",
+      "scala",
+      "php",
+      "typescript"
+    ],
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "switch_lists",
+      "name": "Two pointers that switch lists at the end",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "align_by_length",
+      "name": "Measure both lists, skip the difference, walk together",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_set",
+      "name": "Hash set of the first list's nodes",
+      "time": "O(m + n)",
+      "space": "O(m)"
+    }
+  ]
+}

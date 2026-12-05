@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": [[1], [2, 3], [4, 5, 6, 7]]},
+    {"name": "example 2, empty tree", "args": [[]], "expected": []},
+    {"name": "one node", "args": [[1]], "expected": [[1]]},
+    {"name": "two levels", "args": [[1, 2, 3]], "expected": [[1], [2, 3]]},
+    {"name": "four levels (links across several subtrees)", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]], "expected": [[1], [2, 3], [4, 5, 6, 7], [8, 9, 10, 11, 12, 13, 14, 15]]},
+    {"name": "negative values", "args": [[-1, 0, 1, -2, -3, 2, 3]], "expected": [[-1], [0, 1], [-2, -3, 2, 3]]}
+  ]
+}

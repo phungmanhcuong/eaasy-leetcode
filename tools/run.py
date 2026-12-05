@@ -79,6 +79,10 @@ def build_jobs(d: Path, lang: str) -> list[dict]:
             job["support"] = str(d / "java" / "_support.java")
         if (d / "python" / "_support.py").exists():
             job["support_py"] = str(d / "python" / "_support.py")
+        if (d / "java" / "_adapter.java").exists():
+            job["adapter"] = str(d / "java" / "_adapter.java")
+        if (d / "python" / "_adapter.py").exists():
+            job["adapter_py"] = str(d / "python" / "_adapter.py")
         jobs.append(job)
     return jobs
 

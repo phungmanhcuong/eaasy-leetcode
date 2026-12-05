@@ -270,12 +270,15 @@ public class Harness {
     static final StandardJavaFileManager STD = COMPILER.getStandardFileManager(null, null, StandardCharsets.UTF_8);
 
     /** Compiles one solution file; returns the loader, or throws with the compiler's messages. */
-    static MemLoader compile(String code, String support) {
+    static MemLoader compile(String code, String support, String adapter) {
         MemManager mm = new MemManager(STD);
         StringWriter err = new StringWriter();
         List<JavaFileObject> units = new ArrayList<>();
         units.add(new Source("Solution.java", IMPORTS + code));
         units.add(new Source("Support.java", IMPORTS + support));
+        if (adapter != null) {
+            units.add(new Source("Adapter.java", IMPORTS + adapter));
+        }
         boolean ok = COMPILER.getTask(err, mm, null, List.of("-nowarn", "-proc:none"), null, units).call();
         if (!ok) throw new IllegalStateException(err.toString().trim());
         return new MemLoader(mm.out);
@@ -468,6 +471,14 @@ public class Harness {
         String name = (String) job.get("name");
         List<Object> args = (List<Object>) cs.get("args");
         Map<String, Object> res = new LinkedHashMap<>();
+        if (job.get("adapter") != null) {
+            // a problem-specific Adapter builds the input (cycles, random pointers, graphs), calls the
+            // solution and returns a plain value: static Object run(List<Object> args)
+            Method run = cl.loadClass("Adapter").getDeclaredMethod("run", List.class);
+            run.setAccessible(true);
+            res.put("value", ser(run.invoke(null, generic(args))));
+            return res;
+        }
         if ("design".equals(kind)) {
             List<Object> ops = (List<Object>) cs.get("ops");
             Class<?> c = cl.loadClass(name);
@@ -568,8 +579,10 @@ public class Harness {
                 String code = Files.readString(Path.of((String) job.get("file")));
                 String support = SUPPORT;
                 Object extra = job.get("support");
-                if (extra != null) support = Files.readString(Path.of((String) extra));
-                MemLoader cl = compile(code, support);
+                if (extra != null) support += Files.readString(Path.of((String) extra)); // problem-specific node classes
+                Object adapterPath = job.get("adapter");
+                String adapter = adapterPath == null ? null : Files.readString(Path.of((String) adapterPath));
+                MemLoader cl = compile(code, support, adapter);
                 long timeout = ((Number) job.getOrDefault("timeout_ms", 10000L)).longValue();
                 List<Object> results = new ArrayList<>();
                 for (Object cs : (List<Object>) job.get("cases")) {

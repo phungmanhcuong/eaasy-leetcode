@@ -1,0 +1,93 @@
+{
+  "id": 116,
+  "slug": "populating-next-right-pointers-in-each-node",
+  "title": "Populating Next Right Pointers in Each Node",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-level-linking",
+    "use-built-links",
+    "bfs-by-level",
+    "perfect-binary-tree"
+  ],
+  "signature": {
+    "name": "connect",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "structures": [
+      {
+        "name": "TreeNode",
+        "comment": "Definition for a Node.",
+        "members": [
+          {
+            "name": "val",
+            "type": "integer"
+          },
+          {
+            "name": "left",
+            "type": "TreeNode"
+          },
+          {
+            "name": "right",
+            "type": "TreeNode"
+          },
+          {
+            "name": "next",
+            "type": "TreeNode"
+          }
+        ]
+      }
+    ],
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "csharp",
+      "javascript",
+      "python3",
+      "swift",
+      "golang",
+      "kotlin",
+      "ruby",
+      "c",
+      "scala",
+      "php",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class _Node {\n    val: number\n    left: _Node | null\n    right: _Node | null\n    next: _Node | null\n\n    constructor(val?: number, left?: _Node, right?: _Node, next?: _Node) {\n        this.val = (val===undefined ? 0 : val)\n        this.left = (left===undefined ? null : left)\n        this.right = (right===undefined ? null : right)\n        this.next = (next===undefined ? null : next)\n    }\n}"
+  },
+  "approaches": [
+    {
+      "file": "level_by_level_links",
+      "name": "Use the next pointers of each finished level to link the level below",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: link the two children and the child across the gap",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "bfs_queue",
+      "name": "Level order with a queue",
+      "time": "O(n)",
+      "space": "O(w)"
+    }
+  ]
+}

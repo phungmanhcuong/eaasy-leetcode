@@ -1,0 +1,65 @@
+{
+  "id": 142,
+  "slug": "linked-list-cycle-ii",
+  "title": "Linked List Cycle II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "two-pointers",
+    "floyds-cycle-finding-algorithm"
+  ],
+  "patterns": [
+    "fast-slow-pointers",
+    "cycle-detection",
+    "hash-set-seen",
+    "linked-list"
+  ],
+  "signature": {
+    "name": "detectCycle",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "pos",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "c",
+      "csharp",
+      "javascript",
+      "golang",
+      "python3",
+      "swift",
+      "kotlin",
+      "php",
+      "ruby",
+      "scala",
+      "typescript"
+    ],
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "floyd_two_phases",
+      "name": "Floyd: meet inside the cycle, then walk from the head",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_set",
+      "name": "Hash set: the first node seen twice",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

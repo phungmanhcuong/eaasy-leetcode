@@ -139,6 +139,10 @@ def ser(value):
 
 def run_case(ns, job, case):
     params = job.get("params") or []
+    if job.get("adapter_py"):
+        # a problem-specific run(args) builds the input (cycles, random pointers, graphs), calls the
+        # solution and returns a plain value
+        return {"value": ser(ns["run"](copy.deepcopy(case["args"])))}
     if job["kind"] == "design":
         cls = ns[job["name"]]
         methods = job.get("methods") or {}
@@ -192,6 +196,8 @@ def run_job(job):
         if job.get("support_py"):
             exec(compile(Path(job["support_py"]).read_text(), job["support_py"], "exec"), ns)
         exec(compile(Path(job["file"]).read_text(), job["file"], "exec"), ns)
+        if job.get("adapter_py"):
+            exec(compile(Path(job["adapter_py"]).read_text(), job["adapter_py"], "exec"), ns)
     except Exception as exc:
         res["compile_error"] = f"{type(exc).__name__}: {exc}"
         return res

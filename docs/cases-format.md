@@ -87,6 +87,27 @@ An in-place problem with a returned length (`"result": "prefix:0"` at the top le
 {"name": "all equal", "args": [[2, 2, 2, 2]], "expected": {"k": 1, "items": [2]}}
 ```
 
+## Problems with special inputs: adapters
+
+A few problems cannot describe their input as plain values: a linked list with a cycle, two lists that share a
+tail, nodes with random pointers, a graph, a tree with `next` pointers. For these the problem folder holds two
+more kinds of file, one per language:
+
+| File | Purpose |
+|---|---|
+| `java/_support.java`, `python/_support.py` | The node class LeetCode defines for this problem (for example `Node` with `random`) |
+| `java/_adapter.java`, `python/_adapter.py` | Builds the structure from the case's `args`, calls the solution, and returns a plain value |
+
+The adapter is `class Adapter { static Object run(List<Object> args) }` in Java and `def run(args)` in Python. The
+value it returns is compared with `expected` like any other answer. Adapters also check what a plain comparison
+cannot see, for example that a deep copy shares no node with the original; a violated rule is returned as an
+error text, which then fails the comparison.
+
+Example (problem 141, Linked List Cycle): `"args": [[3, 2, 0, -4], 1]` means the values and the index the tail
+links back to; the adapter builds the cycle and passes only the head to `hasCycle`.
+
+Files whose name starts with `_` are never treated as solutions.
+
 ## meta.json
 
 `tools/new_problem.py` writes everything except `patterns` and `approaches`.

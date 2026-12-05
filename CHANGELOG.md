@@ -10,7 +10,12 @@ All notable changes to this project are documented here. The format follows
   cases in `cases.json`, and an explanation in `notes.md` (background, each approach, the general form).
 - Runners for both languages with no dependencies (`tools/run.py`), a page generator with a staleness and link check
   (`tools/gen_docs.py`), and GitHub Actions.
-- The first 19 problems: 1-7, 9, 11-15, 20, 26, 94, 104, 146, 189.
+- Problems 1 to 200: all 176 free algorithm problems in that range, each in Java and Python with several
+  approaches and an explanation (754 solution files, 4,051 cases).
+- Adapters for problems whose input is not a plain value (cycles, shared tails, random pointers, graphs, `next`
+  pointers); see `docs/cases-format.md`.
+- `tools/review_packet.py`: builds a review prompt for a set of problems, optionally with planted errors to
+  measure a reviewer's catch rate.
 
 ### Removed
 - The empty Maven skeleton (`pom.xml`, `Main.java`).
