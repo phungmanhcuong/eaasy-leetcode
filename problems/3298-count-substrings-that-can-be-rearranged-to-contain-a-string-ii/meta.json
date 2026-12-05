@@ -1,0 +1,38 @@
+{
+  "id": 3298,
+  "slug": "count-substrings-that-can-be-rearranged-to-contain-a-string-ii",
+  "title": "Count Substrings That Can Be Rearranged to Contain a String II",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-count-starts"
+  ],
+  "signature": {
+    "name": "validSubstringCount",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_window",
+      "name": "For each end, move the start right while the window still has enough of every letter; then every start before that point gives a good substring ending here",
+      "time": "O(n + m)",
+      "space": "O(26)"
+    }
+  ]
+}

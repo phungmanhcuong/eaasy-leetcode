@@ -1,0 +1,38 @@
+{
+  "id": 3305,
+  "slug": "count-of-substrings-containing-every-vowel-and-k-consonants-i",
+  "title": "Count of Substrings Containing Every Vowel and K Consonants I",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "try-every-substring"
+  ],
+  "signature": {
+    "name": "countOfSubstrings",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_each_start",
+      "name": "The word is short: from each start, grow the substring, tracking the vowels seen and the number of consonants; count it when all 5 vowels are there and there are exactly k consonants",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3307,
+  "slug": "find-the-k-th-character-in-string-game-ii",
+  "title": "Find the K-th Character in String Game II",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "recursion"
+  ],
+  "patterns": [
+    "binary-trace-back"
+  ],
+  "signature": {
+    "name": "kthCharacter",
+    "params": [
+      {
+        "name": "k",
+        "type": "long"
+      },
+      {
+        "type": "integer[]",
+        "name": "operations"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_of_k",
+      "name": "Each operation doubles the word; position k - 1 (from 0) lies in the second half of operation i exactly when bit i of k - 1 is set, and that half is shifted by operations[i]; add those shifts and move forward from 'a'",
+      "time": "O(log k)",
+      "space": "O(1)"
+    }
+  ]
+}

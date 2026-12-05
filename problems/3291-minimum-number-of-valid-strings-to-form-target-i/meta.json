@@ -1,0 +1,45 @@
+{
+  "id": 3291,
+  "slug": "minimum-number-of-valid-strings-to-form-target-i",
+  "title": "Minimum Number of Valid Strings to Form Target I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "binary-search",
+    "dynamic-programming",
+    "greedy",
+    "trie",
+    "segment-tree",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "trie-dp"
+  ],
+  "signature": {
+    "name": "minValidStrings",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trie_walk",
+      "name": "Put all words in a trie; best[i] = fewest pieces for the first i letters; from each reachable i, walk the trie along the target, and every step is a valid piece ending there",
+      "time": "O(n * L)",
+      "space": "O(total + n)"
+    }
+  ]
+}

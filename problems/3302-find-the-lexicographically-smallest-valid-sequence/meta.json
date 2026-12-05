@@ -1,0 +1,39 @@
+{
+  "id": 3302,
+  "slug": "find-the-lexicographically-smallest-valid-sequence",
+  "title": "Find the Lexicographically Smallest Valid Sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-with-suffix-feasibility"
+  ],
+  "signature": {
+    "name": "validSequence",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_then_greedy",
+      "name": "First work out, for every position of word1, how much of word2's end can still be matched exactly from there; then walk word1 from the left, taking a letter when it matches, or spending the one allowed mismatch when the rest can still be matched exactly",
+      "time": "O(n + m)",
+      "space": "O(n)"
+    }
+  ]
+}

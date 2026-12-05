@@ -1,0 +1,33 @@
+{
+  "id": 3300,
+  "slug": "minimum-element-after-replacement-with-digit-sum",
+  "title": "Minimum Element After Replacement With Digit Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "minElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_sums",
+      "name": "Replace each number with the sum of its digits and return the smallest",
+      "time": "O(n * d)",
+      "space": "O(1)"
+    }
+  ]
+}

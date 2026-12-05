@@ -1,0 +1,40 @@
+{
+  "id": 3296,
+  "slug": "minimum-number-of-seconds-to-make-mountain-height-zero",
+  "title": "Minimum Number of Seconds to Make Mountain Height Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minNumberOfSeconds",
+    "params": [
+      {
+        "name": "mountainHeight",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "workerTimes"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_seconds",
+      "name": "Binary search the time T; a worker with time t can remove x units if t * (1 + 2 + ... + x) <= T, so x comes from a square root; T is enough if all workers together remove the whole mountain",
+      "time": "O(w * log(answer))",
+      "space": "O(1)"
+    }
+  ]
+}

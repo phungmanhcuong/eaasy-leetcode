@@ -1,0 +1,38 @@
+{
+  "id": 3295,
+  "slug": "report-spam-message",
+  "title": "Report Spam Message",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "hash-set"
+  ],
+  "signature": {
+    "name": "reportSpam",
+    "params": [
+      {
+        "name": "message",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "bannedWords"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_banned",
+      "name": "Put the banned words in a set and count how many message words are in it; it is spam at two",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    }
+  ]
+}

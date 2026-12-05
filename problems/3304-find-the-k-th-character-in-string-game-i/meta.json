@@ -1,0 +1,35 @@
+{
+  "id": 3304,
+  "slug": "find-the-k-th-character-in-string-game-i",
+  "title": "Find the K-th Character in String Game I",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "recursion",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "kthCharacter",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_word",
+      "name": "k is small: start with 'a' and keep appending a copy where each letter moves one step forward, until the word has k letters",
+      "time": "O(k)",
+      "space": "O(k)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 3292,
+  "slug": "minimum-number-of-valid-strings-to-form-target-ii",
+  "title": "Minimum Number of Valid Strings to Form Target II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "binary-search",
+    "dynamic-programming",
+    "greedy",
+    "segment-tree",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "z-function-then-jump-game"
+  ],
+  "signature": {
+    "name": "minValidStrings",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "z_then_jumps",
+      "name": "For each position, find the longest word prefix that starts there (a Z-function per word); any shorter piece is also valid, so from i you can reach any spot up to i + that length; then it is Jump Game II: count the fewest jumps greedily",
+      "time": "O(w * (n + L))",
+      "space": "O(n + L)"
+    }
+  ]
+}

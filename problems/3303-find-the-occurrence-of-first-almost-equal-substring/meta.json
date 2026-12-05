@@ -1,0 +1,38 @@
+{
+  "id": 3303,
+  "slug": "find-the-occurrence-of-first-almost-equal-substring",
+  "title": "Find the Occurrence of First Almost Equal Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "string-matching",
+    "knuth-morris-pratt-algorithm"
+  ],
+  "patterns": [
+    "z-function-both-directions"
+  ],
+  "signature": {
+    "name": "minStartingIndex",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "pattern"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_and_suffix_match",
+      "name": "With a Z-function, find at each start how many letters match pattern from the front, and (on the reversed strings) how many match from the back; the window has at most one mismatch when front + back >= length - 1",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3301,
+  "slug": "maximize-the-total-height-of-unique-towers",
+  "title": "Maximize the Total Height of Unique Towers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-greedy"
+  ],
+  "signature": {
+    "name": "maximumTotalSum",
+    "params": [
+      {
+        "name": "maximumHeight",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "tallest_first",
+      "name": "Sort the limits from high to low; give each tower the highest height that is within its limit and below the previous tower; if a height would drop to 0, it is impossible",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
