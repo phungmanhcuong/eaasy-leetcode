@@ -1,0 +1,39 @@
+{
+  "id": 3839,
+  "slug": "number-of-prefix-connected-groups",
+  "title": "Number of Prefix Connected Groups",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "group-by-key"
+  ],
+  "signature": {
+    "name": "prefixConnected",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_prefixes",
+      "name": "Words with the same first k letters form one group; count the words per prefix (skipping words shorter than k) and count the prefixes shared by at least two words",
+      "time": "O(n * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

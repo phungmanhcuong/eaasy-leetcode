@@ -1,0 +1,37 @@
+{
+  "id": 3840,
+  "slug": "house-robber-v",
+  "title": "House Robber V",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "take-or-skip-dp"
+  ],
+  "signature": {
+    "name": "rob",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "colors"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "take_or_skip",
+      "name": "Track the best total when house i is robbed and when it is skipped; robbing i may follow a robbed i - 1 only if their colours differ",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

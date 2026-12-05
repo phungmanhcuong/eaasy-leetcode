@@ -1,0 +1,38 @@
+{
+  "id": 3835,
+  "slug": "count-subarrays-with-cost-less-than-or-equal-to-k",
+  "title": "Count Subarrays With Cost Less Than or Equal to K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "queue",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "sliding-window-with-monotonic-deques"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_with_deques",
+      "name": "For a fixed right end, the cost only grows as the window extends left; so slide two pointers, keeping the window's max and min in two monotonic deques, and add the number of valid left ends for each right end",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

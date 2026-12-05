@@ -1,0 +1,34 @@
+{
+  "id": 3830,
+  "slug": "longest-alternating-subarray-after-removing-at-most-one-element",
+  "title": "Longest Alternating Subarray After Removing At Most One Element",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "enumeration"
+  ],
+  "patterns": [
+    "prefix-and-suffix-runs"
+  ],
+  "signature": {
+    "name": "longestAlternating",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_around_removed",
+      "name": "For each spot, know the longest alternating run ending there and starting there, plus the direction of their outer comparison; removing nums[i] joins the run ending at i - 1 with the run starting at i + 1, keeping from each side only what still alternates with the new middle comparison",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

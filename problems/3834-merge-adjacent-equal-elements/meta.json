@@ -1,0 +1,34 @@
+{
+  "id": 3834,
+  "slug": "merge-adjacent-equal-elements",
+  "title": "Merge Adjacent Equal Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-merge"
+  ],
+  "signature": {
+    "name": "mergeAdjacent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<long>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_on_stack",
+      "name": "Keep the processed part on a stack with no equal neighbours; push each number and, while the top two are equal, replace them by their sum (that pair is always the leftmost equal pair)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

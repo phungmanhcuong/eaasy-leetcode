@@ -1,0 +1,33 @@
+{
+  "id": 3833,
+  "slug": "count-dominant-indices",
+  "title": "Count Dominant Indices",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "suffix-sum"
+  ],
+  "signature": {
+    "name": "dominantIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_suffix_sum",
+      "name": "Walk from the right keeping the sum of the numbers after i; nums[i] beats their average when nums[i] * count > sum (no division needed)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

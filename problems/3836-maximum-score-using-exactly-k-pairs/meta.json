@@ -1,0 +1,41 @@
+{
+  "id": 3836,
+  "slug": "maximum-score-using-exactly-k-pairs",
+  "title": "Maximum Score Using Exactly K Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-sequence-dp"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_dp",
+      "name": "best[t][i][j] = best score using t pairs from the first i numbers of nums1 and the first j of nums2: skip nums1[i - 1], skip nums2[j - 1], or pair them",
+      "time": "O(k * n * m)",
+      "space": "O(n * m)"
+    }
+  ]
+}

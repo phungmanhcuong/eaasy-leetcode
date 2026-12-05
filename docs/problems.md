@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2912 problems solved.
+2920 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2918,3 +2918,11 @@
 | 3827 | [Count Monobit Integers](../problems/3827-count-monobit-integers/README.md) | Easy | Only 0 and the numbers 1, 3, 7, 15, ... (all bits 1) qualify; count those that are at most n | local tests only |
 | 3828 | [Final Element After Subarray Deletions](../problems/3828-final-element-after-subarray-deletions/README.md) | Medium | Alice can end the game at once by removing everything except the first or the last number; after any other move of hers, one original end is still an end and Bob can keep the smaller end; so the answer is max(first, last) | local tests only |
 | 3829 | [Design Ride Sharing System](../problems/3829-design-ride-sharing-system/README.md) | Medium | Keep riders and drivers in two queues in arrival order; a cancelled rider is marked and skipped when it reaches the front | local tests only |
+| 3830 | [Longest Alternating Subarray After Removing At Most One Element](../problems/3830-longest-alternating-subarray-after-removing-at-most-one-element/README.md) | Hard | For each spot, know the longest alternating run ending there and starting there, plus the direction of their outer comparison; removing nums[i] joins the run ending at i - 1 with the run starting at i + 1, keeping from each side only what still alternates with the new middle comparison | local tests only |
+| 3833 | [Count Dominant Indices](../problems/3833-count-dominant-indices/README.md) | Easy | Walk from the right keeping the sum of the numbers after i; nums[i] beats their average when nums[i] * count > sum (no division needed) | local tests only |
+| 3834 | [Merge Adjacent Equal Elements](../problems/3834-merge-adjacent-equal-elements/README.md) | Medium | Keep the processed part on a stack with no equal neighbours; push each number and, while the top two are equal, replace them by their sum (that pair is always the leftmost equal pair) | local tests only |
+| 3835 | [Count Subarrays With Cost Less Than or Equal to K](../problems/3835-count-subarrays-with-cost-less-than-or-equal-to-k/README.md) | Medium | For a fixed right end, the cost only grows as the window extends left; so slide two pointers, keeping the window's max and min in two monotonic deques, and add the number of valid left ends for each right end | local tests only |
+| 3836 | [Maximum Score Using Exactly K Pairs](../problems/3836-maximum-score-using-exactly-k-pairs/README.md) | Hard | best[t][i][j] = best score using t pairs from the first i numbers of nums1 and the first j of nums2: skip nums1[i - 1], skip nums2[j - 1], or pair them | local tests only |
+| 3838 | [Weighted Word Mapping](../problems/3838-weighted-word-mapping/README.md) | Easy | Add up each word's letter weights, take the sum mod 26, and map 0 to 'z', 1 to 'y', ..., 25 to 'a' | local tests only |
+| 3839 | [Number of Prefix Connected Groups](../problems/3839-number-of-prefix-connected-groups/README.md) | Medium | Words with the same first k letters form one group; count the words per prefix (skipping words shorter than k) and count the prefixes shared by at least two words | local tests only |
+| 3840 | [House Robber V](../problems/3840-house-robber-v/README.md) | Medium | Track the best total when house i is robbed and when it is skipped; robbing i may follow a robbed i - 1 only if their colours differ | local tests only |

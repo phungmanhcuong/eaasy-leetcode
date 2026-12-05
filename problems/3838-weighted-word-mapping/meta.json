@@ -1,0 +1,38 @@
+{
+  "id": 3838,
+  "slug": "weighted-word-mapping",
+  "title": "Weighted Word Mapping",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "mapWordWeights",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "weights"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weigh_each_word",
+      "name": "Add up each word's letter weights, take the sum mod 26, and map 0 to 'z', 1 to 'y', ..., 25 to 'a'",
+      "time": "O(total length)",
+      "space": "O(words)"
+    }
+  ]
+}
