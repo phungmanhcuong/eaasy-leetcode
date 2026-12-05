@@ -1,0 +1,35 @@
+{
+  "id": 3882,
+  "slug": "minimum-xor-path-in-a-grid",
+  "title": "Minimum XOR Path in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "matrix"
+  ],
+  "patterns": [
+    "dp-over-reachable-values"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reachable_xors",
+      "name": "Values are below 1024, so keep for every cell the set of XORs that some path can have when it reaches it (1,024 flags); a cell's set is its top and left neighbours' sets combined and XORed with its own value",
+      "time": "O(m * n * 1024)",
+      "space": "O(n * 1024)"
+    }
+  ]
+}

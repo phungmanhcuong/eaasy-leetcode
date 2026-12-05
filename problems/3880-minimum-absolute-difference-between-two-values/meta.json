@@ -1,0 +1,33 @@
+{
+  "id": 3880,
+  "slug": "minimum-absolute-difference-between-two-values",
+  "title": "Minimum Absolute Difference Between Two Values",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "minAbsoluteDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_seen",
+      "name": "Walk once, remembering the last index of a 1 and of a 2; each new 1 or 2 is compared with the last index of the other kind",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 3886,
+  "slug": "sum-of-sortable-integers",
+  "title": "Sum of Sortable Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-every-divisor"
+  ],
+  "signature": {
+    "name": "sortableIntegers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotation_per_block",
+      "name": "For each divisor k of n, each block of length k must become the matching block of the sorted array by rotation alone: the block may have at most one 'drop' when read in a circle, and starting right after the drop it must equal the sorted block",
+      "time": "O(n * d(n))",
+      "space": "O(n)"
+    }
+  ]
+}

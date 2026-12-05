@@ -1,0 +1,35 @@
+{
+  "id": 3878,
+  "slug": "count-good-subarrays",
+  "title": "Count Good Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "bit-manipulation",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "count-by-owner"
+  ],
+  "signature": {
+    "name": "countGoodSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "owner_ranges",
+      "name": "A subarray is good when one of its numbers contains every bit of the others; give each good subarray to the leftmost such number; for each index, the left edge stops at the nearest number with a bit it lacks (or an equal number), the right edge at the nearest number with a bit it lacks; per-bit last/next positions find these in O(30)",
+      "time": "O(30 * n)",
+      "space": "O(30 * n)"
+    }
+  ]
+}

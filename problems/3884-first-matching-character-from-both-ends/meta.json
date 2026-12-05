@@ -1,0 +1,33 @@
+{
+  "id": 3884,
+  "slug": "first-matching-character-from-both-ends",
+  "title": "First Matching Character From Both Ends",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers"
+  ],
+  "signature": {
+    "name": "firstMatchingIndex",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_mirrors",
+      "name": "Compare s[i] with its mirror s[n - 1 - i] for i from 0 and return the first match (the middle of an odd string always matches itself)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

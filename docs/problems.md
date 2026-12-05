@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2952 problems solved.
+2960 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2958,3 +2958,11 @@
 | 3875 | [Construct Uniform Parity Array I](../problems/3875-construct-uniform-parity-array-i/README.md) | Easy | If all numbers already share a parity, keep them; otherwise both parities exist, and every even number minus an odd number is odd, so all-odd always works | local tests only |
 | 3876 | [Construct Uniform Parity Array II](../problems/3876-construct-uniform-parity-array-ii/README.md) | Medium | All-even needs a smaller odd number for every odd number, which fails for the smallest odd one, so it works only with no odd numbers; all-odd needs a smaller odd number for every even number, which holds when the smallest odd number is below the smallest even one | local tests only |
 | 3877 | [Minimum Removals to Achieve Target XOR](../problems/3877-minimum-removals-to-achieve-target-xor/README.md) | Medium | Values are below 2^14, so track, for every possible XOR, the most numbers that can be kept to reach it; each number is kept or removed; the answer is n minus the most kept for target | local tests only |
+| 3878 | [Count Good Subarrays](../problems/3878-count-good-subarrays/README.md) | Hard | A subarray is good when one of its numbers contains every bit of the others; give each good subarray to the leftmost such number; for each index, the left edge stops at the nearest number with a bit it lacks (or an equal number), the right edge at the nearest number with a bit it lacks; per-bit last/next positions find these in O(30) | local tests only |
+| 3880 | [Minimum Absolute Difference Between Two Values](../problems/3880-minimum-absolute-difference-between-two-values/README.md) | Easy | Walk once, remembering the last index of a 1 and of a 2; each new 1 or 2 is compared with the last index of the other kind | local tests only |
+| 3881 | [Direction Assignments with Exactly K Visible People](../problems/3881-direction-assignments-with-exactly-k-visible-people/README.md) | Medium | Each of the other n - 1 people is visible for exactly one of their two directions, so pick which k of them are visible (C(n - 1, k)) and let the person at pos face either way (times 2) | local tests only |
+| 3882 | [Minimum XOR Path in a Grid](../problems/3882-minimum-xor-path-in-a-grid/README.md) | Medium | Values are below 1024, so keep for every cell the set of XORs that some path can have when it reaches it (1,024 flags); a cell's set is its top and left neighbours' sets combined and XORed with its own value | local tests only |
+| 3883 | [Count Non Decreasing Arrays With Given Digit Sums](../problems/3883-count-non-decreasing-arrays-with-given-digit-sums/README.md) | Hard | List, for each digit sum, the numbers from 0 to 5000 that have it (in increasing order); ways[v] = number of valid prefixes ending with v; for the next position, each candidate adds up the ways of all earlier candidates that are not larger (two pointers over the sorted lists) | local tests only |
+| 3884 | [First Matching Character From Both Ends](../problems/3884-first-matching-character-from-both-ends/README.md) | Easy | Compare s[i] with its mirror s[n - 1 - i] for i from 0 and return the first match (the middle of an odd string always matches itself) | local tests only |
+| 3885 | [Design Event Manager](../problems/3885-design-event-manager/README.md) | Medium | Keep each active event's current priority in a map and push (priority, id) into one max-heap on every change; a poll pops entries until one matches the map, then removes that event | local tests only |
+| 3886 | [Sum of Sortable Integers](../problems/3886-sum-of-sortable-integers/README.md) | Hard | For each divisor k of n, each block of length k must become the matching block of the sorted array by rotation alone: the block may have at most one 'drop' when read in a circle, and starting right after the drop it must equal the sorted block | local tests only |

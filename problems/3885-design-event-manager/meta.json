@@ -1,0 +1,64 @@
+{
+  "id": 3885,
+  "slug": "design-event-manager",
+  "title": "Design Event Manager",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "heap-with-lazy-removal"
+  ],
+  "signature": {
+    "classname": "EventManager",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[][]",
+          "name": "events"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "eventId"
+          },
+          {
+            "type": "integer",
+            "name": "newPriority"
+          }
+        ],
+        "name": "updatePriority",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "pollHighest"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "lazy_heap",
+      "name": "Keep each active event's current priority in a map and push (priority, id) into one max-heap on every change; a poll pops entries until one matches the map, then removes that event",
+      "time": "O(log n) per call (amortised)",
+      "space": "O(n + calls)"
+    }
+  ]
+}

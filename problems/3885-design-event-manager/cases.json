@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "basic", "ops": ["EventManager", "pollHighest", "updatePriority", "pollHighest", "pollHighest", "pollHighest"], "args": [[[[5, 7], [2, 7], [9, 3]]], [], [9, 10], [], [], []], "expected": [null, 2, null, 9, 5, -1]},
+    {"name": "lowered priority", "ops": ["EventManager", "updatePriority", "pollHighest", "pollHighest"], "args": [[[[1, 5], [2, 4]]], [1, 1], [], []], "expected": [null, null, 2, 1]}
+  ]
+}

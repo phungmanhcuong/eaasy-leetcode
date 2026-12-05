@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          7,
+          6,
+          5
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          5,
+          8
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "with repeats",
+      "args": [
+        [
+          2,
+          1,
+          1,
+          4,
+          3,
+          3
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}

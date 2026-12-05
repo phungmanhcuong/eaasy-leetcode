@@ -1,0 +1,41 @@
+{
+  "id": 3881,
+  "slug": "direction-assignments-with-exactly-k-visible-people",
+  "title": "Direction Assignments with Exactly K Visible People",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "combinatorics"
+  ],
+  "patterns": [
+    "combinatorics"
+  ],
+  "signature": {
+    "name": "countVisiblePeople",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "pos"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "choose_visible",
+      "name": "Each of the other n - 1 people is visible for exactly one of their two directions, so pick which k of them are visible (C(n - 1, k)) and let the person at pos face either way (times 2)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
