@@ -1,0 +1,34 @@
+{
+  "id": 2283,
+  "slug": "check-if-number-has-equal-digit-count-and-digit-value",
+  "title": "Check if Number Has Equal Digit Count and Digit Value",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-digits"
+  ],
+  "signature": {
+    "name": "digitCount",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_digits",
+      "name": "Count each digit; check that digit i appears exactly num[i] times for every index i",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

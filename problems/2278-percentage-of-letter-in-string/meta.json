@@ -1,0 +1,36 @@
+{
+  "id": 2278,
+  "slug": "percentage-of-letter-in-string",
+  "title": "Percentage of Letter in String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "count"
+  ],
+  "signature": {
+    "name": "percentageLetter",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "character",
+        "name": "letter"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_percent",
+      "name": "Count the letter; return count * 100 / length, rounded down",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

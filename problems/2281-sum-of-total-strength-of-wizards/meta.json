@@ -1,0 +1,36 @@
+{
+  "id": 2281,
+  "slug": "sum-of-total-strength-of-wizards",
+  "title": "Sum of Total Strength of Wizards",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "monotonic-stack-contribution",
+    "prefix-of-prefix-sums"
+  ],
+  "signature": {
+    "name": "totalStrength",
+    "params": [
+      {
+        "name": "strength",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_contribution",
+      "name": "For each wizard as the weakest, a monotonic stack finds how far the subarray can reach on each side; the sum of all those subarray sums comes from prefix sums of prefix sums; add strength * that sum",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

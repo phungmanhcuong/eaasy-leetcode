@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["Hello userTwooo", "Hi userThree", "Wonderful day Alice", "Nice day userThree"], ["Alice", "userTwo", "userThree", "Alice"]], "expected": "Alice"},
+    {"name": "example 2", "args": [["How is leetcode for everyone", "Leetcode is useful for practice"], ["Bob", "Charlie"]], "expected": "Charlie"},
+    {"name": "uppercase sorts first", "args": [["a b", "c d"], ["alice", "Bob"]], "expected": "alice"}
+  ]
+}

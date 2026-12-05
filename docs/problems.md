@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1747 problems solved.
+1759 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1753,3 +1753,15 @@
 | 2273 | [Find Resultant Array After Removing Anagrams](../problems/2273-find-resultant-array-after-removing-anagrams/README.md) | Easy | Keep a word unless it is an anagram of the last kept word (compare their sorted letters) | local tests only |
 | 2274 | [Maximum Consecutive Floors Without Special Floors](../problems/2274-maximum-consecutive-floors-without-special-floors/README.md) | Medium | Sort the special floors; the answer is the biggest gap: below the first special floor, between two neighbours, or above the last | local tests only |
 | 2275 | [Largest Combination With Bitwise AND Greater Than Zero](../problems/2275-largest-combination-with-bitwise-and-greater-than-zero/README.md) | Medium | An AND is above 0 when all chosen numbers share some bit; for each bit, count the numbers that have it; the answer is the largest count | local tests only |
+| 2276 | [Count Integers in Intervals](../problems/2276-count-integers-in-intervals/README.md) | Hard | Keep the covered parts as sorted, non-overlapping intervals plus their total size; add merges every interval that overlaps the new one, fixing the total as it goes | local tests only |
+| 2278 | [Percentage of Letter in String](../problems/2278-percentage-of-letter-in-string/README.md) | Easy | Count the letter; return count * 100 / length, rounded down | local tests only |
+| 2279 | [Maximum Bags With Full Capacity of Rocks](../problems/2279-maximum-bags-with-full-capacity-of-rocks/README.md) | Medium | Work out how many rocks each bag still needs; fill the bags that need the fewest first | local tests only |
+| 2280 | [Minimum Lines to Represent a Line Chart](../problems/2280-minimum-lines-to-represent-a-line-chart/README.md) | Medium | Sort the points by day; a new line starts whenever the slope changes; compare slopes by cross-multiplying (no division, so no rounding errors) | local tests only |
+| 2281 | [Sum of Total Strength of Wizards](../problems/2281-sum-of-total-strength-of-wizards/README.md) | Hard | For each wizard as the weakest, a monotonic stack finds how far the subarray can reach on each side; the sum of all those subarray sums comes from prefix sums of prefix sums; add strength * that sum | local tests only |
+| 2283 | [Check if Number Has Equal Digit Count and Digit Value](../problems/2283-check-if-number-has-equal-digit-count-and-digit-value/README.md) | Easy | Count each digit; check that digit i appears exactly num[i] times for every index i | local tests only |
+| 2284 | [Sender With Largest Word Count](../problems/2284-sender-with-largest-word-count/README.md) | Medium | Add up the words of each sender (spaces + 1 per message); pick the sender with the most words, and the alphabetically largest name on a tie | local tests only |
+| 2285 | [Maximum Total Importance of Roads](../problems/2285-maximum-total-importance-of-roads/README.md) | Medium | A city's value is added once per road it touches, so give the largest values to the cities with the most roads: sort by degree and assign 1..n | local tests only |
+| 2286 | [Booking Concert Tickets in Groups](../problems/2286-booking-concert-tickets-in-groups/README.md) | Hard | A segment tree over rows stores the most free seats and the total free seats in each range; gather walks down to the first row with enough free seats; scatter checks the total, then fills rows from the first non-full one | local tests only |
+| 2287 | [Rearrange Characters to Make Target String](../problems/2287-rearrange-characters-to-make-target-string/README.md) | Easy | Count letters in both strings; each letter of target allows count_in_s / count_in_target copies; the answer is the smallest of those | local tests only |
+| 2288 | [Apply Discount to Prices](../problems/2288-apply-discount-to-prices/README.md) | Medium | A word is a price if it is '$' followed by digits only; work in whole cents (price * (100 - discount)) so there is no rounding error, then print with two decimals | local tests only |
+| 2289 | [Steps to Make Array Non-decreasing](../problems/2289-steps-to-make-array-non-decreasing/README.md) | Medium | Each number is removed by the nearest bigger number on its left; keep a decreasing stack of (number, step when it is removed); a new number is removed one step after the slowest smaller number it clears from the stack | local tests only |

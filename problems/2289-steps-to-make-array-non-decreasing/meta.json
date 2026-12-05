@@ -1,0 +1,37 @@
+{
+  "id": 2289,
+  "slug": "steps-to-make-array-non-decreasing",
+  "title": "Steps to Make Array Non-decreasing",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "linked-list",
+    "dynamic-programming",
+    "stack",
+    "monotonic-stack",
+    "simulation"
+  ],
+  "patterns": [
+    "monotonic-stack-with-steps"
+  ],
+  "signature": {
+    "name": "totalSteps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_with_steps",
+      "name": "Each number is removed by the nearest bigger number on its left; keep a decreasing stack of (number, step when it is removed); a new number is removed one step after the slowest smaller number it clears from the stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

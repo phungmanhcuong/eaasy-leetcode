@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 3, 1, 2]], "expected": 44},
+    {"name": "example 2", "args": [[5, 4, 6]], "expected": 213},
+    {"name": "one wizard", "args": [[7]], "expected": 49},
+    {"name": "equal strengths", "args": [[2, 2, 2]], "expected": 40}
+  ]
+}

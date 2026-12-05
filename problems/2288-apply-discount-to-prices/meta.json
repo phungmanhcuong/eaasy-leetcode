@@ -1,0 +1,37 @@
+{
+  "id": 2288,
+  "slug": "apply-discount-to-prices",
+  "title": "Apply Discount to Prices",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "validate-each-token",
+    "money-in-cents"
+  ],
+  "signature": {
+    "name": "discountPrices",
+    "params": [
+      {
+        "name": "sentence",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "discount"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cents",
+      "name": "A word is a price if it is '$' followed by digits only; work in whole cents (price * (100 - discount)) so there is no rounding error, then print with two decimals",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2285,
+  "slug": "maximum-total-importance-of-roads",
+  "title": "Maximum Total Importance of Roads",
+  "difficulty": "Medium",
+  "topics": [
+    "greedy",
+    "graph",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-sort-by-degree"
+  ],
+  "signature": {
+    "name": "maximumImportance",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "roads"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "big_values_to_busy_cities",
+      "name": "A city's value is added once per road it touches, so give the largest values to the cities with the most roads: sort by degree and assign 1..n",
+      "time": "O(n log n + E)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2279,
+  "slug": "maximum-bags-with-full-capacity-of-rocks",
+  "title": "Maximum Bags With Full Capacity of Rocks",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-cheapest-first"
+  ],
+  "signature": {
+    "name": "maximumBags",
+    "params": [
+      {
+        "name": "capacity",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "rocks"
+      },
+      {
+        "type": "integer",
+        "name": "additionalRocks"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_smallest_gaps",
+      "name": "Work out how many rocks each bag still needs; fill the bags that need the fewest first",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

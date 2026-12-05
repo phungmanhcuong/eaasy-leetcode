@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "BookMyShow",
+        "gather",
+        "gather",
+        "scatter",
+        "scatter"
+      ],
+      "args": [
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "expected": [
+        null,
+        [
+          0,
+          0
+        ],
+        [],
+        true,
+        false
+      ]
+    },
+    {
+      "name": "gather uses a later row",
+      "ops": [
+        "BookMyShow",
+        "gather",
+        "gather",
+        "scatter",
+        "gather"
+      ],
+      "args": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        null,
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        true,
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  ]
+}

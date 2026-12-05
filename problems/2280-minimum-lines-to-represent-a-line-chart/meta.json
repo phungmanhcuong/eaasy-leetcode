@@ -1,0 +1,36 @@
+{
+  "id": 2280,
+  "slug": "minimum-lines-to-represent-a-line-chart",
+  "title": "Minimum Lines to Represent a Line Chart",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "sorting",
+    "number-theory"
+  ],
+  "patterns": [
+    "compare-slopes-without-division"
+  ],
+  "signature": {
+    "name": "minimumLines",
+    "params": [
+      {
+        "name": "stockPrices",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_slope_changes",
+      "name": "Sort the points by day; a new line starts whenever the slope changes; compare slopes by cross-multiplying (no division, so no rounding errors)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

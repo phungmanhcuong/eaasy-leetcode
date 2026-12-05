@@ -1,0 +1,58 @@
+{
+  "id": 2276,
+  "slug": "count-integers-in-intervals",
+  "title": "Count Integers in Intervals",
+  "difficulty": "Hard",
+  "topics": [
+    "design",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-disjoint-intervals",
+    "design"
+  ],
+  "signature": {
+    "classname": "CountIntervals",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "count",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "merge_on_add",
+      "name": "Keep the covered parts as sorted, non-overlapping intervals plus their total size; add merges every interval that overlaps the new one, fixing the total as it goes",
+      "time": "amortised O(log n) per add, O(1) per count",
+      "space": "O(n)"
+    }
+  ]
+}

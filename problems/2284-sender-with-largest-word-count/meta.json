@@ -1,0 +1,39 @@
+{
+  "id": 2284,
+  "slug": "sender-with-largest-word-count",
+  "title": "Sender With Largest Word Count",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-per-key-with-tie-break"
+  ],
+  "signature": {
+    "name": "largestWordCount",
+    "params": [
+      {
+        "name": "messages",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "senders"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "words_per_sender",
+      "name": "Add up the words of each sender (spaces + 1 per message); pick the sender with the most words, and the alphabetically largest name on a tie",
+      "time": "O(total length)",
+      "space": "O(senders)"
+    }
+  ]
+}

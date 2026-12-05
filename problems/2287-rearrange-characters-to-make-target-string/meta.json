@@ -1,0 +1,38 @@
+{
+  "id": 2287,
+  "slug": "rearrange-characters-to-make-target-string",
+  "title": "Rearrange Characters to Make Target String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "letter-counts-ratio"
+  ],
+  "signature": {
+    "name": "rearrangeCharacters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "limit_by_letter",
+      "name": "Count letters in both strings; each letter of target allows count_in_s / count_in_target copies; the answer is the smallest of those",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}
