@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 0, 0], [0, 1, 0], [0, 0, 0]]], "expected": [[0, 0, 0], [0, 1, 0], [0, 0, 0]]},
+    {"name": "example 2", "args": [[[0, 0, 0], [0, 1, 0], [1, 1, 1]]], "expected": [[0, 0, 0], [0, 1, 0], [1, 2, 1]]},
+    {"name": "a single zero", "args": [[[0]]], "expected": [[0]]},
+    {"name": "one row", "args": [[[1, 0]]], "expected": [[1, 0]]},
+    {"name": "the only zero is in a corner", "args": [[[1, 1, 1], [1, 1, 1], [1, 1, 0]]], "expected": [[4, 3, 2], [3, 2, 1], [2, 1, 0]]},
+    {"name": "a row with the zero at the left end", "args": [[[0, 1, 1, 1, 1]]], "expected": [[0, 1, 2, 3, 4]]},
+    {"name": "zeros at both ends of a row", "args": [[[0, 1, 1, 1, 0]]], "expected": [[0, 1, 2, 1, 0]]},
+    {"name": "one column", "args": [[[1], [1], [0], [1]]], "expected": [[2], [1], [0], [1]]},
+    {"name": "nearest zero is below and to the right", "args": [[[1, 1, 1], [1, 1, 0], [1, 0, 1]]], "expected": [[3, 2, 1], [2, 1, 0], [1, 0, 1]]},
+    {"name": "all zeros", "args": [[[0, 0], [0, 0]]], "expected": [[0, 0], [0, 0]]}
+  ]
+}

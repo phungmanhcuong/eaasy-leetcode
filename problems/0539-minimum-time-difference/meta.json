@@ -1,0 +1,44 @@
+{
+  "id": 539,
+  "slug": "minimum-time-difference",
+  "title": "Minimum Time Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "circular-closest-pair",
+    "sort-then-adjacent",
+    "bucket-by-small-range",
+    "pigeonhole-principle"
+  ],
+  "signature": {
+    "name": "findMinDifference",
+    "params": [
+      {
+        "name": "timePoints",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_minutes",
+      "name": "Convert to minutes, sort, compare neighbours and the wrap-around pair",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "minute_buckets",
+      "name": "Mark the 1440 minutes of the day; scan them in order",
+      "time": "O(n + 1440)",
+      "space": "O(1440)"
+    }
+  ]
+}

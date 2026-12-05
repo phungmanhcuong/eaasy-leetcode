@@ -1,0 +1,40 @@
+{
+  "id": 552,
+  "slug": "student-attendance-record-ii",
+  "title": "Student Attendance Record II",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "state-machine-dp",
+    "count-strings-accepted-by-an-automaton",
+    "linear-recurrence"
+  ],
+  "signature": {
+    "name": "checkRecord",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "six_states",
+      "name": "DP over days with six states: (absences so far, current run of late days)",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "split_at_the_absence",
+      "name": "Count records without absences; a record with one absence is two such records around the A",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

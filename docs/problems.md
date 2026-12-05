@@ -2,7 +2,7 @@
 
 # Problems by number
 
-413 problems solved.
+423 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -419,3 +419,13 @@
 | 532 | [K-diff Pairs in an Array](../problems/0532-k-diff-pairs-in-an-array/README.md) | Medium | Count the values; for each distinct value look up value + k (or a second copy when k = 0); Sort, then two pointers that keep a gap of k, skipping duplicates | local tests only |
 | 537 | [Complex Number Multiplication](../problems/0537-complex-number-multiplication/README.md) | Medium | Parse real and imaginary parts, apply (a + bi)(c + di) = (ac - bd) + (ad + bc)i | local tests only |
 | 538 | [Convert BST to Greater Tree](../problems/0538-convert-bst-to-greater-tree/README.md) | Medium | Reverse inorder (right, node, left) with a running sum; The same traversal with an explicit stack | local tests only |
+| 539 | [Minimum Time Difference](../problems/0539-minimum-time-difference/README.md) | Medium | Convert to minutes, sort, compare neighbours and the wrap-around pair; Mark the 1440 minutes of the day; scan them in order | local tests only |
+| 540 | [Single Element in a Sorted Array](../problems/0540-single-element-in-a-sorted-array/README.md) | Medium | Binary search on even indices: before the single element pairs start at even positions; XOR of everything | local tests only |
+| 541 | [Reverse String II](../problems/0541-reverse-string-ii/README.md) | Easy | Jump in steps of 2k and reverse the first k characters of each block | local tests only |
+| 542 | [01 Matrix](../problems/0542-01-matrix/README.md) | Medium | Breadth-first search started from all zeros at once; Two sweeps: from the top-left, then from the bottom-right | local tests only |
+| 543 | [Diameter of Binary Tree](../problems/0543-diameter-of-binary-tree/README.md) | Easy | Postorder returning the height; at each node try left height + right height; For every node compute both subtree heights separately | local tests only |
+| 546 | [Remove Boxes](../problems/0546-remove-boxes/README.md) | Hard | Memoised recursion on (left, right, k): k equal boxes already attached to the left box | local tests only |
+| 547 | [Number of Provinces](../problems/0547-number-of-provinces/README.md) | Medium | Depth-first search from every unvisited city; Union-find: merge the two cities of every connection | local tests only |
+| 551 | [Student Attendance Record I](../problems/0551-student-attendance-record-i/README.md) | Easy | One pass: count the absences and the current run of late days; Count 'A' and look for the substring LLL | local tests only |
+| 552 | [Student Attendance Record II](../problems/0552-student-attendance-record-ii/README.md) | Hard | DP over days with six states: (absences so far, current run of late days); Count records without absences; a record with one absence is two such records around the A | local tests only |
+| 553 | [Optimal Division](../problems/0553-optimal-division/README.md) | Medium | Put everything after the first number into one pair of parentheses | local tests only |

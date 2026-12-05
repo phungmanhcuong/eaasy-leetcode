@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1, across midnight", "args": [["23:59", "00:00"]], "expected": 1},
+    {"name": "example 2, a repeated time", "args": [["00:00", "23:59", "00:00"]], "expected": 0},
+    {"name": "twelve hours apart", "args": [["01:00", "13:00"]], "expected": 720},
+    {"name": "three times, six hours", "args": [["00:00", "12:00", "06:00"]], "expected": 360},
+    {"name": "the wrap-around pair is the closest", "args": [["05:31", "22:08", "00:35"]], "expected": 147},
+    {"name": "neighbours in the afternoon", "args": [["12:12", "00:13", "12:10"]], "expected": 2},
+    {"name": "unsorted input", "args": [["23:00", "01:00", "12:00", "00:30"]], "expected": 30},
+    {"name": "equal times not at midnight", "args": [["10:10", "10:10"]], "expected": 0},
+    {"name": "one minute apart", "args": [["13:59", "14:00"]], "expected": 1},
+    {"name": "wrap-around is longer than a direct gap", "args": [["02:00", "22:00", "03:30"]], "expected": 90}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 540,
+  "slug": "single-element-in-a-sorted-array",
+  "title": "Single Element in a Sorted Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-parity",
+    "pairs-shift-after-the-single",
+    "xor-cancellation"
+  ],
+  "signature": {
+    "name": "singleNonDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "binary_search_pairs",
+      "name": "Binary search on even indices: before the single element pairs start at even positions",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "xor_all",
+      "name": "XOR of everything",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

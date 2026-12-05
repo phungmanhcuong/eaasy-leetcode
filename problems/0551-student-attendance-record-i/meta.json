@@ -1,0 +1,39 @@
+{
+  "id": 551,
+  "slug": "student-attendance-record-i",
+  "title": "Student Attendance Record I",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "string-scan",
+    "running-counters"
+  ],
+  "signature": {
+    "name": "checkRecord",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass_counters",
+      "name": "One pass: count the absences and the current run of late days",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "substring_checks",
+      "name": "Count 'A' and look for the substring LLL",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

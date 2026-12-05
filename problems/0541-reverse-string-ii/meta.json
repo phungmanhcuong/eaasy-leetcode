@@ -1,0 +1,39 @@
+{
+  "id": 541,
+  "slug": "reverse-string-ii",
+  "title": "Reverse String II",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "reverse-in-chunks",
+    "two-pointers-converging",
+    "index-arithmetic"
+  ],
+  "signature": {
+    "name": "reverseStr",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "step_two_k",
+      "name": "Jump in steps of 2k and reverse the first k characters of each block",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

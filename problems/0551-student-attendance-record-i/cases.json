@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["PPALLP"], "expected": true},
+    {"name": "example 2, three late days in a row", "args": ["PPALLL"], "expected": false},
+    {"name": "two absences", "args": ["AA"], "expected": false},
+    {"name": "one absence", "args": ["A"], "expected": true},
+    {"name": "two late days", "args": ["LL"], "expected": true},
+    {"name": "three late days", "args": ["LLL"], "expected": false},
+    {"name": "absences far apart", "args": ["PAPLLA"], "expected": false},
+    {"name": "many late days, never three in a row", "args": ["LPLPLPLPLPL"], "expected": true},
+    {"name": "late runs separated by one day", "args": ["LLPLL"], "expected": true},
+    {"name": "an absence between late days breaks the run", "args": ["LLALL"], "expected": true},
+    {"name": "only present", "args": ["PPPP"], "expected": true}
+  ]
+}

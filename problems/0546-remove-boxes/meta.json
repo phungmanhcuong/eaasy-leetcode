@@ -1,0 +1,36 @@
+{
+  "id": 546,
+  "slug": "remove-boxes",
+  "title": "Remove Boxes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "interval-dp-with-extra-state",
+    "carry-context-in-the-state",
+    "memoized-recursion"
+  ],
+  "signature": {
+    "name": "removeBoxes",
+    "params": [
+      {
+        "name": "boxes",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_with_carry",
+      "name": "Memoised recursion on (left, right, k): k equal boxes already attached to the left box",
+      "time": "O(n^4) worst case",
+      "space": "O(n^3)"
+    }
+  ]
+}

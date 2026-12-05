@@ -1,0 +1,43 @@
+{
+  "id": 542,
+  "slug": "01-matrix",
+  "title": "01 Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-bfs",
+    "grid-shortest-distance",
+    "two-pass-dp"
+  ],
+  "signature": {
+    "name": "updateMatrix",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multi_source_bfs",
+      "name": "Breadth-first search started from all zeros at once",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "two_pass_dp",
+      "name": "Two sweeps: from the top-left, then from the bottom-right",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

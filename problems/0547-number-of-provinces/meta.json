@@ -1,0 +1,45 @@
+{
+  "id": 547,
+  "slug": "number-of-provinces",
+  "title": "Number of Provinces",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "connected-components",
+    "graph-dfs",
+    "union-find",
+    "adjacency-matrix"
+  ],
+  "signature": {
+    "name": "findCircleNum",
+    "params": [
+      {
+        "name": "isConnected",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "dfs_components",
+      "name": "Depth-first search from every unvisited city",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "union_find",
+      "name": "Union-find: merge the two cities of every connection",
+      "time": "O(n^2 * alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

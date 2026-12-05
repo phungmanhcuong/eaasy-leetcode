@@ -1,0 +1,43 @@
+{
+  "id": 543,
+  "slug": "diameter-of-binary-tree",
+  "title": "Diameter of Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "postorder-returns-height",
+    "tree-diameter",
+    "global-best-during-recursion"
+  ],
+  "signature": {
+    "name": "diameterOfBinaryTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "height_with_global",
+      "name": "Postorder returning the height; at each node try left height + right height",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "height_per_node",
+      "name": "For every node compute both subtree heights separately",
+      "time": "O(n^2) worst case",
+      "space": "O(h)"
+    }
+  ]
+}

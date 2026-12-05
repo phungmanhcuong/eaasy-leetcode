@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [2], "expected": 8},
+    {"name": "example 2", "args": [1], "expected": 3},
+    {"name": "example 3", "args": [10101], "expected": 183236316},
+    {"name": "three days", "args": [3], "expected": 19},
+    {"name": "four days", "args": [4], "expected": 43},
+    {"name": "five days", "args": [5], "expected": 94},
+    {"name": "one hundred days", "args": [100], "expected": 985598218},
+    {"name": "six days", "args": [6], "expected": 200},
+    {"name": "largest input", "args": [100000], "expected": 749184020}
+  ]
+}

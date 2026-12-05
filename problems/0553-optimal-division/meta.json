@@ -1,0 +1,36 @@
+{
+  "id": 553,
+  "slug": "optimal-division",
+  "title": "Optimal Division",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "math-observation",
+    "greedy-by-algebra",
+    "string-building"
+  ],
+  "signature": {
+    "name": "optimalDivision",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bracket_the_tail",
+      "name": "Put everything after the first number into one pair of parentheses",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
