@@ -1,0 +1,38 @@
+{
+  "id": 3084,
+  "slug": "count-substrings-starting-and-ending-with-given-character",
+  "title": "Count Substrings Starting and Ending with Given Character",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-pairs-formula"
+  ],
+  "signature": {
+    "name": "countSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "character",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_formula",
+      "name": "A substring that starts and ends with c is fixed by choosing its first and last copy of c (they may be the same); with m copies that is m(m + 1) / 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3090,
+  "slug": "maximum-length-substring-with-two-occurrences",
+  "title": "Maximum Length Substring With Two Occurrences",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-counts"
+  ],
+  "signature": {
+    "name": "maximumLengthSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_each_window",
+      "name": "Grow the window to the right; if the new letter now appears 3 times, move the left end until it appears twice; keep the longest window",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

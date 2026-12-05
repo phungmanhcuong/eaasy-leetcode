@@ -1,0 +1,40 @@
+{
+  "id": 3080,
+  "slug": "mark-elements-on-array-by-performing-queries",
+  "title": "Mark Elements on Array by Performing Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "sorted-order-pointer"
+  ],
+  "signature": {
+    "name": "unmarkedSumArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_pointer",
+      "name": "Sort the indexes by (value, index) once; a pointer walks this order to find the smallest unmarked numbers; keep the sum of unmarked numbers and subtract as you mark",
+      "time": "O(n log n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

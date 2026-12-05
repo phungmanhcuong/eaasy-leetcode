@@ -1,0 +1,39 @@
+{
+  "id": 3082,
+  "slug": "find-the-sum-of-the-power-of-all-subsequences",
+  "title": "Find the Sum of the Power of All Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "counting-knapsack-with-three-choices"
+  ],
+  "signature": {
+    "name": "sumOfPower",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_way_dp",
+      "name": "Count (outer subsequence, inner subsequence summing to k) pairs: each number is left out, in the outer only, or in both; ways[s] = inner sums so far, and each number does ways[s] = 2 * ways[s] + ways[s - x]",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

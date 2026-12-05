@@ -1,0 +1,33 @@
+{
+  "id": 3083,
+  "slug": "existence-of-a-substring-in-a-string-and-its-reverse",
+  "title": "Existence of a Substring in a String and Its Reverse",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "set-of-pairs"
+  ],
+  "signature": {
+    "name": "isSubstringPresent",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_set",
+      "name": "Put every two-letter piece of s into a set; check whether some piece, read backwards, is also in it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

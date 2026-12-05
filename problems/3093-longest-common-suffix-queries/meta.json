@@ -1,0 +1,38 @@
+{
+  "id": 3093,
+  "slug": "longest-common-suffix-queries",
+  "title": "Longest Common Suffix Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "trie-on-reversed-words"
+  ],
+  "signature": {
+    "name": "stringIndices",
+    "params": [
+      {
+        "name": "wordsContainer",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "wordsQuery"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_trie",
+      "name": "Insert every container word backwards into a trie, and remember at each node the best word passing through it (shortest, then earliest); a query walks its own reversed letters as far as it can and reads the best word there",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

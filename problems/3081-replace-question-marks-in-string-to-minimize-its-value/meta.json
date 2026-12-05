@@ -1,0 +1,37 @@
+{
+  "id": 3081,
+  "slug": "replace-question-marks-in-string-to-minimize-its-value",
+  "title": "Replace Question Marks in String to Minimize Its Value",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-least-used-letter"
+  ],
+  "signature": {
+    "name": "minimizeStringValue",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "least_used_then_sort",
+      "name": "The cost only depends on how many times each letter is used, so give each '?' the letter used least so far (a heap of (count, letter)); then sort the chosen letters and put them into the '?' spots from left to right",
+      "time": "O(n log 26)",
+      "space": "O(n)"
+    }
+  ]
+}

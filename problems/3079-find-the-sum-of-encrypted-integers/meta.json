@@ -1,0 +1,33 @@
+{
+  "id": 3079,
+  "slug": "find-the-sum-of-encrypted-integers",
+  "title": "Find the Sum of Encrypted Integers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "sumOfEncryptedInt",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "repeat_max_digit",
+      "name": "Encrypting a number writes its largest digit in every place; build that number and add them up",
+      "time": "O(n * d)",
+      "space": "O(1)"
+    }
+  ]
+}

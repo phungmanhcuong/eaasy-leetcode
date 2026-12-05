@@ -1,0 +1,40 @@
+{
+  "id": 3085,
+  "slug": "minimum-deletions-to-make-string-k-special",
+  "title": "Minimum Deletions to Make String K-Special",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "try-each-lowest-count"
+  ],
+  "signature": {
+    "name": "minimumDeletions",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_floor",
+      "name": "Try each letter's count as the lowest count we keep; letters below it are deleted completely, letters above it + k are cut down to it + k; keep the cheapest",
+      "time": "O(n + 26^2)",
+      "space": "O(26)"
+    }
+  ]
+}

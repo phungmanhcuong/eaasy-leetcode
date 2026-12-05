@@ -1,0 +1,34 @@
+{
+  "id": 3091,
+  "slug": "apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k",
+  "title": "Apply Operations to Make Sum of Array Greater Than or Equal to k",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-each-target-value"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_then_copy",
+      "name": "It is best to first raise the single 1 to some value v (v - 1 steps), then copy it until the total reaches k (ceil(k / v) - 1 copies); try every v up to k",
+      "time": "O(k)",
+      "space": "O(1)"
+    }
+  ]
+}

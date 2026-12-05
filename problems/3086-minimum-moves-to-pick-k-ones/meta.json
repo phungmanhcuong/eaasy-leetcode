@@ -1,0 +1,43 @@
+{
+  "id": 3086,
+  "slug": "minimum-moves-to-pick-k-ones",
+  "title": "Minimum Moves to Pick K Ones",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "median-window-cost"
+  ],
+  "signature": {
+    "name": "minimumMoves",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "maxChanges"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "changes_or_window",
+      "name": "Ones right at Alice cost 0 or 1, a made-up one costs 2, a real one costs its distance; if made-up ones can cover what the up-to-3 nearby ones cannot, use them; otherwise collect k - maxChanges real ones as a block of neighbours around a median (cheapest with prefix sums) and add 2 per made-up one",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

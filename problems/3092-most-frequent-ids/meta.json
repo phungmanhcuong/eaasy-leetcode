@@ -1,0 +1,39 @@
+{
+  "id": 3092,
+  "slug": "most-frequent-ids",
+  "title": "Most Frequent IDs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "counts-with-a-sorted-count-map"
+  ],
+  "signature": {
+    "name": "mostFrequentIDs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "freq"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_of_counts",
+      "name": "Keep each ID's count, and a sorted map from count to how many IDs have it; after each step, the largest key of that map is the answer",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
