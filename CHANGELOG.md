@@ -26,6 +26,8 @@ All notable changes to this project are documented here. The format follows
 - Problems 1001 to 1200: all 118 free algorithm problems in that range (304 solution files, 1,042 cases):
   bridges by low-link DFS, a segment tree of majority candidates, rolling-hash search, recursive-descent
   parsers, and bounded search on a grid too large to store.
+- Problems 1601 to 1800: all 150 free algorithm problems in that range (300 solution files, 604 cases):
+  a game solved backwards from its endings, meet in the middle, a broken-profile grid DP, and offline queries with a bit trie.
 - Problems 1401 to 1600: all 153 free algorithm problems in that range (308 solution files, 752 cases):
   binary lifting, a Fenwick tree for shifting positions, nested ternary search, and bitmask DPs over people and courses.
 - Problems 1201 to 1400: all 148 free algorithm problems in that range (322 solution files, 987 cases):
