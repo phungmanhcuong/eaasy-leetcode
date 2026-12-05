@@ -1,0 +1,34 @@
+{
+  "id": 3432,
+  "slug": "count-partitions-with-even-sum-difference",
+  "title": "Count Partitions with Even Sum Difference",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "parity"
+  ],
+  "signature": {
+    "name": "countPartitions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "total_parity",
+      "name": "left - right = total - 2 * right, so the difference is even exactly when the total is even; then every one of the n - 1 cut points works, otherwise none does",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

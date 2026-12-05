@@ -1,0 +1,39 @@
+{
+  "id": 3433,
+  "slug": "count-mentions-per-user",
+  "title": "Count Mentions Per User",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "sorting",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-events"
+  ],
+  "signature": {
+    "name": "countMentions",
+    "params": [
+      {
+        "name": "numberOfUsers",
+        "type": "integer"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "events"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_events",
+      "name": "Sort the events by time, with OFFLINE before MESSAGE at the same time; keep the time each user comes back online; a message adds 1 to every mentioned user (ALL: everyone, HERE: users online now, idX: that user, repeats count)",
+      "time": "O(e log e + e * u)",
+      "space": "O(u)"
+    }
+  ]
+}

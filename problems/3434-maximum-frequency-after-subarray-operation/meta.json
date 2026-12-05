@@ -1,0 +1,41 @@
+{
+  "id": 3434,
+  "slug": "maximum-frequency-after-subarray-operation",
+  "title": "Maximum Frequency After Subarray Operation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "greedy",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "kadane-per-value"
+  ],
+  "signature": {
+    "name": "maxFrequency",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_gain_per_value",
+      "name": "Adding x to a subarray turns every copy of v = k - x into k but every k inside into something else; so for each value v, the gain is the best subarray of (+1 for v, -1 for k); answer = count of k + the best gain",
+      "time": "O(50 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

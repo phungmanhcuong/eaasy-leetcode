@@ -1,0 +1,39 @@
+{
+  "id": 3430,
+  "slug": "maximum-and-minimum-sums-of-at-most-size-k-subarrays",
+  "title": "Maximum and Minimum Sums of at Most Size K Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-contribution"
+  ],
+  "signature": {
+    "name": "minMaxSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contribution_with_length_cap",
+      "name": "With a monotonic stack, find how far each number can extend left and right while staying the minimum (or maximum); count the subarrays inside that range that contain it and have length at most k with a closed formula, and add value times that count",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

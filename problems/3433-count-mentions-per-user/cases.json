@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [2, [["MESSAGE", "10", "id1 id0"], ["OFFLINE", "11", "0"], ["MESSAGE", "71", "HERE"]]], "expected": [2, 2]},
+    {"name": "example 2", "args": [2, [["MESSAGE", "10", "id1 id0"], ["OFFLINE", "11", "0"], ["MESSAGE", "12", "ALL"]]], "expected": [2, 2]},
+    {"name": "example 3", "args": [2, [["OFFLINE", "10", "0"], ["MESSAGE", "12", "HERE"]]], "expected": [0, 1]},
+    {"name": "same time", "args": [2, [["MESSAGE", "5", "HERE"], ["OFFLINE", "5", "1"], ["MESSAGE", "65", "HERE id1 id1"]]], "expected": [2, 3]}
+  ]
+}

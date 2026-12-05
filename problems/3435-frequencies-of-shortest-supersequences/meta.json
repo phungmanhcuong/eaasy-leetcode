@@ -1,0 +1,37 @@
+{
+  "id": 3435,
+  "slug": "frequencies-of-shortest-supersequences",
+  "title": "Frequencies of Shortest Supersequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "bit-manipulation",
+    "graph",
+    "topological-sort",
+    "enumeration"
+  ],
+  "patterns": [
+    "subsets-with-cycle-check"
+  ],
+  "signature": {
+    "name": "supersequences",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "doubled_letters",
+      "name": "Each letter appears once or twice in a shortest supersequence; a letter used twice can go first and last, so it meets every rule; the letters used once must have no cycle among the 'a before b' rules; try sets of doubled letters from small to large and keep all the smallest that work",
+      "time": "O(2^L * L^2)",
+      "space": "O(L)"
+    }
+  ]
+}

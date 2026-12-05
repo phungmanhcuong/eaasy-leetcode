@@ -1,0 +1,37 @@
+{
+  "id": 3429,
+  "slug": "paint-house-iv",
+  "title": "Paint House IV",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-pairs"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "outside_in_pairs",
+      "name": "Pair house i with house n - 1 - i and paint the pairs from the outside in; the state is the two colours of the last pair (9 states); a new pair needs two different colours, each different from its neighbour in the last pair",
+      "time": "O(n * 81)",
+      "space": "O(1)"
+    }
+  ]
+}

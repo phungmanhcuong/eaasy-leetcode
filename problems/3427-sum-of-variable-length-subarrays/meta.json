@@ -1,0 +1,33 @@
+{
+  "id": 3427,
+  "slug": "sum-of-variable-length-subarrays",
+  "title": "Sum of Variable Length Subarrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "subarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_sums",
+      "name": "For each index i, add the sum of nums[max(0, i - nums[i]) .. i], read from prefix sums",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

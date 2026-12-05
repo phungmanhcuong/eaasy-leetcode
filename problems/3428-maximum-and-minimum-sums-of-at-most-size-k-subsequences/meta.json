@@ -1,0 +1,40 @@
+{
+  "id": 3428,
+  "slug": "maximum-and-minimum-sums-of-at-most-size-k-subsequences",
+  "title": "Maximum and Minimum Sums of at Most Size K Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "sorting",
+    "combinatorics"
+  ],
+  "patterns": [
+    "count-by-sorted-position"
+  ],
+  "signature": {
+    "name": "minMaxSums",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_as_min_and_max",
+      "name": "Sort; the number at sorted position i is the maximum of every subsequence made of it plus up to k - 1 numbers before it, and the minimum when they come after it; add value times those counts",
+      "time": "O(n log n + n * k)",
+      "space": "O(n)"
+    }
+  ]
+}
