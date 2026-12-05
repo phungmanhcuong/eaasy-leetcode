@@ -1,0 +1,36 @@
+{
+  "id": 2131,
+  "slug": "longest-palindrome-by-concatenating-two-letter-words",
+  "title": "Longest Palindrome by Concatenating Two Letter Words",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "pair-words-with-their-reverse"
+  ],
+  "signature": {
+    "name": "longestPalindrome",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_pairs",
+      "name": "Count the words; a word and its reverse can go on opposite ends (4 letters per pair); words like 'aa' pair with themselves; one leftover 'aa'-type word can sit in the middle",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

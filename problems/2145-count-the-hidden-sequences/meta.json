@@ -1,0 +1,41 @@
+{
+  "id": 2145,
+  "slug": "count-the-hidden-sequences",
+  "title": "Count the Hidden Sequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-range"
+  ],
+  "signature": {
+    "name": "numberOfArrays",
+    "params": [
+      {
+        "name": "differences",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "lower"
+      },
+      {
+        "type": "integer",
+        "name": "upper"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_range",
+      "name": "The differences fix the shape of the sequence; only its starting value is free; the shape spans (highest prefix - lowest prefix), so the start can take (upper - lower) - span + 1 values",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

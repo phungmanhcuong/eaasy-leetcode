@@ -1,0 +1,38 @@
+{
+  "id": 2136,
+  "slug": "earliest-possible-day-of-full-bloom",
+  "title": "Earliest Possible Day of Full Bloom",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-sort-by-the-part-you-cannot-shorten"
+  ],
+  "signature": {
+    "name": "earliestFullBloom",
+    "params": [
+      {
+        "name": "plantTime",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "growTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_growth_first",
+      "name": "Planting happens one seed at a time but growing happens in parallel, so plant the seeds that grow longest first; the answer is the latest (planting done + grow time)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

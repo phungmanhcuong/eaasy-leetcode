@@ -1,0 +1,37 @@
+{
+  "id": 2139,
+  "slug": "minimum-moves-to-reach-target-score",
+  "title": "Minimum Moves to Reach Target Score",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "work-backwards-greedy"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "maxDoubles"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backwards_halving",
+      "name": "Go backwards from target to 1: halve when the number is even and doubles are left, otherwise subtract 1; once doubles run out, the rest is target - 1 single steps",
+      "time": "O(min(maxDoubles, log target))",
+      "space": "O(1)"
+    }
+  ]
+}

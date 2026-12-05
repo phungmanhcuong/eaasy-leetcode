@@ -1,0 +1,39 @@
+{
+  "id": 2141,
+  "slug": "maximum-running-time-of-n-computers",
+  "title": "Maximum Running Time of N Computers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maxRunTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "batteries"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_minutes",
+      "name": "Binary search the running time T; a battery can give at most min(capacity, T) minutes to the n computers together (it can switch computers but never power two at once); T works when those amounts add up to at least n * T",
+      "time": "O(m log(sum / n))",
+      "space": "O(1)"
+    }
+  ]
+}

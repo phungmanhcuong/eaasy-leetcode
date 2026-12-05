@@ -1,0 +1,33 @@
+{
+  "id": 2134,
+  "slug": "minimum-swaps-to-group-all-1s-together-ii",
+  "title": "Minimum Swaps to Group All 1's Together II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "circular-fixed-window"
+  ],
+  "signature": {
+    "name": "minSwaps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "circular_window",
+      "name": "All 1s will end up in one block whose length is the number of 1s; slide a window of that length around the circle and count the 0s inside; each 0 needs one swap",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["lc", "cl", "gg"]], "expected": 6},
+    {"name": "example 2", "args": [["ab", "ty", "yt", "lc", "cl", "ab"]], "expected": 8},
+    {"name": "example 3", "args": [["cc", "ll", "xx"]], "expected": 2},
+    {"name": "three of the same double", "args": [["aa", "aa", "aa"]], "expected": 6}
+  ]
+}

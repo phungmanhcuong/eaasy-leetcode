@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1632 problems solved.
+1644 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1638,3 +1638,15 @@
 | 2127 | [Maximum Employees to Be Invited to a Meeting](../problems/2127-maximum-employees-to-be-invited-to-a-meeting/README.md) | Hard | Each person points to their favorite, so the graph is cycles with chains hanging off them; peel the chains with a topological sort (recording each node's longest chain); the answer is the biggest cycle of 3 or more, or the sum over all pairs who like each other of 2 plus the longest chain into each | local tests only |
 | 2129 | [Capitalize the Title](../problems/2129-capitalize-the-title/README.md) | Easy | Split into words; words of 1 or 2 letters become all lowercase, longer ones get an uppercase first letter and lowercase rest | local tests only |
 | 2130 | [Maximum Twin Sum of a Linked List](../problems/2130-maximum-twin-sum-of-a-linked-list/README.md) | Medium | Find the middle with fast and slow pointers, reverse the second half, then walk both halves together adding the twins | local tests only |
+| 2131 | [Longest Palindrome by Concatenating Two Letter Words](../problems/2131-longest-palindrome-by-concatenating-two-letter-words/README.md) | Medium | Count the words; a word and its reverse can go on opposite ends (4 letters per pair); words like 'aa' pair with themselves; one leftover 'aa'-type word can sit in the middle | local tests only |
+| 2132 | [Stamping the Grid](../problems/2132-stamping-the-grid/README.md) | Hard | With 2D prefix sums, test in O(1) whether each h x w area is completely empty; place a stamp there if so (stamps may overlap), recording it in a 2D difference array; then check that every empty cell is covered by some stamp | local tests only |
+| 2133 | [Check if Every Row and Column Contains All Numbers](../problems/2133-check-if-every-row-and-column-contains-all-numbers/README.md) | Easy | Every row and every column must contain n different values from 1 to n | local tests only |
+| 2134 | [Minimum Swaps to Group All 1's Together II](../problems/2134-minimum-swaps-to-group-all-1s-together-ii/README.md) | Medium | All 1s will end up in one block whose length is the number of 1s; slide a window of that length around the circle and count the 0s inside; each 0 needs one swap | local tests only |
+| 2135 | [Count Words Obtained After Adding a Letter](../problems/2135-count-words-obtained-after-adding-a-letter/README.md) | Medium | Letters never repeat in a word, and the order can be rearranged, so a word is just its set of letters (a 26-bit mask); a target works if removing one of its letters gives the mask of some start word | local tests only |
+| 2136 | [Earliest Possible Day of Full Bloom](../problems/2136-earliest-possible-day-of-full-bloom/README.md) | Hard | Planting happens one seed at a time but growing happens in parallel, so plant the seeds that grow longest first; the answer is the latest (planting done + grow time) | local tests only |
+| 2138 | [Divide a String Into Groups of Size k](../problems/2138-divide-a-string-into-groups-of-size-k/README.md) | Easy | Cut the string every k characters; pad the last piece with the fill character | local tests only |
+| 2139 | [Minimum Moves to Reach Target Score](../problems/2139-minimum-moves-to-reach-target-score/README.md) | Medium | Go backwards from target to 1: halve when the number is even and doubles are left, otherwise subtract 1; once doubles run out, the rest is target - 1 single steps | local tests only |
+| 2140 | [Solving Questions With Brainpower](../problems/2140-solving-questions-with-brainpower/README.md) | Medium | best[i] = most points from question i onwards: either skip it (best[i + 1]) or solve it and jump past the questions it blocks (points + best[i + brainpower + 1]) | local tests only |
+| 2141 | [Maximum Running Time of N Computers](../problems/2141-maximum-running-time-of-n-computers/README.md) | Hard | Binary search the running time T; a battery can give at most min(capacity, T) minutes to the n computers together (it can switch computers but never power two at once); T works when those amounts add up to at least n * T | local tests only |
+| 2144 | [Minimum Cost of Buying Candies With Discount](../problems/2144-minimum-cost-of-buying-candies-with-discount/README.md) | Easy | Sort prices from high to low; buy them in groups of three, where the cheapest of each group is free | local tests only |
+| 2145 | [Count the Hidden Sequences](../problems/2145-count-the-hidden-sequences/README.md) | Medium | The differences fix the shape of the sequence; only its starting value is free; the shape spans (highest prefix - lowest prefix), so the start can take (upper - lower) - span + 1 values | local tests only |

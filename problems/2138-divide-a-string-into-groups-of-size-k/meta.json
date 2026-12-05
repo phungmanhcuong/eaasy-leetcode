@@ -1,0 +1,41 @@
+{
+  "id": 2138,
+  "slug": "divide-a-string-into-groups-of-size-k",
+  "title": "Divide a String Into Groups of Size k",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "cut-into-pieces"
+  ],
+  "signature": {
+    "name": "divideString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "character",
+        "name": "fill"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_and_pad",
+      "name": "Cut the string every k characters; pad the last piece with the fill character",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

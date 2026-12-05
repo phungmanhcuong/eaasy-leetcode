@@ -1,0 +1,40 @@
+{
+  "id": 2135,
+  "slug": "count-words-obtained-after-adding-a-letter",
+  "title": "Count Words Obtained After Adding a Letter",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "letter-set-bitmask"
+  ],
+  "signature": {
+    "name": "wordCount",
+    "params": [
+      {
+        "name": "startWords",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "targetWords"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_one_letter",
+      "name": "Letters never repeat in a word, and the order can be rearranged, so a word is just its set of letters (a 26-bit mask); a target works if removing one of its letters gives the mask of some start word",
+      "time": "O((n + m) * 26)",
+      "space": "O(n)"
+    }
+  ]
+}

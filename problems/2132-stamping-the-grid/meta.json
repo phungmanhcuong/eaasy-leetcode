@@ -1,0 +1,44 @@
+{
+  "id": 2132,
+  "slug": "stamping-the-grid",
+  "title": "Stamping the Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-prefix-sums",
+    "2d-difference-array"
+  ],
+  "signature": {
+    "name": "possibleToStamp",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "stampHeight"
+      },
+      {
+        "type": "integer",
+        "name": "stampWidth"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_and_difference",
+      "name": "With 2D prefix sums, test in O(1) whether each h x w area is completely empty; place a stamp there if so (stamps may overlap), recording it in a 2D difference array; then check that every empty cell is covered by some stamp",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

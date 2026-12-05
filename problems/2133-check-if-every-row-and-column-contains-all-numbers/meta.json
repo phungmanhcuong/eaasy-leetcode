@@ -1,0 +1,34 @@
+{
+  "id": 2133,
+  "slug": "check-if-every-row-and-column-contains-all-numbers",
+  "title": "Check if Every Row and Column Contains All Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix"
+  ],
+  "patterns": [
+    "check-with-sets"
+  ],
+  "signature": {
+    "name": "checkValid",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_and_column_sets",
+      "name": "Every row and every column must contain n different values from 1 to n",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2140,
+  "slug": "solving-questions-with-brainpower",
+  "title": "Solving Questions With Brainpower",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-from-the-back"
+  ],
+  "signature": {
+    "name": "mostPoints",
+    "params": [
+      {
+        "name": "questions",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_from_back",
+      "name": "best[i] = most points from question i onwards: either skip it (best[i + 1]) or solve it and jump past the questions it blocks (points + best[i + brainpower + 1])",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
