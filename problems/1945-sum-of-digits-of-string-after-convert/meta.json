@@ -1,0 +1,37 @@
+{
+  "id": 1945,
+  "slug": "sum-of-digits-of-string-after-convert",
+  "title": "Sum of Digits of String After Convert",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-digit-sums"
+  ],
+  "signature": {
+    "name": "getLucky",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "convert_then_sum",
+      "name": "Write each letter's position, add the digits, then repeat the digit sum k - 1 more times",
+      "time": "O(n + k)",
+      "space": "O(n)"
+    }
+  ]
+}

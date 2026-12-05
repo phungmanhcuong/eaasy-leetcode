@@ -1,0 +1,34 @@
+{
+  "id": 1955,
+  "slug": "count-number-of-special-subsequences",
+  "title": "Count Number of Special Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "counting-dp-by-stage"
+  ],
+  "signature": {
+    "name": "countSpecialSubsequences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "three_stages",
+      "name": "Count subsequences that are 0+, 0+1+, and 0+1+2+ so far; a 0 doubles the first count and adds 1, a 1 doubles the second and adds the first, a 2 doubles the third and adds the second",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

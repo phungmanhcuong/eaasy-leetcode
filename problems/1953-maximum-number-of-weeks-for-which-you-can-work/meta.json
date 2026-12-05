@@ -1,0 +1,33 @@
+{
+  "id": 1953,
+  "slug": "maximum-number-of-weeks-for-which-you-can-work",
+  "title": "Maximum Number of Weeks for Which You Can Work",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "largest-pile-bound"
+  ],
+  "signature": {
+    "name": "numberOfWeeks",
+    "params": [
+      {
+        "name": "milestones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_vs_rest",
+      "name": "If the biggest project has at most rest + 1 milestones, every milestone can be done; otherwise only 2 * rest + 1 weeks",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 1958,
+  "slug": "check-if-move-is-legal",
+  "title": "Check if Move is Legal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "enumeration"
+  ],
+  "patterns": [
+    "walk-eight-directions"
+  ],
+  "signature": {
+    "name": "checkMove",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      },
+      {
+        "type": "integer",
+        "name": "rMove"
+      },
+      {
+        "type": "integer",
+        "name": "cMove"
+      },
+      {
+        "type": "character",
+        "name": "color"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "eight_directions",
+      "name": "From the move, walk in each of 8 directions over the other colour; the move is legal if some direction then reaches our colour after at least one opposite cell",
+      "time": "O(8 * 8)",
+      "space": "O(1)"
+    }
+  ]
+}

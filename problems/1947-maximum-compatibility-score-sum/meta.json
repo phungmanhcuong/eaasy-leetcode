@@ -1,0 +1,47 @@
+{
+  "id": 1947,
+  "slug": "maximum-compatibility-score-sum",
+  "title": "Maximum Compatibility Score Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask",
+    "hungarian-algorithm",
+    "bipartite-graph",
+    "successive-shortest-path-algorithm",
+    "matching-graph",
+    "perfect-matching",
+    "minimum-cost-flow",
+    "flow-network"
+  ],
+  "patterns": [
+    "bitmask-dp-assignment"
+  ],
+  "signature": {
+    "name": "maxCompatibilitySum",
+    "params": [
+      {
+        "name": "students",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "mentors"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_assign",
+      "name": "Give students to mentors in order; dp[used mentors] = best total score so far; the next student is popcount(used)",
+      "time": "O(2^m * m * n)",
+      "space": "O(2^m)"
+    }
+  ]
+}

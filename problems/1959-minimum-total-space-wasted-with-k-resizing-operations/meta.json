@@ -1,0 +1,38 @@
+{
+  "id": 1959,
+  "slug": "minimum-total-space-wasted-with-k-resizing-operations",
+  "title": "Minimum Total Space Wasted With K Resizing Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "partition-dp-into-k-plus-one-blocks"
+  ],
+  "signature": {
+    "name": "minSpaceWastedKResizing",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_blocks",
+      "name": "k resizes split the timeline into k + 1 blocks; a block costs max * length - sum; dp over (end of the block, blocks used)",
+      "time": "O(n^2 * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

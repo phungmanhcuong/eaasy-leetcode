@@ -1,0 +1,39 @@
+{
+  "id": 1948,
+  "slug": "delete-duplicate-folders-in-system",
+  "title": "Delete Duplicate Folders in System",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "depth-first-search",
+    "trie",
+    "sorting",
+    "hash-function"
+  ],
+  "patterns": [
+    "serialise-subtrees-to-find-duplicates",
+    "trie-of-paths"
+  ],
+  "signature": {
+    "name": "deleteDuplicateFolder",
+    "params": [
+      {
+        "name": "paths",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trie_signatures",
+      "name": "Build a trie of the folders; describe each folder by a text listing its children and their descriptions (sorted); folders whose non-empty description appears twice or more are deleted with everything inside",
+      "time": "O(total path length * log)",
+      "space": "O(total path length)"
+    }
+  ]
+}

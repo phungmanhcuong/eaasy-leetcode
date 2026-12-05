@@ -1,0 +1,32 @@
+{
+  "id": 1957,
+  "slug": "delete-characters-to-make-fancy-string",
+  "title": "Delete Characters to Make Fancy String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "build-and-check-the-end"
+  ],
+  "signature": {
+    "name": "makeFancyString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "skip_third",
+      "name": "Build the result letter by letter, skipping a letter that would be the third equal one in a row",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

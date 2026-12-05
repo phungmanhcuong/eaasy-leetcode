@@ -1,0 +1,34 @@
+{
+  "id": 1944,
+  "slug": "number-of-visible-people-in-a-queue",
+  "title": "Number of Visible People in a Queue",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-from-the-right"
+  ],
+  "signature": {
+    "name": "canSeePersonsCount",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "heights"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_taller",
+      "name": "Go from the right with a stack of people that are still visible from the left; each person sees everyone shorter they pop, plus the first taller one left on the stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

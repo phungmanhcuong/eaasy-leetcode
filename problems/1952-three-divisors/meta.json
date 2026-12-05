@@ -1,0 +1,36 @@
+{
+  "id": 1952,
+  "slug": "three-divisors",
+  "title": "Three Divisors",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "enumeration",
+    "number-theory",
+    "prime-factorization",
+    "sieve-theory"
+  ],
+  "patterns": [
+    "count-divisors"
+  ],
+  "signature": {
+    "name": "isThree",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_divisors",
+      "name": "Count the divisors up to the square root (in pairs) and check there are exactly 3",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1954,
+  "slug": "minimum-garden-perimeter-to-collect-enough-apples",
+  "title": "Minimum Garden Perimeter to Collect Enough Apples",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "closed-form-then-search"
+  ],
+  "signature": {
+    "name": "minimumPerimeter",
+    "params": [
+      {
+        "name": "neededApples",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_square",
+      "name": "A square from -k to k holds 2k(k + 1)(2k + 1) apples; find the smallest k that is enough (counting up, about 10^4 steps) and return the perimeter 8k",
+      "time": "O(cube root of neededApples)",
+      "space": "O(1)"
+    }
+  ]
+}

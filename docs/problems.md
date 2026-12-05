@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1488 problems solved.
+1500 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1494,3 +1494,15 @@
 | 1941 | [Check if All Characters Have Equal Number of Occurrences](../problems/1941-check-if-all-characters-have-equal-number-of-occurrences/README.md) | Easy | Count each letter; all counts must be the same | local tests only |
 | 1942 | [The Number of the Smallest Unoccupied Chair](../problems/1942-the-number-of-the-smallest-unoccupied-chair/README.md) | Medium | Go through friends by arrival time; first free every chair whose friend has left (heap by leaving time); then give the smallest free chair (min-heap, or the next new one) | local tests only |
 | 1943 | [Describe the Painting](../problems/1943-describe-the-painting/README.md) | Medium | Record +colour at each start and -colour at each end (a sorted map of change points); sweep, and between two change points with a non-zero total output a segment | local tests only |
+| 1944 | [Number of Visible People in a Queue](../problems/1944-number-of-visible-people-in-a-queue/README.md) | Hard | Go from the right with a stack of people that are still visible from the left; each person sees everyone shorter they pop, plus the first taller one left on the stack | local tests only |
+| 1945 | [Sum of Digits of String After Convert](../problems/1945-sum-of-digits-of-string-after-convert/README.md) | Easy | Write each letter's position, add the digits, then repeat the digit sum k - 1 more times | local tests only |
+| 1946 | [Largest Number After Mutating Substring](../problems/1946-largest-number-after-mutating-substring/README.md) | Medium | Start changing at the first digit that gets bigger; keep changing while digits do not get smaller; stop at the first one that would | local tests only |
+| 1947 | [Maximum Compatibility Score Sum](../problems/1947-maximum-compatibility-score-sum/README.md) | Medium | Give students to mentors in order; dp[used mentors] = best total score so far; the next student is popcount(used) | local tests only |
+| 1948 | [Delete Duplicate Folders in System](../problems/1948-delete-duplicate-folders-in-system/README.md) | Hard | Build a trie of the folders; describe each folder by a text listing its children and their descriptions (sorted); folders whose non-empty description appears twice or more are deleted with everything inside | local tests only |
+| 1952 | [Three Divisors](../problems/1952-three-divisors/README.md) | Easy | Count the divisors up to the square root (in pairs) and check there are exactly 3 | local tests only |
+| 1953 | [Maximum Number of Weeks for Which You Can Work](../problems/1953-maximum-number-of-weeks-for-which-you-can-work/README.md) | Medium | If the biggest project has at most rest + 1 milestones, every milestone can be done; otherwise only 2 * rest + 1 weeks | local tests only |
+| 1954 | [Minimum Garden Perimeter to Collect Enough Apples](../problems/1954-minimum-garden-perimeter-to-collect-enough-apples/README.md) | Medium | A square from -k to k holds 2k(k + 1)(2k + 1) apples; find the smallest k that is enough (counting up, about 10^4 steps) and return the perimeter 8k | local tests only |
+| 1955 | [Count Number of Special Subsequences](../problems/1955-count-number-of-special-subsequences/README.md) | Hard | Count subsequences that are 0+, 0+1+, and 0+1+2+ so far; a 0 doubles the first count and adds 1, a 1 doubles the second and adds the first, a 2 doubles the third and adds the second | local tests only |
+| 1957 | [Delete Characters to Make Fancy String](../problems/1957-delete-characters-to-make-fancy-string/README.md) | Easy | Build the result letter by letter, skipping a letter that would be the third equal one in a row | local tests only |
+| 1958 | [Check if Move is Legal](../problems/1958-check-if-move-is-legal/README.md) | Medium | From the move, walk in each of 8 directions over the other colour; the move is legal if some direction then reaches our colour after at least one opposite cell | local tests only |
+| 1959 | [Minimum Total Space Wasted With K Resizing Operations](../problems/1959-minimum-total-space-wasted-with-k-resizing-operations/README.md) | Medium | k resizes split the timeline into k + 1 blocks; a block costs max * length - sum; dp over (end of the block, blocks used) | local tests only |

@@ -1,0 +1,38 @@
+{
+  "id": 1946,
+  "slug": "largest-number-after-mutating-substring",
+  "title": "Largest Number After Mutating Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-first-improving-digit"
+  ],
+  "signature": {
+    "name": "maximumNumber",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "change"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_gain_run",
+      "name": "Start changing at the first digit that gets bigger; keep changing while digits do not get smaller; stop at the first one that would",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
