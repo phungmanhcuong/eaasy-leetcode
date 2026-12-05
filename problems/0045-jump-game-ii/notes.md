@@ -39,8 +39,8 @@ end of a level, a jump out of the goal would be counted.
 
 `best[j] = min(best[i] + 1)` over all `i` that can reach `j`: the plain shortest-path relaxation.
 
-**Complexity.** O(n · max jump), up to O(n²); with n = 10⁴ and jumps up to 1000 it is about 10⁷ steps: accepted in
-Java, slow in Python. Space O(n).
+**Complexity.** O(n · max jump), up to O(n²); with n = 10⁴ and jumps up to 1000 it is about 10⁷ steps: quick in Java,
+slow in Python. Space O(n).
 
 **Choose it when** the levels are not contiguous, for example when each cell allows only *exactly* `nums[i]` or a
 set of specific jumps (1306 Jump Game III, 1345 Jump Game IV); then it is real BFS or DP and the greedy shortcut

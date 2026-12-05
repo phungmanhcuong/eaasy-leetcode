@@ -62,7 +62,7 @@ arrays) or when the cut argument of approach 1 is hard to recall under time pres
 Walk both arrays as a merge would, without storing the result, and stop at the middle position. Remember the last
 two values taken.
 
-**Complexity.** Time O(m + n), space O(1). It does not meet the required bound, but LeetCode accepts it and it is
+**Complexity.** Time O(m + n), space O(1). It does not meet the required bound (with m + n ≤ 2000 it is still tiny work), and it is
 the reference to test the other two against.
 
 **Choose it when** the inputs are small or as the reference version in a random-input test.

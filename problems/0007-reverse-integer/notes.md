@@ -47,7 +47,7 @@ range.
 Convert to text, reverse, convert back, compare with the limits.
 
 **Complexity.** The same O(number of digits), with a temporary string. It uses a 64-bit value (Java) or an
-unbounded integer (Python), which the statement rules out, though the judge accepts it.
+unbounded integer (Python), which the statement rules out; the judge cannot tell.
 
 **Choose it when** writing a quick reference version for tests.
 

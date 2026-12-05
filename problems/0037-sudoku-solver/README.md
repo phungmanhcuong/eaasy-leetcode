@@ -181,7 +181,7 @@ class Solution:
 Go through the cells in reading order. For an empty cell try 1–9, testing each digit against its row, column and
 box by scanning them.
 
-**Complexity.** Exponential worst case with a much larger tree than approach 1; LeetCode's tests pass.
+**Complexity.** Exponential worst case with a much larger tree than approach 1.
 
 **Choose it when** writing it for the first time or explaining the scheme: every line maps to a Sudoku rule.
 

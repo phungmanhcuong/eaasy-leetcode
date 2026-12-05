@@ -56,7 +56,7 @@ repeated substrings (187, 1044 with binary search on the length), or matching in
 
 ### 3. Try every start
 
-**Complexity.** O(n·m) worst case, O(n) on ordinary text. With n, m ≤ 10⁴ it is accepted.
+**Complexity.** O(n·m) worst case, O(n) on ordinary text. With n, m ≤ 10⁴ the worst case is about 10⁸ character comparisons.
 
 **Choose it when** inputs are small; this is also what many standard libraries do for short needles.
 
