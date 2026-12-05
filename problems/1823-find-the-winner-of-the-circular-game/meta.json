@@ -1,0 +1,40 @@
+{
+  "id": 1823,
+  "slug": "find-the-winner-of-the-circular-game",
+  "title": "Find the Winner of the Circular Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "recursion",
+    "queue",
+    "simulation"
+  ],
+  "patterns": [
+    "josephus-recurrence"
+  ],
+  "signature": {
+    "name": "findTheWinner",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "josephus",
+      "name": "With one friend the winner is position 0; adding friends one at a time, the winner shifts by k each time: win(n) = (win(n - 1) + k) mod n",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

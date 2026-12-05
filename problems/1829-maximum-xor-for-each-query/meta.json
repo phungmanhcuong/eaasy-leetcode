@@ -1,0 +1,39 @@
+{
+  "id": 1829,
+  "slug": "maximum-xor-for-each-query",
+  "title": "Maximum XOR for Each Query",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-xor",
+    "complement-to-all-ones"
+  ],
+  "signature": {
+    "name": "getMaximumXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "maximumBit"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_complement",
+      "name": "Keep the XOR of the current array; the best k is its complement within maximumBit bits; then drop the last number by XOR-ing it out",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

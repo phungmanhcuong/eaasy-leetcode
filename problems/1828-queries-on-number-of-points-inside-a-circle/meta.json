@@ -1,0 +1,38 @@
+{
+  "id": 1828,
+  "slug": "queries-on-number-of-points-inside-a-circle",
+  "title": "Queries on Number of Points Inside a Circle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "check-every-point"
+  ],
+  "signature": {
+    "name": "countPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "point_in_circle",
+      "name": "For each circle, count points with squared distance to the centre at most r squared",
+      "time": "O(q * n)",
+      "space": "O(1)"
+    }
+  ]
+}

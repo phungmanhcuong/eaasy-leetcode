@@ -1,0 +1,33 @@
+{
+  "id": 1827,
+  "slug": "minimum-operations-to-make-the-array-increasing",
+  "title": "Minimum Operations to Make the Array Increasing",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "raise-each-to-just-above-the-previous"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "raise_greedily",
+      "name": "Walk left to right; when a number is not bigger than the previous one, raise it to previous + 1 and count the steps",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

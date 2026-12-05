@@ -1,0 +1,37 @@
+{
+  "id": 1830,
+  "slug": "minimum-number-of-operations-to-make-string-sorted",
+  "title": "Minimum Number of Operations to Make String Sorted",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "combinatorics",
+    "counting",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "rank-of-a-permutation-with-repeats"
+  ],
+  "signature": {
+    "name": "makeStringSorted",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rank_with_repeats",
+      "name": "Each operation moves to the previous permutation in sorted order, so the answer is how many arrangements of the letters come before s; count them letter by letter with factorials divided by repeat counts",
+      "time": "O(26 * n)",
+      "space": "O(n)"
+    }
+  ]
+}

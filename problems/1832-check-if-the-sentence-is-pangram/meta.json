@@ -1,0 +1,33 @@
+{
+  "id": 1832,
+  "slug": "check-if-the-sentence-is-pangram",
+  "title": "Check if the Sentence Is Pangram",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "set-of-letters"
+  ],
+  "signature": {
+    "name": "checkIfPangram",
+    "params": [
+      {
+        "name": "sentence",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_letters",
+      "name": "The sentence is a pangram when its set of letters has all 26",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

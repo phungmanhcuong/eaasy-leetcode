@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1392 problems solved.
+1404 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1398,3 +1398,15 @@
 | 1814 | [Count Nice Pairs in an Array](../problems/1814-count-nice-pairs-in-an-array/README.md) | Medium | nums[i] + rev(nums[j]) == nums[j] + rev(nums[i]) is the same as nums[i] - rev(nums[i]) == nums[j] - rev(nums[j]); count pairs with equal keys | local tests only |
 | 1815 | [Maximum Number of Groups Getting Fresh Donuts](../problems/1815-maximum-number-of-groups-getting-fresh-donuts/README.md) | Hard | Only each group's size mod batchSize matters; groups with remainder 0 are always happy; memoise over the counts of each remainder, the next group is happy when the leftover so far is 0 | local tests only |
 | 1816 | [Truncate Sentence](../problems/1816-truncate-sentence/README.md) | Easy | Split by spaces and join the first k words | local tests only |
+| 1817 | [Finding the Users Active Minutes](../problems/1817-finding-the-users-active-minutes/README.md) | Medium | Collect each user's distinct minutes in a set; count how many users have each number of active minutes | local tests only |
+| 1818 | [Minimum Absolute Sum Difference](../problems/1818-minimum-absolute-sum-difference/README.md) | Medium | Compute the total; for each position, binary search a sorted copy of nums1 for the value closest to nums2[i]; take the biggest saving | local tests only |
+| 1819 | [Number of Different Subsequences GCDs](../problems/1819-number-of-different-subsequences-gcds/README.md) | Hard | A value g is a subsequence GCD exactly when the GCD of all present multiples of g equals g; check every g up to the largest number | local tests only |
+| 1822 | [Sign of the Product of an Array](../problems/1822-sign-of-the-product-of-an-array/README.md) | Easy | A zero makes the product 0; otherwise the sign is negative exactly when there is an odd number of negative numbers | local tests only |
+| 1823 | [Find the Winner of the Circular Game](../problems/1823-find-the-winner-of-the-circular-game/README.md) | Medium | With one friend the winner is position 0; adding friends one at a time, the winner shifts by k each time: win(n) = (win(n - 1) + k) mod n | local tests only |
+| 1824 | [Minimum Sideway Jumps](../problems/1824-minimum-sideway-jumps/README.md) | Medium | Keep the fewest side jumps to be in each of the 3 lanes at the current point; blocked lanes become impossible, then each lane may also come from the best other lane with one jump | local tests only |
+| 1825 | [Finding MK Average](../problems/1825-finding-mk-average/README.md) | Hard | Keep the last m numbers in a queue and in two Fenwick trees over values (counts and sums); the middle sum is (sum of the m - k smallest) - (sum of the k smallest), found by walking down the trees | local tests only |
+| 1827 | [Minimum Operations to Make the Array Increasing](../problems/1827-minimum-operations-to-make-the-array-increasing/README.md) | Easy | Walk left to right; when a number is not bigger than the previous one, raise it to previous + 1 and count the steps | local tests only |
+| 1828 | [Queries on Number of Points Inside a Circle](../problems/1828-queries-on-number-of-points-inside-a-circle/README.md) | Medium | For each circle, count points with squared distance to the centre at most r squared | local tests only |
+| 1829 | [Maximum XOR for Each Query](../problems/1829-maximum-xor-for-each-query/README.md) | Medium | Keep the XOR of the current array; the best k is its complement within maximumBit bits; then drop the last number by XOR-ing it out | local tests only |
+| 1830 | [Minimum Number of Operations to Make String Sorted](../problems/1830-minimum-number-of-operations-to-make-string-sorted/README.md) | Hard | Each operation moves to the previous permutation in sorted order, so the answer is how many arrangements of the letters come before s; count them letter by letter with factorials divided by repeat counts | local tests only |
+| 1832 | [Check if the Sentence Is Pangram](../problems/1832-check-if-the-sentence-is-pangram/README.md) | Easy | The sentence is a pangram when its set of letters has all 26 | local tests only |

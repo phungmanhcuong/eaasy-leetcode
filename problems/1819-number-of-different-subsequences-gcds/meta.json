@@ -1,0 +1,37 @@
+{
+  "id": 1819,
+  "slug": "number-of-different-subsequences-gcds",
+  "title": "Number of Different Subsequences GCDs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "counting",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "check-each-candidate-gcd-via-its-multiples"
+  ],
+  "signature": {
+    "name": "countDifferentSubsequenceGCDs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiples_gcd",
+      "name": "A value g is a subsequence GCD exactly when the GCD of all present multiples of g equals g; check every g up to the largest number",
+      "time": "O(max log max)",
+      "space": "O(max)"
+    }
+  ]
+}

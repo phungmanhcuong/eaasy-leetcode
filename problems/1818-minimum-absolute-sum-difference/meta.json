@@ -1,0 +1,39 @@
+{
+  "id": 1818,
+  "slug": "minimum-absolute-sum-difference",
+  "title": "Minimum Absolute Sum Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-copy-and-binary-search-for-best-replacement"
+  ],
+  "signature": {
+    "name": "minAbsoluteSumDiff",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_single_swap",
+      "name": "Compute the total; for each position, binary search a sorted copy of nums1 for the value closest to nums2[i]; take the biggest saving",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

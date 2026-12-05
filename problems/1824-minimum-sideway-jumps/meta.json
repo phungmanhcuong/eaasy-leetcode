@@ -1,0 +1,34 @@
+{
+  "id": 1824,
+  "slug": "minimum-sideway-jumps",
+  "title": "Minimum Sideway Jumps",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "dp-over-lanes"
+  ],
+  "signature": {
+    "name": "minSideJumps",
+    "params": [
+      {
+        "name": "obstacles",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_lanes",
+      "name": "Keep the fewest side jumps to be in each of the 3 lanes at the current point; blocked lanes become impossible, then each lane may also come from the best other lane with one jump",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

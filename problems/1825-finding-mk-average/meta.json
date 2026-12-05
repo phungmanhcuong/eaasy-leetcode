@@ -1,0 +1,66 @@
+{
+  "id": 1825,
+  "slug": "finding-mk-average",
+  "title": "Finding MK Average",
+  "difficulty": "Hard",
+  "topics": [
+    "design",
+    "queue",
+    "heap-priority-queue",
+    "data-stream",
+    "ordered-set",
+    "treap"
+  ],
+  "patterns": [
+    "fenwick-tree-over-values-with-sums",
+    "sliding-window"
+  ],
+  "signature": {
+    "classname": "MKAverage",
+    "constructor": {
+      "params": [
+        {
+          "name": "m",
+          "type": "integer"
+        },
+        {
+          "name": "k",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "addElement",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "calculateMKAverage",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "fenwick_window",
+      "name": "Keep the last m numbers in a queue and in two Fenwick trees over values (counts and sums); the middle sum is (sum of the m - k smallest) - (sum of the k smallest), found by walking down the trees",
+      "time": "O(log max) per call",
+      "space": "O(max + m)"
+    }
+  ]
+}

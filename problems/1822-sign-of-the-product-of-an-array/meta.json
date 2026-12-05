@@ -1,0 +1,33 @@
+{
+  "id": 1822,
+  "slug": "sign-of-the-product-of-an-array",
+  "title": "Sign of the Product of an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "count-negatives"
+  ],
+  "signature": {
+    "name": "arraySign",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sign_only",
+      "name": "A zero makes the product 0; otherwise the sign is negative exactly when there is an odd number of negative numbers",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

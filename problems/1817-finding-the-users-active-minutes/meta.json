@@ -1,0 +1,37 @@
+{
+  "id": 1817,
+  "slug": "finding-the-users-active-minutes",
+  "title": "Finding the Users Active Minutes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "set-per-user-then-count"
+  ],
+  "signature": {
+    "name": "findingUsersActiveMinutes",
+    "params": [
+      {
+        "name": "logs",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "minutes_per_user",
+      "name": "Collect each user's distinct minutes in a set; count how many users have each number of active minutes",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
