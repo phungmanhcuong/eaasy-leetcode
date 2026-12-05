@@ -1,0 +1,33 @@
+{
+  "id": 1582,
+  "slug": "special-positions-in-a-binary-matrix",
+  "title": "Special Positions in a Binary Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "row-and-column-counts"
+  ],
+  "signature": {
+    "name": "numSpecial",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_rows_cols",
+      "name": "Count the 1s in every row and column; a 1 is special when its row count and its column count are both 1",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1584,
+  "slug": "min-cost-to-connect-all-points",
+  "title": "Min Cost to Connect All Points",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "union-find",
+    "graph",
+    "minimum-spanning-tree",
+    "prims-algorithm",
+    "kruskals-algorithm",
+    "boruvkas-algorithm"
+  ],
+  "patterns": [
+    "prim-on-a-dense-graph"
+  ],
+  "signature": {
+    "name": "minCostConnectPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prim_dense",
+      "name": "Prim's algorithm without a heap: keep each point's cheapest link to the tree so far; repeatedly add the closest point and update the others",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

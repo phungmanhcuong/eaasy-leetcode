@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["  this   is  a sentence "], "expected": "this   is   a   sentence"},
+    {"name": "example 2", "args": [" practice   makes   perfect"], "expected": "practice   makes   perfect "},
+    {"name": "one word", "args": ["hello   "], "expected": "hello   "},
+    {"name": "one word, spaces in front", "args": ["  a"], "expected": "a  "}
+  ]
+}

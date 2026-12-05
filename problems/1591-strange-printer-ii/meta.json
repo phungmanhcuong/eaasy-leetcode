@@ -1,0 +1,37 @@
+{
+  "id": 1591,
+  "slug": "strange-printer-ii",
+  "title": "Strange Printer II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "graph",
+    "topological-sort",
+    "matrix",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "order-from-overlaps",
+    "cycle-check-with-topological-sort"
+  ],
+  "signature": {
+    "name": "isPrintable",
+    "params": [
+      {
+        "name": "targetGrid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rectangles_and_order",
+      "name": "Each colour was printed as its bounding rectangle; any other colour seen inside that rectangle was printed later; the grid is printable when this 'must come before' graph has no cycle",
+      "time": "O(c * m * n + c^2)",
+      "space": "O(c^2)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 1583,
+  "slug": "count-unhappy-friends",
+  "title": "Count Unhappy Friends",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "rank-table-lookups"
+  ],
+  "signature": {
+    "name": "unhappyFriends",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "preferences"
+      },
+      {
+        "type": "integer[][]",
+        "name": "pairs"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rank_table",
+      "name": "Turn each preference list into a rank table; friend x is unhappy if some u that x prefers over x's partner also prefers x over u's own partner",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1590,
+  "slug": "make-sum-divisible-by-p",
+  "title": "Make Sum Divisible by P",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-remainders-last-seen"
+  ],
+  "signature": {
+    "name": "minSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "p"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_seen_remainder",
+      "name": "We must remove a subarray whose sum has the same remainder as the total; with prefix sums mod p, remember the last index of each remainder and look up the one we need",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

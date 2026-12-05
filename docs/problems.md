@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1215 problems solved.
+1224 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1221,3 +1221,12 @@
 | 1577 | [Number of Ways Where Square of Number Is Equal to Product of Two Numbers](../problems/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/README.md) | Medium | For each number x in one array, count pairs in the other array whose product is x * x using a count of values seen so far; do it both ways | local tests only |
 | 1578 | [Minimum Time to Make Rope Colorful](../problems/1578-minimum-time-to-make-rope-colorful/README.md) | Medium | In each run of the same colour, keep the balloon that takes longest to remove and remove the others: add (run total - run maximum) | local tests only |
 | 1579 | [Remove Max Number of Edges to Keep Graph Fully Traversable](../problems/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable/README.md) | Hard | Add the edges both people can use first (one union-find for each person), then each person's own edges; every edge that joins nothing new can be removed | local tests only |
+| 1582 | [Special Positions in a Binary Matrix](../problems/1582-special-positions-in-a-binary-matrix/README.md) | Easy | Count the 1s in every row and column; a 1 is special when its row count and its column count are both 1 | local tests only |
+| 1583 | [Count Unhappy Friends](../problems/1583-count-unhappy-friends/README.md) | Medium | Turn each preference list into a rank table; friend x is unhappy if some u that x prefers over x's partner also prefers x over u's own partner | local tests only |
+| 1584 | [Min Cost to Connect All Points](../problems/1584-min-cost-to-connect-all-points/README.md) | Medium | Prim's algorithm without a heap: keep each point's cheapest link to the tree so far; repeatedly add the closest point and update the others | local tests only |
+| 1585 | [Check If String Is Transformable With Substring Sort Operations](../problems/1585-check-if-string-is-transformable-with-substring-sort-operations/README.md) | Hard | Match t's digits to s's digits left to right (first unused copy each time); a digit can move left only past larger digits, so no smaller unused digit may be in front of it | local tests only |
+| 1588 | [Sum of All Odd Length Subarrays](../problems/1588-sum-of-all-odd-length-subarrays/README.md) | Easy | Element i lies in (i + 1) * (n - i) subarrays, about half of them of odd length: ((i + 1) * (n - i) + 1) / 2; add value times that count | local tests only |
+| 1589 | [Maximum Sum Obtained of Any Permutation](../problems/1589-maximum-sum-obtained-of-any-permutation/README.md) | Medium | Count how often each position is requested (difference array); give the largest numbers to the most requested positions by sorting both | local tests only |
+| 1590 | [Make Sum Divisible by P](../problems/1590-make-sum-divisible-by-p/README.md) | Medium | We must remove a subarray whose sum has the same remainder as the total; with prefix sums mod p, remember the last index of each remainder and look up the one we need | local tests only |
+| 1591 | [Strange Printer II](../problems/1591-strange-printer-ii/README.md) | Hard | Each colour was printed as its bounding rectangle; any other colour seen inside that rectangle was printed later; the grid is printable when this 'must come before' graph has no cycle | local tests only |
+| 1592 | [Rearrange Spaces Between Words](../problems/1592-rearrange-spaces-between-words/README.md) | Easy | Count spaces and words; put spaces / (words - 1) between each pair of words and the rest at the end | local tests only |

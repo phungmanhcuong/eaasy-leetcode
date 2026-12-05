@@ -1,0 +1,39 @@
+{
+  "id": 1585,
+  "slug": "check-if-string-is-transformable-with-substring-sort-operations",
+  "title": "Check If String Is Transformable With Substring Sort Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "queues-per-digit",
+    "nothing-smaller-in-front"
+  ],
+  "signature": {
+    "name": "isTransformable",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_queues",
+      "name": "Match t's digits to s's digits left to right (first unused copy each time); a digit can move left only past larger digits, so no smaller unused digit may be in front of it",
+      "time": "O(10 * n)",
+      "space": "O(n)"
+    }
+  ]
+}

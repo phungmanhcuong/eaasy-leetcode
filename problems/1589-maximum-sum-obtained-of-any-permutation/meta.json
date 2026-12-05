@@ -1,0 +1,40 @@
+{
+  "id": 1589,
+  "slug": "maximum-sum-obtained-of-any-permutation",
+  "title": "Maximum Sum Obtained of Any Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array-counts",
+    "pair-sorted-with-sorted"
+  ],
+  "signature": {
+    "name": "maxSumRangeQuery",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "requests"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counts_then_pair",
+      "name": "Count how often each position is requested (difference array); give the largest numbers to the most requested positions by sorting both",
+      "time": "O(n log n + r)",
+      "space": "O(n)"
+    }
+  ]
+}

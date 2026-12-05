@@ -1,0 +1,32 @@
+{
+  "id": 1592,
+  "slug": "rearrange-spaces-between-words",
+  "title": "Rearrange Spaces Between Words",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "count-and-distribute"
+  ],
+  "signature": {
+    "name": "reorderSpaces",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "spread_spaces",
+      "name": "Count spaces and words; put spaces / (words - 1) between each pair of words and the rest at the end",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
