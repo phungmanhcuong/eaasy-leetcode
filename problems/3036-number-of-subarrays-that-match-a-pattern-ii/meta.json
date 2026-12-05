@@ -1,0 +1,40 @@
+{
+  "id": 3036,
+  "slug": "number-of-subarrays-that-match-a-pattern-ii",
+  "title": "Number of Subarrays That Match a Pattern II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "kmp-on-steps"
+  ],
+  "signature": {
+    "name": "countMatchingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "pattern"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "kmp_steps",
+      "name": "Turn the array into a list of steps (1 up, 0 same, -1 down), then count where the pattern appears in it with KMP",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

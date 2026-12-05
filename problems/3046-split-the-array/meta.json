@@ -1,0 +1,34 @@
+{
+  "id": 3046,
+  "slug": "split-the-array",
+  "title": "Split the Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-values"
+  ],
+  "signature": {
+    "name": "isPossibleToSplit",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "at_most_two",
+      "name": "Each half must have different numbers, so no value can appear more than twice",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

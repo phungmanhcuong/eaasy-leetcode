@@ -1,0 +1,39 @@
+{
+  "id": 3034,
+  "slug": "number-of-subarrays-that-match-a-pattern-i",
+  "title": "Number of Subarrays That Match a Pattern I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "compare-each-window"
+  ],
+  "signature": {
+    "name": "countMatchingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "pattern"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_windows",
+      "name": "The array is tiny, so check every window of length m + 1: each step must go up, stay or go down as the pattern says",
+      "time": "O(n * m)",
+      "space": "O(1)"
+    }
+  ]
+}

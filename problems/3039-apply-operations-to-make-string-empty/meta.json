@@ -1,0 +1,35 @@
+{
+  "id": 3039,
+  "slug": "apply-operations-to-make-string-empty",
+  "title": "Apply Operations to Make String Empty",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-and-last-position"
+  ],
+  "signature": {
+    "name": "lastNonEmptyString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_letters_by_last",
+      "name": "Each round removes the first copy of every letter, so the letters left at the end are those with the highest count, and the copy that survives is each one's last copy; output them in the order of those last copies",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3043,
+  "slug": "find-the-length-of-the-longest-common-prefix",
+  "title": "Find the Length of the Longest Common Prefix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "set-of-prefixes"
+  ],
+  "signature": {
+    "name": "longestCommonPrefix",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_set",
+      "name": "Put every prefix of every number in arr1 into a set (cut digits off the end); for each number in arr2, cut digits off until it is in the set",
+      "time": "O((n + m) * d)",
+      "space": "O(n * d)"
+    }
+  ]
+}

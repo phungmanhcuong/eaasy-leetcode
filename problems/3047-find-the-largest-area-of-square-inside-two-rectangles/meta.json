@@ -1,0 +1,38 @@
+{
+  "id": 3047,
+  "slug": "find-the-largest-area-of-square-inside-two-rectangles",
+  "title": "Find the Largest Area of Square Inside Two Rectangles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "largestSquareArea",
+    "params": [
+      {
+        "name": "bottomLeft",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "topRight"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_overlaps",
+      "name": "For every pair of rectangles, work out their overlap; a square inside it has side min(width, height); keep the biggest",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

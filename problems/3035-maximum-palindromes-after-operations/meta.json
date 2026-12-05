@@ -1,0 +1,37 @@
+{
+  "id": 3035,
+  "slug": "maximum-palindromes-after-operations",
+  "title": "Maximum Palindromes After Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-pairs-then-greedy"
+  ],
+  "signature": {
+    "name": "maxPalindromesAfterOperations",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shortest_first",
+      "name": "Letters can move freely between words, so only the number of letter pairs matters; a word of length L needs L / 2 pairs; fill the shortest words first",
+      "time": "O(total + n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

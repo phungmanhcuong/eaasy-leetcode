@@ -1,0 +1,34 @@
+{
+  "id": 3040,
+  "slug": "maximum-number-of-operations-with-the-same-score-ii",
+  "title": "Maximum Number of Operations With the Same Score II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "interval-dp-per-score"
+  ],
+  "signature": {
+    "name": "maxOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp",
+      "name": "The first operation can only give 3 scores; for each, best[l][r] = most operations on nums[l..r]: remove the first two, the last two, or the first and last, if their sum is the score",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

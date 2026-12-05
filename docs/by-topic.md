@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[0-1-bfs](#0-1-bfs) (2) · [0-1-knapsack](#0-1-knapsack) (7) · [a-search](#a-search) (2) · [aho-corasick-algorithm](#aho-corasick-algorithm) (1) · [algorithm-x](#algorithm-x) (3) · [array](#array) (1361) · [articulation-point](#articulation-point) (1) · [backtracking](#backtracking) (87) · [bellman-ford-algorithm](#bellman-ford-algorithm) (2) · [bezouts-lemma](#bezouts-lemma) (2) · [biconnected-component](#biconnected-component) (1) · [bidirectional-search](#bidirectional-search) (6) · [binary-indexed-tree](#binary-indexed-tree) (27) · [binary-lifting](#binary-lifting) (7) · [binary-search](#binary-search) (216) · [binary-search-tree](#binary-search-tree) (30) · [binary-tree](#binary-tree) (129) · [bipartite-graph](#bipartite-graph) (8) · [bit-manipulation](#bit-manipulation) (181) · [bitmask](#bitmask) (36) · [boruvkas-algorithm](#boruvkas-algorithm) (2) · [boyer-moore-majority-vote-algorithm](#boyer-moore-majority-vote-algorithm) (3) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (6) · [bracket-sequences](#bracket-sequences) (15) · [brainteaser](#brainteaser) (14) · [breadth-first-search](#breadth-first-search) (178) · [bridge-graph](#bridge-graph) (1) · [brute-force-search](#brute-force-search) (2) · [bubble-sort](#bubble-sort) (4) · [bucket-sort](#bucket-sort) (6) · [cartesian-tree](#cartesian-tree) (4) · [combinatorics](#combinatorics) (27) · [complete-knapsack](#complete-knapsack) (5) · [convex-hull](#convex-hull) (1) · [counting](#counting) (121) · [counting-sort](#counting-sort) (8) · [dancing-links](#dancing-links) (1) · [data-stream](#data-stream) (15) · [depth-first-search](#depth-first-search) (223) · [design](#design) (91) · [dijkstra](#dijkstra) (12) · [dinics-algorithm](#dinics-algorithm) (1) · [directed-acyclic-graph](#directed-acyclic-graph) (14) · [divide-and-conquer](#divide-and-conquer) (41) · [doubly-linked-list](#doubly-linked-list) (8) · [dp-on-trees](#dp-on-trees) (22) · [dynamic-programming](#dynamic-programming) (422) · [edmonds-karp-algorithm](#edmonds-karp-algorithm) (1) · [enumeration](#enumeration) (82) · [euclidean-algorithm](#euclidean-algorithm) (19) · [eulerian-circuit](#eulerian-circuit) (3) · [eulerian-graph](#eulerian-graph) (1) · [eulerian-path](#eulerian-path) (3) · [eulers-theorem](#eulers-theorem) (1) · [eulers-totient-function](#eulers-totient-function) (1) · [extended-euclidean-algorithm](#extended-euclidean-algorithm) (2) · [fermats-little-theorem](#fermats-little-theorem) (9) · [flow-network](#flow-network) (4) · [floyd-warshall-algorithm](#floyd-warshall-algorithm) (2) · [floyds-cycle-finding-algorithm](#floyds-cycle-finding-algorithm) (6) · [game-theory](#game-theory) (21) · [geometry](#geometry) (30) · [graph](#graph) (109) · [graph-coloring](#graph-coloring) (5) · [greatest-common-divisor](#greatest-common-divisor) (21) · [greedy](#greedy) (314) · [hamiltonian-path](#hamiltonian-path) (2) · [hash-function](#hash-function) (24) · [hash-table](#hash-table) (519) · [heap-priority-queue](#heap-priority-queue) (141) · [heuristic-search](#heuristic-search) (2) · [hungarian-algorithm](#hungarian-algorithm) (3) · [impartial-game](#impartial-game) (3) · [inclusion-exclusion-principle](#inclusion-exclusion-principle) (3) · [interactive](#interactive) (5) · [iterator](#iterator) (5) · [k-d-tree](#k-d-tree) (1) · [k-shortest-path](#k-shortest-path) (1) · [knapsack-problem](#knapsack-problem) (15) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (9) · [kosarajus-algorithm](#kosarajus-algorithm) (4) · [kruskals-algorithm](#kruskals-algorithm) (2) · [least-common-multiple](#least-common-multiple) (5) · [lexicographically-minimal-string-rotation](#lexicographically-minimal-string-rotation) (1) · [linear-algebra](#linear-algebra) (1) · [linked-list](#linked-list) (63) · [longest-common-subsequence](#longest-common-subsequence) (6) · [longest-increasing-subsequence](#longest-increasing-subsequence) (11) · [lowest-common-ancestor](#lowest-common-ancestor) (6) · [lyndon-factorization](#lyndon-factorization) (1) · [manacher](#manacher) (3) · [matching-graph](#matching-graph) (4) · [math](#math) (429) · [matrix](#matrix) (180) · [maximum-flow](#maximum-flow) (1) · [maximum-matching](#maximum-matching) (1) · [meet-in-the-middle](#meet-in-the-middle) (4) · [memoization](#memoization) (38) · [merge-sort](#merge-sort) (9) · [minimax-algorithm](#minimax-algorithm) (15) · [minimum-cost-flow](#minimum-cost-flow) (2) · [minimum-cut](#minimum-cut) (1) · [minimum-spanning-tree](#minimum-spanning-tree) (2) · [mixed-knapsack](#mixed-knapsack) (1) · [monotonic-queue](#monotonic-queue) (15) · [monotonic-stack](#monotonic-stack) (48) · [mpm-algorithm](#mpm-algorithm) (1) · [multiple-knapsack](#multiple-knapsack) (2) · [newtons-method](#newtons-method) (1) · [nim-game](#nim-game) (3) · [number-theory](#number-theory) (54) · [ordered-set](#ordered-set) (47) · [palindromic-tree](#palindromic-tree) (1) · [perfect-matching](#perfect-matching) (2) · [persistent-data-structure](#persistent-data-structure) (1) · [pigeonhole-principle](#pigeonhole-principle) (5) · [planar-graph](#planar-graph) (1) · [polygons](#polygons) (6) · [prefix-sum](#prefix-sum) (153) · [primality-test](#primality-test) (8) · [prime-factorization](#prime-factorization) (12) · [prime-number-sieve](#prime-number-sieve) (6) · [prims-algorithm](#prims-algorithm) (2) · [probability-and-statistics](#probability-and-statistics) (6) · [push-relabel-algorithm](#push-relabel-algorithm) (1) · [queue](#queue) (34) · [quickselect](#quickselect) (7) · [quicksort](#quicksort) (6) · [radix-sort](#radix-sort) (3) · [randomized](#randomized) (12) · [range-minimum-maximum-query](#range-minimum-maximum-query) (2) · [recursion](#recursion) (37) · [rejection-sampling](#rejection-sampling) (2) · [reservoir-sampling](#reservoir-sampling) (4) · [rolling-hash](#rolling-hash) (18) · [segment-tree](#segment-tree) (35) · [semi-eulerian-graph](#semi-eulerian-graph) (2) · [shortest-path](#shortest-path) (19) · [sieve-theory](#sieve-theory) (9) · [simulation](#simulation) (136) · [sliding-window](#sliding-window) (103) · [sort](#sort) (1) · [sorting](#sorting) (353) · [sparse-table](#sparse-table) (1) · [sprague-grundy-theorem](#sprague-grundy-theorem) (1) · [sqrt-decomposition](#sqrt-decomposition) (3) · [stack](#stack) (130) · [string](#string) (592) · [string-matching](#string-matching) (22) · [strongly-connected-component](#strongly-connected-component) (2) · [successive-shortest-path-algorithm](#successive-shortest-path-algorithm) (4) · [suffix-array](#suffix-array) (4) · [suffix-automaton](#suffix-automaton) (3) · [suffix-tree](#suffix-tree) (3) · [sweep-line](#sweep-line) (5) · [tarjans-scc-algorithm](#tarjans-scc-algorithm) (4) · [ternary-search](#ternary-search) (2) · [timsort](#timsort) (1) · [topological-sort](#topological-sort) (26) · [tournament-sort](#tournament-sort) (1) · [treap](#treap) (5) · [tree](#tree) (168) · [triangulation](#triangulation) (1) · [trie](#trie) (37) · [two-pointers](#two-pointers) (174) · [union-find](#union-find) (66) · [z-algorithm](#z-algorithm) (10) · [zero-sum-game](#zero-sum-game) (12)
+[0-1-bfs](#0-1-bfs) (2) · [0-1-knapsack](#0-1-knapsack) (7) · [a-search](#a-search) (2) · [aho-corasick-algorithm](#aho-corasick-algorithm) (1) · [algorithm-x](#algorithm-x) (3) · [array](#array) (1375) · [articulation-point](#articulation-point) (1) · [backtracking](#backtracking) (87) · [bellman-ford-algorithm](#bellman-ford-algorithm) (2) · [bezouts-lemma](#bezouts-lemma) (2) · [biconnected-component](#biconnected-component) (1) · [bidirectional-search](#bidirectional-search) (6) · [binary-indexed-tree](#binary-indexed-tree) (27) · [binary-lifting](#binary-lifting) (7) · [binary-search](#binary-search) (216) · [binary-search-tree](#binary-search-tree) (30) · [binary-tree](#binary-tree) (129) · [bipartite-graph](#bipartite-graph) (8) · [bit-manipulation](#bit-manipulation) (181) · [bitmask](#bitmask) (36) · [boruvkas-algorithm](#boruvkas-algorithm) (2) · [boyer-moore-majority-vote-algorithm](#boyer-moore-majority-vote-algorithm) (3) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (6) · [bracket-sequences](#bracket-sequences) (15) · [brainteaser](#brainteaser) (14) · [breadth-first-search](#breadth-first-search) (178) · [bridge-graph](#bridge-graph) (1) · [brute-force-search](#brute-force-search) (2) · [bubble-sort](#bubble-sort) (4) · [bucket-sort](#bucket-sort) (6) · [cartesian-tree](#cartesian-tree) (4) · [combinatorics](#combinatorics) (27) · [complete-knapsack](#complete-knapsack) (5) · [convex-hull](#convex-hull) (1) · [counting](#counting) (125) · [counting-sort](#counting-sort) (8) · [dancing-links](#dancing-links) (1) · [data-stream](#data-stream) (15) · [depth-first-search](#depth-first-search) (223) · [design](#design) (91) · [dijkstra](#dijkstra) (12) · [dinics-algorithm](#dinics-algorithm) (1) · [directed-acyclic-graph](#directed-acyclic-graph) (14) · [divide-and-conquer](#divide-and-conquer) (41) · [doubly-linked-list](#doubly-linked-list) (8) · [dp-on-trees](#dp-on-trees) (22) · [dynamic-programming](#dynamic-programming) (424) · [edmonds-karp-algorithm](#edmonds-karp-algorithm) (1) · [enumeration](#enumeration) (83) · [euclidean-algorithm](#euclidean-algorithm) (19) · [eulerian-circuit](#eulerian-circuit) (3) · [eulerian-graph](#eulerian-graph) (1) · [eulerian-path](#eulerian-path) (3) · [eulers-theorem](#eulers-theorem) (1) · [eulers-totient-function](#eulers-totient-function) (1) · [extended-euclidean-algorithm](#extended-euclidean-algorithm) (2) · [fermats-little-theorem](#fermats-little-theorem) (9) · [flow-network](#flow-network) (4) · [floyd-warshall-algorithm](#floyd-warshall-algorithm) (2) · [floyds-cycle-finding-algorithm](#floyds-cycle-finding-algorithm) (6) · [game-theory](#game-theory) (21) · [geometry](#geometry) (31) · [graph](#graph) (109) · [graph-coloring](#graph-coloring) (5) · [greatest-common-divisor](#greatest-common-divisor) (21) · [greedy](#greedy) (315) · [hamiltonian-path](#hamiltonian-path) (2) · [hash-function](#hash-function) (28) · [hash-table](#hash-table) (524) · [heap-priority-queue](#heap-priority-queue) (141) · [heuristic-search](#heuristic-search) (2) · [hungarian-algorithm](#hungarian-algorithm) (3) · [impartial-game](#impartial-game) (3) · [inclusion-exclusion-principle](#inclusion-exclusion-principle) (3) · [interactive](#interactive) (5) · [iterator](#iterator) (5) · [k-d-tree](#k-d-tree) (1) · [k-shortest-path](#k-shortest-path) (1) · [knapsack-problem](#knapsack-problem) (15) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (9) · [kosarajus-algorithm](#kosarajus-algorithm) (4) · [kruskals-algorithm](#kruskals-algorithm) (2) · [least-common-multiple](#least-common-multiple) (5) · [lexicographically-minimal-string-rotation](#lexicographically-minimal-string-rotation) (1) · [linear-algebra](#linear-algebra) (1) · [linked-list](#linked-list) (63) · [longest-common-subsequence](#longest-common-subsequence) (6) · [longest-increasing-subsequence](#longest-increasing-subsequence) (11) · [lowest-common-ancestor](#lowest-common-ancestor) (6) · [lyndon-factorization](#lyndon-factorization) (1) · [manacher](#manacher) (3) · [matching-graph](#matching-graph) (4) · [math](#math) (431) · [matrix](#matrix) (182) · [maximum-flow](#maximum-flow) (1) · [maximum-matching](#maximum-matching) (1) · [meet-in-the-middle](#meet-in-the-middle) (4) · [memoization](#memoization) (39) · [merge-sort](#merge-sort) (9) · [minimax-algorithm](#minimax-algorithm) (15) · [minimum-cost-flow](#minimum-cost-flow) (2) · [minimum-cut](#minimum-cut) (1) · [minimum-spanning-tree](#minimum-spanning-tree) (2) · [mixed-knapsack](#mixed-knapsack) (1) · [monotonic-queue](#monotonic-queue) (15) · [monotonic-stack](#monotonic-stack) (48) · [mpm-algorithm](#mpm-algorithm) (1) · [multiple-knapsack](#multiple-knapsack) (2) · [newtons-method](#newtons-method) (1) · [nim-game](#nim-game) (3) · [number-theory](#number-theory) (55) · [ordered-set](#ordered-set) (47) · [palindromic-tree](#palindromic-tree) (1) · [perfect-matching](#perfect-matching) (2) · [persistent-data-structure](#persistent-data-structure) (1) · [pigeonhole-principle](#pigeonhole-principle) (5) · [planar-graph](#planar-graph) (1) · [polygons](#polygons) (6) · [prefix-sum](#prefix-sum) (153) · [primality-test](#primality-test) (9) · [prime-factorization](#prime-factorization) (12) · [prime-number-sieve](#prime-number-sieve) (7) · [prims-algorithm](#prims-algorithm) (2) · [probability-and-statistics](#probability-and-statistics) (6) · [push-relabel-algorithm](#push-relabel-algorithm) (1) · [queue](#queue) (34) · [quickselect](#quickselect) (7) · [quicksort](#quicksort) (6) · [radix-sort](#radix-sort) (3) · [randomized](#randomized) (12) · [range-minimum-maximum-query](#range-minimum-maximum-query) (2) · [recursion](#recursion) (37) · [rejection-sampling](#rejection-sampling) (2) · [reservoir-sampling](#reservoir-sampling) (4) · [rolling-hash](#rolling-hash) (22) · [segment-tree](#segment-tree) (35) · [semi-eulerian-graph](#semi-eulerian-graph) (2) · [shortest-path](#shortest-path) (19) · [sieve-theory](#sieve-theory) (10) · [simulation](#simulation) (137) · [sliding-window](#sliding-window) (103) · [sort](#sort) (1) · [sorting](#sorting) (356) · [sparse-table](#sparse-table) (1) · [sprague-grundy-theorem](#sprague-grundy-theorem) (1) · [sqrt-decomposition](#sqrt-decomposition) (3) · [stack](#stack) (130) · [string](#string) (596) · [string-matching](#string-matching) (26) · [strongly-connected-component](#strongly-connected-component) (2) · [successive-shortest-path-algorithm](#successive-shortest-path-algorithm) (4) · [suffix-array](#suffix-array) (4) · [suffix-automaton](#suffix-automaton) (3) · [suffix-tree](#suffix-tree) (3) · [sweep-line](#sweep-line) (5) · [tarjans-scc-algorithm](#tarjans-scc-algorithm) (4) · [ternary-search](#ternary-search) (2) · [timsort](#timsort) (1) · [topological-sort](#topological-sort) (26) · [tournament-sort](#tournament-sort) (1) · [treap](#treap) (5) · [tree](#tree) (168) · [triangulation](#triangulation) (1) · [trie](#trie) (40) · [two-pointers](#two-pointers) (174) · [union-find](#union-find) (66) · [z-algorithm](#z-algorithm) (11) · [zero-sum-game](#zero-sum-game) (12)
 
 ## 0-1-bfs
 
@@ -1399,6 +1399,20 @@ Topics are LeetCode's own tags.
 - 3027. [Find the Number of Ways to Place People II](../problems/3027-find-the-number-of-ways-to-place-people-ii/README.md) (Hard)
 - 3028. [Ant on the Boundary](../problems/3028-ant-on-the-boundary/README.md) (Easy)
 - 3030. [Find the Grid of Region Average](../problems/3030-find-the-grid-of-region-average/README.md) (Medium)
+- 3033. [Modify the Matrix](../problems/3033-modify-the-matrix/README.md) (Easy)
+- 3034. [Number of Subarrays That Match a Pattern I](../problems/3034-number-of-subarrays-that-match-a-pattern-i/README.md) (Medium)
+- 3035. [Maximum Palindromes After Operations](../problems/3035-maximum-palindromes-after-operations/README.md) (Medium)
+- 3036. [Number of Subarrays That Match a Pattern II](../problems/3036-number-of-subarrays-that-match-a-pattern-ii/README.md) (Hard)
+- 3038. [Maximum Number of Operations With the Same Score I](../problems/3038-maximum-number-of-operations-with-the-same-score-i/README.md) (Easy)
+- 3039. [Apply Operations to Make String Empty](../problems/3039-apply-operations-to-make-string-empty/README.md) (Medium)
+- 3040. [Maximum Number of Operations With the Same Score II](../problems/3040-maximum-number-of-operations-with-the-same-score-ii/README.md) (Medium)
+- 3041. [Maximize Consecutive Elements in an Array After Modification](../problems/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) (Hard)
+- 3042. [Count Prefix and Suffix Pairs I](../problems/3042-count-prefix-and-suffix-pairs-i/README.md) (Easy)
+- 3043. [Find the Length of the Longest Common Prefix](../problems/3043-find-the-length-of-the-longest-common-prefix/README.md) (Medium)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
+- 3046. [Split the Array](../problems/3046-split-the-array/README.md) (Easy)
+- 3047. [Find the Largest Area of Square Inside Two Rectangles](../problems/3047-find-the-largest-area-of-square-inside-two-rectangles/README.md) (Medium)
 
 ## articulation-point
 
@@ -2608,6 +2622,10 @@ Topics are LeetCode's own tags.
 - 2982. [Find Longest Special Substring That Occurs Thrice II](../problems/2982-find-longest-special-substring-that-occurs-thrice-ii/README.md) (Medium)
 - 3005. [Count Elements With Maximum Frequency](../problems/3005-count-elements-with-maximum-frequency/README.md) (Easy)
 - 3016. [Minimum Number of Pushes to Type Word II](../problems/3016-minimum-number-of-pushes-to-type-word-ii/README.md) (Medium)
+- 3035. [Maximum Palindromes After Operations](../problems/3035-maximum-palindromes-after-operations/README.md) (Medium)
+- 3039. [Apply Operations to Make String Empty](../problems/3039-apply-operations-to-make-string-empty/README.md) (Medium)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
+- 3046. [Split the Array](../problems/3046-split-the-array/README.md) (Easy)
 
 ## counting-sort
 
@@ -3502,6 +3520,8 @@ Topics are LeetCode's own tags.
 - 2999. [Count the Number of Powerful Integers](../problems/2999-count-the-number-of-powerful-integers/README.md) (Hard)
 - 3003. [Maximize the Number of Partitions After Operations](../problems/3003-maximize-the-number-of-partitions-after-operations/README.md) (Hard)
 - 3007. [Maximum Number That Sum of the Prices Is Less Than or Equal to K](../problems/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/README.md) (Medium)
+- 3040. [Maximum Number of Operations With the Same Score II](../problems/3040-maximum-number-of-operations-with-the-same-score-ii/README.md) (Medium)
+- 3041. [Maximize Consecutive Elements in an Array After Modification](../problems/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) (Hard)
 
 ## edmonds-karp-algorithm
 
@@ -3591,6 +3611,7 @@ Topics are LeetCode's own tags.
 - 3020. [Find the Maximum Number of Elements in Subset](../problems/3020-find-the-maximum-number-of-elements-in-subset/README.md) (Medium)
 - 3025. [Find the Number of Ways to Place People I](../problems/3025-find-the-number-of-ways-to-place-people-i/README.md) (Medium)
 - 3027. [Find the Number of Ways to Place People II](../problems/3027-find-the-number-of-ways-to-place-people-ii/README.md) (Hard)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
 
 ## euclidean-algorithm
 
@@ -3732,6 +3753,7 @@ Topics are LeetCode's own tags.
 - 2481. [Minimum Cuts to Divide a Circle](../problems/2481-minimum-cuts-to-divide-a-circle/README.md) (Easy)
 - 3025. [Find the Number of Ways to Place People I](../problems/3025-find-the-number-of-ways-to-place-people-i/README.md) (Medium)
 - 3027. [Find the Number of Ways to Place People II](../problems/3027-find-the-number-of-ways-to-place-people-ii/README.md) (Hard)
+- 3047. [Find the Largest Area of Square Inside Two Rectangles](../problems/3047-find-the-largest-area-of-square-inside-two-rectangles/README.md) (Medium)
 
 ## graph
 
@@ -4193,6 +4215,7 @@ Topics are LeetCode's own tags.
 - 3014. [Minimum Number of Pushes to Type Word I](../problems/3014-minimum-number-of-pushes-to-type-word-i/README.md) (Easy)
 - 3016. [Minimum Number of Pushes to Type Word II](../problems/3016-minimum-number-of-pushes-to-type-word-ii/README.md) (Medium)
 - 3022. [Minimize OR of Remaining Elements Using Operations](../problems/3022-minimize-or-of-remaining-elements-using-operations/README.md) (Hard)
+- 3035. [Maximum Palindromes After Operations](../problems/3035-maximum-palindromes-after-operations/README.md) (Medium)
 
 ## hamiltonian-path
 
@@ -4225,6 +4248,10 @@ Topics are LeetCode's own tags.
 - 3008. [Find Beautiful Indices in the Given Array II](../problems/3008-find-beautiful-indices-in-the-given-array-ii/README.md) (Hard)
 - 3029. [Minimum Time to Revert Word to Initial State I](../problems/3029-minimum-time-to-revert-word-to-initial-state-i/README.md) (Medium)
 - 3031. [Minimum Time to Revert Word to Initial State II](../problems/3031-minimum-time-to-revert-word-to-initial-state-ii/README.md) (Hard)
+- 3034. [Number of Subarrays That Match a Pattern I](../problems/3034-number-of-subarrays-that-match-a-pattern-i/README.md) (Medium)
+- 3036. [Number of Subarrays That Match a Pattern II](../problems/3036-number-of-subarrays-that-match-a-pattern-ii/README.md) (Hard)
+- 3042. [Count Prefix and Suffix Pairs I](../problems/3042-count-prefix-and-suffix-pairs-i/README.md) (Easy)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
 
 ## hash-table
 
@@ -4747,6 +4774,11 @@ Topics are LeetCode's own tags.
 - 3016. [Minimum Number of Pushes to Type Word II](../problems/3016-minimum-number-of-pushes-to-type-word-ii/README.md) (Medium)
 - 3020. [Find the Maximum Number of Elements in Subset](../problems/3020-find-the-maximum-number-of-elements-in-subset/README.md) (Medium)
 - 3026. [Maximum Good Subarray Sum](../problems/3026-maximum-good-subarray-sum/README.md) (Medium)
+- 3035. [Maximum Palindromes After Operations](../problems/3035-maximum-palindromes-after-operations/README.md) (Medium)
+- 3039. [Apply Operations to Make String Empty](../problems/3039-apply-operations-to-make-string-empty/README.md) (Medium)
+- 3043. [Find the Length of the Longest Common Prefix](../problems/3043-find-the-length-of-the-longest-common-prefix/README.md) (Medium)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
+- 3046. [Split the Array](../problems/3046-split-the-array/README.md) (Easy)
 
 ## heap-priority-queue
 
@@ -5543,6 +5575,8 @@ Topics are LeetCode's own tags.
 - 3024. [Type of Triangle](../problems/3024-type-of-triangle/README.md) (Easy)
 - 3025. [Find the Number of Ways to Place People I](../problems/3025-find-the-number-of-ways-to-place-people-i/README.md) (Medium)
 - 3027. [Find the Number of Ways to Place People II](../problems/3027-find-the-number-of-ways-to-place-people-ii/README.md) (Hard)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
+- 3047. [Find the Largest Area of Square Inside Two Rectangles](../problems/3047-find-the-largest-area-of-square-inside-two-rectangles/README.md) (Medium)
 
 ## matrix
 
@@ -5726,6 +5760,8 @@ Topics are LeetCode's own tags.
 - 2946. [Matrix Similarity After Cyclic Shifts](../problems/2946-matrix-similarity-after-cyclic-shifts/README.md) (Easy)
 - 2965. [Find Missing and Repeated Values](../problems/2965-find-missing-and-repeated-values/README.md) (Easy)
 - 3030. [Find the Grid of Region Average](../problems/3030-find-the-grid-of-region-average/README.md) (Medium)
+- 3033. [Modify the Matrix](../problems/3033-modify-the-matrix/README.md) (Easy)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
 
 ## maximum-flow
 
@@ -5782,6 +5818,7 @@ Topics are LeetCode's own tags.
 - 2876. [Count Visited Nodes in a Directed Graph](../problems/2876-count-visited-nodes-in-a-directed-graph/README.md) (Hard)
 - 2920. [Maximum Points After Collecting Coins From All Nodes](../problems/2920-maximum-points-after-collecting-coins-from-all-nodes/README.md) (Hard)
 - 2998. [Minimum Number of Operations to Make X and Y Equal](../problems/2998-minimum-number-of-operations-to-make-x-and-y-equal/README.md) (Medium)
+- 3040. [Maximum Number of Operations With the Same Score II](../problems/3040-maximum-number-of-operations-with-the-same-score-ii/README.md) (Medium)
 
 ## merge-sort
 
@@ -5975,6 +6012,7 @@ Topics are LeetCode's own tags.
 - 2947. [Count Beautiful Substrings I](../problems/2947-count-beautiful-substrings-i/README.md) (Medium)
 - 2949. [Count Beautiful Substrings II](../problems/2949-count-beautiful-substrings-ii/README.md) (Hard)
 - 3012. [Minimize Length of Array Using Operations](../problems/3012-minimize-length-of-array-using-operations/README.md) (Medium)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
 
 ## ordered-set
 
@@ -6226,6 +6264,7 @@ Topics are LeetCode's own tags.
 - 2521. [Distinct Prime Factors of Product of Array](../problems/2521-distinct-prime-factors-of-product-of-array/README.md) (Medium)
 - 2523. [Closest Prime Numbers in Range](../problems/2523-closest-prime-numbers-in-range/README.md) (Medium)
 - 2867. [Count Valid Paths in a Tree](../problems/2867-count-valid-paths-in-a-tree/README.md) (Hard)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
 
 ## prime-factorization
 
@@ -6250,6 +6289,7 @@ Topics are LeetCode's own tags.
 - 2521. [Distinct Prime Factors of Product of Array](../problems/2521-distinct-prime-factors-of-product-of-array/README.md) (Medium)
 - 2523. [Closest Prime Numbers in Range](../problems/2523-closest-prime-numbers-in-range/README.md) (Medium)
 - 2867. [Count Valid Paths in a Tree](../problems/2867-count-valid-paths-in-a-tree/README.md) (Hard)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
 
 ## prims-algorithm
 
@@ -6423,6 +6463,10 @@ Topics are LeetCode's own tags.
 - 3008. [Find Beautiful Indices in the Given Array II](../problems/3008-find-beautiful-indices-in-the-given-array-ii/README.md) (Hard)
 - 3029. [Minimum Time to Revert Word to Initial State I](../problems/3029-minimum-time-to-revert-word-to-initial-state-i/README.md) (Medium)
 - 3031. [Minimum Time to Revert Word to Initial State II](../problems/3031-minimum-time-to-revert-word-to-initial-state-ii/README.md) (Hard)
+- 3034. [Number of Subarrays That Match a Pattern I](../problems/3034-number-of-subarrays-that-match-a-pattern-i/README.md) (Medium)
+- 3036. [Number of Subarrays That Match a Pattern II](../problems/3036-number-of-subarrays-that-match-a-pattern-ii/README.md) (Hard)
+- 3042. [Count Prefix and Suffix Pairs I](../problems/3042-count-prefix-and-suffix-pairs-i/README.md) (Easy)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
 
 ## segment-tree
 
@@ -6500,6 +6544,7 @@ Topics are LeetCode's own tags.
 - 2521. [Distinct Prime Factors of Product of Array](../problems/2521-distinct-prime-factors-of-product-of-array/README.md) (Medium)
 - 2523. [Closest Prime Numbers in Range](../problems/2523-closest-prime-numbers-in-range/README.md) (Medium)
 - 2867. [Count Valid Paths in a Tree](../problems/2867-count-valid-paths-in-a-tree/README.md) (Hard)
+- 3044. [Most Frequent Prime](../problems/3044-most-frequent-prime/README.md) (Medium)
 
 ## simulation
 
@@ -6639,6 +6684,7 @@ Topics are LeetCode's own tags.
 - 2961. [Double Modular Exponentiation](../problems/2961-double-modular-exponentiation/README.md) (Medium)
 - 2974. [Minimum Number Game](../problems/2974-minimum-number-game/README.md) (Easy)
 - 3028. [Ant on the Boundary](../problems/3028-ant-on-the-boundary/README.md) (Easy)
+- 3038. [Maximum Number of Operations With the Same Score I](../problems/3038-maximum-number-of-operations-with-the-same-score-i/README.md) (Easy)
 
 ## sliding-window
 
@@ -7105,6 +7151,9 @@ Topics are LeetCode's own tags.
 - 3024. [Type of Triangle](../problems/3024-type-of-triangle/README.md) (Easy)
 - 3025. [Find the Number of Ways to Place People I](../problems/3025-find-the-number-of-ways-to-place-people-i/README.md) (Medium)
 - 3027. [Find the Number of Ways to Place People II](../problems/3027-find-the-number-of-ways-to-place-people-ii/README.md) (Hard)
+- 3035. [Maximum Palindromes After Operations](../problems/3035-maximum-palindromes-after-operations/README.md) (Medium)
+- 3039. [Apply Operations to Make String Empty](../problems/3039-apply-operations-to-make-string-empty/README.md) (Medium)
+- 3041. [Maximize Consecutive Elements in an Array After Modification](../problems/3041-maximize-consecutive-elements-in-an-array-after-modification/README.md) (Hard)
 
 ## sparse-table
 
@@ -7847,6 +7896,10 @@ Topics are LeetCode's own tags.
 - 3019. [Number of Changing Keys](../problems/3019-number-of-changing-keys/README.md) (Easy)
 - 3029. [Minimum Time to Revert Word to Initial State I](../problems/3029-minimum-time-to-revert-word-to-initial-state-i/README.md) (Medium)
 - 3031. [Minimum Time to Revert Word to Initial State II](../problems/3031-minimum-time-to-revert-word-to-initial-state-ii/README.md) (Hard)
+- 3035. [Maximum Palindromes After Operations](../problems/3035-maximum-palindromes-after-operations/README.md) (Medium)
+- 3042. [Count Prefix and Suffix Pairs I](../problems/3042-count-prefix-and-suffix-pairs-i/README.md) (Easy)
+- 3043. [Find the Length of the Longest Common Prefix](../problems/3043-find-the-length-of-the-longest-common-prefix/README.md) (Medium)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
 
 ## string-matching
 
@@ -7872,6 +7925,10 @@ Topics are LeetCode's own tags.
 - 3008. [Find Beautiful Indices in the Given Array II](../problems/3008-find-beautiful-indices-in-the-given-array-ii/README.md) (Hard)
 - 3029. [Minimum Time to Revert Word to Initial State I](../problems/3029-minimum-time-to-revert-word-to-initial-state-i/README.md) (Medium)
 - 3031. [Minimum Time to Revert Word to Initial State II](../problems/3031-minimum-time-to-revert-word-to-initial-state-ii/README.md) (Hard)
+- 3034. [Number of Subarrays That Match a Pattern I](../problems/3034-number-of-subarrays-that-match-a-pattern-i/README.md) (Medium)
+- 3036. [Number of Subarrays That Match a Pattern II](../problems/3036-number-of-subarrays-that-match-a-pattern-ii/README.md) (Hard)
+- 3042. [Count Prefix and Suffix Pairs I](../problems/3042-count-prefix-and-suffix-pairs-i/README.md) (Easy)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
 
 ## strongly-connected-component
 
@@ -8183,6 +8240,9 @@ Topics are LeetCode's own tags.
 - 2932. [Maximum Strong Pair XOR I](../problems/2932-maximum-strong-pair-xor-i/README.md) (Easy)
 - 2935. [Maximum Strong Pair XOR II](../problems/2935-maximum-strong-pair-xor-ii/README.md) (Hard)
 - 2977. [Minimum Cost to Convert String II](../problems/2977-minimum-cost-to-convert-string-ii/README.md) (Hard)
+- 3042. [Count Prefix and Suffix Pairs I](../problems/3042-count-prefix-and-suffix-pairs-i/README.md) (Easy)
+- 3043. [Find the Length of the Longest Common Prefix](../problems/3043-find-the-length-of-the-longest-common-prefix/README.md) (Medium)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
 
 ## two-pointers
 
@@ -8442,6 +8502,7 @@ Topics are LeetCode's own tags.
 - 2223. [Sum of Scores of Built Strings](../problems/2223-sum-of-scores-of-built-strings/README.md) (Hard)
 - 3006. [Find Beautiful Indices in the Given Array I](../problems/3006-find-beautiful-indices-in-the-given-array-i/README.md) (Medium)
 - 3008. [Find Beautiful Indices in the Given Array II](../problems/3008-find-beautiful-indices-in-the-given-array-ii/README.md) (Hard)
+- 3045. [Count Prefix and Suffix Pairs II](../problems/3045-count-prefix-and-suffix-pairs-ii/README.md) (Hard)
 
 ## zero-sum-game
 

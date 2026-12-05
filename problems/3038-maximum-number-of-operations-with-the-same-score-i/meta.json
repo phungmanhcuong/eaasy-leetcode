@@ -1,0 +1,33 @@
+{
+  "id": 3038,
+  "slug": "maximum-number-of-operations-with-the-same-score-i",
+  "title": "Maximum Number of Operations With the Same Score I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "maxOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "same_score_pairs",
+      "name": "The first operation fixes the score; keep removing the next two numbers while they add up to the same score",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

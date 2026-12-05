@@ -1,0 +1,41 @@
+{
+  "id": 3044,
+  "slug": "most-frequent-prime",
+  "title": "Most Frequent Prime",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "matrix",
+    "counting",
+    "enumeration",
+    "number-theory",
+    "primality-test",
+    "sieve-theory",
+    "prime-number-sieve"
+  ],
+  "patterns": [
+    "walk-all-directions"
+  ],
+  "signature": {
+    "name": "mostFrequentPrime",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "eight_directions",
+      "name": "From every cell, walk in each of the 8 directions, building the number digit by digit; count each number above 10 that is prime; return the most frequent, preferring the larger on ties",
+      "time": "O(m * n * max(m, n) * sqrt(V))",
+      "space": "O(m * n * max(m, n))"
+    }
+  ]
+}

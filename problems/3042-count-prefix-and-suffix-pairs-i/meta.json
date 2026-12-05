@@ -1,0 +1,37 @@
+{
+  "id": 3042,
+  "slug": "count-prefix-and-suffix-pairs-i",
+  "title": "Count Prefix and Suffix Pairs I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "trie",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "countPrefixSuffixPairs",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_pairs",
+      "name": "The list is tiny, so check every pair i < j: is words[i] both a prefix and a suffix of words[j]?",
+      "time": "O(n^2 * L)",
+      "space": "O(1)"
+    }
+  ]
+}

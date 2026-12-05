@@ -1,0 +1,38 @@
+{
+  "id": 3045,
+  "slug": "count-prefix-and-suffix-pairs-ii",
+  "title": "Count Prefix and Suffix Pairs II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "trie",
+    "rolling-hash",
+    "string-matching",
+    "hash-function",
+    "z-algorithm"
+  ],
+  "patterns": [
+    "trie-of-pairs"
+  ],
+  "signature": {
+    "name": "countPrefixSuffixPairs",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_trie",
+      "name": "Walk each word from both ends at once, using the pair (i-th letter, i-th letter from the end) as the next trie step; a shorter word that is both a prefix and a suffix lies exactly on this path, so count the words that ended along it",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

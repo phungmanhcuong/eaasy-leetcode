@@ -1,0 +1,33 @@
+{
+  "id": 3033,
+  "slug": "modify-the-matrix",
+  "title": "Modify the Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "column-max"
+  ],
+  "signature": {
+    "name": "modifiedMatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_with_column_max",
+      "name": "Find the largest number in each column, then replace every -1 with its column's largest number",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}
