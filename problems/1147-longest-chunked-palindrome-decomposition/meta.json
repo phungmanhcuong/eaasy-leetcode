@@ -1,0 +1,39 @@
+{
+  "id": 1147,
+  "slug": "longest-chunked-palindrome-decomposition",
+  "title": "Longest Chunked Palindrome Decomposition",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "rolling-hash",
+    "hash-function"
+  ],
+  "patterns": [
+    "greedy-shortest-matching-prefix-and-suffix",
+    "two-pointers-from-both-ends",
+    "palindrome-of-chunks"
+  ],
+  "signature": {
+    "name": "longestDecomposition",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_shortest_chunks",
+      "name": "From both ends, cut off the shortest prefix that equals the suffix of the same length; repeat on the middle",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

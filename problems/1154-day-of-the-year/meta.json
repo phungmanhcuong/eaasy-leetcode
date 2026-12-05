@@ -1,0 +1,35 @@
+{
+  "id": 1154,
+  "slug": "day-of-the-year",
+  "title": "Day of the Year",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "date-arithmetic",
+    "leap-year-rule",
+    "prefix-sum-of-month-lengths"
+  ],
+  "signature": {
+    "name": "dayOfYear",
+    "params": [
+      {
+        "name": "date",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_of_months",
+      "name": "Add the lengths of the months before the given one (February has 29 days in a leap year) and the day",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

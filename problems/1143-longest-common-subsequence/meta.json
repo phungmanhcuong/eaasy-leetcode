@@ -1,0 +1,46 @@
+{
+  "id": 1143,
+  "slug": "longest-common-subsequence",
+  "title": "Longest Common Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "longest-common-subsequence"
+  ],
+  "patterns": [
+    "longest-common-subsequence",
+    "two-sequence-dp",
+    "rolling-rows"
+  ],
+  "signature": {
+    "name": "longestCommonSubsequence",
+    "params": [
+      {
+        "name": "text1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "text2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_two_rows",
+      "name": "DP over pairs of prefixes, keeping two rows",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "memo_top_down",
+      "name": "Memoised recursion on (i, j): the LCS of the suffixes starting there",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

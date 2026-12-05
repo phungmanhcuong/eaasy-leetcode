@@ -2,7 +2,7 @@
 
 # Problems by number
 
-900 problems solved.
+910 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -906,3 +906,13 @@
 | 1138 | [Alphabet Board Path](../problems/1138-alphabet-board-path/README.md) | Medium | Move between letter cells with the moves ordered up, left, down, right, so that the row containing only z is never crossed sideways | local tests only |
 | 1139 | [Largest 1-Bordered Square](../problems/1139-largest-1-bordered-square/README.md) | Medium | Precompute, for every cell, the run of ones ending there to the left and upwards; test each cell as the bottom-right corner | local tests only |
 | 1140 | [Stone Game II](../problems/1140-stone-game-ii/README.md) | Medium | DP over (start index, M): the player to move takes x piles and gets the suffix total minus the opponent's best from there | local tests only |
+| 1143 | [Longest Common Subsequence](../problems/1143-longest-common-subsequence/README.md) | Medium | DP over pairs of prefixes, keeping two rows; Memoised recursion on (i, j): the LCS of the suffixes starting there | local tests only |
+| 1144 | [Decrease Elements To Make Array Zigzag](../problems/1144-decrease-elements-to-make-array-zigzag/README.md) | Medium | Try both zigzag patterns: the valley positions are lowered just below their smaller neighbour | local tests only |
+| 1145 | [Binary Tree Coloring Game](../problems/1145-binary-tree-coloring-game/README.md) | Medium | The first player's node splits the tree into three regions (left subtree, right subtree, the rest); the second player wins iff one of them holds more than half of the nodes | local tests only |
+| 1146 | [Snapshot Array](../problems/1146-snapshot-array/README.md) | Medium | Per index a list of (snap id, value) recorded only when the value is set; get binary-searches the last entry not after the snapshot | local tests only |
+| 1147 | [Longest Chunked Palindrome Decomposition](../problems/1147-longest-chunked-palindrome-decomposition/README.md) | Hard | From both ends, cut off the shortest prefix that equals the suffix of the same length; repeat on the middle | local tests only |
+| 1154 | [Day of the Year](../problems/1154-day-of-the-year/README.md) | Easy | Add the lengths of the months before the given one (February has 29 days in a leap year) and the day | local tests only |
+| 1155 | [Number of Dice Rolls With Target Sum](../problems/1155-number-of-dice-rolls-with-target-sum/README.md) | Medium | DP over the number of dice: ways[s] = sum of the previous row over the k faces; The same DP with a sliding window sum over the previous row | local tests only |
+| 1156 | [Swap For Longest Repeated Character Substring](../problems/1156-swap-for-longest-repeated-character-substring/README.md) | Medium | Split into runs; a run can grow by one, two runs of the same letter separated by one character can merge, both capped by the letter's total count | local tests only |
+| 1157 | [Online Majority Element In Subarray](../problems/1157-online-majority-element-in-subarray/README.md) | Hard | Segment tree whose nodes hold a Boyer-Moore (candidate, surplus) pair; the candidate of a query range is verified by counting its occurrences with binary search | local tests only |
+| 1160 | [Find Words That Can Be Formed by Characters](../problems/1160-find-words-that-can-be-formed-by-characters/README.md) | Easy | Count the available letters once; a word is good if it needs no letter more often than available | local tests only |

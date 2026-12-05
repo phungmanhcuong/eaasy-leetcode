@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ghiabcdefhelloadamhelloabcdefghi"], "expected": 7},
+    {"name": "example 2", "args": ["merchant"], "expected": 1},
+    {"name": "example 3", "args": ["antaprezatepzapreanta"], "expected": 11},
+    {"name": "one letter", "args": ["a"], "expected": 1},
+    {"name": "two equal letters", "args": ["aa"], "expected": 2},
+    {"name": "all equal letters", "args": ["aaaa"], "expected": 4},
+    {"name": "odd palindrome of letters", "args": ["aba"], "expected": 3},
+    {"name": "a repeated word", "args": ["elvtoelvto"], "expected": 2},
+    {"name": "a middle chunk remains", "args": ["abxyzab"], "expected": 3},
+    {"name": "shortest chunks first", "args": ["abab"], "expected": 2}
+  ]
+}

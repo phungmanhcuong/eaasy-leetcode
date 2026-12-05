@@ -1,0 +1,66 @@
+{
+  "id": 1157,
+  "slug": "online-majority-element-in-subarray",
+  "title": "Online Majority Element In Subarray",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "design",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sqrt-decomposition",
+    "boyer-moore-majority-vote-algorithm"
+  ],
+  "patterns": [
+    "segment-tree-of-majority-candidates",
+    "boyer-moore-merge",
+    "verify-with-position-lists",
+    "design"
+  ],
+  "signature": {
+    "classname": "MajorityChecker",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "arr"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          },
+          {
+            "type": "integer",
+            "name": "threshold"
+          }
+        ],
+        "name": "query",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "segment_tree_candidate",
+      "name": "Segment tree whose nodes hold a Boyer-Moore (candidate, surplus) pair; the candidate of a query range is verified by counting its occurrences with binary search",
+      "time": "O(n) build, O(log n) per query",
+      "space": "O(n)"
+    }
+  ]
+}

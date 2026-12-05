@@ -1,0 +1,36 @@
+{
+  "id": 1156,
+  "slug": "swap-for-longest-repeated-character-substring",
+  "title": "Swap For Longest Repeated Character Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "runs-of-equal-characters",
+    "merge-two-runs-across-one-gap",
+    "limited-by-total-count"
+  ],
+  "signature": {
+    "name": "maxRepOpt1",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_and_gaps",
+      "name": "Split into runs; a run can grow by one, two runs of the same letter separated by one character can merge, both capped by the letter's total count",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

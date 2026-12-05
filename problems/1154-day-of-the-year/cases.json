@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["2019-01-09"], "expected": 9},
+    {"name": "example 2", "args": ["2019-02-10"], "expected": 41},
+    {"name": "first day", "args": ["2000-01-01"], "expected": 1},
+    {"name": "last day of a common year", "args": ["2019-12-31"], "expected": 365},
+    {"name": "last day of a leap year", "args": ["2016-12-31"], "expected": 366},
+    {"name": "leap day", "args": ["2004-02-29"], "expected": 60},
+    {"name": "March first in a leap year", "args": ["2004-03-01"], "expected": 61},
+    {"name": "March first in a common year", "args": ["2003-03-01"], "expected": 60},
+    {"name": "century that is not a leap year", "args": ["1900-03-01"], "expected": 60},
+    {"name": "century that is a leap year", "args": ["2000-03-01"], "expected": 61}
+  ]
+}

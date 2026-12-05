@@ -1,0 +1,35 @@
+{
+  "id": 1144,
+  "slug": "decrease-elements-to-make-array-zigzag",
+  "title": "Decrease Elements To Make Array Zigzag",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "two-candidate-patterns",
+    "lower-each-element-below-its-neighbours",
+    "independent-positions"
+  ],
+  "signature": {
+    "name": "movesToMakeZigzag",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_patterns",
+      "name": "Try both zigzag patterns: the valley positions are lowered just below their smaller neighbour",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

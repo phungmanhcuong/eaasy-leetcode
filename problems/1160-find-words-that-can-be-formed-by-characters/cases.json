@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["cat", "bt", "hat", "tree"], "atach"], "expected": 6},
+    {"name": "example 2", "args": [["hello", "world", "leetcode"], "welldonehoneyr"], "expected": 10},
+    {"name": "no good word", "args": [["abc", "de"], "xyz"], "expected": 0},
+    {"name": "a letter needed twice", "args": [["aa", "a"], "a"], "expected": 1},
+    {"name": "all good", "args": [["a", "b", "ab"], "ab"], "expected": 4},
+    {"name": "the same word twice", "args": [["ab", "ab"], "ab"], "expected": 4},
+    {"name": "each word uses the letters independently", "args": [["abc", "cba", "bca"], "abc"], "expected": 9},
+    {"name": "word longer than chars", "args": [["abcd"], "abc"], "expected": 0}
+  ]
+}

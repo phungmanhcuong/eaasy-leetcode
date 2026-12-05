@@ -1,0 +1,44 @@
+{
+  "id": 1145,
+  "slug": "binary-tree-coloring-game",
+  "title": "Binary Tree Coloring Game",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "three-regions-around-a-node",
+    "subtree-sizes",
+    "strategy-by-cutting-off-the-largest-region"
+  ],
+  "signature": {
+    "name": "btreeGameWinningMove",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "regions_around_x",
+      "name": "The first player's node splits the tree into three regions (left subtree, right subtree, the rest); the second player wins iff one of them holds more than half of the nodes",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}
