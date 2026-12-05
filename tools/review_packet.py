@@ -48,7 +48,8 @@ def packet(ids: list[int], mutations: list[dict]) -> str:
         meta = json.loads((d / "meta.json").read_text())
         out.append(f"\n# Problem {pid}. {meta['title']} ({meta['difficulty']})\n")
         for a in meta["approaches"]:
-            out.append(f"\n## Approach: {a['name']} (claimed time {a['time']}, space {a['space']})\n")
+            slow = "; kept as a slow reference, known to exceed the time limit" if a.get("judge") == "slow" else ""
+            out.append(f"\n## Approach: {a['name']} (claimed time {a['time']}, space {a['space']}{slow})\n")
             for lang, ext in (("java", ".java"), ("python", ".py")):
                 rel = f"{lang}/{a['file']}{ext}"
                 code = (d / rel).read_text().rstrip()

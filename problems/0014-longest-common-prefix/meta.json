@@ -41,8 +41,8 @@
     {
       "file": "shrink_prefix",
       "name": "Shrink a candidate prefix string by string",
-      "time": "O(S)",
-      "space": "O(1)"
+      "time": "O(S + m^2) worst case, m = length of the first string",
+      "space": "O(m)"
     }
   ]
 }

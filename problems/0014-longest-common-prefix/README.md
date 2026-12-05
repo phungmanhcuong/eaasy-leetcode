@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | 1 | Column by column | O(S), S = total characters | O(1) | [code](java/vertical_scan.java) · not submitted | [code](python/vertical_scan.py) · not submitted |
 | 2 | Compare only the smallest and largest string | O(S) | O(1) | [code](java/min_max.java) · not submitted | [code](python/min_max.py) · not submitted |
-| 3 | Shrink a candidate prefix string by string | O(S) | O(1) | [code](java/shrink_prefix.java) · not submitted | [code](python/shrink_prefix.py) · not submitted |
+| 3 | Shrink a candidate prefix string by string | O(S + m^2) worst case, m = length of the first string | O(m) | [code](java/shrink_prefix.java) · not submitted | [code](python/shrink_prefix.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -133,8 +133,12 @@ class Solution:
 Start with the first string as the candidate; for each string, cut the candidate from the right until the string
 starts with it.
 
-**Complexity.** O(S) in the worst case; each `startsWith` is bounded by the candidate's length and the candidate
-only shrinks.
+**Complexity.** Not linear in the worst case. Each failed `startsWith` re-scans the candidate from its first
+character, and each shrink removes one character and copies the rest. With `["aaa…abbb…b", "aaa…accc…c"]` (k
+letters each) the candidate shrinks k times and every check reads k + 1 characters: O(m²) for a first string of
+length m, on top of the O(S) for the checks that succeed. With m ≤ 200 this is irrelevant for the judge, but the
+bound is O(S + m²), and the copies need O(m) memory. Shrinking by **binary search on the prefix length**, or
+comparing character by character and cutting once, restores O(S).
 
 **Choose it when** strings arrive one at a time (a stream): the candidate is the full state.
 
