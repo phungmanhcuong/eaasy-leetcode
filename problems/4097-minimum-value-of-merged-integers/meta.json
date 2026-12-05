@@ -1,0 +1,30 @@
+{
+  "id": 4097,
+  "slug": "minimum-value-of-merged-integers",
+  "title": "Minimum Value of Merged Integers",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "string-building"
+  ],
+  "signature": {
+    "name": "minMergedInteger",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_pairs",
+      "name": "Join each pair's digits as text, turn it back into a number, and keep the smallest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

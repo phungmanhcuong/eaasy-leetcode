@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          123,
+          45
+        ],
+        1
+      ],
+      "expected": 366
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          102,
+          90,
+          14
+        ],
+        2
+      ],
+      "expected": 341
+    },
+    {
+      "name": "nothing to gain",
+      "args": [
+        [
+          91,
+          7
+        ],
+        2
+      ],
+      "expected": 98
+    },
+    {
+      "name": "big numbers",
+      "args": [
+        [
+          1000000000,
+          123456789
+        ],
+        2
+      ],
+      "expected": 1987654321
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 4099,
+  "slug": "minimum-operations-to-sort-with-locked-indices",
+  "title": "Minimum Operations to Sort With Locked Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "greedy",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sorting",
+    "merge-sort"
+  ],
+  "patterns": [
+    "inversions-plus-check"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "locked"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bad_locks",
+      "name": "Neighbour swaps needed to sort are the inversion count no matter what; a locked index blocks swaps, so it can stay locked only if it already holds its own value and everything before it holds exactly the smaller values; unlock every other locked index (if there are at most k of them)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

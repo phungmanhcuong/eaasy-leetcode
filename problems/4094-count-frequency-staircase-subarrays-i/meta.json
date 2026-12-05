@@ -1,0 +1,30 @@
+{
+  "id": 4094,
+  "slug": "count-frequency-staircase-subarrays-i",
+  "title": "Count Frequency Staircase Subarrays I",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "grow-every-subarray"
+  ],
+  "signature": {
+    "name": "countStaircase",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_with_ranks",
+      "name": "From each start, grow the subarray; give each new value the next rank, keep each value's count, and keep how many values have count equal to their rank; the subarray is a staircase when that number equals the number of different values; stop early once a count passes its rank",
+      "time": "O(n^2)",
+      "space": "O(V)"
+    }
+  ]
+}

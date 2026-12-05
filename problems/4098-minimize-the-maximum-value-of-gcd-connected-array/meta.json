@@ -1,0 +1,42 @@
+{
+  "id": 4098,
+  "slug": "minimize-the-maximum-value-of-gcd-connected-array",
+  "title": "Minimize the Maximum Value of GCD-Connected Array",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy",
+    "number-theory"
+  ],
+  "patterns": [
+    "number-theory-construction"
+  ],
+  "signature": {
+    "name": "minimumMaxValue",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "index"
+      },
+      {
+        "type": "integer",
+        "name": "value"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "evens_and_smallest_prime",
+      "name": "Neighbours must differ by at least 2 (consecutive numbers share no factor), so even numbers are the tightest chain; before the fixed value, an even value needs index + 1 <= value / 2 and an odd value with smallest prime p needs index <= (value - p) / 2; after it, add 2 per step, except an odd value whose first step must be its smallest prime p",
+      "time": "O(sqrt value)",
+      "space": "O(1)"
+    }
+  ]
+}

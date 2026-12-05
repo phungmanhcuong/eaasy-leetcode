@@ -1,0 +1,30 @@
+{
+  "id": 4095,
+  "slug": "count-frequency-staircase-subarrays-ii",
+  "title": "Count Frequency Staircase Subarrays II",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "grow-with-pruning"
+  ],
+  "signature": {
+    "name": "countStaircase",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_with_two_stops",
+      "name": "Grow subarrays from each start as in part I, but stop as soon as a value has more copies than its rank, or there are so many different values that 1 + 2 + ... + k no longer fits in the rest of the array; a staircase with k values has length k(k + 1)/2, so k stays below about 316",
+      "time": "O(n * sqrt n) for most inputs",
+      "space": "O(V)"
+    }
+  ]
+}

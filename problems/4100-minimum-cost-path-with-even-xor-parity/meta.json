@@ -1,0 +1,40 @@
+{
+  "id": 4100,
+  "slug": "minimum-cost-path-with-even-xor-parity",
+  "title": "Minimum Cost Path With Even XOR Parity",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-dp-by-parity"
+  ],
+  "signature": {
+    "name": "minActivationCost",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "values"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_tree_dp",
+      "name": "Whether a number has an even count of 1-bits behaves like XOR, so a path is balanced exactly when the XOR of its nodes' bit-parities is 0; for each node, keep the cheapest distance down to a node in its subtree for each root-path parity, and join pairs from different children through it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

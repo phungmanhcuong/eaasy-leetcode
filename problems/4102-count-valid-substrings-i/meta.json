@@ -1,0 +1,33 @@
+{
+  "id": 4102,
+  "slug": "count-valid-substrings-i",
+  "title": "Count Valid Substrings I",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "count-by-end"
+  ],
+  "signature": {
+    "name": "countValidSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "start_after_last_abc",
+      "name": "A substring ending at r is valid exactly when it starts after the last 'abc' that ends at or before r; add the number of such starts for every r",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
