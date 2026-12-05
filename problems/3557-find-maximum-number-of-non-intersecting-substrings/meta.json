@@ -1,0 +1,35 @@
+{
+  "id": 3557,
+  "slug": "find-maximum-number-of-non-intersecting-substrings",
+  "title": "Find Maximum Number of Non Intersecting Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-earliest-end"
+  ],
+  "signature": {
+    "name": "maxSubstrings",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "end_as_early_as_possible",
+      "name": "Scan left to right, remembering the first position of each letter since the last chosen piece; as soon as the current letter appeared at least 3 places earlier, close a piece here and start over (ending pieces as early as possible leaves the most room)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

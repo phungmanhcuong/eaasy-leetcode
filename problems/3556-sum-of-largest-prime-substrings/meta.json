@@ -1,0 +1,36 @@
+{
+  "id": 3556,
+  "slug": "sum-of-largest-prime-substrings",
+  "title": "Sum of Largest Prime Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "sorting",
+    "number-theory"
+  ],
+  "patterns": [
+    "try-every-substring"
+  ],
+  "signature": {
+    "name": "sumOfLargestPrimes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_primes",
+      "name": "The string has at most 10 digits, so turn every substring into a number, keep the different primes in a set (checking by trial division), and add the three largest",
+      "time": "O(n^2 * sqrt(V))",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 3553,
+  "slug": "minimum-weighted-subgraph-with-the-required-paths-ii",
+  "title": "Minimum Weighted Subgraph With the Required Paths II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "lca-distances"
+  ],
+  "signature": {
+    "name": "minimumWeight",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "half_of_pair_distances",
+      "name": "The smallest subtree joining three nodes weighs half the sum of their three pairwise distances; distances come from root distances and the lowest common ancestor (binary lifting)",
+      "time": "O((n + q) log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 3552,
+  "slug": "grid-teleportation-traversal",
+  "title": "Grid Teleportation Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "zero-one-bfs"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_with_portals",
+      "name": "BFS where a normal step costs 1 and using a portal costs 0: a deque puts free moves at the front; the first time any cell of a letter is reached, jump to all cells of that letter once, then never use that letter again",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

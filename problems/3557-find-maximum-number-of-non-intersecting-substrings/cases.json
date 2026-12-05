@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcdeafdef"], "expected": 2},
+    {"name": "example 2", "args": ["bcdaaaab"], "expected": 1},
+    {"name": "too short", "args": ["aaa"], "expected": 0}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 3560,
+  "slug": "find-minimum-log-transportation-cost",
+  "title": "Find Minimum Log Transportation Cost",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "minCuttingCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_the_long_log",
+      "name": "Each log is at most 2k long, so at most one log is too long for a truck; cut it once into k and the rest, which costs k * (length - k); if both fit, nothing needs cutting",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

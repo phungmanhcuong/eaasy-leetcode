@@ -1,0 +1,33 @@
+{
+  "id": 3550,
+  "slug": "smallest-index-with-digit-sum-equal-to-index",
+  "title": "Smallest Index With Digit Sum Equal to Index",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "smallestIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_index",
+      "name": "Go through the indexes in order and return the first one whose number has a digit sum equal to the index",
+      "time": "O(n * digits)",
+      "space": "O(1)"
+    }
+  ]
+}
