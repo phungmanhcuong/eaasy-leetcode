@@ -1,0 +1,33 @@
+{
+  "id": 2511,
+  "slug": "maximum-enemy-forts-that-can-be-captured",
+  "title": "Maximum Enemy Forts That Can Be Captured",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "scan-between-markers"
+  ],
+  "signature": {
+    "name": "captureForts",
+    "params": [
+      {
+        "name": "forts",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "between_forts",
+      "name": "Walk the forts remembering the last non-empty one; when the next non-empty fort is the opposite kind (1 and -1), the empty cells between them can all be captured",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

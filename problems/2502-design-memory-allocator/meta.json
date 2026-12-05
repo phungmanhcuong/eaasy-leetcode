@@ -1,0 +1,69 @@
+{
+  "id": 2502,
+  "slug": "design-memory-allocator",
+  "title": "Design Memory Allocator",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-on-an-array",
+    "design"
+  ],
+  "signature": {
+    "classname": "Allocator",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "size"
+          },
+          {
+            "type": "integer",
+            "name": "mID"
+          }
+        ],
+        "name": "allocate",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "mID"
+          }
+        ],
+        "name": "freeMemory",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "scan_memory",
+      "name": "Keep an array saying which id owns each cell (0 = free); allocate scans for the first run of free cells long enough; freeMemory clears every cell with that id",
+      "time": "O(n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

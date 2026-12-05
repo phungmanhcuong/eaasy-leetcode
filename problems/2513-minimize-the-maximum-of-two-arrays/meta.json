@@ -1,0 +1,49 @@
+{
+  "id": 2513,
+  "slug": "minimize-the-maximum-of-two-arrays",
+  "title": "Minimize the Maximum of Two Arrays",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search",
+    "number-theory",
+    "least-common-multiple",
+    "inclusion-exclusion-principle"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "inclusion-exclusion"
+  ],
+  "signature": {
+    "name": "minimizeSet",
+    "params": [
+      {
+        "name": "divisor1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "divisor2"
+      },
+      {
+        "type": "integer",
+        "name": "uniqueCnt1"
+      },
+      {
+        "type": "integer",
+        "name": "uniqueCnt2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_with_lcm",
+      "name": "Binary search the largest number used, x; up to x, enough numbers must avoid divisor1, enough must avoid divisor2, and enough must avoid both together (inclusion-exclusion with the LCM)",
+      "time": "O(log(answer))",
+      "space": "O(1)"
+    }
+  ]
+}

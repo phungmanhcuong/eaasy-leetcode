@@ -1,0 +1,52 @@
+{
+  "id": 2512,
+  "slug": "reward-top-k-students",
+  "title": "Reward Top K Students",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "score-then-sort"
+  ],
+  "signature": {
+    "name": "topStudents",
+    "params": [
+      {
+        "name": "positive_feedback",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "negative_feedback"
+      },
+      {
+        "type": "string[]",
+        "name": "report"
+      },
+      {
+        "type": "integer[]",
+        "name": "student_id"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "score_and_sort",
+      "name": "Put the positive and negative words in sets; each report scores +3 per positive word and -1 per negative word; sort students by score (high first), then id (small first), and take k",
+      "time": "O(total words + n log n)",
+      "space": "O(n + words)"
+    }
+  ]
+}

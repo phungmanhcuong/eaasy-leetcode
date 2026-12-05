@@ -1,0 +1,42 @@
+{
+  "id": 2503,
+  "slug": "maximum-number-of-points-from-grid-queries",
+  "title": "Maximum Number of Points From Grid Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "breadth-first-search",
+    "union-find",
+    "sorting",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "sorted-queries-with-a-growing-flood"
+  ],
+  "signature": {
+    "name": "maxPoints",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_the_flood",
+      "name": "Answer queries from small to large: keep a min-heap of the border cells and, for each query, keep taking cells smaller than it; the number of cells taken so far is the answer",
+      "time": "O(m * n log(m * n) + q log q)",
+      "space": "O(m * n)"
+    }
+  ]
+}

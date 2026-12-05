@@ -1,0 +1,38 @@
+{
+  "id": 2507,
+  "slug": "smallest-value-after-replacing-with-sum-of-prime-factors",
+  "title": "Smallest Value After Replacing With Sum of Prime Factors",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "simulation",
+    "number-theory",
+    "prime-factorization",
+    "primality-test",
+    "sieve-theory",
+    "prime-number-sieve"
+  ],
+  "patterns": [
+    "repeat-until-fixed"
+  ],
+  "signature": {
+    "name": "smallestValue",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_prime_factors",
+      "name": "Replace n by the sum of its prime factors (with repeats) until that no longer changes it; a prime stays the same, and 4 maps to itself",
+      "time": "O(sqrt(n) * log n)",
+      "space": "O(1)"
+    }
+  ]
+}

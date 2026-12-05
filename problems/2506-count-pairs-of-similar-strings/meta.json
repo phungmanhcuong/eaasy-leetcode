@@ -1,0 +1,36 @@
+{
+  "id": 2506,
+  "slug": "count-pairs-of-similar-strings",
+  "title": "Count Pairs Of Similar Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "counting"
+  ],
+  "patterns": [
+    "letter-set-bitmask"
+  ],
+  "signature": {
+    "name": "similarPairs",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_pairs",
+      "name": "Two words are similar when they use the same set of letters; turn each word into a 26-bit mask and count pairs of equal masks",
+      "time": "O(total length)",
+      "space": "O(n)"
+    }
+  ]
+}

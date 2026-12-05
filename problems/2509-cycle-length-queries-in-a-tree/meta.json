@@ -1,0 +1,40 @@
+{
+  "id": 2509,
+  "slug": "cycle-length-queries-in-a-tree",
+  "title": "Cycle Length Queries in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "tree",
+    "binary-tree",
+    "binary-lifting",
+    "lowest-common-ancestor"
+  ],
+  "patterns": [
+    "lca-in-a-heap-shaped-tree"
+  ],
+  "signature": {
+    "name": "cycleLengthQueries",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "climb_to_common",
+      "name": "In this tree the parent of v is v / 2; walk the larger of the two nodes up until they meet, counting the steps; the cycle adds the new edge, so its length is steps + 1",
+      "time": "O(log n) per query",
+      "space": "O(1)"
+    }
+  ]
+}

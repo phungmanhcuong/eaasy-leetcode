@@ -1,0 +1,36 @@
+{
+  "id": 2501,
+  "slug": "longest-square-streak-in-an-array",
+  "title": "Longest Square Streak in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "follow-a-chain-in-a-set"
+  ],
+  "signature": {
+    "name": "longestSquareStreak",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "square_chains",
+      "name": "Put the numbers in a set; from each number keep squaring while the square is in the set, and count the steps; the longest chain of at least 2 wins",
+      "time": "O(n log log max)",
+      "space": "O(n)"
+    }
+  ]
+}

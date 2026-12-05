@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1926 problems solved.
+1938 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1932,3 +1932,15 @@
 | 2498 | [Frog Jump II](../problems/2498-frog-jump-ii/README.md) | Medium | Go out on the stones at even places and come back on the odd ones (or the reverse); then the longest jump is the biggest gap between stones two apart | local tests only |
 | 2499 | [Minimum Total Cost to Make Arrays Unequal](../problems/2499-minimum-total-cost-to-make-arrays-unequal/README.md) | Hard | Positions where nums1 equals nums2 must be swapped, and they can be swapped among themselves for the sum of their indexes, unless one value fills more than half of them; then add the cheapest other positions that hold neither value of that kind, or return -1 | local tests only |
 | 2500 | [Delete Greatest Value in Each Row](../problems/2500-delete-greatest-value-in-each-row/README.md) | Easy | Each round removes every row's current largest; sorting each row lines those up in columns, so the answer is the sum of each column's maximum | local tests only |
+| 2501 | [Longest Square Streak in an Array](../problems/2501-longest-square-streak-in-an-array/README.md) | Medium | Put the numbers in a set; from each number keep squaring while the square is in the set, and count the steps; the longest chain of at least 2 wins | local tests only |
+| 2502 | [Design Memory Allocator](../problems/2502-design-memory-allocator/README.md) | Medium | Keep an array saying which id owns each cell (0 = free); allocate scans for the first run of free cells long enough; freeMemory clears every cell with that id | local tests only |
+| 2503 | [Maximum Number of Points From Grid Queries](../problems/2503-maximum-number-of-points-from-grid-queries/README.md) | Hard | Answer queries from small to large: keep a min-heap of the border cells and, for each query, keep taking cells smaller than it; the number of cells taken so far is the answer | local tests only |
+| 2506 | [Count Pairs Of Similar Strings](../problems/2506-count-pairs-of-similar-strings/README.md) | Easy | Two words are similar when they use the same set of letters; turn each word into a 26-bit mask and count pairs of equal masks | local tests only |
+| 2507 | [Smallest Value After Replacing With Sum of Prime Factors](../problems/2507-smallest-value-after-replacing-with-sum-of-prime-factors/README.md) | Medium | Replace n by the sum of its prime factors (with repeats) until that no longer changes it; a prime stays the same, and 4 maps to itself | local tests only |
+| 2508 | [Add Edges to Make Degrees of All Nodes Even](../problems/2508-add-edges-to-make-degrees-of-all-nodes-even/README.md) | Hard | Only nodes with odd degree matter, and at most two new edges can fix at most four of them: with 0 it is done; with 2 join them directly or through a third node; with 4 try the three ways to pair them; otherwise it is impossible | local tests only |
+| 2509 | [Cycle Length Queries in a Tree](../problems/2509-cycle-length-queries-in-a-tree/README.md) | Hard | In this tree the parent of v is v / 2; walk the larger of the two nodes up until they meet, counting the steps; the cycle adds the new edge, so its length is steps + 1 | local tests only |
+| 2511 | [Maximum Enemy Forts That Can Be Captured](../problems/2511-maximum-enemy-forts-that-can-be-captured/README.md) | Easy | Walk the forts remembering the last non-empty one; when the next non-empty fort is the opposite kind (1 and -1), the empty cells between them can all be captured | local tests only |
+| 2512 | [Reward Top K Students](../problems/2512-reward-top-k-students/README.md) | Medium | Put the positive and negative words in sets; each report scores +3 per positive word and -1 per negative word; sort students by score (high first), then id (small first), and take k | local tests only |
+| 2513 | [Minimize the Maximum of Two Arrays](../problems/2513-minimize-the-maximum-of-two-arrays/README.md) | Medium | Binary search the largest number used, x; up to x, enough numbers must avoid divisor1, enough must avoid divisor2, and enough must avoid both together (inclusion-exclusion with the LCM) | local tests only |
+| 2514 | [Count Anagrams](../problems/2514-count-anagrams/README.md) | Hard | Each word is rearranged on its own; a word of length L with letter counts c1, c2, ... has L! / (c1! c2! ...) arrangements; multiply over the words, using factorials and modular inverses | local tests only |
+| 2515 | [Shortest Distance to Target String in a Circular Array](../problems/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Easy | For every index holding the target, the distance from the start going around the circle is min(|i - start|, n - |i - start|); return the smallest, or -1 | local tests only |

@@ -1,0 +1,41 @@
+{
+  "id": 2515,
+  "slug": "shortest-distance-to-target-string-in-a-circular-array",
+  "title": "Shortest Distance to Target String in a Circular Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "circular-distance"
+  ],
+  "signature": {
+    "name": "closestTarget",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      },
+      {
+        "type": "integer",
+        "name": "startIndex"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "circular_distance",
+      "name": "For every index holding the target, the distance from the start going around the circle is min(|i - start|, n - |i - start|); return the smallest, or -1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

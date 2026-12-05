@@ -1,0 +1,37 @@
+{
+  "id": 2514,
+  "slug": "count-anagrams",
+  "title": "Count Anagrams",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "combinatorics",
+    "counting",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "multinomial-counting"
+  ],
+  "signature": {
+    "name": "countAnagrams",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multinomials",
+      "name": "Each word is rearranged on its own; a word of length L with letter counts c1, c2, ... has L! / (c1! c2! ...) arrangements; multiply over the words, using factorials and modular inverses",
+      "time": "O(n + log mod)",
+      "space": "O(n)"
+    }
+  ]
+}
