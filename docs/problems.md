@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2649 problems solved.
+2656 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2655,3 +2655,10 @@
 | 3503 | [Longest Palindrome After Substring Concatenation I](../problems/3503-longest-palindrome-after-substring-concatenation-i/README.md) | Medium | The palindrome is A + P + B where B is A reversed (A from s, B from t) and the middle P is a palindrome that sits right after A in s or right before B in t; a table of how long s backwards matches t forwards, plus the longest palindrome starting / ending at each spot, gives every option | local tests only |
 | 3504 | [Longest Palindrome After Substring Concatenation II](../problems/3504-longest-palindrome-after-substring-concatenation-ii/README.md) | Hard | Same as part I: A + P + B with B = A reversed and the middle palindrome next to A in s or next to B in t; the O(n * m) match table is fast enough for 1000 letters | local tests only |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](../problems/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md) | Hard | Making a window equal is cheapest at its median, costing the sum of distances to it; slide a window of size x with two Fenwick trees (counts and sums by value) to get every window's cost; then best[j][i] = least cost of j windows inside the first i numbers | local tests only |
+| 3507 | [Minimum Pair Removal to Sort Array I](../problems/3507-minimum-pair-removal-to-sort-array-i/README.md) | Easy | While the array is not sorted, merge the leftmost neighbour pair with the smallest sum into one number and count the steps | local tests only |
+| 3508 | [Implement Router](../problems/3508-implement-router/README.md) | Medium | A queue holds the packets in arrival order and a set catches duplicates; for counting, each destination keeps its timestamps in arrival order (already sorted), with a pointer past the ones that left, so a count is two binary searches | local tests only |
+| 3509 | [Maximum Product of Subsequences With an Alternating Sum Equal to K](../problems/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/README.md) | Hard | Go through the numbers keeping every reachable (alternating sum, length parity) together with the products reachable for it; products above the limit are kept as one 'too big' marker, because a later 0 can still bring them back to 0 | local tests only |
+| 3510 | [Minimum Pair Removal to Sort Array II](../problems/3510-minimum-pair-removal-to-sort-array-ii/README.md) | Hard | Keep the numbers in a linked list, all neighbour sums in a min-heap (skipping old entries), and a count of neighbour pairs that are out of order; each merge only changes the pairs around it, so stop when the count reaches 0 | local tests only |
+| 3512 | [Minimum Operations to Make Array Sum Divisible by K](../problems/3512-minimum-operations-to-make-array-sum-divisible-by-k/README.md) | Easy | Each operation lowers the sum by 1, so the fewest operations is the sum modulo k | local tests only |
+| 3513 | [Number of Unique XOR Triplets I](../problems/3513-number-of-unique-xor-triplets-i/README.md) | Medium | With all of 1..n available (n >= 3), XORs of three of them reach every number below the next power of two above n; so the answer is that power of two (n = 1 gives 1, n = 2 gives 2) | local tests only |
+| 3514 | [Number of Unique XOR Triplets II](../problems/3514-number-of-unique-xor-triplets-ii/README.md) | Medium | Values are below 2048, so the set of pair XORs has at most 2048 values; build it from all pairs, then XOR each with every number to collect the triplet values | local tests only |

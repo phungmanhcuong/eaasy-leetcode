@@ -1,0 +1,89 @@
+{
+  "id": 3508,
+  "slug": "implement-router",
+  "title": "Implement Router",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "design",
+    "queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "queue-plus-index"
+  ],
+  "signature": {
+    "classname": "Router",
+    "constructor": {
+      "params": [
+        {
+          "name": "memoryLimit",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "source"
+          },
+          {
+            "type": "integer",
+            "name": "destination"
+          },
+          {
+            "type": "integer",
+            "name": "timestamp"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "addPacket"
+      },
+      {
+        "params": [],
+        "name": "forwardPacket",
+        "return": {
+          "type": "integer[]"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "destination"
+          },
+          {
+            "type": "integer",
+            "name": "startTime"
+          },
+          {
+            "type": "integer",
+            "name": "endTime"
+          }
+        ],
+        "name": "getCount",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "queue_and_lists",
+      "name": "A queue holds the packets in arrival order and a set catches duplicates; for counting, each destination keeps its timestamps in arrival order (already sorted), with a pointer past the ones that left, so a count is two binary searches",
+      "time": "O(log n) per call",
+      "space": "O(memoryLimit)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 3514,
+  "slug": "number-of-unique-xor-triplets-ii",
+  "title": "Number of Unique XOR Triplets II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "set-of-xors"
+  ],
+  "signature": {
+    "name": "uniqueXorTriplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_then_third",
+      "name": "Values are below 2048, so the set of pair XORs has at most 2048 values; build it from all pairs, then XOR each with every number to collect the triplet values",
+      "time": "O(n^2 + 2048 * n)",
+      "space": "O(2048)"
+    }
+  ]
+}

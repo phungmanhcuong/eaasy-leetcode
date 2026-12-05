@@ -1,0 +1,38 @@
+{
+  "id": 3510,
+  "slug": "minimum-pair-removal-to-sort-array-ii",
+  "title": "Minimum Pair Removal to Sort Array II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "linked-list",
+    "heap-priority-queue",
+    "simulation",
+    "doubly-linked-list",
+    "ordered-set"
+  ],
+  "patterns": [
+    "linked-list-with-heap"
+  ],
+  "signature": {
+    "name": "minimumPairRemoval",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "list_heap_badcount",
+      "name": "Keep the numbers in a linked list, all neighbour sums in a min-heap (skipping old entries), and a count of neighbour pairs that are out of order; each merge only changes the pairs around it, so stop when the count reaches 0",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

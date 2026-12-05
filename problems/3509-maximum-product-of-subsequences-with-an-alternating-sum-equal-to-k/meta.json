@@ -1,0 +1,42 @@
+{
+  "id": 3509,
+  "slug": "maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k",
+  "title": "Maximum Product of Subsequences With an Alternating Sum Equal to K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-reachable-states"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reachable_states",
+      "name": "Go through the numbers keeping every reachable (alternating sum, length parity) together with the products reachable for it; products above the limit are kept as one 'too big' marker, because a later 0 can still bring them back to 0",
+      "time": "O(n * S * P)",
+      "space": "O(S * P)"
+    }
+  ]
+}

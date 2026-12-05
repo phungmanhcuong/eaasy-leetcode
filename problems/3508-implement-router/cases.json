@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "ops": ["Router", "addPacket", "addPacket", "addPacket", "addPacket", "addPacket", "forwardPacket", "addPacket", "getCount"], "args": [[3], [1, 4, 90], [2, 5, 90], [1, 4, 90], [3, 5, 95], [4, 5, 105], [], [5, 2, 110], [5, 100, 110]], "expected": [null, true, true, false, true, true, [2, 5, 90], true, 1]},
+    {"name": "example 2", "ops": ["Router", "addPacket", "forwardPacket", "forwardPacket"], "args": [[2], [7, 4, 90], [], []], "expected": [null, true, [7, 4, 90], []]},
+    {"name": "duplicate after it left", "ops": ["Router", "addPacket", "forwardPacket", "addPacket", "getCount"], "args": [[1], [1, 2, 3], [], [1, 2, 3], [2, 3, 3]], "expected": [null, true, [1, 2, 3], true, 1]}
+  ]
+}

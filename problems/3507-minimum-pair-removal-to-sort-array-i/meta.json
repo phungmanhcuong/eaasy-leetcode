@@ -1,0 +1,38 @@
+{
+  "id": 3507,
+  "slug": "minimum-pair-removal-to-sort-array-i",
+  "title": "Minimum Pair Removal to Sort Array I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "linked-list",
+    "heap-priority-queue",
+    "simulation",
+    "doubly-linked-list",
+    "ordered-set"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "minimumPairRemoval",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_smallest_pair",
+      "name": "While the array is not sorted, merge the leftmost neighbour pair with the smallest sum into one number and count the steps",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}
