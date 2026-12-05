@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["08-15", "08-18", "08-16", "08-19"], "expected": 3},
+    {"name": "example 2", "args": ["10-01", "10-31", "11-01", "12-31"], "expected": 0},
+    {"name": "same single day", "args": ["01-01", "01-01", "01-01", "01-01"], "expected": 1}
+  ]
+}

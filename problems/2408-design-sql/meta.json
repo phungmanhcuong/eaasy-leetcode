@@ -1,0 +1,109 @@
+{
+  "id": 2408,
+  "slug": "design-sql",
+  "title": "Design SQL",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "design"
+  ],
+  "patterns": [
+    "tables-as-maps",
+    "design"
+  ],
+  "signature": {
+    "classname": "SQL",
+    "constructor": {
+      "params": [
+        {
+          "type": "list<string>",
+          "name": "names"
+        },
+        {
+          "name": "columns",
+          "type": "list<integer>"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "name"
+          },
+          {
+            "type": "list<string>",
+            "name": "row"
+          }
+        ],
+        "name": "ins",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "name"
+          },
+          {
+            "type": "integer",
+            "name": "rowId"
+          }
+        ],
+        "name": "rmv",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "name"
+          },
+          {
+            "type": "integer",
+            "name": "rowId"
+          },
+          {
+            "type": "integer",
+            "name": "columnId"
+          }
+        ],
+        "name": "sel",
+        "return": {
+          "type": "string"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "name"
+          }
+        ],
+        "name": "exp",
+        "return": {
+          "type": "list<string>"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "map_of_rows",
+      "name": "Keep, per table, its column count, the next row id, and a sorted map from row id to row; each call checks that the table, row and column exist before acting",
+      "time": "O(log r) per call, O(r * c) for export",
+      "space": "O(total cells)"
+    }
+  ]
+}

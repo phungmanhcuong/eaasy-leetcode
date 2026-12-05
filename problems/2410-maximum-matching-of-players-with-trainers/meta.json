@@ -1,0 +1,39 @@
+{
+  "id": 2410,
+  "slug": "maximum-matching-of-players-with-trainers",
+  "title": "Maximum Matching of Players With Trainers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-both-two-pointers"
+  ],
+  "signature": {
+    "name": "matchPlayersAndTrainers",
+    "params": [
+      {
+        "name": "players",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "trainers"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_match",
+      "name": "Sort players and trainers; give each player, weakest first, the weakest trainer that can still train them",
+      "time": "O(n log n + m log m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2401,
+  "slug": "longest-nice-subarray",
+  "title": "Longest Nice Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-a-bitmask"
+  ],
+  "signature": {
+    "name": "longestNiceSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_or",
+      "name": "In a nice subarray no bit appears twice, so the window's OR holds every bit exactly once; add numbers on the right, and drop numbers on the left (XOR them out) until the new number shares no bit with the window",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

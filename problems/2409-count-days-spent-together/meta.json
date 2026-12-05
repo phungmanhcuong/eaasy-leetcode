@@ -1,0 +1,45 @@
+{
+  "id": 2409,
+  "slug": "count-days-spent-together",
+  "title": "Count Days Spent Together",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "dates-as-day-numbers"
+  ],
+  "signature": {
+    "name": "countDaysTogether",
+    "params": [
+      {
+        "name": "arriveAlice",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "leaveAlice"
+      },
+      {
+        "type": "string",
+        "name": "arriveBob"
+      },
+      {
+        "type": "string",
+        "name": "leaveBob"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "day_of_year",
+      "name": "Turn each date into its day of the year; the shared days run from the later arrival to the earlier departure",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

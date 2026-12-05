@@ -1,0 +1,33 @@
+{
+  "id": 2413,
+  "slug": "smallest-even-multiple",
+  "title": "Smallest Even Multiple",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "smallestEvenMultiple",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "even_or_double",
+      "name": "The smallest multiple of both 2 and n is n if n is even, otherwise 2n",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

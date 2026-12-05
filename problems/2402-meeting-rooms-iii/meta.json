@@ -1,0 +1,40 @@
+{
+  "id": 2402,
+  "slug": "meeting-rooms-iii",
+  "title": "Meeting Rooms III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "two-heaps-free-and-busy"
+  ],
+  "signature": {
+    "name": "mostBooked",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "meetings"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_and_busy_heaps",
+      "name": "Handle meetings by start time; free rooms sit in a heap by number, busy rooms in a heap by end time; free every room that has finished, then use the smallest free room, or wait for the room that frees first and shift the meeting",
+      "time": "O(m log m + m log n)",
+      "space": "O(n)"
+    }
+  ]
+}

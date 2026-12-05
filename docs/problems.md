@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1842 problems solved.
+1854 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1848,3 +1848,15 @@
 | 2398 | [Maximum Number of Robots Within Budget](../problems/2398-maximum-number-of-robots-within-budget/README.md) | Hard | The cost grows when a window gets wider, so slide a window: keep the sum of running costs and the largest charge time (a decreasing deque); shrink from the left while the cost is over budget | local tests only |
 | 2399 | [Check Distances Between Same Letters](../problems/2399-check-distances-between-same-letters/README.md) | Easy | Remember where each letter first appears; at its second copy, check that the number of letters between them equals distance[letter] | local tests only |
 | 2400 | [Number of Ways to Reach a Position After Exactly k Steps](../problems/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps/README.md) | Medium | With r steps right and k - r left, you move r - (k - r); to end at endPos you need r = (k + d) / 2 where d is the distance; so the answer is C(k, r) if that is a whole number between 0 and k, else 0 | local tests only |
+| 2401 | [Longest Nice Subarray](../problems/2401-longest-nice-subarray/README.md) | Medium | In a nice subarray no bit appears twice, so the window's OR holds every bit exactly once; add numbers on the right, and drop numbers on the left (XOR them out) until the new number shares no bit with the window | local tests only |
+| 2402 | [Meeting Rooms III](../problems/2402-meeting-rooms-iii/README.md) | Hard | Handle meetings by start time; free rooms sit in a heap by number, busy rooms in a heap by end time; free every room that has finished, then use the smallest free room, or wait for the room that frees first and shift the meeting | local tests only |
+| 2404 | [Most Frequent Even Element](../problems/2404-most-frequent-even-element/README.md) | Easy | Count the even numbers; return the most common one, the smallest on ties, or -1 if there are none | local tests only |
+| 2405 | [Optimal Partition of String](../problems/2405-optimal-partition-of-string/README.md) | Medium | Walk the string, keeping the letters of the current part; when a letter repeats, start a new part there | local tests only |
+| 2406 | [Divide Intervals Into Minimum Number of Groups](../problems/2406-divide-intervals-into-minimum-number-of-groups/README.md) | Medium | The fewest groups equals the most intervals covering one point; sort the start and end events and sweep (an interval ending at x still overlaps one starting at x) | local tests only |
+| 2407 | [Longest Increasing Subsequence II](../problems/2407-longest-increasing-subsequence-ii/README.md) | Hard | best[v] = the longest valid subsequence ending with value v; a new number x extends the best one ending at a value in [x - k, x - 1]; a segment tree over values gives that range maximum quickly | local tests only |
+| 2408 | [Design SQL](../problems/2408-design-sql/README.md) | Medium | Keep, per table, its column count, the next row id, and a sorted map from row id to row; each call checks that the table, row and column exist before acting | local tests only |
+| 2409 | [Count Days Spent Together](../problems/2409-count-days-spent-together/README.md) | Easy | Turn each date into its day of the year; the shared days run from the later arrival to the earlier departure | local tests only |
+| 2410 | [Maximum Matching of Players With Trainers](../problems/2410-maximum-matching-of-players-with-trainers/README.md) | Medium | Sort players and trainers; give each player, weakest first, the weakest trainer that can still train them | local tests only |
+| 2411 | [Smallest Subarrays With Maximum Bitwise OR](../problems/2411-smallest-subarrays-with-maximum-bitwise-or/README.md) | Medium | Going from the right, remember the nearest position of each bit; the smallest subarray starting at i must reach the farthest of those positions (for the bits that appear from i on) | local tests only |
+| 2412 | [Minimum Money Required Before Transactions](../problems/2412-minimum-money-required-before-transactions/README.md) | Hard | The worst order does every losing transaction first; you need their total loss, plus enough for the hardest next step: for a losing one its cashback (it is already counted in the loss), for a winning one its cost | local tests only |
+| 2413 | [Smallest Even Multiple](../problems/2413-smallest-even-multiple/README.md) | Easy | The smallest multiple of both 2 and n is n if n is even, otherwise 2n | local tests only |

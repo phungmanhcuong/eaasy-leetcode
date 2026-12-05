@@ -1,0 +1,35 @@
+{
+  "id": 2405,
+  "slug": "optimal-partition-of-string",
+  "title": "Optimal Partition of String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-cut-on-repeat"
+  ],
+  "signature": {
+    "name": "partitionString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "cut_on_repeat",
+      "name": "Walk the string, keeping the letters of the current part; when a letter repeats, start a new part there",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

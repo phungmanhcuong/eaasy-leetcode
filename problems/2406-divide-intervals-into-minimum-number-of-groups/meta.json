@@ -1,0 +1,37 @@
+{
+  "id": 2406,
+  "slug": "divide-intervals-into-minimum-number-of-groups",
+  "title": "Divide Intervals Into Minimum Number of Groups",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "max-overlap-by-sweep"
+  ],
+  "signature": {
+    "name": "minGroups",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_events",
+      "name": "The fewest groups equals the most intervals covering one point; sort the start and end events and sweep (an interval ending at x still overlaps one starting at x)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

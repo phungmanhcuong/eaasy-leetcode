@@ -1,0 +1,34 @@
+{
+  "id": 2412,
+  "slug": "minimum-money-required-before-transactions",
+  "title": "Minimum Money Required Before Transactions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "worst-order-reasoning"
+  ],
+  "signature": {
+    "name": "minimumMoney",
+    "params": [
+      {
+        "name": "transactions",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "worst_case_order",
+      "name": "The worst order does every losing transaction first; you need their total loss, plus enough for the hardest next step: for a losing one its cashback (it is already counted in the loss), for a winning one its cost",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

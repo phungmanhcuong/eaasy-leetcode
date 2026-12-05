@@ -1,0 +1,42 @@
+{
+  "id": 2407,
+  "slug": "longest-increasing-subsequence-ii",
+  "title": "Longest Increasing Subsequence II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "dynamic-programming",
+    "binary-indexed-tree",
+    "segment-tree",
+    "queue",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "segment-tree-over-values"
+  ],
+  "signature": {
+    "name": "lengthOfLIS",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_tree_over_values",
+      "name": "best[v] = the longest valid subsequence ending with value v; a new number x extends the best one ending at a value in [x - k, x - 1]; a segment tree over values gives that range maximum quickly",
+      "time": "O(n log max)",
+      "space": "O(max)"
+    }
+  ]
+}
