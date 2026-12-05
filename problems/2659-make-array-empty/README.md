@@ -20,12 +20,11 @@ Return how many operations it takes to empty the array.
 **Numbers leave in increasing order.** Think of a pointer going round the array; the next number to remove is the next
 smallest.
 
-**When does extra work happen?** If the next smallest number lies **after** the previous one, the pointer just moves on to
-it, and everything between was already moved... until we count it right. Precisely: going round the circle once moves
-every number still in the array to the back once. That full round is needed exactly when the next smallest lies **before**
-the previous one in the original array.
+**When does extra work happen?** Each removal costs 1 operation. If the next smallest number lies **after**
+the previous one, the pointer just keeps going forward. If it lies **before** the previous one, the pointer has to go
+all the way round, and every number still in the array gets moved to the back once.
 
-So: `n` removals, plus, for each such wrap-around after `i` numbers were removed, `n − i` moves.
+So the answer is `n` removals, plus `n − i` extra moves for each wrap-around that happens after `i` numbers are gone.
 
 ## Approaches
 

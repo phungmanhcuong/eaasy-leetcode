@@ -22,8 +22,7 @@ palindrome of length 2 or 3 in its middle, so checking those two is enough.
 
 **Next larger string: change as far right as possible.** Find the rightmost position that can be raised to a bigger letter
 that still differs from the two letters before it. Then make everything after it as small as possible: at each place, the
-smallest letter that differs from its two predecessors. With `k ≥ 4`… and in general, a valid letter always exists there
-when `k ≥ 3`.
+smallest letter that differs from the two letters before it. One of `a`, `b`, `c` always works, so this never gets stuck.
 
 ## Approaches
 
