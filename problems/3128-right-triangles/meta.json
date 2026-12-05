@@ -1,0 +1,36 @@
+{
+  "id": 3128,
+  "slug": "right-triangles",
+  "title": "Right Triangles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "combinatorics",
+    "counting"
+  ],
+  "patterns": [
+    "row-and-column-counts"
+  ],
+  "signature": {
+    "name": "numberOfRightTriangles",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "corner_counts",
+      "name": "A right triangle has its corner at a 1; the other two points are another 1 in the same row and another 1 in the same column; count the 1s in each row and column and multiply",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

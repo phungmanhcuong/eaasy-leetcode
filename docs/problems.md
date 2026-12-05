@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2353 problems solved.
+2365 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2359,3 +2359,15 @@
 | 3121 | [Count the Number of Special Characters II](../problems/3121-count-the-number-of-special-characters-ii/README.md) | Medium | A letter is special when its last lowercase copy comes before its first uppercase copy; record both positions for every letter and compare | local tests only |
 | 3122 | [Minimum Number of Operations to Satisfy Conditions](../problems/3122-minimum-number-of-operations-to-satisfy-conditions/README.md) | Medium | Every column becomes one value, and neighbouring columns must differ; for each column and value, the cost is the cells to change; best[c][v] = cost + the best previous column with a different value | local tests only |
 | 3123 | [Find Edges in Shortest Paths](../problems/3123-find-edges-in-shortest-paths/README.md) | Hard | Run Dijkstra from node 0 and from node n - 1; an edge (u, v, w) is on some shortest path when dist0[u] + w + distEnd[v] (or the other way round) equals the shortest distance | local tests only |
+| 3127 | [Make a Square with the Same Color](../problems/3127-make-a-square-with-the-same-color/README.md) | Easy | Look at the four 2x2 squares; one change makes a square one colour unless it has exactly 2 of each colour | local tests only |
+| 3128 | [Right Triangles](../problems/3128-right-triangles/README.md) | Medium | A right triangle has its corner at a 1; the other two points are another 1 in the same row and another 1 in the same column; count the 1s in each row and column and multiply | local tests only |
+| 3129 | [Find All Possible Stable Binary Arrays I](../problems/3129-find-all-possible-stable-binary-arrays-i/README.md) | Medium | ways0[i][j] / ways1[i][j] = arrays with i zeros and j ones that end in 0 / 1; adding a 0 to anything works, except it must not make a run of limit + 1 zeros, which removes exactly the arrays that ended with a 1 followed by limit zeros | local tests only |
+| 3130 | [Find All Possible Stable Binary Arrays II](../problems/3130-find-all-possible-stable-binary-arrays-ii/README.md) | Hard | Same DP as 3129: count arrays by (zeros used, ones used, last number) and subtract the arrays that would get a run of limit + 1 | local tests only |
+| 3131 | [Find the Integer Added to Array I](../problems/3131-find-the-integer-added-to-array-i/README.md) | Easy | Adding x to every number moves the smallest one by x too, so x = min(nums2) - min(nums1) | local tests only |
+| 3132 | [Find the Integer Added to Array II](../problems/3132-find-the-integer-added-to-array-ii/README.md) | Medium | Sort both; after removing two numbers, the smallest left in nums1 is one of its 3 smallest, so x is one of 3 values; check each with two pointers that may skip at most 2 numbers, and take the smallest x that works | local tests only |
+| 3133 | [Minimum Array End](../problems/3133-minimum-array-end/README.md) | Medium | Every number must keep all bits of x; the free spots are the 0 bits of x; the n numbers are x with the values 0, 1, ..., n - 1 written into those free spots, so the last one uses n - 1 | local tests only |
+| 3134 | [Find the Median of the Uniqueness Array](../problems/3134-find-the-median-of-the-uniqueness-array/README.md) | Hard | Binary search the median value d; count the subarrays with at most d different values with a sliding window; the median is the smallest d whose count reaches half of all subarrays | local tests only |
+| 3136 | [Valid Word](../problems/3136-valid-word/README.md) | Easy | Check each rule: at least 3 characters, only letters and digits, at least one vowel and at least one consonant | local tests only |
+| 3137 | [Minimum Number of Operations to Make Word K-Periodic](../problems/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Cut the word into blocks of length k; keep the most common block and replace every other block with it | local tests only |
+| 3138 | [Minimum Length of Anagram Concatenation](../problems/3138-minimum-length-of-anagram-concatenation/README.md) | Medium | The base string's length must divide n; try each divisor from small to large and check that every block of that length has the same letter counts as the first block | local tests only |
+| 3139 | [Minimum Cost to Equalize Array](../problems/3139-minimum-cost-to-equalize-array/README.md) | Hard | If a pair costs no less than two singles, use singles only; otherwise try every final value T from max to 2 * max: pair up the needed +1s as much as possible (the biggest gap limits pairing) and pay singles for the rest | local tests only |

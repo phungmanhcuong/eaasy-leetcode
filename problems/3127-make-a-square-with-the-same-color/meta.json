@@ -1,0 +1,34 @@
+{
+  "id": 3127,
+  "slug": "make-a-square-with-the-same-color",
+  "title": "Make a Square with the Same Color",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-each-square"
+  ],
+  "signature": {
+    "name": "canMakeSquare",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_squares",
+      "name": "Look at the four 2x2 squares; one change makes a square one colour unless it has exactly 2 of each colour",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

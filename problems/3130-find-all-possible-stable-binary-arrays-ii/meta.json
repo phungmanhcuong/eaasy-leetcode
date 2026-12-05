@@ -1,0 +1,41 @@
+{
+  "id": 3130,
+  "slug": "find-all-possible-stable-binary-arrays-ii",
+  "title": "Find All Possible Stable Binary Arrays II",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-run-limit"
+  ],
+  "signature": {
+    "name": "numberOfStableArrays",
+    "params": [
+      {
+        "name": "zero",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "one"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ends_with_dp",
+      "name": "Same DP as 3129: count arrays by (zeros used, ones used, last number) and subtract the arrays that would get a run of limit + 1",
+      "time": "O(zero * one)",
+      "space": "O(zero * one)"
+    }
+  ]
+}

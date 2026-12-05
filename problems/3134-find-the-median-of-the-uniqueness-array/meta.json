@@ -1,0 +1,36 @@
+{
+  "id": 3134,
+  "slug": "find-the-median-of-the-uniqueness-array",
+  "title": "Find the Median of the Uniqueness Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "sliding-window"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "sliding-window-count"
+  ],
+  "signature": {
+    "name": "medianOfUniquenessArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_distinct",
+      "name": "Binary search the median value d; count the subarrays with at most d different values with a sliding window; the median is the smallest d whose count reaches half of all subarrays",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

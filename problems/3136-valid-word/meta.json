@@ -1,0 +1,32 @@
+{
+  "id": 3136,
+  "slug": "valid-word",
+  "title": "Valid Word",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "check-rules"
+  ],
+  "signature": {
+    "name": "isValid",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_rules",
+      "name": "Check each rule: at least 3 characters, only letters and digits, at least one vowel and at least one consonant",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

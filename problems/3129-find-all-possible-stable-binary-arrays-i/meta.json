@@ -1,0 +1,41 @@
+{
+  "id": 3129,
+  "slug": "find-all-possible-stable-binary-arrays-i",
+  "title": "Find All Possible Stable Binary Arrays I",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-run-limit"
+  ],
+  "signature": {
+    "name": "numberOfStableArrays",
+    "params": [
+      {
+        "name": "zero",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "one"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ends_with_dp",
+      "name": "ways0[i][j] / ways1[i][j] = arrays with i zeros and j ones that end in 0 / 1; adding a 0 to anything works, except it must not make a run of limit + 1 zeros, which removes exactly the arrays that ended with a 1 followed by limit zeros",
+      "time": "O(zero * one)",
+      "space": "O(zero * one)"
+    }
+  ]
+}

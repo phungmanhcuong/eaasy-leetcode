@@ -1,0 +1,36 @@
+{
+  "id": 3133,
+  "slug": "minimum-array-end",
+  "title": "Minimum Array End",
+  "difficulty": "Medium",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "fill-free-bits"
+  ],
+  "signature": {
+    "name": "minEnd",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_zero_bits",
+      "name": "Every number must keep all bits of x; the free spots are the 0 bits of x; the n numbers are x with the values 0, 1, ..., n - 1 written into those free spots, so the last one uses n - 1",
+      "time": "O(log n + log x)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3138,
+  "slug": "minimum-length-of-anagram-concatenation",
+  "title": "Minimum Length of Anagram Concatenation",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "try-each-divisor"
+  ],
+  "signature": {
+    "name": "minAnagramLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_divisors",
+      "name": "The base string's length must divide n; try each divisor from small to large and check that every block of that length has the same letter counts as the first block",
+      "time": "O(n * d(n))",
+      "space": "O(26)"
+    }
+  ]
+}

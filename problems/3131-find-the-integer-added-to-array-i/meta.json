@@ -1,0 +1,36 @@
+{
+  "id": 3131,
+  "slug": "find-the-integer-added-to-array-i",
+  "title": "Find the Integer Added to Array I",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "compare-minimums"
+  ],
+  "signature": {
+    "name": "addedInteger",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_difference",
+      "name": "Adding x to every number moves the smallest one by x too, so x = min(nums2) - min(nums1)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3137,
+  "slug": "minimum-number-of-operations-to-make-word-k-periodic",
+  "title": "Minimum Number of Operations to Make Word K-Periodic",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-blocks"
+  ],
+  "signature": {
+    "name": "minimumOperationsToMakeKPeriodic",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "most_common_block",
+      "name": "Cut the word into blocks of length k; keep the most common block and replace every other block with it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

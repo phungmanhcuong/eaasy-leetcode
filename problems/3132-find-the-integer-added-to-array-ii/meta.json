@@ -1,0 +1,39 @@
+{
+  "id": 3132,
+  "slug": "find-the-integer-added-to-array-ii",
+  "title": "Find the Integer Added to Array II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-few-candidates"
+  ],
+  "signature": {
+    "name": "minimumAddedInteger",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_candidates",
+      "name": "Sort both; after removing two numbers, the smallest left in nums1 is one of its 3 smallest, so x is one of 3 values; check each with two pointers that may skip at most 2 numbers, and take the smallest x that works",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
