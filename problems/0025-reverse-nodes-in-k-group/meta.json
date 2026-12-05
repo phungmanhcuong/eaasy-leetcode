@@ -1,0 +1,46 @@
+{
+  "id": 25,
+  "slug": "reverse-nodes-in-k-group",
+  "title": "Reverse Nodes in k-Group",
+  "difficulty": "Hard",
+  "topics": [
+    "linked-list",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "pointer-rewiring",
+    "reverse-sublist",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "reverseKGroup",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Loop: check k nodes, reverse the group, reconnect",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: reverse the first group, recurse on the rest",
+      "time": "O(n)",
+      "space": "O(n / k) stack"
+    }
+  ]
+}

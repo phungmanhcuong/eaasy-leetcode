@@ -1,0 +1,55 @@
+{
+  "id": 28,
+  "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+  "title": "Find the Index of the First Occurrence in a String",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "string-matching",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm",
+    "boyer-moore-string-search-algorithm"
+  ],
+  "patterns": [
+    "string-matching",
+    "kmp",
+    "rolling-hash"
+  ],
+  "signature": {
+    "name": "strStr",
+    "params": [
+      {
+        "name": "haystack",
+        "type": "string"
+      },
+      {
+        "name": "needle",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kmp",
+      "name": "Knuth-Morris-Pratt (failure table)",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    },
+    {
+      "file": "rolling_hash",
+      "name": "Rabin-Karp rolling hash",
+      "time": "O(n + m) expected",
+      "space": "O(1)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Try every start",
+      "time": "O(n * m)",
+      "space": "O(1)"
+    }
+  ]
+}

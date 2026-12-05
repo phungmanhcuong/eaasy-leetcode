@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1, two occurrences", "args": ["sadbutsad", "sad"], "expected": 0},
+    {"name": "example 2, absent", "args": ["leetcode", "leeto"], "expected": -1},
+    {"name": "at the end", "args": ["hello", "llo"], "expected": 2},
+    {"name": "in the middle", "args": ["hello", "ll"], "expected": 2},
+    {"name": "needle longer than haystack", "args": ["a", "ab"], "expected": -1},
+    {"name": "equal strings", "args": ["abc", "abc"], "expected": 0},
+    {"name": "partial match, then the real one (needs the failure table)", "args": ["mississippi", "issip"], "expected": 4},
+    {"name": "repeated prefix", "args": ["aaaaab", "aaab"], "expected": 2},
+    {"name": "almost, never", "args": ["aaaaa", "aab"], "expected": -1},
+    {"name": "one character", "args": ["a", "a"], "expected": 0},
+    {"name": "one character absent", "args": ["abc", "d"], "expected": -1},
+    {"name": "overlapping candidates", "args": ["abababc", "ababc"], "expected": 2},
+    {"name": "last possible start", "args": ["xxxxabc", "abc"], "expected": 4},
+    {"name": "self-overlapping needle", "args": ["aabaaabaaac", "aabaaac"], "expected": 4}
+  ]
+}

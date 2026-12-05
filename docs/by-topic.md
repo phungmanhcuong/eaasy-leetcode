@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[array](#array) (9) · [backtracking](#backtracking) (2) · [binary-search](#binary-search) (1) · [binary-tree](#binary-tree) (2) · [bracket-sequences](#bracket-sequences) (2) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (1) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (3) · [greedy](#greedy) (1) · [hash-table](#hash-table) (6) · [linked-list](#linked-list) (4) · [manacher](#manacher) (1) · [math](#math) (6) · [recursion](#recursion) (3) · [sliding-window](#sliding-window) (1) · [sorting](#sorting) (3) · [stack](#stack) (2) · [string](#string) (11) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (8)
+[array](#array) (11) · [backtracking](#backtracking) (2) · [binary-search](#binary-search) (1) · [binary-tree](#binary-tree) (2) · [bit-manipulation](#bit-manipulation) (1) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (2) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (2) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (3) · [greedy](#greedy) (1) · [hash-table](#hash-table) (6) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (7) · [manacher](#manacher) (1) · [math](#math) (7) · [merge-sort](#merge-sort) (1) · [recursion](#recursion) (5) · [sliding-window](#sliding-window) (1) · [sorting](#sorting) (3) · [stack](#stack) (2) · [string](#string) (12) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (11) · [z-algorithm](#z-algorithm) (1)
 
 ## array
 
@@ -16,6 +16,8 @@ Topics are LeetCode's own tags.
 - 16. [3Sum Closest](../problems/0016-3sum-closest/README.md) (Medium)
 - 18. [4Sum](../problems/0018-4sum/README.md) (Medium)
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
+- 27. [Remove Element](../problems/0027-remove-element/README.md) (Easy)
+- 31. [Next Permutation](../problems/0031-next-permutation/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## backtracking
@@ -31,6 +33,14 @@ Topics are LeetCode's own tags.
 
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
+
+## bit-manipulation
+
+- 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
+
+## boyer-moore-string-search-algorithm
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
 
 ## bracket-sequences
 
@@ -53,6 +63,7 @@ Topics are LeetCode's own tags.
 ## divide-and-conquer
 
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 
 ## doubly-linked-list
 
@@ -77,11 +88,22 @@ Topics are LeetCode's own tags.
 - 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
+## heap-priority-queue
+
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
+
+## knuth-morris-pratt-algorithm
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+
 ## linked-list
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
 - 19. [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) (Medium)
 - 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
+- 24. [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) (Medium)
+- 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## manacher
@@ -95,13 +117,20 @@ Topics are LeetCode's own tags.
 - 9. [Palindrome Number](../problems/0009-palindrome-number/README.md) (Easy)
 - 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
 - 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
+- 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
+
+## merge-sort
+
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 
 ## recursion
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
 - 10. [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) (Hard)
 - 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
+- 24. [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) (Medium)
+- 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
 
 ## sliding-window
 
@@ -131,6 +160,15 @@ Topics are LeetCode's own tags.
 - 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
 - 20. [Valid Parentheses](../problems/0020-valid-parentheses/README.md) (Easy)
 - 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+
+## string-matching
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+
+## tournament-sort
+
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 
 ## tree
 
@@ -150,4 +188,11 @@ Topics are LeetCode's own tags.
 - 18. [4Sum](../problems/0018-4sum/README.md) (Medium)
 - 19. [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) (Medium)
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
+- 27. [Remove Element](../problems/0027-remove-element/README.md) (Easy)
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+- 31. [Next Permutation](../problems/0031-next-permutation/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
+
+## z-algorithm
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)

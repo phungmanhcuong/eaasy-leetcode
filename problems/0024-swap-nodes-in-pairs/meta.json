@@ -1,0 +1,41 @@
+{
+  "id": 24,
+  "slug": "swap-nodes-in-pairs",
+  "title": "Swap Nodes in Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "pointer-rewiring",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "swapPairs",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Loop, rewire two nodes at a time",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: swap the first pair, recurse on the rest",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    }
+  ]
+}

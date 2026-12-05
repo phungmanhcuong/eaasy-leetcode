@@ -2,7 +2,7 @@
 
 # Problems by number
 
-27 problems solved.
+34 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -28,7 +28,14 @@
 | 20 | [Valid Parentheses](../problems/0020-valid-parentheses/README.md) | Easy | Stack of expected closers; Remove inner pairs until nothing changes | local tests only |
 | 21 | [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) | Easy | Loop with a dummy head; Recursion: smaller head, then merge the rest | local tests only |
 | 22 | [Generate Parentheses](../problems/0022-generate-parentheses/README.md) | Medium | Backtracking with open/close counts; Split at the partner of the first bracket | local tests only |
+| 23 | [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) | Hard | Min-heap of the k front nodes; Merge pairs of lists in rounds; Collect all values and sort | local tests only |
+| 24 | [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) | Medium | Loop, rewire two nodes at a time; Recursion: swap the first pair, recurse on the rest | local tests only |
+| 25 | [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) | Hard | Loop: check k nodes, reverse the group, reconnect; Recursion: reverse the first group, recurse on the rest | local tests only |
 | 26 | [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Read pointer and write pointer; General form: keep at most k copies | local tests only |
+| 27 | [Remove Element](../problems/0027-remove-element/README.md) | Easy | Read pointer and write pointer (keeps the order); Overwrite with the last element (order not kept) | local tests only |
+| 28 | [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) | Easy | Knuth-Morris-Pratt (failure table); Rabin-Karp rolling hash; Try every start | local tests only |
+| 29 | [Divide Two Integers](../problems/0029-divide-two-integers/README.md) | Medium | Long division in base 2, highest bit first; Subtract doubled divisors | local tests only |
+| 31 | [Next Permutation](../problems/0031-next-permutation/README.md) | Medium | Find the pivot, swap, reverse the tail | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |

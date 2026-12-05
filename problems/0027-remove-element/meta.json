@@ -1,0 +1,48 @@
+{
+  "id": 27,
+  "slug": "remove-element",
+  "title": "Remove Element",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pointers-read-write",
+    "in-place-compaction"
+  ],
+  "signature": {
+    "name": "removeElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "val",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "output": {
+      "paramindex": 0,
+      "size": "ret"
+    }
+  },
+  "approaches": [
+    {
+      "file": "read_write",
+      "name": "Read pointer and write pointer (keeps the order)",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "swap_with_last",
+      "name": "Overwrite with the last element (order not kept)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 23,
+  "slug": "merge-k-sorted-lists",
+  "title": "Merge k Sorted Lists",
+  "difficulty": "Hard",
+  "topics": [
+    "linked-list",
+    "divide-and-conquer",
+    "heap-priority-queue",
+    "merge-sort",
+    "tournament-sort"
+  ],
+  "patterns": [
+    "heap-k-way-merge",
+    "divide-and-conquer",
+    "merge",
+    "linked-list"
+  ],
+  "signature": {
+    "name": "mergeKLists",
+    "params": [
+      {
+        "name": "lists",
+        "type": "ListNode[]",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_heap",
+      "name": "Min-heap of the k front nodes",
+      "time": "O(N log k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "divide_conquer",
+      "name": "Merge pairs of lists in rounds",
+      "time": "O(N log k)",
+      "space": "O(1) extra"
+    },
+    {
+      "file": "collect_sort",
+      "name": "Collect all values and sort",
+      "time": "O(N log N)",
+      "space": "O(N)"
+    }
+  ]
+}

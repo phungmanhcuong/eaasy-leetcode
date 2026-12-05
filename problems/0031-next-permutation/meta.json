@@ -1,0 +1,38 @@
+{
+  "id": 31,
+  "slug": "next-permutation",
+  "title": "Next Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "permutation-order",
+    "in-place-array",
+    "scan-from-right"
+  ],
+  "signature": {
+    "name": "nextPermutation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "pivot_swap_reverse",
+      "name": "Find the pivot, swap, reverse the tail",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

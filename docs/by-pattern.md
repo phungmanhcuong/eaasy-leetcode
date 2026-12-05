@@ -4,7 +4,7 @@
 
 A pattern is the reusable idea behind a solution. Each problem page explains it under *Background* and *The general form*.
 
-[backtracking](#backtracking) (2) · [bfs-build-up](#bfs-build-up) (1) · [bfs-by-level](#bfs-by-level) (1) · [binary-search-on-partition](#binary-search-on-partition) (1) · [cartesian-product](#cartesian-product) (1) · [catalan-numbers](#catalan-numbers) (1) · [compare-with-neighbour](#compare-with-neighbour) (1) · [cyclic-replacement](#cyclic-replacement) (1) · [design](#design) (1) · [digit-by-digit-arithmetic](#digit-by-digit-arithmetic) (3) · [dummy-head](#dummy-head) (3) · [expand-around-center](#expand-around-center) (1) · [explicit-stack](#explicit-stack) (1) · [fast-slow-gap](#fast-slow-gap) (1) · [greedy-discard](#greedy-discard) (1) · [greedy-largest-first](#greedy-largest-first) (1) · [hash-map-last-seen](#hash-map-last-seen) (1) · [hash-map-lookup](#hash-map-lookup) (1) · [hash-map-plus-linked-list](#hash-map-plus-linked-list) (1) · [in-place-array](#in-place-array) (1) · [in-place-compaction](#in-place-compaction) (1) · [index-arithmetic](#index-arithmetic) (1) · [interval-dp](#interval-dp) (1) · [k-sum](#k-sum) (3) · [k-th-of-two-sorted](#k-th-of-two-sorted) (1) · [linked-list](#linked-list) (3) · [lookup-table](#lookup-table) (2) · [manacher](#manacher) (1) · [matching-pairs](#matching-pairs) (1) · [memoized-recursion](#memoized-recursion) (1) · [merge](#merge) (2) · [morris-traversal](#morris-traversal) (1) · [ordered-map](#ordered-map) (1) · [overflow-check](#overflow-check) (3) · [parsing-state-machine](#parsing-state-machine) (1) · [pruning](#pruning) (1) · [regex](#regex) (1) · [reverse-half](#reverse-half) (1) · [simulation](#simulation) (1) · [skip-duplicates](#skip-duplicates) (2) · [sliding-window](#sliding-window) (1) · [sort-then-two-pointers](#sort-then-two-pointers) (3) · [sorting-extremes](#sorting-extremes) (1) · [stack](#stack) (1) · [three-reversals](#three-reversals) (1) · [tree-recursion-bottom-up](#tree-recursion-bottom-up) (1) · [tree-traversal](#tree-traversal) (1) · [trie](#trie) (1) · [two-pointers](#two-pointers) (1) · [two-pointers-opposite-ends](#two-pointers-opposite-ends) (1) · [two-pointers-read-write](#two-pointers-read-write) (1) · [two-sequence-dp](#two-sequence-dp) (1) · [vertical-scan](#vertical-scan) (1)
+[backtracking](#backtracking) (2) · [bfs-build-up](#bfs-build-up) (1) · [bfs-by-level](#bfs-by-level) (1) · [binary-search-on-partition](#binary-search-on-partition) (1) · [bit-manipulation](#bit-manipulation) (1) · [cartesian-product](#cartesian-product) (1) · [catalan-numbers](#catalan-numbers) (1) · [compare-with-neighbour](#compare-with-neighbour) (1) · [cyclic-replacement](#cyclic-replacement) (1) · [design](#design) (1) · [digit-by-digit-arithmetic](#digit-by-digit-arithmetic) (3) · [divide-and-conquer](#divide-and-conquer) (1) · [doubling](#doubling) (1) · [dummy-head](#dummy-head) (5) · [expand-around-center](#expand-around-center) (1) · [explicit-stack](#explicit-stack) (1) · [fast-slow-gap](#fast-slow-gap) (1) · [greedy-discard](#greedy-discard) (1) · [greedy-largest-first](#greedy-largest-first) (1) · [hash-map-last-seen](#hash-map-last-seen) (1) · [hash-map-lookup](#hash-map-lookup) (1) · [hash-map-plus-linked-list](#hash-map-plus-linked-list) (1) · [heap-k-way-merge](#heap-k-way-merge) (1) · [in-place-array](#in-place-array) (2) · [in-place-compaction](#in-place-compaction) (2) · [index-arithmetic](#index-arithmetic) (1) · [interval-dp](#interval-dp) (1) · [k-sum](#k-sum) (3) · [k-th-of-two-sorted](#k-th-of-two-sorted) (1) · [kmp](#kmp) (1) · [linked-list](#linked-list) (6) · [lookup-table](#lookup-table) (2) · [manacher](#manacher) (1) · [matching-pairs](#matching-pairs) (1) · [memoized-recursion](#memoized-recursion) (1) · [merge](#merge) (3) · [morris-traversal](#morris-traversal) (1) · [ordered-map](#ordered-map) (1) · [overflow-check](#overflow-check) (4) · [parsing-state-machine](#parsing-state-machine) (1) · [permutation-order](#permutation-order) (1) · [pointer-rewiring](#pointer-rewiring) (2) · [pruning](#pruning) (1) · [regex](#regex) (1) · [reverse-half](#reverse-half) (1) · [reverse-sublist](#reverse-sublist) (1) · [rolling-hash](#rolling-hash) (1) · [scan-from-right](#scan-from-right) (1) · [simulation](#simulation) (1) · [skip-duplicates](#skip-duplicates) (2) · [sliding-window](#sliding-window) (1) · [sort-then-two-pointers](#sort-then-two-pointers) (3) · [sorting-extremes](#sorting-extremes) (1) · [stack](#stack) (1) · [string-matching](#string-matching) (1) · [three-reversals](#three-reversals) (1) · [tree-recursion-bottom-up](#tree-recursion-bottom-up) (1) · [tree-traversal](#tree-traversal) (1) · [trie](#trie) (1) · [two-pointers](#two-pointers) (1) · [two-pointers-opposite-ends](#two-pointers-opposite-ends) (1) · [two-pointers-read-write](#two-pointers-read-write) (2) · [two-sequence-dp](#two-sequence-dp) (1) · [vertical-scan](#vertical-scan) (1)
 
 ## backtracking
 
@@ -22,6 +22,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## binary-search-on-partition
 
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
+
+## bit-manipulation
+
+- 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
 
 ## cartesian-product
 
@@ -49,11 +53,21 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 7. [Reverse Integer](../problems/0007-reverse-integer/README.md) (Medium)
 - 9. [Palindrome Number](../problems/0009-palindrome-number/README.md) (Easy)
 
+## divide-and-conquer
+
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
+
+## doubling
+
+- 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
+
 ## dummy-head
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
 - 19. [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) (Medium)
 - 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
+- 24. [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) (Medium)
+- 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
 
 ## expand-around-center
 
@@ -87,13 +101,19 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
+## heap-k-way-merge
+
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
+
 ## in-place-array
 
+- 31. [Next Permutation](../problems/0031-next-permutation/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## in-place-compaction
 
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
+- 27. [Remove Element](../problems/0027-remove-element/README.md) (Easy)
 
 ## index-arithmetic
 
@@ -113,11 +133,18 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
 
+## kmp
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+
 ## linked-list
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
 - 19. [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) (Medium)
 - 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
+- 24. [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) (Medium)
+- 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
 
 ## lookup-table
 
@@ -140,6 +167,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
 - 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
+- 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 
 ## morris-traversal
 
@@ -154,10 +182,20 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 7. [Reverse Integer](../problems/0007-reverse-integer/README.md) (Medium)
 - 8. [String to Integer (atoi)](../problems/0008-string-to-integer-atoi/README.md) (Medium)
 - 18. [4Sum](../problems/0018-4sum/README.md) (Medium)
+- 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
 
 ## parsing-state-machine
 
 - 8. [String to Integer (atoi)](../problems/0008-string-to-integer-atoi/README.md) (Medium)
+
+## permutation-order
+
+- 31. [Next Permutation](../problems/0031-next-permutation/README.md) (Medium)
+
+## pointer-rewiring
+
+- 24. [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) (Medium)
+- 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
 
 ## pruning
 
@@ -170,6 +208,18 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## reverse-half
 
 - 9. [Palindrome Number](../problems/0009-palindrome-number/README.md) (Easy)
+
+## reverse-sublist
+
+- 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
+
+## rolling-hash
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+
+## scan-from-right
+
+- 31. [Next Permutation](../problems/0031-next-permutation/README.md) (Medium)
 
 ## simulation
 
@@ -198,6 +248,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 20. [Valid Parentheses](../problems/0020-valid-parentheses/README.md) (Easy)
 
+## string-matching
+
+- 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
+
 ## three-reversals
 
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
@@ -225,6 +279,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## two-pointers-read-write
 
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
+- 27. [Remove Element](../problems/0027-remove-element/README.md) (Easy)
 
 ## two-sequence-dp
 
