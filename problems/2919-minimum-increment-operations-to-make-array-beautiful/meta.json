@@ -1,0 +1,37 @@
+{
+  "id": 2919,
+  "slug": "minimum-increment-operations-to-make-array-beautiful",
+  "title": "Minimum Increment Operations to Make Array Beautiful",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-last-raised-position"
+  ],
+  "signature": {
+    "name": "minIncrementOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_states",
+      "name": "Every window of 3 needs a number at least k; dp[i] = cheapest cost where nums[i] is raised to k and every window before it is covered; the previous raised number is one of the 3 before it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

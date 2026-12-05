@@ -1,0 +1,37 @@
+{
+  "id": 2918,
+  "slug": "minimum-equal-sum-of-two-arrays-after-replacing-zeros",
+  "title": "Minimum Equal Sum of Two Arrays After Replacing Zeros",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "compare-lowest-totals"
+  ],
+  "signature": {
+    "name": "minSum",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lowest_sums",
+      "name": "Every 0 must become at least 1, so each array's smallest possible sum is its sum plus its number of zeros; an array without zeros cannot grow; the answer is the larger smallest sum if the other array can reach it, else -1",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}

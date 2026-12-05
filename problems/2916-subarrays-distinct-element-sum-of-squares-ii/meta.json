@@ -1,0 +1,35 @@
+{
+  "id": 2916,
+  "slug": "subarrays-distinct-element-sum-of-squares-ii",
+  "title": "Subarrays Distinct Element Sum of Squares II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "segment-tree-range-add"
+  ],
+  "signature": {
+    "name": "sumCounts",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "range_add_tree",
+      "name": "Move the right end; the new value adds 1 to the distinct count of every subarray that starts after its previous copy; a square grows by 2c + 1, so keep the sum of counts over all starts in a segment tree with range add",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

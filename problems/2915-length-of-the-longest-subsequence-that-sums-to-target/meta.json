@@ -1,0 +1,39 @@
+{
+  "id": 2915,
+  "slug": "length-of-the-longest-subsequence-that-sums-to-target",
+  "title": "Length of the Longest Subsequence That Sums to Target",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "0-1-knapsack-max-count"
+  ],
+  "signature": {
+    "name": "lengthOfLongestSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "knapsack_length",
+      "name": "most[s] = the most numbers that add up to exactly s; each number is used at most once, so update sums from high to low",
+      "time": "O(n * target)",
+      "space": "O(target)"
+    }
+  ]
+}

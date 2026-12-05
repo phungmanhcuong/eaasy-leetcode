@@ -1,0 +1,46 @@
+{
+  "id": 2920,
+  "slug": "maximum-points-after-collecting-coins-from-all-nodes",
+  "title": "Maximum Points After Collecting Coins From All Nodes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search",
+    "memoization",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-dp-with-halvings"
+  ],
+  "signature": {
+    "name": "maximumPoints",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "coins"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halving_dp",
+      "name": "Coins are at most 10^4, so after 14 halvings everything is 0; best(node, h) = the most points in a subtree when h halvings already happened above; at each node either take coins / 2^h - k, or take half of that and add one more halving for the subtree",
+      "time": "O(n * 14)",
+      "space": "O(n * 14)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2913,
+  "slug": "subarrays-distinct-element-sum-of-squares-i",
+  "title": "Subarrays Distinct Element Sum of Squares I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "grow-subarrays-with-a-set"
+  ],
+  "signature": {
+    "name": "sumCounts",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "extend_right",
+      "name": "Fix the start, grow the subarray to the right, and keep a set of its values; add the square of the set size for each end",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

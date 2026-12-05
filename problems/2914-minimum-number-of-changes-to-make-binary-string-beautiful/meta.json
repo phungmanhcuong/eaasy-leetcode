@@ -1,0 +1,32 @@
+{
+  "id": 2914,
+  "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+  "title": "Minimum Number of Changes to Make Binary String Beautiful",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "pairs-of-characters"
+  ],
+  "signature": {
+    "name": "minChanges",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_pairs",
+      "name": "A beautiful string can always be cut into pieces of length 2; so look at the pairs (0,1), (2,3), ...; every pair with two different characters needs one change",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

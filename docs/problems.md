@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2197 problems solved.
+2205 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2203,3 +2203,11 @@
 | 2909 | [Minimum Sum of Mountain Triplets II](../problems/2909-minimum-sum-of-mountain-triplets-ii/README.md) | Medium | Try each number as the peak; the best left partner is the smallest number before it and the best right partner is the smallest number after it; keep prefix and suffix minimums | local tests only |
 | 2910 | [Minimum Number of Groups to Create a Valid Assignment](../problems/2910-minimum-number-of-groups-to-create-a-valid-assignment/README.md) | Medium | Count each value; all boxes hold k or k + 1 balls, and k can be at most the smallest count; try k from there downwards; a count c splits into ceil(c / (k + 1)) boxes if that many boxes can hold at least k each | local tests only |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](../problems/2911-minimum-changes-to-make-k-semi-palindromes/README.md) | Hard | First work out, for every substring, the fewest changes that make it a semi-palindrome (try every divisor d of its length); then dp[i][p] = fewest changes to cut the first i letters into p good pieces | local tests only |
+| 2913 | [Subarrays Distinct Element Sum of Squares I](../problems/2913-subarrays-distinct-element-sum-of-squares-i/README.md) | Easy | Fix the start, grow the subarray to the right, and keep a set of its values; add the square of the set size for each end | local tests only |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](../problems/2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | Medium | A beautiful string can always be cut into pieces of length 2; so look at the pairs (0,1), (2,3), ...; every pair with two different characters needs one change | local tests only |
+| 2915 | [Length of the Longest Subsequence That Sums to Target](../problems/2915-length-of-the-longest-subsequence-that-sums-to-target/README.md) | Medium | most[s] = the most numbers that add up to exactly s; each number is used at most once, so update sums from high to low | local tests only |
+| 2916 | [Subarrays Distinct Element Sum of Squares II](../problems/2916-subarrays-distinct-element-sum-of-squares-ii/README.md) | Hard | Move the right end; the new value adds 1 to the distinct count of every subarray that starts after its previous copy; a square grows by 2c + 1, so keep the sum of counts over all starts in a segment tree with range add | local tests only |
+| 2917 | [Find the K-or of an Array](../problems/2917-find-the-k-or-of-an-array/README.md) | Easy | For each bit position, count how many numbers have it; the bit is in the answer if at least k numbers have it | local tests only |
+| 2918 | [Minimum Equal Sum of Two Arrays After Replacing Zeros](../problems/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros/README.md) | Medium | Every 0 must become at least 1, so each array's smallest possible sum is its sum plus its number of zeros; an array without zeros cannot grow; the answer is the larger smallest sum if the other array can reach it, else -1 | local tests only |
+| 2919 | [Minimum Increment Operations to Make Array Beautiful](../problems/2919-minimum-increment-operations-to-make-array-beautiful/README.md) | Medium | Every window of 3 needs a number at least k; dp[i] = cheapest cost where nums[i] is raised to k and every window before it is covered; the previous raised number is one of the 3 before it | local tests only |
+| 2920 | [Maximum Points After Collecting Coins From All Nodes](../problems/2920-maximum-points-after-collecting-coins-from-all-nodes/README.md) | Hard | Coins are at most 10^4, so after 14 halvings everything is 0; best(node, h) = the most points in a subtree when h halvings already happened above; at each node either take coins / 2^h - k, or take half of that and add one more halving for the subtree | local tests only |

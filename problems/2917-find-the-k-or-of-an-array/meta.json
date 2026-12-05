@@ -1,0 +1,37 @@
+{
+  "id": 2917,
+  "slug": "find-the-k-or-of-an-array",
+  "title": "Find the K-or of an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-each-bit"
+  ],
+  "signature": {
+    "name": "findKOr",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_votes",
+      "name": "For each bit position, count how many numbers have it; the bit is in the answer if at least k numbers have it",
+      "time": "O(31 n)",
+      "space": "O(1)"
+    }
+  ]
+}
