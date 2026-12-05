@@ -1,0 +1,37 @@
+{
+  "id": 3271,
+  "slug": "hash-divided-string",
+  "title": "Hash Divided String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "chunks"
+  ],
+  "signature": {
+    "name": "stringHash",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chunk_hash",
+      "name": "Cut the string into pieces of k letters; for each piece add up the letter values (a = 0) and turn the sum mod 26 back into a letter",
+      "time": "O(n)",
+      "space": "O(n / k)"
+    }
+  ]
+}

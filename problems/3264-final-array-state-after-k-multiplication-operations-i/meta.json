@@ -1,0 +1,43 @@
+{
+  "id": 3264,
+  "slug": "final-array-state-after-k-multiplication-operations-i",
+  "title": "Final Array State After K Multiplication Operations I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "min-heap-simulation"
+  ],
+  "signature": {
+    "name": "getFinalState",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "multiplier"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_repeat",
+      "name": "k is small, so just repeat: take the smallest number (the first one on ties) from a heap and multiply it",
+      "time": "O((n + k) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

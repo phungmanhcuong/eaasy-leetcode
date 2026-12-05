@@ -1,0 +1,42 @@
+{
+  "id": 3273,
+  "slug": "minimum-amount-of-damage-dealt-to-bob",
+  "title": "Minimum Amount of Damage Dealt to Bob",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "exchange-argument-sort"
+  ],
+  "signature": {
+    "name": "minDamage",
+    "params": [
+      {
+        "name": "power",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "damage"
+      },
+      {
+        "type": "integer[]",
+        "name": "health"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ratio_order",
+      "name": "Enemy i takes t_i = ceil(health / power) seconds to kill and hurts Bob every second until then; kill first the enemies with the best damage per second of time (sort by t_i / damage_i, compared with cross-multiplication), then add up the damage",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

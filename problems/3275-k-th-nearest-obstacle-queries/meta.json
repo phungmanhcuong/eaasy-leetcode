@@ -1,0 +1,37 @@
+{
+  "id": 3275,
+  "slug": "k-th-nearest-obstacle-queries",
+  "title": "K-th Nearest Obstacle Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "max-heap-of-size-k"
+  ],
+  "signature": {
+    "name": "resultsArray",
+    "params": [
+      {
+        "name": "queries",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "k_closest_heap",
+      "name": "Keep the k smallest distances in a max-heap; each new obstacle goes in, and if there are more than k the biggest is dropped; the top of the heap is the k-th nearest",
+      "time": "O(q log k)",
+      "space": "O(k)"
+    }
+  ]
+}

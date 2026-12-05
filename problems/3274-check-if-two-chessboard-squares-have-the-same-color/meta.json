@@ -1,0 +1,37 @@
+{
+  "id": 3274,
+  "slug": "check-if-two-chessboard-squares-have-the-same-color",
+  "title": "Check if Two Chessboard Squares Have the Same Color",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "parity"
+  ],
+  "signature": {
+    "name": "checkTwoChessboards",
+    "params": [
+      {
+        "name": "coordinate1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "coordinate2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "colour_parity",
+      "name": "A square's colour depends only on whether (column + row) is even or odd; compare that for the two squares",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

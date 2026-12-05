@@ -1,0 +1,44 @@
+{
+  "id": 3261,
+  "slug": "count-substrings-that-satisfy-k-constraint-ii",
+  "title": "Count Substrings That Satisfy K-Constraint II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "window-starts-plus-prefix-sums"
+  ],
+  "signature": {
+    "name": "countKConstraintSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "starts_and_prefix",
+      "name": "For each end i, find the leftmost start that still satisfies the rule (a sliding window); for a query [l, r], ends whose leftmost start is before l contribute i - l + 1, the others contribute their full count, which prefix sums add up; binary search finds where the two parts meet",
+      "time": "O(n + q log n)",
+      "space": "O(n)"
+    }
+  ]
+}

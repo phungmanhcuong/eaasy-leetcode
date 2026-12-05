@@ -1,0 +1,42 @@
+{
+  "id": 3266,
+  "slug": "final-array-state-after-k-multiplication-operations-ii",
+  "title": "Final Array State After K Multiplication Operations II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-then-cycle"
+  ],
+  "signature": {
+    "name": "getFinalState",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "multiplier"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_then_rounds",
+      "name": "Simulate with a heap only until every number is within one multiplication of the largest; from then on the operations go round the numbers in a fixed order, so each gets k / n more, the first k % n get one extra, done with fast powers mod 10^9 + 7",
+      "time": "O(n log n log(max) + n log k)",
+      "space": "O(n)"
+    }
+  ]
+}

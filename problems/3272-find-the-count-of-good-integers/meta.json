@@ -1,0 +1,39 @@
+{
+  "id": 3272,
+  "slug": "find-the-count-of-good-integers",
+  "title": "Find the Count of Good Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "combinatorics",
+    "enumeration"
+  ],
+  "patterns": [
+    "enumerate-palindromes-then-count-arrangements"
+  ],
+  "signature": {
+    "name": "countGoodIntegers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "palindromes_to_multisets",
+      "name": "List every n-digit palindrome (it is fixed by its first half), keep those divisible by k, and remember their digit multisets; for each different multiset, count its arrangements that do not start with 0",
+      "time": "O(10^ceil(n/2) * n)",
+      "space": "O(10^ceil(n/2))"
+    }
+  ]
+}

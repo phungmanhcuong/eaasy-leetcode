@@ -1,0 +1,36 @@
+{
+  "id": 3265,
+  "slug": "count-almost-equal-pairs-i",
+  "title": "Count Almost Equal Pairs I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "generate-variants"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_swap_variants",
+      "name": "Write all numbers with the same number of digits (leading zeros); for each number, list everything one digit swap can make, and count how many earlier numbers are in that list",
+      "time": "O(n * d^2)",
+      "space": "O(n)"
+    }
+  ]
+}

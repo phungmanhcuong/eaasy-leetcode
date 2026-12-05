@@ -1,0 +1,36 @@
+{
+  "id": 3267,
+  "slug": "count-almost-equal-pairs-ii",
+  "title": "Count Almost Equal Pairs II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "generate-variants"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_swap_variants",
+      "name": "Same idea as 3265 with up to two swaps: pad every number to the same width, list everything at most two swaps can make (a few hundred strings), and count the earlier numbers in that list",
+      "time": "O(n * d^4)",
+      "space": "O(n * d^4)"
+    }
+  ]
+}

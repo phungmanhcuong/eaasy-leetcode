@@ -1,0 +1,40 @@
+{
+  "id": 3260,
+  "slug": "find-the-largest-palindrome-divisible-by-k",
+  "title": "Find the Largest Palindrome Divisible by K",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "number-theory"
+  ],
+  "patterns": [
+    "greedy-with-reachable-remainders"
+  ],
+  "signature": {
+    "name": "largestPalindrome",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_digits",
+      "name": "A palindrome is fixed by its first half; each half-digit adds digit x (its weight mod k); first work out which remainders the inner digits can still reach, then pick each digit from the outside in, as big as possible while a total of 0 mod k stays reachable",
+      "time": "O(n * k * 10)",
+      "space": "O(n * k)"
+    }
+  ]
+}

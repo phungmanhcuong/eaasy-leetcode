@@ -1,0 +1,37 @@
+{
+  "id": 3259,
+  "slug": "maximum-energy-boost-from-two-drinks",
+  "title": "Maximum Energy Boost From Two Drinks",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-state-dp"
+  ],
+  "signature": {
+    "name": "maxEnergyBoost",
+    "params": [
+      {
+        "name": "energyDrinkA",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "energyDrinkB"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_drinks",
+      "name": "best_A[i] = most energy if you drink A at hour i; you came from A at hour i - 1, or from B at hour i - 2 (hour i - 1 was spent switching); same for B",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
