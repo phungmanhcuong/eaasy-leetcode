@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["a"], "expected": 5},
+    {"name": "example 2", "args": ["aA1"], "expected": 3},
+    {"name": "example 3, already strong", "args": ["1337C0d3"], "expected": 0},
+    {"name": "empty", "args": [""], "expected": 6},
+    {"name": "two runs, a type missing", "args": ["aaa111"], "expected": 2},
+    {"name": "21 equal letters", "args": ["aaaaaaaaaaaaaaaaaaaaa"], "expected": 7},
+    {"name": "one too long, no runs, one type missing", "args": ["ABABABABABABABABABAB1"], "expected": 2},
+    {"name": "too long with long runs", "args": ["bbaaaaaaaaaaaaaaacccccc"], "expected": 8},
+    {"name": "26 characters with runs of four", "args": ["aaaabbbbccccddeeddeeddeedd"], "expected": 8},
+    {"name": "ten equal digits", "args": ["1111111111"], "expected": 3},
+    {"name": "22 characters, runs of 4, 6 and 6", "args": ["aaaaAAAAAA000000123456"], "expected": 5},
+    {"name": "38 characters", "args": ["FFFFFFFFFFFFFFF11111111111111111111AAA"], "expected": 23},
+    {"name": "23 characters, runs 3, 4, 5", "args": ["A1234567890aaabbbbccccc"], "expected": 4},
+    {"name": "one run of three", "args": ["aaa123"], "expected": 1},
+    {"name": "five characters with a run", "args": ["aaaB1"], "expected": 1},
+    {"name": "three dots", "args": ["..."], "expected": 3},
+    {"name": "22 characters, one run of five at the end", "args": ["1234567890123456Baaaaa"], "expected": 3},
+    {"name": "six equal letters", "args": ["aaaaaa"], "expected": 2},
+    {"name": "exactly 20, strong", "args": ["aA1aA1aA1aA1aA1aA1aA"], "expected": 0},
+    {"name": "five characters, two types missing", "args": ["aaaaa"], "expected": 2}
+  ]
+}

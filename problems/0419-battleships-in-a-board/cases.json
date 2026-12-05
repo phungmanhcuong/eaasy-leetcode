@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["X", ".", ".", "X"], [".", ".", ".", "X"], [".", ".", ".", "X"]]], "expected": 2},
+    {"name": "example 2, empty sea", "args": [[["."]]], "expected": 0},
+    {"name": "one cell ship", "args": [[["X"]]], "expected": 1},
+    {"name": "one horizontal ship", "args": [[["X", "X", "X"]]], "expected": 1},
+    {"name": "one vertical ship", "args": [[["X"], ["X"]]], "expected": 1},
+    {"name": "four single cells in the corners", "args": [[["X", ".", "X"], [".", ".", "."], ["X", ".", "X"]]], "expected": 4},
+    {"name": "horizontal and vertical", "args": [[["X", "X", ".", "X"], [".", ".", ".", "X"], ["X", ".", ".", "."]]], "expected": 3},
+    {"name": "ships touching only diagonally", "args": [[["X", "."], [".", "X"]]], "expected": 2},
+    {"name": "long ships in alternate rows", "args": [[["X", "X", "X", "X"], [".", ".", ".", "."], ["X", "X", "X", "X"]]], "expected": 2},
+    {"name": "empty row", "args": [[[".", ".", "."]]], "expected": 0}
+  ]
+}

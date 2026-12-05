@@ -2,7 +2,7 @@
 
 # Problems by number
 
-323 problems solved.
+333 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -329,3 +329,13 @@
 | 409 | [Longest Palindrome](../problems/0409-longest-palindrome/README.md) | Easy | Use every pair of equal letters, plus one single letter for the centre; Toggle letters in a set: each completed pair adds 2 | local tests only |
 | 410 | [Split Array Largest Sum](../problems/0410-split-array-largest-sum/README.md) | Hard | Binary search on the largest allowed sum, with a greedy count of parts; DP: best[j][i] = smallest largest-sum for the first i numbers in j parts | local tests only |
 | 412 | [Fizz Buzz](../problems/0412-fizz-buzz/README.md) | Easy | Test divisibility by 15, 3 and 5; Build each word by concatenating the parts that apply | local tests only |
+| 413 | [Arithmetic Slices](../problems/0413-arithmetic-slices/README.md) | Medium | Number of arithmetic slices ending at each index: extend the run or reset; Extend from every start while the difference stays the same | local tests only |
+| 414 | [Third Maximum Number](../problems/0414-third-maximum-number/README.md) | Easy | Track the three largest distinct values in one pass; Sort the distinct values | local tests only |
+| 415 | [Add Strings](../problems/0415-add-strings/README.md) | Easy | Add from the last digits with a carry | local tests only |
+| 416 | [Partition Equal Subset Sum](../problems/0416-partition-equal-subset-sum/README.md) | Medium | Subset-sum DP over the reachable totals up to half the sum; The same DP with one big integer as a bitset | local tests only |
+| 417 | [Pacific Atlantic Water Flow](../problems/0417-pacific-atlantic-water-flow/README.md) | Medium | Search uphill from each ocean's border; answer = cells reached from both; The same with breadth-first search | local tests only |
+| 419 | [Battleships in a Board](../problems/0419-battleships-in-a-board/README.md) | Medium | Count only the top-left cell of every ship; Find a ship cell, sink the whole ship, count | local tests only |
+| 420 | [Strong Password Checker](../problems/0420-strong-password-checker/README.md) | Hard | Three length cases; when too long, spend deletions on runs by their length modulo 3 | local tests only |
+| 421 | [Maximum XOR of Two Numbers in an Array](../problems/0421-maximum-xor-of-two-numbers-in-an-array/README.md) | Medium | Decide the answer bit by bit from the top, testing each candidate with a set of prefixes; Binary trie: for each number walk towards the opposite bits | local tests only |
+| 423 | [Reconstruct Original Digits from English](../problems/0423-reconstruct-original-digits-from-english/README.md) | Medium | Count digits by letters that identify them, in an order that peels the words off | local tests only |
+| 424 | [Longest Repeating Character Replacement](../problems/0424-longest-repeating-character-replacement/README.md) | Medium | Sliding window: valid while length - (count of the most frequent letter) <= k; For each letter, the longest window with at most k other letters | local tests only |

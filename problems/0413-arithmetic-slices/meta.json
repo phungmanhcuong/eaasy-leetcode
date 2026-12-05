@@ -1,0 +1,42 @@
+{
+  "id": 413,
+  "slug": "arithmetic-slices",
+  "title": "Arithmetic Slices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "count-subarrays-ending-here",
+    "run-length-counting",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "numberOfArithmeticSlices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_ending_here",
+      "name": "Number of arithmetic slices ending at each index: extend the run or reset",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Extend from every start while the difference stays the same",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

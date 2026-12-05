@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["11", "123"], "expected": "134"},
+    {"name": "example 2", "args": ["456", "77"], "expected": "533"},
+    {"name": "example 3, zeros", "args": ["0", "0"], "expected": "0"},
+    {"name": "a carry creates a new digit", "args": ["9", "1"], "expected": "10"},
+    {"name": "a carry runs through the longer number", "args": ["999", "1"], "expected": "1000"},
+    {"name": "shorter number first", "args": ["1", "999"], "expected": "1000"},
+    {"name": "30 digits each", "args": ["123456789012345678901234567890", "987654321098765432109876543210"], "expected": "1111111110111111111011111111100"},
+    {"name": "zero plus a number", "args": ["0", "5"], "expected": "5"},
+    {"name": "no carry at all", "args": ["1234", "4321"], "expected": "5555"},
+    {"name": "carry in the middle only", "args": ["190", "20"], "expected": "210"},
+    {"name": "beyond 64 bits", "args": ["18446744073709551615", "1"], "expected": "18446744073709551616"}
+  ]
+}

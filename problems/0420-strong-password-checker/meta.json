@@ -1,0 +1,36 @@
+{
+  "id": 420,
+  "slug": "strong-password-checker",
+  "title": "Strong Password Checker",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-case-analysis",
+    "runs-modulo-three",
+    "edit-operations-accounting"
+  ],
+  "signature": {
+    "name": "strongPasswordChecker",
+    "params": [
+      {
+        "name": "password",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_by_length",
+      "name": "Three length cases; when too long, spend deletions on runs by their length modulo 3",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

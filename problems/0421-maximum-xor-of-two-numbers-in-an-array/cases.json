@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 10, 5, 25, 2, 8]], "expected": 28},
+    {"name": "example 2", "args": [[14, 70, 53, 83, 49, 91, 36, 80, 92, 51, 66, 70]], "expected": 127},
+    {"name": "a single zero", "args": [[0]], "expected": 0},
+    {"name": "a single number: only with itself", "args": [[1]], "expected": 0},
+    {"name": "two numbers", "args": [[2, 4]], "expected": 6},
+    {"name": "three numbers", "args": [[8, 10, 2]], "expected": 10},
+    {"name": "largest value against zero", "args": [[2147483647, 0]], "expected": 2147483647},
+    {"name": "equal numbers", "args": [[5, 5]], "expected": 0},
+    {"name": "powers of two", "args": [[1, 2, 4, 8, 16]], "expected": 24},
+    {"name": "the best pair does not contain the maximum", "args": [[7, 8, 6]], "expected": 15},
+    {"name": "all bits complementary", "args": [[1431655765, 715827882]], "expected": 2147483647}
+  ]
+}

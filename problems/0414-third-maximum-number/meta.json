@@ -1,0 +1,41 @@
+{
+  "id": 414,
+  "slug": "third-maximum-number",
+  "title": "Third Maximum Number",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "top-k-with-variables",
+    "distinct-values",
+    "single-pass"
+  ],
+  "signature": {
+    "name": "thirdMax",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_variables",
+      "name": "Track the three largest distinct values in one pass",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sorted_distinct",
+      "name": "Sort the distinct values",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

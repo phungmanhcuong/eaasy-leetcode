@@ -1,0 +1,42 @@
+{
+  "id": 419,
+  "slug": "battleships-in-a-board",
+  "title": "Battleships in a Board",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "count-components-by-a-canonical-cell",
+    "grid-scan",
+    "grid-dfs"
+  ],
+  "signature": {
+    "name": "countBattleships",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_heads",
+      "name": "Count only the top-left cell of every ship",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dfs_sink",
+      "name": "Find a ship cell, sink the whole ship, count",
+      "time": "O(m * n)",
+      "space": "O(ship length) and modifies the board"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ABAB", 2], "expected": 4},
+    {"name": "example 2", "args": ["AABABBA", 1], "expected": 4},
+    {"name": "one letter, no changes", "args": ["A", 0], "expected": 1},
+    {"name": "already uniform", "args": ["AAAA", 0], "expected": 4},
+    {"name": "all different", "args": ["ABCDE", 1], "expected": 2},
+    {"name": "more changes than needed", "args": ["ABBB", 2], "expected": 4},
+    {"name": "change both ends", "args": ["BAAAB", 2], "expected": 5},
+    {"name": "no changes allowed", "args": ["AABA", 0], "expected": 2},
+    {"name": "no changes allowed, run at the end", "args": ["ABAA", 0], "expected": 2},
+    {"name": "long random string", "args": ["KRSCDCSONAJNHLBMDQGIFCPEKPOHQIHLTDIQGEKLRLCQNBOHNDQGHJPNDQPERNFSSSRDEQLFPCCCARFMDLHADJADAGNNSBNCJQOF", 4], "expected": 7},
+    {"name": "k larger than the string", "args": ["ABC", 10], "expected": 3},
+    {"name": "the majority letter changes along the string", "args": ["AAABBBBCC", 2], "expected": 6}
+  ]
+}

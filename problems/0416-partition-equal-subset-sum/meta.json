@@ -1,0 +1,43 @@
+{
+  "id": 416,
+  "slug": "partition-equal-subset-sum",
+  "title": "Partition Equal Subset Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "zero-one-knapsack",
+    "subset-sum",
+    "bitset-dp"
+  ],
+  "signature": {
+    "name": "canPartition",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subset_sum_dp",
+      "name": "Subset-sum DP over the reachable totals up to half the sum",
+      "time": "O(n * sum)",
+      "space": "O(sum)"
+    },
+    {
+      "file": "bitset",
+      "name": "The same DP with one big integer as a bitset",
+      "time": "O(n * sum / word size)",
+      "space": "O(sum)"
+    }
+  ]
+}

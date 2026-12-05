@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["owoztneoer"], "expected": "012"},
+    {"name": "example 2", "args": ["fviefuro"], "expected": "45"},
+    {"name": "zero", "args": ["zero"], "expected": "0"},
+    {"name": "nine, shuffled", "args": ["nnei"], "expected": "9"},
+    {"name": "all ten digits", "args": ["zeroonetwothreefourfivesixseveneightnine"], "expected": "0123456789"},
+    {"name": "three, reversed", "args": ["ereht"], "expected": "3"},
+    {"name": "all ten digits, other order", "args": ["nineeightsevensixfivefourthreetwoonezero"], "expected": "0123456789"},
+    {"name": "a digit twice", "args": ["oneone"], "expected": "11"},
+    {"name": "six", "args": ["xsi"], "expected": "6"},
+    {"name": "seven", "args": ["esnve"], "expected": "7"},
+    {"name": "eight and nine", "args": ["eightnine"], "expected": "89"},
+    {"name": "one, five, seven: no letter is unique at first", "args": ["onefiveseven"], "expected": "157"},
+    {"name": "three nines", "args": ["nineninenine"], "expected": "999"}
+  ]
+}

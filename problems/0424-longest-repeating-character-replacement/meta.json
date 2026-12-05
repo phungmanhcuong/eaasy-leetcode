@@ -1,0 +1,46 @@
+{
+  "id": 424,
+  "slug": "longest-repeating-character-replacement",
+  "title": "Longest Repeating Character Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-longest-valid",
+    "window-with-most-frequent-count",
+    "non-shrinking-window"
+  ],
+  "signature": {
+    "name": "characterReplacement",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_max_count",
+      "name": "Sliding window: valid while length - (count of the most frequent letter) <= k",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "window_per_letter",
+      "name": "For each letter, the longest window with at most k other letters",
+      "time": "O(26 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

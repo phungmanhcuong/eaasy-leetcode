@@ -1,0 +1,36 @@
+{
+  "id": 423,
+  "slug": "reconstruct-original-digits-from-english",
+  "title": "Reconstruct Original Digits from English",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "counting-with-unique-identifiers",
+    "elimination-order",
+    "hash-map-counts"
+  ],
+  "signature": {
+    "name": "originalDigits",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "unique_letters",
+      "name": "Count digits by letters that identify them, in an order that peels the words off",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

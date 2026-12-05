@@ -1,0 +1,40 @@
+{
+  "id": 415,
+  "slug": "add-strings",
+  "title": "Add Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "digit-by-digit-with-carry",
+    "two-pointers-from-the-end",
+    "big-number"
+  ],
+  "signature": {
+    "name": "addStrings",
+    "params": [
+      {
+        "name": "num1",
+        "type": "string"
+      },
+      {
+        "name": "num2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_by_digit",
+      "name": "Add from the last digits with a carry",
+      "time": "O(max(m, n))",
+      "space": "O(max(m, n))"
+    }
+  ]
+}

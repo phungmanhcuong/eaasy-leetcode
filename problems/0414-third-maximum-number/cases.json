@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 2, 1]], "expected": 1},
+    {"name": "example 2, fewer than three distinct: the maximum", "args": [[1, 2]], "expected": 2},
+    {"name": "example 3, duplicates count once", "args": [[2, 2, 3, 1]], "expected": 1},
+    {"name": "two distinct values among three numbers", "args": [[1, 1, 2]], "expected": 2},
+    {"name": "one number", "args": [[5]], "expected": 5},
+    {"name": "duplicates of the maximum", "args": [[1, 2, 2, 5, 3, 5]], "expected": 2},
+    {"name": "the third maximum is the smallest int", "args": [[-2147483648, 1, 2]], "expected": -2147483648},
+    {"name": "smallest int twice, only two distinct values", "args": [[-2147483648, -2147483648, 1]], "expected": 1},
+    {"name": "all equal", "args": [[3, 3, 3]], "expected": 3},
+    {"name": "descending with duplicates", "args": [[5, 5, 4, 4, 3, 3]], "expected": 3},
+    {"name": "negative values", "args": [[-1, -2, -3, -4]], "expected": -3},
+    {"name": "smallest int in the middle", "args": [[1, -2147483648, 2]], "expected": -2147483648}
+  ]
+}

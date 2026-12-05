@@ -1,0 +1,44 @@
+{
+  "id": 417,
+  "slug": "pacific-atlantic-water-flow",
+  "title": "Pacific Atlantic Water Flow",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-search-from-the-border",
+    "reverse-the-flow",
+    "grid-dfs-bfs",
+    "set-intersection"
+  ],
+  "signature": {
+    "name": "pacificAtlantic",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_from_oceans",
+      "name": "Search uphill from each ocean's border; answer = cells reached from both",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "bfs_from_oceans",
+      "name": "The same with breadth-first search",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
