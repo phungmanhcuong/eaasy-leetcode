@@ -26,6 +26,8 @@ All notable changes to this project are documented here. The format follows
 - Problems 1001 to 1200: all 118 free algorithm problems in that range (304 solution files, 1,042 cases):
   bridges by low-link DFS, a segment tree of majority candidates, rolling-hash search, recursive-descent
   parsers, and bounded search on a grid too large to store.
+- Problems 2401 to 2600: all 172 free algorithm problems in that range (344 solution files, 486 cases):
+  segment trees with lazy flips, rerooting, Dijkstra with waiting, and a four-heap bridge simulation.
 - Problems 2201 to 2400: all 155 free algorithm problems in that range (310 solution files, 433 cases):
   segment trees for runs and seat booking, the Z-function, divisor chains by prime exponents, and k-th subset sums with a heap.
 - Problems 2001 to 2200: all 156 free algorithm problems in that range (312 solution files, 497 cases):
