@@ -1,0 +1,36 @@
+{
+  "id": 1072,
+  "slug": "flip-columns-for-maximum-number-of-equal-rows",
+  "title": "Flip Columns For Maximum Number of Equal Rows",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix"
+  ],
+  "patterns": [
+    "canonical-row-pattern",
+    "rows-equal-up-to-complement",
+    "hash-count"
+  ],
+  "signature": {
+    "name": "maxEqualRowsAfterFlips",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "normalise_rows",
+      "name": "Two rows can be made uniform together iff they are equal or complementary: XOR each row with its first cell and count identical patterns",
+      "time": "O(rows * cols)",
+      "space": "O(rows * cols)"
+    }
+  ]
+}

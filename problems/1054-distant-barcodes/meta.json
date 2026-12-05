@@ -1,0 +1,45 @@
+{
+  "id": 1054,
+  "slug": "distant-barcodes",
+  "title": "Distant Barcodes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "counting"
+  ],
+  "patterns": [
+    "fill-even-positions-then-odd",
+    "most-frequent-first",
+    "rearrangement-without-equal-neighbours"
+  ],
+  "signature": {
+    "name": "rearrangeBarcodes",
+    "params": [
+      {
+        "name": "barcodes",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_alternate_slots",
+      "name": "Order the values by decreasing frequency and write them into the indices 0, 2, 4, ... and then 1, 3, 5, ...",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "max_heap_two_at_a_time",
+      "name": "Max-heap of counts: always place the most frequent code that differs from the previous one",
+      "time": "O(n log k)",
+      "space": "O(n)"
+    }
+  ]
+}

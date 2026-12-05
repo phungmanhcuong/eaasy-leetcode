@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, -99, -99, 7, 8, 9, -99, -99, 12, 13, -99, 14], 1], "expected": [1, 2, 3, 4, null, null, 7, 8, 9, null, 14]},
+    {"name": "example 2", "args": [[5, 4, 8, 11, null, 17, 4, 7, 1, null, null, 5, 3], 22], "expected": [5, 4, 8, 11, null, 17, 4, 7, null, null, null, 5]},
+    {"name": "example 3", "args": [[1, 2, -3, -5, null, 4, null], -1], "expected": [1, null, -3, 4]},
+    {"name": "everything is removed", "args": [[1, 2, 3], 10], "expected": []},
+    {"name": "nothing is removed", "args": [[1, 2, 3], 0], "expected": [1, 2, 3]},
+    {"name": "a single node that is sufficient", "args": [[5], 5], "expected": [5]},
+    {"name": "a single node that is not", "args": [[5], 6], "expected": []},
+    {"name": "one branch survives", "args": [[10, 5, 10], 21], "expected": []},
+    {"name": "one branch survives exactly", "args": [[10, 5, 10], 20], "expected": [10, null, 10]},
+    {"name": "a node with one child follows that child", "args": [[1, 2, null, -5, 4], 6], "expected": [1, 2, null, null, 4]}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1073,
+  "slug": "adding-two-negabinary-numbers",
+  "title": "Adding Two Negabinary Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digit-addition-with-signed-carry",
+    "negative-base-arithmetic"
+  ],
+  "signature": {
+    "name": "addNegabinary",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "name": "arr2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_with_carry",
+      "name": "Add digit by digit from the right; the carry into the next (negated) position is -(sum >> 1) and can be -1, 0 or 1",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

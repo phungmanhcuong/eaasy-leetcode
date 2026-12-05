@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["alice is a good girl she is a good student", "a", "good"], "expected": ["girl", "student"]},
+    {"name": "example 2: overlapping matches", "args": ["we will we will rock you", "we", "will"], "expected": ["we", "rock"]},
+    {"name": "no match", "args": ["one two three", "two", "one"], "expected": []},
+    {"name": "the pair at the end has no third word", "args": ["a b a b", "a", "b"], "expected": ["a"]},
+    {"name": "first equals second", "args": ["la la la la", "la", "la"], "expected": ["la", "la"]},
+    {"name": "one word", "args": ["hello", "hello", "hello"], "expected": []},
+    {"name": "partial word matches do not count", "args": ["ab abc d ab c e", "ab", "c"], "expected": ["e"]}
+  ]
+}

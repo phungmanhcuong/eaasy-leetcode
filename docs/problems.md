@@ -2,7 +2,7 @@
 
 # Problems by number
 
-861 problems solved.
+871 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -867,3 +867,13 @@
 | 1049 | [Last Stone Weight II](../problems/1049-last-stone-weight-ii/README.md) | Medium | The result is |sum(A) - sum(B)| for some split into two groups: find the reachable subset sum closest to half of the total | local tests only |
 | 1051 | [Height Checker](../problems/1051-height-checker/README.md) | Easy | Sort a copy and count the positions that differ; Counting sort over the heights 1..100: walk the expected order without building it | local tests only |
 | 1052 | [Grumpy Bookstore Owner](../problems/1052-grumpy-bookstore-owner/README.md) | Medium | Customers already satisfied, plus the window of the given length that recovers the most grumpy-minute customers | local tests only |
+| 1053 | [Previous Permutation With One Swap](../problems/1053-previous-permutation-with-one-swap/README.md) | Medium | Find the rightmost position that can be lowered, swap it with the largest smaller value to its right (the leftmost copy of that value) | local tests only |
+| 1054 | [Distant Barcodes](../problems/1054-distant-barcodes/README.md) | Medium | Order the values by decreasing frequency and write them into the indices 0, 2, 4, ... and then 1, 3, 5, ...; Max-heap of counts: always place the most frequent code that differs from the previous one | local tests only |
+| 1061 | [Lexicographically Smallest Equivalent String](../problems/1061-lexicographically-smallest-equivalent-string/README.md) | Medium | Union the paired letters, always keeping the smaller letter as the root; map every letter of the base string to its root | local tests only |
+| 1071 | [Greatest Common Divisor of Strings](../problems/1071-greatest-common-divisor-of-strings/README.md) | Easy | A common divisor string exists iff s1 + s2 == s2 + s1; then the answer is the prefix of length gcd(len1, len2); Try every common divisor of the two lengths from the largest down and check whether the prefix builds both strings | local tests only |
+| 1072 | [Flip Columns For Maximum Number of Equal Rows](../problems/1072-flip-columns-for-maximum-number-of-equal-rows/README.md) | Medium | Two rows can be made uniform together iff they are equal or complementary: XOR each row with its first cell and count identical patterns | local tests only |
+| 1073 | [Adding Two Negabinary Numbers](../problems/1073-adding-two-negabinary-numbers/README.md) | Medium | Add digit by digit from the right; the carry into the next (negated) position is -(sum >> 1) and can be -1, 0 or 1 | local tests only |
+| 1074 | [Number of Submatrices That Sum to Target](../problems/1074-number-of-submatrices-that-sum-to-target/README.md) | Hard | For every pair of rows compress the strip into column sums and count the subarrays with the target sum using a prefix map | local tests only |
+| 1078 | [Occurrences After Bigram](../problems/1078-occurrences-after-bigram/README.md) | Easy | Split the text into words and report every word that follows the pair (first, second) | local tests only |
+| 1079 | [Letter Tile Possibilities](../problems/1079-letter-tile-possibilities/README.md) | Medium | Backtrack over the counts of each letter: every choice of a next letter is one new sequence plus all its extensions; Generate the arrangements of every length and collect them in a set | local tests only |
+| 1080 | [Insufficient Nodes in Root to Leaf Paths](../problems/1080-insufficient-nodes-in-root-to-leaf-paths/README.md) | Medium | Pass the remaining limit down; a leaf survives if its value reaches it, an inner node survives if at least one child does | local tests only |

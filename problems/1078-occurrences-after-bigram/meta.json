@@ -1,0 +1,41 @@
+{
+  "id": 1078,
+  "slug": "occurrences-after-bigram",
+  "title": "Occurrences After Bigram",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "sliding-window-of-three-words",
+    "tokenise-and-scan"
+  ],
+  "signature": {
+    "name": "findOcurrences",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      },
+      {
+        "name": "first",
+        "type": "string"
+      },
+      {
+        "name": "second",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_word_triples",
+      "name": "Split the text into words and report every word that follows the pair (first, second)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

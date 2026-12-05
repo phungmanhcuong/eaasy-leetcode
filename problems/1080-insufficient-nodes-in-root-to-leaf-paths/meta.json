@@ -1,0 +1,40 @@
+{
+  "id": 1080,
+  "slug": "insufficient-nodes-in-root-to-leaf-paths",
+  "title": "Insufficient Nodes in Root to Leaf Paths",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "post-order-pruning",
+    "pass-the-remaining-limit-down",
+    "delete-nodes-by-returning-null"
+  ],
+  "signature": {
+    "name": "sufficientSubset",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "limit",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prune_post_order",
+      "name": "Pass the remaining limit down; a leaf survives if its value reaches it, an inner node survives if at least one child does",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

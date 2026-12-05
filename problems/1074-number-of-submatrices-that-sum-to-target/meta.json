@@ -1,0 +1,42 @@
+{
+  "id": 1074,
+  "slug": "number-of-submatrices-that-sum-to-target",
+  "title": "Number of Submatrices That Sum to Target",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "fix-two-rows-then-1d-subarray-sum",
+    "prefix-sum-count-map",
+    "dimension-reduction"
+  ],
+  "signature": {
+    "name": "numSubmatrixSumTarget",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "row_pairs_and_prefix_counts",
+      "name": "For every pair of rows compress the strip into column sums and count the subarrays with the target sum using a prefix map",
+      "time": "O(R^2 * C)",
+      "space": "O(C)"
+    }
+  ]
+}

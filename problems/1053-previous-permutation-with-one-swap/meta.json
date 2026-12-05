@@ -1,0 +1,35 @@
+{
+  "id": 1053,
+  "slug": "previous-permutation-with-one-swap",
+  "title": "Previous Permutation With One Swap",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "previous-permutation-with-one-swap",
+    "scan-from-the-right",
+    "leftmost-among-equal-values"
+  ],
+  "signature": {
+    "name": "prevPermOpt1",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rightmost_descent",
+      "name": "Find the rightmost position that can be lowered, swap it with the largest smaller value to its right (the leftmost copy of that value)",
+      "time": "O(n)",
+      "space": "O(n) for the copy"
+    }
+  ]
+}

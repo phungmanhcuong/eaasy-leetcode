@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 1, 0], [1, 1, 1], [0, 1, 0]], 0], "expected": 4},
+    {"name": "example 2", "args": [[[1, -1], [-1, 1]], 0], "expected": 5},
+    {"name": "example 3", "args": [[[904]], 0], "expected": 0},
+    {"name": "one cell equal to the target", "args": [[[7]], 7], "expected": 1},
+    {"name": "all zeros, target zero", "args": [[[0, 0], [0, 0]], 0], "expected": 9},
+    {"name": "one row", "args": [[[1, 2, 3]], 3], "expected": 2},
+    {"name": "one column", "args": [[[1], [2], [3]], 3], "expected": 2},
+    {"name": "negative target", "args": [[[1, -2], [-3, 4]], -2], "expected": 2},
+    {"name": "the whole matrix", "args": [[[1, 2], [3, 4]], 10], "expected": 1}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 1061,
+  "slug": "lexicographically-smallest-equivalent-string",
+  "title": "Lexicographically Smallest Equivalent String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "union-find"
+  ],
+  "patterns": [
+    "union-find-with-smallest-representative",
+    "equivalence-classes-of-letters"
+  ],
+  "signature": {
+    "name": "smallestEquivalentString",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      },
+      {
+        "name": "baseStr",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find_smallest_root",
+      "name": "Union the paired letters, always keeping the smaller letter as the root; map every letter of the base string to its root",
+      "time": "O((n + m) * alpha(26))",
+      "space": "O(1)"
+    }
+  ]
+}

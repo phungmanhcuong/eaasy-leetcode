@@ -36,8 +36,8 @@ window holds `k` stones, `n − k` stones must be moved in, and in general `n �
 **The one exception.** Suppose `n − 1` stones are already consecutive and the remaining stone lies outside,
 more than one free cell away. The window count says 1 move, but the only free cell next to the block is its
 outer end, and a stone placed there would still be an endpoint: not allowed. Two moves are needed: move the
-block's far end stone next to the lone stone's side so that a hole appears, then fill the hole with the lone
-stone.
+block's far end stone to the cell just beyond the free cell next to the block (leaving a hole of one cell),
+then drop the lone stone into the hole. Example `1 2 3 4 10`: `1 → 6`, then `10 → 5`.
 
 ```text
 window with n − 1 stones spanning exactly n − 1 cells  →  2 moves

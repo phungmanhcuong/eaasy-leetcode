@@ -1,0 +1,47 @@
+{
+  "id": 1071,
+  "slug": "greatest-common-divisor-of-strings",
+  "title": "Greatest Common Divisor of Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd-of-lengths",
+    "commuting-strings-test",
+    "euclidean-algorithm-on-strings"
+  ],
+  "signature": {
+    "name": "gcdOfStrings",
+    "params": [
+      {
+        "name": "str1",
+        "type": "string"
+      },
+      {
+        "name": "str2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "concatenation_test_and_gcd",
+      "name": "A common divisor string exists iff s1 + s2 == s2 + s1; then the answer is the prefix of length gcd(len1, len2)",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    },
+    {
+      "file": "try_divisor_lengths",
+      "name": "Try every common divisor of the two lengths from the largest down and check whether the prefix builds both strings",
+      "time": "O((m + n) * d(gcd))",
+      "space": "O(m + n)"
+    }
+  ]
+}

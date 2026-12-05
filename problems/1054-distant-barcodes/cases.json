@@ -1,0 +1,14 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [[1, 1, 1, 2, 2, 2]], "expected": [2, 1, 2, 1, 2, 1]},
+    {"name": "example 2", "args": [[1, 1, 1, 1, 2, 2, 3, 3]], "expected": [1, 3, 1, 3, 1, 2, 1, 2]},
+    {"name": "one barcode", "args": [[7]], "expected": [7]},
+    {"name": "all different", "args": [[1, 2, 3]], "expected": [1, 2, 3]},
+    {"name": "the tightest majority, odd length", "args": [[5, 5, 5, 1, 2]], "expected": [5, 1, 5, 2, 5]},
+    {"name": "half of an even length", "args": [[9, 9, 4, 6]], "expected": [9, 4, 9, 6]},
+    {"name": "two pairs", "args": [[1, 1, 2, 2]], "expected": [1, 2, 1, 2]},
+    {"name": "several frequent values", "args": [[2, 2, 2, 1, 1, 1, 3, 3]], "expected": [2, 1, 2, 1, 2, 3, 1, 3]},
+    {"name": "two values, one extra", "args": [[1, 1, 2]], "expected": [1, 2, 1]}
+  ]
+}

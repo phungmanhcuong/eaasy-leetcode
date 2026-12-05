@@ -1,0 +1,43 @@
+{
+  "id": 1079,
+  "slug": "letter-tile-possibilities",
+  "title": "Letter Tile Possibilities",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "backtracking",
+    "counting"
+  ],
+  "patterns": [
+    "backtracking-over-letter-counts",
+    "permutations-of-a-multiset",
+    "count-without-generating-duplicates"
+  ],
+  "signature": {
+    "name": "numTilePossibilities",
+    "params": [
+      {
+        "name": "tiles",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counts_backtracking",
+      "name": "Backtrack over the counts of each letter: every choice of a next letter is one new sequence plus all its extensions",
+      "time": "O(number of sequences)",
+      "space": "O(n)"
+    },
+    {
+      "file": "set_of_permutations",
+      "name": "Generate the arrangements of every length and collect them in a set",
+      "time": "O(sum of P(n, k) * k)",
+      "space": "O(number of sequences * n)"
+    }
+  ]
+}
