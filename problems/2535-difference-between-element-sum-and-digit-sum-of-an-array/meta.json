@@ -1,0 +1,33 @@
+{
+  "id": 2535,
+  "slug": "difference-between-element-sum-and-digit-sum-of-an-array",
+  "title": "Difference Between Element Sum and Digit Sum of an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "differenceOfSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_both_ways",
+      "name": "Add up the numbers, add up all their digits, and return the difference",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

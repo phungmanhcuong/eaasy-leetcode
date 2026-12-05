@@ -1,0 +1,38 @@
+{
+  "id": 2536,
+  "slug": "increment-submatrices-by-one",
+  "title": "Increment Submatrices by One",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-difference-array"
+  ],
+  "signature": {
+    "name": "rangeAddQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_rows",
+      "name": "For each query, add +1 at the start column and -1 just after the end column in every affected row; a running sum along each row then gives the final grid",
+      "time": "O(q * n + n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

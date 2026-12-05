@@ -1,0 +1,39 @@
+{
+  "id": 2543,
+  "slug": "check-if-point-is-reachable",
+  "title": "Check if Point Is Reachable",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd-invariant"
+  ],
+  "signature": {
+    "name": "isReachable",
+    "params": [
+      {
+        "name": "targetX",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "targetY"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_power_of_two",
+      "name": "Doubling and subtracting can reach (x, y) from (1, 1) exactly when gcd(x, y) is a power of 2",
+      "time": "O(log max)",
+      "space": "O(1)"
+    }
+  ]
+}

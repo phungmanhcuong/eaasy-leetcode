@@ -1,0 +1,37 @@
+{
+  "id": 2546,
+  "slug": "apply-bitwise-operations-to-make-strings-equal",
+  "title": "Apply Bitwise Operations to Make Strings Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "invariant-has-a-one"
+  ],
+  "signature": {
+    "name": "makeStringsEqual",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "both_have_ones",
+      "name": "The operation can move 1s around freely but can never remove the last 1 or create one from all zeros; so it works exactly when both strings contain a 1 or both contain none",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

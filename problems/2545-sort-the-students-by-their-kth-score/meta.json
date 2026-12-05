@@ -1,0 +1,38 @@
+{
+  "id": 2545,
+  "slug": "sort-the-students-by-their-kth-score",
+  "title": "Sort the Students by Their Kth Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "sort-rows-by-a-column"
+  ],
+  "signature": {
+    "name": "sortTheStudents",
+    "params": [
+      {
+        "name": "score",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_column",
+      "name": "Sort the rows by their value in column k, from high to low",
+      "time": "O(m log m)",
+      "space": "O(m)"
+    }
+  ]
+}

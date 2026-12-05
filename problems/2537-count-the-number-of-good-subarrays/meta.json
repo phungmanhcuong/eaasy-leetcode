@@ -1,0 +1,38 @@
+{
+  "id": 2537,
+  "slug": "count-the-number-of-good-subarrays",
+  "title": "Count the Number of Good Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-count-subarrays"
+  ],
+  "signature": {
+    "name": "countGood",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_window",
+      "name": "Adding a copy of x creates as many new equal pairs as copies already in the window; for each left end, extend the right end until there are at least k pairs; then every longer subarray also works",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

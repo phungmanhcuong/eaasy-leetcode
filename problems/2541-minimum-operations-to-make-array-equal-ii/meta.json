@@ -1,0 +1,42 @@
+{
+  "id": 2541,
+  "slug": "minimum-operations-to-make-array-equal-ii",
+  "title": "Minimum Operations to Make Array Equal II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "balance-of-moves"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_k_steps",
+      "name": "Each operation moves k from one number to another; every difference must be a multiple of k, the ups must equal the downs, and the number of operations is the total going up divided by k",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2540,
+  "slug": "minimum-common-value",
+  "title": "Minimum Common Value",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search"
+  ],
+  "patterns": [
+    "two-pointers-on-sorted-arrays"
+  ],
+  "signature": {
+    "name": "getCommon",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_both",
+      "name": "Both arrays are sorted: move forward the pointer at the smaller value; the first equal pair is the smallest common value",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}

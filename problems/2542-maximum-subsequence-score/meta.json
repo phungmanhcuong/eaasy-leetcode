@@ -1,0 +1,43 @@
+{
+  "id": 2542,
+  "slug": "maximum-subsequence-score",
+  "title": "Maximum Subsequence Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-by-one-heap-on-the-other"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_fixed_heap",
+      "name": "Go through the pairs in decreasing order of nums2; the current nums2 is then the minimum of any group chosen so far; keep the k largest nums1 values seen in a min-heap and their sum; score = sum * current nums2",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

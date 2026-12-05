@@ -1,0 +1,32 @@
+{
+  "id": 2544,
+  "slug": "alternating-digit-sum",
+  "title": "Alternating Digit Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "alternateDigitSum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "alternate_signs",
+      "name": "Read the digits from the left; add the first, subtract the second, add the third, and so on",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

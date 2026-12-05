@@ -1,0 +1,42 @@
+{
+  "id": 2532,
+  "slug": "time-to-cross-a-bridge",
+  "title": "Time to Cross a Bridge",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "event-simulation-with-heaps"
+  ],
+  "signature": {
+    "name": "findCrossingTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "time"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_heaps",
+      "name": "Simulate the bridge with four heaps: workers waiting on each side (least efficient first) and workers busy on each side (by finish time); the bridge always lets a right-side worker cross first; jump the clock to the next event when nobody can move",
+      "time": "O((n + k) log k)",
+      "space": "O(k)"
+    }
+  ]
+}

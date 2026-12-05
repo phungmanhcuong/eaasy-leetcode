@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1952 problems solved.
+1964 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1958,3 +1958,15 @@
 | 2529 | [Maximum Count of Positive Integer and Negative Integer](../problems/2529-maximum-count-of-positive-integer-and-negative-integer/README.md) | Easy | The array is sorted: binary search where the non-negative numbers start and where the positive numbers start; compare the two counts | local tests only |
 | 2530 | [Maximal Score After Applying K Operations](../problems/2530-maximal-score-after-applying-k-operations/README.md) | Medium | Each time take the largest number (a max-heap), add it to the score and put back a third of it, rounded up | local tests only |
 | 2531 | [Make Number of Distinct Characters Equal](../problems/2531-make-number-of-distinct-characters-equal/README.md) | Medium | Only which letters are swapped matters; try every letter a from word1 with every letter b from word2 (26 x 26), update the letter counts as if swapped, and compare the numbers of different letters | local tests only |
+| 2532 | [Time to Cross a Bridge](../problems/2532-time-to-cross-a-bridge/README.md) | Hard | Simulate the bridge with four heaps: workers waiting on each side (least efficient first) and workers busy on each side (by finish time); the bridge always lets a right-side worker cross first; jump the clock to the next event when nobody can move | local tests only |
+| 2535 | [Difference Between Element Sum and Digit Sum of an Array](../problems/2535-difference-between-element-sum-and-digit-sum-of-an-array/README.md) | Easy | Add up the numbers, add up all their digits, and return the difference | local tests only |
+| 2536 | [Increment Submatrices by One](../problems/2536-increment-submatrices-by-one/README.md) | Medium | For each query, add +1 at the start column and -1 just after the end column in every affected row; a running sum along each row then gives the final grid | local tests only |
+| 2537 | [Count the Number of Good Subarrays](../problems/2537-count-the-number-of-good-subarrays/README.md) | Medium | Adding a copy of x creates as many new equal pairs as copies already in the window; for each left end, extend the right end until there are at least k pairs; then every longer subarray also works | local tests only |
+| 2538 | [Difference Between Maximum and Minimum Price Sum](../problems/2538-difference-between-maximum-and-minimum-price-sum/README.md) | Hard | The cost of a root is its heaviest path minus the root's own price, so the answer is the heaviest path with one end's price removed; for each node keep the best downward path with and without its far end's price, and combine pairs of children | local tests only |
+| 2540 | [Minimum Common Value](../problems/2540-minimum-common-value/README.md) | Easy | Both arrays are sorted: move forward the pointer at the smaller value; the first equal pair is the smallest common value | local tests only |
+| 2541 | [Minimum Operations to Make Array Equal II](../problems/2541-minimum-operations-to-make-array-equal-ii/README.md) | Medium | Each operation moves k from one number to another; every difference must be a multiple of k, the ups must equal the downs, and the number of operations is the total going up divided by k | local tests only |
+| 2542 | [Maximum Subsequence Score](../problems/2542-maximum-subsequence-score/README.md) | Medium | Go through the pairs in decreasing order of nums2; the current nums2 is then the minimum of any group chosen so far; keep the k largest nums1 values seen in a min-heap and their sum; score = sum * current nums2 | local tests only |
+| 2543 | [Check if Point Is Reachable](../problems/2543-check-if-point-is-reachable/README.md) | Hard | Doubling and subtracting can reach (x, y) from (1, 1) exactly when gcd(x, y) is a power of 2 | local tests only |
+| 2544 | [Alternating Digit Sum](../problems/2544-alternating-digit-sum/README.md) | Easy | Read the digits from the left; add the first, subtract the second, add the third, and so on | local tests only |
+| 2545 | [Sort the Students by Their Kth Score](../problems/2545-sort-the-students-by-their-kth-score/README.md) | Medium | Sort the rows by their value in column k, from high to low | local tests only |
+| 2546 | [Apply Bitwise Operations to Make Strings Equal](../problems/2546-apply-bitwise-operations-to-make-strings-equal/README.md) | Medium | The operation can move 1s around freely but can never remove the last 1 or create one from all zeros; so it works exactly when both strings contain a 1 or both contain none | local tests only |
