@@ -1,0 +1,45 @@
+{
+  "id": 2600,
+  "slug": "k-items-with-the-maximum-sum",
+  "title": "K Items With the Maximum Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy"
+  ],
+  "signature": {
+    "name": "kItemsWithMaximumSum",
+    "params": [
+      {
+        "name": "numOnes",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "numZeros"
+      },
+      {
+        "type": "integer",
+        "name": "numNegOnes"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ones_then_zeros",
+      "name": "Take the 1s first, then the 0s, and only then the -1s",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

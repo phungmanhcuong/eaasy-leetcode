@@ -1,0 +1,36 @@
+{
+  "id": 2593,
+  "slug": "find-score-of-an-array-after-marking-all-elements",
+  "title": "Find Score of an Array After Marking All Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "sort-and-mark"
+  ],
+  "signature": {
+    "name": "findScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_first_marking",
+      "name": "Go through the indexes in order of (value, index); if an index is not marked yet, add its value and mark it and both neighbours",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

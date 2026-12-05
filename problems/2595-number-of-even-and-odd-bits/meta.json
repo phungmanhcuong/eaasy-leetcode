@@ -1,0 +1,32 @@
+{
+  "id": 2595,
+  "slug": "number-of-even-and-odd-bits",
+  "title": "Number of Even and Odd Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bits"
+  ],
+  "signature": {
+    "name": "evenOddBit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bits",
+      "name": "Walk the bits of n from the lowest; count the 1s at even positions and at odd positions separately",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

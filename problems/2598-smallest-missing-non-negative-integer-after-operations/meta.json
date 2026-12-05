@@ -1,0 +1,39 @@
+{
+  "id": 2598,
+  "slug": "smallest-missing-non-negative-integer-after-operations",
+  "title": "Smallest Missing Non-negative Integer After Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "count-by-remainder"
+  ],
+  "signature": {
+    "name": "findSmallestInteger",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "value"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_counts",
+      "name": "Adding or subtracting value keeps a number's remainder mod value, and that is all that matters; count the remainders, then build 0, 1, 2, ... while a number with the needed remainder is still free",
+      "time": "O(n)",
+      "space": "O(value)"
+    }
+  ]
+}

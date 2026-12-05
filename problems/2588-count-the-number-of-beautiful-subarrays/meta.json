@@ -1,0 +1,35 @@
+{
+  "id": 2588,
+  "slug": "count-the-number-of-beautiful-subarrays",
+  "title": "Count the Number of Beautiful Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-xor-count-equal"
+  ],
+  "signature": {
+    "name": "beautifulSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_xor",
+      "name": "A subarray can be cleared exactly when every bit appears an even number of times in it, i.e. its XOR is 0; count pairs of equal prefix XORs",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2587,
+  "slug": "rearrange-array-to-maximize-prefix-score",
+  "title": "Rearrange Array to Maximize Prefix Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "greedy-sort"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_first",
+      "name": "Put the largest numbers first; then every prefix sum is as large as possible, so count the prefix sums that are still positive",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

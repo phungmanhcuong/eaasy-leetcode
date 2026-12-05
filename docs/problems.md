@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2000 problems solved.
+2014 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2006,3 +2006,17 @@
 | 2582 | [Pass the Pillow](../problems/2582-pass-the-pillow/README.md) | Easy | The pillow goes to the end and back every 2(n - 1) seconds; reduce time by that cycle, then it is either still going forward or already coming back | local tests only |
 | 2583 | [Kth Largest Sum in a Binary Tree](../problems/2583-kth-largest-sum-in-a-binary-tree/README.md) | Medium | Add up each level with a level-by-level walk; sort the sums from big to small and return the k-th, or -1 if there are fewer than k levels | local tests only |
 | 2584 | [Split the Array to Make Coprime Products](../problems/2584-split-the-array-to-make-coprime-products/README.md) | Hard | A split after index i works when no prime appears on both sides; record each prime's last index, then walk left to right tracking how far the primes seen so far reach; the first i where that reach is i itself is the answer | local tests only |
+| 2585 | [Number of Ways to Earn Points](../problems/2585-number-of-ways-to-earn-points/README.md) | Hard | ways[t] = ways to score exactly t points; for each question type, try solving 0, 1, ..., count of them (each worth marks), building a new table from the old one | local tests only |
+| 2586 | [Count the Number of Vowel Strings in Range](../problems/2586-count-the-number-of-vowel-strings-in-range/README.md) | Easy | Count the words in the range that start and end with a vowel | local tests only |
+| 2587 | [Rearrange Array to Maximize Prefix Score](../problems/2587-rearrange-array-to-maximize-prefix-score/README.md) | Medium | Put the largest numbers first; then every prefix sum is as large as possible, so count the prefix sums that are still positive | local tests only |
+| 2588 | [Count the Number of Beautiful Subarrays](../problems/2588-count-the-number-of-beautiful-subarrays/README.md) | Medium | A subarray can be cleared exactly when every bit appears an even number of times in it, i.e. its XOR is 0; count pairs of equal prefix XORs | local tests only |
+| 2589 | [Minimum Time to Complete All Tasks](../problems/2589-minimum-time-to-complete-all-tasks/README.md) | Hard | Sort tasks by end time; for each task, count the seconds already switched on in its window, and switch on any missing seconds as late as possible, so later tasks can share them | local tests only |
+| 2591 | [Distribute Money to Maximum Children](../problems/2591-distribute-money-to-maximum-children/README.md) | Easy | Give everyone 1 dollar first; then hand out 7 more to as many children as possible; fix the two bad endings: money left over with everyone at 8, or one child stuck at exactly 4 | local tests only |
+| 2592 | [Maximize Greatness of an Array](../problems/2592-maximize-greatness-of-an-array/README.md) | Medium | Sort; give each number, from the smallest, the smallest number that is still unused and strictly bigger; count how many get one | local tests only |
+| 2593 | [Find Score of an Array After Marking All Elements](../problems/2593-find-score-of-an-array-after-marking-all-elements/README.md) | Medium | Go through the indexes in order of (value, index); if an index is not marked yet, add its value and mark it and both neighbours | local tests only |
+| 2594 | [Minimum Time to Repair Cars](../problems/2594-minimum-time-to-repair-cars/README.md) | Medium | Binary search the time T; a mechanic of rank r repairs n cars in r * n^2 minutes, so in T minutes floor(sqrt(T / r)) cars; T works if all mechanics together reach the number of cars | local tests only |
+| 2595 | [Number of Even and Odd Bits](../problems/2595-number-of-even-and-odd-bits/README.md) | Easy | Walk the bits of n from the lowest; count the 1s at even positions and at odd positions separately | local tests only |
+| 2596 | [Check Knight Tour Configuration](../problems/2596-check-knight-tour-configuration/README.md) | Medium | Record where each step number sits; the tour must start at the top-left, and each next step must be a knight's move away (one coordinate changes by 1, the other by 2) | local tests only |
+| 2597 | [The Number of Beautiful Subsets](../problems/2597-the-number-of-beautiful-subsets/README.md) | Medium | For each number, choose to take it or skip it; take it only if x - k and x + k are not already chosen (keep counts); count the non-empty choices | local tests only |
+| 2598 | [Smallest Missing Non-negative Integer After Operations](../problems/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Medium | Adding or subtracting value keeps a number's remainder mod value, and that is all that matters; count the remainders, then build 0, 1, 2, ... while a number with the needed remainder is still free | local tests only |
+| 2600 | [K Items With the Maximum Sum](../problems/2600-k-items-with-the-maximum-sum/README.md) | Easy | Take the 1s first, then the 0s, and only then the -1s | local tests only |

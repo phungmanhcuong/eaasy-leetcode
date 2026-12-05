@@ -1,0 +1,39 @@
+{
+  "id": 2585,
+  "slug": "number-of-ways-to-earn-points",
+  "title": "Number of Ways to Earn Points",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "multiple-knapsack"
+  ],
+  "patterns": [
+    "bounded-knapsack-count"
+  ],
+  "signature": {
+    "name": "waysToReachTarget",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "types"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bounded_knapsack",
+      "name": "ways[t] = ways to score exactly t points; for each question type, try solving 0, 1, ..., count of them (each worth marks), building a new table from the old one",
+      "time": "O(target * total count)",
+      "space": "O(target)"
+    }
+  ]
+}

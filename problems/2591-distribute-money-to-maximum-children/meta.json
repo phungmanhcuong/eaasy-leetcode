@@ -1,0 +1,37 @@
+{
+  "id": 2591,
+  "slug": "distribute-money-to-maximum-children",
+  "title": "Distribute Money to Maximum Children",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "case-analysis"
+  ],
+  "signature": {
+    "name": "distMoney",
+    "params": [
+      {
+        "name": "money",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "children"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "give_sevens",
+      "name": "Give everyone 1 dollar first; then hand out 7 more to as many children as possible; fix the two bad endings: money left over with everyone at 8, or one child stuck at exactly 4",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

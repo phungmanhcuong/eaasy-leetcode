@@ -1,0 +1,37 @@
+{
+  "id": 2594,
+  "slug": "minimum-time-to-repair-cars",
+  "title": "Minimum Time to Repair Cars",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "repairCars",
+    "params": [
+      {
+        "name": "ranks",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "cars"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_minutes",
+      "name": "Binary search the time T; a mechanic of rank r repairs n cars in r * n^2 minutes, so in T minutes floor(sqrt(T / r)) cars; T works if all mechanics together reach the number of cars",
+      "time": "O(m log(max rank * cars^2))",
+      "space": "O(1)"
+    }
+  ]
+}

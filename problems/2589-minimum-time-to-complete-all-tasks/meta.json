@@ -1,0 +1,36 @@
+{
+  "id": 2589,
+  "slug": "minimum-time-to-complete-all-tasks",
+  "title": "Minimum Time to Complete All Tasks",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "stack",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-as-late-as-possible"
+  ],
+  "signature": {
+    "name": "findMinimumTime",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_late",
+      "name": "Sort tasks by end time; for each task, count the seconds already switched on in its window, and switch on any missing seconds as late as possible, so later tasks can share them",
+      "time": "O(n log n + n * T)",
+      "space": "O(T)"
+    }
+  ]
+}

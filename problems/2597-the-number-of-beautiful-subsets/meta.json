@@ -1,0 +1,42 @@
+{
+  "id": 2597,
+  "slug": "the-number-of-beautiful-subsets",
+  "title": "The Number of Beautiful Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "dynamic-programming",
+    "backtracking",
+    "sorting",
+    "combinatorics"
+  ],
+  "patterns": [
+    "backtracking-with-counts"
+  ],
+  "signature": {
+    "name": "beautifulSubsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "take_or_skip",
+      "name": "For each number, choose to take it or skip it; take it only if x - k and x + k are not already chosen (keep counts); count the non-empty choices",
+      "time": "O(2^n)",
+      "space": "O(n)"
+    }
+  ]
+}

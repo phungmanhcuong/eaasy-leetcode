@@ -1,0 +1,36 @@
+{
+  "id": 2596,
+  "slug": "check-knight-tour-configuration",
+  "title": "Check Knight Tour Configuration",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "check-consecutive-moves"
+  ],
+  "signature": {
+    "name": "checkValidGrid",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_moves",
+      "name": "Record where each step number sits; the tour must start at the top-left, and each next step must be a knight's move away (one coordinate changes by 1, the other by 2)",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}
