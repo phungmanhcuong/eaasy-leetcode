@@ -1,0 +1,38 @@
+{
+  "id": 2706,
+  "slug": "buy-two-chocolates",
+  "title": "Buy Two Chocolates",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "two-smallest"
+  ],
+  "signature": {
+    "name": "buyChoco",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "money"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_cheapest",
+      "name": "Buy the two cheapest chocolates; if they cost more than you have, buy nothing",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 2707,
+  "slug": "extra-characters-in-a-string",
+  "title": "Extra Characters in a String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "trie"
+  ],
+  "patterns": [
+    "dp-over-prefixes"
+  ],
+  "signature": {
+    "name": "minExtraChar",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string[]",
+        "name": "dictionary"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_dp",
+      "name": "best[i] = fewest extra letters in the first i letters: either letter i - 1 is extra (best[i - 1] + 1), or the prefix ends with a dictionary word (best[i - len(word)])",
+      "time": "O(n^2 * L)",
+      "space": "O(n)"
+    }
+  ]
+}

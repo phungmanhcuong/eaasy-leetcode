@@ -1,0 +1,37 @@
+{
+  "id": 2718,
+  "slug": "sum-of-matrix-after-queries",
+  "title": "Sum of Matrix After Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "process-in-reverse"
+  ],
+  "signature": {
+    "name": "matrixSumQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_queries",
+      "name": "Only the last write to each cell counts; go through the queries backwards, and let each row or column fill only the cells not yet claimed by later queries (count the claimed columns or rows)",
+      "time": "O(q)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2065 problems solved.
+2077 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2071,3 +2071,15 @@
 | 2697 | [Lexicographically Smallest Palindrome](../problems/2697-lexicographically-smallest-palindrome/README.md) | Easy | Compare the letters at both ends moving inwards; when they differ, change the larger one to the smaller one (one change per pair, and the smallest result) | local tests only |
 | 2698 | [Find the Punishment Number of an Integer](../problems/2698-find-the-punishment-number-of-an-integer/README.md) | Medium | For each i, try every way to cut the digits of i * i into pieces and see if the pieces can add up to i; if yes, add i * i | local tests only |
 | 2699 | [Modify Graph Edge Weights](../problems/2699-modify-graph-edge-weights/README.md) | Hard | First Dijkstra with every unknown edge set to 1 gives the shortest possible distances; if that is already above target, give up; a second Dijkstra fixes each unknown edge as it is first used, making it just long enough that the path through it reaches the target exactly; unused unknown edges become huge | local tests only |
+| 2706 | [Buy Two Chocolates](../problems/2706-buy-two-chocolates/README.md) | Easy | Buy the two cheapest chocolates; if they cost more than you have, buy nothing | local tests only |
+| 2707 | [Extra Characters in a String](../problems/2707-extra-characters-in-a-string/README.md) | Medium | best[i] = fewest extra letters in the first i letters: either letter i - 1 is extra (best[i - 1] + 1), or the prefix ends with a dictionary word (best[i - len(word)]) | local tests only |
+| 2708 | [Maximum Strength of a Group](../problems/2708-maximum-strength-of-a-group/README.md) | Medium | There are at most 13 numbers, so try every non-empty group and keep the largest product | local tests only |
+| 2709 | [Greatest Common Divisor Traversal](../problems/2709-greatest-common-divisor-traversal/README.md) | Hard | Two numbers are connected when they share a prime factor; join every number with each of its primes in a union-find; every number must end up in one group (a 1 can never connect) | local tests only |
+| 2710 | [Remove Trailing Zeros From a String](../problems/2710-remove-trailing-zeros-from-a-string/README.md) | Easy | Remove '0' characters from the end of the string | local tests only |
+| 2711 | [Difference of Number of Distinct Values on Diagonals](../problems/2711-difference-of-number-of-distinct-values-on-diagonals/README.md) | Medium | For each cell, collect the different values above-left of it on its diagonal and below-right of it, and write the absolute difference of the two counts | local tests only |
+| 2712 | [Minimum Cost to Make All Characters Equal](../problems/2712-minimum-cost-to-make-all-characters-equal/README.md) | Medium | Every place where two neighbouring bits differ must be fixed by one flip that covers it; flipping the prefix up to it costs i, the suffix from it costs n - i; take the cheaper for each boundary | local tests only |
+| 2713 | [Maximum Strictly Increasing Cells in a Matrix](../problems/2713-maximum-strictly-increasing-cells-in-a-matrix/README.md) | Hard | Handle cells from small to large values; a cell's best path is 1 + the best path ending anywhere in its row or column with a smaller value; keep the best per row and per column, updating them only after a whole group of equal values is done | local tests only |
+| 2716 | [Minimize String Length](../problems/2716-minimize-string-length/README.md) | Easy | The operation can remove every copy of a letter except one, and never the last one; so the answer is the number of different letters | local tests only |
+| 2717 | [Semi-Ordered Permutation](../problems/2717-semi-ordered-permutation/README.md) | Easy | Swapping neighbours moves a number one step; 1 must walk to the front and n to the back; if 1 starts after n, their paths cross and one swap does double duty | local tests only |
+| 2718 | [Sum of Matrix After Queries](../problems/2718-sum-of-matrix-after-queries/README.md) | Medium | Only the last write to each cell counts; go through the queries backwards, and let each row or column fill only the cells not yet claimed by later queries (count the claimed columns or rows) | local tests only |
+| 2719 | [Count of Integers](../problems/2719-count-of-integers/README.md) | Hard | Count the numbers up to a bound whose digit sum is in [min_sum, max_sum] with a digit DP (position, digit sum so far, still equal to the bound?); answer = count(num2) - count(num1) + (num1 itself if it qualifies) | local tests only |

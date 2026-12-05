@@ -1,0 +1,33 @@
+{
+  "id": 2716,
+  "slug": "minimize-string-length",
+  "title": "Minimize String Length",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "count-distinct"
+  ],
+  "signature": {
+    "name": "minimizedStringLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_letters",
+      "name": "The operation can remove every copy of a letter except one, and never the last one; so the answer is the number of different letters",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

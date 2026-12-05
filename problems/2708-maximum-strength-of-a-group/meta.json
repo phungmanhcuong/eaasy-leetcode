@@ -1,0 +1,38 @@
+{
+  "id": 2708,
+  "slug": "maximum-strength-of-a-group",
+  "title": "Maximum Strength of a Group",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "greedy",
+    "bit-manipulation",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset"
+  ],
+  "signature": {
+    "name": "maxStrength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_subsets",
+      "name": "There are at most 13 numbers, so try every non-empty group and keep the largest product",
+      "time": "O(2^n * n)",
+      "space": "O(1)"
+    }
+  ]
+}

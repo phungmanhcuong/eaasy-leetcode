@@ -1,0 +1,34 @@
+{
+  "id": 2711,
+  "slug": "difference-of-number-of-distinct-values-on-diagonals",
+  "title": "Difference of Number of Distinct Values on Diagonals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix"
+  ],
+  "patterns": [
+    "walk-each-diagonal"
+  ],
+  "signature": {
+    "name": "differenceOfDistinctValues",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "diagonal_sets",
+      "name": "For each cell, collect the different values above-left of it on its diagonal and below-right of it, and write the absolute difference of the two counts",
+      "time": "O(m * n * min(m, n))",
+      "space": "O(min(m, n))"
+    }
+  ]
+}

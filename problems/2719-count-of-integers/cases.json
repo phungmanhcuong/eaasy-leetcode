@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "1",
+        "12",
+        1,
+        8
+      ],
+      "expected": 11
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "1",
+        "5",
+        1,
+        5
+      ],
+      "expected": 5
+    },
+    {
+      "name": "long numbers",
+      "args": [
+        "1",
+        "1000000000000000000000",
+        1,
+        400
+      ],
+      "expected": 49000
+    }
+  ]
+}

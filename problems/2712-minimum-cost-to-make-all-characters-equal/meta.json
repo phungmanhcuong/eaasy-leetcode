@@ -1,0 +1,34 @@
+{
+  "id": 2712,
+  "slug": "minimum-cost-to-make-all-characters-equal",
+  "title": "Minimum Cost to Make All Characters Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "fix-each-boundary"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cheapest_side",
+      "name": "Every place where two neighbouring bits differ must be fixed by one flip that covers it; flipping the prefix up to it costs i, the suffix from it costs n - i; take the cheaper for each boundary",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

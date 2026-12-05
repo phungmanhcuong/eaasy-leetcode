@@ -1,0 +1,39 @@
+{
+  "id": 2713,
+  "slug": "maximum-strictly-increasing-cells-in-a-matrix",
+  "title": "Maximum Strictly Increasing Cells in a Matrix",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "dynamic-programming",
+    "memoization",
+    "sorting",
+    "matrix",
+    "ordered-set"
+  ],
+  "patterns": [
+    "dp-in-value-order-with-row-and-column-best"
+  ],
+  "signature": {
+    "name": "maxIncreasingCells",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_order_dp",
+      "name": "Handle cells from small to large values; a cell's best path is 1 + the best path ending anywhere in its row or column with a smaller value; keep the best per row and per column, updating them only after a whole group of equal values is done",
+      "time": "O(m * n log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

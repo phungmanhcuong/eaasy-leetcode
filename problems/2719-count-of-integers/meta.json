@@ -1,0 +1,46 @@
+{
+  "id": 2719,
+  "slug": "count-of-integers",
+  "title": "Count of Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "count",
+    "params": [
+      {
+        "name": "num1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "num2"
+      },
+      {
+        "type": "integer",
+        "name": "min_sum"
+      },
+      {
+        "type": "integer",
+        "name": "max_sum"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp",
+      "name": "Count the numbers up to a bound whose digit sum is in [min_sum, max_sum] with a digit DP (position, digit sum so far, still equal to the bound?); answer = count(num2) - count(num1) + (num1 itself if it qualifies)",
+      "time": "O(d * S * 10)",
+      "space": "O(d * S)"
+    }
+  ]
+}

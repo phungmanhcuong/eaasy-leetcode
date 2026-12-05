@@ -1,0 +1,33 @@
+{
+  "id": 2717,
+  "slug": "semi-ordered-permutation",
+  "title": "Semi-Ordered Permutation",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "count-swaps-by-distance"
+  ],
+  "signature": {
+    "name": "semiOrderedPermutation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "move_ends",
+      "name": "Swapping neighbours moves a number one step; 1 must walk to the front and n to the back; if 1 starts after n, their paths cross and one swap does double duty",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

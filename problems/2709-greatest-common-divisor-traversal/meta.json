@@ -1,0 +1,38 @@
+{
+  "id": 2709,
+  "slug": "greatest-common-divisor-traversal",
+  "title": "Greatest Common Divisor Traversal",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "union-find",
+    "number-theory",
+    "prime-factorization",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "union-by-prime-factors"
+  ],
+  "signature": {
+    "name": "canTraverseAllPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_by_primes",
+      "name": "Two numbers are connected when they share a prime factor; join every number with each of its primes in a union-find; every number must end up in one group (a 1 can never connect)",
+      "time": "O(n sqrt(max))",
+      "space": "O(n + primes)"
+    }
+  ]
+}
