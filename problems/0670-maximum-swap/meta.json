@@ -1,0 +1,41 @@
+{
+  "id": 670,
+  "slug": "maximum-swap",
+  "title": "Maximum Swap",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-digit-swap",
+    "last-occurrence-table",
+    "suffix-maximum"
+  ],
+  "signature": {
+    "name": "maximumSwap",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_occurrence",
+      "name": "For the first digit that has a larger digit to its right, swap with the last occurrence of the largest such digit",
+      "time": "O(d)",
+      "space": "O(1)"
+    },
+    {
+      "file": "try_all_swaps",
+      "name": "Try every pair of positions",
+      "time": "O(d^3)",
+      "space": "O(d)"
+    }
+  ]
+}

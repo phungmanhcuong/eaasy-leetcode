@@ -1,0 +1,37 @@
+{
+  "id": 675,
+  "slug": "cut-off-trees-for-golf-event",
+  "title": "Cut Off Trees for Golf Event",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-shortest-path-in-grid",
+    "visit-targets-in-sorted-order",
+    "sum-of-legs"
+  ],
+  "signature": {
+    "name": "cutOffTree",
+    "params": [
+      {
+        "name": "forest",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_between_trees",
+      "name": "Sort the trees by height; add up the BFS distances between consecutive ones",
+      "time": "O((m * n)^2)",
+      "space": "O(m * n)"
+    }
+  ]
+}

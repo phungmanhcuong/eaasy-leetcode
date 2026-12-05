@@ -1,0 +1,47 @@
+{
+  "id": 672,
+  "slug": "bulb-switcher-ii",
+  "title": "Bulb Switcher II",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "state-space-collapse",
+    "parity-of-presses",
+    "periodicity"
+  ],
+  "signature": {
+    "name": "flipLights",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "presses",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "case_analysis",
+      "name": "Only the first three bulbs and min(presses, 3) matter: a table of cases",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "enumerate_button_subsets",
+      "name": "Enumerate the 16 subsets of buttons with the right parity on the first six bulbs",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

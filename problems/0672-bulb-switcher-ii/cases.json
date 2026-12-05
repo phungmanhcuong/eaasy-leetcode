@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1, 1], "expected": 2},
+    {"name": "example 2", "args": [2, 1], "expected": 3},
+    {"name": "example 3", "args": [3, 1], "expected": 4},
+    {"name": "no presses", "args": [1, 0], "expected": 1},
+    {"name": "three bulbs, no presses", "args": [3, 0], "expected": 1},
+    {"name": "two bulbs, two presses", "args": [2, 2], "expected": 4},
+    {"name": "three bulbs, two presses", "args": [3, 2], "expected": 7},
+    {"name": "three bulbs, three presses", "args": [3, 3], "expected": 8},
+    {"name": "largest input", "args": [1000, 1000], "expected": 8},
+    {"name": "one bulb, many presses", "args": [1, 5], "expected": 2},
+    {"name": "four bulbs, one press", "args": [4, 1], "expected": 4},
+    {"name": "six bulbs, two presses", "args": [6, 2], "expected": 7},
+    {"name": "two bulbs, three presses", "args": [2, 3], "expected": 4},
+    {"name": "many bulbs, four presses", "args": [7, 4], "expected": 8}
+  ]
+}

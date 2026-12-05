@@ -1,0 +1,44 @@
+{
+  "id": 678,
+  "slug": "valid-parenthesis-string",
+  "title": "Valid Parenthesis String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "stack",
+    "greedy",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "greedy-range-of-open-counts",
+    "two-stacks-of-indices",
+    "parentheses-with-wildcards"
+  ],
+  "signature": {
+    "name": "checkValidString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "open_count_range",
+      "name": "Track the smallest and largest possible number of open brackets",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "two_stacks",
+      "name": "Stacks of the positions of '(' and of '*'; match ')' first, then pair leftover '(' with later stars",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

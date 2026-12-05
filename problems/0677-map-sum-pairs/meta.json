@@ -1,0 +1,71 @@
+{
+  "id": 677,
+  "slug": "map-sum-pairs",
+  "title": "Map Sum Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "design",
+    "trie"
+  ],
+  "patterns": [
+    "trie-with-aggregates",
+    "delta-update-on-overwrite",
+    "design"
+  ],
+  "signature": {
+    "classname": "MapSum",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "key"
+          },
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "insert"
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "prefix"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        },
+        "name": "sum"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "trie_prefix_sums",
+      "name": "Trie whose nodes store the sum of all values below them; an overwrite adds the difference",
+      "time": "O(L) per operation",
+      "space": "O(total letters)"
+    },
+    {
+      "file": "hash_map_scan",
+      "name": "Hash map of keys; a sum scans every key for the prefix",
+      "time": "insert O(1), sum O(keys * L)",
+      "space": "O(total letters)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["MapSum", "insert", "sum", "insert", "sum"],
+     "args": [[], ["apple", 3], ["ap"], ["app", 2], ["ap"]],
+     "expected": [null, null, 3, null, 5]},
+    {"name": "overwriting a key replaces its value",
+     "ops": ["MapSum", "insert", "sum", "insert", "sum", "sum", "insert", "sum", "sum", "sum"],
+     "args": [[], ["apple", 3], ["ap"], ["apple", 2], ["ap"], ["b"], ["a", 5], ["a"], ["apple"], ["apples"]],
+     "expected": [null, null, 3, null, 2, 0, null, 7, 2, 0]},
+    {"name": "a prefix that is a whole key",
+     "ops": ["MapSum", "insert", "insert", "insert", "sum", "sum", "sum"],
+     "args": [[], ["a", 1], ["ab", 2], ["abc", 3], ["a"], ["ab"], ["abc"]],
+     "expected": [null, null, null, null, 6, 5, 3]},
+    {"name": "keys in different branches",
+     "ops": ["MapSum", "insert", "insert", "sum", "sum", "sum"],
+     "args": [[], ["cat", 10], ["car", 20], ["ca"], ["cat"], ["d"]],
+     "expected": [null, null, null, 30, 10, 0]},
+    {"name": "overwrite with a larger value",
+     "ops": ["MapSum", "insert", "insert", "sum", "insert", "sum"],
+     "args": [[], ["aa", 3], ["a", 2], ["a"], ["aa", 10], ["a"]],
+     "expected": [null, null, null, 5, null, 12]}
+  ]
+}

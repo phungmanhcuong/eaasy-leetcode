@@ -1,0 +1,42 @@
+{
+  "id": 671,
+  "slug": "second-minimum-node-in-a-binary-tree",
+  "title": "Second Minimum Node In a Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-dfs-with-pruning",
+    "use-the-structural-invariant",
+    "second-smallest"
+  ],
+  "signature": {
+    "name": "findSecondMinimumValue",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_pruned",
+      "name": "DFS that stops below any node larger than the root: such a subtree's minimum is its root",
+      "time": "O(n) worst case",
+      "space": "O(h)"
+    },
+    {
+      "file": "collect_values",
+      "name": "Collect the distinct values and take the second smallest",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

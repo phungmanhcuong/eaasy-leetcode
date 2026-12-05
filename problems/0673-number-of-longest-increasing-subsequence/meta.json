@@ -1,0 +1,44 @@
+{
+  "id": 673,
+  "slug": "number-of-longest-increasing-subsequence",
+  "title": "Number of Longest Increasing Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "binary-indexed-tree",
+    "segment-tree",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "lis-dp-with-counts",
+    "fenwick-tree-of-pairs",
+    "count-optimal-solutions"
+  ],
+  "signature": {
+    "name": "findNumberOfLIS",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_length_and_count",
+      "name": "DP with two arrays: the longest length ending at i and the number of such subsequences",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "fenwick_tree",
+      "name": "Fenwick tree over value ranks storing (best length, number of ways)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-501 problems solved.
+511 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -507,3 +507,13 @@
 | 665 | [Non-decreasing Array](../problems/0665-non-decreasing-array/README.md) | Medium | At the first descent, lower the left element if possible, otherwise raise the right one; a second descent fails; Find the first descent and test both ways of repairing it | local tests only |
 | 667 | [Beautiful Arrangement II](../problems/0667-beautiful-arrangement-ii/README.md) | Medium | Interleave 1, k+1, 2, k, ... to make the differences k, k-1, ..., 1; then continue ascending; Ascend first (differences of 1), then zigzag over the last k + 1 numbers | local tests only |
 | 668 | [Kth Smallest Number in Multiplication Table](../problems/0668-kth-smallest-number-in-multiplication-table/README.md) | Hard | Binary search on the value; count the entries <= mid row by row; Merge the m sorted rows with a heap, popping k times | local tests only |
+| 669 | [Trim a Binary Search Tree](../problems/0669-trim-a-binary-search-tree/README.md) | Medium | Recursion that returns the trimmed subtree: a node outside the range is replaced by one of its trimmed sides; Move the root into the range, then repair the left and right borders with loops | local tests only |
+| 670 | [Maximum Swap](../problems/0670-maximum-swap/README.md) | Medium | For the first digit that has a larger digit to its right, swap with the last occurrence of the largest such digit; Try every pair of positions | local tests only |
+| 671 | [Second Minimum Node In a Binary Tree](../problems/0671-second-minimum-node-in-a-binary-tree/README.md) | Easy | DFS that stops below any node larger than the root: such a subtree's minimum is its root; Collect the distinct values and take the second smallest | local tests only |
+| 672 | [Bulb Switcher II](../problems/0672-bulb-switcher-ii/README.md) | Medium | Only the first three bulbs and min(presses, 3) matter: a table of cases; Enumerate the 16 subsets of buttons with the right parity on the first six bulbs | local tests only |
+| 673 | [Number of Longest Increasing Subsequence](../problems/0673-number-of-longest-increasing-subsequence/README.md) | Medium | DP with two arrays: the longest length ending at i and the number of such subsequences; Fenwick tree over value ranks storing (best length, number of ways) | local tests only |
+| 674 | [Longest Continuous Increasing Subsequence](../problems/0674-longest-continuous-increasing-subsequence/README.md) | Easy | Count the length of the current increasing run, resetting when it breaks; Remember where the current run started; the window is [anchor, i] | local tests only |
+| 675 | [Cut Off Trees for Golf Event](../problems/0675-cut-off-trees-for-golf-event/README.md) | Hard | Sort the trees by height; add up the BFS distances between consecutive ones | local tests only |
+| 676 | [Implement Magic Dictionary](../problems/0676-implement-magic-dictionary/README.md) | Medium | Group the words by length; a search counts mismatches against each word of the same length; Index every word under its L patterns with one letter replaced by a wildcard | local tests only |
+| 677 | [Map Sum Pairs](../problems/0677-map-sum-pairs/README.md) | Medium | Trie whose nodes store the sum of all values below them; an overwrite adds the difference; Hash map of keys; a sum scans every key for the prefix | local tests only |
+| 678 | [Valid Parenthesis String](../problems/0678-valid-parenthesis-string/README.md) | Medium | Track the smallest and largest possible number of open brackets; Stacks of the positions of '(' and of '*'; match ')' first, then pair leftover '(' with later stars | local tests only |

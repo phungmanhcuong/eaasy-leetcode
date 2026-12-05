@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["MagicDictionary", "buildDict", "search", "search", "search", "search"],
+     "args": [[], [["hello", "leetcode"]], ["hello"], ["hhllo"], ["hell"], ["leetcoded"]],
+     "expected": [null, null, false, true, false, false]},
+    {"name": "a word of the dictionary that has a neighbour in the dictionary",
+     "ops": ["MagicDictionary", "buildDict", "search", "search", "search", "search"],
+     "args": [[], [["hello", "hallo", "leetcode"]], ["hello"], ["hallo"], ["hullo"], ["hell"]],
+     "expected": [null, null, true, true, true, false]},
+    {"name": "one-letter words",
+     "ops": ["MagicDictionary", "buildDict", "search", "search", "search"],
+     "args": [[], [["a"]], ["a"], ["b"], ["ab"]],
+     "expected": [null, null, false, true, false]},
+    {"name": "two changes are too many",
+     "ops": ["MagicDictionary", "buildDict", "search", "search", "search"],
+     "args": [[], [["abc"]], ["xyc"], ["abx"], ["xbc"]],
+     "expected": [null, null, false, true, true]},
+    {"name": "several words of the same length",
+     "ops": ["MagicDictionary", "buildDict", "search", "search", "search", "search"],
+     "args": [[], [["judge", "judgg", "nudge"]], ["judge"], ["judgg"], ["juggg"], ["fudge"]],
+     "expected": [null, null, true, true, true, true]}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 674,
+  "slug": "longest-continuous-increasing-subsequence",
+  "title": "Longest Continuous Increasing Subsequence",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "run-length-scan",
+    "sliding-window-anchor"
+  ],
+  "signature": {
+    "name": "findLengthOfLCIS",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_counter",
+      "name": "Count the length of the current increasing run, resetting when it breaks",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "window_anchor",
+      "name": "Remember where the current run started; the window is [anchor, i]",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

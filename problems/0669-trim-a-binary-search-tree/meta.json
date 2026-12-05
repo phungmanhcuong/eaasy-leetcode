@@ -1,0 +1,51 @@
+{
+  "id": 669,
+  "slug": "trim-a-binary-search-tree",
+  "title": "Trim a Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-range-pruning",
+    "recursion-returns-new-root",
+    "tree-surgery"
+  ],
+  "signature": {
+    "name": "trimBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "low",
+        "type": "integer"
+      },
+      {
+        "name": "high",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_trim",
+      "name": "Recursion that returns the trimmed subtree: a node outside the range is replaced by one of its trimmed sides",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "iterative_trim",
+      "name": "Move the root into the range, then repair the left and right borders with loops",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["()"], "expected": true},
+    {"name": "example 2", "args": ["(*)"], "expected": true},
+    {"name": "example 3", "args": ["(*))"], "expected": true},
+    {"name": "a lone star", "args": ["*"], "expected": true},
+    {"name": "a lone opening bracket", "args": ["("], "expected": false},
+    {"name": "a lone closing bracket", "args": [")"], "expected": false},
+    {"name": "a star before an opening bracket cannot close it", "args": ["*("], "expected": false},
+    {"name": "a closing bracket first", "args": [")*"], "expected": false},
+    {"name": "star as nothing", "args": ["(*()"], "expected": true},
+    {"name": "too many opening brackets", "args": ["((*"], "expected": false},
+    {"name": "one star closes, one is empty", "args": ["(**"], "expected": true},
+    {"name": "stars before the bracket do not help", "args": ["**("], "expected": false},
+    {"name": "stars as opening brackets", "args": ["**))"], "expected": true},
+    {"name": "a long invalid string", "args": ["(((((*(()((((*((**(((()()*)()()()*((((**)())*)*)))))))(())(()))())((*()()(((()((()*(())*(()**)()(())"], "expected": false},
+    {"name": "balanced with unused stars", "args": ["(*)(*)"], "expected": true}
+  ]
+}
