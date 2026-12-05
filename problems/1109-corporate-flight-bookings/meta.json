@@ -1,0 +1,39 @@
+{
+  "id": 1109,
+  "slug": "corporate-flight-bookings",
+  "title": "Corporate Flight Bookings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array",
+    "range-update-point-query-offline",
+    "prefix-sum"
+  ],
+  "signature": {
+    "name": "corpFlightBookings",
+    "params": [
+      {
+        "name": "bookings",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_array",
+      "name": "Add the seats at the first flight of each booking and subtract them after the last; a prefix sum gives every flight's total",
+      "time": "O(n + bookings)",
+      "space": "O(n)"
+    }
+  ]
+}

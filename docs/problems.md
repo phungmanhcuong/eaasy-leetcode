@@ -2,7 +2,7 @@
 
 # Problems by number
 
-880 problems solved.
+890 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -886,3 +886,13 @@
 | 1094 | [Car Pooling](../problems/1094-car-pooling/README.md) | Medium | Difference array over the stops: add passengers where they board, subtract where they leave, scan the running load; Sort the boarding and leaving events by position (leaving first on ties) and sweep | local tests only |
 | 1095 | [Find in Mountain Array](../problems/1095-find-in-mountain-array/README.md) | Hard | Binary search for the peak, then search the ascending part, then the descending part | local tests only |
 | 1096 | [Brace Expansion II](../problems/1096-brace-expansion-ii/README.md) | Hard | Recursive descent: an expression is a union of terms, a term is a product of factors, a factor is a letter or a braced expression | local tests only |
+| 1103 | [Distribute Candies to People](../problems/1103-distribute-candies-to-people/README.md) | Easy | Hand out 1, 2, 3, ... candies in turn until none are left (the last gift may be smaller) | local tests only |
+| 1104 | [Path In Zigzag Labelled Binary Tree](../problems/1104-path-in-zigzag-labelled-binary-tree/README.md) | Medium | Walk up from the label: the parent in a zigzag tree is the mirror image, within its level, of label / 2 | local tests only |
+| 1105 | [Filling Bookcase Shelves](../problems/1105-filling-bookcase-shelves/README.md) | Medium | DP over prefixes: choose how many of the last books share the final shelf (width permitting); the shelf costs its tallest book | local tests only |
+| 1106 | [Parsing A Boolean Expression](../problems/1106-parsing-a-boolean-expression/README.md) | Hard | Stack: on ')' pop the operands back to '(', apply the operator found below, push the result; Recursive descent with short-circuit-free evaluation: an expression is a literal or op(expr, expr, ...) | local tests only |
+| 1108 | [Defanging an IP Address](../problems/1108-defanging-an-ip-address/README.md) | Easy | Copy the characters, writing [.] for every dot | local tests only |
+| 1109 | [Corporate Flight Bookings](../problems/1109-corporate-flight-bookings/README.md) | Medium | Add the seats at the first flight of each booking and subtract them after the last; a prefix sum gives every flight's total | local tests only |
+| 1110 | [Delete Nodes And Return Forest](../problems/1110-delete-nodes-and-return-forest/README.md) | Medium | Traverse with the parent at hand: a deleted node is cut from its parent, and each surviving child of a deleted node (and the root, if it survives) starts a new tree | local tests only |
+| 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](../problems/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/README.md) | Medium | Assign each bracket to group (its nesting depth mod 2): both groups stay valid and the depth is halved | local tests only |
+| 1122 | [Relative Sort Array](../problems/1122-relative-sort-array/README.md) | Easy | Count the values (0..1000); emit them in the order of arr2, then the rest in ascending order; Sort with the key (rank in arr2, value): elements absent from arr2 get the largest rank | local tests only |
+| 1123 | [Lowest Common Ancestor of Deepest Leaves](../problems/1123-lowest-common-ancestor-of-deepest-leaves/README.md) | Medium | Post-order returning (height, answer of the subtree): equal heights make the node itself the answer, otherwise the deeper side's answer is passed up | local tests only |

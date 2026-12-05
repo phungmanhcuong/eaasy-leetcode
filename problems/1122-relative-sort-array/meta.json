@@ -1,0 +1,49 @@
+{
+  "id": 1122,
+  "slug": "relative-sort-array",
+  "title": "Relative Sort Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting-sort",
+    "quicksort",
+    "bubble-sort"
+  ],
+  "patterns": [
+    "sort-by-rank-in-another-array",
+    "counting-sort-for-small-values",
+    "custom-key"
+  ],
+  "signature": {
+    "name": "relativeSortArray",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr2"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counting_sort",
+      "name": "Count the values (0..1000); emit them in the order of arr2, then the rest in ascending order",
+      "time": "O(n + m + V)",
+      "space": "O(V)"
+    },
+    {
+      "file": "sort_with_rank_key",
+      "name": "Sort with the key (rank in arr2, value): elements absent from arr2 get the largest rank",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

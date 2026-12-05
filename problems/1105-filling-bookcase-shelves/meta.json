@@ -1,0 +1,39 @@
+{
+  "id": 1105,
+  "slug": "filling-bookcase-shelves",
+  "title": "Filling Bookcase Shelves",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "partition-dp-over-prefixes",
+    "last-shelf-enumeration",
+    "running-width-and-height"
+  ],
+  "signature": {
+    "name": "minHeightShelves",
+    "params": [
+      {
+        "name": "books",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "shelfWidth"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_last_shelf",
+      "name": "DP over prefixes: choose how many of the last books share the final shelf (width permitting); the shelf costs its tallest book",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

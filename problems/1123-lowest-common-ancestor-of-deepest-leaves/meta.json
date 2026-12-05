@@ -1,0 +1,41 @@
+{
+  "id": 1123,
+  "slug": "lowest-common-ancestor-of-deepest-leaves",
+  "title": "Lowest Common Ancestor of Deepest Leaves",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree",
+    "binary-lifting",
+    "lowest-common-ancestor",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "post-order-returning-depth-and-candidate",
+    "lowest-common-ancestor",
+    "compare-subtree-heights"
+  ],
+  "signature": {
+    "name": "lcaDeepestLeaves",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "depth_and_lca",
+      "name": "Post-order returning (height, answer of the subtree): equal heights make the node itself the answer, otherwise the deeper side's answer is passed up",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

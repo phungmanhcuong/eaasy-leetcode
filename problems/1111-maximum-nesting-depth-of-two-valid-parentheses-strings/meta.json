@@ -1,0 +1,36 @@
+{
+  "id": 1111,
+  "slug": "maximum-nesting-depth-of-two-valid-parentheses-strings",
+  "title": "Maximum Nesting Depth of Two Valid Parentheses Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "split-by-depth-parity",
+    "nesting-depth-counter",
+    "balance-the-load"
+  ],
+  "signature": {
+    "name": "maxDepthAfterSplit",
+    "params": [
+      {
+        "name": "seq",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "depth_parity",
+      "name": "Assign each bracket to group (its nesting depth mod 2): both groups stay valid and the depth is halved",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

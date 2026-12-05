@@ -1,0 +1,38 @@
+{
+  "id": 1103,
+  "slug": "distribute-candies-to-people",
+  "title": "Distribute Candies to People",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "round-robin-simulation",
+    "arithmetic-progression-of-gifts"
+  ],
+  "signature": {
+    "name": "distributeCandies",
+    "params": [
+      {
+        "name": "candies",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "num_people"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate",
+      "name": "Hand out 1, 2, 3, ... candies in turn until none are left (the last gift may be smaller)",
+      "time": "O(sqrt(candies))",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

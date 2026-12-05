@@ -1,0 +1,42 @@
+{
+  "id": 1106,
+  "slug": "parsing-a-boolean-expression",
+  "title": "Parsing A Boolean Expression",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "stack-evaluation-of-prefix-expressions",
+    "recursive-descent-parsing",
+    "boolean-operators"
+  ],
+  "signature": {
+    "name": "parseBoolExpr",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_evaluate",
+      "name": "Stack: on ')' pop the operands back to '(', apply the operator found below, push the result",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "recursive_descent",
+      "name": "Recursive descent with short-circuit-free evaluation: an expression is a literal or op(expr, expr, ...)",
+      "time": "O(n)",
+      "space": "O(depth)"
+    }
+  ]
+}

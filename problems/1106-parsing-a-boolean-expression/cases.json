@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["&(|(f))"], "expected": false},
+    {"name": "example 2", "args": ["|(f,f,f,t)"], "expected": true},
+    {"name": "example 3", "args": ["!(&(f,t))"], "expected": true},
+    {"name": "literal true", "args": ["t"], "expected": true},
+    {"name": "literal false", "args": ["f"], "expected": false},
+    {"name": "not true", "args": ["!(t)"], "expected": false},
+    {"name": "and of all true", "args": ["&(t,t,t)"], "expected": true},
+    {"name": "nested", "args": ["|(&(t,f,t),!(t))"], "expected": false},
+    {"name": "deeply nested", "args": ["!(&(!(t),&(f),|(f)))"], "expected": true},
+    {"name": "mixed operands", "args": ["&(t,|(f,t),!(f))"], "expected": true}
+  ]
+}

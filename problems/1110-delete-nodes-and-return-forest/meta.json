@@ -1,0 +1,43 @@
+{
+  "id": 1110,
+  "slug": "delete-nodes-and-return-forest",
+  "title": "Delete Nodes And Return Forest",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "delete-nodes-and-collect-roots",
+    "parent-aware-traversal",
+    "tree-to-forest"
+  ],
+  "signature": {
+    "name": "delNodes",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer[]",
+        "name": "to_delete"
+      }
+    ],
+    "return": {
+      "type": "list<TreeNode>"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "traverse_with_parent",
+      "name": "Traverse with the parent at hand: a deleted node is cut from its parent, and each surviving child of a deleted node (and the root, if it survives) starts a new tree",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
