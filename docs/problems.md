@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1033 problems solved.
+1047 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1039,3 +1039,17 @@
 | 1347 | [Minimum Number of Steps to Make Two Strings Anagram](../problems/1347-minimum-number-of-steps-to-make-two-strings-anagram/README.md) | Medium | Count letters of s minus letters of t; the sum of the positive differences is the number of letters to change | local tests only |
 | 1348 | [Tweet Counts Per Frequency](../problems/1348-tweet-counts-per-frequency/README.md) | Medium | Keep each tweet name's times; for a query, cut the range into chunks and count the times falling in each chunk | local tests only |
 | 1349 | [Maximum Students Taking Exam](../problems/1349-maximum-students-taking-exam/README.md) | Hard | Each row's seating is a bitmask; DP over rows keeps the best total for each mask, checking seats, neighbours in the row, and the diagonals to the row above | local tests only |
+| 1351 | [Count Negative Numbers in a Sorted Matrix](../problems/1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy | Start at the bottom-left; move up when you see a negative (the rest of that row is negative too), right otherwise | local tests only |
+| 1352 | [Product of the Last K Numbers](../problems/1352-product-of-the-last-k-numbers/README.md) | Medium | Keep prefix products since the last zero; the product of the last k numbers is a division of two prefixes, or 0 if a zero is among them | local tests only |
+| 1353 | [Maximum Number of Events That Can Be Attended](../problems/1353-maximum-number-of-events-that-can-be-attended/README.md) | Medium | Go day by day; add events that start today to a min-heap of end days, drop expired ones, attend the one ending soonest | local tests only |
+| 1354 | [Construct Target Array With Multiple Sums](../problems/1354-construct-target-array-with-multiple-sums/README.md) | Hard | Undo the steps from the target: the largest value was made last, so replace it by (largest - rest), using modulo to skip repeats | local tests only |
+| 1356 | [Sort Integers by The Number of 1 Bits](../problems/1356-sort-integers-by-the-number-of-1-bits/README.md) | Easy | Sort by (number of 1 bits, value) | local tests only |
+| 1357 | [Apply Discount Every n Orders](../problems/1357-apply-discount-every-n-orders/README.md) | Medium | Map product id to price; count customers and apply the discount on every n-th bill | local tests only |
+| 1358 | [Number of Substrings Containing All Three Characters](../problems/1358-number-of-substrings-containing-all-three-characters/README.md) | Medium | For each end position, every start up to the smallest last-seen position of a, b, c gives a valid substring | local tests only |
+| 1359 | [Count All Valid Pickup and Delivery Options](../problems/1359-count-all-valid-pickup-and-delivery-options/README.md) | Hard | Adding order i to a valid sequence of 2(i-1) events: the pair can be placed in (2i-1) * 2i / 2 ways | local tests only |
+| 1360 | [Number of Days Between Two Dates](../problems/1360-number-of-days-between-two-dates/README.md) | Easy | Turn each date into the number of days since 1 January 1971 and subtract | local tests only |
+| 1361 | [Validate Binary Tree Nodes](../problems/1361-validate-binary-tree-nodes/README.md) | Medium | Every node may have at most one parent; exactly one node has none (the root); from the root all n nodes must be reachable | local tests only |
+| 1362 | [Closest Divisors](../problems/1362-closest-divisors/README.md) | Medium | For num + 1 and num + 2, walk down from the square root to the first divisor; keep the closer pair | local tests only |
+| 1363 | [Largest Multiple of Three](../problems/1363-largest-multiple-of-three/README.md) | Hard | Count the digits; if the digit sum leaves remainder r, remove one digit with remainder r or else two with remainder 3 - r (smallest first); print the rest from 9 down | local tests only |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](../problems/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | Easy | Count each value (0..100); the number of smaller values is the sum of the counts below | local tests only |
+| 1366 | [Rank Teams by Votes](../problems/1366-rank-teams-by-votes/README.md) | Medium | For each team count its votes at every rank; sort teams by those counts (more first, rank by rank), then by letter | local tests only |

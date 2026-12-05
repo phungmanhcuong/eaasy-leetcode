@@ -1,0 +1,11 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [8], "expected": [3, 3]},
+    {"name": "example 2", "args": [123], "expected": [5, 25]},
+    {"name": "example 3", "args": [999], "expected": [40, 25]},
+    {"name": "one", "args": [1], "expected": [1, 2]},
+    {"name": "two", "args": [2], "expected": [2, 2]},
+    {"name": "prime plus one", "args": [12], "expected": [2, 7]}
+  ]
+}

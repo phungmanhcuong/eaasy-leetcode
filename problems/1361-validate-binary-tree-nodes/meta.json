@@ -1,0 +1,46 @@
+{
+  "id": 1361,
+  "slug": "validate-binary-tree-nodes",
+  "title": "Validate Binary Tree Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-validity-by-indegree-and-connectivity"
+  ],
+  "signature": {
+    "name": "validateBinaryTreeNodes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "leftChild"
+      },
+      {
+        "type": "integer[]",
+        "name": "rightChild"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "one_root_and_connected",
+      "name": "Every node may have at most one parent; exactly one node has none (the root); from the root all n nodes must be reachable",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

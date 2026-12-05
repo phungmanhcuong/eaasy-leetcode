@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["ABC", "ACB", "ABC", "ACB", "ACB"]], "expected": "ACB"},
+    {"name": "example 2", "args": [["WXYZ", "XYZW"]], "expected": "XWYZ"},
+    {"name": "example 3: one voter", "args": [["ZMNAGUEDSJYLBOPHRQICWFXTVK"]], "expected": "ZMNAGUEDSJYLBOPHRQICWFXTVK"},
+    {"name": "all tied: alphabetical", "args": [["BCA", "CAB", "ABC"]], "expected": "ABC"},
+    {"name": "tie on first place, second place decides", "args": [["AB", "BA", "AB"]], "expected": "AB"},
+    {"name": "one team", "args": [["M", "M"]], "expected": "M"}
+  ]
+}

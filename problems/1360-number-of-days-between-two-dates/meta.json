@@ -1,0 +1,38 @@
+{
+  "id": 1360,
+  "slug": "number-of-days-between-two-dates",
+  "title": "Number of Days Between Two Dates",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "days-since-a-fixed-date",
+    "leap-year-rule"
+  ],
+  "signature": {
+    "name": "daysBetweenDates",
+    "params": [
+      {
+        "name": "date1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "date2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "days_since_1971",
+      "name": "Turn each date into the number of days since 1 January 1971 and subtract",
+      "time": "O(years)",
+      "space": "O(1)"
+    }
+  ]
+}

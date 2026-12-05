@@ -1,0 +1,34 @@
+{
+  "id": 1362,
+  "slug": "closest-divisors",
+  "title": "Closest Divisors",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "prime-factorization"
+  ],
+  "patterns": [
+    "search-divisors-near-the-square-root"
+  ],
+  "signature": {
+    "name": "closestDivisors",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "from_square_root_down",
+      "name": "For num + 1 and num + 2, walk down from the square root to the first divisor; keep the closer pair",
+      "time": "O(sqrt(num))",
+      "space": "O(1)"
+    }
+  ]
+}

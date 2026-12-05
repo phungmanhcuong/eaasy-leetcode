@@ -1,0 +1,35 @@
+{
+  "id": 1365,
+  "slug": "how-many-numbers-are-smaller-than-the-current-number",
+  "title": "How Many Numbers Are Smaller Than the Current Number",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting-sort"
+  ],
+  "patterns": [
+    "counting-sort-prefix-counts"
+  ],
+  "signature": {
+    "name": "smallerNumbersThanCurrent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_counts",
+      "name": "Count each value (0..100); the number of smaller values is the sum of the counts below",
+      "time": "O(n + 101)",
+      "space": "O(101)"
+    }
+  ]
+}

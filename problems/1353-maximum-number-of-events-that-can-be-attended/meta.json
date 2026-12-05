@@ -1,0 +1,36 @@
+{
+  "id": 1353,
+  "slug": "maximum-number-of-events-that-can-be-attended",
+  "title": "Maximum Number of Events That Can Be Attended",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sweep-days-with-a-min-heap-of-end-days",
+    "earliest-deadline-first"
+  ],
+  "signature": {
+    "name": "maxEvents",
+    "params": [
+      {
+        "name": "events",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_of_end_days",
+      "name": "Go day by day; add events that start today to a min-heap of end days, drop expired ones, attend the one ending soonest",
+      "time": "O((n + D) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

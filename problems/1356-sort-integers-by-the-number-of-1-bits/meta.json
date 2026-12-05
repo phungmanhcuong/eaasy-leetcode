@@ -1,0 +1,36 @@
+{
+  "id": 1356,
+  "slug": "sort-integers-by-the-number-of-1-bits",
+  "title": "Sort Integers by The Number of 1 Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "sort-by-two-keys",
+    "popcount"
+  ],
+  "signature": {
+    "name": "sortByBits",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_bits",
+      "name": "Sort by (number of 1 bits, value)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

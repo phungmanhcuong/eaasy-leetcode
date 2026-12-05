@@ -1,0 +1,69 @@
+{
+  "id": 1357,
+  "slug": "apply-discount-every-n-orders",
+  "title": "Apply Discount Every n Orders",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "design"
+  ],
+  "patterns": [
+    "counter-in-a-design-class",
+    "price-lookup-map"
+  ],
+  "signature": {
+    "classname": "Cashier",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        },
+        {
+          "name": "discount",
+          "type": "integer"
+        },
+        {
+          "name": "products",
+          "type": "integer[]"
+        },
+        {
+          "name": "prices",
+          "type": "integer[]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer[]",
+            "name": "product"
+          },
+          {
+            "type": "integer[]",
+            "name": "amount"
+          }
+        ],
+        "name": "getBill",
+        "return": {
+          "type": "double"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "counter_and_map",
+      "name": "Map product id to price; count customers and apply the discount on every n-th bill",
+      "time": "O(items) per bill",
+      "space": "O(products)"
+    }
+  ]
+}

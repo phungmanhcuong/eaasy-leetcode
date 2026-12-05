@@ -1,0 +1,38 @@
+{
+  "id": 1363,
+  "slug": "largest-multiple-of-three",
+  "title": "Largest Multiple of Three",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "digit-sum-mod-3",
+    "remove-the-fewest-smallest-digits",
+    "counting-sort-of-digits"
+  ],
+  "signature": {
+    "name": "largestMultipleOfThree",
+    "params": [
+      {
+        "name": "digits",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_digits_by_remainder",
+      "name": "Count the digits; if the digit sum leaves remainder r, remove one digit with remainder r or else two with remainder 3 - r (smallest first); print the rest from 9 down",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcabc"], "expected": 10},
+    {"name": "example 2", "args": ["aaacb"], "expected": 3},
+    {"name": "example 3", "args": ["abc"], "expected": 1},
+    {"name": "a letter missing", "args": ["aabb"], "expected": 0},
+    {"name": "repeated letters before c", "args": ["aabbc"], "expected": 2},
+    {"name": "c at the start", "args": ["cab"], "expected": 1}
+  ]
+}

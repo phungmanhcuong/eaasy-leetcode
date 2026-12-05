@@ -1,0 +1,35 @@
+{
+  "id": 1354,
+  "slug": "construct-target-array-with-multiple-sums",
+  "title": "Construct Target Array With Multiple Sums",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "work-backwards-from-the-target",
+    "max-heap",
+    "modulo-to-skip-repeated-steps"
+  ],
+  "signature": {
+    "name": "isPossible",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_with_heap",
+      "name": "Undo the steps from the target: the largest value was made last, so replace it by (largest - rest), using modulo to skip repeats",
+      "time": "O(n log n log(max))",
+      "space": "O(n)"
+    }
+  ]
+}

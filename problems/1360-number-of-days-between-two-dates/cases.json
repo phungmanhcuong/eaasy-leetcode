@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["2019-06-29", "2019-06-30"], "expected": 1},
+    {"name": "example 2", "args": ["2020-01-15", "2019-12-31"], "expected": 15},
+    {"name": "same day", "args": ["2000-05-05", "2000-05-05"], "expected": 0},
+    {"name": "over a leap day", "args": ["2020-02-28", "2020-03-01"], "expected": 2},
+    {"name": "over a non-leap century", "args": ["2100-02-28", "2100-03-01"], "expected": 1},
+    {"name": "far apart", "args": ["1971-01-01", "2100-12-31"], "expected": 47481}
+  ]
+}

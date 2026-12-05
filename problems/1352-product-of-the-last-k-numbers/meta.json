@@ -1,0 +1,62 @@
+{
+  "id": 1352,
+  "slug": "product-of-the-last-k-numbers",
+  "title": "Product of the Last K Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "design",
+    "data-stream",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-products",
+    "reset-on-zero",
+    "design"
+  ],
+  "signature": {
+    "classname": "ProductOfNumbers",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "k"
+          }
+        ],
+        "name": "getProduct",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "prefix_products",
+      "name": "Keep prefix products since the last zero; the product of the last k numbers is a division of two prefixes, or 0 if a zero is among them",
+      "time": "O(1) per call",
+      "space": "O(n)"
+    }
+  ]
+}

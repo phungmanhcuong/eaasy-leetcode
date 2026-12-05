@@ -1,0 +1,35 @@
+{
+  "id": 1358,
+  "slug": "number-of-substrings-containing-all-three-characters",
+  "title": "Number of Substrings Containing All Three Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-count-all-starts",
+    "last-seen-positions"
+  ],
+  "signature": {
+    "name": "numberOfSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_positions",
+      "name": "For each end position, every start up to the smallest last-seen position of a, b, c gives a valid substring",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
