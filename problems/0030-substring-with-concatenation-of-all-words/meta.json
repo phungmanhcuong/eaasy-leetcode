@@ -1,0 +1,46 @@
+{
+  "id": 30,
+  "slug": "substring-with-concatenation-of-all-words",
+  "title": "Substring with Concatenation of All Words",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window",
+    "hash-map-counts",
+    "fixed-size-tokens"
+  ],
+  "signature": {
+    "name": "findSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_per_offset",
+      "name": "Sliding window over words, one pass per offset",
+      "time": "O(n * L)",
+      "space": "O(m * L)"
+    },
+    {
+      "file": "check_every_start",
+      "name": "Count the words at every start",
+      "time": "O(n * m * L)",
+      "space": "O(m * L)"
+    }
+  ]
+}

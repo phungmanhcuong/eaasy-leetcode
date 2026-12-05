@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [4], "expected": "1211"},
+    {"name": "example 2, the base case", "args": [1], "expected": "1"},
+    {"name": "second term", "args": [2], "expected": "11"},
+    {"name": "third term", "args": [3], "expected": "21"},
+    {"name": "fifth term", "args": [5], "expected": "111221"},
+    {"name": "sixth term", "args": [6], "expected": "312211"},
+    {"name": "seventh term", "args": [7], "expected": "13112221"},
+    {"name": "tenth term", "args": [10], "expected": "13211311123113112211"}
+  ]
+}

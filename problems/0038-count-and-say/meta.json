@@ -1,0 +1,40 @@
+{
+  "id": 38,
+  "slug": "count-and-say",
+  "title": "Count and Say",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "run-length-encoding",
+    "simulation",
+    "group-consecutive"
+  ],
+  "signature": {
+    "name": "countAndSay",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Build term after term by grouping runs",
+      "time": "O(total length of the terms)",
+      "space": "O(length of the last term)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion on the previous term",
+      "time": "O(total length of the terms)",
+      "space": "O(n) stack plus the terms"
+    }
+  ]
+}

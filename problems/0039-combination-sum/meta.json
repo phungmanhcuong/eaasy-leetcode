@@ -1,0 +1,47 @@
+{
+  "id": 39,
+  "slug": "combination-sum",
+  "title": "Combination Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "combinations-with-reuse",
+    "pruning",
+    "unbounded-knapsack"
+  ],
+  "signature": {
+    "name": "combinationSum",
+    "params": [
+      {
+        "name": "candidates",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Backtracking over sorted candidates with a start index",
+      "time": "O(number of nodes in the search tree)",
+      "space": "O(target / min) depth"
+    },
+    {
+      "file": "dp_build_lists",
+      "name": "Table of combinations per sum (unbounded knapsack)",
+      "time": "O(n * target * answers)",
+      "space": "O(target * answers)"
+    }
+  ]
+}

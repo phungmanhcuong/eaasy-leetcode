@@ -1,0 +1,49 @@
+{
+  "id": 32,
+  "slug": "longest-valid-parentheses",
+  "title": "Longest Valid Parentheses",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "stack",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "stack-of-indices",
+    "two-pass-counters",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "longestValidParentheses",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_indices",
+      "name": "Stack of indices",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_counters",
+      "name": "Two passes with counters",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp",
+      "name": "Longest valid part ending at each index",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

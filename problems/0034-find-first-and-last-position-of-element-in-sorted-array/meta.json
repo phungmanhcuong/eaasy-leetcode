@@ -1,0 +1,44 @@
+{
+  "id": 34,
+  "slug": "find-first-and-last-position-of-element-in-sorted-array",
+  "title": "Find First and Last Position of Element in Sorted Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-boundaries",
+    "lower-bound"
+  ],
+  "signature": {
+    "name": "searchRange",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_bounds",
+      "name": "Lower bound of target and of target + 1",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "first_and_last",
+      "name": "Two searches: leftmost and rightmost hit",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

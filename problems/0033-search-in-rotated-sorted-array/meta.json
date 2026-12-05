@@ -1,0 +1,44 @@
+{
+  "id": 33,
+  "slug": "search-in-rotated-sorted-array",
+  "title": "Search in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-modified",
+    "rotated-sorted-array"
+  ],
+  "signature": {
+    "name": "search",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_binary_search",
+      "name": "One binary search: one half is always sorted",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "find_pivot_then_search",
+      "name": "Find the rotation point, then search one side",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["barfoothefoobarman", ["foo", "bar"]], "expected": [0, 9]},
+    {"name": "example 2, a word used too often", "args": ["wordgoodgoodgoodbestword", ["word", "good", "best", "word"]], "expected": []},
+    {"name": "example 3, overlapping answers", "args": ["barfoofoobarthefoobarman", ["bar", "foo", "the"]], "expected": [6, 9, 12]},
+    {"name": "repeated word in the list", "args": ["wordgoodgoodgoodbestword", ["word", "good", "best", "good"]], "expected": [8]},
+    {"name": "text shorter than the words together", "args": ["foo", ["foo", "bar"]], "expected": []},
+    {"name": "single letters", "args": ["abab", ["a", "b"]], "expected": [0, 1, 2]},
+    {"name": "answers at offsets that are not multiples of the word length", "args": ["xfoobarbarfoo", ["foo", "bar"]], "expected": [1, 7]},
+    {"name": "all the same word", "args": ["aaaaaaaa", ["aa", "aa", "aa"]], "expected": [0, 1, 2]},
+    {"name": "whole text", "args": ["foobar", ["bar", "foo"]], "expected": [0]},
+    {"name": "unknown word in between resets", "args": ["foobarxyzbarfoo", ["foo", "bar"]], "expected": [0, 9]},
+    {"name": "one word", "args": ["lingmindraboofooowingdingbarrwingmonkeypoundcake", ["fooo", "barr", "wing", "ding", "wing"]], "expected": [13]}
+  ]
+}

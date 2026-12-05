@@ -1,0 +1,44 @@
+{
+  "id": 35,
+  "slug": "search-insert-position",
+  "title": "Search Insert Position",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-boundaries",
+    "lower-bound"
+  ],
+  "signature": {
+    "name": "searchInsert",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lower_bound",
+      "name": "Lower bound",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "library",
+      "name": "The standard library's binary search",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 36,
+  "slug": "valid-sudoku",
+  "title": "Valid Sudoku",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix"
+  ],
+  "patterns": [
+    "hash-set-seen",
+    "bitmask",
+    "grid-index-mapping"
+  ],
+  "signature": {
+    "name": "isValidSudoku",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmasks",
+      "name": "One pass, a bitmask per row, column and box",
+      "time": "O(81)",
+      "space": "O(27)"
+    },
+    {
+      "file": "one_set",
+      "name": "One pass, one set of tagged entries",
+      "time": "O(81)",
+      "space": "O(243)"
+    }
+  ]
+}

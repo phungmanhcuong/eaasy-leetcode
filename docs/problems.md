@@ -2,7 +2,7 @@
 
 # Problems by number
 
-34 problems solved.
+42 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -35,7 +35,15 @@
 | 27 | [Remove Element](../problems/0027-remove-element/README.md) | Easy | Read pointer and write pointer (keeps the order); Overwrite with the last element (order not kept) | local tests only |
 | 28 | [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) | Easy | Knuth-Morris-Pratt (failure table); Rabin-Karp rolling hash; Try every start | local tests only |
 | 29 | [Divide Two Integers](../problems/0029-divide-two-integers/README.md) | Medium | Long division in base 2, highest bit first; Subtract doubled divisors | local tests only |
+| 30 | [Substring with Concatenation of All Words](../problems/0030-substring-with-concatenation-of-all-words/README.md) | Hard | Sliding window over words, one pass per offset; Count the words at every start | local tests only |
 | 31 | [Next Permutation](../problems/0031-next-permutation/README.md) | Medium | Find the pivot, swap, reverse the tail | local tests only |
+| 32 | [Longest Valid Parentheses](../problems/0032-longest-valid-parentheses/README.md) | Hard | Stack of indices; Two passes with counters; Longest valid part ending at each index | local tests only |
+| 33 | [Search in Rotated Sorted Array](../problems/0033-search-in-rotated-sorted-array/README.md) | Medium | One binary search: one half is always sorted; Find the rotation point, then search one side | local tests only |
+| 34 | [Find First and Last Position of Element in Sorted Array](../problems/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Lower bound of target and of target + 1; Two searches: leftmost and rightmost hit | local tests only |
+| 35 | [Search Insert Position](../problems/0035-search-insert-position/README.md) | Easy | Lower bound; The standard library's binary search | local tests only |
+| 36 | [Valid Sudoku](../problems/0036-valid-sudoku/README.md) | Medium | One pass, a bitmask per row, column and box; One pass, one set of tagged entries | local tests only |
+| 38 | [Count and Say](../problems/0038-count-and-say/README.md) | Medium | Build term after term by grouping runs; Recursion on the previous term | local tests only |
+| 39 | [Combination Sum](../problems/0039-combination-sum/README.md) | Medium | Backtracking over sorted candidates with a start index; Table of combinations per sum (unbounded knapsack) | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
