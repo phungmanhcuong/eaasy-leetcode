@@ -1,0 +1,38 @@
+{
+  "id": 4026,
+  "slug": "maximum-gap-between-stations",
+  "title": "Maximum Gap Between Stations",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "leftmost-and-rightmost-matching"
+  ],
+  "signature": {
+    "name": "maximumGap",
+    "params": [
+      {
+        "name": "skill",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "station"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "early_then_late",
+      "name": "Match the workers to stations as early as possible from the left and as late as possible from the right; the widest gap between workers i - 1 and i puts everyone before the gap as early as possible and everyone after it as late as possible",
+      "time": "O(n + m)",
+      "space": "O(n)"
+    }
+  ]
+}

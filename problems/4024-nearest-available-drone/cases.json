@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 0, 8], [2, 2, 9]], [3, 4]], "expected": 1},
+    {"name": "example 2", "args": [[[2, 1, 5], [4, 4, 5], [6, 6, 8]], [5, 5]], "expected": 1},
+    {"name": "example 3", "args": [[[4, 4, 5]], [8, 6]], "expected": -1},
+    {"name": "tie goes to the first", "args": [[[1, 0, 9], [0, 1, 9]], [0, 0]], "expected": 0}
+  ]
+}

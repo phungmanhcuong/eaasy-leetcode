@@ -1,0 +1,34 @@
+{
+  "id": 4021,
+  "slug": "minimum-operations-to-make-a-rotated-palindrome-i",
+  "title": "Minimum Operations to Make a Rotated Palindrome I",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-rotation"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotation_plus_pairs",
+      "name": "Try every number of left rotations r (more than n - 1 is pointless); for that rotation, each mirrored pair of letters costs the shorter forward distance from one letter to the other; the answer is the smallest r plus pair costs",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

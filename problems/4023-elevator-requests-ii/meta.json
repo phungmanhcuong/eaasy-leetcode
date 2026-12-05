@@ -1,0 +1,42 @@
+{
+  "id": 4023,
+  "slug": "elevator-requests-ii",
+  "title": "Elevator Requests II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "interval-dp-on-a-line"
+  ],
+  "signature": {
+    "name": "elevatorRequests",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      },
+      {
+        "type": "integer[]",
+        "name": "requests"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_visited_interval",
+      "name": "The floors served so far always form an interval around the start, and the elevator stands at one end of it; moving d floors adds d times the number of requests still waiting; DP over intervals, from the full range back to the start, tells the cheapest way to finish from each end",
+      "time": "O(m^2)",
+      "space": "O(m)"
+    }
+  ]
+}

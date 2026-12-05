@@ -1,0 +1,34 @@
+{
+  "id": 4030,
+  "slug": "check-ascii-palindromic",
+  "title": "Check ASCII Palindromic",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "string-building"
+  ],
+  "signature": {
+    "name": "isPalindromic",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_then_check",
+      "name": "Write each letter as its 8-bit ASCII code, join them, and compare the result with its reverse",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 4024,
+  "slug": "nearest-available-drone",
+  "title": "Nearest Available Drone",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "nearestDrone",
+    "params": [
+      {
+        "name": "drones",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closest_reachable",
+      "name": "Check each drone's Manhattan distance against its range and keep the closest one that reaches (the first on a tie)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

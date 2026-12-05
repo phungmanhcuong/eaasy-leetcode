@@ -1,0 +1,41 @@
+{
+  "id": 4025,
+  "slug": "minimize-the-maximum-waiting-time-at-synchronized-traffic-lights",
+  "title": "Minimize the Maximum Waiting Time at Synchronized Traffic Lights",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "minPenalty",
+    "params": [
+      {
+        "name": "period",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "lights"
+      },
+      {
+        "type": "integer[]",
+        "name": "arrivalTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_green",
+      "name": "Each car can choose its own light and every light starts green at the same moment, so the light with the longest green phase is best for every car; the answer is the largest wait under that light",
+      "time": "O(L + A)",
+      "space": "O(1)"
+    }
+  ]
+}

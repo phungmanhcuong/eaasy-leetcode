@@ -1,0 +1,44 @@
+{
+  "id": 4027,
+  "slug": "elevator-requests-iii",
+  "title": "Elevator Requests III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "sorting",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp"
+  ],
+  "signature": {
+    "name": "elevatorRequests",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      },
+      {
+        "type": "integer[][]",
+        "name": "requests"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "order_by_bitmask",
+      "name": "With at most 16 requests, try orders with a bitmask DP: earliest[mask][last] = the earliest time all requests in mask are done, standing at the last one's floor; going to the next request takes the floor distance, and if it has not arrived yet the elevator waits",
+      "time": "O(2^r * r^2)",
+      "space": "O(2^r * r)"
+    }
+  ]
+}

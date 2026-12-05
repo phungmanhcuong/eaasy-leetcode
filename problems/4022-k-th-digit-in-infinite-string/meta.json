@@ -1,0 +1,33 @@
+{
+  "id": 4022,
+  "slug": "k-th-digit-in-infinite-string",
+  "title": "K-th Digit in Infinite String",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "skip-by-digit-length"
+  ],
+  "signature": {
+    "name": "kthDigit",
+    "params": [
+      {
+        "name": "k",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "skip_blocks",
+      "name": "Block 0 holds 1 to 9; every later block holds 10 numbers of the same length; skip whole groups of blocks with the same number length, then find the block, the number inside it (counting backwards in odd blocks), and the digit",
+      "time": "O(log k)",
+      "space": "O(1)"
+    }
+  ]
+}

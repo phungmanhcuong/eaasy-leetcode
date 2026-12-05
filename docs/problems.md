@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3074 problems solved.
+3082 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3080,3 +3080,11 @@
 | 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](../problems/4016-maximum-area-of-two-non-overlapping-square-submatrices/README.md) | Medium | best[r][c] = side of the largest all-ones square ending at (r, c); for a side k, the squares are the cells with best >= k as bottom-right corners, and two of them can be apart exactly when those corners span at least k rows or k columns; binary-search the largest k that works | local tests only |
 | 4017 | [Peaks in Array II](../problems/4017-peaks-in-array-ii/README.md) | Hard | A subarray [i, j] counts when it holds a peak strictly inside; giving it to its leftmost inside peak k, i runs from the previous peak to k - 1 and j from k + 1 to r, so the answer is a sum over peaks of (k - prev) * (r - k); a segment tree over peak positions keeps first, last, sum of (k - prev) and sum of (k - prev) * k, and an update only changes three positions | local tests only |
 | 4020 | [Elevator Requests I](../problems/4020-elevator-requests-i/README.md) | Easy | Start at floor 0 and add the distance to each requested floor in order | local tests only |
+| 4021 | [Minimum Operations to Make a Rotated Palindrome I](../problems/4021-minimum-operations-to-make-a-rotated-palindrome-i/README.md) | Medium | Try every number of left rotations r (more than n - 1 is pointless); for that rotation, each mirrored pair of letters costs the shorter forward distance from one letter to the other; the answer is the smallest r plus pair costs | local tests only |
+| 4022 | [K-th Digit in Infinite String](../problems/4022-k-th-digit-in-infinite-string/README.md) | Medium | Block 0 holds 1 to 9; every later block holds 10 numbers of the same length; skip whole groups of blocks with the same number length, then find the block, the number inside it (counting backwards in odd blocks), and the digit | local tests only |
+| 4023 | [Elevator Requests II](../problems/4023-elevator-requests-ii/README.md) | Hard | The floors served so far always form an interval around the start, and the elevator stands at one end of it; moving d floors adds d times the number of requests still waiting; DP over intervals, from the full range back to the start, tells the cheapest way to finish from each end | local tests only |
+| 4024 | [Nearest Available Drone](../problems/4024-nearest-available-drone/README.md) | Easy | Check each drone's Manhattan distance against its range and keep the closest one that reaches (the first on a tie) | local tests only |
+| 4025 | [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](../problems/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/README.md) | Medium | Each car can choose its own light and every light starts green at the same moment, so the light with the longest green phase is best for every car; the answer is the largest wait under that light | local tests only |
+| 4026 | [Maximum Gap Between Stations](../problems/4026-maximum-gap-between-stations/README.md) | Medium | Match the workers to stations as early as possible from the left and as late as possible from the right; the widest gap between workers i - 1 and i puts everyone before the gap as early as possible and everyone after it as late as possible | local tests only |
+| 4027 | [Elevator Requests III](../problems/4027-elevator-requests-iii/README.md) | Hard | With at most 16 requests, try orders with a bitmask DP: earliest[mask][last] = the earliest time all requests in mask are done, standing at the last one's floor; going to the next request takes the floor distance, and if it has not arrived yet the elevator waits | local tests only |
+| 4030 | [Check ASCII Palindromic](../problems/4030-check-ascii-palindromic/README.md) | Easy | Write each letter as its 8-bit ASCII code, join them, and compare the result with its reverse | local tests only |

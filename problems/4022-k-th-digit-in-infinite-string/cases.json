@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        4
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 2",
+      "args": [
+        15
+      ],
+      "expected": 7
+    },
+    {
+      "name": "example 3",
+      "args": [
+        11
+      ],
+      "expected": 9
+    },
+    {
+      "name": "start of block 2",
+      "args": [
+        30
+      ],
+      "expected": 2
+    },
+    {
+      "name": "far away",
+      "args": [
+        1000000000000000
+      ],
+      "expected": 2
+    }
+  ]
+}
