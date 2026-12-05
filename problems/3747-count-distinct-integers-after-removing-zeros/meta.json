@@ -1,0 +1,33 @@
+{
+  "id": 3747,
+  "slug": "count-distinct-integers-after-removing-zeros",
+  "title": "Count Distinct Integers After Removing Zeros",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-digit-strings"
+  ],
+  "signature": {
+    "name": "countDistinct",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_free_up_to_n",
+      "name": "Removing zeros from x gives a zero-free number no bigger than x, and every zero-free number up to n is its own result; so count the zero-free numbers from 1 to n: all shorter lengths (9^len each), then n's own length digit by digit",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

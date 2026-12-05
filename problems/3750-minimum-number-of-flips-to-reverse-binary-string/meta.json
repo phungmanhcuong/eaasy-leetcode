@@ -1,0 +1,35 @@
+{
+  "id": 3750,
+  "slug": "minimum-number-of-flips-to-reverse-binary-string",
+  "title": "Minimum Number of Flips to Reverse Binary String",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "two-pointers",
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bits"
+  ],
+  "signature": {
+    "name": "minimumFlips",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_with_reverse",
+      "name": "Write n in binary, reverse that bit string, and count the positions where the two differ",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

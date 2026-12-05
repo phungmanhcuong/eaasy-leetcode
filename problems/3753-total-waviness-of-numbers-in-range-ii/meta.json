@@ -1,0 +1,37 @@
+{
+  "id": 3753,
+  "slug": "total-waviness-of-numbers-in-range-ii",
+  "title": "Total Waviness of Numbers in Range II",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp-with-sum"
+  ],
+  "signature": {
+    "name": "totalWaviness",
+    "params": [
+      {
+        "name": "num1",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "num2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp_peaks",
+      "name": "Count total waviness up to x with a digit DP that remembers the last two digits; each new digit decides whether the previous digit was a peak or a valley; the DP returns both how many numbers continue and how much waviness they add; the answer is F(num2) - F(num1 - 1)",
+      "time": "O(digits * 100 * 10)",
+      "space": "O(digits * 100)"
+    }
+  ]
+}

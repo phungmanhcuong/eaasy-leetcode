@@ -1,0 +1,35 @@
+{
+  "id": 3745,
+  "slug": "maximize-expression-of-three-elements",
+  "title": "Maximize Expression of Three Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "sort"
+  ],
+  "signature": {
+    "name": "maximizeExpressionOfThree",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_big_one_small",
+      "name": "a + b - c is largest with the two largest numbers as a and b and the smallest as c; sort and read them off",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3748,
+  "slug": "count-stable-subarrays",
+  "title": "Count Stable Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "runs-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "countStableSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_and_prefix_sums",
+      "name": "A non-decreasing subarray ending at j can start anywhere in j's run; precompute where each run starts and prefix sums of run lengths; in a query, the indexes in the run holding l only count back to l (a simple series), and the rest use the prefix sums",
+      "time": "O(n + q log n)",
+      "space": "O(n)"
+    }
+  ]
+}

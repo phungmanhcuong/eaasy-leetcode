@@ -1,0 +1,32 @@
+{
+  "id": 3754,
+  "slug": "concatenate-non-zero-digits-and-multiply-by-sum-i",
+  "title": "Concatenate Non-Zero Digits and Multiply by Sum I",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "sumAndMultiply",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_and_multiply",
+      "name": "Join the non-zero digits into a number x, add them up, and return x times that sum",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

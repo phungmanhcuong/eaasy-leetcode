@@ -1,0 +1,35 @@
+{
+  "id": 3746,
+  "slug": "minimum-string-length-after-balanced-removals",
+  "title": "Minimum String Length After Balanced Removals",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "counting"
+  ],
+  "patterns": [
+    "counting"
+  ],
+  "signature": {
+    "name": "minLengthAfterRemovals",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "difference_of_counts",
+      "name": "Every removal takes as many a's as b's, so the difference stays the same; and while both letters remain, some neighbouring 'ab' or 'ba' can be removed; so the answer is |count(a) - count(b)|",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

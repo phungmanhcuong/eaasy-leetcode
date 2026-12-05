@@ -1,0 +1,38 @@
+{
+  "id": 3751,
+  "slug": "total-waviness-of-numbers-in-range-i",
+  "title": "Total Waviness of Numbers in Range I",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "enumeration"
+  ],
+  "patterns": [
+    "brute-force"
+  ],
+  "signature": {
+    "name": "totalWaviness",
+    "params": [
+      {
+        "name": "num1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "num2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_every_number",
+      "name": "The range is small: for every number, count digits that are strictly bigger or strictly smaller than both neighbours",
+      "time": "O((num2 - num1) * digits)",
+      "space": "O(1)"
+    }
+  ]
+}

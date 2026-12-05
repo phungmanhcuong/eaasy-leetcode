@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2841 problems solved.
+2849 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2847,3 +2847,11 @@
 | 3741 | [Minimum Distance Between Three Equal Elements II](../problems/3741-minimum-distance-between-three-equal-elements-ii/README.md) | Medium | Same as part I: the distance of three equal values is 2 * (last - first), so check every three neighbouring positions of each value; it is already linear, so it handles 10^5 numbers | local tests only |
 | 3742 | [Maximum Path Score in a Grid](../problems/3742-maximum-path-score-in-a-grid/README.md) | Medium | best[i][j][c] = highest score reaching (i, j) having spent exactly c (cells with 1 or 2 cost 1, cells with 0 are free); a path has at most m + n - 1 cells, so the budget can be capped there | local tests only |
 | 3743 | [Maximize Cyclic Partition Score](../problems/3743-maximize-cyclic-partition-score/README.md) | Hard | A piece's score max - min equals the best +a - b inside it, so the total is the best way to pick up to k pairs (one plus, one minus) in order, without overlap; on a circle, cut the circle just before or just after the largest number and run that DP on the straight array | local tests only |
+| 3745 | [Maximize Expression of Three Elements](../problems/3745-maximize-expression-of-three-elements/README.md) | Easy | a + b - c is largest with the two largest numbers as a and b and the smallest as c; sort and read them off | local tests only |
+| 3746 | [Minimum String Length After Balanced Removals](../problems/3746-minimum-string-length-after-balanced-removals/README.md) | Medium | Every removal takes as many a's as b's, so the difference stays the same; and while both letters remain, some neighbouring 'ab' or 'ba' can be removed; so the answer is |count(a) - count(b)| | local tests only |
+| 3747 | [Count Distinct Integers After Removing Zeros](../problems/3747-count-distinct-integers-after-removing-zeros/README.md) | Medium | Removing zeros from x gives a zero-free number no bigger than x, and every zero-free number up to n is its own result; so count the zero-free numbers from 1 to n: all shorter lengths (9^len each), then n's own length digit by digit | local tests only |
+| 3748 | [Count Stable Subarrays](../problems/3748-count-stable-subarrays/README.md) | Hard | A non-decreasing subarray ending at j can start anywhere in j's run; precompute where each run starts and prefix sums of run lengths; in a query, the indexes in the run holding l only count back to l (a simple series), and the rest use the prefix sums | local tests only |
+| 3750 | [Minimum Number of Flips to Reverse Binary String](../problems/3750-minimum-number-of-flips-to-reverse-binary-string/README.md) | Easy | Write n in binary, reverse that bit string, and count the positions where the two differ | local tests only |
+| 3751 | [Total Waviness of Numbers in Range I](../problems/3751-total-waviness-of-numbers-in-range-i/README.md) | Medium | The range is small: for every number, count digits that are strictly bigger or strictly smaller than both neighbours | local tests only |
+| 3753 | [Total Waviness of Numbers in Range II](../problems/3753-total-waviness-of-numbers-in-range-ii/README.md) | Hard | Count total waviness up to x with a digit DP that remembers the last two digits; each new digit decides whether the previous digit was a peak or a valley; the DP returns both how many numbers continue and how much waviness they add; the answer is F(num2) - F(num1 - 1) | local tests only |
+| 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](../problems/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md) | Easy | Join the non-zero digits into a number x, add them up, and return x times that sum | local tests only |
