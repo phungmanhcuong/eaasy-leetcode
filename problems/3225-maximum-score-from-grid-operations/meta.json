@@ -1,0 +1,35 @@
+{
+  "id": 3225,
+  "slug": "maximum-score-from-grid-operations",
+  "title": "Maximum Score From Grid Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "column-dp-with-prefix-max"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_heights",
+      "name": "Each column is painted black from the top down to some height; a white cell scores if a neighbouring column is painted lower than it; go column by column with state (previous height, current height); prefix and suffix maximums make each step O(1)",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

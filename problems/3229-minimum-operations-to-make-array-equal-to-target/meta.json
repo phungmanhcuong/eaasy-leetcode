@@ -1,0 +1,40 @@
+{
+  "id": 3229,
+  "slug": "minimum-operations-to-make-array-equal-to-target",
+  "title": "Minimum Operations to Make Array Equal to Target",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "difference-array-increments"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rising_steps",
+      "name": "Work with d[i] = target[i] - nums[i]; one operation adds or subtracts 1 on a range; walking left to right, each time |d| grows (or the sign changes) we need that many new operations",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 3219,
+  "slug": "minimum-cost-for-cutting-cake-ii",
+  "title": "Minimum Cost for Cutting Cake II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-most-expensive-first"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[]",
+        "name": "horizontalCut"
+      },
+      {
+        "type": "integer[]",
+        "name": "verticalCut"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expensive_cuts_first",
+      "name": "Same greedy as 3218: always make the most expensive remaining cut, paying its price times the number of pieces it crosses",
+      "time": "O(m log m + n log n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

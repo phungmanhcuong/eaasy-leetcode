@@ -1,0 +1,35 @@
+{
+  "id": 3227,
+  "slug": "vowels-game-in-a-string",
+  "title": "Vowels Game in a String",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "brainteaser",
+    "game-theory"
+  ],
+  "patterns": [
+    "game-parity-insight"
+  ],
+  "signature": {
+    "name": "doesAliceWin",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "any_vowel",
+      "name": "With at least one vowel, Alice can always remove a part with an odd number of vowels (all of them, or all but one), leaving Bob nothing useful; with no vowel she cannot move; so Alice wins exactly when there is a vowel",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

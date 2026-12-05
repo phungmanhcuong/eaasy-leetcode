@@ -1,0 +1,36 @@
+{
+  "id": 3226,
+  "slug": "number-of-bit-changes-to-make-two-integers-equal",
+  "title": "Number of Bit Changes to Make Two Integers Equal",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-subset-check"
+  ],
+  "signature": {
+    "name": "minChanges",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_ones",
+      "name": "You can only turn 1 bits into 0; so k must use only bits that n has, and the answer is how many bits differ",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

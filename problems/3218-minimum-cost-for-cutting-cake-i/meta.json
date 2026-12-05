@@ -1,0 +1,48 @@
+{
+  "id": 3218,
+  "slug": "minimum-cost-for-cutting-cake-i",
+  "title": "Minimum Cost for Cutting Cake I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-most-expensive-first"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[]",
+        "name": "horizontalCut"
+      },
+      {
+        "type": "integer[]",
+        "name": "verticalCut"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expensive_cuts_first",
+      "name": "A cut is paid once for every piece it crosses, and pieces only multiply; so make the most expensive cuts first, while they cross the fewest pieces",
+      "time": "O(m log m + n log n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3224,
+  "slug": "minimum-array-changes-to-make-differences-equal",
+  "title": "Minimum Array Changes to Make Differences Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array-over-targets"
+  ],
+  "signature": {
+    "name": "minChanges",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "target_costs",
+      "name": "For each mirror pair (a, b), the cost is 0 if X = |a - b|, 1 if one change can reach X (X up to max(a, b, k - a, k - b)), else 2; add these costs over all X at once with a difference array and take the cheapest X",
+      "time": "O(n + k)",
+      "space": "O(k)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3223,
+  "slug": "minimum-length-of-string-after-operations",
+  "title": "Minimum Length of String After Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-formula"
+  ],
+  "signature": {
+    "name": "minimumLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_letter",
+      "name": "A letter with c copies can lose two copies at a time while at least 3 remain; so it ends with 1 copy if c is odd and 2 if c is even (c itself if c < 3); add these up",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

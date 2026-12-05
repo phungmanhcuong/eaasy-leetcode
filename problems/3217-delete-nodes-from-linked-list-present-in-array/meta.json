@@ -1,0 +1,38 @@
+{
+  "id": 3217,
+  "slug": "delete-nodes-from-linked-list-present-in-array",
+  "title": "Delete Nodes From Linked List Present in Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list-delete-with-dummy"
+  ],
+  "signature": {
+    "name": "modifiedList",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "ListNode",
+        "name": "head"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "skip_listed",
+      "name": "Put the values to delete in a set; walk the list from a dummy node and unlink every node whose value is in the set",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    }
+  ]
+}

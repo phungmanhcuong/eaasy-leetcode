@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2422 problems solved.
+2433 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2428,3 +2428,14 @@
 | 3212 | [Count Submatrices With Equal Frequency of X and Y](../problems/3212-count-submatrices-with-equal-frequency-of-x-and-y/README.md) | Medium | Every counted submatrix is a block starting at the top-left corner; keep 2D prefix counts of X and of Y and count the blocks with equal counts and at least one X | local tests only |
 | 3213 | [Construct String with Minimum Cost](../problems/3213-construct-string-with-minimum-cost/README.md) | Hard | best[i] = cheapest cost to build the first i letters; group the words by length (there are few different lengths) and, from each i, look up the next piece of each length in a map of word -> cheapest cost | local tests only |
 | 3216 | [Lexicographically Smallest String After a Swap](../problems/3216-lexicographically-smallest-string-after-a-swap/README.md) | Easy | Find the first pair of neighbours with the same parity where the left digit is bigger; swapping that pair makes the string smallest; if there is none, keep it as is | local tests only |
+| 3217 | [Delete Nodes From Linked List Present in Array](../problems/3217-delete-nodes-from-linked-list-present-in-array/README.md) | Medium | Put the values to delete in a set; walk the list from a dummy node and unlink every node whose value is in the set | local tests only |
+| 3218 | [Minimum Cost for Cutting Cake I](../problems/3218-minimum-cost-for-cutting-cake-i/README.md) | Medium | A cut is paid once for every piece it crosses, and pieces only multiply; so make the most expensive cuts first, while they cross the fewest pieces | local tests only |
+| 3219 | [Minimum Cost for Cutting Cake II](../problems/3219-minimum-cost-for-cutting-cake-ii/README.md) | Hard | Same greedy as 3218: always make the most expensive remaining cut, paying its price times the number of pieces it crosses | local tests only |
+| 3222 | [Find the Winning Player in Coin Game](../problems/3222-find-the-winning-player-in-coin-game/README.md) | Easy | Every turn must take one 75-coin and four 10-coins (that is the only way to make 115); count how many turns are possible; Alice wins if that number is odd | local tests only |
+| 3223 | [Minimum Length of String After Operations](../problems/3223-minimum-length-of-string-after-operations/README.md) | Medium | A letter with c copies can lose two copies at a time while at least 3 remain; so it ends with 1 copy if c is odd and 2 if c is even (c itself if c < 3); add these up | local tests only |
+| 3224 | [Minimum Array Changes to Make Differences Equal](../problems/3224-minimum-array-changes-to-make-differences-equal/README.md) | Medium | For each mirror pair (a, b), the cost is 0 if X = |a - b|, 1 if one change can reach X (X up to max(a, b, k - a, k - b)), else 2; add these costs over all X at once with a difference array and take the cheapest X | local tests only |
+| 3225 | [Maximum Score From Grid Operations](../problems/3225-maximum-score-from-grid-operations/README.md) | Hard | Each column is painted black from the top down to some height; a white cell scores if a neighbouring column is painted lower than it; go column by column with state (previous height, current height); prefix and suffix maximums make each step O(1) | local tests only |
+| 3226 | [Number of Bit Changes to Make Two Integers Equal](../problems/3226-number-of-bit-changes-to-make-two-integers-equal/README.md) | Easy | You can only turn 1 bits into 0; so k must use only bits that n has, and the answer is how many bits differ | local tests only |
+| 3227 | [Vowels Game in a String](../problems/3227-vowels-game-in-a-string/README.md) | Medium | With at least one vowel, Alice can always remove a part with an odd number of vowels (all of them, or all but one), leaving Bob nothing useful; with no vowel she cannot move; so Alice wins exactly when there is a vowel | local tests only |
+| 3228 | [Maximum Number of Operations to Move Ones to the End](../problems/3228-maximum-number-of-operations-to-move-ones-to-the-end/README.md) | Medium | Each block of 0s that has 1s before it costs one operation per 1 before it (every such 1 must jump over that block once); walk once, adding the number of 1s seen at the start of each such block | local tests only |
+| 3229 | [Minimum Operations to Make Array Equal to Target](../problems/3229-minimum-operations-to-make-array-equal-to-target/README.md) | Hard | Work with d[i] = target[i] - nums[i]; one operation adds or subtracts 1 on a range; walking left to right, each time |d| grows (or the sign changes) we need that many new operations | local tests only |

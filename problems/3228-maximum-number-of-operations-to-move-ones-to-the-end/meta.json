@@ -1,0 +1,34 @@
+{
+  "id": 3228,
+  "slug": "maximum-number-of-operations-to-move-ones-to-the-end",
+  "title": "Maximum Number of Operations to Move Ones to the End",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "count-by-blocks"
+  ],
+  "signature": {
+    "name": "maxOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ones_before_gaps",
+      "name": "Each block of 0s that has 1s before it costs one operation per 1 before it (every such 1 must jump over that block once); walk once, adding the number of 1s seen at the start of each such block",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

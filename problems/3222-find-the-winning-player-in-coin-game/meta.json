@@ -1,0 +1,38 @@
+{
+  "id": 3222,
+  "slug": "find-the-winning-player-in-coin-game",
+  "title": "Find the Winning Player in Coin Game",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation",
+    "game-theory"
+  ],
+  "patterns": [
+    "count-turns"
+  ],
+  "signature": {
+    "name": "winningPlayer",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_turns",
+      "name": "Every turn must take one 75-coin and four 10-coins (that is the only way to make 115); count how many turns are possible; Alice wins if that number is odd",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
