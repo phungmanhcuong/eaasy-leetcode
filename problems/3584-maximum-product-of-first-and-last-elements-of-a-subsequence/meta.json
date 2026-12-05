@@ -1,0 +1,37 @@
+{
+  "id": 3584,
+  "slug": "maximum-product-of-first-and-last-elements-of-a-subsequence",
+  "title": "Maximum Product of First and Last Elements of a Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "prefix-max-min"
+  ],
+  "signature": {
+    "name": "maximumProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_partner_so_far",
+      "name": "Only the first and last picked numbers matter, and they must be at least m - 1 apart; for each last index j, pair it with the largest or smallest number at index j - m + 1 or earlier (one of them gives the best product)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

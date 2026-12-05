@@ -1,0 +1,41 @@
+{
+  "id": 3589,
+  "slug": "count-prime-gap-balanced-subarrays",
+  "title": "Count Prime-Gap Balanced Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "queue",
+    "sliding-window",
+    "number-theory",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "sliding-window-on-primes"
+  ],
+  "signature": {
+    "name": "primeSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_of_primes",
+      "name": "For each right end, the primes inside must differ by at most k, which gives a leftmost allowed start (found with two monotonic deques over the primes); the subarray also needs two primes, so the start can be at most the second-to-last prime; count the starts in between",
+      "time": "O(n + V log log V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

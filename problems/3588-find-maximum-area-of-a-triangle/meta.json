@@ -1,0 +1,37 @@
+{
+  "id": 3588,
+  "slug": "find-maximum-area-of-a-triangle",
+  "title": "Find Maximum Area of a Triangle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "greedy",
+    "geometry",
+    "enumeration"
+  ],
+  "patterns": [
+    "extremes-per-line"
+  ],
+  "signature": {
+    "name": "maxArea",
+    "params": [
+      {
+        "name": "coords",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "base_and_height",
+      "name": "For a side parallel to the x-axis on line y, use the leftmost and rightmost points on that line as the base and the point farthest from the line (the lowest or highest y overall) as the third corner; do the same for vertical sides; twice the area is base times height",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 3585,
+  "slug": "find-weighted-median-node-in-tree",
+  "title": "Find Weighted Median Node in Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "binary-lifting-search"
+  ],
+  "signature": {
+    "name": "findMedian",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lift_to_half",
+      "name": "With binary lifting, find the path's lowest common ancestor and its total weight D; walking from u, the median is the first node where the distance covered reaches half of D; if that happens before the common ancestor, climb from u, otherwise climb from v while the condition still holds",
+      "time": "O((n + q) log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3587,
+  "slug": "minimum-adjacent-swaps-to-alternate-parity",
+  "title": "Minimum Adjacent Swaps to Alternate Parity",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "match-to-target-positions"
+  ],
+  "signature": {
+    "name": "minSwaps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "evens_to_slots",
+      "name": "The parities must alternate, so the even numbers must sit on every other spot; try starting with even and starting with odd (if the counts allow); moving the k-th even number to the k-th even slot costs their distance, and the fewest swaps is the total distance",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3583,
+  "slug": "count-special-triplets",
+  "title": "Count Special Triplets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "left-and-right-counts"
+  ],
+  "signature": {
+    "name": "specialTriplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_both_sides",
+      "name": "Fix the middle index j; the triplets using it are (copies of 2 * nums[j] to the left) times (copies to the right); keep value counts for both sides while walking",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3582,
+  "slug": "generate-tag-for-video-caption",
+  "title": "Generate Tag for Video Caption",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "string-building"
+  ],
+  "signature": {
+    "name": "generateTag",
+    "params": [
+      {
+        "name": "caption",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "camel_case_tag",
+      "name": "Split the caption into words, write the first in lowercase and the rest with a capital first letter, drop anything that is not a letter, put '#' in front and cut to 100 characters",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
