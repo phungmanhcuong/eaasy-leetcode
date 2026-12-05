@@ -1,0 +1,33 @@
+{
+  "id": 3168,
+  "slug": "minimum-number-of-chairs-in-a-waiting-room",
+  "title": "Minimum Number of Chairs in a Waiting Room",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "running-count"
+  ],
+  "signature": {
+    "name": "minimumChairs",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "peak_people",
+      "name": "Count people in the room as they enter and leave; the chairs needed is the highest count reached",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

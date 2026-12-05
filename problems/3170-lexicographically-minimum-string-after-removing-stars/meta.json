@@ -1,0 +1,36 @@
+{
+  "id": 3170,
+  "slug": "lexicographically-minimum-string-after-removing-stars",
+  "title": "Lexicographically Minimum String After Removing Stars",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "stack",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heap-with-positions"
+  ],
+  "signature": {
+    "name": "clearStars",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_of_letters",
+      "name": "Walk the string; keep a min-heap of the letters not yet deleted, ordered by letter and then by later position first; each '*' deletes the top of the heap; finally keep the letters that were never deleted",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

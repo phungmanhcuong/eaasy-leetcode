@@ -1,0 +1,38 @@
+{
+  "id": 3160,
+  "slug": "find-the-number-of-distinct-colors-among-the-balls",
+  "title": "Find the Number of Distinct Colors Among the Balls",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "two-maps"
+  ],
+  "signature": {
+    "name": "queryResults",
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ball_and_colour_counts",
+      "name": "Keep each ball's colour and how many balls have each colour; when a ball is recoloured, its old colour loses one and the new colour gains one; the answer is the number of colours in use",
+      "time": "O(q)",
+      "space": "O(q)"
+    }
+  ]
+}

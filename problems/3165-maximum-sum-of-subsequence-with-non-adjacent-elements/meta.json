@@ -1,0 +1,39 @@
+{
+  "id": 3165,
+  "slug": "maximum-sum-of-subsequence-with-non-adjacent-elements",
+  "title": "Maximum Sum of Subsequence With Non-adjacent Elements",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "dynamic-programming",
+    "segment-tree"
+  ],
+  "patterns": [
+    "segment-tree-with-end-states"
+  ],
+  "signature": {
+    "name": "maximumSumSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "end_state_tree",
+      "name": "A segment tree where each node stores the best non-adjacent sum for its range in 4 versions (first and last element allowed or not); two halves join as long as the touching ends are not both taken; each update fixes one path, and the root gives the answer",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

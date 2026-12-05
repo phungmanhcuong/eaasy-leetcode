@@ -1,0 +1,32 @@
+{
+  "id": 3163,
+  "slug": "string-compression-iii",
+  "title": "String Compression III",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "run-length-encoding"
+  ],
+  "signature": {
+    "name": "compressedString",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_up_to_nine",
+      "name": "Walk the word in runs of the same letter, at most 9 long; write each run as its length followed by the letter",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

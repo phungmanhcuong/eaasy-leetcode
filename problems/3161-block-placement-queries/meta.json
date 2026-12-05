@@ -1,0 +1,36 @@
+{
+  "id": 3161,
+  "slug": "block-placement-queries",
+  "title": "Block Placement Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "binary-indexed-tree",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "offline-reverse-with-segment-tree"
+  ],
+  "signature": {
+    "name": "getResults",
+    "params": [
+      {
+        "name": "queries",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_segment_tree",
+      "name": "Answer the queries backwards, so obstacles are removed instead of added; store at each obstacle the free space just before it, keep a segment tree for the largest such space up to x, and add the space between the last obstacle and x",
+      "time": "O(q log X)",
+      "space": "O(X)"
+    }
+  ]
+}

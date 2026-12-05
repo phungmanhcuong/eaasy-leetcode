@@ -1,0 +1,37 @@
+{
+  "id": 3169,
+  "slug": "count-days-without-meetings",
+  "title": "Count Days Without Meetings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "merge-intervals"
+  ],
+  "signature": {
+    "name": "countDays",
+    "params": [
+      {
+        "name": "days",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "meetings"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_meetings",
+      "name": "Sort the meetings by start and merge overlapping ones; add up the days the merged meetings cover and subtract from the total",
+      "time": "O(m log m)",
+      "space": "O(m)"
+    }
+  ]
+}

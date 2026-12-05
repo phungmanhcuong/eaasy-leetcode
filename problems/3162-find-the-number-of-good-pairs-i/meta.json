@@ -1,0 +1,41 @@
+{
+  "id": 3162,
+  "slug": "find-the-number-of-good-pairs-i",
+  "title": "Find the Number of Good Pairs I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_pairs",
+      "name": "The arrays are tiny, so check every pair: nums1[i] must be divisible by nums2[j] * k",
+      "time": "O(n * m)",
+      "space": "O(1)"
+    }
+  ]
+}

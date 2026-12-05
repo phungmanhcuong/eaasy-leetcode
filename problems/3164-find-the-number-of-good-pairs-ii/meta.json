@@ -1,0 +1,41 @@
+{
+  "id": 3164,
+  "slug": "find-the-number-of-good-pairs-ii",
+  "title": "Find the Number of Good Pairs II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-multiples"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiples_count",
+      "name": "Only nums1 values divisible by k matter; divide them by k and count each value; for each distinct d in nums2, add up the counts of d, 2d, 3d, ... (harmonic sum keeps it fast)",
+      "time": "O(n + m + V log V)",
+      "space": "O(V)"
+    }
+  ]
+}

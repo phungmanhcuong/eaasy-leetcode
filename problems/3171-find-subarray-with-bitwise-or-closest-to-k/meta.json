@@ -1,0 +1,39 @@
+{
+  "id": 3171,
+  "slug": "find-subarray-with-bitwise-or-closest-to-k",
+  "title": "Find Subarray With Bitwise OR Closest to K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "bit-manipulation",
+    "segment-tree"
+  ],
+  "patterns": [
+    "few-ors-per-end"
+  ],
+  "signature": {
+    "name": "minimumDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "or_set",
+      "name": "For each end position, the ORs of all subarrays ending there take at most about 30 different values (bits only get added); keep that small set as you go and compare each value with k",
+      "time": "O(30 n)",
+      "space": "O(30)"
+    }
+  ]
+}

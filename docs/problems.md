@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2377 problems solved.
+2389 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2383,3 +2383,15 @@
 | 3152 | [Special Array II](../problems/3152-special-array-ii/README.md) | Medium | Count, for each position, how many bad neighbour pairs (same parity) come before it; a range is special when it contains no bad pair, which is one subtraction | local tests only |
 | 3153 | [Sum of Digit Differences of All Pairs](../problems/3153-sum-of-digit-differences-of-all-pairs/README.md) | Medium | Handle each digit position on its own: count how many numbers have each digit there; pairs that differ there are all pairs minus pairs with the same digit | local tests only |
 | 3154 | [Find Number of Ways to Reach the K-th Stair](../problems/3154-find-number-of-ways-to-reach-the-k-th-stair/README.md) | Hard | After j up-jumps you have climbed 2^j - 1; so the number of down-steps is d = 2^j - k, and they can go in any of the j + 1 gaps, at most one per gap: C(j + 1, d) ways; add over j | local tests only |
+| 3158 | [Find the XOR of Numbers Which Appear Twice](../problems/3158-find-the-xor-of-numbers-which-appear-twice/README.md) | Easy | XOR together every number at the moment it is seen for the second time | local tests only |
+| 3159 | [Find Occurrences of an Element in an Array](../problems/3159-find-occurrences-of-an-element-in-an-array/README.md) | Medium | List the positions of x in order; the q-th one is the answer for query q, or -1 if there are not that many | local tests only |
+| 3160 | [Find the Number of Distinct Colors Among the Balls](../problems/3160-find-the-number-of-distinct-colors-among-the-balls/README.md) | Medium | Keep each ball's colour and how many balls have each colour; when a ball is recoloured, its old colour loses one and the new colour gains one; the answer is the number of colours in use | local tests only |
+| 3161 | [Block Placement Queries](../problems/3161-block-placement-queries/README.md) | Hard | Answer the queries backwards, so obstacles are removed instead of added; store at each obstacle the free space just before it, keep a segment tree for the largest such space up to x, and add the space between the last obstacle and x | local tests only |
+| 3162 | [Find the Number of Good Pairs I](../problems/3162-find-the-number-of-good-pairs-i/README.md) | Easy | The arrays are tiny, so check every pair: nums1[i] must be divisible by nums2[j] * k | local tests only |
+| 3163 | [String Compression III](../problems/3163-string-compression-iii/README.md) | Medium | Walk the word in runs of the same letter, at most 9 long; write each run as its length followed by the letter | local tests only |
+| 3164 | [Find the Number of Good Pairs II](../problems/3164-find-the-number-of-good-pairs-ii/README.md) | Medium | Only nums1 values divisible by k matter; divide them by k and count each value; for each distinct d in nums2, add up the counts of d, 2d, 3d, ... (harmonic sum keeps it fast) | local tests only |
+| 3165 | [Maximum Sum of Subsequence With Non-adjacent Elements](../problems/3165-maximum-sum-of-subsequence-with-non-adjacent-elements/README.md) | Hard | A segment tree where each node stores the best non-adjacent sum for its range in 4 versions (first and last element allowed or not); two halves join as long as the touching ends are not both taken; each update fixes one path, and the root gives the answer | local tests only |
+| 3168 | [Minimum Number of Chairs in a Waiting Room](../problems/3168-minimum-number-of-chairs-in-a-waiting-room/README.md) | Easy | Count people in the room as they enter and leave; the chairs needed is the highest count reached | local tests only |
+| 3169 | [Count Days Without Meetings](../problems/3169-count-days-without-meetings/README.md) | Medium | Sort the meetings by start and merge overlapping ones; add up the days the merged meetings cover and subtract from the total | local tests only |
+| 3170 | [Lexicographically Minimum String After Removing Stars](../problems/3170-lexicographically-minimum-string-after-removing-stars/README.md) | Medium | Walk the string; keep a min-heap of the letters not yet deleted, ordered by letter and then by later position first; each '*' deletes the top of the heap; finally keep the letters that were never deleted | local tests only |
+| 3171 | [Find Subarray With Bitwise OR Closest to K](../problems/3171-find-subarray-with-bitwise-or-closest-to-k/README.md) | Hard | For each end position, the ORs of all subarrays ending there take at most about 30 different values (bits only get added); keep that small set as you go and compare each value with k | local tests only |

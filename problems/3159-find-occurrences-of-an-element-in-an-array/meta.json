@@ -1,0 +1,41 @@
+{
+  "id": 3159,
+  "slug": "find-occurrences-of-an-element-in-an-array",
+  "title": "Find Occurrences of an Element in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "positions-list"
+  ],
+  "signature": {
+    "name": "occurrencesOfElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "list_positions",
+      "name": "List the positions of x in order; the q-th one is the answer for query q, or -1 if there are not that many",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}
