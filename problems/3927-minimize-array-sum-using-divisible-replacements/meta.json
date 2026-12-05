@@ -1,0 +1,36 @@
+{
+  "id": 3927,
+  "slug": "minimize-array-sum-using-divisible-replacements",
+  "title": "Minimize Array Sum Using Divisible Replacements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "greedy",
+    "number-theory"
+  ],
+  "patterns": [
+    "sieve-over-multiples"
+  ],
+  "signature": {
+    "name": "minArraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_divisor_present",
+      "name": "Every number can be turned into any value of the array that divides it, and no further; so each number becomes the smallest array value dividing it; walk the present values from small to large and stamp them on all their multiples that have no value yet",
+      "time": "O(V log V + n)",
+      "space": "O(V)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2992 problems solved.
+3000 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2998,3 +2998,11 @@
 | 3921 | [Score Validator](../problems/3921-score-validator/README.md) | Easy | Go through the events, adding runs and extras to the score and counting wickets, and stop as soon as the wicket count reaches 10 | local tests only |
 | 3922 | [Minimum Flips to Make Binary String Coherent](../problems/3922-minimum-flips-to-make-binary-string-coherent/README.md) | Medium | A coherent string has at most one 1, or only 1s, or a 1 at both ends with only 0s between; compute the flips for each shape and take the smallest | local tests only |
 | 3923 | [Minimum Generations to Target Point](../problems/3923-minimum-generations-to-target-point/README.md) | Medium | Every coordinate stays between 0 and 6, so at most 343 points ever exist; build each generation from all pairs of different points made so far, and stop when the target appears or nothing new is made | local tests only |
+| 3924 | [Minimum Threshold Path With Limited Heavy Edges](../problems/3924-minimum-threshold-path-with-limited-heavy-edges/README.md) | Hard | A higher threshold only turns heavy edges light, so if a threshold works every higher one works; binary-search over 0 and the edge weights, and test a threshold with 0-1 BFS (light edge costs 0, heavy edge costs 1) to see whether at most k heavy edges are needed | local tests only |
+| 3925 | [Concatenate Array With Reverse](../problems/3925-concatenate-array-with-reverse/README.md) | Easy | Copy nums, then append it again from the last element to the first | local tests only |
+| 3926 | [Count Valid Word Occurrences](../problems/3926-count-valid-word-occurrences/README.md) | Medium | Join the chunks; mark spaces and hyphens that are not between two letters as separators; count every word between separators in a hash map and look up each query | local tests only |
+| 3927 | [Minimize Array Sum Using Divisible Replacements](../problems/3927-minimize-array-sum-using-divisible-replacements/README.md) | Medium | Every number can be turned into any value of the array that divides it, and no further; so each number becomes the smallest array value dividing it; walk the present values from small to large and stamp them on all their multiples that have no value yet | local tests only |
+| 3928 | [Minimum Cost to Buy Apples II](../problems/3928-minimum-cost-to-buy-apples-ii/README.md) | Hard | From each shop, run Dijkstra twice: once with plain road costs (going out empty) and once with cost * tax (coming back with apples; roads are two-way, so the way back costs the same as the way there); the answer is the smallest out + price + back over all shops | local tests only |
+| 3931 | [Check Adjacent Digit Differences](../problems/3931-check-adjacent-digit-differences/README.md) | Easy | Compare each pair of neighbouring digits; fail as soon as two differ by more than 2 | local tests only |
+| 3932 | [Count K-th Roots in a Range](../problems/3932-count-k-th-roots-in-a-range/README.md) | Medium | The k-th powers up to v are 0^k, 1^k, ..., f^k with f = the whole k-th root of v; so count = (root of r) - (root of l - 1), with the root computed from a floating guess and fixed up with exact checks | local tests only |
+| 3933 | [Largest Local Values in a Matrix II](../problems/3933-largest-local-values-in-a-matrix-ii/README.md) | Medium | Build a 2D sparse table for rectangle maximums; the area a cell checks (a square without its four corners) is two overlapping rectangles, so each cell needs two O(1) maximum queries | local tests only |

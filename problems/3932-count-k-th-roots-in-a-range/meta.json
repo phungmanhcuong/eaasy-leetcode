@@ -1,0 +1,41 @@
+{
+  "id": 3932,
+  "slug": "count-k-th-roots-in-a-range",
+  "title": "Count K-th Roots in a Range",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "integer-roots"
+  ],
+  "signature": {
+    "name": "countKthRoots",
+    "params": [
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_roots",
+      "name": "The k-th powers up to v are 0^k, 1^k, ..., f^k with f = the whole k-th root of v; so count = (root of r) - (root of l - 1), with the root computed from a floating guess and fixed up with exact checks",
+      "time": "O(log r)",
+      "space": "O(1)"
+    }
+  ]
+}

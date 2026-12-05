@@ -1,0 +1,33 @@
+{
+  "id": 3925,
+  "slug": "concatenate-array-with-reverse",
+  "title": "Concatenate Array With Reverse",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "array-building"
+  ],
+  "signature": {
+    "name": "concatWithReverse",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "copy_then_reverse",
+      "name": "Copy nums, then append it again from the last element to the first",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

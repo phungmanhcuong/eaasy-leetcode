@@ -1,0 +1,51 @@
+{
+  "id": 3924,
+  "slug": "minimum-threshold-path-with-limited-heavy-edges",
+  "title": "Minimum Threshold Path With Limited Heavy Edges",
+  "difficulty": "Hard",
+  "topics": [
+    "binary-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "zero-one-bfs"
+  ],
+  "signature": {
+    "name": "minimumThreshold",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "source"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_threshold",
+      "name": "A higher threshold only turns heavy edges light, so if a threshold works every higher one works; binary-search over 0 and the edge weights, and test a threshold with 0-1 BFS (light edge costs 0, heavy edge costs 1) to see whether at most k heavy edges are needed",
+      "time": "O((n + m) log m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

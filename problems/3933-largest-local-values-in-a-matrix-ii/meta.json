@@ -1,0 +1,34 @@
+{
+  "id": 3933,
+  "slug": "largest-local-values-in-a-matrix-ii",
+  "title": "Largest Local Values in a Matrix II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-sparse-table"
+  ],
+  "signature": {
+    "name": "countLocalMaximums",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sparse_table_2d",
+      "name": "Build a 2D sparse table for rectangle maximums; the area a cell checks (a square without its four corners) is two overlapping rectangles, so each cell needs two O(1) maximum queries",
+      "time": "O(n m log n log m)",
+      "space": "O(n m log n log m)"
+    }
+  ]
+}

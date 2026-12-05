@@ -1,0 +1,39 @@
+{
+  "id": 3926,
+  "slug": "count-valid-word-occurrences",
+  "title": "Count Valid Word Occurrences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "tokenise-and-count"
+  ],
+  "signature": {
+    "name": "countWordOccurrences",
+    "params": [
+      {
+        "name": "chunks",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_words",
+      "name": "Join the chunks; mark spaces and hyphens that are not between two letters as separators; count every word between separators in a hash map and look up each query",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

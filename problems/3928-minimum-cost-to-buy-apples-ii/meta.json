@@ -1,0 +1,43 @@
+{
+  "id": 3928,
+  "slug": "minimum-cost-to-buy-apples-ii",
+  "title": "Minimum Cost to Buy Apples II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-from-every-node"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "prices"
+      },
+      {
+        "type": "integer[][]",
+        "name": "roads"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_dijkstras_per_shop",
+      "name": "From each shop, run Dijkstra twice: once with plain road costs (going out empty) and once with cost * tax (coming back with apples; roads are two-way, so the way back costs the same as the way there); the answer is the smallest out + price + back over all shops",
+      "time": "O(n (n + m) log n)",
+      "space": "O(n + m)"
+    }
+  ]
+}

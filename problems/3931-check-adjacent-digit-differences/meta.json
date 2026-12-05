@@ -1,0 +1,32 @@
+{
+  "id": 3931,
+  "slug": "check-adjacent-digit-differences",
+  "title": "Check Adjacent Digit Differences",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "isAdjacentDiffAtMostTwo",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_neighbours",
+      "name": "Compare each pair of neighbouring digits; fail as soon as two differ by more than 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

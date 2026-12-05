@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 2, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0]]], "expected": 1},
+    {"name": "example 2", "args": [[[1, 2], [3, 4]]], "expected": 1},
+    {"name": "example 3", "args": [[[1, 0, 1], [0, 1, 0], [1, 0, 1]]], "expected": 5},
+    {"name": "example 4", "args": [[[1, 1], [1, 1]]], "expected": 4},
+    {"name": "corner is ignored", "args": [[[1, 0], [0, 5]]], "expected": 2},
+    {"name": "all zeros", "args": [[[0, 0], [0, 0]]], "expected": 0}
+  ]
+}
