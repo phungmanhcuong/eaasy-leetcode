@@ -1,0 +1,42 @@
+{
+  "id": 56,
+  "slug": "merge-intervals",
+  "title": "Merge Intervals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "quicksort"
+  ],
+  "patterns": [
+    "intervals",
+    "sort-then-sweep",
+    "line-sweep"
+  ],
+  "signature": {
+    "name": "merge",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_merge",
+      "name": "Sort by start, extend or open",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sweep_events",
+      "name": "Sweep over start and end events",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

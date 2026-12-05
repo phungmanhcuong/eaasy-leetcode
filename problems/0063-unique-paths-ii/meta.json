@@ -1,0 +1,41 @@
+{
+  "id": 63,
+  "slug": "unique-paths-ii",
+  "title": "Unique Paths II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "uniquePathsWithObstacles",
+    "params": [
+      {
+        "name": "obstacleGrid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_row",
+      "name": "Count paths row by row, obstacles count 0",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion from the goal with memo",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

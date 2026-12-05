@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["Hello World"], "expected": 5},
+    {"name": "example 2, spaces on both sides", "args": ["   fly me   to   the moon  "], "expected": 4},
+    {"name": "example 3", "args": ["luffy is still joyboy"], "expected": 6},
+    {"name": "one word", "args": ["a"], "expected": 1},
+    {"name": "one word with trailing spaces", "args": ["day   "], "expected": 3},
+    {"name": "one word with leading spaces", "args": ["   day"], "expected": 3},
+    {"name": "single letters", "args": ["a b c"], "expected": 1},
+    {"name": "long last word", "args": ["x internationalization"], "expected": 20}
+  ]
+}

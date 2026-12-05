@@ -1,0 +1,45 @@
+{
+  "id": 59,
+  "slug": "spiral-matrix-ii",
+  "title": "Spiral Matrix II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "matrix-traversal",
+    "boundary-shrinking",
+    "direction-vectors"
+  ],
+  "signature": {
+    "name": "generateMatrix",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]",
+      "rowsize": "param_1",
+      "colsize": "param_1",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_boundaries",
+      "name": "Four boundaries that move inwards",
+      "time": "O(n^2)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "turn_when_blocked",
+      "name": "Walk and turn right when the next cell is taken",
+      "time": "O(n^2)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

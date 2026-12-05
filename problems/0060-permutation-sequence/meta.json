@@ -1,0 +1,46 @@
+{
+  "id": 60,
+  "slug": "permutation-sequence",
+  "title": "Permutation Sequence",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "recursion"
+  ],
+  "patterns": [
+    "factorial-number-system",
+    "permutation-order",
+    "math"
+  ],
+  "signature": {
+    "name": "getPermutation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "factorial_digits",
+      "name": "Pick each position by dividing by a factorial",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "step_k_times",
+      "name": "Apply next-permutation k - 1 times",
+      "time": "O(k * n)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

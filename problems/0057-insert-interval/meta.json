@@ -1,0 +1,44 @@
+{
+  "id": 57,
+  "slug": "insert-interval",
+  "title": "Insert Interval",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "intervals",
+    "three-phase-scan",
+    "binary-search-boundaries"
+  ],
+  "signature": {
+    "name": "insert",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      },
+      {
+        "name": "newInterval",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_phases",
+      "name": "One pass: before, overlapping, after",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "binary_search",
+      "name": "Binary search for the overlapped range",
+      "time": "O(log n) search + O(n) copy",
+      "space": "O(n)"
+    }
+  ]
+}

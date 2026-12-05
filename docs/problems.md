@@ -2,7 +2,7 @@
 
 # Problems by number
 
-57 problems solved.
+68 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -56,9 +56,20 @@
 | 48 | [Rotate Image](../problems/0048-rotate-image/README.md) | Medium | Transpose, then reverse each row; Rotate four cells at a time, ring by ring | local tests only |
 | 49 | [Group Anagrams](../problems/0049-group-anagrams/README.md) | Medium | Group by the sorted letters; Group by the letter counts | local tests only |
 | 50 | [Pow(x, n)](../problems/0050-powx-n/README.md) | Medium | Square and multiply, bit by bit; Recursion on n / 2 | local tests only |
+| 51 | [N-Queens](../problems/0051-n-queens/README.md) | Hard | Row by row with column and diagonal flags; Row by row with three bitmasks | local tests only |
+| 52 | [N-Queens II](../problems/0052-n-queens-ii/README.md) | Hard | Count with three bitmasks; Count with column and diagonal flags | local tests only |
 | 53 | [Maximum Subarray](../problems/0053-maximum-subarray/README.md) | Medium | Kadane: best sum ending at each index; Prefix sums: current prefix minus the smallest earlier prefix; Divide and conquer with four values per segment | local tests only |
 | 54 | [Spiral Matrix](../problems/0054-spiral-matrix/README.md) | Medium | Four boundaries that move inwards; Walk with a direction vector and shrinking run lengths | local tests only |
 | 55 | [Jump Game](../problems/0055-jump-game/README.md) | Medium | Greedy: furthest index reachable so far; From the back: move the goal to the last good index | local tests only |
+| 56 | [Merge Intervals](../problems/0056-merge-intervals/README.md) | Medium | Sort by start, extend or open; Sweep over start and end events | local tests only |
+| 57 | [Insert Interval](../problems/0057-insert-interval/README.md) | Medium | One pass: before, overlapping, after; Binary search for the overlapped range | local tests only |
+| 58 | [Length of Last Word](../problems/0058-length-of-last-word/README.md) | Easy | Scan from the end: skip spaces, count letters; Split into words | local tests only |
+| 59 | [Spiral Matrix II](../problems/0059-spiral-matrix-ii/README.md) | Medium | Four boundaries that move inwards; Walk and turn right when the next cell is taken | local tests only |
+| 60 | [Permutation Sequence](../problems/0060-permutation-sequence/README.md) | Hard | Pick each position by dividing by a factorial; Apply next-permutation k - 1 times | local tests only |
+| 61 | [Rotate List](../problems/0061-rotate-list/README.md) | Medium | Close the list into a ring, then cut; Two pointers k apart | local tests only |
+| 62 | [Unique Paths](../problems/0062-unique-paths/README.md) | Medium | Count paths cell by cell, one row kept; Closed form: a binomial coefficient | local tests only |
+| 63 | [Unique Paths II](../problems/0063-unique-paths-ii/README.md) | Medium | Count paths row by row, obstacles count 0; Recursion from the goal with memo | local tests only |
+| 64 | [Minimum Path Sum](../problems/0064-minimum-path-sum/README.md) | Medium | Cheapest cost to each cell, one row kept; Overwrite the grid with the costs | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |

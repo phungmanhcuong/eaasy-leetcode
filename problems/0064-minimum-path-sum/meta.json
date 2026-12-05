@@ -1,0 +1,42 @@
+{
+  "id": 64,
+  "slug": "minimum-path-sum",
+  "title": "Minimum Path Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp",
+    "rolling-array",
+    "shortest-path-dag"
+  ],
+  "signature": {
+    "name": "minPathSum",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_row",
+      "name": "Cheapest cost to each cell, one row kept",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_in_place",
+      "name": "Overwrite the grid with the costs",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

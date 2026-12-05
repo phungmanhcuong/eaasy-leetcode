@@ -1,0 +1,46 @@
+{
+  "id": 62,
+  "slug": "unique-paths",
+  "title": "Unique Paths",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "grid-dp",
+    "combinatorics",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "uniquePaths",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_row",
+      "name": "Count paths cell by cell, one row kept",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "binomial",
+      "name": "Closed form: a binomial coefficient",
+      "time": "O(min(m, n))",
+      "space": "O(1)"
+    }
+  ]
+}

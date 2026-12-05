@@ -1,0 +1,39 @@
+{
+  "id": 58,
+  "slug": "length-of-last-word",
+  "title": "Length of Last Word",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "scan-from-right",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "lengthOfLastWord",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_from_end",
+      "name": "Scan from the end: skip spaces, count letters",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "split",
+      "name": "Split into words",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

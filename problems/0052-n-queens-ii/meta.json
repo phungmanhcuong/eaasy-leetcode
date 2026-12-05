@@ -1,0 +1,41 @@
+{
+  "id": 52,
+  "slug": "n-queens-ii",
+  "title": "N-Queens II",
+  "difficulty": "Hard",
+  "topics": [
+    "backtracking",
+    "algorithm-x"
+  ],
+  "patterns": [
+    "backtracking",
+    "bitmask",
+    "counting"
+  ],
+  "signature": {
+    "name": "totalNQueens",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmask",
+      "name": "Count with three bitmasks",
+      "time": "O(n!)",
+      "space": "O(n) stack"
+    },
+    {
+      "file": "backtracking_sets",
+      "name": "Count with column and diagonal flags",
+      "time": "O(n!)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 51,
+  "slug": "n-queens",
+  "title": "N-Queens",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "backtracking",
+    "algorithm-x"
+  ],
+  "patterns": [
+    "backtracking",
+    "bitmask",
+    "diagonal-indexing",
+    "constraint-propagation"
+  ],
+  "signature": {
+    "name": "solveNQueens",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>",
+      "colsize": "param_1",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_sets",
+      "name": "Row by row with column and diagonal flags",
+      "time": "O(n!)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "bitmask",
+      "name": "Row by row with three bitmasks",
+      "time": "O(n!)",
+      "space": "O(n) besides the output"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 61,
+  "slug": "rotate-list",
+  "title": "Rotate List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "linked-list",
+    "fast-slow-gap",
+    "make-a-ring"
+  ],
+  "signature": {
+    "name": "rotateRight",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "close_ring",
+      "name": "Close the list into a ring, then cut",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "two_pointers_gap",
+      "name": "Two pointers k apart",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
