@@ -1,0 +1,37 @@
+{
+  "id": 3106,
+  "slug": "lexicographically-smallest-string-after-operations-with-constraint",
+  "title": "Lexicographically Smallest String After Operations With Constraint",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-from-the-left"
+  ],
+  "signature": {
+    "name": "getSmallestString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lower_from_left",
+      "name": "Earlier letters matter most; walk from the left: if the budget can turn this letter into 'a' (going either way around the alphabet), do it; otherwise lower it as far as the budget allows and stop",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

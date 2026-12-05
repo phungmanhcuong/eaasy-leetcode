@@ -1,0 +1,32 @@
+{
+  "id": 3099,
+  "slug": "harshad-number",
+  "title": "Harshad Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "sumOfTheDigitsOfHarshadNumber",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_sum_check",
+      "name": "Add up the digits; if that sum divides x, return it, otherwise -1",
+      "time": "O(log x)",
+      "space": "O(1)"
+    }
+  ]
+}

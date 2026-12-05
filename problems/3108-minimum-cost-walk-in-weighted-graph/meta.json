@@ -1,0 +1,43 @@
+{
+  "id": 3108,
+  "slug": "minimum-cost-walk-in-weighted-graph",
+  "title": "Minimum Cost Walk in Weighted Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-with-and"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[][]",
+        "name": "query"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "component_and",
+      "name": "A walk may repeat edges, and AND can only drop bits, so the best walk uses every edge of its connected group; with union-find, keep the AND of all edge weights per group; answer 0 for the same node, -1 for different groups",
+      "time": "O((n + m + q) α(n))",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3101,
+  "slug": "count-alternating-subarrays",
+  "title": "Count Alternating Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "count-by-run"
+  ],
+  "signature": {
+    "name": "countAlternatingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_length",
+      "name": "Keep the length of the alternating run that ends at the current number; every one of those starts gives an alternating subarray ending here",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

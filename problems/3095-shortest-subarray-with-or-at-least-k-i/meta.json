@@ -1,0 +1,38 @@
+{
+  "id": 3095,
+  "slug": "shortest-subarray-with-or-at-least-k-i",
+  "title": "Shortest Subarray With OR at Least K I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "sliding-window"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "minimumSubarrayLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_each_start",
+      "name": "The array is tiny: from each start, grow the subarray and keep its OR until it reaches k",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

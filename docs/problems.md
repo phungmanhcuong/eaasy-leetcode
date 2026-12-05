@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2329 problems solved.
+2341 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2335,3 +2335,15 @@
 | 3091 | [Apply Operations to Make Sum of Array Greater Than or Equal to k](../problems/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k/README.md) | Medium | It is best to first raise the single 1 to some value v (v - 1 steps), then copy it until the total reaches k (ceil(k / v) - 1 copies); try every v up to k | local tests only |
 | 3092 | [Most Frequent IDs](../problems/3092-most-frequent-ids/README.md) | Medium | Keep each ID's count, and a sorted map from count to how many IDs have it; after each step, the largest key of that map is the answer | local tests only |
 | 3093 | [Longest Common Suffix Queries](../problems/3093-longest-common-suffix-queries/README.md) | Hard | Insert every container word backwards into a trie, and remember at each node the best word passing through it (shortest, then earliest); a query walks its own reversed letters as far as it can and reads the best word there | local tests only |
+| 3095 | [Shortest Subarray With OR at Least K I](../problems/3095-shortest-subarray-with-or-at-least-k-i/README.md) | Easy | The array is tiny: from each start, grow the subarray and keep its OR until it reaches k | local tests only |
+| 3096 | [Minimum Levels to Gain More Points](../problems/3096-minimum-levels-to-gain-more-points/README.md) | Medium | Score each level +1 or -1; walk the split point and compare Alice's running score with the rest of the total | local tests only |
+| 3097 | [Shortest Subarray With OR at Least K II](../problems/3097-shortest-subarray-with-or-at-least-k-ii/README.md) | Medium | Slide a window; keep, for each bit, how many numbers in the window have it, so the window's OR is known even after removing a number; while the OR is at least k, record the length and shrink from the left | local tests only |
+| 3098 | [Find the Sum of Subsequence Powers](../problems/3098-find-the-sum-of-subsequence-powers/README.md) | Hard | Sort; the answer is a sum over thresholds d of (how many k-subsequences have all gaps at least d) times the step to the next threshold; count those subsequences with a DP over (last index, size) for each possible gap value | local tests only |
+| 3099 | [Harshad Number](../problems/3099-harshad-number/README.md) | Easy | Add up the digits; if that sum divides x, return it, otherwise -1 | local tests only |
+| 3100 | [Water Bottles II](../problems/3100-water-bottles-ii/README.md) | Medium | Drink everything, then keep trading numExchange empties for one full bottle (the price goes up by 1 each trade) and drink it | local tests only |
+| 3101 | [Count Alternating Subarrays](../problems/3101-count-alternating-subarrays/README.md) | Medium | Keep the length of the alternating run that ends at the current number; every one of those starts gives an alternating subarray ending here | local tests only |
+| 3102 | [Minimize Manhattan Distances](../problems/3102-minimize-manhattan-distances/README.md) | Hard | The largest Manhattan distance is max(maxS - minS, maxD - minD) with s = x + y and d = x - y; only removing one of the 4 points that set those extremes can help, so try each and recompute in one pass | local tests only |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](../problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | Easy | Walk once, keeping the length of the strictly increasing run and of the strictly decreasing run that end here; keep the longest | local tests only |
+| 3106 | [Lexicographically Smallest String After Operations With Constraint](../problems/3106-lexicographically-smallest-string-after-operations-with-constraint/README.md) | Medium | Earlier letters matter most; walk from the left: if the budget can turn this letter into 'a' (going either way around the alphabet), do it; otherwise lower it as far as the budget allows and stop | local tests only |
+| 3107 | [Minimum Operations to Make Median of Array Equal to K](../problems/3107-minimum-operations-to-make-median-of-array-equal-to-k/README.md) | Medium | Sort; the median is the middle number (the upper one for even length); if it is below k, raise it and every bigger-index number still below k; if above, lower it and every smaller-index number still above k | local tests only |
+| 3108 | [Minimum Cost Walk in Weighted Graph](../problems/3108-minimum-cost-walk-in-weighted-graph/README.md) | Hard | A walk may repeat edges, and AND can only drop bits, so the best walk uses every edge of its connected group; with union-find, keep the AND of all edge weights per group; answer 0 for the same node, -1 for different groups | local tests only |

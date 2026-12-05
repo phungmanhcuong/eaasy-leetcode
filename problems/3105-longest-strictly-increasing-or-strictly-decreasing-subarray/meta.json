@@ -1,0 +1,32 @@
+{
+  "id": 3105,
+  "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+  "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass-run-length"
+  ],
+  "signature": {
+    "name": "longestMonotonicSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_runs",
+      "name": "Walk once, keeping the length of the strictly increasing run and of the strictly decreasing run that end here; keep the longest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

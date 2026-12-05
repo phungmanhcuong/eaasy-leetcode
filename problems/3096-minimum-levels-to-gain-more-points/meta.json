@@ -1,0 +1,33 @@
+{
+  "id": 3096,
+  "slug": "minimum-levels-to-gain-more-points",
+  "title": "Minimum Levels to Gain More Points",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-score"
+  ],
+  "signature": {
+    "name": "minimumLevels",
+    "params": [
+      {
+        "name": "possible",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_score",
+      "name": "Score each level +1 or -1; walk the split point and compare Alice's running score with the rest of the total",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

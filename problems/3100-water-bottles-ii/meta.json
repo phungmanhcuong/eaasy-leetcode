@@ -1,0 +1,37 @@
+{
+  "id": 3100,
+  "slug": "water-bottles-ii",
+  "title": "Water Bottles II",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "maxBottlesDrunk",
+    "params": [
+      {
+        "name": "numBottles",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "numExchange"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_exchange",
+      "name": "Drink everything, then keep trading numExchange empties for one full bottle (the price goes up by 1 each trade) and drink it",
+      "time": "O(sqrt(numBottles))",
+      "space": "O(1)"
+    }
+  ]
+}

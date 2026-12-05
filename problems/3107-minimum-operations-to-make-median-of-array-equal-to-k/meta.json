@@ -1,0 +1,38 @@
+{
+  "id": 3107,
+  "slug": "minimum-operations-to-make-median-of-array-equal-to-k",
+  "title": "Minimum Operations to Make Median of Array Equal to K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-fix-one-side"
+  ],
+  "signature": {
+    "name": "minOperationsToMakeMedianK",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fix_median_side",
+      "name": "Sort; the median is the middle number (the upper one for even length); if it is below k, raise it and every bigger-index number still below k; if above, lower it and every smaller-index number still above k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

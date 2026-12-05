@@ -1,0 +1,38 @@
+{
+  "id": 3097,
+  "slug": "shortest-subarray-with-or-at-least-k-ii",
+  "title": "Shortest Subarray With OR at Least K II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-bit-counts"
+  ],
+  "signature": {
+    "name": "minimumSubarrayLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_count_window",
+      "name": "Slide a window; keep, for each bit, how many numbers in the window have it, so the window's OR is known even after removing a number; while the OR is at least k, record the length and shrink from the left",
+      "time": "O(30 n)",
+      "space": "O(30)"
+    }
+  ]
+}

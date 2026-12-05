@@ -1,0 +1,36 @@
+{
+  "id": 3102,
+  "slug": "minimize-manhattan-distances",
+  "title": "Minimize Manhattan Distances",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "manhattan-rotation"
+  ],
+  "signature": {
+    "name": "minimumDistance",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_extremes",
+      "name": "The largest Manhattan distance is max(maxS - minS, maxD - minD) with s = x + y and d = x - y; only removing one of the 4 points that set those extremes can help, so try each and recompute in one pass",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

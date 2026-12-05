@@ -1,0 +1,38 @@
+{
+  "id": 3098,
+  "slug": "find-the-sum-of-subsequence-powers",
+  "title": "Find the Sum of Subsequence Powers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "count-by-threshold"
+  ],
+  "signature": {
+    "name": "sumOfPowers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "threshold_counts",
+      "name": "Sort; the answer is a sum over thresholds d of (how many k-subsequences have all gaps at least d) times the step to the next threshold; count those subsequences with a DP over (last index, size) for each possible gap value",
+      "time": "O(n^4)",
+      "space": "O(n * k)"
+    }
+  ]
+}
