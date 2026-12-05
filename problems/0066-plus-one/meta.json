@@ -1,0 +1,41 @@
+{
+  "id": 66,
+  "slug": "plus-one",
+  "title": "Plus One",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digit-by-digit-arithmetic",
+    "scan-from-right",
+    "carry"
+  ],
+  "signature": {
+    "name": "plusOne",
+    "params": [
+      {
+        "name": "digits",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "carry_from_right",
+      "name": "From the right: stop at the first digit below 9",
+      "time": "O(n)",
+      "space": "O(1), O(n) only for all nines"
+    },
+    {
+      "file": "general_add",
+      "name": "General add-a-number with a carry",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

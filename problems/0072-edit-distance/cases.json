@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["horse", "ros"], "expected": 3},
+    {"name": "example 2", "args": ["intention", "execution"], "expected": 5},
+    {"name": "both empty", "args": ["", ""], "expected": 0},
+    {"name": "first empty: insert all", "args": ["", "abc"], "expected": 3},
+    {"name": "second empty: delete all", "args": ["abc", ""], "expected": 3},
+    {"name": "equal words", "args": ["same", "same"], "expected": 0},
+    {"name": "one replacement", "args": ["cat", "cut"], "expected": 1},
+    {"name": "one insertion", "args": ["cat", "cart"], "expected": 1},
+    {"name": "one deletion", "args": ["cart", "cat"], "expected": 1},
+    {"name": "nothing in common", "args": ["abc", "xyz"], "expected": 3},
+    {"name": "classic", "args": ["kitten", "sitting"], "expected": 3},
+    {"name": "shift by one (insert at one end, delete at the other)", "args": ["abcdef", "bcdefg"], "expected": 2},
+    {"name": "repeated letters", "args": ["aaa", "aaaa"], "expected": 1},
+    {"name": "sunday saturday", "args": ["sunday", "saturday"], "expected": 3},
+    {"name": "reversed", "args": ["abc", "cba"], "expected": 2}
+  ]
+}

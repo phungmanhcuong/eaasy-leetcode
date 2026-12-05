@@ -1,0 +1,49 @@
+{
+  "id": 75,
+  "slug": "sort-colors",
+  "title": "Sort Colors",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting",
+    "quicksort",
+    "bubble-sort"
+  ],
+  "patterns": [
+    "three-way-partition",
+    "dutch-national-flag",
+    "counting-sort",
+    "in-place-array"
+  ],
+  "signature": {
+    "name": "sortColors",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "dutch_flag",
+      "name": "One pass, three regions (Dutch national flag)",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "counting",
+      "name": "Count, then overwrite",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

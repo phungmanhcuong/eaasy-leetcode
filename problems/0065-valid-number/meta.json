@@ -1,0 +1,39 @@
+{
+  "id": 65,
+  "slug": "valid-number",
+  "title": "Valid Number",
+  "difficulty": "Hard",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "parsing-state-machine",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "isNumber",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flags_scan",
+      "name": "One scan with three flags",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "state_machine",
+      "name": "Explicit state machine with a transition table",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

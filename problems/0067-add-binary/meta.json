@@ -1,0 +1,47 @@
+{
+  "id": 67,
+  "slug": "add-binary",
+  "title": "Add Binary",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "bit-manipulation",
+    "simulation"
+  ],
+  "patterns": [
+    "digit-by-digit-arithmetic",
+    "carry",
+    "bit-manipulation"
+  ],
+  "signature": {
+    "name": "addBinary",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "name": "b",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "carry_loop",
+      "name": "Column by column from the right with a carry",
+      "time": "O(max(m, n))",
+      "space": "O(max(m, n))"
+    },
+    {
+      "file": "xor_and_shift",
+      "name": "Bitwise: XOR adds, AND finds the carries",
+      "time": "O((m + n)^2) on big integers",
+      "space": "O(m + n)"
+    }
+  ]
+}

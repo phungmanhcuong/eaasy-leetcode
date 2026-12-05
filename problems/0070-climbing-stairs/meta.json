@@ -1,0 +1,48 @@
+{
+  "id": 70,
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "linear-dp",
+    "fibonacci",
+    "matrix-exponentiation"
+  ],
+  "signature": {
+    "name": "climbStairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_variables",
+      "name": "Bottom-up with two variables",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion with memo",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "matrix_power",
+      "name": "Power of a 2 x 2 matrix",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

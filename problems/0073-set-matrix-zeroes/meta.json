@@ -1,0 +1,45 @@
+{
+  "id": 73,
+  "slug": "set-matrix-zeroes",
+  "title": "Set Matrix Zeroes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix"
+  ],
+  "patterns": [
+    "matrix-in-place-markers",
+    "use-input-as-storage"
+  ],
+  "signature": {
+    "name": "setZeroes",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "first_row_col_markers",
+      "name": "Use the first row and column as marker storage",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "row_col_flags",
+      "name": "A flag per row and per column",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

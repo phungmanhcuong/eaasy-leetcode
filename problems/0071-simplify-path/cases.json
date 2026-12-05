@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1, trailing slash", "args": ["/home/"], "expected": "/home"},
+    {"name": "example 2, double slash", "args": ["/home//foo/"], "expected": "/home/foo"},
+    {"name": "example 3, parent directory", "args": ["/home/user/Documents/../Pictures"], "expected": "/home/user/Pictures"},
+    {"name": "example 4, parent of the root", "args": ["/../"], "expected": "/"},
+    {"name": "example 5, three dots are a name", "args": ["/.../a/../b/c/../d/./"], "expected": "/.../b/d"},
+    {"name": "root only", "args": ["/"], "expected": "/"},
+    {"name": "many slashes", "args": ["///"], "expected": "/"},
+    {"name": "current directory", "args": ["/./././"], "expected": "/"},
+    {"name": "back to the root and beyond", "args": ["/a/b/../../../c"], "expected": "/c"},
+    {"name": "names with dots", "args": ["/a.b/.c/d./..e"], "expected": "/a.b/.c/d./..e"},
+    {"name": "ends with two dots", "args": ["/a/b/.."], "expected": "/a"},
+    {"name": "ends with one dot", "args": ["/a/b/."], "expected": "/a/b"},
+    {"name": "everything cancelled", "args": ["/a/../b/../c/.."], "expected": "/"},
+    {"name": "underscores and digits", "args": ["/a_1//b2/./"], "expected": "/a_1/b2"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 72,
+  "slug": "edit-distance",
+  "title": "Edit Distance",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "edit-distance",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "minDistance",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "name": "word2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_table",
+      "name": "Table over prefixes of both words",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "dp_one_row",
+      "name": "The same table, one row kept",
+      "time": "O(m * n)",
+      "space": "O(min(m, n))"
+    }
+  ]
+}

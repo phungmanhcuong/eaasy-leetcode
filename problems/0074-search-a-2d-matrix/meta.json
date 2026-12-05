@@ -1,0 +1,45 @@
+{
+  "id": 74,
+  "slug": "search-a-2d-matrix",
+  "title": "Search a 2D Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "matrix"
+  ],
+  "patterns": [
+    "binary-search-flattened-index",
+    "staircase-search"
+  ],
+  "signature": {
+    "name": "searchMatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flattened_binary_search",
+      "name": "Binary search on the matrix read as one sorted array",
+      "time": "O(log(m * n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "staircase",
+      "name": "Staircase walk from the top-right corner",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

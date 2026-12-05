@@ -1,0 +1,41 @@
+{
+  "id": 71,
+  "slug": "simplify-path",
+  "title": "Simplify Path",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack",
+    "string-parsing",
+    "tokenise-by-separator"
+  ],
+  "signature": {
+    "name": "simplifyPath",
+    "params": [
+      {
+        "name": "path",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_names",
+      "name": "Split on slashes, keep the directory names on a stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "manual_scan",
+      "name": "Scan by hand and edit the output in place",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

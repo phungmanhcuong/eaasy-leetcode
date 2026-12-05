@@ -2,7 +2,7 @@
 
 # Problems by number
 
-68 problems solved.
+78 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -70,6 +70,16 @@
 | 62 | [Unique Paths](../problems/0062-unique-paths/README.md) | Medium | Count paths cell by cell, one row kept; Closed form: a binomial coefficient | local tests only |
 | 63 | [Unique Paths II](../problems/0063-unique-paths-ii/README.md) | Medium | Count paths row by row, obstacles count 0; Recursion from the goal with memo | local tests only |
 | 64 | [Minimum Path Sum](../problems/0064-minimum-path-sum/README.md) | Medium | Cheapest cost to each cell, one row kept; Overwrite the grid with the costs | local tests only |
+| 65 | [Valid Number](../problems/0065-valid-number/README.md) | Hard | One scan with three flags; Explicit state machine with a transition table | local tests only |
+| 66 | [Plus One](../problems/0066-plus-one/README.md) | Easy | From the right: stop at the first digit below 9; General add-a-number with a carry | local tests only |
+| 67 | [Add Binary](../problems/0067-add-binary/README.md) | Medium | Column by column from the right with a carry; Bitwise: XOR adds, AND finds the carries | local tests only |
+| 69 | [Sqrt(x)](../problems/0069-sqrtx/README.md) | Easy | Binary search for the last r with r * r <= x; Newton's iteration on integers | local tests only |
+| 70 | [Climbing Stairs](../problems/0070-climbing-stairs/README.md) | Easy | Bottom-up with two variables; Recursion with memo; Power of a 2 x 2 matrix | local tests only |
+| 71 | [Simplify Path](../problems/0071-simplify-path/README.md) | Medium | Split on slashes, keep the directory names on a stack; Scan by hand and edit the output in place | local tests only |
+| 72 | [Edit Distance](../problems/0072-edit-distance/README.md) | Medium | Table over prefixes of both words; The same table, one row kept | local tests only |
+| 73 | [Set Matrix Zeroes](../problems/0073-set-matrix-zeroes/README.md) | Medium | Use the first row and column as marker storage; A flag per row and per column | local tests only |
+| 74 | [Search a 2D Matrix](../problems/0074-search-a-2d-matrix/README.md) | Medium | Binary search on the matrix read as one sorted array; Staircase walk from the top-right corner | local tests only |
+| 75 | [Sort Colors](../problems/0075-sort-colors/README.md) | Medium | One pass, three regions (Dutch national flag); Count, then overwrite | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
