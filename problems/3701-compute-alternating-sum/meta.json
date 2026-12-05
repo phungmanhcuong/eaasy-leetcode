@@ -1,0 +1,33 @@
+{
+  "id": 3701,
+  "slug": "compute-alternating-sum",
+  "title": "Compute Alternating Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "alternatingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "plus_minus",
+      "name": "Add numbers at even positions and subtract numbers at odd positions",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

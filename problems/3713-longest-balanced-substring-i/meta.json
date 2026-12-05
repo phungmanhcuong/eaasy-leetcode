@@ -1,0 +1,35 @@
+{
+  "id": 3713,
+  "slug": "longest-balanced-substring-i",
+  "title": "Longest Balanced Substring I",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-substring"
+  ],
+  "signature": {
+    "name": "longestBalanced",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_and_check",
+      "name": "From each start, grow the substring keeping letter counts, the number of different letters and the largest count; it is balanced when largest count * different letters equals its length",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

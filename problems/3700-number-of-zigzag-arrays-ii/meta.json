@@ -1,0 +1,41 @@
+{
+  "id": 3700,
+  "slug": "number-of-zigzag-arrays-ii",
+  "title": "Number of ZigZag Arrays II",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-recurrence"
+  ],
+  "signature": {
+    "name": "zigZagArrays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recurrence_jump",
+      "name": "The counts for growing n follow a fixed linear rule (a linear recurrence of order at most 2m); compute the first few counts with the DP from part I, find the rule with Berlekamp-Massey, then jump to n by raising x to the power n modulo the rule's polynomial",
+      "time": "O(m^2 log n)",
+      "space": "O(m)"
+    }
+  ]
+}

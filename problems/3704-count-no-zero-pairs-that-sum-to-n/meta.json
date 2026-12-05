@@ -1,0 +1,33 @@
+{
+  "id": 3704,
+  "slug": "count-no-zero-pairs-that-sum-to-n",
+  "title": "Count No-Zero Pairs That Sum to N",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp-with-carry"
+  ],
+  "signature": {
+    "name": "countNoZeroPairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digits_with_carry",
+      "name": "Build a and b digit by digit from the lowest place, with a carry; each number uses digits 1-9 until it ends (after which its digits are 0), and the digit sum plus carry must match n's digit; count the ways where both numbers have at least one digit and no carry is left",
+      "time": "O(digits * 81)",
+      "space": "O(1)"
+    }
+  ]
+}

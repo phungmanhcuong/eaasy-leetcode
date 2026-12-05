@@ -1,0 +1,67 @@
+{
+  "id": 3709,
+  "slug": "design-exam-scores-tracker",
+  "title": "Design Exam Scores Tracker",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "design",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-with-binary-search"
+  ],
+  "signature": {
+    "classname": "ExamTracker",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "time"
+          },
+          {
+            "type": "integer",
+            "name": "score"
+          }
+        ],
+        "name": "record",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "startTime"
+          },
+          {
+            "type": "integer",
+            "name": "endTime"
+          }
+        ],
+        "name": "totalScore",
+        "return": {
+          "type": "long"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "times_and_prefix_sums",
+      "name": "Records come in time order, so keep the times and running score totals in two lists; a range total is a difference of running totals found by binary search",
+      "time": "O(log n) per query",
+      "space": "O(n)"
+    }
+  ]
+}

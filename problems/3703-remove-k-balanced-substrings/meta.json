@@ -1,0 +1,38 @@
+{
+  "id": 3703,
+  "slug": "remove-k-balanced-substrings",
+  "title": "Remove K-Balanced Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-of-runs"
+  ],
+  "signature": {
+    "name": "removeSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_stack",
+      "name": "Keep the result as a stack of runs (character, count); after adding a ')', if the top run has exactly k ')' and the run below has at least k '(', remove those 2k characters at once; removals can chain, which the stack handles",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

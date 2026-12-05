@@ -1,0 +1,32 @@
+{
+  "id": 3708,
+  "slug": "longest-fibonacci-subarray",
+  "title": "Longest Fibonacci Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass-run"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fib_run",
+      "name": "Any two neighbours form a valid subarray; walk from the third number on, growing the current run while each number equals the sum of the two before it, otherwise restart at length 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

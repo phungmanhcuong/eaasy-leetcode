@@ -1,0 +1,46 @@
+{
+  "id": 3715,
+  "slug": "sum-of-perfect-square-ancestors",
+  "title": "Sum of Perfect Square Ancestors",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "tree",
+    "depth-first-search",
+    "counting",
+    "number-theory"
+  ],
+  "patterns": [
+    "square-free-kernel-on-path"
+  ],
+  "signature": {
+    "name": "sumOfAncestors",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kernel_counts_on_path",
+      "name": "Two numbers multiply to a perfect square exactly when they have the same square-free part (the product of primes appearing an odd number of times); walk the tree keeping counts of square-free parts on the root path, and add the count matching each node's part",
+      "time": "O(V log log V + n log V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

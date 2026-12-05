@@ -1,0 +1,33 @@
+{
+  "id": 3707,
+  "slug": "equal-score-substrings",
+  "title": "Equal Score Substrings",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "scoreBalance",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_score",
+      "name": "Compute the total score; walk through the string adding letter scores, and check whether the left part ever holds exactly half",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

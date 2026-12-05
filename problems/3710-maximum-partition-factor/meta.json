@@ -1,0 +1,37 @@
+{
+  "id": 3710,
+  "slug": "maximum-partition-factor",
+  "title": "Maximum Partition Factor",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "binary-search-with-bipartite-check"
+  ],
+  "signature": {
+    "name": "maxPartitionFactor",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_with_two_colours",
+      "name": "Binary search the answer d among the pairwise distances; every pair closer than d must go to different groups, which is possible exactly when that 'too close' graph can be two-coloured; the largest d that works is the answer",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3714,
+  "slug": "longest-balanced-substring-ii",
+  "title": "Longest Balanced Substring II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-differences-in-a-map"
+  ],
+  "signature": {
+    "name": "longestBalanced",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_two_three_letters",
+      "name": "With only a, b and c, a balanced substring uses one, two or three letters: one letter is the longest run; for two letters, inside stretches without the third letter, equal counts mean the same prefix difference; for all three, the same pair of prefix differences; the first index of each difference gives the longest stretch",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

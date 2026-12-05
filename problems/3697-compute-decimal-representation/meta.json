@@ -1,0 +1,33 @@
+{
+  "id": 3697,
+  "slug": "compute-decimal-representation",
+  "title": "Compute Decimal Representation",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "decimalRepresentation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_times_place",
+      "name": "Write each non-zero digit times its place value (500, 30, 7 for 537), from the largest place down",
+      "time": "O(digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

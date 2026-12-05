@@ -1,0 +1,33 @@
+{
+  "id": 3702,
+  "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+  "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "longestSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "drop_at_most_one",
+      "name": "If the XOR of everything is not 0, take everything; otherwise dropping one non-zero number makes the XOR non-zero; if all numbers are 0, nothing works",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

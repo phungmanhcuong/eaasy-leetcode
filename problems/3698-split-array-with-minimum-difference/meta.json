@@ -1,0 +1,33 @@
+{
+  "id": 3698,
+  "slug": "split-array-with-minimum-difference",
+  "title": "Split Array With Minimum Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-flags"
+  ],
+  "signature": {
+    "name": "splitArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "valid_cuts",
+      "name": "Mark which prefixes are strictly increasing and which suffixes are strictly decreasing; try every cut where both sides qualify and keep the smallest difference of sums",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

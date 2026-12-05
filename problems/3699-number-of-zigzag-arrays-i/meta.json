@@ -1,0 +1,41 @@
+{
+  "id": 3699,
+  "slug": "number-of-zigzag-arrays-i",
+  "title": "Number of ZigZag Arrays I",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "zigZagArrays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_down_counts",
+      "name": "Count arrays by their last value and whether the last step went up or down; the next step must go the other way, so new 'up' counts at v add up the 'down' counts below v, and new 'down' counts add up the 'up' counts above v (prefix sums)",
+      "time": "O(n * m)",
+      "space": "O(m)"
+    }
+  ]
+}
