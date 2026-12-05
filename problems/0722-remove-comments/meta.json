@@ -1,0 +1,41 @@
+{
+  "id": 722,
+  "slug": "remove-comments",
+  "title": "Remove Comments",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "state-machine-scanner",
+    "lexer-with-two-character-lookahead",
+    "regular-expression"
+  ],
+  "signature": {
+    "name": "removeComments",
+    "params": [
+      {
+        "name": "source",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_with_block_flag",
+      "name": "Scan character by character with one flag: inside a block comment or not",
+      "time": "O(total characters)",
+      "space": "O(total characters)"
+    },
+    {
+      "file": "regex_on_joined_text",
+      "name": "Join the lines and delete both kinds of comment with one regular expression",
+      "time": "O(total characters)",
+      "space": "O(total characters)"
+    }
+  ]
+}

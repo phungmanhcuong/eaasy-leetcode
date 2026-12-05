@@ -1,0 +1,44 @@
+{
+  "id": 720,
+  "slug": "longest-word-in-dictionary",
+  "title": "Longest Word in Dictionary",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie",
+    "sorting"
+  ],
+  "patterns": [
+    "build-words-letter-by-letter",
+    "hash-set-of-buildable-words",
+    "trie-with-word-ends"
+  ],
+  "signature": {
+    "name": "longestWord",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_buildable_set",
+      "name": "Sort the words; a word is buildable when the word without its last letter is buildable",
+      "time": "O(n log n * L)",
+      "space": "O(n * L)"
+    },
+    {
+      "file": "trie_dfs",
+      "name": "Trie of all words; search only through nodes that end a word",
+      "time": "O(total letters)",
+      "space": "O(total letters)"
+    }
+  ]
+}

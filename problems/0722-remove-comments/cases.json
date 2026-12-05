@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "args": [["/*Test program */", "int main()", "{ ", "  // variable declaration ", "int a, b, c;", "/* This is a test", "   multiline  ", "   comment for ", "   testing */", "a = b + c;", "}"]],
+     "expected": ["int main()", "{ ", "  ", "int a, b, c;", "a = b + c;", "}"]},
+    {"name": "example 2: a block comment joins two lines",
+     "args": [["a/*comment", "line", "more_comment*/b"]],
+     "expected": ["ab"]},
+    {"name": "comment markers inside comments",
+     "args": [["a//*b//*c", "blank", "d/*/e*//f"]],
+     "expected": ["a", "blank", "d/f"]},
+    {"name": "the slash of /*/ does not close the block",
+     "args": [["/*/", " x */y"]],
+     "expected": ["y"]},
+    {"name": "a block comment and a line comment on one line",
+     "args": [["a/*b*/c//d"]],
+     "expected": ["ac"]},
+    {"name": "only a comment",
+     "args": [["//only"]],
+     "expected": []},
+    {"name": "two block comments on one line",
+     "args": [["void f() {", "/* a */ /* b */", "}"]],
+     "expected": ["void f() {", " ", "}"]},
+    {"name": "a line comment inside a block comment is ignored",
+     "args": [["x/* // */y"]],
+     "expected": ["xy"]},
+    {"name": "no comments",
+     "args": [["int a;", "a = 1 / 2 * 3;"]],
+     "expected": ["int a;", "a = 1 / 2 * 3;"]}
+  ]
+}

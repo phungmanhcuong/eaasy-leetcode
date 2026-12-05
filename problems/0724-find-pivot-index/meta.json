@@ -1,0 +1,41 @@
+{
+  "id": 724,
+  "slug": "find-pivot-index",
+  "title": "Find Pivot Index",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum",
+    "total-minus-left",
+    "balance-point"
+  ],
+  "signature": {
+    "name": "pivotIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "total_minus_left",
+      "name": "One running left sum; the right sum is total - left - nums[i]",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_array",
+      "name": "Explicit prefix sums; compare the sum before i with the sum after i",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

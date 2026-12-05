@@ -1,0 +1,48 @@
+{
+  "id": 719,
+  "slug": "find-k-th-smallest-pair-distance",
+  "title": "Find K-th Smallest Pair Distance",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "count-pairs-with-two-pointers",
+    "kth-smallest-in-implicit-collection"
+  ],
+  "signature": {
+    "name": "smallestDistancePair",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_count_pairs",
+      "name": "Sort; binary search on the distance, counting pairs within it with a sliding window",
+      "time": "O(n log n + n log W)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_every_distance",
+      "name": "Tally every pair's distance in a counting array, then walk to the k-th",
+      "time": "O(n^2 + W)",
+      "space": "O(W)",
+      "judge": "slow"
+    }
+  ]
+}

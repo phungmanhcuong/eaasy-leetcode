@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["RangeModule", "addRange", "removeRange", "queryRange", "queryRange", "queryRange"],
+     "args": [[], [10, 20], [14, 16], [10, 14], [13, 15], [16, 17]],
+     "expected": [null, null, null, true, false, true]},
+    {"name": "touching ranges merge; a removal splits",
+     "ops": ["RangeModule", "addRange", "addRange", "queryRange", "queryRange", "removeRange", "queryRange", "queryRange", "queryRange", "queryRange"],
+     "args": [[], [1, 3], [3, 5], [1, 5], [0, 2], [2, 4], [1, 2], [2, 3], [4, 5], [1, 5]],
+     "expected": [null, null, null, true, false, null, true, false, true, false]},
+    {"name": "a range that bridges two others",
+     "ops": ["RangeModule", "addRange", "addRange", "addRange", "queryRange", "removeRange", "queryRange", "addRange", "queryRange"],
+     "args": [[], [5, 8], [1, 3], [2, 6], [1, 8], [1, 8], [1, 2], [1, 2], [1, 2]],
+     "expected": [null, null, null, null, true, null, false, null, true]},
+    {"name": "remove on an empty module; holes filled again",
+     "ops": ["RangeModule", "removeRange", "queryRange", "addRange", "removeRange", "removeRange", "queryRange", "queryRange", "addRange", "queryRange"],
+     "args": [[], [1, 5], [1, 2], [1, 10], [3, 4], [5, 6], [4, 5], [3, 5], [3, 6], [1, 10]],
+     "expected": [null, null, false, null, null, null, true, false, null, true]},
+    {"name": "overlapping adds and a removal in the middle",
+     "ops": ["RangeModule", "addRange", "addRange", "addRange", "queryRange", "queryRange", "queryRange", "removeRange", "queryRange", "queryRange", "queryRange"],
+     "args": [[], [10, 180], [150, 200], [250, 500], [50, 100], [180, 300], [600, 1000], [50, 150], [50, 100], [10, 50], [150, 200]],
+     "expected": [null, null, null, null, true, false, false, null, false, true, true]},
+    {"name": "removing exactly one range and more than everything",
+     "ops": ["RangeModule", "addRange", "addRange", "removeRange", "queryRange", "queryRange", "removeRange", "queryRange"],
+     "args": [[], [1, 2], [4, 6], [1, 2], [1, 2], [4, 6], [0, 100], [4, 5]],
+     "expected": [null, null, null, null, false, true, null, false]}
+  ]
+}

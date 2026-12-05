@@ -1,0 +1,44 @@
+{
+  "id": 725,
+  "slug": "split-linked-list-in-parts",
+  "title": "Split Linked List in Parts",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list-splitting",
+    "divide-evenly-with-remainder",
+    "cut-after-counting"
+  ],
+  "signature": {
+    "name": "splitListToParts",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_cut",
+      "name": "Count the nodes; each part gets n / k nodes and the first n % k parts one more; cut the links",
+      "time": "O(n + k)",
+      "space": "O(k) for the output"
+    },
+    {
+      "file": "copy_into_new_lists",
+      "name": "The same sizes, building new lists instead of cutting the input",
+      "time": "O(n + k)",
+      "space": "O(n)"
+    }
+  ]
+}

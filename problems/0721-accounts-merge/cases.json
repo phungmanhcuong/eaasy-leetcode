@@ -1,0 +1,26 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1",
+     "args": [[["John", "johnsmith@mail.com", "john_newyork@mail.com"], ["John", "johnsmith@mail.com", "john00@mail.com"], ["Mary", "mary@mail.com"], ["John", "johnnybravo@mail.com"]]],
+     "expected": [["John", "john00@mail.com", "john_newyork@mail.com", "johnsmith@mail.com"], ["Mary", "mary@mail.com"], ["John", "johnnybravo@mail.com"]]},
+    {"name": "a third account links the first two",
+     "args": [[["A", "a@x", "b@x"], ["A", "c@x", "d@x"], ["A", "b@x", "c@x"]]],
+     "expected": [["A", "a@x", "b@x", "c@x", "d@x"]]},
+    {"name": "the same name, different people",
+     "args": [[["A", "a@x"], ["A", "b@x"]]],
+     "expected": [["A", "a@x"], ["A", "b@x"]]},
+    {"name": "one account",
+     "args": [[["Z", "z@z"]]],
+     "expected": [["Z", "z@z"]]},
+    {"name": "an e-mail repeated inside one account",
+     "args": [[["A", "a@x", "a@x"]]],
+     "expected": [["A", "a@x"]]},
+    {"name": "a chain of five accounts",
+     "args": [[["David", "d0@m.co", "d1@m.co"], ["David", "d3@m.co", "d4@m.co"], ["David", "d4@m.co", "d5@m.co"], ["David", "d2@m.co", "d3@m.co"], ["David", "d1@m.co", "d2@m.co"]]],
+     "expected": [["David", "d0@m.co", "d1@m.co", "d2@m.co", "d3@m.co", "d4@m.co", "d5@m.co"]]},
+    {"name": "two groups and a single",
+     "args": [[["Ann", "a1@m", "a2@m"], ["Bob", "b1@m"], ["Ann", "a2@m", "a3@m"], ["Bob", "b2@m", "b1@m"], ["Cy", "c@m"]]],
+     "expected": [["Ann", "a1@m", "a2@m", "a3@m"], ["Bob", "b1@m", "b2@m"], ["Cy", "c@m"]]}
+  ]
+}

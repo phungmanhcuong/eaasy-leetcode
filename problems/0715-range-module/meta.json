@@ -1,0 +1,102 @@
+{
+  "id": 715,
+  "slug": "range-module",
+  "title": "Range Module",
+  "difficulty": "Hard",
+  "topics": [
+    "design",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "disjoint-sorted-intervals",
+    "boundary-list-with-binary-search",
+    "interval-add-remove-query",
+    "design"
+  ],
+  "signature": {
+    "classname": "RangeModule",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "addRange",
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "name": "queryRange",
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          }
+        ],
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "name": "removeRange",
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "lefts",
+        "type": "integer[]"
+      },
+      {
+        "name": "rights",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_list",
+      "name": "Sorted list of disjoint intervals, rebuilt on every add and remove",
+      "time": "O(n) per operation",
+      "space": "O(n)"
+    },
+    {
+      "file": "sorted_boundaries",
+      "name": "One sorted list of boundaries (even index: a range starts, odd: it ends) edited with two binary searches",
+      "time": "O(log n) to locate, O(n) to splice",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-541 problems solved.
+551 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -547,3 +547,13 @@
 | 712 | [Minimum ASCII Delete Sum for Two Strings](../problems/0712-minimum-ascii-delete-sum-for-two-strings/README.md) | Medium | DP on prefixes: the cheapest deletions that make the two prefixes equal; Keep the common subsequence with the largest ASCII sum; delete everything else | local tests only |
 | 713 | [Subarray Product Less Than K](../problems/0713-subarray-product-less-than-k/README.md) | Medium | Grow the window to the right, shrink from the left while the product is too large; add the window length; From every start extend while the product stays below k | local tests only |
 | 714 | [Best Time to Buy and Sell Stock with Transaction Fee](../problems/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md) | Medium | Two running values: best profit while holding a share and while holding none; Greedy: track an effective buy price (price + fee); sell on any gain and keep the option to sell higher for free | local tests only |
+| 715 | [Range Module](../problems/0715-range-module/README.md) | Hard | Sorted list of disjoint intervals, rebuilt on every add and remove; One sorted list of boundaries (even index: a range starts, odd: it ends) edited with two binary searches | local tests only |
+| 717 | [1-bit and 2-bit Characters](../problems/0717-1-bit-and-2-bit-characters/README.md) | Easy | Decode from the left: a 1 consumes two bits, a 0 one; see where the scan lands; Count the ones directly before the final 0: an even count means the 0 stands alone | local tests only |
+| 718 | [Maximum Length of Repeated Subarray](../problems/0718-maximum-length-of-repeated-subarray/README.md) | Medium | DP: the longest common suffix of every pair of prefixes; Slide one array along the other; for each offset find the longest run of equal positions | local tests only |
+| 719 | [Find K-th Smallest Pair Distance](../problems/0719-find-k-th-smallest-pair-distance/README.md) | Hard | Sort; binary search on the distance, counting pairs within it with a sliding window; Tally every pair's distance in a counting array, then walk to the k-th | local tests only |
+| 720 | [Longest Word in Dictionary](../problems/0720-longest-word-in-dictionary/README.md) | Medium | Sort the words; a word is buildable when the word without its last letter is buildable; Trie of all words; search only through nodes that end a word | local tests only |
+| 721 | [Accounts Merge](../problems/0721-accounts-merge/README.md) | Medium | Union-find over accounts: an e-mail seen before joins the two accounts; Graph of e-mails (each account links its e-mails); a DFS collects each component | local tests only |
+| 722 | [Remove Comments](../problems/0722-remove-comments/README.md) | Medium | Scan character by character with one flag: inside a block comment or not; Join the lines and delete both kinds of comment with one regular expression | local tests only |
+| 724 | [Find Pivot Index](../problems/0724-find-pivot-index/README.md) | Easy | One running left sum; the right sum is total - left - nums[i]; Explicit prefix sums; compare the sum before i with the sum after i | local tests only |
+| 725 | [Split Linked List in Parts](../problems/0725-split-linked-list-in-parts/README.md) | Medium | Count the nodes; each part gets n / k nodes and the first n % k parts one more; cut the links; The same sizes, building new lists instead of cutting the input | local tests only |
+| 726 | [Number of Atoms](../problems/0726-number-of-atoms/README.md) | Hard | Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down; Right to left with a stack of multipliers: every atom is counted once with the product in force | local tests only |

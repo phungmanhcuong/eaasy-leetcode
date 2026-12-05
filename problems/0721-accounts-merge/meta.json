@@ -1,0 +1,46 @@
+{
+  "id": 721,
+  "slug": "accounts-merge",
+  "title": "Accounts Merge",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "sorting"
+  ],
+  "patterns": [
+    "union-find-on-shared-keys",
+    "connected-components",
+    "group-and-sort-output"
+  ],
+  "signature": {
+    "name": "accountsMerge",
+    "params": [
+      {
+        "name": "accounts",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find_emails",
+      "name": "Union-find over accounts: an e-mail seen before joins the two accounts",
+      "time": "O(E * alpha + E log E)",
+      "space": "O(E)"
+    },
+    {
+      "file": "email_graph_dfs",
+      "name": "Graph of e-mails (each account links its e-mails); a DFS collects each component",
+      "time": "O(E log E)",
+      "space": "O(E)"
+    }
+  ]
+}

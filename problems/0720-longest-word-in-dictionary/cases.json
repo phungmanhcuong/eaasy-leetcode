@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["w", "wo", "wor", "worl", "world"]], "expected": "world"},
+    {"name": "example 2: a tie, the alphabetically smaller wins", "args": [["a", "banana", "app", "appl", "ap", "apply", "apple"]], "expected": "apple"},
+    {"name": "no one-letter word", "args": [["abc"]], "expected": ""},
+    {"name": "two one-letter words", "args": [["b", "a"]], "expected": "a"},
+    {"name": "two chains of equal length", "args": [["a", "ab", "b", "bc"]], "expected": "ab"},
+    {"name": "several chains", "args": [["yo", "ew", "fc", "zrc", "yodn", "fcm", "qm", "qmo", "fcmz", "z", "ewq", "yod", "ewqz", "y"]], "expected": "yodn"},
+    {"name": "the first letter is missing", "args": [["wo", "wor", "worl", "world"]], "expected": ""},
+    {"name": "a gap in the middle of the chain", "args": [["a", "ab", "abcd", "abcde"]], "expected": "ab"},
+    {"name": "longer beats alphabetically smaller", "args": [["a", "b", "ba", "bac"]], "expected": "bac"}
+  ]
+}

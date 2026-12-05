@@ -1,0 +1,39 @@
+{
+  "id": 717,
+  "slug": "1-bit-and-2-bit-characters",
+  "title": "1-bit and 2-bit Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "greedy-decode-left-to-right",
+    "parity-of-trailing-ones"
+  ],
+  "signature": {
+    "name": "isOneBitCharacter",
+    "params": [
+      {
+        "name": "bits",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "decode_scan",
+      "name": "Decode from the left: a 1 consumes two bits, a 0 one; see where the scan lands",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "trailing_ones_parity",
+      "name": "Count the ones directly before the final 0: an even count means the 0 stands alone",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

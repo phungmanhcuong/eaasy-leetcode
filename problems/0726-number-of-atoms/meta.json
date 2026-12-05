@@ -1,0 +1,43 @@
+{
+  "id": 726,
+  "slug": "number-of-atoms",
+  "title": "Number of Atoms",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "stack",
+    "sorting"
+  ],
+  "patterns": [
+    "stack-of-counters",
+    "nested-multipliers",
+    "formula-parsing"
+  ],
+  "signature": {
+    "name": "countOfAtoms",
+    "params": [
+      {
+        "name": "formula",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_counters",
+      "name": "Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down",
+      "time": "O(n^2) worst case",
+      "space": "O(n)"
+    },
+    {
+      "file": "right_to_left_multiplier",
+      "name": "Right to left with a stack of multipliers: every atom is counted once with the product in force",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

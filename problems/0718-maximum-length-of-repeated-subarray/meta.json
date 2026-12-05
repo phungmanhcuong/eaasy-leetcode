@@ -1,0 +1,49 @@
+{
+  "id": 718,
+  "slug": "maximum-length-of-repeated-subarray",
+  "title": "Maximum Length of Repeated Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sliding-window",
+    "rolling-hash",
+    "hash-function"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "common-suffix-length",
+    "diagonal-alignment"
+  ],
+  "signature": {
+    "name": "findLength",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_common_suffix",
+      "name": "DP: the longest common suffix of every pair of prefixes",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "slide_alignments",
+      "name": "Slide one array along the other; for each offset find the longest run of equal positions",
+      "time": "O((m + n) * min(m, n))",
+      "space": "O(1)"
+    }
+  ]
+}
