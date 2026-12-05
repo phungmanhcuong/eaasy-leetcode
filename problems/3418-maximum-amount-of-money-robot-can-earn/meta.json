@@ -1,0 +1,34 @@
+{
+  "id": 3418,
+  "slug": "maximum-amount-of-money-robot-can-earn",
+  "title": "Maximum Amount of Money Robot Can Earn",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-with-extra-state"
+  ],
+  "signature": {
+    "name": "maximumAmount",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "paths_with_shields",
+      "name": "best[i][j][t] = most money on reaching (i, j) having used t of the 2 neutralisations; at a robber cell you either lose the coins or spend one neutralisation",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

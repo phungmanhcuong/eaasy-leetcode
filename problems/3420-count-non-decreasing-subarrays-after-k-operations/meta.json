@@ -1,0 +1,42 @@
+{
+  "id": 3420,
+  "slug": "count-non-decreasing-subarrays-after-k-operations",
+  "title": "Count Non-Decreasing Subarrays After K Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "segment-tree",
+    "queue",
+    "sliding-window",
+    "monotonic-stack",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "two-pointers-with-monotonic-blocks"
+  ],
+  "signature": {
+    "name": "countNonDecreasingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "blocks_from_the_right",
+      "name": "The cost of a subarray is the sum of (running max - value); it only grows when the subarray grows, so use two pointers; move the left end leftwards and keep the window as blocks (leader value, size) in a deque, merging blocks the new left value dominates and shrinking from the right while the cost is above k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

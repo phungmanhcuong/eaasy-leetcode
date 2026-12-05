@@ -1,0 +1,32 @@
+{
+  "id": 3423,
+  "slug": "maximum-difference-between-adjacent-elements-in-a-circular-array",
+  "title": "Maximum Difference Between Adjacent Elements in a Circular Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "maxAdjacentDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "neighbours_on_a_circle",
+      "name": "Check each neighbour pair, including the last and first numbers, and keep the largest absolute difference",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 3419,
+  "slug": "minimize-the-maximum-edge-weight-of-graph",
+  "title": "Minimize the Maximum Edge Weight of Graph",
+  "difficulty": "Medium",
+  "topics": [
+    "binary-search",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "shortest-path"
+  ],
+  "patterns": [
+    "minimax-path"
+  ],
+  "signature": {
+    "name": "minMaxWeight",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bottleneck_dijkstra",
+      "name": "Every node needs only one outgoing edge (a tree pointing to node 0), so the out-degree limit never matters; reverse the edges and run Dijkstra from node 0 where a path's cost is its heaviest edge; the answer is the largest of these costs",
+      "time": "O(E log V)",
+      "space": "O(V + E)"
+    }
+  ]
+}

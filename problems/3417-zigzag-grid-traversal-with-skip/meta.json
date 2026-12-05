@@ -1,0 +1,34 @@
+{
+  "id": 3417,
+  "slug": "zigzag-grid-traversal-with-skip",
+  "title": "Zigzag Grid Traversal With Skip",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "zigzagTraversal",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_and_skip",
+      "name": "Walk the grid row by row, left to right on even rows and right to left on odd rows, and keep every second cell of that walk",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2575 problems solved.
+2583 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2581,3 +2581,11 @@
 | 3410 | [Maximize Subarray Sum After Removing All Occurrences of One Element](../problems/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element/README.md) | Hard | Removing a value works like setting it to 0 in the max-subarray sum (only negative values are worth removing); a segment tree that keeps sum, best prefix, best suffix and best inside lets us zero out all copies of one value, read the answer, and restore them | local tests only |
 | 3411 | [Maximum Subarray With Equal Products](../problems/3411-maximum-subarray-with-equal-products/README.md) | Easy | Try every start and grow the subarray, keeping product, gcd and lcm; numbers are at most 10, so lcm * gcd stays at most 25200, and once the product passes that it can never match again | local tests only |
 | 3412 | [Find Mirror Score of a String](../problems/3412-find-mirror-score-of-a-string/README.md) | Medium | Keep a stack of unmarked indexes for each letter; for each new letter, the closest unmarked mirror letter to its left is the top of the mirror letter's stack | local tests only |
+| 3413 | [Maximum Coins From K Consecutive Bags](../problems/3413-maximum-coins-from-k-consecutive-bags/README.md) | Medium | A best window can always be moved until it starts at a segment's left end or ends at a segment's right end; check windows starting at every left end with two pointers, then do the same on the mirrored line for windows ending at every right end | local tests only |
+| 3414 | [Maximum Score of Non-overlapping Intervals](../problems/3414-maximum-score-of-non-overlapping-intervals/README.md) | Hard | Sort by start; best[i][t] = the best choice (largest weight, then smallest sorted index list) using intervals from position i on, picking at most t; either skip interval i or take it and jump to the first interval starting after it ends | local tests only |
+| 3417 | [Zigzag Grid Traversal With Skip](../problems/3417-zigzag-grid-traversal-with-skip/README.md) | Easy | Walk the grid row by row, left to right on even rows and right to left on odd rows, and keep every second cell of that walk | local tests only |
+| 3418 | [Maximum Amount of Money Robot Can Earn](../problems/3418-maximum-amount-of-money-robot-can-earn/README.md) | Medium | best[i][j][t] = most money on reaching (i, j) having used t of the 2 neutralisations; at a robber cell you either lose the coins or spend one neutralisation | local tests only |
+| 3419 | [Minimize the Maximum Edge Weight of Graph](../problems/3419-minimize-the-maximum-edge-weight-of-graph/README.md) | Medium | Every node needs only one outgoing edge (a tree pointing to node 0), so the out-degree limit never matters; reverse the edges and run Dijkstra from node 0 where a path's cost is its heaviest edge; the answer is the largest of these costs | local tests only |
+| 3420 | [Count Non-Decreasing Subarrays After K Operations](../problems/3420-count-non-decreasing-subarrays-after-k-operations/README.md) | Hard | The cost of a subarray is the sum of (running max - value); it only grows when the subarray grows, so use two pointers; move the left end leftwards and keep the window as blocks (leader value, size) in a deque, merging blocks the new left value dominates and shrinking from the right while the cost is above k | local tests only |
+| 3423 | [Maximum Difference Between Adjacent Elements in a Circular Array](../problems/3423-maximum-difference-between-adjacent-elements-in-a-circular-array/README.md) | Easy | Check each neighbour pair, including the last and first numbers, and keep the largest absolute difference | local tests only |
+| 3424 | [Minimum Cost to Make Arrays Identical](../problems/3424-minimum-cost-to-make-arrays-identical/README.md) | Medium | Without reordering, each position costs |arr[i] - brr[i]|; with one reorder (cost k) we can put arr in any order, and matching sorted arr with sorted brr is cheapest; return the smaller of the two | local tests only |

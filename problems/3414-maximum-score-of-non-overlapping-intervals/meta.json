@@ -1,0 +1,35 @@
+{
+  "id": 3414,
+  "slug": "maximum-score-of-non-overlapping-intervals",
+  "title": "Maximum Score of Non-overlapping Intervals",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-with-tie-break"
+  ],
+  "signature": {
+    "name": "maximumWeight",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pick_up_to_four",
+      "name": "Sort by start; best[i][t] = the best choice (largest weight, then smallest sorted index list) using intervals from position i on, picking at most t; either skip interval i or take it and jump to the first interval starting after it ends",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 3413,
+  "slug": "maximum-coins-from-k-consecutive-bags",
+  "title": "Maximum Coins From K Consecutive Bags",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sliding-window",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-on-segments"
+  ],
+  "signature": {
+    "name": "maximumCoins",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "start_or_end_at_edge",
+      "name": "A best window can always be moved until it starts at a segment's left end or ends at a segment's right end; check windows starting at every left end with two pointers, then do the same on the mirrored line for windows ending at every right end",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
