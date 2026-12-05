@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[0, 2, 1, -6, 6, -7, 9, 1, 2, 0, 1]], "expected": true},
+    {"name": "example 2", "args": [[0, 2, 1, -6, 6, 7, 9, -1, 2, 0, 1]], "expected": false},
+    {"name": "example 3", "args": [[3, 3, 6, 5, -2, 2, 5, 1, -9, 4]], "expected": true},
+    {"name": "three equal elements", "args": [[1, 1, 1]], "expected": true},
+    {"name": "total zero but only two parts possible", "args": [[1, -1, 1, -1]], "expected": false},
+    {"name": "all zeros", "args": [[0, 0, 0, 0]], "expected": true},
+    {"name": "total not divisible", "args": [[1, 2, 3, 4]], "expected": false},
+    {"name": "the third part would be empty", "args": [[3, 3, 0]], "expected": false},
+    {"name": "more than three cut points", "args": [[2, -2, 2, -2, 0, 0]], "expected": true},
+    {"name": "negative target", "args": [[-1, -1, -1]], "expected": true},
+    {"name": "zero total, enough zero prefixes", "args": [[1, -1, 0, 5, -5, 0]], "expected": true}
+  ]
+}

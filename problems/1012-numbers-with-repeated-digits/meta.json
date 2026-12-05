@@ -1,0 +1,41 @@
+{
+  "id": 1012,
+  "slug": "numbers-with-repeated-digits",
+  "title": "Numbers With Repeated Digits",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-the-complement",
+    "digit-by-digit-counting-with-permutations",
+    "tight-prefix"
+  ],
+  "signature": {
+    "name": "numDupDigitsAtMostN",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_distinct_digit_numbers",
+      "name": "Count the numbers with all digits distinct (shorter lengths by permutations, same length along the tight prefix) and subtract from n",
+      "time": "O(log^2 n)",
+      "space": "O(log n)"
+    },
+    {
+      "file": "digit_dp_with_mask",
+      "name": "Digit DP over (position, set of used digits, tight, started) counting the numbers without a repeated digit",
+      "time": "O(10 * 2^10 * log n)",
+      "space": "O(2^10 * log n)"
+    }
+  ]
+}

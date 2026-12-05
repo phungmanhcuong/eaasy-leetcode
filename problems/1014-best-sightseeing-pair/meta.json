@@ -1,0 +1,35 @@
+{
+  "id": 1014,
+  "slug": "best-sightseeing-pair",
+  "title": "Best Sightseeing Pair",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "separate-the-two-indices",
+    "running-best-of-the-left-term",
+    "one-pass"
+  ],
+  "signature": {
+    "name": "maxScoreSightseeingPair",
+    "params": [
+      {
+        "name": "values",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_best_left",
+      "name": "Split the score into (values[i] + i) + (values[j] - j) and keep the best left term seen so far",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

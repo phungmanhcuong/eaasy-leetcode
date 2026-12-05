@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 0, 0, 0], [1, 0, 1, 0], [0, 1, 1, 0], [0, 0, 0, 0]]], "expected": 3},
+    {"name": "example 2", "args": [[[0, 1, 1, 0], [0, 0, 1, 0], [0, 0, 1, 0], [0, 0, 0, 0]]], "expected": 0},
+    {"name": "all water", "args": [[[0, 0], [0, 0]]], "expected": 0},
+    {"name": "all land", "args": [[[1, 1, 1], [1, 1, 1], [1, 1, 1]]], "expected": 0},
+    {"name": "one enclosed cell", "args": [[[0, 0, 0], [0, 1, 0], [0, 0, 0]]], "expected": 1},
+    {"name": "one row", "args": [[[1, 0, 1]]], "expected": 0},
+    {"name": "diagonal contact does not connect", "args": [[[1, 0, 0], [0, 1, 0], [0, 0, 0]]], "expected": 1},
+    {"name": "two enclaves and one coastal island", "args": [[[0, 0, 0, 0, 0], [0, 1, 0, 1, 0], [0, 1, 0, 0, 0], [0, 0, 0, 1, 1], [0, 0, 0, 0, 0]]], "expected": 3}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1018,
+  "slug": "binary-prefix-divisible-by-5",
+  "title": "Binary Prefix Divisible By 5",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "running-remainder",
+    "horner-rule-in-base-two"
+  ],
+  "signature": {
+    "name": "prefixesDivBy5",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "running_remainder",
+      "name": "Keep the prefix value modulo 5: appending a bit doubles it and adds the bit",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

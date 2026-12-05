@@ -1,0 +1,36 @@
+{
+  "id": 1019,
+  "slug": "next-greater-node-in-linked-list",
+  "title": "Next Greater Node In Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "linked-list",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-next-greater",
+    "linked-list-to-indexed-values"
+  ],
+  "signature": {
+    "name": "nextLargerNodes",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_waiting_indices",
+      "name": "Walk the list keeping a stack of positions still waiting for a larger value",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

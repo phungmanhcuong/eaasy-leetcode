@@ -1,0 +1,35 @@
+{
+  "id": 1013,
+  "slug": "partition-array-into-three-parts-with-equal-sum",
+  "title": "Partition Array Into Three Parts With Equal Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "target-is-a-third-of-the-total",
+    "greedy-prefix-cuts",
+    "count-parts"
+  ],
+  "signature": {
+    "name": "canThreePartsEqualSum",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_parts",
+      "name": "The total must be divisible by 3; cut greedily whenever the running sum reaches a third and require at least three parts",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

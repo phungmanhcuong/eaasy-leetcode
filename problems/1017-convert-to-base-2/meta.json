@@ -1,0 +1,40 @@
+{
+  "id": 1017,
+  "slug": "convert-to-base-2",
+  "title": "Convert to Base -2",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "negative-base-conversion",
+    "remainder-must-be-non-negative",
+    "repeated-division"
+  ],
+  "signature": {
+    "name": "baseNeg2",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "divide_with_fixed_remainder",
+      "name": "Repeated division by -2, correcting a negative remainder (add 2, carry 1)",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    },
+    {
+      "file": "bit_and_negated_shift",
+      "name": "Take the lowest bit, then replace n by -(n >> 1)",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

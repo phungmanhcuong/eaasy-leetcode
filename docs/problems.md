@@ -2,7 +2,7 @@
 
 # Problems by number
 
-821 problems solved.
+831 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -827,3 +827,13 @@
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](../problems/1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | Consume the preorder with one index; a subtree takes values while they stay below its upper bound; Stack of the current right spine: a larger value pops to its parent and becomes a right child, a smaller one becomes a left child | local tests only |
 | 1009 | [Complement of Base 10 Integer](../problems/1009-complement-of-base-10-integer/README.md) | Easy | Build the mask of ones as long as n's binary form and XOR | local tests only |
 | 1010 | [Pairs of Songs With Total Durations Divisible by 60](../problems/1010-pairs-of-songs-with-total-durations-divisible-by-60/README.md) | Medium | For each song add the number of earlier songs with the complementary remainder modulo 60; Count all remainders first, then combine bucket r with bucket 60 - r (and 0 with 0, 30 with 30) | local tests only |
+| 1011 | [Capacity To Ship Packages Within D Days](../problems/1011-capacity-to-ship-packages-within-d-days/README.md) | Medium | Binary search the capacity; a capacity is feasible if loading greedily in order needs at most the given number of days | local tests only |
+| 1012 | [Numbers With Repeated Digits](../problems/1012-numbers-with-repeated-digits/README.md) | Hard | Count the numbers with all digits distinct (shorter lengths by permutations, same length along the tight prefix) and subtract from n; Digit DP over (position, set of used digits, tight, started) counting the numbers without a repeated digit | local tests only |
+| 1013 | [Partition Array Into Three Parts With Equal Sum](../problems/1013-partition-array-into-three-parts-with-equal-sum/README.md) | Easy | The total must be divisible by 3; cut greedily whenever the running sum reaches a third and require at least three parts | local tests only |
+| 1014 | [Best Sightseeing Pair](../problems/1014-best-sightseeing-pair/README.md) | Medium | Split the score into (values[i] + i) + (values[j] - j) and keep the best left term seen so far | local tests only |
+| 1015 | [Smallest Integer Divisible by K](../problems/1015-smallest-integer-divisible-by-k/README.md) | Medium | Build the repunit digit by digit modulo k; within k steps the remainder is 0 or the search is hopeless | local tests only |
+| 1016 | [Binary String With Substrings Representing 1 To N](../problems/1016-binary-string-with-substrings-representing-1-to-n/README.md) | Medium | Collect the values of all substrings that start with 1 and do not exceed n; all of 1..n are present iff exactly n values were found | local tests only |
+| 1017 | [Convert to Base -2](../problems/1017-convert-to-base-2/README.md) | Medium | Repeated division by -2, correcting a negative remainder (add 2, carry 1); Take the lowest bit, then replace n by -(n >> 1) | local tests only |
+| 1018 | [Binary Prefix Divisible By 5](../problems/1018-binary-prefix-divisible-by-5/README.md) | Easy | Keep the prefix value modulo 5: appending a bit doubles it and adds the bit | local tests only |
+| 1019 | [Next Greater Node In Linked List](../problems/1019-next-greater-node-in-linked-list/README.md) | Medium | Walk the list keeping a stack of positions still waiting for a larger value | local tests only |
+| 1020 | [Number of Enclaves](../problems/1020-number-of-enclaves/README.md) | Medium | Flood-fill every land cell connected to the border, then count the land that remains | local tests only |

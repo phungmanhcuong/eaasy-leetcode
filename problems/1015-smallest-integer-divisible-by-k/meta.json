@@ -1,0 +1,36 @@
+{
+  "id": 1015,
+  "slug": "smallest-integer-divisible-by-k",
+  "title": "Smallest Integer Divisible by K",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "pigeonhole-principle"
+  ],
+  "patterns": [
+    "remainders-of-repunits",
+    "pigeonhole-on-remainders",
+    "modular-recurrence"
+  ],
+  "signature": {
+    "name": "smallestRepunitDivByK",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterate_remainders",
+      "name": "Build the repunit digit by digit modulo k; within k steps the remainder is 0 or the search is hopeless",
+      "time": "O(k)",
+      "space": "O(1)"
+    }
+  ]
+}

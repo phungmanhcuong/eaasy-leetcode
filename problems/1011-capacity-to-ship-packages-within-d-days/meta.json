@@ -1,0 +1,39 @@
+{
+  "id": 1011,
+  "slug": "capacity-to-ship-packages-within-d-days",
+  "title": "Capacity To Ship Packages Within D Days",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "greedy-feasibility-check",
+    "minimise-the-maximum"
+  ],
+  "signature": {
+    "name": "shipWithinDays",
+    "params": [
+      {
+        "name": "weights",
+        "type": "integer[]"
+      },
+      {
+        "name": "days",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_capacity",
+      "name": "Binary search the capacity; a capacity is feasible if loading greedily in order needs at most the given number of days",
+      "time": "O(n log(sum))",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1020,
+  "slug": "number-of-enclaves",
+  "title": "Number of Enclaves",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill-from-the-border",
+    "count-what-is-not-reached",
+    "grid-graph"
+  ],
+  "signature": {
+    "name": "numEnclaves",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sink_border_land",
+      "name": "Flood-fill every land cell connected to the border, then count the land that remains",
+      "time": "O(rows * cols)",
+      "space": "O(rows * cols)"
+    }
+  ]
+}
