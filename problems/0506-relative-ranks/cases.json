@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 4, 3, 2, 1]], "expected": ["Gold Medal", "Silver Medal", "Bronze Medal", "4", "5"]},
+    {"name": "example 2", "args": [[10, 3, 8, 9, 4]], "expected": ["Gold Medal", "5", "Bronze Medal", "Silver Medal", "4"]},
+    {"name": "one athlete", "args": [[1]], "expected": ["Gold Medal"]},
+    {"name": "two athletes", "args": [[1, 2]], "expected": ["Silver Medal", "Gold Medal"]},
+    {"name": "three athletes", "args": [[3, 1, 2]], "expected": ["Gold Medal", "Bronze Medal", "Silver Medal"]},
+    {"name": "ascending scores", "args": [[1, 2, 3, 4]], "expected": ["4", "Bronze Medal", "Silver Medal", "Gold Medal"]},
+    {"name": "zero is a score", "args": [[0, 7]], "expected": ["Silver Medal", "Gold Medal"]},
+    {"name": "more than nine athletes", "args": [[11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]], "expected": ["Gold Medal", "Silver Medal", "Bronze Medal", "4", "5", "6", "7", "8", "9", "10", "11"]}
+  ]
+}

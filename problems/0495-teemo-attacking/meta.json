@@ -1,0 +1,45 @@
+{
+  "id": 495,
+  "slug": "teemo-attacking",
+  "title": "Teemo Attacking",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "interval-union-length",
+    "one-pass-over-sorted-events",
+    "overlap-capping"
+  ],
+  "signature": {
+    "name": "findPoisonedDuration",
+    "params": [
+      {
+        "name": "timeSeries",
+        "type": "integer[]"
+      },
+      {
+        "name": "duration",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cap_by_next_attack",
+      "name": "Each attack adds min(duration, gap to the next attack)",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "track_poison_end",
+      "name": "Keep the time until which the poison lasts; add only the part beyond it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

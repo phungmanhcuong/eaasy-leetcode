@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 2, 3], [4, 5, 6], [7, 8, 9]]], "expected": [1, 2, 4, 7, 5, 3, 6, 8, 9]},
+    {"name": "example 2", "args": [[[1, 2], [3, 4]]], "expected": [1, 2, 3, 4]},
+    {"name": "one cell", "args": [[[1]]], "expected": [1]},
+    {"name": "one row", "args": [[[1, 2, 3]]], "expected": [1, 2, 3]},
+    {"name": "one column", "args": [[[1], [2], [3]]], "expected": [1, 2, 3]},
+    {"name": "wide", "args": [[[1, 2, 3], [4, 5, 6]]], "expected": [1, 2, 4, 5, 3, 6]},
+    {"name": "tall", "args": [[[1, 2], [3, 4], [5, 6]]], "expected": [1, 2, 3, 5, 4, 6]},
+    {"name": "wide, four columns", "args": [[[1, 2, 3, 4], [5, 6, 7, 8]]], "expected": [1, 2, 5, 6, 3, 4, 7, 8]},
+    {"name": "negative values", "args": [[[-1, -2], [-3, -4], [-5, -6]]], "expected": [-1, -2, -3, -5, -4, -6]},
+    {"name": "four by three", "args": [[[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12]]], "expected": [1, 2, 4, 7, 5, 3, 6, 8, 10, 11, 9, 12]}
+  ]
+}

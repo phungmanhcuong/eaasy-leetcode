@@ -1,0 +1,35 @@
+{
+  "id": 504,
+  "slug": "base-7",
+  "title": "Base 7",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "base-conversion",
+    "repeated-division",
+    "sign-handling"
+  ],
+  "signature": {
+    "name": "convertToBase7",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "repeated_division",
+      "name": "Divide by 7 repeatedly and collect the remainders",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

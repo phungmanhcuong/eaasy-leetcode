@@ -1,0 +1,42 @@
+{
+  "id": 498,
+  "slug": "diagonal-traverse",
+  "title": "Diagonal Traverse",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "matrix-traversal-by-diagonals",
+    "simulation-with-boundary-rules",
+    "index-sum-invariant"
+  ],
+  "signature": {
+    "name": "findDiagonalOrder",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_direction",
+      "name": "Walk cell by cell, bouncing off the borders",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "diagonal_by_diagonal",
+      "name": "For each diagonal r + c = d, list its cells and reverse every other one",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 507,
+  "slug": "perfect-number",
+  "title": "Perfect Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math-divisors",
+    "divisor-pairs-up-to-sqrt"
+  ],
+  "signature": {
+    "name": "checkPerfectNumber",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_divisor_pairs",
+      "name": "Sum the divisors in pairs (d, n / d) for d up to sqrt(n)",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "euclid_euler",
+      "name": "Even perfect numbers are 2^(p-1) * (2^p - 1) with 2^p - 1 prime: compare with the few that fit",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

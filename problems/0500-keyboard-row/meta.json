@@ -1,0 +1,42 @@
+{
+  "id": 500,
+  "slug": "keyboard-row",
+  "title": "Keyboard Row",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "character-class-lookup",
+    "hash-set",
+    "filter"
+  ],
+  "signature": {
+    "name": "findWords",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_of_each_letter",
+      "name": "Map every letter to its keyboard row; a word passes if all its letters have the same row",
+      "time": "O(total length)",
+      "space": "O(1)"
+    },
+    {
+      "file": "subset_of_a_row",
+      "name": "A word passes if its set of letters is a subset of one row",
+      "time": "O(total length)",
+      "space": "O(1)"
+    }
+  ]
+}

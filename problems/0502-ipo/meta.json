@@ -1,0 +1,56 @@
+{
+  "id": 502,
+  "slug": "ipo",
+  "title": "IPO",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-heap",
+    "sort-then-unlock",
+    "two-phase-selection"
+  ],
+  "signature": {
+    "name": "findMaximizedCapital",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "w",
+        "type": "integer"
+      },
+      {
+        "name": "profits",
+        "type": "integer[]"
+      },
+      {
+        "name": "capital",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_max_heap",
+      "name": "Sort projects by required capital; a max-heap holds the profits of the affordable ones",
+      "time": "O(n log n + k log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "scan_for_best",
+      "name": "k times: scan all projects for the best affordable one",
+      "time": "O(k * n)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 501,
+  "slug": "find-mode-in-binary-search-tree",
+  "title": "Find Mode in Binary Search Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-inorder-is-sorted",
+    "run-length-on-sorted-stream",
+    "hash-map-counts"
+  ],
+  "signature": {
+    "name": "findMode",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_streaks",
+      "name": "Inorder traversal: equal values are adjacent; track the current streak and the best one",
+      "time": "O(n)",
+      "space": "O(h) for the recursion"
+    },
+    {
+      "file": "count_map",
+      "name": "Count every value in a hash map",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

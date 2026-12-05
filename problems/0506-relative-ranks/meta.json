@@ -1,0 +1,41 @@
+{
+  "id": 506,
+  "slug": "relative-ranks",
+  "title": "Relative Ranks",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-with-original-indices",
+    "rank-assignment"
+  ],
+  "signature": {
+    "name": "findRelativeRanks",
+    "params": [
+      {
+        "name": "score",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_indices",
+      "name": "Sort the athletes' indices by score and write each one's rank at its index",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "max_heap",
+      "name": "Pop the scores from a max-heap in rank order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

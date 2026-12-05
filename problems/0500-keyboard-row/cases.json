@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["Hello", "Alaska", "Dad", "Peace"]], "expected": ["Alaska", "Dad"]},
+    {"name": "example 2", "args": [["omk"]], "expected": []},
+    {"name": "example 3", "args": [["adsdf", "sfd"]], "expected": ["adsdf", "sfd"]},
+    {"name": "one letter", "args": [["a"]], "expected": ["a"]},
+    {"name": "one word per row, mixed case", "args": [["QWERTY", "zxcv", "Type"]], "expected": ["QWERTY", "zxcv", "Type"]},
+    {"name": "upper and lower case of the same row", "args": [["AsDf", "QwEr", "ZxC"]], "expected": ["AsDf", "QwEr", "ZxC"]},
+    {"name": "last letter breaks the row", "args": [["qwertz", "asdfq"]], "expected": []},
+    {"name": "the order of the input is kept", "args": [["zz", "Hello", "pop", "all"]], "expected": ["zz", "pop", "all"]}
+  ]
+}

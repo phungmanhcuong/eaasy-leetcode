@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [100], "expected": "202"},
+    {"name": "example 2", "args": [-7], "expected": "-10"},
+    {"name": "zero", "args": [0], "expected": "0"},
+    {"name": "single digit", "args": [6], "expected": "6"},
+    {"name": "seven", "args": [7], "expected": "10"},
+    {"name": "minus one", "args": [-1], "expected": "-1"},
+    {"name": "a power of seven", "args": [49], "expected": "100"},
+    {"name": "largest input", "args": [10000000], "expected": "150666343"},
+    {"name": "smallest input", "args": [-10000000], "expected": "-150666343"},
+    {"name": "one below a power", "args": [48], "expected": "66"},
+    {"name": "eight", "args": [8], "expected": "11"}
+  ]
+}

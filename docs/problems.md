@@ -2,7 +2,7 @@
 
 # Problems by number
 
-383 problems solved.
+393 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -389,3 +389,13 @@
 | 492 | [Construct the Rectangle](../problems/0492-construct-the-rectangle/README.md) | Easy | Start at floor(sqrt(area)) and go down to the first divisor | local tests only |
 | 493 | [Reverse Pairs](../problems/0493-reverse-pairs/README.md) | Hard | Merge sort; before merging, count with two pointers the pairs across the halves; Fenwick tree over the compressed values, counting earlier elements greater than twice the current one | local tests only |
 | 494 | [Target Sum](../problems/0494-target-sum/README.md) | Medium | Reduce to counting subsets with a fixed sum, then a 0/1 knapsack count; DP over the numbers with a map from running total to number of ways | local tests only |
+| 495 | [Teemo Attacking](../problems/0495-teemo-attacking/README.md) | Easy | Each attack adds min(duration, gap to the next attack); Keep the time until which the poison lasts; add only the part beyond it | local tests only |
+| 496 | [Next Greater Element I](../problems/0496-next-greater-element-i/README.md) | Easy | One pass over nums2 with a decreasing stack; a map from value to its next greater value; For each query, find it in nums2 and scan to the right | local tests only |
+| 498 | [Diagonal Traverse](../problems/0498-diagonal-traverse/README.md) | Medium | Walk cell by cell, bouncing off the borders; For each diagonal r + c = d, list its cells and reverse every other one | local tests only |
+| 500 | [Keyboard Row](../problems/0500-keyboard-row/README.md) | Easy | Map every letter to its keyboard row; a word passes if all its letters have the same row; A word passes if its set of letters is a subset of one row | local tests only |
+| 501 | [Find Mode in Binary Search Tree](../problems/0501-find-mode-in-binary-search-tree/README.md) | Easy | Inorder traversal: equal values are adjacent; track the current streak and the best one; Count every value in a hash map | local tests only |
+| 502 | [IPO](../problems/0502-ipo/README.md) | Hard | Sort projects by required capital; a max-heap holds the profits of the affordable ones; k times: scan all projects for the best affordable one | local tests only |
+| 503 | [Next Greater Element II](../problems/0503-next-greater-element-ii/README.md) | Medium | Monotonic stack of indices, walking the array twice; For each index scan up to n - 1 following positions circularly | local tests only |
+| 504 | [Base 7](../problems/0504-base-7/README.md) | Easy | Divide by 7 repeatedly and collect the remainders | local tests only |
+| 506 | [Relative Ranks](../problems/0506-relative-ranks/README.md) | Easy | Sort the athletes' indices by score and write each one's rank at its index; Pop the scores from a max-heap in rank order | local tests only |
+| 507 | [Perfect Number](../problems/0507-perfect-number/README.md) | Easy | Sum the divisors in pairs (d, n / d) for d up to sqrt(n); Even perfect numbers are 2^(p-1) * (2^p - 1) with 2^p - 1 prime: compare with the few that fit | local tests only |

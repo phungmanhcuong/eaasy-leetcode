@@ -1,0 +1,47 @@
+{
+  "id": 496,
+  "slug": "next-greater-element-i",
+  "title": "Next Greater Element I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "next-greater-element",
+    "hash-map-lookup"
+  ],
+  "signature": {
+    "name": "nextGreaterElement",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack_map",
+      "name": "One pass over nums2 with a decreasing stack; a map from value to its next greater value",
+      "time": "O(m + n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "For each query, find it in nums2 and scan to the right",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

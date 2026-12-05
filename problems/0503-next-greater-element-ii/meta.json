@@ -1,0 +1,43 @@
+{
+  "id": 503,
+  "slug": "next-greater-element-ii",
+  "title": "Next Greater Element II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "circular-array-by-doubling",
+    "next-greater-element"
+  ],
+  "signature": {
+    "name": "nextGreaterElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_two_passes",
+      "name": "Monotonic stack of indices, walking the array twice",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "For each index scan up to n - 1 following positions circularly",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}
