@@ -1,0 +1,42 @@
+{
+  "id": 2201,
+  "slug": "count-artifacts-that-can-be-extracted",
+  "title": "Count Artifacts That Can Be Extracted",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "set-of-cells"
+  ],
+  "signature": {
+    "name": "digArtifacts",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "artifacts"
+      },
+      {
+        "type": "integer[][]",
+        "name": "dig"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dug_set",
+      "name": "Put the dug cells in a set; an artifact can be taken out if every cell it covers is in the set",
+      "time": "O(dig + total artifact cells)",
+      "space": "O(dig)"
+    }
+  ]
+}

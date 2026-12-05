@@ -1,0 +1,34 @@
+{
+  "id": 2208,
+  "slug": "minimum-operations-to-halve-array-sum",
+  "title": "Minimum Operations to Halve Array Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-a-max-heap"
+  ],
+  "signature": {
+    "name": "halveArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halve_largest",
+      "name": "Always halve the largest number (a max-heap), since that cuts the sum the most; stop once the sum is down by half",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2209,
+  "slug": "minimum-white-tiles-after-covering-with-carpets",
+  "title": "Minimum White Tiles After Covering With Carpets",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-cover-or-skip"
+  ],
+  "signature": {
+    "name": "minimumWhiteTiles",
+    "params": [
+      {
+        "name": "floor",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "numCarpets"
+      },
+      {
+        "type": "integer",
+        "name": "carpetLen"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_from_back",
+      "name": "dp[i][j] = fewest white tiles still showing in floor[i:] with j carpets left: leave tile i (pay 1 if white) or start a carpet at i (skip carpetLen tiles, one carpet fewer)",
+      "time": "O(n * numCarpets)",
+      "space": "O(n * numCarpets)"
+    }
+  ]
+}

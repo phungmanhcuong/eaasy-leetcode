@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1687 problems solved.
+1699 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1693,3 +1693,15 @@
 | 2196 | [Create Binary Tree From Descriptions](../problems/2196-create-binary-tree-from-descriptions/README.md) | Medium | Create each value's node once in a map; link children as described; the root is the only value that is never a child | local tests only |
 | 2197 | [Replace Non-Coprime Numbers in Array](../problems/2197-replace-non-coprime-numbers-in-array/README.md) | Hard | Push numbers onto a stack; after each push, while the top two share a factor (gcd > 1), replace them with their LCM | local tests only |
 | 2200 | [Find All K-Distant Indices in an Array](../problems/2200-find-all-k-distant-indices-in-an-array/README.md) | Easy | Every key at j marks the indexes j - k .. j + k; walk the keys in order and add the marked indexes not added yet | local tests only |
+| 2201 | [Count Artifacts That Can Be Extracted](../problems/2201-count-artifacts-that-can-be-extracted/README.md) | Medium | Put the dug cells in a set; an artifact can be taken out if every cell it covers is in the set | local tests only |
+| 2202 | [Maximize the Topmost Element After K Moves](../problems/2202-maximize-the-topmost-element-after-k-moves/README.md) | Medium | With k moves you can end with any of the first k - 1 numbers on top (remove more, then put the best back), or nums[k] (remove exactly k); special cases: one number, and k = 0 | local tests only |
+| 2203 | [Minimum Weighted Subgraph With the Required Paths](../problems/2203-minimum-weighted-subgraph-with-the-required-paths/README.md) | Hard | The two paths join at some node v and share the rest to dest; run Dijkstra from src1, from src2, and from dest on the reversed graph; the answer is the smallest d1[v] + d2[v] + d3[v] | local tests only |
+| 2206 | [Divide Array Into Equal Pairs](../problems/2206-divide-array-into-equal-pairs/README.md) | Easy | Pairs of equal numbers are possible exactly when every number appears an even number of times | local tests only |
+| 2207 | [Maximize Number of Subsequences in a String](../problems/2207-maximize-number-of-subsequences-in-a-string/README.md) | Medium | Count the pattern pairs already in the text in one pass; adding pattern[0] at the very front adds one pair per pattern[1], adding pattern[1] at the very end adds one pair per pattern[0]; take the better | local tests only |
+| 2208 | [Minimum Operations to Halve Array Sum](../problems/2208-minimum-operations-to-halve-array-sum/README.md) | Medium | Always halve the largest number (a max-heap), since that cuts the sum the most; stop once the sum is down by half | local tests only |
+| 2209 | [Minimum White Tiles After Covering With Carpets](../problems/2209-minimum-white-tiles-after-covering-with-carpets/README.md) | Hard | dp[i][j] = fewest white tiles still showing in floor[i:] with j carpets left: leave tile i (pay 1 if white) or start a carpet at i (skip carpetLen tiles, one carpet fewer) | local tests only |
+| 2210 | [Count Hills and Valleys in an Array](../problems/2210-count-hills-and-valleys-in-an-array/README.md) | Easy | Equal neighbours belong to the same hill or valley, so compare each number with the last different number on its left and the next different one on its right; count the runs that are higher or lower than both | local tests only |
+| 2211 | [Count Collisions on a Road](../problems/2211-count-collisions-on-a-road/README.md) | Medium | Cars at the left going left and cars at the right going right escape; every other moving car crashes exactly once and stops, scoring 1 each | local tests only |
+| 2212 | [Maximum Points in an Archery Competition](../problems/2212-maximum-points-in-an-archery-competition/README.md) | Medium | Bob wins a section by shooting one more arrow than Alice there; try every set of sections to win (2^12); keep the best affordable one and put the leftover arrows in section 0 | local tests only |
+| 2213 | [Longest Substring of One Repeating Character](../problems/2213-longest-substring-of-one-repeating-character/README.md) | Hard | A segment tree where each node stores the longest run inside it, the run at its left end and the run at its right end; two halves merge in O(1) (joining the middle runs if the letters match); each update changes one letter and fixes O(log n) nodes | local tests only |
+| 2215 | [Find the Difference of Two Arrays](../problems/2215-find-the-difference-of-two-arrays/README.md) | Easy | Turn both arrays into sets; return the values only in the first, and the values only in the second | local tests only |

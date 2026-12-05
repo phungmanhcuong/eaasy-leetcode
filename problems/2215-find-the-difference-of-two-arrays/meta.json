@@ -1,0 +1,37 @@
+{
+  "id": 2215,
+  "slug": "find-the-difference-of-two-arrays",
+  "title": "Find the Difference of Two Arrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "set-difference"
+  ],
+  "signature": {
+    "name": "findDifference",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_sets",
+      "name": "Turn both arrays into sets; return the values only in the first, and the values only in the second",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

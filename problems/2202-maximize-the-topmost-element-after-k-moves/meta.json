@@ -1,0 +1,37 @@
+{
+  "id": 2202,
+  "slug": "maximize-the-topmost-element-after-k-moves",
+  "title": "Maximize the Topmost Element After K Moves",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "case-analysis"
+  ],
+  "signature": {
+    "name": "maximumTop",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cases",
+      "name": "With k moves you can end with any of the first k - 1 numbers on top (remove more, then put the best back), or nums[k] (remove exactly k); special cases: one number, and k = 0",
+      "time": "O(min(n, k))",
+      "space": "O(1)"
+    }
+  ]
+}

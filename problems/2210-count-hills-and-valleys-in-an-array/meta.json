@@ -1,0 +1,32 @@
+{
+  "id": 2210,
+  "slug": "count-hills-and-valleys-in-an-array",
+  "title": "Count Hills and Valleys in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "compare-with-different-neighbours"
+  ],
+  "signature": {
+    "name": "countHillValley",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "skip_equal_neighbours",
+      "name": "Equal neighbours belong to the same hill or valley, so compare each number with the last different number on its left and the next different one on its right; count the runs that are higher or lower than both",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

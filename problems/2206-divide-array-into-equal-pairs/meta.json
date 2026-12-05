@@ -1,0 +1,35 @@
+{
+  "id": 2206,
+  "slug": "divide-array-into-equal-pairs",
+  "title": "Divide Array Into Equal Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "counting"
+  ],
+  "patterns": [
+    "count-parity"
+  ],
+  "signature": {
+    "name": "divideArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "even_counts",
+      "name": "Pairs of equal numbers are possible exactly when every number appears an even number of times",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

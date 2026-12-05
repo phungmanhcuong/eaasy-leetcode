@@ -1,0 +1,50 @@
+{
+  "id": 2203,
+  "slug": "minimum-weighted-subgraph-with-the-required-paths",
+  "title": "Minimum Weighted Subgraph With the Required Paths",
+  "difficulty": "Hard",
+  "topics": [
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "three-dijkstras-meeting-point"
+  ],
+  "signature": {
+    "name": "minimumWeight",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "src1"
+      },
+      {
+        "type": "integer",
+        "name": "src2"
+      },
+      {
+        "type": "integer",
+        "name": "dest"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_dijkstras",
+      "name": "The two paths join at some node v and share the rest to dest; run Dijkstra from src1, from src2, and from dest on the reversed graph; the answer is the smallest d1[v] + d2[v] + d3[v]",
+      "time": "O((n + E) log n)",
+      "space": "O(n + E)"
+    }
+  ]
+}

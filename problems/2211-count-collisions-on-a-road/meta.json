@@ -1,0 +1,34 @@
+{
+  "id": 2211,
+  "slug": "count-collisions-on-a-road",
+  "title": "Count Collisions on a Road",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "trim-the-ends"
+  ],
+  "signature": {
+    "name": "countCollisions",
+    "params": [
+      {
+        "name": "directions",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trim_and_count",
+      "name": "Cars at the left going left and cars at the right going right escape; every other moving car crashes exactly once and stops, scoring 1 each",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

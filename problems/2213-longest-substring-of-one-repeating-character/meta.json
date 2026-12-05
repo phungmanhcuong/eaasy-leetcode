@@ -1,0 +1,43 @@
+{
+  "id": 2213,
+  "slug": "longest-substring-of-one-repeating-character",
+  "title": "Longest Substring of One Repeating Character",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "segment-tree-with-runs"
+  ],
+  "signature": {
+    "name": "longestRepeating",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "queryCharacters"
+      },
+      {
+        "type": "integer[]",
+        "name": "queryIndices"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "segment_tree_runs",
+      "name": "A segment tree where each node stores the longest run inside it, the run at its left end and the run at its right end; two halves merge in O(1) (joining the middle runs if the letters match); each update changes one letter and fixes O(log n) nodes",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

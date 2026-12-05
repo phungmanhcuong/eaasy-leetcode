@@ -1,0 +1,39 @@
+{
+  "id": 2212,
+  "slug": "maximum-points-in-an-archery-competition",
+  "title": "Maximum Points in an Archery Competition",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset"
+  ],
+  "signature": {
+    "name": "maximumBobPoints",
+    "params": [
+      {
+        "name": "numArrows",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "aliceArrows"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "choose_sections",
+      "name": "Bob wins a section by shooting one more arrow than Alice there; try every set of sections to win (2^12); keep the best affordable one and put the leftover arrows in section 0",
+      "time": "O(2^12 * 12)",
+      "space": "O(1)"
+    }
+  ]
+}

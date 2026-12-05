@@ -1,0 +1,38 @@
+{
+  "id": 2207,
+  "slug": "maximize-number-of-subsequences-in-a-string",
+  "title": "Maximize Number of Subsequences in a String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "count-pairs-in-one-pass"
+  ],
+  "signature": {
+    "name": "maximumSubsequenceCount",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "pattern"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_add_best",
+      "name": "Count the pattern pairs already in the text in one pass; adding pattern[0] at the very front adds one pair per pattern[1], adding pattern[1] at the very end adds one pair per pattern[0]; take the better",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

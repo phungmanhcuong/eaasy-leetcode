@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 2, 2, 4, 0, 6], 4], "expected": 5},
+    {"name": "example 2", "args": [[2], 1], "expected": -1},
+    {"name": "no moves", "args": [[3, 9], 0], "expected": 3},
+    {"name": "one move", "args": [[1, 2], 1], "expected": 2},
+    {"name": "one number, even moves", "args": [[3], 2], "expected": 3},
+    {"name": "more moves than numbers", "args": [[4, 7, 1], 10], "expected": 7}
+  ]
+}
