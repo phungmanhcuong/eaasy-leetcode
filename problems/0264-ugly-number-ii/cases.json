@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [10], "expected": 12},
+    {"name": "example 2, the first ugly number", "args": [1], "expected": 1},
+    {"name": "second", "args": [2], "expected": 2},
+    {"name": "sixth", "args": [6], "expected": 6},
+    {"name": "seventh skips 7", "args": [7], "expected": 8},
+    {"name": "eleventh", "args": [11], "expected": 15},
+    {"name": "fifteenth", "args": [15], "expected": 24},
+    {"name": "150th", "args": [150], "expected": 5832},
+    {"name": "1000th", "args": [1000], "expected": 51200000},
+    {"name": "1690th, the limit", "args": [1690], "expected": 2123366400},
+    {"name": "a value reached by two products (6 = 2*3 = 3*2) is counted once", "args": [9], "expected": 10}
+  ]
+}

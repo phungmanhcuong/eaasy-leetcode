@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [12], "expected": 3},
+    {"name": "example 2", "args": [13], "expected": 2},
+    {"name": "one", "args": [1], "expected": 1},
+    {"name": "two", "args": [2], "expected": 2},
+    {"name": "three", "args": [3], "expected": 3},
+    {"name": "four is a square", "args": [4], "expected": 1},
+    {"name": "seven needs four", "args": [7], "expected": 4},
+    {"name": "fifteen needs four", "args": [15], "expected": 4},
+    {"name": "28 = 4 * 7 needs four", "args": [28], "expected": 4},
+    {"name": "two equal squares (9 + 9)", "args": [18], "expected": 2},
+    {"name": "a large square", "args": [9801], "expected": 1},
+    {"name": "the limit", "args": [10000], "expected": 1},
+    {"name": "just below the limit", "args": [9999], "expected": 4},
+    {"name": "43", "args": [43], "expected": 3},
+    {"name": "sum of two squares", "args": [9997], "expected": 2}
+  ]
+}

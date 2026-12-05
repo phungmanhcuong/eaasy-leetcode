@@ -1,0 +1,51 @@
+{
+  "id": 268,
+  "slug": "missing-number",
+  "title": "Missing Number",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "binary-search",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "xor-cancellation",
+    "gauss-sum",
+    "index-as-hash"
+  ],
+  "signature": {
+    "name": "missingNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor",
+      "name": "XOR of all indices and all values",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sum",
+      "name": "Expected sum minus actual sum",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "cyclic_sort",
+      "name": "Put each value at its own index, find the gap",
+      "time": "O(n)",
+      "space": "O(1), modifies the input"
+    }
+  ]
+}

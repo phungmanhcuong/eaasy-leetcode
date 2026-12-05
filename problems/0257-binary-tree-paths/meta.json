@@ -1,0 +1,45 @@
+{
+  "id": 257,
+  "slug": "binary-tree-paths",
+  "title": "Binary Tree Paths",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "backtracking",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-top-down",
+    "root-to-leaf-path",
+    "backtracking"
+  ],
+  "signature": {
+    "name": "binaryTreePaths",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<string>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Depth-first with one shared path, joined at the leaves",
+      "time": "O(n * h) for the output",
+      "space": "O(h) besides the output"
+    },
+    {
+      "file": "iterative",
+      "name": "Loop with a stack of (node, path text so far)",
+      "time": "O(n * h)",
+      "space": "O(n * h)"
+    }
+  ]
+}

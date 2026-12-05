@@ -2,7 +2,7 @@
 
 # Problems by number
 
-218 problems solved.
+229 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -224,3 +224,14 @@
 | 240 | [Search a 2D Matrix II](../problems/0240-search-a-2d-matrix-ii/README.md) | Medium | Staircase walk from the top-right corner; Binary search in every row that can contain the target | local tests only |
 | 241 | [Different Ways to Add Parentheses](../problems/0241-different-ways-to-add-parentheses/README.md) | Medium | Recursion: every operator as the last one applied, with memo; Bottom-up over ranges of numbers | local tests only |
 | 242 | [Valid Anagram](../problems/0242-valid-anagram/README.md) | Easy | Count the letters of one string, subtract the other; Sort both strings and compare | local tests only |
+| 257 | [Binary Tree Paths](../problems/0257-binary-tree-paths/README.md) | Easy | Depth-first with one shared path, joined at the leaves; Loop with a stack of (node, path text so far) | local tests only |
+| 258 | [Add Digits](../problems/0258-add-digits/README.md) | Easy | Closed form: 1 + (num - 1) mod 9; Add the digits until one digit is left | local tests only |
+| 260 | [Single Number III](../problems/0260-single-number-iii/README.md) | Medium | XOR of all, then split the numbers by one differing bit; Hash set: add on first sight, remove on second | local tests only |
+| 263 | [Ugly Number](../problems/0263-ugly-number/README.md) | Easy | Divide out 2, 3 and 5; 1 must remain | local tests only |
+| 264 | [Ugly Number II](../problems/0264-ugly-number-ii/README.md) | Medium | Merge three sorted streams (x2, x3, x5) with three pointers; Min-heap of candidates with a seen-set | local tests only |
+| 268 | [Missing Number](../problems/0268-missing-number/README.md) | Easy | XOR of all indices and all values; Expected sum minus actual sum; Put each value at its own index, find the gap | local tests only |
+| 273 | [Integer to English Words](../problems/0273-integer-to-english-words/README.md) | Hard | Split into groups of three digits; one helper for 0-999; Recursion on the largest unit that fits | local tests only |
+| 274 | [H-Index](../problems/0274-h-index/README.md) | Medium | Count papers by citation number (capped at n), scan from the top; Sort descending, find the last rank with citations >= rank | local tests only |
+| 275 | [H-Index II](../problems/0275-h-index-ii/README.md) | Medium | Binary search for the first index where citations[i] >= n - i; Scan for the first such index | local tests only |
+| 278 | [First Bad Version](../problems/0278-first-bad-version/README.md) | Easy | Binary search for the first bad version | local tests only |
+| 279 | [Perfect Squares](../problems/0279-perfect-squares/README.md) | Medium | Fewest squares for every amount up to n (coin change with square coins); Breadth-first search over remainders; Lagrange and Legendre: the answer is 1, 2, 3 or 4, decided by tests | local tests only |

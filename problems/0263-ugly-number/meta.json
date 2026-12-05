@@ -1,0 +1,33 @@
+{
+  "id": 263,
+  "slug": "ugly-number",
+  "title": "Ugly Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math-prime-factors",
+    "divide-out-factors"
+  ],
+  "signature": {
+    "name": "isUgly",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "divide_out",
+      "name": "Divide out 2, 3 and 5; 1 must remain",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

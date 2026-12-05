@@ -1,0 +1,51 @@
+{
+  "id": 279,
+  "slug": "perfect-squares",
+  "title": "Perfect Squares",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "breadth-first-search",
+    "knapsack-problem",
+    "complete-knapsack"
+  ],
+  "patterns": [
+    "unbounded-knapsack",
+    "bfs-shortest-path",
+    "number-theory",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "numSquares",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp",
+      "name": "Fewest squares for every amount up to n (coin change with square coins)",
+      "time": "O(n * sqrt(n))",
+      "space": "O(n)"
+    },
+    {
+      "file": "bfs",
+      "name": "Breadth-first search over remainders",
+      "time": "O(n * sqrt(n)) worst case",
+      "space": "O(n)"
+    },
+    {
+      "file": "four_square_theorem",
+      "name": "Lagrange and Legendre: the answer is 1, 2, 3 or 4, decided by tests",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}

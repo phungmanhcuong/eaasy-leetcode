@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 0, 6, 1, 5]], "expected": 3},
+    {"name": "example 2", "args": [[1, 3, 1]], "expected": 1},
+    {"name": "one paper, no citations", "args": [[0]], "expected": 0},
+    {"name": "one paper, many citations", "args": [[100]], "expected": 1},
+    {"name": "all zero", "args": [[0, 0, 0]], "expected": 0},
+    {"name": "all large: h is the number of papers", "args": [[10, 10, 10]], "expected": 3},
+    {"name": "h equals a citation count exactly", "args": [[4, 4, 4, 4]], "expected": 4},
+    {"name": "one short of a higher h", "args": [[4, 4, 4, 3]], "expected": 3},
+    {"name": "increasing", "args": [[1, 2, 3, 4, 5]], "expected": 3},
+    {"name": "two papers", "args": [[1, 1]], "expected": 1},
+    {"name": "h is not one of the citation counts", "args": [[0, 9, 9]], "expected": 2},
+    {"name": "many small, one large", "args": [[1, 1, 1, 1, 50]], "expected": 1}
+  ]
+}

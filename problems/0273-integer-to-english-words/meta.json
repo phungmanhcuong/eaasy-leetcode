@@ -1,0 +1,43 @@
+{
+  "id": 273,
+  "slug": "integer-to-english-words",
+  "title": "Integer to English Words",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "recursion"
+  ],
+  "patterns": [
+    "number-to-text",
+    "chunk-by-thousands",
+    "lookup-table",
+    "recursion"
+  ],
+  "signature": {
+    "name": "numberToWords",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chunks_of_three",
+      "name": "Split into groups of three digits; one helper for 0-999",
+      "time": "O(1): at most four groups",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion on the largest unit that fits",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

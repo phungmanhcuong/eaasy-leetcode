@@ -1,0 +1,42 @@
+{
+  "id": 258,
+  "slug": "add-digits",
+  "title": "Add Digits",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation",
+    "number-theory"
+  ],
+  "patterns": [
+    "digital-root",
+    "math-modular",
+    "digit-by-digit-arithmetic"
+  ],
+  "signature": {
+    "name": "addDigits",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "formula",
+      "name": "Closed form: 1 + (num - 1) mod 9",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "simulate",
+      "name": "Add the digits until one digit is left",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

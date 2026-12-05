@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5, 4], "expected": 4},
+    {"name": "example 2, one version", "args": [1, 1], "expected": 1},
+    {"name": "first version is bad", "args": [10, 1], "expected": 1},
+    {"name": "only the last version is bad", "args": [10, 10], "expected": 10},
+    {"name": "two versions, second bad", "args": [2, 2], "expected": 2},
+    {"name": "two versions, both bad", "args": [2, 1], "expected": 1},
+    {"name": "the largest n: lo + hi overflows 32 bits", "args": [2147483647, 2147483647], "expected": 2147483647},
+    {"name": "the largest n, bad near the end", "args": [2147483647, 2147483646], "expected": 2147483646},
+    {"name": "the largest n, first is bad", "args": [2147483647, 1], "expected": 1},
+    {"name": "large n, bad in the upper half", "args": [2126753390, 1702766719], "expected": 1702766719},
+    {"name": "middle", "args": [100, 50], "expected": 50}
+  ]
+}

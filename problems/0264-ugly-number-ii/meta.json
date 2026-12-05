@@ -1,0 +1,44 @@
+{
+  "id": 264,
+  "slug": "ugly-number-ii",
+  "title": "Ugly Number II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "dynamic-programming",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heap-k-way-merge",
+    "three-pointers-merge",
+    "linear-dp",
+    "generate-in-order"
+  ],
+  "signature": {
+    "name": "nthUglyNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_pointers",
+      "name": "Merge three sorted streams (x2, x3, x5) with three pointers",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "min_heap",
+      "name": "Min-heap of candidates with a seen-set",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

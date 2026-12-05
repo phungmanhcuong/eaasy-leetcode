@@ -1,0 +1,14 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, null, 5]], "expected": ["1->2->5", "1->3"]},
+    {"name": "example 2, one node", "args": [[1]], "expected": ["1"]},
+    {"name": "left chain", "args": [[1, 2, null, 3]], "expected": ["1->2->3"]},
+    {"name": "right chain", "args": [[1, null, 2, null, 3]], "expected": ["1->2->3"]},
+    {"name": "full tree", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": ["1->2->4", "1->2->5", "1->3->6", "1->3->7"]},
+    {"name": "negative values", "args": [[-1, -2, 3]], "expected": ["-1->-2", "-1->3"]},
+    {"name": "a node with one child is not a leaf", "args": [[1, 2, 3, 4]], "expected": ["1->2->4", "1->3"]},
+    {"name": "multi-digit values", "args": [[10, 20, 30]], "expected": ["10->20", "10->30"]},
+    {"name": "equal values on different paths", "args": [[5, 5, 5]], "expected": ["5->5", "5->5"]}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 278,
+  "slug": "first-bad-version",
+  "title": "First Bad Version",
+  "difficulty": "Easy",
+  "topics": [
+    "binary-search",
+    "interactive"
+  ],
+  "patterns": [
+    "binary-search-boundaries",
+    "monotone-predicate",
+    "minimise-api-calls"
+  ],
+  "signature": {
+    "name": "firstBadVersion",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "bad",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "binary_search",
+      "name": "Binary search for the first bad version",
+      "time": "O(log n) calls",
+      "space": "O(1)"
+    }
+  ]
+}

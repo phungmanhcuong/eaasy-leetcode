@@ -1,0 +1,15 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 1, 3, 2, 5]], "expected": [3, 5]},
+    {"name": "example 2", "args": [[-1, 0]], "expected": [-1, 0]},
+    {"name": "example 3", "args": [[0, 1]], "expected": [1, 0]},
+    {"name": "singles differ only in the sign bit", "args": [[-2147483648, 0]], "expected": [-2147483648, 0]},
+    {"name": "smallest and largest int", "args": [[-2147483648, 2147483647]], "expected": [-2147483648, 2147483647]},
+    {"name": "negative singles among pairs", "args": [[4, -7, 4, -3]], "expected": [-7, -3]},
+    {"name": "singles differ in the lowest bit", "args": [[6, 7, 9, 9]], "expected": [6, 7]},
+    {"name": "singles differ in a high bit only", "args": [[1073741824, 0, 5, 5]], "expected": [1073741824, 0]},
+    {"name": "pairs not adjacent", "args": [[8, 1, 2, 8, 3, 1]], "expected": [2, 3]},
+    {"name": "zero is a single", "args": [[0, 9, 4, 4]], "expected": [0, 9]}
+  ]
+}

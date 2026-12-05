@@ -1,0 +1,42 @@
+{
+  "id": 274,
+  "slug": "h-index",
+  "title": "H-Index",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "counting-sort"
+  ],
+  "patterns": [
+    "counting-sort",
+    "sort-then-scan",
+    "h-index"
+  ],
+  "signature": {
+    "name": "hIndex",
+    "params": [
+      {
+        "name": "citations",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counting",
+      "name": "Count papers by citation number (capped at n), scan from the top",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_scan",
+      "name": "Sort descending, find the last rank with citations >= rank",
+      "time": "O(n log n)",
+      "space": "O(1) to O(n)"
+    }
+  ]
+}

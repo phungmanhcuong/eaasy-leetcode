@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [123], "expected": "One Hundred Twenty Three"},
+    {"name": "example 2", "args": [12345], "expected": "Twelve Thousand Three Hundred Forty Five"},
+    {"name": "example 3", "args": [1234567], "expected": "One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven"},
+    {"name": "zero", "args": [0], "expected": "Zero"},
+    {"name": "single digit", "args": [7], "expected": "Seven"},
+    {"name": "ten", "args": [10], "expected": "Ten"},
+    {"name": "a teen", "args": [13], "expected": "Thirteen"},
+    {"name": "round tens", "args": [20], "expected": "Twenty"},
+    {"name": "hundred exactly", "args": [100], "expected": "One Hundred"},
+    {"name": "hundred and a single digit (no 'and')", "args": [101], "expected": "One Hundred One"},
+    {"name": "thousand exactly", "args": [1000], "expected": "One Thousand"},
+    {"name": "empty thousands group is skipped", "args": [1000010], "expected": "One Million Ten"},
+    {"name": "million exactly", "args": [1000000], "expected": "One Million"},
+    {"name": "billion exactly", "args": [1000000000], "expected": "One Billion"},
+    {"name": "largest int", "args": [2147483647], "expected": "Two Billion One Hundred Forty Seven Million Four Hundred Eighty Three Thousand Six Hundred Forty Seven"},
+    {"name": "teens in every group", "args": [19019019], "expected": "Nineteen Million Nineteen Thousand Nineteen"},
+    {"name": "hundred thousand", "args": [100000], "expected": "One Hundred Thousand"},
+    {"name": "ninety-nine", "args": [99], "expected": "Ninety Nine"},
+    {"name": "fifty thousand eight hundred sixty eight", "args": [50868], "expected": "Fifty Thousand Eight Hundred Sixty Eight"}
+  ]
+}

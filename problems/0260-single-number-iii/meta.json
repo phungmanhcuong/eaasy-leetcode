@@ -1,0 +1,41 @@
+{
+  "id": 260,
+  "slug": "single-number-iii",
+  "title": "Single Number III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "xor-cancellation",
+    "partition-by-bit"
+  ],
+  "signature": {
+    "name": "singleNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_split",
+      "name": "XOR of all, then split the numbers by one differing bit",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_set",
+      "name": "Hash set: add on first sight, remove on second",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

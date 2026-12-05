@@ -1,0 +1,41 @@
+{
+  "id": 275,
+  "slug": "h-index-ii",
+  "title": "H-Index II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-boundaries",
+    "h-index",
+    "monotone-predicate"
+  ],
+  "signature": {
+    "name": "hIndex",
+    "params": [
+      {
+        "name": "citations",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search",
+      "name": "Binary search for the first index where citations[i] >= n - i",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "linear_scan",
+      "name": "Scan for the first such index",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

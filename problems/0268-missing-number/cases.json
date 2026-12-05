@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 0, 1]], "expected": 2},
+    {"name": "example 2, the largest value is missing", "args": [[0, 1]], "expected": 2},
+    {"name": "example 3", "args": [[9, 6, 4, 2, 3, 5, 7, 0, 1]], "expected": 8},
+    {"name": "zero is missing", "args": [[1]], "expected": 0},
+    {"name": "one element, n is missing", "args": [[0]], "expected": 1},
+    {"name": "zero missing from a longer array", "args": [[3, 1, 2]], "expected": 0},
+    {"name": "sorted input, middle missing", "args": [[0, 1, 2, 4, 5]], "expected": 3},
+    {"name": "reversed input", "args": [[4, 3, 2, 1]], "expected": 0},
+    {"name": "two elements, middle missing", "args": [[2, 0]], "expected": 1},
+    {"name": "n missing from a longer array", "args": [[2, 0, 3, 1]], "expected": 4}
+  ]
+}
