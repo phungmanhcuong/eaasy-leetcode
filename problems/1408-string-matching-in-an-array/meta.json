@@ -1,0 +1,34 @@
+{
+  "id": 1408,
+  "slug": "string-matching-in-an-array",
+  "title": "String Matching in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "string-matching"
+  ],
+  "patterns": [
+    "substring-check-against-all-words"
+  ],
+  "signature": {
+    "name": "stringMatching",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_all_pairs",
+      "name": "Keep a word if it appears inside some other word",
+      "time": "O(n^2 * L^2)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

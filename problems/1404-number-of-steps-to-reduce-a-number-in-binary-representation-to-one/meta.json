@@ -1,0 +1,34 @@
+{
+  "id": 1404,
+  "slug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+  "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "bit-manipulation",
+    "simulation"
+  ],
+  "patterns": [
+    "binary-from-the-right-with-a-carry"
+  ],
+  "signature": {
+    "name": "numSteps",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "carry_from_right",
+      "name": "Walk from the last bit to the second: an even number needs 1 step (halve), an odd number needs 2 (add 1, halve) and leaves a carry",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

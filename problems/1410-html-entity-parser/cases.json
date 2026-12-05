@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["&amp; is an HTML entity but &ambassador; is not."], "expected": "& is an HTML entity but &ambassador; is not."},
+    {"name": "example 2", "args": ["and I quote: &quot;...&quot;"], "expected": "and I quote: \"...\""},
+    {"name": "no entities", "args": ["plain text"], "expected": "plain text"},
+    {"name": "replaced text is not parsed again", "args": ["&amp;gt;"], "expected": "&gt;"},
+    {"name": "all six", "args": ["&quot;&apos;&amp;&gt;&lt;&frasl;"], "expected": "\"'&></"},
+    {"name": "an unknown entity stays", "args": ["&nbsp;"], "expected": "&nbsp;"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 7]], "expected": "Bob"},
+    {"name": "example 2", "args": [[1, 2, 3, -9]], "expected": "Alice"},
+    {"name": "example 3", "args": [[1, 2, 3, 6]], "expected": "Tie"},
+    {"name": "one stone", "args": [[5]], "expected": "Alice"},
+    {"name": "one negative stone", "args": [[-1]], "expected": "Bob"},
+    {"name": "zeros", "args": [[0, 0, 0]], "expected": "Tie"},
+    {"name": "take fewer to avoid a bad stone", "args": [[-1, -2, -3]], "expected": "Tie"}
+  ]
+}

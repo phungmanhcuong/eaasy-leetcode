@@ -1,0 +1,34 @@
+{
+  "id": 1411,
+  "slug": "number-of-ways-to-paint-n-3-grid",
+  "title": "Number of Ways to Paint N × 3 Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "graph-coloring"
+  ],
+  "patterns": [
+    "row-patterns-two-types",
+    "transition-counts"
+  ],
+  "signature": {
+    "name": "numOfWays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pattern_types",
+      "name": "Each row is either 'ABA' (two colours) or 'ABC' (three colours); count how many rows of each type can follow each type",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

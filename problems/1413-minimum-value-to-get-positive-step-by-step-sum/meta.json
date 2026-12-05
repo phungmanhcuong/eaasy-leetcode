@@ -1,0 +1,33 @@
+{
+  "id": 1413,
+  "slug": "minimum-value-to-get-positive-step-by-step-sum",
+  "title": "Minimum Value to Get Positive Step by Step Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "lowest-prefix-sum"
+  ],
+  "signature": {
+    "name": "minStartValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lowest_prefix",
+      "name": "The start value must keep every running total at least 1: start = 1 - (lowest prefix sum), but at least 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 1405,
+  "slug": "longest-happy-string",
+  "title": "Longest Happy String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-most-remaining-letter",
+    "no-three-in-a-row"
+  ],
+  "signature": {
+    "name": "longestDiverseString",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "most_left_allowed",
+      "name": "Each step write the letter with the most copies left, unless the last two letters are that letter; then try the next one",
+      "time": "O(a + b + c)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

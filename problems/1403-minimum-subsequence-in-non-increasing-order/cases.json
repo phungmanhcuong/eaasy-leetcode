@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[4, 3, 10, 9, 8]], "expected": [10, 9]},
+    {"name": "example 2", "args": [[4, 4, 7, 6, 7]], "expected": [7, 7, 6]},
+    {"name": "one element", "args": [[6]], "expected": [6]},
+    {"name": "all equal", "args": [[2, 2, 2]], "expected": [2, 2]},
+    {"name": "one big element", "args": [[1, 1, 1, 10]], "expected": [10]}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["mass", "as", "hero", "superhero"]], "expected": ["as", "hero"]},
+    {"name": "example 2", "args": [["leetcode", "et", "code"]], "expected": ["et", "code"]},
+    {"name": "example 3", "args": [["blue", "green", "bu"]], "expected": []},
+    {"name": "a chain", "args": [["a", "ab", "abc"]], "expected": ["a", "ab"]},
+    {"name": "one word", "args": [["hello"]], "expected": []}
+  ]
+}

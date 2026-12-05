@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1], "expected": 12},
+    {"name": "example 2", "args": [5000], "expected": 30228214},
+    {"name": "two rows", "args": [2], "expected": 54},
+    {"name": "three rows", "args": [3], "expected": 246},
+    {"name": "seven rows", "args": [7], "expected": 106494}
+  ]
+}

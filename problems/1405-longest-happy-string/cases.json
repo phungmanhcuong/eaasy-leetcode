@@ -1,0 +1,68 @@
+{
+  "check": "custom",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        1,
+        1,
+        7
+      ],
+      "expected": "ccaccbcc"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        7,
+        1,
+        0
+      ],
+      "expected": "aabaa"
+    },
+    {
+      "name": "all zero",
+      "args": [
+        0,
+        0,
+        0
+      ],
+      "expected": ""
+    },
+    {
+      "name": "balanced",
+      "args": [
+        2,
+        2,
+        2
+      ],
+      "expected": "abcabc"
+    },
+    {
+      "name": "only one letter",
+      "args": [
+        5,
+        0,
+        0
+      ],
+      "expected": "aa"
+    },
+    {
+      "name": "two letters",
+      "args": [
+        4,
+        4,
+        0
+      ],
+      "expected": "abababab"
+    },
+    {
+      "name": "one heavy letter",
+      "args": [
+        0,
+        8,
+        11
+      ],
+      "expected": "bbcbbccbccbccbccbcc"
+    }
+  ]
+}

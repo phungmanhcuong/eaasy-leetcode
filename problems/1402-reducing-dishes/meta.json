@@ -1,0 +1,36 @@
+{
+  "id": 1402,
+  "slug": "reducing-dishes",
+  "title": "Reducing Dishes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-descending-and-add-while-it-helps",
+    "suffix-sums"
+  ],
+  "signature": {
+    "name": "maxSatisfaction",
+    "params": [
+      {
+        "name": "satisfaction",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_while_positive",
+      "name": "Sort from most satisfying to least; keep adding dishes while the running sum stays positive (each new dish pushes all chosen ones one step later)",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

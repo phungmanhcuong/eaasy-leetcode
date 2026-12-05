@@ -1,0 +1,38 @@
+{
+  "id": 1406,
+  "slug": "stone-game-iii",
+  "title": "Stone Game III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "minimax-algorithm",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-dp-on-suffix",
+    "score-difference"
+  ],
+  "signature": {
+    "name": "stoneGameIII",
+    "params": [
+      {
+        "name": "stoneValue",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_difference",
+      "name": "best[i] = largest (my score - opponent's score) from stone i on: take 1, 2 or 3 stones, then the opponent plays best[i + k]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1403,
+  "slug": "minimum-subsequence-in-non-increasing-order",
+  "title": "Minimum Subsequence in Non-Increasing Order",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-take-largest-first"
+  ],
+  "signature": {
+    "name": "minSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_first",
+      "name": "Sort from largest to smallest and take elements until their sum is bigger than the rest",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

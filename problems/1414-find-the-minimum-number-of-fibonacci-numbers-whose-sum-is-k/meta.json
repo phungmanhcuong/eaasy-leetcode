@@ -1,0 +1,33 @@
+{
+  "id": 1414,
+  "slug": "find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k",
+  "title": "Find the Minimum Number of Fibonacci Numbers Whose Sum Is K",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-largest-fibonacci-first"
+  ],
+  "signature": {
+    "name": "findMinFibonacciNumbers",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_first",
+      "name": "Repeatedly subtract the largest Fibonacci number not above k",
+      "time": "O(log k)",
+      "space": "O(log k)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1077 problems solved.
+1089 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1083,3 +1083,15 @@
 | 1397 | [Find All Good Strings](../problems/1397-find-all-good-strings/README.md) | Hard | Build the string letter by letter; the state is (position, still equal to s1, still equal to s2, how much of evil is currently matched); KMP tells how the match changes | local tests only |
 | 1399 | [Count Largest Group](../problems/1399-count-largest-group/README.md) | Easy | Count how many numbers 1..n have each digit sum; return how many digit sums share the largest count | local tests only |
 | 1400 | [Construct K Palindrome Strings](../problems/1400-construct-k-palindrome-strings/README.md) | Medium | Possible iff k is at most the length and at least the number of letters with an odd count | local tests only |
+| 1401 | [Circle and Rectangle Overlapping](../problems/1401-circle-and-rectangle-overlapping/README.md) | Medium | The rectangle's closest point to the circle's centre is the centre clamped into the rectangle; they overlap iff that point is within the radius | local tests only |
+| 1402 | [Reducing Dishes](../problems/1402-reducing-dishes/README.md) | Hard | Sort from most satisfying to least; keep adding dishes while the running sum stays positive (each new dish pushes all chosen ones one step later) | local tests only |
+| 1403 | [Minimum Subsequence in Non-Increasing Order](../problems/1403-minimum-subsequence-in-non-increasing-order/README.md) | Easy | Sort from largest to smallest and take elements until their sum is bigger than the rest | local tests only |
+| 1404 | [Number of Steps to Reduce a Number in Binary Representation to One](../problems/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/README.md) | Medium | Walk from the last bit to the second: an even number needs 1 step (halve), an odd number needs 2 (add 1, halve) and leaves a carry | local tests only |
+| 1405 | [Longest Happy String](../problems/1405-longest-happy-string/README.md) | Medium | Each step write the letter with the most copies left, unless the last two letters are that letter; then try the next one | local tests only |
+| 1406 | [Stone Game III](../problems/1406-stone-game-iii/README.md) | Hard | best[i] = largest (my score - opponent's score) from stone i on: take 1, 2 or 3 stones, then the opponent plays best[i + k] | local tests only |
+| 1408 | [String Matching in an Array](../problems/1408-string-matching-in-an-array/README.md) | Easy | Keep a word if it appears inside some other word | local tests only |
+| 1409 | [Queries on a Permutation With Key](../problems/1409-queries-on-a-permutation-with-key/README.md) | Medium | Keep the list; for each query record its position and move it to the front | local tests only |
+| 1410 | [HTML Entity Parser](../problems/1410-html-entity-parser/README.md) | Medium | Scan the text; at every '&' check whether one of the six entities starts here and replace it, otherwise copy the character | local tests only |
+| 1411 | [Number of Ways to Paint N × 3 Grid](../problems/1411-number-of-ways-to-paint-n-3-grid/README.md) | Hard | Each row is either 'ABA' (two colours) or 'ABC' (three colours); count how many rows of each type can follow each type | local tests only |
+| 1413 | [Minimum Value to Get Positive Step by Step Sum](../problems/1413-minimum-value-to-get-positive-step-by-step-sum/README.md) | Easy | The start value must keep every running total at least 1: start = 1 - (lowest prefix sum), but at least 1 | local tests only |
+| 1414 | [Find the Minimum Number of Fibonacci Numbers Whose Sum Is K](../problems/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k/README.md) | Medium | Repeatedly subtract the largest Fibonacci number not above k | local tests only |

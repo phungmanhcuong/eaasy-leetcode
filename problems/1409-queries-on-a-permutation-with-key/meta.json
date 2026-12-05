@@ -1,0 +1,39 @@
+{
+  "id": 1409,
+  "slug": "queries-on-a-permutation-with-key",
+  "title": "Queries on a Permutation With Key",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-indexed-tree",
+    "simulation",
+    "sqrt-decomposition"
+  ],
+  "patterns": [
+    "simulate-move-to-front"
+  ],
+  "signature": {
+    "name": "processQueries",
+    "params": [
+      {
+        "name": "queries",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "move_to_front",
+      "name": "Keep the list; for each query record its position and move it to the front",
+      "time": "O(q * m)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1410,
+  "slug": "html-entity-parser",
+  "title": "HTML Entity Parser",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "scan-and-replace-tokens"
+  ],
+  "signature": {
+    "name": "entityParser",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_for_entities",
+      "name": "Scan the text; at every '&' check whether one of the six entities starts here and replace it, otherwise copy the character",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
