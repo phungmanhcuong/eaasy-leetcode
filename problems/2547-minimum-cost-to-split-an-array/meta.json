@@ -1,0 +1,39 @@
+{
+  "id": 2547,
+  "slug": "minimum-cost-to-split-an-array",
+  "title": "Minimum Cost to Split an Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "counting"
+  ],
+  "patterns": [
+    "dp-over-the-last-piece"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_piece_dp",
+      "name": "best[i] = cheapest split of the first i numbers; the last piece is nums[j..i-1]; grow it from i leftwards keeping its trimmed length (numbers that appear more than once, all copies counted), and take best[j] + k + trimmed",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 2556,
+  "slug": "disconnect-path-in-a-binary-matrix-by-at-most-one-flip",
+  "title": "Disconnect Path in a Binary Matrix by at Most One Flip",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "two-greedy-paths"
+  ],
+  "signature": {
+    "name": "isPossibleToCutPath",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_dfs",
+      "name": "Find one path from the top-left to the bottom-right, erasing the cells it visits; then look for a second path; if either search fails, one flip (or none) disconnects the grid",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

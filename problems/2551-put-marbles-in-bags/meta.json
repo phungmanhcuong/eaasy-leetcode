@@ -1,0 +1,39 @@
+{
+  "id": 2551,
+  "slug": "put-marbles-in-bags",
+  "title": "Put Marbles in Bags",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "cut-costs-are-pair-sums"
+  ],
+  "signature": {
+    "name": "putMarbles",
+    "params": [
+      {
+        "name": "weights",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_sums",
+      "name": "Every bag costs its first plus its last marble, so the total is w[0] + w[n-1] plus, for each cut between i and i + 1, w[i] + w[i+1]; choose k - 1 cuts: the largest pair sums minus the smallest pair sums",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

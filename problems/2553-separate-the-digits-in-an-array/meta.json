@@ -1,0 +1,33 @@
+{
+  "id": 2553,
+  "slug": "separate-the-digits-in-an-array",
+  "title": "Separate the Digits in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "separateDigits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_digits",
+      "name": "Write out each number's digits from left to right, in order",
+      "time": "O(total digits)",
+      "space": "O(total digits)"
+    }
+  ]
+}

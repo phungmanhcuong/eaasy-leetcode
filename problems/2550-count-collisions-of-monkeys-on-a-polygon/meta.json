@@ -1,0 +1,33 @@
+{
+  "id": 2550,
+  "slug": "count-collisions-of-monkeys-on-a-polygon",
+  "title": "Count Collisions of Monkeys on a Polygon",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "recursion"
+  ],
+  "patterns": [
+    "count-the-opposite"
+  ],
+  "signature": {
+    "name": "monkeyMove",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_minus_two",
+      "name": "Each monkey moves to one of two neighbours, 2^n ways in total; no collision happens only if all go clockwise or all go counterclockwise; answer 2^n - 2 mod 10^9 + 7",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

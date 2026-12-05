@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1964 problems solved.
+1976 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1970,3 +1970,15 @@
 | 2544 | [Alternating Digit Sum](../problems/2544-alternating-digit-sum/README.md) | Easy | Read the digits from the left; add the first, subtract the second, add the third, and so on | local tests only |
 | 2545 | [Sort the Students by Their Kth Score](../problems/2545-sort-the-students-by-their-kth-score/README.md) | Medium | Sort the rows by their value in column k, from high to low | local tests only |
 | 2546 | [Apply Bitwise Operations to Make Strings Equal](../problems/2546-apply-bitwise-operations-to-make-strings-equal/README.md) | Medium | The operation can move 1s around freely but can never remove the last 1 or create one from all zeros; so it works exactly when both strings contain a 1 or both contain none | local tests only |
+| 2547 | [Minimum Cost to Split an Array](../problems/2547-minimum-cost-to-split-an-array/README.md) | Hard | best[i] = cheapest split of the first i numbers; the last piece is nums[j..i-1]; grow it from i leftwards keeping its trimmed length (numbers that appear more than once, all copies counted), and take best[j] + k + trimmed | local tests only |
+| 2549 | [Count Distinct Numbers on Board](../problems/2549-count-distinct-numbers-on-board/README.md) | Easy | From n, the number n - 1 appears (n mod (n - 1) = 1), then n - 2, and so on down to 2; so every number from 2 to n ends up on the board: n - 1 numbers (just 1 if n = 1) | local tests only |
+| 2550 | [Count Collisions of Monkeys on a Polygon](../problems/2550-count-collisions-of-monkeys-on-a-polygon/README.md) | Medium | Each monkey moves to one of two neighbours, 2^n ways in total; no collision happens only if all go clockwise or all go counterclockwise; answer 2^n - 2 mod 10^9 + 7 | local tests only |
+| 2551 | [Put Marbles in Bags](../problems/2551-put-marbles-in-bags/README.md) | Hard | Every bag costs its first plus its last marble, so the total is w[0] + w[n-1] plus, for each cut between i and i + 1, w[i] + w[i+1]; choose k - 1 cuts: the largest pair sums minus the smallest pair sums | local tests only |
+| 2552 | [Count Increasing Quadruplets](../problems/2552-count-increasing-quadruplets/README.md) | Hard | Walk k from left to right; for each earlier j, if nums[j] < nums[k] then k can be the l of every (i, j, k') counted for j so far; otherwise k is a new k for j, adding the number of earlier i with nums[i] < nums[k] | local tests only |
+| 2553 | [Separate the Digits in an Array](../problems/2553-separate-the-digits-in-an-array/README.md) | Easy | Write out each number's digits from left to right, in order | local tests only |
+| 2554 | [Maximum Number of Integers to Choose From a Range I](../problems/2554-maximum-number-of-integers-to-choose-from-a-range-i/README.md) | Medium | Take the allowed numbers from 1 upwards while the running sum stays within maxSum; smaller numbers leave room for more of them | local tests only |
+| 2555 | [Maximize Win From Two Segments](../problems/2555-maximize-win-from-two-segments/README.md) | Medium | Slide a window of length k over the sorted prizes; best[i] = the most prizes in one window ending before position i; for each window, add the best window that ends before it starts | local tests only |
+| 2556 | [Disconnect Path in a Binary Matrix by at Most One Flip](../problems/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip/README.md) | Medium | Find one path from the top-left to the bottom-right, erasing the cells it visits; then look for a second path; if either search fails, one flip (or none) disconnects the grid | local tests only |
+| 2558 | [Take Gifts From the Richest Pile](../problems/2558-take-gifts-from-the-richest-pile/README.md) | Easy | Each second take the largest pile (a max-heap) and leave its square root, rounded down; at the end add up the piles | local tests only |
+| 2559 | [Count Vowel Strings in Ranges](../problems/2559-count-vowel-strings-in-ranges/README.md) | Medium | Mark the words that start and end with a vowel; prefix counts answer each range query with one subtraction | local tests only |
+| 2560 | [House Robber IV](../problems/2560-house-robber-iv/README.md) | Medium | Binary search the capability c; check it greedily from the left: rob a house as soon as its money is at most c, then skip its neighbour; c works if you rob at least k houses | local tests only |

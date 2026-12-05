@@ -1,0 +1,36 @@
+{
+  "id": 2552,
+  "slug": "count-increasing-quadruplets",
+  "title": "Count Increasing Quadruplets",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "binary-indexed-tree",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "count-pairs-then-extend"
+  ],
+  "signature": {
+    "name": "countQuadruplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_per_j",
+      "name": "Walk k from left to right; for each earlier j, if nums[j] < nums[k] then k can be the l of every (i, j, k') counted for j so far; otherwise k is a new k for j, adding the number of earlier i with nums[i] < nums[k]",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

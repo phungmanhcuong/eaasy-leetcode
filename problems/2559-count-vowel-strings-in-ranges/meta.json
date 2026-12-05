@@ -1,0 +1,38 @@
+{
+  "id": 2559,
+  "slug": "count-vowel-strings-in-ranges",
+  "title": "Count Vowel Strings in Ranges",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-counts"
+  ],
+  "signature": {
+    "name": "vowelStrings",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_counts",
+      "name": "Mark the words that start and end with a vowel; prefix counts answer each range query with one subtraction",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

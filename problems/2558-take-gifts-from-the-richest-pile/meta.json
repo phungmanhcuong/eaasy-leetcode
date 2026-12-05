@@ -1,0 +1,38 @@
+{
+  "id": 2558,
+  "slug": "take-gifts-from-the-richest-pile",
+  "title": "Take Gifts From the Richest Pile",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "greedy-with-a-max-heap"
+  ],
+  "signature": {
+    "name": "pickGifts",
+    "params": [
+      {
+        "name": "gifts",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "root_of_largest",
+      "name": "Each second take the largest pile (a max-heap) and leave its square root, rounded down; at the end add up the piles",
+      "time": "O(n + k log n)",
+      "space": "O(n)"
+    }
+  ]
+}

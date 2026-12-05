@@ -1,0 +1,38 @@
+{
+  "id": 2555,
+  "slug": "maximize-win-from-two-segments",
+  "title": "Maximize Win From Two Segments",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window"
+  ],
+  "patterns": [
+    "best-window-before-each-window"
+  ],
+  "signature": {
+    "name": "maximizeWin",
+    "params": [
+      {
+        "name": "prizePositions",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_windows",
+      "name": "Slide a window of length k over the sorted prizes; best[i] = the most prizes in one window ending before position i; for each window, add the best window that ends before it starts",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

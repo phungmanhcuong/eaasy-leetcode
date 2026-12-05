@@ -1,0 +1,35 @@
+{
+  "id": 2549,
+  "slug": "count-distinct-numbers-on-board",
+  "title": "Count Distinct Numbers on Board",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "distinctIntegers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "n_minus_one",
+      "name": "From n, the number n - 1 appears (n mod (n - 1) = 1), then n - 2, and so on down to 2; so every number from 2 to n ends up on the board: n - 1 numbers (just 1 if n = 1)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
