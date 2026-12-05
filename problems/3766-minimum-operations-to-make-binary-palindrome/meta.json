@@ -1,0 +1,35 @@
+{
+  "id": 3766,
+  "slug": "minimum-operations-to-make-binary-palindrome",
+  "title": "Minimum Operations to Make Binary Palindrome",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "precompute-then-binary-search"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nearest_binary_palindrome",
+      "name": "List every number whose binary form is a palindrome (up to a bit beyond the largest input); for each number, the closest one in that sorted list (found by binary search) gives the fewest +1 / -1 steps",
+      "time": "O(P + n log P)",
+      "space": "O(P)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3760,
+  "slug": "maximum-substrings-with-distinct-start",
+  "title": "Maximum Substrings With Distinct Start",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "count-distinct"
+  ],
+  "signature": {
+    "name": "maxDistinct",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_letters",
+      "name": "Each piece must start with a different letter, so there can be at most one piece per different letter; cutting right before the first copy of each letter reaches that many",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

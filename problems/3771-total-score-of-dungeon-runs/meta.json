@@ -1,0 +1,42 @@
+{
+  "id": 3771,
+  "slug": "total-score-of-dungeon-runs",
+  "title": "Total Score of Dungeon Runs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "count-by-binary-search"
+  ],
+  "signature": {
+    "name": "totalScore",
+    "params": [
+      {
+        "name": "hp",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "damage"
+      },
+      {
+        "type": "integer[]",
+        "name": "requirement"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_starts_per_room",
+      "name": "Starting at room j, you score in room i when hp minus the damage from j to i is at least requirement[i]; with damage prefix sums P that means P[j - 1] >= P[i] + requirement[i] - hp, and P only grows, so binary search how many starts score in each room",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

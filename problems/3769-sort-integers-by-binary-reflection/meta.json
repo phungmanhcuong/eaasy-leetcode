@@ -1,0 +1,33 @@
+{
+  "id": 3769,
+  "slug": "sort-integers-by-binary-reflection",
+  "title": "Sort Integers by Binary Reflection",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "custom-sort"
+  ],
+  "signature": {
+    "name": "sortByReflection",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_reflection",
+      "name": "Sort by the number you get from reversing the binary form, and by the number itself on a tie",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

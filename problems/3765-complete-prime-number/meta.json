@@ -1,0 +1,34 @@
+{
+  "id": 3765,
+  "slug": "complete-prime-number",
+  "title": "Complete Prime Number",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "prime-check"
+  ],
+  "signature": {
+    "name": "completePrime",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefixes_and_suffixes",
+      "name": "Check every prefix and every suffix of the digits, as numbers, for being prime (trial division)",
+      "time": "O(digits * sqrt(num))",
+      "space": "O(digits)"
+    }
+  ]
+}

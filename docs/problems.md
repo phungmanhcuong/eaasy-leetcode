@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2853 problems solved.
+2862 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2859,3 +2859,12 @@
 | 3755 | [Find Maximum Balanced XOR Subarray Length](../problems/3755-find-maximum-balanced-xor-subarray-length/README.md) | Medium | A subarray works when its XOR is 0 and it has as many even as odd numbers; both are differences of running values, so remember the first index of each (running XOR, evens - odds) pair and measure from it | local tests only |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](../problems/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md) | Medium | Keep, for every prefix, the number formed by its non-zero digits (mod 10^9 + 7), how many non-zero digits it has, and their sum; a range's number is prefix[r] - prefix[l] * 10^(count difference), like a rolling hash | local tests only |
 | 3757 | [Number of Effective Subsequences](../problems/3757-number-of-effective-subsequences/README.md) | Hard | Removing a set lowers the total OR exactly when it takes every number that has some bit of the OR; count those sets with inclusion-exclusion over groups of bits, where a sum-over-subsets table gives how many numbers avoid a group | local tests only |
+| 3759 | [Count Elements With at Least K Greater Values](../problems/3759-count-elements-with-at-least-k-greater-values/README.md) | Medium | Sort the numbers; for each number, the count of strictly bigger ones is n minus the position after its last copy; count the numbers where that is at least k | local tests only |
+| 3760 | [Maximum Substrings With Distinct Start](../problems/3760-maximum-substrings-with-distinct-start/README.md) | Medium | Each piece must start with a different letter, so there can be at most one piece per different letter; cutting right before the first copy of each letter reaches that many | local tests only |
+| 3761 | [Minimum Absolute Distance Between Mirror Pairs](../problems/3761-minimum-absolute-distance-between-mirror-pairs/README.md) | Medium | Walk left to right remembering, for each reversed value, the latest index that produces it; for each j, the closest earlier i whose reverse equals nums[j] is in that map | local tests only |
+| 3765 | [Complete Prime Number](../problems/3765-complete-prime-number/README.md) | Medium | Check every prefix and every suffix of the digits, as numbers, for being prime (trial division) | local tests only |
+| 3766 | [Minimum Operations to Make Binary Palindrome](../problems/3766-minimum-operations-to-make-binary-palindrome/README.md) | Medium | List every number whose binary form is a palindrome (up to a bit beyond the largest input); for each number, the closest one in that sorted list (found by binary search) gives the fewest +1 / -1 steps | local tests only |
+| 3767 | [Maximize Points After Choosing K Tasks](../problems/3767-maximize-points-after-choosing-k-tasks/README.md) | Medium | Give each task its better technique first; if fewer than k tasks use technique 1, switch the tasks that lose the least by changing to technique 1 | local tests only |
+| 3769 | [Sort Integers by Binary Reflection](../problems/3769-sort-integers-by-binary-reflection/README.md) | Easy | Sort by the number you get from reversing the binary form, and by the number itself on a tie | local tests only |
+| 3770 | [Largest Prime from Consecutive Prime Sum](../problems/3770-largest-prime-from-consecutive-prime-sum/README.md) | Medium | Add the primes 2, 3, 5, ... one by one while the running sum stays at most n; among those running sums, return the largest that is itself prime (0 if none) | local tests only |
+| 3771 | [Total Score of Dungeon Runs](../problems/3771-total-score-of-dungeon-runs/README.md) | Medium | Starting at room j, you score in room i when hp minus the damage from j to i is at least requirement[i]; with damage prefix sums P that means P[j - 1] >= P[i] + requirement[i] - hp, and P only grows, so binary search how many starts score in each room | local tests only |

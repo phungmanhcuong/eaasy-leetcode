@@ -1,0 +1,34 @@
+{
+  "id": 3770,
+  "slug": "largest-prime-from-consecutive-prime-sum",
+  "title": "Largest Prime from Consecutive Prime Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "sieve-and-prefix-sums"
+  ],
+  "signature": {
+    "name": "largestPrime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_prefix_sums",
+      "name": "Add the primes 2, 3, 5, ... one by one while the running sum stays at most n; among those running sums, return the largest that is itself prime (0 if none)",
+      "time": "O(n log log n)",
+      "space": "O(n)"
+    }
+  ]
+}

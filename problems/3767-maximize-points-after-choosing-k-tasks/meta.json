@@ -1,0 +1,43 @@
+{
+  "id": 3767,
+  "slug": "maximize-points-after-choosing-k-tasks",
+  "title": "Maximize Points After Choosing K Tasks",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-sorting"
+  ],
+  "signature": {
+    "name": "maxPoints",
+    "params": [
+      {
+        "name": "technique1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "technique2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_then_fix",
+      "name": "Give each task its better technique first; if fewer than k tasks use technique 1, switch the tasks that lose the least by changing to technique 1",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

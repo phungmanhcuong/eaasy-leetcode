@@ -1,0 +1,40 @@
+{
+  "id": 3759,
+  "slug": "count-elements-with-at-least-k-greater-values",
+  "title": "Count Elements With at Least K Greater Values",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "sorting",
+    "quickselect"
+  ],
+  "patterns": [
+    "sort-and-count"
+  ],
+  "signature": {
+    "name": "countElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bigger",
+      "name": "Sort the numbers; for each number, the count of strictly bigger ones is n minus the position after its last copy; count the numbers where that is at least k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

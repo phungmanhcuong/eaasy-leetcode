@@ -1,0 +1,34 @@
+{
+  "id": 3761,
+  "slug": "minimum-absolute-distance-between-mirror-pairs",
+  "title": "Minimum Absolute Distance Between Mirror Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math"
+  ],
+  "patterns": [
+    "hash-map-scan"
+  ],
+  "signature": {
+    "name": "minMirrorPairDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_reversed",
+      "name": "Walk left to right remembering, for each reversed value, the latest index that produces it; for each j, the closest earlier i whose reverse equals nums[j] is in that map",
+      "time": "O(n * digits)",
+      "space": "O(n)"
+    }
+  ]
+}
