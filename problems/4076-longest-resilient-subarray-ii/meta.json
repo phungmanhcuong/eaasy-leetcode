@@ -1,0 +1,34 @@
+{
+  "id": 4076,
+  "slug": "longest-resilient-subarray-ii",
+  "title": "Longest Resilient Subarray II",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "runs-and-number-theory"
+  ],
+  "signature": {
+    "name": "resilientSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_with_step",
+      "name": "All elements must share one remainder r, and a run of L such elements has sum remainder L * r, which must equal r: (L - 1) * r must be a multiple of k, so L - 1 must be a multiple of k / gcd(r, k); in each maximal run of equal remainders, take the longest such L",
+      "time": "O(n log k)",
+      "space": "O(1)"
+    }
+  ]
+}

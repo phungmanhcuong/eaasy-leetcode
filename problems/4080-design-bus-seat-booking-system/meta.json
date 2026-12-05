@@ -1,0 +1,61 @@
+{
+  "id": 4080,
+  "slug": "design-bus-seat-booking-system",
+  "title": "Design Bus Seat Booking System",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "design-with-running-totals"
+  ],
+  "signature": {
+    "classname": "BusBooking",
+    "constructor": {
+      "params": [
+        {
+          "name": "n",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "seat"
+          }
+        ],
+        "name": "toggle",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "getTotalTime",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "getMinTime",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "costs_per_seat",
+      "name": "Remember the cost each booked seat paid when it was booked (1, or 3 for a window seat whose middle neighbour was already booked) and keep their sum; the best order books windows before middles, so the minimum is just the number of booked seats",
+      "time": "O(1) per call",
+      "space": "O(booked seats)"
+    }
+  ]
+}

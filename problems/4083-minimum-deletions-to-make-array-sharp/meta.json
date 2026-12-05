@@ -1,0 +1,30 @@
+{
+  "id": 4083,
+  "slug": "minimum-deletions-to-make-array-sharp",
+  "title": "Minimum Deletions to Make Array Sharp",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "count-runs"
+  ],
+  "signature": {
+    "name": "minDeletions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_per_run",
+      "name": "A non-zero XOR just means two different numbers; the longest result keeps one number from each run of equal neighbours, so the answer is n minus the number of runs",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

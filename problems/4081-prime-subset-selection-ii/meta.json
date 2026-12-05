@@ -1,0 +1,34 @@
+{
+  "id": 4081,
+  "slug": "prime-subset-selection-ii",
+  "title": "Prime Subset Selection II",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "subset-sum-dp-with-reconstruction"
+  ],
+  "signature": {
+    "name": "maxPrimeSubset",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fewest_then_smallest",
+      "name": "fewest[i][t] = fewest primes from the i-th prime on that add up to exactly t; take the largest reachable t up to s, then rebuild from the smallest prime up, taking a prime whenever the rest can still be finished with the fewest primes (taking smaller primes first gives the smallest list)",
+      "time": "O(P * s)",
+      "space": "O(P * s)"
+    }
+  ]
+}

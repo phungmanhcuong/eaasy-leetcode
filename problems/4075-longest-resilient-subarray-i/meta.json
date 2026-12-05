@@ -1,0 +1,34 @@
+{
+  "id": 4075,
+  "slug": "longest-resilient-subarray-i",
+  "title": "Longest Resilient Subarray I",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "grow-every-subarray"
+  ],
+  "signature": {
+    "name": "resilientSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_and_check",
+      "name": "Removing any one element leaves a multiple of k exactly when every element has the same remainder r as the whole sum; grow subarrays from each start while the remainders stay equal, and check that the sum has remainder r too",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

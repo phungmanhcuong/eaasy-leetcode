@@ -1,0 +1,35 @@
+{
+  "id": 4079,
+  "slug": "prime-subset-selection-i",
+  "title": "Prime Subset Selection I",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "greedy-smallest-first",
+    "sieve"
+  ],
+  "signature": {
+    "name": "maxPrimes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_primes",
+      "name": "To fit the most primes under the limit, take the smallest ones first (any other choice of k primes sums to at least as much); sieve the primes up to n and add them in order while the sum stays within s",
+      "time": "O(n log log n)",
+      "space": "O(n)"
+    }
+  ]
+}

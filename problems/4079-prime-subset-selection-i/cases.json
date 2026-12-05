@@ -1,0 +1,9 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [7, 20], "expected": [2, 3, 5, 7]},
+    {"name": "example 2", "args": [15, 15], "expected": [3, 5, 7]},
+    {"name": "example 3", "args": [5, 1], "expected": []},
+    {"name": "limit exactly reached", "args": [10, 10], "expected": [2, 3, 5]}
+  ]
+}

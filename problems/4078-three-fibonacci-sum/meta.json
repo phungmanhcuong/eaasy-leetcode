@@ -1,0 +1,31 @@
+{
+  "id": 4078,
+  "slug": "three-fibonacci-sum",
+  "title": "Three Fibonacci Sum",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "threeFibonacciSum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "twice_a_fibonacci",
+      "name": "F(i) + F(i + 1) + F(i + 2) = 2 * F(i + 2), so n works exactly when n is even and n / 2 is a Fibonacci number (1, 2, 3, 5, ...)",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

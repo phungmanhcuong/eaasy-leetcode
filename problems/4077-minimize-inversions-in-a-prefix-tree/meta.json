@@ -1,0 +1,35 @@
+{
+  "id": 4077,
+  "slug": "minimize-inversions-in-a-prefix-tree",
+  "title": "Minimize Inversions in a Prefix Tree",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "trie",
+    "subset-dp-ordering"
+  ],
+  "signature": {
+    "name": "minInversions",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "order_children_by_subset_dp",
+      "name": "Inversions split into three kinds: inside a child's subtree (solved there), a word node against the words below it (fixed), and between two child subtrees (depends only on which goes first); count those pair costs from sorted position lists, and choose the best order of at most 10 children with a DP over subsets",
+      "time": "O(L * 10 + nodes * 2^10 * 10)",
+      "space": "O(L)"
+    }
+  ]
+}

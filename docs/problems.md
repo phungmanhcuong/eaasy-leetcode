@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3122 problems solved.
+3130 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3128,3 +3128,11 @@
 | 4072 | [Maximum Alternating Subarray Sum With One Deletion](../problems/4072-maximum-alternating-subarray-sum-with-one-deletion/README.md) | Medium | Keep, for subarrays ending at i, the best alternating sum with nums[i] added or subtracted, with or without a deletion used; a deletion of nums[i - 1] links i straight to i - 2 with the opposite sign | local tests only |
 | 4073 | [Count Good Strings](../problems/4073-count-good-strings/README.md) | Hard | Good strings are exactly the strings whose runs of equal letters all have odd length; choosing the first letter (2 ways) and splitting n into odd run lengths (Fibonacci F(n) ways) gives 2 * F(n), computed mod 10^9 + 7 with fast doubling | local tests only |
 | 4074 | [Maximum Product Pair With Target Sum](../problems/4074-maximum-product-pair-with-target-sum/README.md) | Easy | With at most 100 numbers, try every pair with the right sum and the first number bigger, and keep the one with the largest product | local tests only |
+| 4075 | [Longest Resilient Subarray I](../problems/4075-longest-resilient-subarray-i/README.md) | Medium | Removing any one element leaves a multiple of k exactly when every element has the same remainder r as the whole sum; grow subarrays from each start while the remainders stay equal, and check that the sum has remainder r too | local tests only |
+| 4076 | [Longest Resilient Subarray II](../problems/4076-longest-resilient-subarray-ii/README.md) | Medium | All elements must share one remainder r, and a run of L such elements has sum remainder L * r, which must equal r: (L - 1) * r must be a multiple of k, so L - 1 must be a multiple of k / gcd(r, k); in each maximal run of equal remainders, take the longest such L | local tests only |
+| 4077 | [Minimize Inversions in a Prefix Tree](../problems/4077-minimize-inversions-in-a-prefix-tree/README.md) | Hard | Inversions split into three kinds: inside a child's subtree (solved there), a word node against the words below it (fixed), and between two child subtrees (depends only on which goes first); count those pair costs from sorted position lists, and choose the best order of at most 10 children with a DP over subsets | local tests only |
+| 4078 | [Three Fibonacci Sum](../problems/4078-three-fibonacci-sum/README.md) | Easy | F(i) + F(i + 1) + F(i + 2) = 2 * F(i + 2), so n works exactly when n is even and n / 2 is a Fibonacci number (1, 2, 3, 5, ...) | local tests only |
+| 4079 | [Prime Subset Selection I](../problems/4079-prime-subset-selection-i/README.md) | Medium | To fit the most primes under the limit, take the smallest ones first (any other choice of k primes sums to at least as much); sieve the primes up to n and add them in order while the sum stays within s | local tests only |
+| 4080 | [Design Bus Seat Booking System](../problems/4080-design-bus-seat-booking-system/README.md) | Medium | Remember the cost each booked seat paid when it was booked (1, or 3 for a window seat whose middle neighbour was already booked) and keep their sum; the best order books windows before middles, so the minimum is just the number of booked seats | local tests only |
+| 4081 | [Prime Subset Selection II](../problems/4081-prime-subset-selection-ii/README.md) | Hard | fewest[i][t] = fewest primes from the i-th prime on that add up to exactly t; take the largest reachable t up to s, then rebuild from the smallest prime up, taking a prime whenever the rest can still be finished with the fewest primes (taking smaller primes first gives the smallest list) | local tests only |
+| 4083 | [Minimum Deletions to Make Array Sharp](../problems/4083-minimum-deletions-to-make-array-sharp/README.md) | Easy | A non-zero XOR just means two different numbers; the longest result keeps one number from each run of equal neighbours, so the answer is n minus the number of runs | local tests only |
