@@ -1,0 +1,41 @@
+{
+  "id": 3362,
+  "slug": "zero-array-transformation-iii",
+  "title": "Zero Array Transformation III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "greedy-with-heap"
+  ],
+  "signature": {
+    "name": "maxRemoval",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reach_furthest",
+      "name": "Walk the indexes left to right; keep the queries that have started in a max-heap by their right end; when the current index needs more, use the started query that reaches furthest right (it helps the most later); the unused queries can be removed",
+      "time": "O((n + q) log q)",
+      "space": "O(n + q)"
+    }
+  ]
+}

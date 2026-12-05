@@ -1,0 +1,33 @@
+{
+  "id": 3360,
+  "slug": "stone-removal-game",
+  "title": "Stone Removal Game",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "canAliceWin",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "play_out",
+      "name": "Play the game: remove 10, 9, 8, ... stones in turn; whoever cannot take the required number loses",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

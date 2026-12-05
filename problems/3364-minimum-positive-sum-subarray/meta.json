@@ -1,0 +1,42 @@
+{
+  "id": 3364,
+  "slug": "minimum-positive-sum-subarray",
+  "title": "Minimum Positive Sum Subarray ",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "minimumSumSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_lengths",
+      "name": "The array is small: try every start and every length from l to r, and keep the smallest positive sum",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

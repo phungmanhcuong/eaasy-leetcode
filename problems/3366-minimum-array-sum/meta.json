@@ -1,0 +1,45 @@
+{
+  "id": 3366,
+  "slug": "minimum-array-sum",
+  "title": "Minimum Array Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-with-two-budgets"
+  ],
+  "signature": {
+    "name": "minArraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "op1"
+      },
+      {
+        "type": "integer",
+        "name": "op2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_budgets",
+      "name": "best[a][b] = smallest sum so far using a halvings and b subtractions; each number can get nothing, a halving, a subtraction, or both (in the better order)",
+      "time": "O(n * op1 * op2)",
+      "space": "O(op1 * op2)"
+    }
+  ]
+}

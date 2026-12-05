@@ -1,0 +1,37 @@
+{
+  "id": 3355,
+  "slug": "zero-array-transformation-i",
+  "title": "Zero Array Transformation I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array"
+  ],
+  "signature": {
+    "name": "isZeroArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "coverage",
+      "name": "Each query can lower every index in its range by 1, so index i can go down by at most the number of queries covering it; count coverage with a difference array and compare with nums[i]",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

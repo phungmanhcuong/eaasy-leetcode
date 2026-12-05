@@ -1,0 +1,42 @@
+{
+  "id": 3365,
+  "slug": "rearrange-k-substrings-to-form-target-string",
+  "title": "Rearrange K Substrings to Form Target String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "compare-multisets"
+  ],
+  "signature": {
+    "name": "isPossibleToRearrange",
+    "params": [
+      {
+        "type": "string",
+        "name": "s"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "block_counts",
+      "name": "Cut both strings into k equal blocks; s can be rearranged into t exactly when both have the same blocks, counted with repeats",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

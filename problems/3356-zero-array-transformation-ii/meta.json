@@ -1,0 +1,39 @@
+{
+  "id": 3356,
+  "slug": "zero-array-transformation-ii",
+  "title": "Zero Array Transformation II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sweep-with-difference-array"
+  ],
+  "signature": {
+    "name": "minZeroArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_queries_as_needed",
+      "name": "Walk the indexes left to right, keeping how much the queries used so far can lower the current index; whenever that is not enough, add the next query; the number of queries added at the end is the answer",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

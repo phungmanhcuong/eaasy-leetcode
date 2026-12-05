@@ -1,0 +1,46 @@
+{
+  "id": 3361,
+  "slug": "shift-distance-between-two-strings",
+  "title": "Shift Distance Between Two Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-on-a-circle"
+  ],
+  "signature": {
+    "name": "shiftDistance",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      },
+      {
+        "type": "integer[]",
+        "name": "nextCost"
+      },
+      {
+        "type": "integer[]",
+        "name": "previousCost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "both_ways",
+      "name": "For each pair of letters, compare going forward (adding nextCost of each letter passed) with going backward (adding previousCost); prefix sums over the alphabet written twice give each cost in O(1)",
+      "time": "O(n + 26)",
+      "space": "O(26)"
+    }
+  ]
+}
