@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 1, 2]], "expected": 5},
+    {"name": "example 2: degenerate", "args": [[1, 2, 1, 10]], "expected": 0},
+    {"name": "the largest side is unusable", "args": [[3, 2, 3, 4]], "expected": 10},
+    {"name": "several skips", "args": [[3, 6, 2, 3]], "expected": 8},
+    {"name": "equal sides", "args": [[5, 5, 5]], "expected": 15},
+    {"name": "sum equal to the largest side is not a triangle", "args": [[1, 2, 3]], "expected": 0},
+    {"name": "powers of two never work", "args": [[1, 2, 4, 8, 16]], "expected": 0},
+    {"name": "unsorted input", "args": [[10, 2, 9, 8, 1]], "expected": 27},
+    {"name": "large values", "args": [[1000000, 1000000, 999999]], "expected": 2999999}
+  ]
+}

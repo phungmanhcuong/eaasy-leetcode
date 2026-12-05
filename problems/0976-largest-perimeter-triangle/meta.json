@@ -1,0 +1,39 @@
+{
+  "id": 976,
+  "slug": "largest-perimeter-triangle",
+  "title": "Largest Perimeter Triangle",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting",
+    "quicksort",
+    "polygons"
+  ],
+  "patterns": [
+    "sort-then-check-adjacent-triples",
+    "triangle-inequality",
+    "greedy"
+  ],
+  "signature": {
+    "name": "largestPerimeter",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_scan",
+      "name": "Sort; from the largest side downwards, the first triple of consecutive elements that forms a triangle is the best",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

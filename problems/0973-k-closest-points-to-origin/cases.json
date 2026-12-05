@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[[1, 3], [-2, 2]], 1], "expected": [[-2, 2]]},
+    {"name": "example 2", "args": [[[3, 3], [5, -1], [-2, 4]], 2], "expected": [[3, 3], [-2, 4]]},
+    {"name": "all points", "args": [[[1, 1], [2, 2]], 2], "expected": [[1, 1], [2, 2]]},
+    {"name": "the origin itself", "args": [[[0, 0], [1, 0], [5, 5]], 1], "expected": [[0, 0]]},
+    {"name": "negative coordinates", "args": [[[-5, -5], [-1, -1], [2, 0], [0, 3]], 2], "expected": [[-1, -1], [2, 0]]},
+    {"name": "one point", "args": [[[7, 7]], 1], "expected": [[7, 7]]},
+    {"name": "three of five", "args": [[[6, 0], [0, 1], [3, 3], [-2, 0], [0, -4]], 3], "expected": [[0, 1], [-2, 0], [0, -4]]},
+    {"name": "large coordinates", "args": [[[10000, 10000], [-10000, 9999]], 1], "expected": [[-10000, 9999]]}
+  ]
+}

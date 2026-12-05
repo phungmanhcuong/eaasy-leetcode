@@ -1,0 +1,40 @@
+{
+  "id": 974,
+  "slug": "subarray-sums-divisible-by-k",
+  "title": "Subarray Sums Divisible by K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-modulo-k",
+    "count-pairs-of-equal-remainders",
+    "negative-modulo"
+  ],
+  "signature": {
+    "name": "subarraysDivByK",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_counts",
+      "name": "Count prefix sums by remainder modulo k: every pair of prefixes with the same remainder bounds a divisible subarray",
+      "time": "O(n + k)",
+      "space": "O(k)"
+    }
+  ]
+}

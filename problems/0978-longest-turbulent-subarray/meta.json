@@ -1,0 +1,42 @@
+{
+  "id": 978,
+  "slug": "longest-turbulent-subarray",
+  "title": "Longest Turbulent Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "alternating-comparison-runs",
+    "two-running-lengths",
+    "sliding-window-reset"
+  ],
+  "signature": {
+    "name": "maxTurbulenceSize",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_down_lengths",
+      "name": "Track the longest turbulent run ending here with a rise, and the one ending with a fall",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "window_of_alternating_signs",
+      "name": "Sliding window over the signs of consecutive differences: extend while the sign flips, restart otherwise",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

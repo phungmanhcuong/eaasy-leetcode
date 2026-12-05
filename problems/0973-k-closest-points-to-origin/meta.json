@@ -1,0 +1,51 @@
+{
+  "id": 973,
+  "slug": "k-closest-points-to-origin",
+  "title": "K Closest Points to Origin",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "divide-and-conquer",
+    "geometry",
+    "sorting",
+    "heap-priority-queue",
+    "quickselect",
+    "k-d-tree"
+  ],
+  "patterns": [
+    "top-k-by-key",
+    "max-heap-of-size-k",
+    "sort-by-distance"
+  ],
+  "signature": {
+    "name": "kClosest",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_distance",
+      "name": "Sort by squared distance and take the first k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "max_heap_of_k",
+      "name": "Keep a max-heap of the k closest points seen so far",
+      "time": "O(n log k)",
+      "space": "O(k)"
+    }
+  ]
+}

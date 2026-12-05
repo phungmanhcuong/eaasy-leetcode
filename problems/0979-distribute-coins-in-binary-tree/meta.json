@@ -1,0 +1,37 @@
+{
+  "id": 979,
+  "slug": "distribute-coins-in-binary-tree",
+  "title": "Distribute Coins in Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "post-order-excess-flow",
+    "count-flow-over-each-edge",
+    "tree-dp"
+  ],
+  "signature": {
+    "name": "distributeCoins",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "excess_per_subtree",
+      "name": "Post-order: every subtree reports its excess (coins minus nodes); the moves over the edge to the parent are its absolute value",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

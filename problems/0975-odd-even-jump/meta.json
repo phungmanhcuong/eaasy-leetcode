@@ -1,0 +1,39 @@
+{
+  "id": 975,
+  "slug": "odd-even-jump",
+  "title": "Odd Even Jump",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "sorting",
+    "monotonic-stack",
+    "ordered-set"
+  ],
+  "patterns": [
+    "next-greater-or-equal-by-sorted-indices",
+    "monotonic-stack-over-sorted-order",
+    "dp-from-the-right"
+  ],
+  "signature": {
+    "name": "oddEvenJumps",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_indices_and_dp",
+      "name": "Find every index's odd-jump and even-jump target with a monotonic stack over indices sorted by value, then DP from the right",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["0.(52)", "0.5(25)"], "expected": true},
+    {"name": "example 2", "args": ["0.1666(6)", "0.166(66)"], "expected": true},
+    {"name": "example 3: 0.999... equals 1", "args": ["0.9(9)", "1."], "expected": true},
+    {"name": "integers", "args": ["12", "12."], "expected": true},
+    {"name": "different integers", "args": ["1", "2"], "expected": false},
+    {"name": "trailing zeros", "args": ["0.50", "0.5"], "expected": true},
+    {"name": "repeating zero", "args": ["3.14(0)", "3.14"], "expected": true},
+    {"name": "one third in two forms", "args": ["0.(3)", "0.33(33)"], "expected": true},
+    {"name": "close but different", "args": ["0.(3)", "0.3333"], "expected": false},
+    {"name": "carry into the integer part", "args": ["9.(9)", "10"], "expected": true},
+    {"name": "different repeating blocks", "args": ["0.(12)", "0.(21)"], "expected": false},
+    {"name": "long repeating block", "args": ["1.0(1234)", "1.01234(1234)"], "expected": true},
+    {"name": "shifted block is another number", "args": ["0.1(6)", "0.(16)"], "expected": false}
+  ]
+}

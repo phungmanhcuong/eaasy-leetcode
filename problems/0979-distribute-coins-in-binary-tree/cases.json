@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "already balanced",
+      "args": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "one node",
+      "args": [
+        [
+          1
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "coins must travel through the root",
+      "args": [
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "a coin from a deep leaf",
+      "args": [
+        [
+          1,
+          0,
+          0,
+          null,
+          3
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "a chain with all coins at the bottom",
+      "args": [
+        [
+          0,
+          0,
+          null,
+          3
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "a chain with all coins at the top",
+      "args": [
+        [
+          3,
+          0,
+          null,
+          0
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "two sources",
+      "args": [
+        [
+          0,
+          2,
+          3,
+          0,
+          null,
+          null,
+          0
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}

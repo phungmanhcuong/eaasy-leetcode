@@ -1,0 +1,40 @@
+{
+  "id": 971,
+  "slug": "flip-binary-tree-to-match-preorder-traversal",
+  "title": "Flip Binary Tree To Match Preorder Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "preorder-with-a-global-index",
+    "flip-when-the-left-child-does-not-match",
+    "tree-simulation"
+  ],
+  "signature": {
+    "name": "flipMatchVoyage",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "voyage",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "preorder_with_index",
+      "name": "Walk the tree in preorder alongside the voyage; flip a node when its left child is not the next expected value",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

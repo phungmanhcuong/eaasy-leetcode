@@ -2,7 +2,7 @@
 
 # Problems by number
 
-781 problems solved.
+791 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -787,3 +787,13 @@
 | 968 | [Binary Tree Cameras](../problems/0968-binary-tree-cameras/README.md) | Hard | Post-order with three states: a node gets a camera exactly when one of its children is still uncovered; Tree DP with three costs per node: camera here, covered without a camera, or waiting to be covered by the parent | local tests only |
 | 969 | [Pancake Sorting](../problems/0969-pancake-sorting/README.md) | Medium | For each size from n down to 2: flip the maximum to the front, then flip it to its final position | local tests only |
 | 970 | [Powerful Integers](../problems/0970-powerful-integers/README.md) | Medium | Enumerate the powers of x and of y up to the bound and collect the sums in a set | local tests only |
+| 971 | [Flip Binary Tree To Match Preorder Traversal](../problems/0971-flip-binary-tree-to-match-preorder-traversal/README.md) | Medium | Walk the tree in preorder alongside the voyage; flip a node when its left child is not the next expected value | local tests only |
+| 972 | [Equal Rational Numbers](../problems/0972-equal-rational-numbers/README.md) | Hard | Convert each string to an exact fraction (integer part + non-repeating part + geometric series of the repeating part) and compare | local tests only |
+| 973 | [K Closest Points to Origin](../problems/0973-k-closest-points-to-origin/README.md) | Medium | Sort by squared distance and take the first k; Keep a max-heap of the k closest points seen so far | local tests only |
+| 974 | [Subarray Sums Divisible by K](../problems/0974-subarray-sums-divisible-by-k/README.md) | Medium | Count prefix sums by remainder modulo k: every pair of prefixes with the same remainder bounds a divisible subarray | local tests only |
+| 975 | [Odd Even Jump](../problems/0975-odd-even-jump/README.md) | Hard | Find every index's odd-jump and even-jump target with a monotonic stack over indices sorted by value, then DP from the right | local tests only |
+| 976 | [Largest Perimeter Triangle](../problems/0976-largest-perimeter-triangle/README.md) | Easy | Sort; from the largest side downwards, the first triple of consecutive elements that forms a triangle is the best | local tests only |
+| 977 | [Squares of a Sorted Array](../problems/0977-squares-of-a-sorted-array/README.md) | Easy | The largest square is at one of the two ends: fill the result from the back; Square everything and sort | local tests only |
+| 978 | [Longest Turbulent Subarray](../problems/0978-longest-turbulent-subarray/README.md) | Medium | Track the longest turbulent run ending here with a rise, and the one ending with a fall; Sliding window over the signs of consecutive differences: extend while the sign flips, restart otherwise | local tests only |
+| 979 | [Distribute Coins in Binary Tree](../problems/0979-distribute-coins-in-binary-tree/README.md) | Medium | Post-order: every subtree reports its excess (coins minus nodes); the moves over the edge to the parent are its absolute value | local tests only |
+| 980 | [Unique Paths III](../problems/0980-unique-paths-iii/README.md) | Hard | DFS from the start marking cells; count the arrivals at the end that have used every free cell; Memoise on (current cell, set of visited cells) | local tests only |

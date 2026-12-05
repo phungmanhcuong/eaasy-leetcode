@@ -1,0 +1,44 @@
+{
+  "id": 980,
+  "slug": "unique-paths-iii",
+  "title": "Unique Paths III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation",
+    "matrix",
+    "hamiltonian-path"
+  ],
+  "patterns": [
+    "backtracking-on-a-grid",
+    "hamiltonian-path-counting",
+    "bitmask-memoisation"
+  ],
+  "signature": {
+    "name": "uniquePathsIII",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "DFS from the start marking cells; count the arrivals at the end that have used every free cell",
+      "time": "O(3^(cells)) worst case",
+      "space": "O(cells)"
+    },
+    {
+      "file": "bitmask_memo",
+      "name": "Memoise on (current cell, set of visited cells)",
+      "time": "O(cells * 2^cells) worst case",
+      "space": "O(cells * 2^cells)"
+    }
+  ]
+}

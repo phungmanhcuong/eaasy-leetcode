@@ -1,0 +1,39 @@
+{
+  "id": 972,
+  "slug": "equal-rational-numbers",
+  "title": "Equal Rational Numbers",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "repeating-decimal-to-fraction",
+    "exact-rational-arithmetic",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "isRationalEqual",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "to_fraction",
+      "name": "Convert each string to an exact fraction (integer part + non-repeating part + geometric series of the repeating part) and compare",
+      "time": "O(len)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 977,
+  "slug": "squares-of-a-sorted-array",
+  "title": "Squares of a Sorted Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "two-pointers-from-both-ends",
+    "merge-two-sorted-runs",
+    "fill-from-the-back"
+  ],
+  "signature": {
+    "name": "sortedSquares",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_from_ends",
+      "name": "The largest square is at one of the two ends: fill the result from the back",
+      "time": "O(n)",
+      "space": "O(n) for the output"
+    },
+    {
+      "file": "square_and_sort",
+      "name": "Square everything and sort",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
