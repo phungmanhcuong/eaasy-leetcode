@@ -1,0 +1,41 @@
+{
+  "id": 1305,
+  "slug": "all-elements-in-two-binary-search-trees",
+  "title": "All Elements in Two Binary Search Trees",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "sorting",
+    "binary-tree"
+  ],
+  "patterns": [
+    "inorder-traversal-of-a-bst",
+    "merge-two-sorted-lists"
+  ],
+  "signature": {
+    "name": "getAllElements",
+    "params": [
+      {
+        "name": "root1",
+        "type": "TreeNode"
+      },
+      {
+        "type": "TreeNode",
+        "name": "root2"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_then_merge",
+      "name": "An inorder walk of a BST gives its values sorted; merge the two sorted lists",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

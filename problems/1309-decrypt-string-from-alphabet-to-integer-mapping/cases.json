@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["10#11#12"], "expected": "jkab"},
+    {"name": "example 2", "args": ["1326#"], "expected": "acz"},
+    {"name": "single digits", "args": ["123"], "expected": "abc"},
+    {"name": "only marked", "args": ["26#25#"], "expected": "zy"},
+    {"name": "one letter", "args": ["9"], "expected": "i"},
+    {"name": "mixed", "args": ["110#2"], "expected": "ajb"}
+  ]
+}

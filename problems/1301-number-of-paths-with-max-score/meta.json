@@ -1,0 +1,35 @@
+{
+  "id": 1301,
+  "slug": "number-of-paths-with-max-score",
+  "title": "Number of Paths with Max Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-with-path-count",
+    "best-value-and-number-of-ways"
+  ],
+  "signature": {
+    "name": "pathsWithMaxScore",
+    "params": [
+      {
+        "name": "board",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_score_and_count",
+      "name": "DP from the start corner: for each cell keep the best score and how many paths reach that best score",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

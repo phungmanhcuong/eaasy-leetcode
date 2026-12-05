@@ -1,0 +1,34 @@
+{
+  "id": 1304,
+  "slug": "find-n-unique-integers-sum-up-to-zero",
+  "title": "Find N Unique Integers Sum up to Zero",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "symmetric-pairs-around-zero",
+    "construction"
+  ],
+  "signature": {
+    "name": "sumZero",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "plus_minus_pairs",
+      "name": "Use pairs i and -i; add 0 when n is odd",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

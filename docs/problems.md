@@ -2,7 +2,7 @@
 
 # Problems by number
 
-989 problems solved.
+999 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -995,3 +995,13 @@
 | 1295 | [Find Numbers with Even Number of Digits](../problems/1295-find-numbers-with-even-number-of-digits/README.md) | Easy | Count the digits of each number (by division or as text) and count those with an even number of digits | local tests only |
 | 1296 | [Divide Array in Sets of K Consecutive Numbers](../problems/1296-divide-array-in-sets-of-k-consecutive-numbers/README.md) | Medium | Sort the distinct values; the smallest remaining value must start a run of k consecutive values | local tests only |
 | 1297 | [Maximum Number of Occurrences of a Substring](../problems/1297-maximum-number-of-occurrences-of-a-substring/README.md) | Medium | Only substrings of length minSize need to be counted; slide a window of that length, keep the distinct-letter count, and tally the valid ones | local tests only |
+| 1298 | [Maximum Candies You Can Get from Boxes](../problems/1298-maximum-candies-you-can-get-from-boxes/README.md) | Hard | BFS over boxes you hold: open a box when you hold it and it is open or you have its key; new keys can unlock boxes held earlier | local tests only |
+| 1299 | [Replace Elements with Greatest Element on Right Side](../problems/1299-replace-elements-with-greatest-element-on-right-side/README.md) | Easy | Walk from the right, keeping the largest value seen so far | local tests only |
+| 1300 | [Sum of Mutated Array Closest to Target](../problems/1300-sum-of-mutated-array-closest-to-target/README.md) | Medium | Sort; walk the values, and at each step check whether the remaining budget spread evenly over the rest fits below the current value; Binary search the cap value; the capped sum only grows with the cap; compare the two caps around the target | local tests only |
+| 1301 | [Number of Paths with Max Score](../problems/1301-number-of-paths-with-max-score/README.md) | Hard | DP from the start corner: for each cell keep the best score and how many paths reach that best score | local tests only |
+| 1302 | [Deepest Leaves Sum](../problems/1302-deepest-leaves-sum/README.md) | Medium | BFS level by level; the sum of the last level processed is the answer | local tests only |
+| 1304 | [Find N Unique Integers Sum up to Zero](../problems/1304-find-n-unique-integers-sum-up-to-zero/README.md) | Easy | Use pairs i and -i; add 0 when n is odd | local tests only |
+| 1305 | [All Elements in Two Binary Search Trees](../problems/1305-all-elements-in-two-binary-search-trees/README.md) | Medium | An inorder walk of a BST gives its values sorted; merge the two sorted lists | local tests only |
+| 1306 | [Jump Game III](../problems/1306-jump-game-iii/README.md) | Medium | BFS from the start index; from i you can go to i + arr[i] or i - arr[i]; stop when a zero is reached | local tests only |
+| 1307 | [Verbal Arithmetic Puzzle](../problems/1307-verbal-arithmetic-puzzle/README.md) | Hard | Give every letter a weight (its place values in the words minus in the result); find distinct digits making the weighted sum zero, pruning when the rest cannot cancel the sum | local tests only |
+| 1309 | [Decrypt String from Alphabet to Integer Mapping](../problems/1309-decrypt-string-from-alphabet-to-integer-mapping/README.md) | Easy | Scan left to right: if a '#' follows two characters later, read two digits, otherwise one | local tests only |

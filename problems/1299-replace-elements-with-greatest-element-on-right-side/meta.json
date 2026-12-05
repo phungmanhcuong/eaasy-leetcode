@@ -1,0 +1,32 @@
+{
+  "id": 1299,
+  "slug": "replace-elements-with-greatest-element-on-right-side",
+  "title": "Replace Elements with Greatest Element on Right Side",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-from-the-right-with-running-max"
+  ],
+  "signature": {
+    "name": "replaceElements",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "right_to_left_max",
+      "name": "Walk from the right, keeping the largest value seen so far",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

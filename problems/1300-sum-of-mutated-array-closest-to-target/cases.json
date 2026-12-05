@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          4,
+          9,
+          3
+        ],
+        10
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          2,
+          3,
+          5
+        ],
+        10
+      ],
+      "expected": 5
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          60864,
+          25176,
+          27249,
+          21296,
+          20204
+        ],
+        56803
+      ],
+      "expected": 11361
+    },
+    {
+      "name": "target larger than the sum",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        100
+      ],
+      "expected": 3
+    },
+    {
+      "name": "tie goes to the smaller value",
+      "args": [
+        [
+          2,
+          2
+        ],
+        3
+      ],
+      "expected": 1
+    },
+    {
+      "name": "small target",
+      "args": [
+        [
+          10,
+          10
+        ],
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "name": "one element",
+      "args": [
+        [
+          7
+        ],
+        4
+      ],
+      "expected": 4
+    },
+    {
+      "name": "cap between values",
+      "args": [
+        [
+          1,
+          5,
+          10
+        ],
+        12
+      ],
+      "expected": 6
+    }
+  ]
+}

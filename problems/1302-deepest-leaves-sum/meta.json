@@ -1,0 +1,35 @@
+{
+  "id": 1302,
+  "slug": "deepest-leaves-sum",
+  "title": "Deepest Leaves Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "level-order-last-level-sum"
+  ],
+  "signature": {
+    "name": "deepestLeavesSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_last_level",
+      "name": "BFS level by level; the sum of the last level processed is the answer",
+      "time": "O(n)",
+      "space": "O(width)"
+    }
+  ]
+}

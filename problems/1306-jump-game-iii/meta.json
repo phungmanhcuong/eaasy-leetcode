@@ -1,0 +1,39 @@
+{
+  "id": 1306,
+  "slug": "jump-game-iii",
+  "title": "Jump Game III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "reachability-search",
+    "bfs-on-jumps"
+  ],
+  "signature": {
+    "name": "canReach",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_jumps",
+      "name": "BFS from the start index; from i you can go to i + arr[i] or i - arr[i]; stop when a zero is reached",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

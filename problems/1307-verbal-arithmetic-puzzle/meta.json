@@ -1,0 +1,41 @@
+{
+  "id": 1307,
+  "slug": "verbal-arithmetic-puzzle",
+  "title": "Verbal Arithmetic Puzzle",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "letter-weights",
+    "backtracking-with-bounds",
+    "cryptarithm"
+  ],
+  "signature": {
+    "name": "isSolvable",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "result"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weights_backtracking",
+      "name": "Give every letter a weight (its place values in the words minus in the result); find distinct digits making the weighted sum zero, pruning when the rest cannot cancel the sum",
+      "time": "exponential, fast in practice",
+      "space": "O(letters)"
+    }
+  ]
+}

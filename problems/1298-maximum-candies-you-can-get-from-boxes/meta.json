@@ -1,0 +1,51 @@
+{
+  "id": 1298,
+  "slug": "maximum-candies-you-can-get-from-boxes",
+  "title": "Maximum Candies You Can Get from Boxes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "bfs-with-locked-items",
+    "retry-when-a-key-arrives"
+  ],
+  "signature": {
+    "name": "maxCandies",
+    "params": [
+      {
+        "name": "status",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "candies"
+      },
+      {
+        "type": "integer[][]",
+        "name": "keys"
+      },
+      {
+        "type": "integer[][]",
+        "name": "containedBoxes"
+      },
+      {
+        "type": "integer[]",
+        "name": "initialBoxes"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_open_boxes",
+      "name": "BFS over boxes you hold: open a box when you hold it and it is open or you have its key; new keys can unlock boxes held earlier",
+      "time": "O(boxes + keys + contained)",
+      "space": "O(boxes)"
+    }
+  ]
+}

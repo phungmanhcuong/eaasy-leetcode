@@ -1,0 +1,46 @@
+{
+  "id": 1300,
+  "slug": "sum-of-mutated-array-closest-to-target",
+  "title": "Sum of Mutated Array Closest to Target",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-cap",
+    "binary-search-on-the-cap",
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "findBestValue",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_spread",
+      "name": "Sort; walk the values, and at each step check whether the remaining budget spread evenly over the rest fits below the current value",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "binary_search_cap",
+      "name": "Binary search the cap value; the capped sum only grows with the cap; compare the two caps around the target",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

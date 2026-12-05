@@ -1,0 +1,33 @@
+{
+  "id": 1309,
+  "slug": "decrypt-string-from-alphabet-to-integer-mapping",
+  "title": "Decrypt String from Alphabet to Integer Mapping",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "parse-from-the-right",
+    "look-ahead-for-a-marker"
+  ],
+  "signature": {
+    "name": "freqAlphabets",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "look_ahead",
+      "name": "Scan left to right: if a '#' follows two characters later, read two digits, otherwise one",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

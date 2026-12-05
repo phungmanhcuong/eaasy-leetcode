@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          "E23",
+          "2X2",
+          "12S"
+        ]
+      ],
+      "expected": [
+        7,
+        1
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          "E12",
+          "1X1",
+          "21S"
+        ]
+      ],
+      "expected": [
+        4,
+        2
+      ]
+    },
+    {
+      "name": "example 3: blocked",
+      "args": [
+        [
+          "E11",
+          "XXX",
+          "11S"
+        ]
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "two by two",
+      "args": [
+        [
+          "E1",
+          "1S"
+        ]
+      ],
+      "expected": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "only one way",
+      "args": [
+        [
+          "EX",
+          "9S"
+        ]
+      ],
+      "expected": [
+        9,
+        1
+      ]
+    },
+    {
+      "name": "all paths equal",
+      "args": [
+        [
+          "E00",
+          "000",
+          "00S"
+        ]
+      ],
+      "expected": [
+        0,
+        13
+      ]
+    },
+    {
+      "name": "diagonal step allowed",
+      "args": [
+        [
+          "EX",
+          "XS"
+        ]
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    }
+  ]
+}
