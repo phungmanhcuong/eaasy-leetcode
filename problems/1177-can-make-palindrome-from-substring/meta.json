@@ -1,0 +1,43 @@
+{
+  "id": 1177,
+  "slug": "can-make-palindrome-from-substring",
+  "title": "Can Make Palindrome from Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-parity-masks",
+    "odd-count-letters",
+    "range-query-by-xor"
+  ],
+  "signature": {
+    "name": "canMakePaliQueries",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "prefix_parity_masks",
+      "name": "Prefix XOR masks of letter parities; a substring needs (number of letters with odd count) / 2 replacements",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

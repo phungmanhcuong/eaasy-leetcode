@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abab"], "expected": "bab"},
+    {"name": "example 2", "args": ["leetcode"], "expected": "tcode"},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "all equal: the whole string", "args": ["aaaa"], "expected": "aaaa"},
+    {"name": "increasing", "args": ["abc"], "expected": "c"},
+    {"name": "decreasing", "args": ["cba"], "expected": "cba"},
+    {"name": "several copies of the largest letter", "args": ["zazbz"], "expected": "zbz"},
+    {"name": "the longer match wins", "args": ["cacacb"], "expected": "cb"},
+    {"name": "repeated pattern", "args": ["zzzazzz"], "expected": "zzzazzz"},
+    {"name": "overlapping candidates", "args": ["babcbd"], "expected": "d"},
+    {"name": "a later equal prefix is shorter", "args": ["xbylisvborylklftlkcioajuxwdhahdgezvyjbgaznzayfwsaumeccpfwamfzmkinezzwobllyxktqeibfoupcpptncggrdqbkji"], "expected": "zzwobllyxktqeibfoupcpptncggrdqbkji"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["cbd"], ["zaaaz"]], "expected": [1]},
+    {"name": "example 2", "args": [["bbb", "cc"], ["a", "aa", "aaa", "aaaa"]], "expected": [1, 2]},
+    {"name": "no word is larger", "args": [["aaaa"], ["a", "aa"]], "expected": [0]},
+    {"name": "equal frequency does not count", "args": [["ab"], ["cd", "ee"]], "expected": [1]},
+    {"name": "the smallest letter decides", "args": [["zzza"], ["aab", "abb"]], "expected": [1]},
+    {"name": "several queries", "args": [["a", "aa", "aaa"], ["aa", "aa", "aaaa"]], "expected": [3, 1, 1]},
+    {"name": "long word of one letter", "args": [["bbbbbbbbbb"], ["aaaaaaaaaa", "a"]], "expected": [0]}
+  ]
+}

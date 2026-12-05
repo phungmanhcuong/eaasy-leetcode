@@ -2,7 +2,7 @@
 
 # Problems by number
 
-910 problems solved.
+920 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -916,3 +916,13 @@
 | 1156 | [Swap For Longest Repeated Character Substring](../problems/1156-swap-for-longest-repeated-character-substring/README.md) | Medium | Split into runs; a run can grow by one, two runs of the same letter separated by one character can merge, both capped by the letter's total count | local tests only |
 | 1157 | [Online Majority Element In Subarray](../problems/1157-online-majority-element-in-subarray/README.md) | Hard | Segment tree whose nodes hold a Boyer-Moore (candidate, surplus) pair; the candidate of a query range is verified by counting its occurrences with binary search | local tests only |
 | 1160 | [Find Words That Can Be Formed by Characters](../problems/1160-find-words-that-can-be-formed-by-characters/README.md) | Easy | Count the available letters once; a word is good if it needs no letter more often than available | local tests only |
+| 1161 | [Maximum Level Sum of a Binary Tree](../problems/1161-maximum-level-sum-of-a-binary-tree/README.md) | Medium | BFS level by level, summing each level and keeping the first level with the largest sum | local tests only |
+| 1162 | [As Far from Land as Possible](../problems/1162-as-far-from-land-as-possible/README.md) | Medium | BFS from all land cells at once; the last water cell reached is the farthest from land | local tests only |
+| 1163 | [Last Substring in Lexicographical Order](../problems/1163-last-substring-in-lexicographical-order/README.md) | Hard | Two candidate start positions compared character by character; the loser jumps past everything already compared; Among the suffixes starting with the largest letter, take the largest by direct comparison | local tests only |
+| 1169 | [Invalid Transactions](../problems/1169-invalid-transactions/README.md) | Medium | Parse the records, group them by name, and flag a transaction if its amount is too large or another one of the same name in a different city lies within 60 minutes | local tests only |
+| 1170 | [Compare Strings by Frequency of the Smallest Character](../problems/1170-compare-strings-by-frequency-of-the-smallest-character/README.md) | Medium | Compute f for every word, build counts of words with f greater than each value, answer each query by lookup; Sort the f-values of the words and binary-search each query | local tests only |
+| 1171 | [Remove Zero Sum Consecutive Nodes from Linked List](../problems/1171-remove-zero-sum-consecutive-nodes-from-linked-list/README.md) | Medium | Two passes: record the last node for every prefix sum, then link each node to the node after the last occurrence of its own prefix sum | local tests only |
+| 1172 | [Dinner Plate Stacks](../problems/1172-dinner-plate-stacks/README.md) | Hard | A list of stacks plus a min-heap of indices that have room; stale heap entries and empty trailing stacks are cleaned up lazily | local tests only |
+| 1175 | [Prime Arrangements](../problems/1175-prime-arrangements/README.md) | Easy | Count the primes up to n; the primes can be arranged among the prime indices and the others among the rest: p! * (n - p)! | local tests only |
+| 1177 | [Can Make Palindrome from Substring](../problems/1177-can-make-palindrome-from-substring/README.md) | Medium | Prefix XOR masks of letter parities; a substring needs (number of letters with odd count) / 2 replacements | local tests only |
+| 1178 | [Number of Valid Words for Each Puzzle](../problems/1178-number-of-valid-words-for-each-puzzle/README.md) | Hard | Count the words by their letter set; for each puzzle enumerate the subsets of its letters that contain the first letter | local tests only |

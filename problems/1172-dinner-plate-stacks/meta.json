@@ -1,0 +1,74 @@
+{
+  "id": 1172,
+  "slug": "dinner-plate-stacks",
+  "title": "Dinner Plate Stacks",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "stack",
+    "design",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heap-of-available-positions",
+    "lazy-deletion",
+    "trim-empty-tail",
+    "design"
+  ],
+  "signature": {
+    "classname": "DinnerPlates",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "capacity"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "push",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "pop",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        },
+        "name": "popAtStack"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "heap_of_open_stacks",
+      "name": "A list of stacks plus a min-heap of indices that have room; stale heap entries and empty trailing stacks are cleaned up lazily",
+      "time": "O(log n) amortised per operation",
+      "space": "O(n)"
+    }
+  ]
+}

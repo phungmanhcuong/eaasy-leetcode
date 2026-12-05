@@ -1,0 +1,16 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, -3, 3, 1]], "expected": [3, 1]},
+    {"name": "example 2", "args": [[1, 2, 3, -3, 4]], "expected": [1, 2, 4]},
+    {"name": "example 3", "args": [[1, 2, 3, -3, -2]], "expected": [1]},
+    {"name": "everything cancels", "args": [[1, -1]], "expected": []},
+    {"name": "a single zero", "args": [[0]], "expected": []},
+    {"name": "nothing to remove", "args": [[1, 2, 3]], "expected": [1, 2, 3]},
+    {"name": "zeros between values", "args": [[5, 0, 0, 7]], "expected": [5, 7]},
+    {"name": "nested zero-sum runs", "args": [[2, 1, -1, -2, 9]], "expected": [9]},
+    {"name": "zero-sum run at the end", "args": [[4, 3, -3]], "expected": [4]},
+    {"name": "two separate runs", "args": [[1, -1, 5, 2, -2, 6]], "expected": [5, 6]},
+    {"name": "one node", "args": [[7]], "expected": [7]}
+  ]
+}

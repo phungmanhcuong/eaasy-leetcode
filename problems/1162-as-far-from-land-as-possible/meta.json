@@ -1,0 +1,37 @@
+{
+  "id": 1162,
+  "slug": "as-far-from-land-as-possible",
+  "title": "As Far from Land as Possible",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-bfs",
+    "distance-to-nearest-source",
+    "last-level-reached"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multi_source_bfs",
+      "name": "BFS from all land cells at once; the last water cell reached is the farthest from land",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

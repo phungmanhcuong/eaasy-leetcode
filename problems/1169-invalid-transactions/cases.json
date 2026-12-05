@@ -1,0 +1,15 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["alice,20,800,mtv", "alice,50,100,beijing"]], "expected": ["alice,20,800,mtv", "alice,50,100,beijing"]},
+    {"name": "example 2", "args": [["alice,20,800,mtv", "alice,50,1200,mtv"]], "expected": ["alice,50,1200,mtv"]},
+    {"name": "example 3", "args": [["alice,20,800,mtv", "bob,50,1200,mtv"]], "expected": ["bob,50,1200,mtv"]},
+    {"name": "exactly sixty minutes apart counts", "args": [["a,0,10,x", "a,60,10,y"]], "expected": ["a,0,10,x", "a,60,10,y"]},
+    {"name": "sixty-one minutes apart is fine", "args": [["a,0,10,x", "a,61,10,y"]], "expected": []},
+    {"name": "same city is fine", "args": [["a,0,10,x", "a,5,10,x"]], "expected": []},
+    {"name": "exactly one thousand is fine", "args": [["a,0,1000,x"]], "expected": []},
+    {"name": "different names do not interact", "args": [["a,0,10,x", "b,1,10,y"]], "expected": []},
+    {"name": "identical records are both reported", "args": [["a,1,2000,x", "a,1,2000,x"]], "expected": ["a,1,2000,x", "a,1,2000,x"]},
+    {"name": "a chain: the middle one conflicts with both", "args": [["a,0,10,x", "a,50,10,y", "a,100,10,x"]], "expected": ["a,0,10,x", "a,50,10,y", "a,100,10,x"]}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 1170,
+  "slug": "compare-strings-by-frequency-of-the-smallest-character",
+  "title": "Compare Strings by Frequency of the Smallest Character",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "precompute-and-count-greater",
+    "frequency-of-the-smallest-letter",
+    "suffix-counts-or-binary-search"
+  ],
+  "signature": {
+    "name": "numSmallerByFrequency",
+    "params": [
+      {
+        "name": "queries",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "words"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_counts",
+      "name": "Compute f for every word, build counts of words with f greater than each value, answer each query by lookup",
+      "time": "O((n + m) * L)",
+      "space": "O(L)"
+    },
+    {
+      "file": "sort_and_binary_search",
+      "name": "Sort the f-values of the words and binary-search each query",
+      "time": "O((n + m) * L + (n + m) log m)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcda", [[3, 3, 0], [1, 2, 0], [0, 3, 1], [0, 3, 2], [0, 4, 1]]], "expected": [true, false, false, true, true]},
+    {"name": "example 2", "args": ["lyb", [[0, 1, 0], [2, 2, 1]]], "expected": [false, true]},
+    {"name": "already a palindrome after rearranging", "args": ["aabb", [[0, 3, 0]]], "expected": [true]},
+    {"name": "one odd letter is allowed", "args": ["aab", [[0, 2, 0]]], "expected": [true]},
+    {"name": "three odd letters need one change", "args": ["abc", [[0, 2, 0], [0, 2, 1]]], "expected": [false, true]},
+    {"name": "four odd letters need two changes", "args": ["abcd", [[0, 3, 1], [0, 3, 2]]], "expected": [false, true]},
+    {"name": "k larger than needed", "args": ["zzz", [[0, 2, 5]]], "expected": [true]},
+    {"name": "inner ranges", "args": ["xyzzyxq", [[1, 4, 0], [2, 3, 0], [1, 6, 0], [1, 6, 1]]], "expected": [true, true, false, true]}
+  ]
+}

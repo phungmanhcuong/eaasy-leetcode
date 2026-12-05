@@ -1,0 +1,43 @@
+{
+  "id": 1163,
+  "slug": "last-substring-in-lexicographical-order",
+  "title": "Last Substring in Lexicographical Order",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "lyndon-factorization"
+  ],
+  "patterns": [
+    "largest-suffix",
+    "two-candidates-with-common-prefix-length",
+    "duval-style-comparison"
+  ],
+  "signature": {
+    "name": "lastSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_candidates",
+      "name": "Two candidate start positions compared character by character; the loser jumps past everything already compared",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "compare_all_suffixes",
+      "name": "Among the suffixes starting with the largest letter, take the largest by direct comparison",
+      "time": "O(n^2)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

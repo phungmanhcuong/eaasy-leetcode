@@ -1,0 +1,35 @@
+{
+  "id": 1171,
+  "slug": "remove-zero-sum-consecutive-nodes-from-linked-list",
+  "title": "Remove Zero Sum Consecutive Nodes from Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "linked-list"
+  ],
+  "patterns": [
+    "prefix-sum-map-on-a-linked-list",
+    "skip-between-equal-prefix-sums",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "removeZeroSumSublists",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_sum_last_node",
+      "name": "Two passes: record the last node for every prefix sum, then link each node to the node after the last occurrence of its own prefix sum",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

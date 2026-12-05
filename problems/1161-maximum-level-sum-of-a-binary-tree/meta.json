@@ -1,0 +1,36 @@
+{
+  "id": 1161,
+  "slug": "maximum-level-sum-of-a-binary-tree",
+  "title": "Maximum Level Sum of a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "level-order-traversal",
+    "aggregate-per-level"
+  ],
+  "signature": {
+    "name": "maxLevelSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_level_sums",
+      "name": "BFS level by level, summing each level and keeping the first level with the largest sum",
+      "time": "O(n)",
+      "space": "O(width)"
+    }
+  ]
+}

@@ -10,13 +10,16 @@ palindrome: `cᵢ = c_{k+1−i}` for all `i`.
 with the middle. If no proper prefix equals the suffix of the same length, the remainder is one middle
 chunk.
 
-**Why the shortest match is optimal.** Suppose the outermost chunks of an optimal solution have length `L`,
-while a shorter prefix `p` (length `l < L`) also equals the suffix of length `l`. Then the outer chunk `C`
-both starts and ends with `p`... and so does the chunk at the other end (it is the same string `C`). If
-`2l ≤ L`, `C` itself can be split as `p · m · p`, which turns the two outer chunks into six and never
-decreases the count; if the two copies of `p` overlap inside `C`, the overlap structure (`C` has a period)
-still allows a split into matching shorter pieces. Taking the shortest match can only increase the number
-of chunks.
+**Why the shortest match is optimal.** Suppose the outermost chunks of some valid decomposition have length
+`L`, while a shorter prefix `p` (length `l < L`) also equals the suffix of length `l`. The outer chunk `C`
+occurs at both ends, so `C` starts with `p` (at the left end) and ends with `p` (at the right end).
+
+- If `2l ≤ L`, then `C = p · m · p`, and each copy of `C` can be cut into `p`, `m`, `p`: the two outer
+  chunks become six, and the sequence of chunks is still a palindrome.
+- If the two copies of `p` overlap inside `C`, then `C` is periodic and can still be cut into shorter
+  matching pieces (a shorter border of `C` exists, and the argument repeats).
+
+So taking the shortest match never gives fewer chunks.
 
 **Cost.** Each comparison is O(length) and the lengths tried sum to O(n²) in the worst case; `n ≤ 1000`.
 With rolling hashes for the prefix and the suffix the comparisons become O(1): O(n) expected overall.

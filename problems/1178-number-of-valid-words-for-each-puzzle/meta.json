@@ -1,0 +1,42 @@
+{
+  "id": 1178,
+  "slug": "number-of-valid-words-for-each-puzzle",
+  "title": "Number of Valid Words for Each Puzzle",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "trie"
+  ],
+  "patterns": [
+    "letter-set-bitmasks",
+    "submask-enumeration",
+    "count-words-by-mask"
+  ],
+  "signature": {
+    "name": "findNumOfValidWords",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "puzzles"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "submasks_of_puzzle",
+      "name": "Count the words by their letter set; for each puzzle enumerate the subsets of its letters that contain the first letter",
+      "time": "O(words * L + puzzles * 2^6)",
+      "space": "O(distinct masks)"
+    }
+  ]
+}

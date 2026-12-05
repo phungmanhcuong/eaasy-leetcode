@@ -1,0 +1,37 @@
+{
+  "id": 1169,
+  "slug": "invalid-transactions",
+  "title": "Invalid Transactions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "parse-records",
+    "pairwise-comparison-within-a-group",
+    "flag-both-sides"
+  ],
+  "signature": {
+    "name": "invalidTransactions",
+    "params": [
+      {
+        "name": "transactions",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_by_name",
+      "name": "Parse the records, group them by name, and flag a transaction if its amount is too large or another one of the same name in a different city lies within 60 minutes",
+      "time": "O(n^2) worst case",
+      "space": "O(n)"
+    }
+  ]
+}
