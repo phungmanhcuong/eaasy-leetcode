@@ -1,0 +1,51 @@
+{
+  "id": 692,
+  "slug": "top-k-frequent-words",
+  "title": "Top K Frequent Words",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie",
+    "sorting",
+    "heap-priority-queue",
+    "bucket-sort",
+    "counting"
+  ],
+  "patterns": [
+    "frequency-count",
+    "sort-with-composite-key",
+    "heap-of-size-k-with-custom-order"
+  ],
+  "signature": {
+    "name": "topKFrequent",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_count_then_word",
+      "name": "Count, then sort the distinct words by (count descending, word ascending)",
+      "time": "O(n + d log d)",
+      "space": "O(d)"
+    },
+    {
+      "file": "heap_of_size_k",
+      "name": "Min-heap of size k whose top is the worst kept word",
+      "time": "O(n + d log k)",
+      "space": "O(d)"
+    }
+  ]
+}

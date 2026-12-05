@@ -1,0 +1,51 @@
+{
+  "id": 691,
+  "slug": "stickers-to-spell-word",
+  "title": "Stickers to Spell Word",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "memoization",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-covered-positions",
+    "memoized-search-on-remaining-multiset",
+    "set-cover-small-universe"
+  ],
+  "signature": {
+    "name": "minStickers",
+    "params": [
+      {
+        "name": "stickers",
+        "type": "string[]"
+      },
+      {
+        "name": "target",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmask_dp",
+      "name": "DP over subsets of target positions: apply each sticker to every reachable subset",
+      "time": "O(2^t * s * (t + L))",
+      "space": "O(2^t)"
+    },
+    {
+      "file": "memo_remaining",
+      "name": "Memoised search on the remaining letters; only stickers containing the first remaining letter are tried",
+      "time": "exponential in t, small in practice",
+      "space": "O(states)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 700,
+  "slug": "search-in-a-binary-search-tree",
+  "title": "Search in a Binary Search Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-search",
+    "binary-search-on-a-tree"
+  ],
+  "signature": {
+    "name": "searchBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "val",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative_search",
+      "name": "Walk down from the root, going left or right by comparison",
+      "time": "O(h)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive_search",
+      "name": "The same as a recursion",
+      "time": "O(h)",
+      "space": "O(h)"
+    }
+  ]
+}

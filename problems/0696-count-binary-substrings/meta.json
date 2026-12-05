@@ -1,0 +1,41 @@
+{
+  "id": 696,
+  "slug": "count-binary-substrings",
+  "title": "Count Binary Substrings",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "run-length-groups",
+    "adjacent-group-pairs",
+    "expand-around-boundary"
+  ],
+  "signature": {
+    "name": "countBinarySubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "adjacent_runs",
+      "name": "For each pair of neighbouring runs add the length of the shorter one",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "expand_at_boundaries",
+      "name": "At every position where the character changes, expand outwards while both sides stay uniform",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

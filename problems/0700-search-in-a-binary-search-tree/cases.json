@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[4, 2, 7, 1, 3], 2], "expected": [2, 1, 3]},
+    {"name": "example 2, not present", "args": [[4, 2, 7, 1, 3], 5], "expected": []},
+    {"name": "one node, found", "args": [[1], 1], "expected": [1]},
+    {"name": "the root", "args": [[4, 2, 7, 1, 3], 4], "expected": [4, 2, 7, 1, 3]},
+    {"name": "a leaf on the right", "args": [[4, 2, 7, 1, 3], 7], "expected": [7]},
+    {"name": "a right child of a left child", "args": [[5, 3, 8, null, 4], 4], "expected": [4]},
+    {"name": "one node, not found", "args": [[1], 2], "expected": []},
+    {"name": "smaller than everything", "args": [[4, 2, 7, 1, 3], 0], "expected": []},
+    {"name": "a chain", "args": [[1, null, 2, null, 3], 2], "expected": [2, null, 3]}
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-521 problems solved.
+531 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -527,3 +527,13 @@
 | 688 | [Knight Probability in Chessboard](../problems/0688-knight-probability-in-chessboard/README.md) | Medium | Push the probability mass forward one move at a time; sum what is left on the board; Top-down: probability of staying on the board from (r, c) with a number of moves left | local tests only |
 | 689 | [Maximum Sum of 3 Non-Overlapping Subarrays](../problems/0689-maximum-sum-of-3-non-overlapping-subarrays/README.md) | Hard | Window sums; for each middle window combine the best window to its left and to its right; Slide three adjacent windows together, keeping the best one-window and two-window prefixes | local tests only |
 | 690 | [Employee Importance](../problems/0690-employee-importance/README.md) | Medium | Index the employees by id; sum the importance of the subtree recursively; The same with a queue of ids | local tests only |
+| 691 | [Stickers to Spell Word](../problems/0691-stickers-to-spell-word/README.md) | Hard | DP over subsets of target positions: apply each sticker to every reachable subset; Memoised search on the remaining letters; only stickers containing the first remaining letter are tried | local tests only |
+| 692 | [Top K Frequent Words](../problems/0692-top-k-frequent-words/README.md) | Medium | Count, then sort the distinct words by (count descending, word ascending); Min-heap of size k whose top is the worst kept word | local tests only |
+| 693 | [Binary Number with Alternating Bits](../problems/0693-binary-number-with-alternating-bits/README.md) | Easy | n XOR (n >> 1) must be all ones: test x & (x + 1) == 0; Compare each bit with the next one | local tests only |
+| 695 | [Max Area of Island](../problems/0695-max-area-of-island/README.md) | Medium | Flood-fill each unvisited land cell and count the cells reached; Union-find over the land cells, tracking component sizes | local tests only |
+| 696 | [Count Binary Substrings](../problems/0696-count-binary-substrings/README.md) | Easy | For each pair of neighbouring runs add the length of the shorter one; At every position where the character changes, expand outwards while both sides stay uniform | local tests only |
+| 697 | [Degree of an Array](../problems/0697-degree-of-an-array/README.md) | Easy | Record count, first index and last index per value; minimise the span among the most frequent values; One pass: update the answer whenever a value reaches or raises the current degree | local tests only |
+| 698 | [Partition to K Equal Sum Subsets](../problems/0698-partition-to-k-equal-sum-subsets/README.md) | Medium | DP over subsets: the filled amount of the current bucket is determined by the subset; Fill one bucket at a time with the numbers in decreasing order, with pruning | local tests only |
+| 699 | [Falling Squares](../problems/0699-falling-squares/README.md) | Hard | For each square, rest it on the highest earlier square that overlaps it; Coordinate compression and a segment tree with range-maximum query and range assignment | local tests only |
+| 700 | [Search in a Binary Search Tree](../problems/0700-search-in-a-binary-search-tree/README.md) | Easy | Walk down from the root, going left or right by comparison; The same as a recursion | local tests only |
+| 701 | [Insert into a Binary Search Tree](../problems/0701-insert-into-a-binary-search-tree/README.md) | Medium | Recursion that returns the subtree with the value inserted; Walk down to the null link where the value belongs and attach a leaf | local tests only |

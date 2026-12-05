@@ -1,0 +1,44 @@
+{
+  "id": 699,
+  "slug": "falling-squares",
+  "title": "Falling Squares",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "interval-height-profile",
+    "coordinate-compression",
+    "segment-tree-range-assign-range-max"
+  ],
+  "signature": {
+    "name": "fallingSquares",
+    "params": [
+      {
+        "name": "positions",
+        "type": "integer[][]",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_with_earlier_squares",
+      "name": "For each square, rest it on the highest earlier square that overlaps it",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "segment_tree",
+      "name": "Coordinate compression and a segment tree with range-maximum query and range assignment",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

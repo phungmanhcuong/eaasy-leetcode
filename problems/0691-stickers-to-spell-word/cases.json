@@ -1,0 +1,126 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          "with",
+          "example",
+          "science"
+        ],
+        "thehat"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          "notice",
+          "possible"
+        ],
+        "basicbasic"
+      ],
+      "expected": -1
+    },
+    {
+      "name": "one letter",
+      "args": [
+        [
+          "a"
+        ],
+        "a"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "two stickers overlap",
+      "args": [
+        [
+          "ab",
+          "bc"
+        ],
+        "abc"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "the same sticker twice",
+      "args": [
+        [
+          "abc"
+        ],
+        "aabbcc"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "one sticker per letter",
+      "args": [
+        [
+          "a",
+          "b"
+        ],
+        "ab"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "five stickers",
+      "args": [
+        [
+          "these",
+          "guess",
+          "about",
+          "garden",
+          "him"
+        ],
+        "atomher"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "a letter that no sticker has",
+      "args": [
+        [
+          "xyz"
+        ],
+        "a"
+      ],
+      "expected": -1
+    },
+    {
+      "name": "one sticker covers everything",
+      "args": [
+        [
+          "hello",
+          "world"
+        ],
+        "low"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "two different pairs of stickers work",
+      "args": [
+        [
+          "aab",
+          "bcc",
+          "abc"
+        ],
+        "aabbcc"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "repeated letter needs repeated stickers",
+      "args": [
+        [
+          "ab"
+        ],
+        "aaa"
+      ],
+      "expected": 3
+    }
+  ]
+}

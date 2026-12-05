@@ -1,0 +1,44 @@
+{
+  "id": 695,
+  "slug": "max-area-of-island",
+  "title": "Max Area of Island",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-flood-fill",
+    "connected-component-size",
+    "union-find-with-sizes"
+  ],
+  "signature": {
+    "name": "maxAreaOfIsland",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_flood_fill",
+      "name": "Flood-fill each unvisited land cell and count the cells reached",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "union_find_sizes",
+      "name": "Union-find over the land cells, tracking component sizes",
+      "time": "O(m * n * alpha)",
+      "space": "O(m * n)"
+    }
+  ]
+}

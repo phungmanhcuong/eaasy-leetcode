@@ -1,0 +1,41 @@
+{
+  "id": 697,
+  "slug": "degree-of-an-array",
+  "title": "Degree of an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "frequency-with-first-and-last-index",
+    "hash-map",
+    "shortest-window-covering-all-occurrences"
+  ],
+  "signature": {
+    "name": "findShortestSubArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_last_count",
+      "name": "Record count, first index and last index per value; minimise the span among the most frequent values",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "single_pass",
+      "name": "One pass: update the answer whenever a value reaches or raises the current degree",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

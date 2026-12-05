@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["i", "love", "leetcode", "i", "love", "coding"], 2], "expected": ["i", "love"]},
+    {"name": "example 2", "args": [["the", "day", "is", "sunny", "the", "the", "the", "sunny", "is", "is"], 4], "expected": ["the", "is", "sunny", "day"]},
+    {"name": "one word", "args": [["a"], 1], "expected": ["a"]},
+    {"name": "all counts equal: alphabetical", "args": [["b", "a", "c"], 2], "expected": ["a", "b"]},
+    {"name": "a prefix sorts before the longer word", "args": [["aaa", "aa", "a"], 1], "expected": ["a"]},
+    {"name": "k equal to the number of distinct words", "args": [["a", "aa", "aaa"], 3], "expected": ["a", "aa", "aaa"]},
+    {"name": "tie at the cut", "args": [["x", "x", "b", "c", "a"], 2], "expected": ["x", "a"]},
+    {"name": "count beats alphabet", "args": [["z", "z", "a"], 2], "expected": ["z", "a"]},
+    {"name": "ties inside the result", "args": [["d", "c", "d", "c", "b", "a", "b", "a"], 3], "expected": ["a", "b", "c"]}
+  ]
+}

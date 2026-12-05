@@ -1,0 +1,40 @@
+{
+  "id": 693,
+  "slug": "binary-number-with-alternating-bits",
+  "title": "Binary Number with Alternating Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "xor-with-shift",
+    "all-ones-test"
+  ],
+  "signature": {
+    "name": "hasAlternatingBits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_shift",
+      "name": "n XOR (n >> 1) must be all ones: test x & (x + 1) == 0",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "compare_adjacent_bits",
+      "name": "Compare each bit with the next one",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

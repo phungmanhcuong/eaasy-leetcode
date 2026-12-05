@@ -1,0 +1,49 @@
+{
+  "id": 698,
+  "slug": "partition-to-k-equal-sum-subsets",
+  "title": "Partition to K Equal Sum Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "memoization",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-used-elements",
+    "backtracking-fill-buckets",
+    "partition-into-equal-sums"
+  ],
+  "signature": {
+    "name": "canPartitionKSubsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmask_dp",
+      "name": "DP over subsets: the filled amount of the current bucket is determined by the subset",
+      "time": "O(n * 2^n)",
+      "space": "O(2^n)"
+    },
+    {
+      "file": "backtracking_buckets",
+      "name": "Fill one bucket at a time with the numbers in decreasing order, with pruning",
+      "time": "exponential, fast in practice",
+      "space": "O(n)"
+    }
+  ]
+}

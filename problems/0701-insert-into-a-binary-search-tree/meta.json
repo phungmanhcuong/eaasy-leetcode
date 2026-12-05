@@ -1,0 +1,46 @@
+{
+  "id": 701,
+  "slug": "insert-into-a-binary-search-tree",
+  "title": "Insert into a Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-insert-as-leaf",
+    "recursion-returns-new-root",
+    "search-until-null"
+  ],
+  "signature": {
+    "name": "insertIntoBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "val",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_insert",
+      "name": "Recursion that returns the subtree with the value inserted",
+      "time": "O(h)",
+      "space": "O(h)"
+    },
+    {
+      "file": "iterative_insert",
+      "name": "Walk down to the null link where the value belongs and attach a leaf",
+      "time": "O(h)",
+      "space": "O(1)"
+    }
+  ]
+}
