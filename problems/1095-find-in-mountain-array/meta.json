@@ -1,0 +1,43 @@
+{
+  "id": 1095,
+  "slug": "find-in-mountain-array",
+  "title": "Find in Mountain Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "interactive",
+    "ternary-search"
+  ],
+  "patterns": [
+    "three-binary-searches",
+    "find-the-peak-first",
+    "limited-number-of-probes"
+  ],
+  "signature": {
+    "name": "findInMountainArray",
+    "params": [
+      {
+        "name": "mountainArr",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": true,
+    "typescriptCustomType": "class MountainArray {\n    __secret: number[];\n    __N: number;\n    __guesses: number;\n    constructor(secret: number[]) {\n        this.__secret = secret;\n        this.__N = secret.length;\n        this.__guesses = 100;\n    }\n\n    get(index: number): number {\n        this.__guesses -= 1;\n        return this.__secret[index];\n    }\n\n    getGuesses(): number {\n        return this.__guesses;\n    }\n        \n    length(): number {\n        return this.__N;\n    }\n};\n"
+  },
+  "approaches": [
+    {
+      "file": "peak_then_two_searches",
+      "name": "Binary search for the peak, then search the ascending part, then the descending part",
+      "time": "O(log n) calls",
+      "space": "O(1)"
+    }
+  ]
+}

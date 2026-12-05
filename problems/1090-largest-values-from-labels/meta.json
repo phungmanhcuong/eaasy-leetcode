@@ -1,0 +1,50 @@
+{
+  "id": 1090,
+  "slug": "largest-values-from-labels",
+  "title": "Largest Values From Labels",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-by-value-with-quota",
+    "sort-descending",
+    "per-label-counter"
+  ],
+  "signature": {
+    "name": "largestValsFromLabels",
+    "params": [
+      {
+        "name": "values",
+        "type": "integer[]"
+      },
+      {
+        "name": "labels",
+        "type": "integer[]"
+      },
+      {
+        "name": "numWanted",
+        "type": "integer"
+      },
+      {
+        "name": "useLimit",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_take",
+      "name": "Take items in decreasing order of value, skipping an item when its label has reached the limit",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

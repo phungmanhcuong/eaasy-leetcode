@@ -1,0 +1,35 @@
+{
+  "id": 1091,
+  "slug": "shortest-path-in-binary-matrix",
+  "title": "Shortest Path in Binary Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-on-a-grid-with-eight-directions",
+    "shortest-path-unit-weights"
+  ],
+  "signature": {
+    "name": "shortestPathBinaryMatrix",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_eight_directions",
+      "name": "BFS from the top-left corner over cells with value 0, moving in all eight directions",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

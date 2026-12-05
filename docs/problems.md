@@ -2,7 +2,7 @@
 
 # Problems by number
 
-871 problems solved.
+880 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -877,3 +877,12 @@
 | 1078 | [Occurrences After Bigram](../problems/1078-occurrences-after-bigram/README.md) | Easy | Split the text into words and report every word that follows the pair (first, second) | local tests only |
 | 1079 | [Letter Tile Possibilities](../problems/1079-letter-tile-possibilities/README.md) | Medium | Backtrack over the counts of each letter: every choice of a next letter is one new sequence plus all its extensions; Generate the arrangements of every length and collect them in a set | local tests only |
 | 1080 | [Insufficient Nodes in Root to Leaf Paths](../problems/1080-insufficient-nodes-in-root-to-leaf-paths/README.md) | Medium | Pass the remaining limit down; a leaf survives if its value reaches it, an inner node survives if at least one child does | local tests only |
+| 1081 | [Smallest Subsequence of Distinct Characters](../problems/1081-smallest-subsequence-of-distinct-characters/README.md) | Medium | Increasing stack: pop a larger letter when it occurs again later; never push a letter that is already on the stack | local tests only |
+| 1089 | [Duplicate Zeros](../problems/1089-duplicate-zeros/README.md) | Easy | Count the zeros, then copy from the back to the positions the elements take after the shift; Build the result in a separate buffer and copy it back | local tests only |
+| 1090 | [Largest Values From Labels](../problems/1090-largest-values-from-labels/README.md) | Medium | Take items in decreasing order of value, skipping an item when its label has reached the limit | local tests only |
+| 1091 | [Shortest Path in Binary Matrix](../problems/1091-shortest-path-in-binary-matrix/README.md) | Medium | BFS from the top-left corner over cells with value 0, moving in all eight directions | local tests only |
+| 1092 | [Shortest Common Supersequence ](../problems/1092-shortest-common-supersequence/README.md) | Hard | Build the LCS table, then walk it backwards: common characters are written once, all others are copied | local tests only |
+| 1093 | [Statistics from a Large Sample](../problems/1093-statistics-from-a-large-sample/README.md) | Medium | Minimum, maximum, mean and mode in one pass over the counts; the median from the two middle ranks by cumulative count | local tests only |
+| 1094 | [Car Pooling](../problems/1094-car-pooling/README.md) | Medium | Difference array over the stops: add passengers where they board, subtract where they leave, scan the running load; Sort the boarding and leaving events by position (leaving first on ties) and sweep | local tests only |
+| 1095 | [Find in Mountain Array](../problems/1095-find-in-mountain-array/README.md) | Hard | Binary search for the peak, then search the ascending part, then the descending part | local tests only |
+| 1096 | [Brace Expansion II](../problems/1096-brace-expansion-ii/README.md) | Hard | Recursive descent: an expression is a union of terms, a term is a product of factors, a factor is a letter or a braced expression | local tests only |

@@ -1,0 +1,36 @@
+{
+  "id": 1093,
+  "slug": "statistics-from-a-large-sample",
+  "title": "Statistics from a Large Sample",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "probability-and-statistics"
+  ],
+  "patterns": [
+    "statistics-from-a-histogram",
+    "median-by-cumulative-count",
+    "one-pass-aggregates"
+  ],
+  "signature": {
+    "name": "sampleStats",
+    "params": [
+      {
+        "name": "count",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass_over_counts",
+      "name": "Minimum, maximum, mean and mode in one pass over the counts; the median from the two middle ranks by cumulative count",
+      "time": "O(V) for 256 values",
+      "space": "O(1)"
+    }
+  ]
+}

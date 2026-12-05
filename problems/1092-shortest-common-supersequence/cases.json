@@ -1,0 +1,14 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["abac", "cab"], "expected": "cabac"},
+    {"name": "example 2", "args": ["aaaaaaaa", "aaaaaaaa"], "expected": "aaaaaaaa"},
+    {"name": "nothing in common", "args": ["ab", "cd"], "expected": "abcd"},
+    {"name": "one contains the other", "args": ["abc", "b"], "expected": "abc"},
+    {"name": "one letter each, different", "args": ["a", "b"], "expected": "ab"},
+    {"name": "one letter each, equal", "args": ["a", "a"], "expected": "a"},
+    {"name": "overlap at the ends", "args": ["abcd", "cdef"], "expected": "abcdef"},
+    {"name": "interleaved", "args": ["bbbaaaba", "bbababbb"], "expected": "bbbaaababbb"},
+    {"name": "reversed", "args": ["abc", "cba"], "expected": "abcba"}
+  ]
+}

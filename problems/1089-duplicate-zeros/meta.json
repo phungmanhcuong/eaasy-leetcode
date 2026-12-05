@@ -1,0 +1,44 @@
+{
+  "id": 1089,
+  "slug": "duplicate-zeros",
+  "title": "Duplicate Zeros",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pass-in-place-shift",
+    "write-from-the-back",
+    "count-then-place"
+  ],
+  "signature": {
+    "name": "duplicateZeros",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "backward_write",
+      "name": "Count the zeros, then copy from the back to the positions the elements take after the shift",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "copy_buffer",
+      "name": "Build the result in a separate buffer and copy it back",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["bcabc"], "expected": "abc"},
+    {"name": "example 2", "args": ["cbacdcbc"], "expected": "acdb"},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "all equal", "args": ["bbbb"], "expected": "b"},
+    {"name": "already the answer", "args": ["abc"], "expected": "abc"},
+    {"name": "decreasing, nothing can be dropped", "args": ["cba"], "expected": "cba"},
+    {"name": "a letter that must stay early", "args": ["cdadabcc"], "expected": "adbc"},
+    {"name": "the last occurrence forces the order", "args": ["abacb"], "expected": "abc"},
+    {"name": "a kept letter is not pushed twice", "args": ["bcabcb"], "expected": "abc"},
+    {"name": "smaller letter appears late", "args": ["ecbacba"], "expected": "eacb"}
+  ]
+}

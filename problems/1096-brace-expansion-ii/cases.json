@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["{a,b}{c,{d,e}}"], "expected": ["ac", "ad", "ae", "bc", "bd", "be"]},
+    {"name": "example 2", "args": ["{{a,z},a{b,c},{ab,z}}"], "expected": ["a", "ab", "ac", "z"]},
+    {"name": "one letter", "args": ["a"], "expected": ["a"]},
+    {"name": "a plain union", "args": ["{a,b}"], "expected": ["a", "b"]},
+    {"name": "letters around a group", "args": ["a{b,c}d"], "expected": ["abd", "acd"]},
+    {"name": "product of two unions", "args": ["{a,b}{a,b}"], "expected": ["aa", "ab", "ba", "bb"]},
+    {"name": "duplicates removed", "args": ["{a,{a,b}}"], "expected": ["a", "b"]},
+    {"name": "nested unions", "args": ["{{a,b},{b,c}}"], "expected": ["a", "b", "c"]},
+    {"name": "deep nesting", "args": ["{a{b,c}}{{d,e}f{g,h}}"], "expected": ["abdfg", "abdfh", "abefg", "abefh", "acdfg", "acdfh", "acefg", "acefh"]},
+    {"name": "a word", "args": ["abc"], "expected": ["abc"]},
+    {"name": "product binds tighter than union", "args": ["{a,bc{d,e}}"], "expected": ["a", "bcd", "bce"]}
+  ]
+}

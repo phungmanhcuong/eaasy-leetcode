@@ -1,0 +1,39 @@
+{
+  "id": 1096,
+  "slug": "brace-expansion-ii",
+  "title": "Brace Expansion II",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "backtracking",
+    "stack",
+    "breadth-first-search",
+    "sorting"
+  ],
+  "patterns": [
+    "recursive-descent-parsing",
+    "union-and-product-of-string-sets",
+    "grammar-with-two-precedence-levels"
+  ],
+  "signature": {
+    "name": "braceExpansionII",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_descent",
+      "name": "Recursive descent: an expression is a union of terms, a term is a product of factors, a factor is a letter or a braced expression",
+      "time": "O(size of the result * length)",
+      "space": "O(size of the result)"
+    }
+  ]
+}

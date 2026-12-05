@@ -1,0 +1,48 @@
+{
+  "id": 1094,
+  "slug": "car-pooling",
+  "title": "Car Pooling",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue",
+    "simulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array",
+    "sweep-line-over-positions",
+    "events-sorted-by-location"
+  ],
+  "signature": {
+    "name": "carPooling",
+    "params": [
+      {
+        "name": "trips",
+        "type": "integer[][]"
+      },
+      {
+        "name": "capacity",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_array",
+      "name": "Difference array over the stops: add passengers where they board, subtract where they leave, scan the running load",
+      "time": "O(n + D)",
+      "space": "O(D)"
+    },
+    {
+      "file": "sorted_events",
+      "name": "Sort the boarding and leaving events by position (leaving first on ties) and sweep",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

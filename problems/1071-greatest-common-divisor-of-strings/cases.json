@@ -1,14 +1,84 @@
 {
   "cases": [
-    {"name": "example 1", "args": ["ABCABC", "ABC"], "expected": "ABC"},
-    {"name": "example 2", "args": ["ABABAB", "ABAB"], "expected": "AB"},
-    {"name": "example 3: nothing in common", "args": ["LEET", "CODE"], "expected": ""},
-    {"name": "identical", "args": ["AAA", "AAA"], "expected": "AAA"},
-    {"name": "one letter repeated", "args": ["AAAAAA", "AAAA"], "expected": "AA"},
-    {"name": "same length, different", "args": ["ABAB", "ABBA"], "expected": ""},
-    {"name": "coprime lengths", "args": ["AAAAA", "AAA"], "expected": "A"},
-    {"name": "a prefix that is not a divisor", "args": ["ABABABAB", "ABAC"], "expected": ""},
-    {"name": "lengths share a factor but the strings do not", "args": ["ABAB", "AB" ], "expected": "AB"},
-    {"name": "one character each", "args": ["A", "B"], "expected": ""}
+    {
+      "name": "example 1",
+      "args": [
+        "ABCABC",
+        "ABC"
+      ],
+      "expected": "ABC"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "ABABAB",
+        "ABAB"
+      ],
+      "expected": "AB"
+    },
+    {
+      "name": "example 3: nothing in common",
+      "args": [
+        "LEET",
+        "CODE"
+      ],
+      "expected": ""
+    },
+    {
+      "name": "identical",
+      "args": [
+        "AAA",
+        "AAA"
+      ],
+      "expected": "AAA"
+    },
+    {
+      "name": "one letter repeated",
+      "args": [
+        "AAAAAA",
+        "AAAA"
+      ],
+      "expected": "AA"
+    },
+    {
+      "name": "same length, different",
+      "args": [
+        "ABAB",
+        "ABBA"
+      ],
+      "expected": ""
+    },
+    {
+      "name": "coprime lengths",
+      "args": [
+        "AAAAA",
+        "AAA"
+      ],
+      "expected": "A"
+    },
+    {
+      "name": "a prefix that is not a divisor",
+      "args": [
+        "ABABABAB",
+        "ABAC"
+      ],
+      "expected": ""
+    },
+    {
+      "name": "the shorter string divides the longer one",
+      "args": [
+        "ABAB",
+        "AB"
+      ],
+      "expected": "AB"
+    },
+    {
+      "name": "one character each",
+      "args": [
+        "A",
+        "B"
+      ],
+      "expected": ""
+    }
   ]
 }
