@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["LeetCode@LeetCode.com"], "expected": "l*****e@leetcode.com"},
+    {"name": "example 2: a two-letter name", "args": ["AB@qq.com"], "expected": "a*****b@qq.com"},
+    {"name": "example 3: local number", "args": ["1(234)567-890"], "expected": "***-***-7890"},
+    {"name": "two-digit country code", "args": ["86-(10)12345678"], "expected": "+**-***-***-5678"},
+    {"name": "one-digit country code", "args": ["+86(88)1513-7-74"], "expected": "+*-***-***-3774"},
+    {"name": "three-digit country code", "args": ["+(501321)-50-23431"], "expected": "+***-***-***-3431"},
+    {"name": "plain ten digits", "args": ["1234567890"], "expected": "***-***-7890"},
+    {"name": "mixed case e-mail", "args": ["JackAndJill@Twitter.Com"], "expected": "j*****l@twitter.com"}
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 840,
+  "slug": "magic-squares-in-grid",
+  "title": "Magic Squares In Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "matrix"
+  ],
+  "patterns": [
+    "fixed-window-over-a-grid",
+    "validate-a-small-structure",
+    "necessary-condition-first"
+  ],
+  "signature": {
+    "name": "numMagicSquaresInside",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_every_window",
+      "name": "Test every 3 x 3 window: centre 5, the digits 1..9 once each, all eight sums equal to 15",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

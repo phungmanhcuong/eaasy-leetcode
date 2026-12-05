@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcd", [0, 2], ["a", "cd"], ["eee", "ffff"]], "expected": "eeebffff"},
+    {"name": "example 2: the second source does not match", "args": ["abcd", [0, 2], ["ab", "ec"], ["eee", "ffff"]], "expected": "eeecd"},
+    {"name": "one replacement in the middle", "args": ["abc", [1], ["b"], ["x"]], "expected": "axc"},
+    {"name": "indices not sorted", "args": ["abcd", [2, 0], ["cd", "a"], ["ffff", "eee"]], "expected": "eeebffff"},
+    {"name": "three operations, unsorted", "args": ["vmokgggqzp", [3, 5, 1], ["kg", "ggq", "mo"], ["s", "so", "bfr"]], "expected": "vbfrssozp"},
+    {"name": "no operation matches", "args": ["abcd", [0], ["x"], ["y"]], "expected": "abcd"},
+    {"name": "a source that would run past the end", "args": ["abc", [2], ["cd"], ["z"]], "expected": "abc"},
+    {"name": "a replacement shorter than its source", "args": ["hello", [1], ["ell"], ["i"]], "expected": "hio"}
+  ]
+}

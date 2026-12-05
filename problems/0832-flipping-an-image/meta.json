@@ -1,0 +1,44 @@
+{
+  "id": 832,
+  "slug": "flipping-an-image",
+  "title": "Flipping an Image",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "bit-manipulation",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "matrix-row-transformation",
+    "two-pointers-swap",
+    "xor-toggle"
+  ],
+  "signature": {
+    "name": "flipAndInvertImage",
+    "params": [
+      {
+        "name": "image",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_then_invert",
+      "name": "Build each row reversed with every bit flipped",
+      "time": "O(n^2)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "two_pointers_in_place",
+      "name": "In place: only positions whose mirror holds the same bit change",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

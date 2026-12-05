@@ -1,0 +1,49 @@
+{
+  "id": 834,
+  "slug": "sum-of-distances-in-tree",
+  "title": "Sum of Distances in Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "graph",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "rerooting-dp",
+    "subtree-sizes",
+    "two-passes-over-a-tree"
+  ],
+  "signature": {
+    "name": "sumOfDistancesInTree",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reroot_two_passes",
+      "name": "Subtree sizes and the answer for the root bottom-up, then move the root along each edge top-down",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "bfs_from_every_node",
+      "name": "A breadth-first search from every node",
+      "time": "O(n^2)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

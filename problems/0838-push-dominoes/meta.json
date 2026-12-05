@@ -1,0 +1,42 @@
+{
+  "id": 838,
+  "slug": "push-dominoes",
+  "title": "Push Dominoes",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "nearest-force-from-each-side",
+    "two-pass-scan",
+    "segments-between-markers"
+  ],
+  "signature": {
+    "name": "pushDominoes",
+    "params": [
+      {
+        "name": "dominoes",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "segments_between_pushes",
+      "name": "Look at each stretch of standing dominoes between two pushed ones; its outcome depends only on the two ends",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "net_force_two_passes",
+      "name": "A force that decays with distance from the nearest R on the left and the nearest L on the right",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

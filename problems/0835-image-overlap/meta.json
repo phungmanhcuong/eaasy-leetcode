@@ -1,0 +1,45 @@
+{
+  "id": 835,
+  "slug": "image-overlap",
+  "title": "Image Overlap",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "count-translation-vectors",
+    "pairs-of-set-cells",
+    "brute-force-over-shifts"
+  ],
+  "signature": {
+    "name": "largestOverlap",
+    "params": [
+      {
+        "name": "img1",
+        "type": "integer[][]"
+      },
+      {
+        "name": "img2",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_offset_vectors",
+      "name": "For every pair (a one in img1, a one in img2) count the translation that maps one onto the other",
+      "time": "O(k1 * k2) for k ones each, at most O(n^4)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "try_every_shift",
+      "name": "Try every shift (dx, dy) and count the overlapping ones",
+      "time": "O(n^4)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["tars", "rats", "arts", "star"]], "expected": 2},
+    {"name": "example 2", "args": [["omv", "ovm"]], "expected": 1},
+    {"name": "one string", "args": [["a"]], "expected": 1},
+    {"name": "equal strings are similar", "args": [["abc", "abc"]], "expected": 1},
+    {"name": "three rotations, no two similar", "args": [["abc", "bca", "cab"]], "expected": 3},
+    {"name": "one swap", "args": [["ab", "ba"]], "expected": 1},
+    {"name": "a chain joins the group", "args": [["abcd", "abdc", "badc", "bacd"]], "expected": 1},
+    {"name": "repeated letters", "args": [["aab", "aba", "baa"]], "expected": 1},
+    {"name": "two pairs", "args": [["abcd", "abdc", "dcba", "cdba"]], "expected": 2}
+  ]
+}

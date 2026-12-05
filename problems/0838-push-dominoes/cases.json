@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["RR.L"], "expected": "RR.L"},
+    {"name": "example 2", "args": [".L.R...LR..L.."], "expected": "LL.RR.LLRRLL.."},
+    {"name": "one standing domino", "args": ["."], "expected": "."},
+    {"name": "push right at the start", "args": ["R."], "expected": "RR"},
+    {"name": "push left at the end", "args": [".L"], "expected": "LL"},
+    {"name": "the middle one is balanced", "args": ["R.L"], "expected": "R.L"},
+    {"name": "even gap", "args": ["R..L"], "expected": "RRLL"},
+    {"name": "falling apart", "args": ["L.R"], "expected": "L.R"},
+    {"name": "push in the middle", "args": ["..R.."], "expected": "..RRR"},
+    {"name": "odd gap", "args": ["R...L"], "expected": "RR.LL"},
+    {"name": "same direction on both sides", "args": ["R..R..L"], "expected": "RRRRRLL"},
+    {"name": "nothing pushed", "args": ["...."], "expected": "...."}
+  ]
+}

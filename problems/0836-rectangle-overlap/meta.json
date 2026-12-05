@@ -1,0 +1,45 @@
+{
+  "id": 836,
+  "slug": "rectangle-overlap",
+  "title": "Rectangle Overlap",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "interval-overlap-in-each-dimension",
+    "separating-axis",
+    "positive-intersection"
+  ],
+  "signature": {
+    "name": "isRectangleOverlap",
+    "params": [
+      {
+        "name": "rec1",
+        "type": "integer[]"
+      },
+      {
+        "name": "rec2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "not_separated",
+      "name": "Two rectangles overlap unless one lies entirely to the left of, right of, above or below the other",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "positive_intersection",
+      "name": "The intersection has positive width and positive height",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

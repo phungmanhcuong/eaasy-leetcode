@@ -1,0 +1,86 @@
+{
+  "check": "float",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        10,
+        1,
+        10
+      ],
+      "expected": 1.0
+    },
+    {
+      "name": "example 2",
+      "args": [
+        6,
+        1,
+        10
+      ],
+      "expected": 0.6
+    },
+    {
+      "name": "example 3",
+      "args": [
+        21,
+        17,
+        10
+      ],
+      "expected": 0.7327777870686083
+    },
+    {
+      "name": "no draw at all",
+      "args": [
+        0,
+        0,
+        1
+      ],
+      "expected": 1.0
+    },
+    {
+      "name": "k = 0 with a positive n",
+      "args": [
+        1,
+        0,
+        1
+      ],
+      "expected": 1.0
+    },
+    {
+      "name": "always one point",
+      "args": [
+        5,
+        5,
+        1
+      ],
+      "expected": 1.0
+    },
+    {
+      "name": "n large enough to cover every outcome",
+      "args": [
+        15,
+        10,
+        6
+      ],
+      "expected": 1.0
+    },
+    {
+      "name": "two draws possible",
+      "args": [
+        3,
+        2,
+        3
+      ],
+      "expected": 0.8888888888888888
+    },
+    {
+      "name": "medium",
+      "args": [
+        421,
+        400,
+        47
+      ],
+      "expected": 0.7118794328537363
+    }
+  ]
+}

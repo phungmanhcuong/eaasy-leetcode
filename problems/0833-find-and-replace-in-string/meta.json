@@ -1,0 +1,55 @@
+{
+  "id": 833,
+  "slug": "find-and-replace-in-string",
+  "title": "Find And Replace in String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "simultaneous-replacements",
+    "match-table-by-index",
+    "build-output-in-one-pass"
+  ],
+  "signature": {
+    "name": "findReplaceString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "indices",
+        "type": "integer[]"
+      },
+      {
+        "name": "sources",
+        "type": "string[]"
+      },
+      {
+        "name": "targets",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_table_then_build",
+      "name": "Record which operation matches at each index, then build the result left to right",
+      "time": "O(n + total source length)",
+      "space": "O(n)"
+    },
+    {
+      "file": "replace_from_the_right",
+      "name": "Apply the operations in decreasing order of index so that earlier positions stay valid",
+      "time": "O(k log k + k * n)",
+      "space": "O(n)"
+    }
+  ]
+}

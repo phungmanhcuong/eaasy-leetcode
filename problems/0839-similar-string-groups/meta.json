@@ -1,0 +1,45 @@
+{
+  "id": 839,
+  "slug": "similar-string-groups",
+  "title": "Similar String Groups",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find"
+  ],
+  "patterns": [
+    "union-find-on-pairwise-relation",
+    "connected-components",
+    "hamming-distance-two"
+  ],
+  "signature": {
+    "name": "numSimilarGroups",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find_pairs",
+      "name": "Compare every pair of strings; union the similar ones and count the sets",
+      "time": "O(n^2 * L)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dfs_components",
+      "name": "Depth-first search over the implicit similarity graph",
+      "time": "O(n^2 * L)",
+      "space": "O(n)"
+    }
+  ]
+}

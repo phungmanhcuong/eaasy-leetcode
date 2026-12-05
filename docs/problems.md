@@ -2,7 +2,7 @@
 
 # Problems by number
 
-641 problems solved.
+651 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -647,3 +647,13 @@
 | 828 | [Count Unique Characters of All Substrings of a Given String](../problems/0828-count-unique-characters-of-all-substrings-of-a-given-string/README.md) | Hard | Each occurrence is the unique one in (i - prev) * (next - i) substrings; Maintain the total for substrings ending at i from the last two positions of the letter | local tests only |
 | 829 | [Consecutive Numbers Sum](../problems/0829-consecutive-numbers-sum/README.md) | Hard | For each number of terms k, check whether n - k(k-1)/2 is a positive multiple of k; The answer equals the number of odd divisors of n | local tests only |
 | 830 | [Positions of Large Groups](../problems/0830-positions-of-large-groups/README.md) | Easy | Scan the string, closing a run whenever the character changes or the string ends | local tests only |
+| 831 | [Masking Personal Information](../problems/0831-masking-personal-information/README.md) | Medium | An '@' means e-mail; otherwise keep the digits and format by their count | local tests only |
+| 832 | [Flipping an Image](../problems/0832-flipping-an-image/README.md) | Easy | Build each row reversed with every bit flipped; In place: only positions whose mirror holds the same bit change | local tests only |
+| 833 | [Find And Replace in String](../problems/0833-find-and-replace-in-string/README.md) | Medium | Record which operation matches at each index, then build the result left to right; Apply the operations in decreasing order of index so that earlier positions stay valid | local tests only |
+| 834 | [Sum of Distances in Tree](../problems/0834-sum-of-distances-in-tree/README.md) | Hard | Subtree sizes and the answer for the root bottom-up, then move the root along each edge top-down; A breadth-first search from every node | local tests only |
+| 835 | [Image Overlap](../problems/0835-image-overlap/README.md) | Medium | For every pair (a one in img1, a one in img2) count the translation that maps one onto the other; Try every shift (dx, dy) and count the overlapping ones | local tests only |
+| 836 | [Rectangle Overlap](../problems/0836-rectangle-overlap/README.md) | Easy | Two rectangles overlap unless one lies entirely to the left of, right of, above or below the other; The intersection has positive width and positive height | local tests only |
+| 837 | [New 21 Game](../problems/0837-new-21-game/README.md) | Medium | dp[i] = (sum of the previous maxPts probabilities that can still draw) / maxPts, kept as a running window sum; The same recurrence summing the window explicitly | local tests only |
+| 838 | [Push Dominoes](../problems/0838-push-dominoes/README.md) | Medium | Look at each stretch of standing dominoes between two pushed ones; its outcome depends only on the two ends; A force that decays with distance from the nearest R on the left and the nearest L on the right | local tests only |
+| 839 | [Similar String Groups](../problems/0839-similar-string-groups/README.md) | Hard | Compare every pair of strings; union the similar ones and count the sets; Depth-first search over the implicit similarity graph | local tests only |
+| 840 | [Magic Squares In Grid](../problems/0840-magic-squares-in-grid/README.md) | Medium | Test every 3 x 3 window: centre 5, the digits 1..9 once each, all eight sums equal to 15 | local tests only |

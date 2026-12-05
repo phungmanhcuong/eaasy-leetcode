@@ -1,0 +1,52 @@
+{
+  "id": 837,
+  "slug": "new-21-game",
+  "title": "New 21 Game",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "sliding-window",
+    "probability-and-statistics"
+  ],
+  "patterns": [
+    "probability-dp-with-sliding-window",
+    "uniform-transition-over-a-range",
+    "running-sum"
+  ],
+  "signature": {
+    "name": "new21Game",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "maxPts",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sliding_window_dp",
+      "name": "dp[i] = (sum of the previous maxPts probabilities that can still draw) / maxPts, kept as a running window sum",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "direct_sum_dp",
+      "name": "The same recurrence summing the window explicitly",
+      "time": "O(n * maxPts)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

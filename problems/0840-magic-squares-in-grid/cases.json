@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[4, 3, 8, 4], [9, 5, 1, 9], [2, 7, 6, 2]]], "expected": 1},
+    {"name": "example 2: too small", "args": [[[8]]], "expected": 0},
+    {"name": "two by two", "args": [[[4, 4], [3, 3]]], "expected": 0},
+    {"name": "right centre, wrong sums", "args": [[[4, 7, 8], [9, 5, 1], [2, 3, 6]]], "expected": 0},
+    {"name": "all fives: equal sums but not distinct", "args": [[[5, 5, 5], [5, 5, 5], [5, 5, 5]]], "expected": 0},
+    {"name": "the Lo Shu square", "args": [[[8, 1, 6], [3, 5, 7], [4, 9, 2]]], "expected": 1},
+    {"name": "equal sums with numbers outside 1..9", "args": [[[10, 3, 5], [1, 6, 11], [7, 9, 2]]], "expected": 0},
+    {"name": "two magic squares side by side", "args": [[[2, 7, 6, 2, 7, 6], [9, 5, 1, 9, 5, 1], [4, 3, 8, 4, 3, 8]]], "expected": 2},
+    {"name": "a zero in the window", "args": [[[0, 9, 6], [9, 5, 1], [6, 1, 8]]], "expected": 0}
+  ]
+}
