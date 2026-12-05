@@ -1,0 +1,39 @@
+{
+  "id": 3685,
+  "slug": "subsequence-sum-after-capping-elements",
+  "title": "Subsequence Sum After Capping Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "growing-subset-sum-bitset"
+  ],
+  "signature": {
+    "name": "subsequenceSumAfterCapping",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "small_ones_plus_copies_of_x",
+      "name": "Sort the numbers; for a cap x, numbers below x stay as they are and the c numbers at or above x all become x; keep a subset-sum bitset of the numbers below x (adding them as x grows), and check whether k - j * x is reachable for some j from 0 to c",
+      "time": "O(n * k / 64 + k log n)",
+      "space": "O(k)"
+    }
+  ]
+}

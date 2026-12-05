@@ -1,0 +1,37 @@
+{
+  "id": 3689,
+  "slug": "maximum-total-subarray-value-i",
+  "title": "Maximum Total Subarray Value I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "maxTotalValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "whole_array_k_times",
+      "name": "Subarrays may repeat, and the whole array has the largest (max - min) of all; so pick it k times",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

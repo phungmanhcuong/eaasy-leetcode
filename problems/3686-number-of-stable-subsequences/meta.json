@@ -1,0 +1,33 @@
+{
+  "id": 3686,
+  "slug": "number-of-stable-subsequences",
+  "title": "Number of Stable Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-by-last-two"
+  ],
+  "signature": {
+    "name": "countStableSubsequences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_runs",
+      "name": "Count subsequences by the parity of their last number and whether it ends with one or two numbers of that parity in a row; a new number can start a subsequence, extend one ending with the other parity, or extend a run of one of its own parity",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

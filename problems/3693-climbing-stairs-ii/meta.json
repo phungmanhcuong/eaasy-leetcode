@@ -1,0 +1,37 @@
+{
+  "id": 3693,
+  "slug": "climbing-stairs-ii",
+  "title": "Climbing Stairs II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "climbStairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "costs"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_three_steps",
+      "name": "best[i] = cheapest way to stand on step i; you reach i from i - 1, i - 2 or i - 3, paying the cost of step i plus the jump length squared",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

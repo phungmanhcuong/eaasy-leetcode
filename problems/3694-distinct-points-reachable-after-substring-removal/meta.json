@@ -1,0 +1,39 @@
+{
+  "id": 3694,
+  "slug": "distinct-points-reachable-after-substring-removal",
+  "title": "Distinct Points Reachable After Substring Removal",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-set"
+  ],
+  "signature": {
+    "name": "distinctPoints",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_each_window",
+      "name": "The end point is the full walk minus the moves inside the removed window; prefix sums of x and y give each window's moves in O(1), and a set collects the different end points",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

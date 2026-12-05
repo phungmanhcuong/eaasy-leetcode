@@ -1,0 +1,38 @@
+{
+  "id": 3690,
+  "slug": "split-and-merge-array-transformation",
+  "title": "Split and Merge Array Transformation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-over-arrangements"
+  ],
+  "signature": {
+    "name": "minSplitMerge",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_cut_and_paste",
+      "name": "Arrays have at most 6 numbers, so BFS over arrangements: from each one, cut out every subarray and paste it at every position; the first time nums2 appears gives the answer",
+      "time": "O(n! * n^3)",
+      "space": "O(n!)"
+    }
+  ]
+}

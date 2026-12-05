@@ -1,0 +1,39 @@
+{
+  "id": 3691,
+  "slug": "maximum-total-subarray-value-ii",
+  "title": "Maximum Total Subarray Value II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "segment-tree",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "best-first-with-heap"
+  ],
+  "signature": {
+    "name": "maxTotalValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_from_the_best",
+      "name": "A subarray's value (max - min) never grows when it gets shorter; so start from the whole array in a max-heap, and each time take the best subarray and push its two shorter neighbours (drop the first or the last number), skipping ones already seen; a sparse table gives range max and min",
+      "time": "O(n log n + k log k)",
+      "space": "O(n log n + k)"
+    }
+  ]
+}

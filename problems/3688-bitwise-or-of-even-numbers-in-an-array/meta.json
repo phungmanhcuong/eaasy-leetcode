@@ -1,0 +1,34 @@
+{
+  "id": 3688,
+  "slug": "bitwise-or-of-even-numbers-in-an-array",
+  "title": "Bitwise OR of Even Numbers in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "simulation"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "evenNumberBitwiseORs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "or_of_evens",
+      "name": "OR together every even number (the result is 0 if there are none)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

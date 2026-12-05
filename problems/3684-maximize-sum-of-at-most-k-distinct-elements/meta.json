@@ -1,0 +1,39 @@
+{
+  "id": 3684,
+  "slug": "maximize-sum-of-at-most-k-distinct-elements",
+  "title": "Maximize Sum of At Most K Distinct Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-distinct"
+  ],
+  "signature": {
+    "name": "maxKDistinct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_k_distinct",
+      "name": "All numbers are positive, so more is better: take the different values, sort them from large to small, and keep the first k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2789 problems solved.
+2801 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2795,3 +2795,15 @@
 | 3679 | [ Minimum Discards to Balance Inventory](../problems/3679-minimum-discards-to-balance-inventory/README.md) | Medium | Go day by day keeping counts of the kept items in the last w days; keep today's item if its type has fewer than m kept in the window, otherwise discard it (keeping earlier items is never worse, since later windows only lose them sooner) | local tests only |
 | 3680 | [Generate Schedule](../problems/3680-generate-schedule/README.md) | Medium | With 4 or fewer teams it cannot work; otherwise build the schedule day by day, each day choosing a remaining match whose teams did not play yesterday and that still have the most matches left (so no team is stranded at the end) | local tests only |
 | 3681 | [Maximum XOR of Subsequences](../problems/3681-maximum-xor-of-subsequences/README.md) | Hard | The XOR of two subsequences' XORs is again the XOR of some numbers, and every such value is reachable; so the answer is the largest XOR of any subset, found with a linear basis | local tests only |
+| 3683 | [Earliest Time to Finish One Task](../problems/3683-earliest-time-to-finish-one-task/README.md) | Easy | Each task ends at start + duration; return the smallest end time | local tests only |
+| 3684 | [Maximize Sum of At Most K Distinct Elements](../problems/3684-maximize-sum-of-at-most-k-distinct-elements/README.md) | Easy | All numbers are positive, so more is better: take the different values, sort them from large to small, and keep the first k | local tests only |
+| 3685 | [Subsequence Sum After Capping Elements](../problems/3685-subsequence-sum-after-capping-elements/README.md) | Medium | Sort the numbers; for a cap x, numbers below x stay as they are and the c numbers at or above x all become x; keep a subset-sum bitset of the numbers below x (adding them as x grows), and check whether k - j * x is reachable for some j from 0 to c | local tests only |
+| 3686 | [Number of Stable Subsequences](../problems/3686-number-of-stable-subsequences/README.md) | Hard | Count subsequences by the parity of their last number and whether it ends with one or two numbers of that parity in a row; a new number can start a subsequence, extend one ending with the other parity, or extend a run of one of its own parity | local tests only |
+| 3688 | [Bitwise OR of Even Numbers in an Array](../problems/3688-bitwise-or-of-even-numbers-in-an-array/README.md) | Easy | OR together every even number (the result is 0 if there are none) | local tests only |
+| 3689 | [Maximum Total Subarray Value I](../problems/3689-maximum-total-subarray-value-i/README.md) | Medium | Subarrays may repeat, and the whole array has the largest (max - min) of all; so pick it k times | local tests only |
+| 3690 | [Split and Merge Array Transformation](../problems/3690-split-and-merge-array-transformation/README.md) | Medium | Arrays have at most 6 numbers, so BFS over arrangements: from each one, cut out every subarray and paste it at every position; the first time nums2 appears gives the answer | local tests only |
+| 3691 | [Maximum Total Subarray Value II](../problems/3691-maximum-total-subarray-value-ii/README.md) | Hard | A subarray's value (max - min) never grows when it gets shorter; so start from the whole array in a max-heap, and each time take the best subarray and push its two shorter neighbours (drop the first or the last number), skipping ones already seen; a sparse table gives range max and min | local tests only |
+| 3692 | [Majority Frequency Characters](../problems/3692-majority-frequency-characters/README.md) | Easy | Count each letter, group the letters by their count, and return the largest group (the one with the higher count on a tie) | local tests only |
+| 3693 | [Climbing Stairs II](../problems/3693-climbing-stairs-ii/README.md) | Medium | best[i] = cheapest way to stand on step i; you reach i from i - 1, i - 2 or i - 3, paying the cost of step i plus the jump length squared | local tests only |
+| 3694 | [Distinct Points Reachable After Substring Removal](../problems/3694-distinct-points-reachable-after-substring-removal/README.md) | Medium | The end point is the full walk minus the moves inside the removed window; prefix sums of x and y give each window's moves in O(1), and a set collects the different end points | local tests only |
+| 3695 | [Maximize Alternating Sum Using Swaps](../problems/3695-maximize-alternating-sum-using-swaps/README.md) | Hard | Swaps let you rearrange each connected group of positions freely; in each group, put the largest values on the even positions (added) and the rest on the odd positions (subtracted) | local tests only |

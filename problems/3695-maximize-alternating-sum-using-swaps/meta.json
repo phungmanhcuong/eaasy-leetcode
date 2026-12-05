@@ -1,0 +1,39 @@
+{
+  "id": 3695,
+  "slug": "maximize-alternating-sum-using-swaps",
+  "title": "Maximize Alternating Sum Using Swaps",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "union-find",
+    "sorting"
+  ],
+  "patterns": [
+    "union-find-groups"
+  ],
+  "signature": {
+    "name": "maxAlternatingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "swaps"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_within_groups",
+      "name": "Swaps let you rearrange each connected group of positions freely; in each group, put the largest values on the even positions (added) and the rest on the odd positions (subtracted)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

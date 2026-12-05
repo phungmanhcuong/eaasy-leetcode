@@ -1,0 +1,34 @@
+{
+  "id": 3692,
+  "slug": "majority-frequency-characters",
+  "title": "Majority Frequency Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "group-by-count"
+  ],
+  "signature": {
+    "name": "majorityFrequencyGroup",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_group",
+      "name": "Count each letter, group the letters by their count, and return the largest group (the one with the higher count on a tie)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
