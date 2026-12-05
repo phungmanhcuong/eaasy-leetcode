@@ -1,0 +1,41 @@
+{
+  "id": 557,
+  "slug": "reverse-words-in-a-string-iii",
+  "title": "Reverse Words in a String III",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "reverse-each-segment",
+    "two-pointers-converging",
+    "tokenizing"
+  ],
+  "signature": {
+    "name": "reverseWords",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_in_place",
+      "name": "Find each word's boundaries and reverse it inside a character array",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "split_and_join",
+      "name": "Split on spaces, reverse every word, join",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

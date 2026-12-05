@@ -1,0 +1,35 @@
+{
+  "id": 564,
+  "slug": "find-the-closest-palindrome",
+  "title": "Find the Closest Palindrome",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "construct-candidates",
+    "palindrome-by-mirroring-the-half",
+    "edge-cases-at-powers-of-ten"
+  ],
+  "signature": {
+    "name": "nearestPalindromic",
+    "params": [
+      {
+        "name": "n",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "five_candidates",
+      "name": "Mirror the left half, the half plus one and minus one; add 99…9 and 10…01; pick the closest",
+      "time": "O(d) for d digits",
+      "space": "O(d)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 556,
+  "slug": "next-greater-element-iii",
+  "title": "Next Greater Element III",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "next-permutation",
+    "digit-manipulation",
+    "integer-overflow"
+  ],
+  "signature": {
+    "name": "nextGreaterElement",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "next_permutation_digits",
+      "name": "Next permutation of the digits, then check the 32-bit range",
+      "time": "O(d) for d digits",
+      "space": "O(d)"
+    }
+  ]
+}

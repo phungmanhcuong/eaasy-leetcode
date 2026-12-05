@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["Let's take LeetCode contest"], "expected": "s'teL ekat edoCteeL tsetnoc"},
+    {"name": "example 2", "args": ["Mr Ding"], "expected": "rM gniD"},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "one word", "args": ["ab"], "expected": "ba"},
+    {"name": "single-letter words", "args": ["a b c"], "expected": "a b c"},
+    {"name": "one longer word", "args": ["hello"], "expected": "olleh"},
+    {"name": "punctuation moves with the word", "args": ["hi, there!"], "expected": ",ih !ereht"},
+    {"name": "digits", "args": ["abc 123"], "expected": "cba 321"}
+  ]
+}

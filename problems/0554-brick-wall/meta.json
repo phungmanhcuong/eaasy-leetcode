@@ -1,0 +1,35 @@
+{
+  "id": 554,
+  "slug": "brick-wall",
+  "title": "Brick Wall",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "prefix-sum-as-position",
+    "hash-map-counts",
+    "count-the-complement"
+  ],
+  "signature": {
+    "name": "leastBricks",
+    "params": [
+      {
+        "name": "wall",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_edges",
+      "name": "Count, for every inner position, how many rows have a brick edge there",
+      "time": "O(total bricks)",
+      "space": "O(distinct edge positions)"
+    }
+  ]
+}

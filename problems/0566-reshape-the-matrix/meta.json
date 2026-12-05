@@ -1,0 +1,44 @@
+{
+  "id": 566,
+  "slug": "reshape-the-matrix",
+  "title": "Reshape the Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "row-major-index-mapping",
+    "matrix-simulation",
+    "div-and-mod"
+  ],
+  "signature": {
+    "name": "matrixReshape",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "name": "r",
+        "type": "integer"
+      },
+      {
+        "name": "c",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "index_mapping",
+      "name": "Map every cell through its row-major index: k -> (k / c, k % c)",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

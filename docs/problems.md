@@ -2,7 +2,7 @@
 
 # Problems by number
 
-423 problems solved.
+433 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -429,3 +429,13 @@
 | 551 | [Student Attendance Record I](../problems/0551-student-attendance-record-i/README.md) | Easy | One pass: count the absences and the current run of late days; Count 'A' and look for the substring LLL | local tests only |
 | 552 | [Student Attendance Record II](../problems/0552-student-attendance-record-ii/README.md) | Hard | DP over days with six states: (absences so far, current run of late days); Count records without absences; a record with one absence is two such records around the A | local tests only |
 | 553 | [Optimal Division](../problems/0553-optimal-division/README.md) | Medium | Put everything after the first number into one pair of parentheses | local tests only |
+| 554 | [Brick Wall](../problems/0554-brick-wall/README.md) | Medium | Count, for every inner position, how many rows have a brick edge there | local tests only |
+| 556 | [Next Greater Element III](../problems/0556-next-greater-element-iii/README.md) | Medium | Next permutation of the digits, then check the 32-bit range | local tests only |
+| 557 | [Reverse Words in a String III](../problems/0557-reverse-words-in-a-string-iii/README.md) | Easy | Find each word's boundaries and reverse it inside a character array; Split on spaces, reverse every word, join | local tests only |
+| 560 | [Subarray Sum Equals K](../problems/0560-subarray-sum-equals-k/README.md) | Medium | Running prefix sum with a map of how often each prefix sum has occurred; Extend from every start, keeping a running sum | local tests only |
+| 561 | [Array Partition](../problems/0561-array-partition/README.md) | Easy | Sort and add the elements at even positions; Count the values; walk the range, taking every second element | local tests only |
+| 563 | [Binary Tree Tilt](../problems/0563-binary-tree-tilt/README.md) | Easy | Postorder returning subtree sums; add |left - right| at every node | local tests only |
+| 564 | [Find the Closest Palindrome](../problems/0564-find-the-closest-palindrome/README.md) | Hard | Mirror the left half, the half plus one and minus one; add 99…9 and 10…01; pick the closest | local tests only |
+| 565 | [Array Nesting](../problems/0565-array-nesting/README.md) | Medium | Follow each cycle of the permutation once, marking visited indices; The same, marking visited cells inside the array | local tests only |
+| 566 | [Reshape the Matrix](../problems/0566-reshape-the-matrix/README.md) | Easy | Map every cell through its row-major index: k -> (k / c, k % c) | local tests only |
+| 567 | [Permutation in String](../problems/0567-permutation-in-string/README.md) | Medium | Fixed window with a balance per letter and a count of unbalanced letters; Fixed window, comparing the two count arrays at every position | local tests only |

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 4, 0, 3, 1, 6, 2]], "expected": 4},
+    {"name": "example 2, the identity", "args": [[0, 1, 2]], "expected": 1},
+    {"name": "one element", "args": [[0]], "expected": 1},
+    {"name": "one swap", "args": [[1, 0]], "expected": 2},
+    {"name": "a single cycle", "args": [[1, 2, 0]], "expected": 3},
+    {"name": "a 3-cycle and a 2-cycle", "args": [[2, 0, 1, 4, 3]], "expected": 3},
+    {"name": "the longest cycle starts late", "args": [[0, 2, 3, 4, 1]], "expected": 4},
+    {"name": "one cycle through everything", "args": [[1, 2, 3, 4, 5, 0]], "expected": 6},
+    {"name": "pairs", "args": [[1, 0, 3, 2, 5, 4]], "expected": 2}
+  ]
+}

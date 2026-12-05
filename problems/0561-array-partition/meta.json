@@ -1,0 +1,43 @@
+{
+  "id": 561,
+  "slug": "array-partition",
+  "title": "Array Partition",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "counting-sort"
+  ],
+  "patterns": [
+    "greedy-sort-and-pair",
+    "exchange-argument",
+    "counting-sort"
+  ],
+  "signature": {
+    "name": "arrayPairSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_take_every_second",
+      "name": "Sort and add the elements at even positions",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "counting_sort",
+      "name": "Count the values; walk the range, taking every second element",
+      "time": "O(n + V)",
+      "space": "O(V)"
+    }
+  ]
+}

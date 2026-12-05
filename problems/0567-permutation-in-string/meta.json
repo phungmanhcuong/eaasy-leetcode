@@ -1,0 +1,47 @@
+{
+  "id": 567,
+  "slug": "permutation-in-string",
+  "title": "Permutation in String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "two-pointers",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window",
+    "character-counts",
+    "anagram-as-multiset"
+  ],
+  "signature": {
+    "name": "checkInclusion",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_balance",
+      "name": "Fixed window with a balance per letter and a count of unbalanced letters",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "window_compare_counts",
+      "name": "Fixed window, comparing the two count arrays at every position",
+      "time": "O(26 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

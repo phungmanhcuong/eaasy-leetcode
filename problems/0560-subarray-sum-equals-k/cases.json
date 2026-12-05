@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 1, 1], 2], "expected": 2},
+    {"name": "example 2", "args": [[1, 2, 3], 3], "expected": 2},
+    {"name": "one element, k = 0", "args": [[1], 0], "expected": 0},
+    {"name": "zeros: every subarray counts", "args": [[0, 0, 0], 0], "expected": 6},
+    {"name": "negative values and zero", "args": [[1, -1, 0], 0], "expected": 3},
+    {"name": "negative values", "args": [[-1, -1, 1], 0], "expected": 1},
+    {"name": "several ways", "args": [[3, 4, 7, 2, -3, 1, 4, 2], 7], "expected": 4},
+    {"name": "one element equal to k", "args": [[1], 1], "expected": 1},
+    {"name": "the whole array", "args": [[1, 2, 3], 6], "expected": 1},
+    {"name": "no subarray", "args": [[1, 2, 3], 7], "expected": 0},
+    {"name": "negative k", "args": [[-1, -1, -1], -2], "expected": 2},
+    {"name": "a prefix sum that repeats", "args": [[1, -1, 1, -1], 0], "expected": 4}
+  ]
+}

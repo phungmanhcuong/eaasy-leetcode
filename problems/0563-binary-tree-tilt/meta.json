@@ -1,0 +1,36 @@
+{
+  "id": 563,
+  "slug": "binary-tree-tilt",
+  "title": "Binary Tree Tilt",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "postorder-returns-subtree-value",
+    "accumulate-while-returning"
+  ],
+  "signature": {
+    "name": "findTilt",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "postorder_sum",
+      "name": "Postorder returning subtree sums; add |left - right| at every node",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

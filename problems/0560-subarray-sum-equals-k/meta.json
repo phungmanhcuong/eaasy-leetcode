@@ -1,0 +1,47 @@
+{
+  "id": 560,
+  "slug": "subarray-sum-equals-k",
+  "title": "Subarray Sum Equals K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum",
+    "hash-map-of-prefix-counts",
+    "count-subarrays"
+  ],
+  "signature": {
+    "name": "subarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_count_map",
+      "name": "Running prefix sum with a map of how often each prefix sum has occurred",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Extend from every start, keeping a running sum",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 565,
+  "slug": "array-nesting",
+  "title": "Array Nesting",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "cycles-of-a-permutation",
+    "functional-graph",
+    "visited-marking"
+  ],
+  "signature": {
+    "name": "arrayNesting",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "follow_cycles",
+      "name": "Follow each cycle of the permutation once, marking visited indices",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "mark_in_place",
+      "name": "The same, marking visited cells inside the array",
+      "time": "O(n)",
+      "space": "O(1) extra (on a copy here)"
+    }
+  ]
+}
