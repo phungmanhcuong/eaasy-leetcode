@@ -1,0 +1,46 @@
+{
+  "id": 2398,
+  "slug": "maximum-number-of-robots-within-budget",
+  "title": "Maximum Number of Robots Within Budget",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "sliding-window-with-a-max-deque"
+  ],
+  "signature": {
+    "name": "maximumRobots",
+    "params": [
+      {
+        "name": "chargeTimes",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "runningCosts"
+      },
+      {
+        "type": "long",
+        "name": "budget"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_with_max_deque",
+      "name": "The cost grows when a window gets wider, so slide a window: keep the sum of running costs and the largest charge time (a decreasing deque); shrink from the left while the cost is over budget",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

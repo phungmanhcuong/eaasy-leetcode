@@ -1,0 +1,42 @@
+{
+  "id": 2400,
+  "slug": "number-of-ways-to-reach-a-position-after-exactly-k-steps",
+  "title": "Number of Ways to Reach a Position After Exactly k Steps",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "count-with-binomials"
+  ],
+  "signature": {
+    "name": "numberOfWays",
+    "params": [
+      {
+        "name": "startPos",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "endPos"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "choose_right_steps",
+      "name": "With r steps right and k - r left, you move r - (k - r); to end at endPos you need r = (k + d) / 2 where d is the distance; so the answer is C(k, r) if that is a whole number between 0 and k, else 0",
+      "time": "O(k)",
+      "space": "O(k)"
+    }
+  ]
+}

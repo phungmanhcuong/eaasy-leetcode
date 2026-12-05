@@ -1,0 +1,38 @@
+{
+  "id": 2399,
+  "slug": "check-distances-between-same-letters",
+  "title": "Check Distances Between Same Letters",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "first-position-per-letter"
+  ],
+  "signature": {
+    "name": "checkDistances",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "distance"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_seen",
+      "name": "Remember where each letter first appears; at its second copy, check that the number of letters between them equals distance[letter]",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

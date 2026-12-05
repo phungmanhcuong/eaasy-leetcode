@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1838 problems solved.
+1842 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1844,3 +1844,7 @@
 | 2392 | [Build a Matrix With Conditions](../problems/2392-build-a-matrix-with-conditions/README.md) | Hard | The row rules and the column rules are independent: a topological order of the row rules gives each number its row, one of the column rules gives its column; a cycle in either means no answer | local tests only |
 | 2395 | [Find Subarrays With Equal Sum](../problems/2395-find-subarrays-with-equal-sum/README.md) | Easy | Walk the neighbouring pairs and remember their sums; a repeated sum means two subarrays of length 2 with equal sums | local tests only |
 | 2396 | [Strictly Palindromic Number](../problems/2396-strictly-palindromic-number/README.md) | Medium | In base n - 2, every n >= 4 is written '12', which is not a palindrome; so the answer is always false | local tests only |
+| 2397 | [Maximum Rows Covered by Columns](../problems/2397-maximum-rows-covered-by-columns/README.md) | Medium | With at most 12 columns, try every set of exactly numSelect columns (as a bitmask); a row is covered when all its 1s are in the set; keep the best count | local tests only |
+| 2398 | [Maximum Number of Robots Within Budget](../problems/2398-maximum-number-of-robots-within-budget/README.md) | Hard | The cost grows when a window gets wider, so slide a window: keep the sum of running costs and the largest charge time (a decreasing deque); shrink from the left while the cost is over budget | local tests only |
+| 2399 | [Check Distances Between Same Letters](../problems/2399-check-distances-between-same-letters/README.md) | Easy | Remember where each letter first appears; at its second copy, check that the number of letters between them equals distance[letter] | local tests only |
+| 2400 | [Number of Ways to Reach a Position After Exactly k Steps](../problems/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps/README.md) | Medium | With r steps right and k - r left, you move r - (k - r); to end at endPos you need r = (k + d) / 2 where d is the distance; so the answer is C(k, r) if that is a whole number between 0 and k, else 0 | local tests only |

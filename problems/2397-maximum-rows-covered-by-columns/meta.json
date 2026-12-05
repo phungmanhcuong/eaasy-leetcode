@@ -1,0 +1,40 @@
+{
+  "id": 2397,
+  "slug": "maximum-rows-covered-by-columns",
+  "title": "Maximum Rows Covered by Columns",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation",
+    "matrix",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset"
+  ],
+  "signature": {
+    "name": "maximumRows",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "numSelect"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_masks",
+      "name": "With at most 12 columns, try every set of exactly numSelect columns (as a bitmask); a row is covered when all its 1s are in the set; keep the best count",
+      "time": "O(2^n * m)",
+      "space": "O(m)"
+    }
+  ]
+}
