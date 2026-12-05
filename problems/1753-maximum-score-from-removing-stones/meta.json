@@ -1,0 +1,42 @@
+{
+  "id": 1753,
+  "slug": "maximum-score-from-removing-stones",
+  "title": "Maximum Score From Removing Stones",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "largest-pile-bound"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "formula",
+      "name": "Each turn removes two stones, so the score is at most total / 2; and the two smaller piles together can only pair with so much, so it is also at most total - largest",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

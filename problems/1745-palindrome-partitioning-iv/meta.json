@@ -1,0 +1,34 @@
+{
+  "id": 1745,
+  "slug": "palindrome-partitioning-iv",
+  "title": "Palindrome Partitioning IV",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "palindrome-table",
+    "try-both-cuts"
+  ],
+  "signature": {
+    "name": "checkPartitioning",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "table_and_cuts",
+      "name": "Build a table saying which substrings are palindromes; then try every pair of cut points and check the three pieces",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

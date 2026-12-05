@@ -1,0 +1,38 @@
+{
+  "id": 1754,
+  "slug": "largest-merge-of-two-strings",
+  "title": "Largest Merge Of Two Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-compare-remaining-suffixes"
+  ],
+  "signature": {
+    "name": "largestMerge",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_suffixes",
+      "name": "At each step take the next letter from the word whose remaining part is larger (comparing the whole remaining strings breaks ties correctly)",
+      "time": "O((m + n)^2)",
+      "space": "O(m + n)"
+    }
+  ]
+}

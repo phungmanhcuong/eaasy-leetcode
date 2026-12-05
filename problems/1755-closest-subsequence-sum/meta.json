@@ -1,0 +1,42 @@
+{
+  "id": 1755,
+  "slug": "closest-subsequence-sum",
+  "title": "Closest Subsequence Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "dynamic-programming",
+    "bit-manipulation",
+    "meet-in-the-middle",
+    "sorting",
+    "bitmask"
+  ],
+  "patterns": [
+    "meet-in-the-middle"
+  ],
+  "signature": {
+    "name": "minAbsDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "goal"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_halves",
+      "name": "Split the numbers into two halves; list all subset sums of each half (2^20 each); sort one list, and for every sum of the other find the closest partner by binary search",
+      "time": "O(2^(n/2) * n)",
+      "space": "O(2^(n/2))"
+    }
+  ]
+}

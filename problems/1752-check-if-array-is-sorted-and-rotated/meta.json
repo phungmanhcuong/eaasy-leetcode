@@ -1,0 +1,32 @@
+{
+  "id": 1752,
+  "slug": "check-if-array-is-sorted-and-rotated",
+  "title": "Check if Array Is Sorted and Rotated",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "count-the-drops-around-a-circle"
+  ],
+  "signature": {
+    "name": "check",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_drops",
+      "name": "Walk around the array as a circle and count places where a number is bigger than the next; a rotated sorted array has at most one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

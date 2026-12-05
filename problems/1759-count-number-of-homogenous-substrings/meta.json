@@ -1,0 +1,33 @@
+{
+  "id": 1759,
+  "slug": "count-number-of-homogenous-substrings",
+  "title": "Count Number of Homogenous Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "count-substrings-inside-runs"
+  ],
+  "signature": {
+    "name": "countHomogenous",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_lengths",
+      "name": "Each letter ends as many one-letter substrings as the length of its current run; add the run length at every position",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

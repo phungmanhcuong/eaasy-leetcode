@@ -1,0 +1,40 @@
+{
+  "id": 1751,
+  "slug": "maximum-number-of-events-that-can-be-attended-ii",
+  "title": "Maximum Number of Events That Can Be Attended II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "weighted-interval-dp-with-a-count",
+    "binary-search-next-event"
+  ],
+  "signature": {
+    "name": "maxValue",
+    "params": [
+      {
+        "name": "events",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_take_or_skip",
+      "name": "Sort events by start; best(i, left) = max(skip event i, take it and jump to the first event that starts after it ends, with one fewer left); binary search finds that next event",
+      "time": "O(n * k + n log n)",
+      "space": "O(n * k)"
+    }
+  ]
+}

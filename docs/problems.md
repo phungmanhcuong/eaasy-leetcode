@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1338 problems solved.
+1350 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1344,3 +1344,15 @@
 | 1742 | [Maximum Number of Balls in a Box](../problems/1742-maximum-number-of-balls-in-a-box/README.md) | Easy | Count how many balls fall into each digit-sum box and return the largest count | local tests only |
 | 1743 | [Restore the Array From Adjacent Pairs](../problems/1743-restore-the-array-from-adjacent-pairs/README.md) | Medium | Build neighbour lists; an end of the array has only one neighbour; start there and keep stepping to the neighbour you did not come from | local tests only |
 | 1744 | [Can You Eat Your Favorite Candy on Your Favorite Day?](../problems/1744-can-you-eat-your-favorite-candy-on-your-favorite-day/README.md) | Medium | By the end of the favourite day you have eaten between day + 1 and (day + 1) * cap candies; the favourite type occupies a range of positions in eating order; answer yes when the two ranges overlap | local tests only |
+| 1745 | [Palindrome Partitioning IV](../problems/1745-palindrome-partitioning-iv/README.md) | Hard | Build a table saying which substrings are palindromes; then try every pair of cut points and check the three pieces | local tests only |
+| 1748 | [Sum of Unique Elements](../problems/1748-sum-of-unique-elements/README.md) | Easy | Count each number; add up the numbers that appear exactly once | local tests only |
+| 1749 | [Maximum Absolute Sum of Any Subarray](../problems/1749-maximum-absolute-sum-of-any-subarray/README.md) | Medium | A subarray sum is the difference of two prefix sums, so the largest absolute sum is (largest prefix sum) - (smallest prefix sum), counting the empty prefix 0 | local tests only |
+| 1750 | [Minimum Length of String After Deleting Similar Ends](../problems/1750-minimum-length-of-string-after-deleting-similar-ends/README.md) | Medium | While both ends have the same letter, remove the whole run of that letter from each end; stop when the ends differ or meet | local tests only |
+| 1751 | [Maximum Number of Events That Can Be Attended II](../problems/1751-maximum-number-of-events-that-can-be-attended-ii/README.md) | Hard | Sort events by start; best(i, left) = max(skip event i, take it and jump to the first event that starts after it ends, with one fewer left); binary search finds that next event | local tests only |
+| 1752 | [Check if Array Is Sorted and Rotated](../problems/1752-check-if-array-is-sorted-and-rotated/README.md) | Easy | Walk around the array as a circle and count places where a number is bigger than the next; a rotated sorted array has at most one | local tests only |
+| 1753 | [Maximum Score From Removing Stones](../problems/1753-maximum-score-from-removing-stones/README.md) | Medium | Each turn removes two stones, so the score is at most total / 2; and the two smaller piles together can only pair with so much, so it is also at most total - largest | local tests only |
+| 1754 | [Largest Merge Of Two Strings](../problems/1754-largest-merge-of-two-strings/README.md) | Medium | At each step take the next letter from the word whose remaining part is larger (comparing the whole remaining strings breaks ties correctly) | local tests only |
+| 1755 | [Closest Subsequence Sum](../problems/1755-closest-subsequence-sum/README.md) | Hard | Split the numbers into two halves; list all subset sums of each half (2^20 each); sort one list, and for every sum of the other find the closest partner by binary search | local tests only |
+| 1758 | [Minimum Changes To Make Alternating Binary String](../problems/1758-minimum-changes-to-make-alternating-binary-string/README.md) | Easy | Count positions that differ from 0101...; the other pattern 1010... needs exactly the rest; take the smaller | local tests only |
+| 1759 | [Count Number of Homogenous Substrings](../problems/1759-count-number-of-homogenous-substrings/README.md) | Medium | Each letter ends as many one-letter substrings as the length of its current run; add the run length at every position | local tests only |
+| 1760 | [Minimum Limit of Balls in a Bag](../problems/1760-minimum-limit-of-balls-in-a-bag/README.md) | Medium | Binary search the largest bag size allowed; a bag of x balls needs (x - 1) / limit splits to get every part down to the limit | local tests only |

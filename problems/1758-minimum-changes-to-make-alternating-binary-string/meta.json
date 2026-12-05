@@ -1,0 +1,32 @@
+{
+  "id": 1758,
+  "slug": "minimum-changes-to-make-alternating-binary-string",
+  "title": "Minimum Changes To Make Alternating Binary String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "compare-with-the-two-patterns"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_mismatches",
+      "name": "Count positions that differ from 0101...; the other pattern 1010... needs exactly the rest; take the smaller",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

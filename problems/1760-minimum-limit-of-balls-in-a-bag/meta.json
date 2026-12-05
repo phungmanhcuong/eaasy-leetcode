@@ -1,0 +1,37 @@
+{
+  "id": 1760,
+  "slug": "minimum-limit-of-balls-in-a-bag",
+  "title": "Minimum Limit of Balls in a Bag",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minimumSize",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "maxOperations"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_bag_size",
+      "name": "Binary search the largest bag size allowed; a bag of x balls needs (x - 1) / limit splits to get every part down to the limit",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1748,
+  "slug": "sum-of-unique-elements",
+  "title": "Sum of Unique Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-filter"
+  ],
+  "signature": {
+    "name": "sumOfUnique",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_once",
+      "name": "Count each number; add up the numbers that appear exactly once",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

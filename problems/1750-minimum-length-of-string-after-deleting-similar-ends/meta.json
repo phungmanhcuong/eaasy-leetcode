@@ -1,0 +1,33 @@
+{
+  "id": 1750,
+  "slug": "minimum-length-of-string-after-deleting-similar-ends",
+  "title": "Minimum Length of String After Deleting Similar Ends",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-trim-equal-ends"
+  ],
+  "signature": {
+    "name": "minimumLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trim_ends",
+      "name": "While both ends have the same letter, remove the whole run of that letter from each end; stop when the ends differ or meet",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
