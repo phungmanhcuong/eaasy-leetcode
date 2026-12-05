@@ -1,0 +1,33 @@
+{
+  "id": 1544,
+  "slug": "make-the-string-great",
+  "title": "Make The String Great",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack-removes-matching-pairs"
+  ],
+  "signature": {
+    "name": "makeGood",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_cancel",
+      "name": "Push letters onto a stack; when the new letter is the same letter in the other case as the top, remove both",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

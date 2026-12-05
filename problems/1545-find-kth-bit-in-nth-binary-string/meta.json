@@ -1,0 +1,38 @@
+{
+  "id": 1545,
+  "slug": "find-kth-bit-in-nth-binary-string",
+  "title": "Find Kth Bit in Nth Binary String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "recursion",
+    "simulation"
+  ],
+  "patterns": [
+    "recursive-structure-mirror"
+  ],
+  "signature": {
+    "name": "findKthBit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fold_back",
+      "name": "The middle bit is 1; the left half is the previous string; a bit in the right half is the inverted mirror bit of the left half",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

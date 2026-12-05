@@ -1,0 +1,35 @@
+{
+  "id": 1541,
+  "slug": "minimum-insertions-to-balance-a-parentheses-string",
+  "title": "Minimum Insertions to Balance a Parentheses String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "count-open-brackets-greedily"
+  ],
+  "signature": {
+    "name": "minInsertions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "open_count",
+      "name": "Scan once, counting how many '(' still need their '))'; add insertions for a lone ')' or a ')' with no '(' to close",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

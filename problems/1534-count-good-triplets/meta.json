@@ -1,0 +1,45 @@
+{
+  "id": 1534,
+  "slug": "count-good-triplets",
+  "title": "Count Good Triplets",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-all-triples"
+  ],
+  "signature": {
+    "name": "countGoodTriplets",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_triples",
+      "name": "Check every triple i < j < k against the three distance limits",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

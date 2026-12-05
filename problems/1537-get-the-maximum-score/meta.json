@@ -1,0 +1,39 @@
+{
+  "id": 1537,
+  "slug": "get-the-maximum-score",
+  "title": "Get the Maximum Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "two-pointers-merge-with-switch-points"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "segment_sums",
+      "name": "Walk both sorted arrays with two pointers; between two shared values keep the sum of each array's segment; at a shared value add the larger segment sum and the value",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

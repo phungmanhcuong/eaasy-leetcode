@@ -1,0 +1,39 @@
+{
+  "id": 1546,
+  "slug": "maximum-number-of-non-overlapping-subarrays-with-sum-equals-target",
+  "title": "Maximum Number of Non-Overlapping Subarrays With Sum Equals Target",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "greedy-earliest-end-with-prefix-set"
+  ],
+  "signature": {
+    "name": "maxNonOverlapping",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reset_prefix_set",
+      "name": "Keep the prefix sums seen since the last chosen subarray; as soon as one gives sum target, take it and start over from here",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

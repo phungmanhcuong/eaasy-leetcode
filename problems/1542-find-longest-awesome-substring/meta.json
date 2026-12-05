@@ -1,0 +1,35 @@
+{
+  "id": 1542,
+  "slug": "find-longest-awesome-substring",
+  "title": "Find Longest Awesome Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "prefix-parity-bitmask",
+    "allow-one-odd-bit"
+  ],
+  "signature": {
+    "name": "longestAwesome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_mask_one_bit",
+      "name": "A 10-bit mask of digit parities; a substring can be rearranged into a palindrome when its two end masks are equal or differ in one bit; remember the first index of each mask",
+      "time": "O(10 * n)",
+      "space": "O(1024)"
+    }
+  ]
+}

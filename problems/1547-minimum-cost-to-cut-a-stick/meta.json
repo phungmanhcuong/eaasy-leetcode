@@ -1,0 +1,38 @@
+{
+  "id": 1547,
+  "slug": "minimum-cost-to-cut-a-stick",
+  "title": "Minimum Cost to Cut a Stick",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "interval-dp-over-cut-points"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "cuts"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp",
+      "name": "Sort the cuts and add the two ends; best[i][j] = cheapest way to make every cut strictly between points i and j = (points[j] - points[i]) + min over the first cut m of best[i][m] + best[m][j]",
+      "time": "O(m^3)",
+      "space": "O(m^2)"
+    }
+  ]
+}

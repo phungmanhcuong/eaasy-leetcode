@@ -1,0 +1,37 @@
+{
+  "id": 1535,
+  "slug": "find-the-winner-of-an-array-game",
+  "title": "Find the Winner of an Array Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-until-the-maximum"
+  ],
+  "signature": {
+    "name": "getWinner",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass_champion",
+      "name": "Walk the array once keeping the current champion and its win streak; once the maximum becomes champion nobody can beat it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1179 problems solved.
+1191 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1185,3 +1185,15 @@
 | 1529 | [Minimum Suffix Flips](../problems/1529-minimum-suffix-flips/README.md) | Medium | Each flip changes everything to its right, so a flip is needed exactly where the target differs from the bit before it (starting from 0) | local tests only |
 | 1530 | [Number of Good Leaf Nodes Pairs](../problems/1530-number-of-good-leaf-nodes-pairs/README.md) | Medium | Each subtree reports how many leaves it has at each distance (up to the limit); at a node, pair left leaves with right leaves whose distances add up to at most the limit | local tests only |
 | 1531 | [String Compression II](../problems/1531-string-compression-ii/README.md) | Hard | best[i][k] = shortest encoding of s[i:] with k deletions left: delete s[i], or make s[i] start a group and extend it over later equal letters, deleting the different letters in between | local tests only |
+| 1534 | [Count Good Triplets](../problems/1534-count-good-triplets/README.md) | Easy | Check every triple i < j < k against the three distance limits | local tests only |
+| 1535 | [Find the Winner of an Array Game](../problems/1535-find-the-winner-of-an-array-game/README.md) | Medium | Walk the array once keeping the current champion and its win streak; once the maximum becomes champion nobody can beat it | local tests only |
+| 1536 | [Minimum Swaps to Arrange a Binary Grid](../problems/1536-minimum-swaps-to-arrange-a-binary-grid/README.md) | Medium | Row i needs at least n - 1 - i zeros at its end; for each row from the top, bring up the nearest row below that has enough, counting the swaps | local tests only |
+| 1537 | [Get the Maximum Score](../problems/1537-get-the-maximum-score/README.md) | Hard | Walk both sorted arrays with two pointers; between two shared values keep the sum of each array's segment; at a shared value add the larger segment sum and the value | local tests only |
+| 1539 | [Kth Missing Positive Number](../problems/1539-kth-missing-positive-number/README.md) | Easy | Before arr[i], arr[i] - (i + 1) positive numbers are missing; binary search the first index where that count reaches k | local tests only |
+| 1540 | [Can Convert String in K Moves](../problems/1540-can-convert-string-in-k-moves/README.md) | Medium | Each position needs a shift d (1..25); the c-th position with the same d must use move d + 26 * (c - 1); check that is at most k | local tests only |
+| 1541 | [Minimum Insertions to Balance a Parentheses String](../problems/1541-minimum-insertions-to-balance-a-parentheses-string/README.md) | Medium | Scan once, counting how many '(' still need their '))'; add insertions for a lone ')' or a ')' with no '(' to close | local tests only |
+| 1542 | [Find Longest Awesome Substring](../problems/1542-find-longest-awesome-substring/README.md) | Hard | A 10-bit mask of digit parities; a substring can be rearranged into a palindrome when its two end masks are equal or differ in one bit; remember the first index of each mask | local tests only |
+| 1544 | [Make The String Great](../problems/1544-make-the-string-great/README.md) | Easy | Push letters onto a stack; when the new letter is the same letter in the other case as the top, remove both | local tests only |
+| 1545 | [Find Kth Bit in Nth Binary String](../problems/1545-find-kth-bit-in-nth-binary-string/README.md) | Medium | The middle bit is 1; the left half is the previous string; a bit in the right half is the inverted mirror bit of the left half | local tests only |
+| 1546 | [Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](../problems/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/README.md) | Medium | Keep the prefix sums seen since the last chosen subarray; as soon as one gives sum target, take it and start over from here | local tests only |
+| 1547 | [Minimum Cost to Cut a Stick](../problems/1547-minimum-cost-to-cut-a-stick/README.md) | Hard | Sort the cuts and add the two ends; best[i][j] = cheapest way to make every cut strictly between points i and j = (points[j] - points[i]) + min over the first cut m of best[i][m] + best[m][j] | local tests only |

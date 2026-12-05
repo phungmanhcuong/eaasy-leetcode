@@ -1,0 +1,41 @@
+{
+  "id": 1540,
+  "slug": "can-convert-string-in-k-moves",
+  "title": "Can Convert String in K Moves",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "count-shifts-needed"
+  ],
+  "signature": {
+    "name": "canConvertString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shift_counts",
+      "name": "Each position needs a shift d (1..25); the c-th position with the same d must use move d + 26 * (c - 1); check that is at most k",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1539,
+  "slug": "kth-missing-positive-number",
+  "title": "Kth Missing Positive Number",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-missing-count"
+  ],
+  "signature": {
+    "name": "findKthPositive",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_missing_count",
+      "name": "Before arr[i], arr[i] - (i + 1) positive numbers are missing; binary search the first index where that count reaches k",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

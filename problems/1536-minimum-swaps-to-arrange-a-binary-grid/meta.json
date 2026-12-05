@@ -1,0 +1,34 @@
+{
+  "id": 1536,
+  "slug": "minimum-swaps-to-arrange-a-binary-grid",
+  "title": "Minimum Swaps to Arrange a Binary Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "matrix"
+  ],
+  "patterns": [
+    "greedy-bubble-the-nearest-fit"
+  ],
+  "signature": {
+    "name": "minSwaps",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trailing_zeros_bubble",
+      "name": "Row i needs at least n - 1 - i zeros at its end; for each row from the top, bring up the nearest row below that has enough, counting the swaps",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}
