@@ -1,0 +1,38 @@
+{
+  "id": 2111,
+  "slug": "minimum-operations-to-make-the-array-k-increasing",
+  "title": "Minimum Operations to Make the Array K-Increasing",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "longest-non-decreasing-subsequence"
+  ],
+  "signature": {
+    "name": "kIncreasing",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lis_per_chain",
+      "name": "The rule only links positions k apart, so split the array into k chains; in each chain keep its longest non-decreasing subsequence and change the rest",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

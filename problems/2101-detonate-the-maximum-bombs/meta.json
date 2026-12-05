@@ -1,0 +1,37 @@
+{
+  "id": 2101,
+  "slug": "detonate-the-maximum-bombs",
+  "title": "Detonate the Maximum Bombs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "geometry"
+  ],
+  "patterns": [
+    "directed-graph-reachability"
+  ],
+  "signature": {
+    "name": "maximumDetonation",
+    "params": [
+      {
+        "name": "bombs",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_from_each",
+      "name": "Bomb i sets off bomb j when j is inside i's circle (not always the other way round), so draw arrows i -> j; BFS from every bomb and keep the largest number of bombs reached",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2105,
+  "slug": "watering-plants-ii",
+  "title": "Watering Plants II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "simulation"
+  ],
+  "patterns": [
+    "two-pointers-from-both-ends"
+  ],
+  "signature": {
+    "name": "minimumRefill",
+    "params": [
+      {
+        "name": "plants",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "capacityA"
+      },
+      {
+        "type": "integer",
+        "name": "capacityB"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "both_ends",
+      "name": "Alice walks from the left and Bob from the right at the same speed; each refills when the can holds too little for the next plant; at the middle plant, whoever has more water (Alice on a tie) waters it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

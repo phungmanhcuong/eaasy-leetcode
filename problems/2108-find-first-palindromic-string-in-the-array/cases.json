@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["abc", "car", "ada", "racecar", "cool"]], "expected": "ada"},
+    {"name": "example 2", "args": [["notapalindrome", "racecar"]], "expected": "racecar"},
+    {"name": "example 3", "args": [["def", "ghi"]], "expected": ""}
+  ]
+}

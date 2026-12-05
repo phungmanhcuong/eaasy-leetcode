@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1608 problems solved.
+1620 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1614,3 +1614,15 @@
 | 2097 | [Valid Arrangement of Pairs](../problems/2097-valid-arrangement-of-pairs/README.md) | Hard | Treat each pair as a directed edge; the arrangement is a path using every edge once (an Eulerian path); start at the node with one more outgoing than incoming edge (or anywhere) and use Hierholzer's algorithm | local tests only |
 | 2099 | [Find Subsequence of Length K With the Largest Sum](../problems/2099-find-subsequence-of-length-k-with-the-largest-sum/README.md) | Easy | Pick the indexes of the k largest numbers, then sort those indexes so the numbers keep their original order | local tests only |
 | 2100 | [Find Good Days to Rob the Bank](../problems/2100-find-good-days-to-rob-the-bank/README.md) | Medium | Count, for each day, how many days in a row before it the guards did not go up, and how many days in a row after it they did not go down; a day is good when both counts are at least time | local tests only |
+| 2101 | [Detonate the Maximum Bombs](../problems/2101-detonate-the-maximum-bombs/README.md) | Medium | Bomb i sets off bomb j when j is inside i's circle (not always the other way round), so draw arrows i -> j; BFS from every bomb and keep the largest number of bombs reached | local tests only |
+| 2102 | [Sequentially Ordinal Rank Tracker](../problems/2102-sequentially-ordinal-rank-tracker/README.md) | Hard | Keep the best i places in one heap (worst of them on top) and everything else in another (best on top); add pushes into the first and moves its worst to the second; get moves the best of the second into the first and returns it | local tests only |
+| 2103 | [Rings and Rods](../problems/2103-rings-and-rods/README.md) | Easy | Give each rod a 3-bit mask of the colors on it; count rods whose mask has all three bits | local tests only |
+| 2104 | [Sum of Subarray Ranges](../problems/2104-sum-of-subarray-ranges/README.md) | Medium | The answer is (sum of every subarray's max) minus (sum of every subarray's min); a monotonic stack finds, for each number, how many subarrays it is the max of and the min of | local tests only |
+| 2105 | [Watering Plants II](../problems/2105-watering-plants-ii/README.md) | Medium | Alice walks from the left and Bob from the right at the same speed; each refills when the can holds too little for the next plant; at the middle plant, whoever has more water (Alice on a tie) waters it | local tests only |
+| 2106 | [Maximum Fruits Harvested After at Most K Steps](../problems/2106-maximum-fruits-harvested-after-at-most-k-steps/README.md) | Hard | Slide a window over the fruit positions; covering [L, R] from start costs (R - L) plus the shorter of the two distances from start to an end (you go there first and turn back); shrink the window while that cost is above k | local tests only |
+| 2108 | [Find First Palindromic String in the Array](../problems/2108-find-first-palindromic-string-in-the-array/README.md) | Easy | Return the first word that reads the same backwards | local tests only |
+| 2109 | [Adding Spaces to a String](../problems/2109-adding-spaces-to-a-string/README.md) | Medium | Walk the string; a pointer into the (sorted) spaces list tells when to add a space before the current character | local tests only |
+| 2110 | [Number of Smooth Descent Periods of a Stock](../problems/2110-number-of-smooth-descent-periods-of-a-stock/README.md) | Medium | Keep the length of the current run where each price is exactly 1 less than the day before; each day ends that many smooth periods | local tests only |
+| 2111 | [Minimum Operations to Make the Array K-Increasing](../problems/2111-minimum-operations-to-make-the-array-k-increasing/README.md) | Hard | The rule only links positions k apart, so split the array into k chains; in each chain keep its longest non-decreasing subsequence and change the rest | local tests only |
+| 2114 | [Maximum Number of Words Found in Sentences](../problems/2114-maximum-number-of-words-found-in-sentences/README.md) | Easy | A sentence has one more word than spaces; take the largest | local tests only |
+| 2115 | [Find All Possible Recipes from Given Supplies](../problems/2115-find-all-possible-recipes-from-given-supplies/README.md) | Medium | Count how many ingredients each recipe still misses; start a queue with the supplies; each item you have lowers the count of the recipes that use it; a recipe whose count hits 0 can be made and joins the queue | local tests only |

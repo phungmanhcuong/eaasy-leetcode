@@ -1,0 +1,45 @@
+{
+  "id": 2115,
+  "slug": "find-all-possible-recipes-from-given-supplies",
+  "title": "Find All Possible Recipes from Given Supplies",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "graph",
+    "topological-sort",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "topological-sort-from-sources"
+  ],
+  "signature": {
+    "name": "findAllRecipes",
+    "params": [
+      {
+        "name": "recipes",
+        "type": "string[]"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "ingredients"
+      },
+      {
+        "type": "string[]",
+        "name": "supplies"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kahn_from_supplies",
+      "name": "Count how many ingredients each recipe still misses; start a queue with the supplies; each item you have lowers the count of the recipes that use it; a recipe whose count hits 0 can be made and joins the queue",
+      "time": "O(total ingredients)",
+      "space": "O(total ingredients)"
+    }
+  ]
+}

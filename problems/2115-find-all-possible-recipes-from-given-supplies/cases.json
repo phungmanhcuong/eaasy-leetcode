@@ -1,0 +1,111 @@
+{
+  "check": "any_order",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          "bread"
+        ],
+        [
+          [
+            "yeast",
+            "flour"
+          ]
+        ],
+        [
+          "yeast",
+          "flour",
+          "corn"
+        ]
+      ],
+      "expected": [
+        "bread"
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          "bread",
+          "sandwich"
+        ],
+        [
+          [
+            "yeast",
+            "flour"
+          ],
+          [
+            "bread",
+            "meat"
+          ]
+        ],
+        [
+          "yeast",
+          "flour",
+          "meat"
+        ]
+      ],
+      "expected": [
+        "bread",
+        "sandwich"
+      ]
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          "bread",
+          "sandwich",
+          "burger"
+        ],
+        [
+          [
+            "yeast",
+            "flour"
+          ],
+          [
+            "bread",
+            "meat"
+          ],
+          [
+            "sandwich",
+            "meat",
+            "bread"
+          ]
+        ],
+        [
+          "yeast",
+          "flour",
+          "meat"
+        ]
+      ],
+      "expected": [
+        "bread",
+        "sandwich",
+        "burger"
+      ]
+    },
+    {
+      "name": "recipes that need each other",
+      "args": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          [
+            "b"
+          ],
+          [
+            "a"
+          ]
+        ],
+        [
+          "c"
+        ]
+      ],
+      "expected": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2109,
+  "slug": "adding-spaces-to-a-string",
+  "title": "Adding Spaces to a String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "merge-two-sequences"
+  ],
+  "signature": {
+    "name": "addSpaces",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "spaces"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_with_pointer",
+      "name": "Walk the string; a pointer into the (sorted) spaces list tells when to add a space before the current character",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

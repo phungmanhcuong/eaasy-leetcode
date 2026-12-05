@@ -1,0 +1,34 @@
+{
+  "id": 2108,
+  "slug": "find-first-palindromic-string-in-the-array",
+  "title": "Find First Palindromic String in the Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "scan"
+  ],
+  "signature": {
+    "name": "firstPalindrome",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_palindrome",
+      "name": "Return the first word that reads the same backwards",
+      "time": "O(total length)",
+      "space": "O(1)"
+    }
+  ]
+}

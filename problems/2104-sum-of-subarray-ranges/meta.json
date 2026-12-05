@@ -1,0 +1,34 @@
+{
+  "id": 2104,
+  "slug": "sum-of-subarray-ranges",
+  "title": "Sum of Subarray Ranges",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-contribution"
+  ],
+  "signature": {
+    "name": "subArrayRanges",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_contribution",
+      "name": "The answer is (sum of every subarray's max) minus (sum of every subarray's min); a monotonic stack finds, for each number, how many subarrays it is the max of and the min of",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

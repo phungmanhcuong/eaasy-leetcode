@@ -1,0 +1,59 @@
+{
+  "id": 2102,
+  "slug": "sequentially-ordinal-rank-tracker",
+  "title": "Sequentially Ordinal Rank Tracker",
+  "difficulty": "Hard",
+  "topics": [
+    "design",
+    "heap-priority-queue",
+    "data-stream",
+    "ordered-set"
+  ],
+  "patterns": [
+    "two-heaps-split-at-a-moving-rank",
+    "design"
+  ],
+  "signature": {
+    "classname": "SORTracker",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "name"
+          },
+          {
+            "type": "integer",
+            "name": "score"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "get",
+        "return": {
+          "type": "string"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "two_heaps",
+      "name": "Keep the best i places in one heap (worst of them on top) and everything else in another (best on top); add pushes into the first and moves its worst to the second; get moves the best of the second into the first and returns it",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2114,
+  "slug": "maximum-number-of-words-found-in-sentences",
+  "title": "Maximum Number of Words Found in Sentences",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "count-separators"
+  ],
+  "signature": {
+    "name": "mostWordsFound",
+    "params": [
+      {
+        "name": "sentences",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_spaces",
+      "name": "A sentence has one more word than spaces; take the largest",
+      "time": "O(total length)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["alice and bob love leetcode", "i think so too", "this is great thanks very much"]], "expected": 6},
+    {"name": "example 2", "args": [["please wait", "continue to fight", "continue to win"]], "expected": 3}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 2106,
+  "slug": "maximum-fruits-harvested-after-at-most-k-steps",
+  "title": "Maximum Fruits Harvested After at Most K Steps",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-with-cost"
+  ],
+  "signature": {
+    "name": "maxTotalFruits",
+    "params": [
+      {
+        "name": "fruits",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "startPos"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_of_positions",
+      "name": "Slide a window over the fruit positions; covering [L, R] from start costs (R - L) plus the shorter of the two distances from start to an end (you go there first and turn back); shrink the window while that cost is above k",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

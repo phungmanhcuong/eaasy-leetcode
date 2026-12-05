@@ -1,0 +1,33 @@
+{
+  "id": 2103,
+  "slug": "rings-and-rods",
+  "title": "Rings and Rods",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "bitmask-per-group"
+  ],
+  "signature": {
+    "name": "countPoints",
+    "params": [
+      {
+        "name": "rings",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "color_masks",
+      "name": "Give each rod a 3-bit mask of the colors on it; count rods whose mask has all three bits",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

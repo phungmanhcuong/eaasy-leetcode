@@ -41,7 +41,7 @@
       "expected": false
     },
     {
-      "name": "split the digits",
+      "name": "lengths can never match",
       "args": [
         "a12",
         "a1b2"

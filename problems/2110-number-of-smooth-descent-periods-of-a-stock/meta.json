@@ -1,0 +1,36 @@
+{
+  "id": 2110,
+  "slug": "number-of-smooth-descent-periods-of-a-stock",
+  "title": "Number of Smooth Descent Periods of a Stock",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "two-pointers",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "count-subarrays-by-run-length"
+  ],
+  "signature": {
+    "name": "getDescentPeriods",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_lengths",
+      "name": "Keep the length of the current run where each price is exactly 1 less than the day before; each day ends that many smooth periods",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
