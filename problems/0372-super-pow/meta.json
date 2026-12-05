@@ -1,0 +1,48 @@
+{
+  "id": 372,
+  "slug": "super-pow",
+  "title": "Super Pow",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "divide-and-conquer",
+    "eulers-totient-function",
+    "eulers-theorem"
+  ],
+  "patterns": [
+    "modular-exponentiation",
+    "fast-power",
+    "horner-on-the-exponent",
+    "euler-theorem"
+  ],
+  "signature": {
+    "name": "superPow",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "name": "b",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_by_digit",
+      "name": "Process the exponent digit by digit: result = result^10 * a^digit (mod 1337)",
+      "time": "O(len(b))",
+      "space": "O(1)"
+    },
+    {
+      "file": "reduce_exponent",
+      "name": "Reduce the exponent modulo 1140 (Euler / Carmichael), then one fast power",
+      "time": "O(len(b))",
+      "space": "O(1)"
+    }
+  ]
+}

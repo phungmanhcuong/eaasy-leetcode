@@ -1,0 +1,37 @@
+{
+  "id": 368,
+  "slug": "largest-divisible-subset",
+  "title": "Largest Divisible Subset",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "longest-chain-dp",
+    "sort-then-dp",
+    "reconstruct-with-parent-pointers"
+  ],
+  "signature": {
+    "name": "largestDivisibleSubset",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_chain_dp",
+      "name": "Sort; longest divisibility chain ending at each number, with parent links",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

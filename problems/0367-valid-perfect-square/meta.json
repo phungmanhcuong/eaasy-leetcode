@@ -1,0 +1,41 @@
+{
+  "id": 367,
+  "slug": "valid-perfect-square",
+  "title": "Valid Perfect Square",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "newton-iteration",
+    "integer-overflow"
+  ],
+  "signature": {
+    "name": "isPerfectSquare",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search",
+      "name": "Binary search for a root r with r * r == num",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "newton",
+      "name": "Newton's iteration for the integer square root, then check",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3]], "expected": [1, 2]},
+    {"name": "example 2", "args": [[1, 2, 4, 8]], "expected": [1, 2, 4, 8]},
+    {"name": "one number", "args": [[1]], "expected": [1]},
+    {"name": "pairwise coprime", "args": [[2, 3, 5]], "expected": [2]},
+    {"name": "not sorted", "args": [[3, 4, 16, 8]], "expected": [4, 8, 16]},
+    {"name": "a chain that skips a number", "args": [[4, 8, 10, 240]], "expected": [4, 8, 240]},
+    {"name": "several chains", "args": [[2, 4, 7, 8, 9, 12, 16, 18]], "expected": [2, 4, 8, 16]},
+    {"name": "long chain among distractions", "args": [[5, 9, 18, 54, 108, 540, 90, 180, 360, 720]], "expected": [9, 18, 90, 180, 360, 720]},
+    {"name": "two chains through 1", "args": [[1, 3, 9, 27, 2, 4]], "expected": [1, 3, 9, 27]},
+    {"name": "large values", "args": [[1000000000, 500000000, 3]], "expected": [500000000, 1000000000]}
+  ]
+}

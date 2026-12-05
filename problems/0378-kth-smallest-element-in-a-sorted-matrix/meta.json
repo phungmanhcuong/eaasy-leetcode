@@ -1,0 +1,48 @@
+{
+  "id": 378,
+  "slug": "kth-smallest-element-in-a-sorted-matrix",
+  "title": "Kth Smallest Element in a Sorted Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "binary-search-on-value",
+    "staircase-count",
+    "heap-k-way-merge"
+  ],
+  "signature": {
+    "name": "kthSmallest",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_value",
+      "name": "Binary search on the value, counting entries <= mid along a staircase",
+      "time": "O(n log(max - min))",
+      "space": "O(1)"
+    },
+    {
+      "file": "heap_merge_rows",
+      "name": "Merge the sorted rows with a min-heap, k pops",
+      "time": "O(k log n)",
+      "space": "O(n)"
+    }
+  ]
+}

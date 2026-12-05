@@ -1,0 +1,45 @@
+{
+  "id": 377,
+  "slug": "combination-sum-iv",
+  "title": "Combination Sum IV",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "unbounded-knapsack",
+    "count-ordered-sequences",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "combinationSum4",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_bottom_up",
+      "name": "DP over totals: ways(t) = sum of ways(t - x) over the numbers",
+      "time": "O(target * n)",
+      "space": "O(target)"
+    },
+    {
+      "file": "memo_top_down",
+      "name": "The same recurrence with a memo, visiting only reachable totals",
+      "time": "O(target * n)",
+      "space": "O(target)"
+    }
+  ]
+}

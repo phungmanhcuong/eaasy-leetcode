@@ -1,0 +1,50 @@
+{
+  "id": 373,
+  "slug": "find-k-pairs-with-smallest-sums",
+  "title": "Find K Pairs with Smallest Sums",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "heap-k-way-merge",
+    "best-first-search-on-a-sorted-grid",
+    "generate-in-order"
+  ],
+  "signature": {
+    "name": "kSmallestPairs",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "heap_rows",
+      "name": "One heap entry per row (i, 0); after popping (i, j) push (i, j + 1)",
+      "time": "O(k log min(k, m))",
+      "space": "O(min(k, m))"
+    },
+    {
+      "file": "heap_frontier",
+      "name": "Start from (0, 0); after popping (i, j) push its right and lower neighbours once",
+      "time": "O(k log k)",
+      "space": "O(k)"
+    }
+  ]
+}

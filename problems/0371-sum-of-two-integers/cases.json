@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1, 2], "expected": 3},
+    {"name": "example 2", "args": [2, 3], "expected": 5},
+    {"name": "opposite numbers", "args": [-1, 1], "expected": 0},
+    {"name": "zeros", "args": [0, 0], "expected": 0},
+    {"name": "extremes that cancel", "args": [-1000, 1000], "expected": 0},
+    {"name": "two negatives", "args": [-5, -7], "expected": -12},
+    {"name": "largest inputs", "args": [1000, 1000], "expected": 2000},
+    {"name": "minus one twice", "args": [-1, -1], "expected": -2},
+    {"name": "positive result from mixed signs", "args": [5, -3], "expected": 2},
+    {"name": "negative result from mixed signs", "args": [3, -5], "expected": -2},
+    {"name": "smallest inputs", "args": [-1000, -1000], "expected": -2000},
+    {"name": "a long carry chain", "args": [1, 1023], "expected": 1024},
+    {"name": "zero plus a negative", "args": [0, -9], "expected": -9}
+  ]
+}

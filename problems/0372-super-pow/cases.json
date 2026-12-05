@@ -1,0 +1,162 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        2,
+        [
+          3
+        ]
+      ],
+      "expected": 8
+    },
+    {
+      "name": "example 2",
+      "args": [
+        2,
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": 1024
+    },
+    {
+      "name": "example 3, base 1",
+      "args": [
+        1,
+        [
+          4,
+          3,
+          3,
+          8,
+          5,
+          2
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "largest base",
+      "args": [
+        2147483647,
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "expected": 1198
+    },
+    {
+      "name": "exponent 0",
+      "args": [
+        2,
+        [
+          0
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "base is a multiple of 1337",
+      "args": [
+        1337,
+        [
+          5
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "base shares the factor 7 with the modulus",
+      "args": [
+        7,
+        [
+          1,
+          1,
+          4,
+          0
+        ]
+      ],
+      "expected": 574
+    },
+    {
+      "name": "base shares the factor 191",
+      "args": [
+        191,
+        [
+          2
+        ]
+      ],
+      "expected": 382
+    },
+    {
+      "name": "three digits",
+      "args": [
+        3,
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "expected": 816
+    },
+    {
+      "name": "exponent a multiple of 1140, base not coprime",
+      "args": [
+        7,
+        [
+          2,
+          2,
+          8,
+          0
+        ]
+      ],
+      "expected": 574
+    },
+    {
+      "name": "long exponent",
+      "args": [
+        12345,
+        [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 750
+    },
+    {
+      "name": "exponent 1",
+      "args": [
+        1500,
+        [
+          1
+        ]
+      ],
+      "expected": 163
+    },
+    {
+      "name": "base not coprime, exponent 0",
+      "args": [
+        7,
+        [
+          0
+        ]
+      ],
+      "expected": 1
+    }
+  ]
+}

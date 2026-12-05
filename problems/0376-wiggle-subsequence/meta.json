@@ -1,0 +1,42 @@
+{
+  "id": 376,
+  "slug": "wiggle-subsequence",
+  "title": "Wiggle Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-peaks-and-valleys",
+    "state-machine-dp",
+    "longest-alternating-subsequence"
+  ],
+  "signature": {
+    "name": "wiggleMaxLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_down_counters",
+      "name": "Two counters: longest wiggle ending with a rise and ending with a fall",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_quadratic",
+      "name": "DP over pairs of indices",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

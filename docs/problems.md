@@ -2,7 +2,7 @@
 
 # Problems by number
 
-279 problems solved.
+289 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -285,3 +285,13 @@
 | 357 | [Count Numbers with Unique Digits](../problems/0357-count-numbers-with-unique-digits/README.md) | Medium | Count by length: 9 * 9 * 8 * ... choices for the digits; Build the numbers digit by digit with a set of used digits, counting them | local tests only |
 | 363 | [Max Sum of Rectangle No Larger Than K](../problems/0363-max-sum-of-rectangle-no-larger-than-k/README.md) | Hard | Fix a pair of rows; on the column sums find the best subarray sum <= k with a sorted set of prefix sums; 2-D prefix sums and all rectangles | local tests only |
 | 365 | [Water and Jug Problem](../problems/0365-water-and-jug-problem/README.md) | Medium | Possible exactly when target <= x + y and gcd(x, y) divides target; Breadth-first search over the reachable (jug1, jug2) states | local tests only |
+| 367 | [Valid Perfect Square](../problems/0367-valid-perfect-square/README.md) | Easy | Binary search for a root r with r * r == num; Newton's iteration for the integer square root, then check | local tests only |
+| 368 | [Largest Divisible Subset](../problems/0368-largest-divisible-subset/README.md) | Medium | Sort; longest divisibility chain ending at each number, with parent links | local tests only |
+| 371 | [Sum of Two Integers](../problems/0371-sum-of-two-integers/README.md) | Medium | XOR adds without carrying; AND shifted left is the carry; repeat until no carry | local tests only |
+| 372 | [Super Pow](../problems/0372-super-pow/README.md) | Medium | Process the exponent digit by digit: result = result^10 * a^digit (mod 1337); Reduce the exponent modulo 1140 (Euler / Carmichael), then one fast power | local tests only |
+| 373 | [Find K Pairs with Smallest Sums](../problems/0373-find-k-pairs-with-smallest-sums/README.md) | Medium | One heap entry per row (i, 0); after popping (i, j) push (i, j + 1); Start from (0, 0); after popping (i, j) push its right and lower neighbours once | local tests only |
+| 375 | [Guess Number Higher or Lower II](../problems/0375-guess-number-higher-or-lower-ii/README.md) | Medium | Interval DP: cost(lo, hi) = min over the first guess of guess + the worse side; The same recurrence, top-down with memo | local tests only |
+| 376 | [Wiggle Subsequence](../problems/0376-wiggle-subsequence/README.md) | Medium | Two counters: longest wiggle ending with a rise and ending with a fall; DP over pairs of indices | local tests only |
+| 377 | [Combination Sum IV](../problems/0377-combination-sum-iv/README.md) | Medium | DP over totals: ways(t) = sum of ways(t - x) over the numbers; The same recurrence with a memo, visiting only reachable totals | local tests only |
+| 378 | [Kth Smallest Element in a Sorted Matrix](../problems/0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Binary search on the value, counting entries <= mid along a staircase; Merge the sorted rows with a min-heap, k pops | local tests only |
+| 383 | [Ransom Note](../problems/0383-ransom-note/README.md) | Easy | Count the magazine's letters, then spend them on the note; Compare the two letter counts as multisets | local tests only |

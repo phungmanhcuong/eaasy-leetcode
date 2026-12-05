@@ -1,0 +1,39 @@
+{
+  "id": 371,
+  "slug": "sum-of-two-integers",
+  "title": "Sum of Two Integers",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "xor-and-carry",
+    "twos-complement"
+  ],
+  "signature": {
+    "name": "getSum",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "name": "b",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_and_carry",
+      "name": "XOR adds without carrying; AND shifted left is the carry; repeat until no carry",
+      "time": "O(1) (at most 32 rounds)",
+      "space": "O(1)"
+    }
+  ]
+}

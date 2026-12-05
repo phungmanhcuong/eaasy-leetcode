@@ -1,0 +1,46 @@
+{
+  "id": 383,
+  "slug": "ransom-note",
+  "title": "Ransom Note",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "counting-array",
+    "multiset-containment"
+  ],
+  "signature": {
+    "name": "canConstruct",
+    "params": [
+      {
+        "name": "ransomNote",
+        "type": "string"
+      },
+      {
+        "name": "magazine",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_array",
+      "name": "Count the magazine's letters, then spend them on the note",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "counter_difference",
+      "name": "Compare the two letter counts as multisets",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

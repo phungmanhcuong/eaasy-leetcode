@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["a", "b"], "expected": false},
+    {"name": "example 2, one copy is not enough", "args": ["aa", "ab"], "expected": false},
+    {"name": "example 3", "args": ["aa", "aab"], "expected": true},
+    {"name": "same letters, other order", "args": ["abc", "cba"], "expected": true},
+    {"name": "note longer than the magazine", "args": ["aab", "ab"], "expected": false},
+    {"name": "plenty of copies", "args": ["z", "zzz"], "expected": true},
+    {"name": "every letter twice needed, once available", "args": ["abcabc", "abc"], "expected": false},
+    {"name": "long strings, one letter short", "args": ["fihjjjjei", "hjibagacbhadfaefdjaeaebgi"], "expected": false},
+    {"name": "identical", "args": ["hello", "hello"], "expected": true},
+    {"name": "last letter missing", "args": ["abcd", "abcabc"], "expected": false}
+  ]
+}
