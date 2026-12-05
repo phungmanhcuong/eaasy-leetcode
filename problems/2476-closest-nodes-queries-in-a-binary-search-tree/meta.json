@@ -1,0 +1,41 @@
+{
+  "id": 2476,
+  "slug": "closest-nodes-queries-in-a-binary-search-tree",
+  "title": "Closest Nodes Queries in a Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "inorder-then-binary-search"
+  ],
+  "signature": {
+    "name": "closestNodes",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "list<integer>",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_values",
+      "name": "An in-order walk of a BST lists its values sorted; for each query, binary search gives the largest value at most q and the smallest value at least q",
+      "time": "O(n + q log n)",
+      "space": "O(n)"
+    }
+  ]
+}

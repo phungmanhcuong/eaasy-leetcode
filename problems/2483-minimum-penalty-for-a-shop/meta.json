@@ -1,0 +1,33 @@
+{
+  "id": 2483,
+  "slug": "minimum-penalty-for-a-shop",
+  "title": "Minimum Penalty for a Shop",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "running-score-at-each-split"
+  ],
+  "signature": {
+    "name": "bestClosingTime",
+    "params": [
+      {
+        "name": "customers",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_penalty",
+      "name": "Start with closing at hour 0 (penalty = number of Y's); moving the closing hour past a Y lowers the penalty by 1, past an N raises it by 1; keep the earliest hour with the smallest penalty",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

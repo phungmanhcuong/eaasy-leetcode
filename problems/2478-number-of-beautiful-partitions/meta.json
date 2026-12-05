@@ -1,0 +1,42 @@
+{
+  "id": 2478,
+  "slug": "number-of-beautiful-partitions",
+  "title": "Number of Beautiful Partitions",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-prefix-sums-over-cut-points"
+  ],
+  "signature": {
+    "name": "beautifulPartitions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "minLength"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_point_dp",
+      "name": "A cut can only go between a non-prime digit and a prime digit; ways[j][i] = ways to cut s[:i] into j valid parts ending at cut i; it is the sum of ways[j - 1][p] over cut points p at least minLength earlier, kept as a running sum",
+      "time": "O(k * n)",
+      "space": "O(n)"
+    }
+  ]
+}

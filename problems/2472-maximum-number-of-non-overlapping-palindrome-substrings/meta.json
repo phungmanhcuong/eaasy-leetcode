@@ -1,0 +1,39 @@
+{
+  "id": 2472,
+  "slug": "maximum-number-of-non-overlapping-palindrome-substrings",
+  "title": "Maximum Number of Non-overlapping Palindrome Substrings",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-earliest-end"
+  ],
+  "signature": {
+    "name": "maxPalindromes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "short_palindromes",
+      "name": "Any palindrome of length at least k contains, in its middle, one of length k or k + 1; so only those lengths matter: scan from the left and take a palindrome of length k (or k + 1) as soon as one starts here, which also ends earliest",
+      "time": "O(n * k)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2477,
+  "slug": "minimum-fuel-cost-to-report-to-the-capital",
+  "title": "Minimum Fuel Cost to Report to the Capital",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "subtree-sizes-edge-cost"
+  ],
+  "signature": {
+    "name": "minimumFuelCost",
+    "params": [
+      {
+        "name": "roads",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "seats"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cars_per_edge",
+      "name": "Everyone in a subtree must cross the edge above it to reach the capital; they share cars, so that edge needs ceil(size / seats) litres; add this over all edges",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

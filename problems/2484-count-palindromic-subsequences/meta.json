@@ -1,0 +1,33 @@
+{
+  "id": 2484,
+  "slug": "count-palindromic-subsequences",
+  "title": "Count Palindromic Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-pairs-on-both-sides"
+  ],
+  "signature": {
+    "name": "countPalindromes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_left_and_right",
+      "name": "A palindrome of length 5 is ab?ba; for each middle position, multiply how many 'ab' subsequences are on its left by how many 'ba' are on its right, for all 100 digit pairs; keep those pair counts with running tables",
+      "time": "O(100 * n)",
+      "space": "O(100 * n)"
+    }
+  ]
+}

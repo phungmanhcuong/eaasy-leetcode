@@ -1,0 +1,33 @@
+{
+  "id": 2481,
+  "slug": "minimum-cuts-to-divide-a-circle",
+  "title": "Minimum Cuts to Divide a Circle",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "numberOfCuts",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "even_or_odd",
+      "name": "With an even number of pieces, each straight cut through the centre makes two of them: n / 2 cuts; with an odd number, every cut is a single radius: n cuts; one piece needs no cut",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

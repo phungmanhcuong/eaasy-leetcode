@@ -1,0 +1,34 @@
+{
+  "id": 2475,
+  "slug": "number-of-unequal-triplets-in-array",
+  "title": "Number of Unequal Triplets in Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "count-by-groups"
+  ],
+  "signature": {
+    "name": "unequalTriplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_left_middle_right",
+      "name": "Group equal values; walk the groups keeping how many numbers came before; a group of size c as the middle value pairs with every earlier and every later number: before * c * after",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

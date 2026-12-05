@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1902 problems solved.
+1914 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1908,3 +1908,15 @@
 | 2467 | [Most Profitable Path in a Tree](../problems/2467-most-profitable-path-in-a-tree/README.md) | Medium | Bob's route to the root is fixed: record when he reaches each node on it; then walk Alice from the root, taking the full amount where she arrives first, half where they arrive together, nothing where Bob was earlier; keep the best total at a leaf | local tests only |
 | 2468 | [Split Message Based on Limit](../problems/2468-split-message-based-on-limit/README.md) | Hard | Try part counts k = 1, 2, 3, ...: part a carries the suffix '<a/k>', so it holds limit - 3 - digits(a) - digits(k) letters; keep the running total of those capacities and stop at the first k that fits the message; then cut | local tests only |
 | 2469 | [Convert the Temperature](../problems/2469-convert-the-temperature/README.md) | Easy | Kelvin = Celsius + 273.15, Fahrenheit = Celsius * 1.80 + 32.00 | local tests only |
+| 2470 | [Number of Subarrays With LCM Equal to K](../problems/2470-number-of-subarrays-with-lcm-equal-to-k/README.md) | Medium | For each start, extend the subarray keeping its LCM; count when it equals k, and stop once the LCM no longer divides k (it can only grow) | local tests only |
+| 2471 | [Minimum Number of Operations to Sort a Binary Tree by Level](../problems/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level/README.md) | Medium | Go level by level; to sort a level with swaps, follow where each value must go: every cycle of length c needs c - 1 swaps | local tests only |
+| 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](../problems/2472-maximum-number-of-non-overlapping-palindrome-substrings/README.md) | Hard | Any palindrome of length at least k contains, in its middle, one of length k or k + 1; so only those lengths matter: scan from the left and take a palindrome of length k (or k + 1) as soon as one starts here, which also ends earliest | local tests only |
+| 2475 | [Number of Unequal Triplets in Array](../problems/2475-number-of-unequal-triplets-in-array/README.md) | Easy | Group equal values; walk the groups keeping how many numbers came before; a group of size c as the middle value pairs with every earlier and every later number: before * c * after | local tests only |
+| 2476 | [Closest Nodes Queries in a Binary Search Tree](../problems/2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium | An in-order walk of a BST lists its values sorted; for each query, binary search gives the largest value at most q and the smallest value at least q | local tests only |
+| 2477 | [Minimum Fuel Cost to Report to the Capital](../problems/2477-minimum-fuel-cost-to-report-to-the-capital/README.md) | Medium | Everyone in a subtree must cross the edge above it to reach the capital; they share cars, so that edge needs ceil(size / seats) litres; add this over all edges | local tests only |
+| 2478 | [Number of Beautiful Partitions](../problems/2478-number-of-beautiful-partitions/README.md) | Hard | A cut can only go between a non-prime digit and a prime digit; ways[j][i] = ways to cut s[:i] into j valid parts ending at cut i; it is the sum of ways[j - 1][p] over cut points p at least minLength earlier, kept as a running sum | local tests only |
+| 2481 | [Minimum Cuts to Divide a Circle](../problems/2481-minimum-cuts-to-divide-a-circle/README.md) | Easy | With an even number of pieces, each straight cut through the centre makes two of them: n / 2 cuts; with an odd number, every cut is a single radius: n cuts; one piece needs no cut | local tests only |
+| 2482 | [Difference Between Ones and Zeros in Row and Column](../problems/2482-difference-between-ones-and-zeros-in-row-and-column/README.md) | Medium | Count the 1s in each row and column; ones minus zeros for a cell is onesRow + onesCol - zerosRow - zerosCol, and zeros = length - ones | local tests only |
+| 2483 | [Minimum Penalty for a Shop](../problems/2483-minimum-penalty-for-a-shop/README.md) | Medium | Start with closing at hour 0 (penalty = number of Y's); moving the closing hour past a Y lowers the penalty by 1, past an N raises it by 1; keep the earliest hour with the smallest penalty | local tests only |
+| 2484 | [Count Palindromic Subsequences](../problems/2484-count-palindromic-subsequences/README.md) | Hard | A palindrome of length 5 is ab?ba; for each middle position, multiply how many 'ab' subsequences are on its left by how many 'ba' are on its right, for all 100 digit pairs; keep those pair counts with running tables | local tests only |
+| 2485 | [Find the Pivot Integer](../problems/2485-find-the-pivot-integer/README.md) | Easy | 1 + ... + x = x + ... + n means x^2 = n(n + 1) / 2; check whether that number is a perfect square | local tests only |

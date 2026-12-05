@@ -1,0 +1,38 @@
+{
+  "id": 2470,
+  "slug": "number-of-subarrays-with-lcm-equal-to-k",
+  "title": "Number of Subarrays With LCM Equal to K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "extend-from-each-start"
+  ],
+  "signature": {
+    "name": "subarrayLCM",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lcm_from_each_start",
+      "name": "For each start, extend the subarray keeping its LCM; count when it equals k, and stop once the LCM no longer divides k (it can only grow)",
+      "time": "O(n^2 log k)",
+      "space": "O(1)"
+    }
+  ]
+}

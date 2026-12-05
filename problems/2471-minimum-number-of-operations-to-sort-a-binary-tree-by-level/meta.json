@@ -1,0 +1,34 @@
+{
+  "id": 2471,
+  "slug": "minimum-number-of-operations-to-sort-a-binary-tree-by-level",
+  "title": "Minimum Number of Operations to Sort a Binary Tree by Level",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "min-swaps-via-cycles"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cycles_per_level",
+      "name": "Go level by level; to sort a level with swaps, follow where each value must go: every cycle of length c needs c - 1 swaps",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

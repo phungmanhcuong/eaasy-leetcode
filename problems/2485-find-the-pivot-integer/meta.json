@@ -1,0 +1,33 @@
+{
+  "id": 2485,
+  "slug": "find-the-pivot-integer",
+  "title": "Find the Pivot Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "pivotInteger",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "square_root",
+      "name": "1 + ... + x = x + ... + n means x^2 = n(n + 1) / 2; check whether that number is a perfect square",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
