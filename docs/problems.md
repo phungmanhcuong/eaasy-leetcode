@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1314 problems solved.
+1326 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1320,3 +1320,15 @@
 | 1710 | [Maximum Units on a Truck](../problems/1710-maximum-units-on-a-truck/README.md) | Easy | Load the box types with the most units per box first, until the truck is full | local tests only |
 | 1711 | [Count Good Meals](../problems/1711-count-good-meals/README.md) | Medium | For each dish, look up how many earlier dishes complete it to each power of two (up to 2^21) | local tests only |
 | 1712 | [Ways to Split Array Into Three Subarrays](../problems/1712-ways-to-split-array-into-three-subarrays/README.md) | Medium | For each end of the left part, the middle part's end must lie in a range found by two binary searches on the prefix sums | local tests only |
+| 1713 | [Minimum Operations to Make a Subsequence](../problems/1713-minimum-operations-to-make-a-subsequence/README.md) | Hard | Replace each number of arr by its position in target (skip numbers not in target); the longest common subsequence is now the longest strictly increasing subsequence, found in O(n log n) | local tests only |
+| 1716 | [Calculate Money in Leetcode Bank](../problems/1716-calculate-money-in-leetcode-bank/README.md) | Easy | On day d (0-based) the deposit is (d / 7) + (d % 7) + 1; add them up | local tests only |
+| 1717 | [Maximum Score From Removing Substrings](../problems/1717-maximum-score-from-removing-substrings/README.md) | Medium | Remove the more valuable pair ('ab' or 'ba') everywhere first with a stack, then remove the other pair from what is left | local tests only |
+| 1718 | [Construct the Lexicographically Largest Valid Sequence](../problems/1718-construct-the-lexicographically-largest-valid-sequence/README.md) | Medium | Fill the positions from left to right, always trying the largest unused number first; the first complete sequence found is the answer | local tests only |
+| 1719 | [Number Of Ways To Reconstruct A Tree](../problems/1719-number-of-ways-to-reconstruct-a-tree/README.md) | Hard | The root is linked to everyone; every other node's parent is its neighbour with the smallest degree that is at least its own; check each node's neighbours are inside its parent's; an equal degree means parent and child could swap (2 ways) | local tests only |
+| 1720 | [Decode XORed Array](../problems/1720-decode-xored-array/README.md) | Easy | Since encoded[i] = arr[i] XOR arr[i+1], each next value is arr[i] XOR encoded[i] | local tests only |
+| 1721 | [Swapping Nodes in a Linked List](../problems/1721-swapping-nodes-in-a-linked-list/README.md) | Medium | Walk to the k-th node; then move a second pointer from the head together with a runner until the runner reaches the end, which lands it on the k-th node from the end; swap the two values | local tests only |
+| 1722 | [Minimize Hamming Distance After Swap Operations](../problems/1722-minimize-hamming-distance-after-swap-operations/README.md) | Medium | Positions linked by swaps form groups whose values can be put in any order; in each group count source values and match them with target values | local tests only |
+| 1723 | [Find Minimum Time to Finish All Jobs](../problems/1723-find-minimum-time-to-finish-all-jobs/README.md) | Hard | Give jobs (largest first) to workers one by one; skip a worker whose load equals one already tried for this job, stop after trying one empty worker, and cut branches that cannot beat the best | local tests only |
+| 1725 | [Number Of Rectangles That Can Form The Largest Square](../problems/1725-number-of-rectangles-that-can-form-the-largest-square/README.md) | Easy | Each rectangle gives a square of side min(length, width); count how many reach the largest side | local tests only |
+| 1726 | [Tuple with Same Product](../problems/1726-tuple-with-same-product/README.md) | Medium | Count how many pairs give each product; two different pairs with the same product make 8 ordered tuples | local tests only |
+| 1727 | [Largest Submatrix With Rearrangements](../problems/1727-largest-submatrix-with-rearrangements/README.md) | Medium | For each row, compute how many 1s stack up in each column ending at that row; sort those heights from tallest; the i-th tallest makes a rectangle of height h times width i + 1 | local tests only |

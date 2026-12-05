@@ -1,0 +1,43 @@
+{
+  "id": 1717,
+  "slug": "maximum-score-from-removing-substrings",
+  "title": "Maximum Score From Removing Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-remove-the-better-pair-first",
+    "stack-removal"
+  ],
+  "signature": {
+    "name": "maximumGain",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "better_pair_first",
+      "name": "Remove the more valuable pair ('ab' or 'ba') everywhere first with a stack, then remove the other pair from what is left",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

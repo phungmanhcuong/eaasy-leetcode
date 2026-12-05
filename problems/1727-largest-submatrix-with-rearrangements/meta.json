@@ -1,0 +1,35 @@
+{
+  "id": 1727,
+  "slug": "largest-submatrix-with-rearrangements",
+  "title": "Largest Submatrix With Rearrangements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "column-heights-then-sort"
+  ],
+  "signature": {
+    "name": "largestSubmatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_heights",
+      "name": "For each row, compute how many 1s stack up in each column ending at that row; sort those heights from tallest; the i-th tallest makes a rectangle of height h times width i + 1",
+      "time": "O(m * n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

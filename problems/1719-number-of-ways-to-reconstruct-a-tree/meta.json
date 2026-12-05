@@ -1,0 +1,36 @@
+{
+  "id": 1719,
+  "slug": "number-of-ways-to-reconstruct-a-tree",
+  "title": "Number Of Ways To Reconstruct A Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "graph",
+    "simulation"
+  ],
+  "patterns": [
+    "parent-has-the-next-larger-neighbourhood"
+  ],
+  "signature": {
+    "name": "checkWays",
+    "params": [
+      {
+        "name": "pairs",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "degree_parents",
+      "name": "The root is linked to everyone; every other node's parent is its neighbour with the smallest degree that is at least its own; check each node's neighbours are inside its parent's; an equal degree means parent and child could swap (2 ways)",
+      "time": "O(n * m) set checks",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1726,
+  "slug": "tuple-with-same-product",
+  "title": "Tuple with Same Product",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-pairs-by-product"
+  ],
+  "signature": {
+    "name": "tupleSameProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "product_counts",
+      "name": "Count how many pairs give each product; two different pairs with the same product make 8 ordered tuples",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

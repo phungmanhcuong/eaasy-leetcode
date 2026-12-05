@@ -1,0 +1,37 @@
+{
+  "id": 1721,
+  "slug": "swapping-nodes-in-a-linked-list",
+  "title": "Swapping Nodes in a Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pointers-k-apart"
+  ],
+  "signature": {
+    "name": "swapNodes",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "find_both_and_swap",
+      "name": "Walk to the k-th node; then move a second pointer from the head together with a runner until the runner reaches the end, which lands it on the k-th node from the end; swap the two values",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

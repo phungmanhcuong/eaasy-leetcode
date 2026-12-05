@@ -1,0 +1,32 @@
+{
+  "id": 1725,
+  "slug": "number-of-rectangles-that-can-form-the-largest-square",
+  "title": "Number Of Rectangles That Can Form The Largest Square",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "count-the-maximum"
+  ],
+  "signature": {
+    "name": "countGoodRectangles",
+    "params": [
+      {
+        "name": "rectangles",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_square_count",
+      "name": "Each rectangle gives a square of side min(length, width); count how many reach the largest side",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1718,
+  "slug": "construct-the-lexicographically-largest-valid-sequence",
+  "title": "Construct the Lexicographically Largest Valid Sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking-largest-first"
+  ],
+  "signature": {
+    "name": "constructDistancedSequence",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_largest_first",
+      "name": "Fill the positions from left to right, always trying the largest unused number first; the first complete sequence found is the answer",
+      "time": "exponential in the worst case, fast for n <= 20",
+      "space": "O(n)"
+    }
+  ]
+}

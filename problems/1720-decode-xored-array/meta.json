@@ -1,0 +1,37 @@
+{
+  "id": 1720,
+  "slug": "decode-xored-array",
+  "title": "Decode XORed Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "undo-xor"
+  ],
+  "signature": {
+    "name": "decode",
+    "params": [
+      {
+        "name": "encoded",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "first"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_forward",
+      "name": "Since encoded[i] = arr[i] XOR arr[i+1], each next value is arr[i] XOR encoded[i]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

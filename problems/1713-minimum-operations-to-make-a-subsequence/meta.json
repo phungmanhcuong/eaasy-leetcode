@@ -1,0 +1,40 @@
+{
+  "id": 1713,
+  "slug": "minimum-operations-to-make-a-subsequence",
+  "title": "Minimum Operations to Make a Subsequence",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "greedy",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "lcs-becomes-lis-with-distinct-values"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "positions_then_lis",
+      "name": "Replace each number of arr by its position in target (skip numbers not in target); the longest common subsequence is now the longest strictly increasing subsequence, found in O(n log n)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

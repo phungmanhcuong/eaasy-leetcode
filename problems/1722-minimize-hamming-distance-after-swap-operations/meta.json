@@ -1,0 +1,42 @@
+{
+  "id": 1722,
+  "slug": "minimize-hamming-distance-after-swap-operations",
+  "title": "Minimize Hamming Distance After Swap Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "union-find"
+  ],
+  "patterns": [
+    "union-find-groups-can-be-rearranged"
+  ],
+  "signature": {
+    "name": "minimumHammingDistance",
+    "params": [
+      {
+        "name": "source",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      },
+      {
+        "type": "integer[][]",
+        "name": "allowedSwaps"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_then_match",
+      "name": "Positions linked by swaps form groups whose values can be put in any order; in each group count source values and match them with target values",
+      "time": "O((n + swaps) α(n))",
+      "space": "O(n)"
+    }
+  ]
+}

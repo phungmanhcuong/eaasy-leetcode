@@ -1,0 +1,32 @@
+{
+  "id": 1716,
+  "slug": "calculate-money-in-leetcode-bank",
+  "title": "Calculate Money in Leetcode Bank",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "simulate-days"
+  ],
+  "signature": {
+    "name": "totalMoney",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "day_by_day",
+      "name": "On day d (0-based) the deposit is (d / 7) + (d % 7) + 1; add them up",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
