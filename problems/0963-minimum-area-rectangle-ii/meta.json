@@ -1,0 +1,43 @@
+{
+  "id": 963,
+  "slug": "minimum-area-rectangle-ii",
+  "title": "Minimum Area Rectangle II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "diagonals-with-equal-midpoint-and-length",
+    "right-angle-by-dot-product",
+    "geometry-with-integer-arithmetic"
+  ],
+  "signature": {
+    "name": "minAreaFreeRect",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_diagonals",
+      "name": "Group point pairs by (midpoint, squared length): two pairs in the same group are the diagonals of a rectangle",
+      "time": "O(n^2) pairs, O(n^3) worst case",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "right_angle_corner",
+      "name": "For every corner and two other points forming a right angle there, look up the fourth corner",
+      "time": "O(n^3)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[6, 0, 8, 2, 1, 5]], "expected": 4},
+    {"name": "example 2", "args": [[9, 8, 1, 0, 1, 9, 4, 0, 4, 1]], "expected": 7},
+    {"name": "strictly decreasing: no ramp", "args": [[5, 4, 3, 2, 1]], "expected": 0},
+    {"name": "increasing: the whole array", "args": [[1, 2, 3, 4]], "expected": 3},
+    {"name": "equal values form a ramp", "args": [[3, 3]], "expected": 1},
+    {"name": "two elements, no ramp", "args": [[2, 1]], "expected": 0},
+    {"name": "the best ramp starts after the first element", "args": [[9, 1, 5, 6, 0, 2]], "expected": 4},
+    {"name": "all equal", "args": [[7, 7, 7, 7]], "expected": 3},
+    {"name": "ends decide", "args": [[2, 9, 9, 9, 1, 2]], "expected": 5}
+  ]
+}

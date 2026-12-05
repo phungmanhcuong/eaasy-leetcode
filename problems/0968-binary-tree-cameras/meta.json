@@ -1,0 +1,44 @@
+{
+  "id": 968,
+  "slug": "binary-tree-cameras",
+  "title": "Binary Tree Cameras",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "greedy-from-the-leaves",
+    "post-order-with-three-states",
+    "tree-dp"
+  ],
+  "signature": {
+    "name": "minCameraCover",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_post_order",
+      "name": "Post-order with three states: a node gets a camera exactly when one of its children is still uncovered",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "tree_dp_three_costs",
+      "name": "Tree DP with three costs per node: camera here, covered without a camera, or waiting to be covered by the parent",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

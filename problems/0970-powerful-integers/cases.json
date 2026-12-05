@@ -1,0 +1,14 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [2, 3, 10], "expected": [2, 3, 4, 5, 7, 9, 10]},
+    {"name": "example 2", "args": [3, 5, 15], "expected": [2, 4, 6, 8, 10, 14]},
+    {"name": "both bases one", "args": [1, 1, 10], "expected": [2]},
+    {"name": "bound below two", "args": [2, 3, 1], "expected": []},
+    {"name": "bound zero", "args": [1, 1, 0], "expected": []},
+    {"name": "one base is one", "args": [1, 2, 10], "expected": [2, 3, 5, 9]},
+    {"name": "the other base is one", "args": [3, 1, 30], "expected": [2, 4, 10, 28]},
+    {"name": "equal bases: duplicates removed", "args": [2, 2, 10], "expected": [2, 3, 4, 5, 6, 8, 9, 10]},
+    {"name": "bound two", "args": [2, 3, 2], "expected": [2]}
+  ]
+}

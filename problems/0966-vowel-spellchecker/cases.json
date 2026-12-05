@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["KiTe", "kite", "hare", "Hare"], ["kite", "Kite", "KiTe", "Hare", "HARE", "Hear", "hear", "keti", "keet", "keto"]], "expected": ["kite", "KiTe", "KiTe", "Hare", "hare", "", "", "KiTe", "", "KiTe"]},
+    {"name": "example 2", "args": [["yellow"], ["YellOw"]], "expected": ["yellow"]},
+    {"name": "exact match beats an earlier case-insensitive match", "args": [["Apple", "apple"], ["apple"]], "expected": ["apple"]},
+    {"name": "case-insensitive match returns the first word", "args": [["Apple", "APPLE"], ["aPPle"]], "expected": ["Apple"]},
+    {"name": "vowel error returns the first word", "args": [["bat", "bit", "but"], ["bet", "BOT"]], "expected": ["bat", "bat"]},
+    {"name": "capitalisation beats a vowel match", "args": [["hallo", "Hello"], ["hello"]], "expected": ["Hello"]},
+    {"name": "consonants must match", "args": [["cat"], ["cot", "cab", "ca"]], "expected": ["cat", "", ""]},
+    {"name": "y is not a vowel", "args": [["sky"], ["ski", "SKY"]], "expected": ["", "sky"]}
+  ]
+}

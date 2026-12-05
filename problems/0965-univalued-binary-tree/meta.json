@@ -1,0 +1,35 @@
+{
+  "id": 965,
+  "slug": "univalued-binary-tree",
+  "title": "Univalued Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-traversal-with-one-comparison"
+  ],
+  "signature": {
+    "name": "isUnivalTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_with_root",
+      "name": "Traverse the tree and compare every value with the root's",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

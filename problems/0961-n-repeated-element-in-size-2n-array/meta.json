@@ -1,0 +1,42 @@
+{
+  "id": 961,
+  "slug": "n-repeated-element-in-size-2n-array",
+  "title": "N-Repeated Element in Size 2N Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "pigeonhole-principle"
+  ],
+  "patterns": [
+    "first-duplicate",
+    "pigeonhole-on-short-windows",
+    "hash-set"
+  ],
+  "signature": {
+    "name": "repeatedNTimes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_seen_twice",
+      "name": "Return the first value seen twice (hash set)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "nearby_equal_pair",
+      "name": "The repeated value must occur twice within some window of four consecutive positions",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

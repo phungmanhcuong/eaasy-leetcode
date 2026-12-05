@@ -1,0 +1,38 @@
+{
+  "id": 969,
+  "slug": "pancake-sorting",
+  "title": "Pancake Sorting",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "selection-sort-with-prefix-reversals",
+    "place-the-largest-first",
+    "constructive"
+  ],
+  "signature": {
+    "name": "pancakeSort",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "largest_to_the_end",
+      "name": "For each size from n down to 2: flip the maximum to the front, then flip it to its final position",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

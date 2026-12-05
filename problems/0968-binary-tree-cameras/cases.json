@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[0, 0, null, 0, 0]], "expected": 1},
+    {"name": "example 2", "args": [[0, 0, null, 0, null, 0, null, null, 0]], "expected": 2},
+    {"name": "one node", "args": [[0]], "expected": 1},
+    {"name": "root with two leaves", "args": [[0, 0, 0]], "expected": 1},
+    {"name": "a chain of two", "args": [[0, 0]], "expected": 1},
+    {"name": "a chain of four", "args": [[0, 0, null, 0, null, 0]], "expected": 2},
+    {"name": "perfect tree of seven", "args": [[0, 0, 0, 0, 0, 0, 0]], "expected": 2},
+    {"name": "a chain of three", "args": [[0, 0, null, 0]], "expected": 1},
+    {"name": "leaves at different depths", "args": [[0, 0, 0, null, null, 0, null, 0]], "expected": 2},
+    {"name": "a chain of seven", "args": [[0, 0, null, 0, null, 0, null, 0, null, 0, null, 0]], "expected": 3}
+  ]
+}

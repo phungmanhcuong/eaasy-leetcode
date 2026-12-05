@@ -1,0 +1,43 @@
+{
+  "id": 962,
+  "slug": "maximum-width-ramp",
+  "title": "Maximum Width Ramp",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "decreasing-stack-of-left-candidates",
+    "scan-from-the-right",
+    "sort-indices-by-value"
+  ],
+  "signature": {
+    "name": "maxWidthRamp",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "candidates_stack",
+      "name": "Left candidates are the prefix minima (a decreasing stack); scan j from the right and pop every candidate it satisfies",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_indices",
+      "name": "Sort the indices by value; sweeping them, the best partner of each index is the smallest index seen so far",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

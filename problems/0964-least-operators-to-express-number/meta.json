@@ -1,0 +1,46 @@
+{
+  "id": 964,
+  "slug": "least-operators-to-express-number",
+  "title": "Least Operators to Express Number",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "base-x-digits-with-carry-choice",
+    "round-down-or-round-up-per-digit",
+    "digit-dp-with-two-states"
+  ],
+  "signature": {
+    "name": "leastOpsExpressTarget",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp_two_states",
+      "name": "Process the base-x digits from the lowest: each digit is paid directly or by overshooting and borrowing from the next power",
+      "time": "O(log_x target)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Memoised recursion on (power index, remaining quotient) with the same two choices",
+      "time": "O(log_x target)",
+      "space": "O(log_x target)"
+    }
+  ]
+}

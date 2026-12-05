@@ -1,0 +1,14 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [[[1, 2], [2, 1], [1, 0], [0, 1]]], "expected": 2.0},
+    {"name": "example 2", "args": [[[0, 1], [2, 1], [1, 1], [1, 0], [2, 0]]], "expected": 1.0},
+    {"name": "example 3: no rectangle", "args": [[[0, 3], [1, 2], [3, 1], [1, 3], [2, 1]]], "expected": 0.0},
+    {"name": "axis-parallel unit square", "args": [[[0, 0], [0, 1], [1, 0], [1, 1]]], "expected": 1.0},
+    {"name": "three points", "args": [[[0, 0], [1, 1], [2, 0]]], "expected": 0.0},
+    {"name": "a parallelogram is not a rectangle", "args": [[[0, 0], [2, 0], [3, 1], [1, 1]]], "expected": 0.0},
+    {"name": "tilted rectangle 1 by 2 (scaled)", "args": [[[0, 0], [1, 1], [-2, 2], [-1, 3]]], "expected": 4.0},
+    {"name": "the smaller of two", "args": [[[0, 0], [0, 3], [4, 0], [4, 3], [1, 2], [2, 1], [1, 0], [0, 1]]], "expected": 2.0},
+    {"name": "collinear points", "args": [[[0, 0], [1, 1], [2, 2], [3, 3]]], "expected": 0.0}
+  ]
+}

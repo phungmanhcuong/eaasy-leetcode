@@ -1,0 +1,40 @@
+{
+  "id": 966,
+  "slug": "vowel-spellchecker",
+  "title": "Vowel Spellchecker",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "several-canonical-keys-in-priority-order",
+    "first-occurrence-wins",
+    "hash-maps"
+  ],
+  "signature": {
+    "name": "spellchecker",
+    "params": [
+      {
+        "name": "wordlist",
+        "type": "string[]"
+      },
+      {
+        "name": "queries",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_level_lookup",
+      "name": "Three dictionaries: exact words, lower-cased words, and words with vowels masked; query them in that order",
+      "time": "O(total letters)",
+      "space": "O(total letters)"
+    }
+  ]
+}

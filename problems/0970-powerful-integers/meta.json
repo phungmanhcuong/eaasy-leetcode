@@ -1,0 +1,44 @@
+{
+  "id": 970,
+  "slug": "powerful-integers",
+  "title": "Powerful Integers",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "enumerate-powers-under-a-bound",
+    "base-one-special-case",
+    "set-for-duplicates"
+  ],
+  "signature": {
+    "name": "powerfulIntegers",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "name": "y",
+        "type": "integer"
+      },
+      {
+        "name": "bound",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "enumerate_powers",
+      "name": "Enumerate the powers of x and of y up to the bound and collect the sums in a set",
+      "time": "O(log^2 bound)",
+      "space": "O(log^2 bound)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-771 problems solved.
+781 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -777,3 +777,13 @@
 | 958 | [Check Completeness of a Binary Tree](../problems/0958-check-completeness-of-a-binary-tree/README.md) | Medium | Level order including missing children: once a gap is seen, no further node may appear; Number the nodes like a heap (children 2i and 2i + 1); the tree is complete iff the largest index equals the node count | local tests only |
 | 959 | [Regions Cut By Slashes](../problems/0959-regions-cut-by-slashes/README.md) | Medium | Split every cell into four triangles; union them according to the character, and with the neighbouring cells; count components; Draw each cell as 3 x 3 pixels with the slash as a wall, then count connected regions of free pixels | local tests only |
 | 960 | [Delete Columns to Make Sorted III](../problems/0960-delete-columns-to-make-sorted-iii/README.md) | Hard | Longest chain of columns such that every row is non-decreasing along the chain; delete the rest | local tests only |
+| 961 | [N-Repeated Element in Size 2N Array](../problems/0961-n-repeated-element-in-size-2n-array/README.md) | Easy | Return the first value seen twice (hash set); The repeated value must occur twice within some window of four consecutive positions | local tests only |
+| 962 | [Maximum Width Ramp](../problems/0962-maximum-width-ramp/README.md) | Medium | Left candidates are the prefix minima (a decreasing stack); scan j from the right and pop every candidate it satisfies; Sort the indices by value; sweeping them, the best partner of each index is the smallest index seen so far | local tests only |
+| 963 | [Minimum Area Rectangle II](../problems/0963-minimum-area-rectangle-ii/README.md) | Medium | Group point pairs by (midpoint, squared length): two pairs in the same group are the diagonals of a rectangle; For every corner and two other points forming a right angle there, look up the fourth corner | local tests only |
+| 964 | [Least Operators to Express Number](../problems/0964-least-operators-to-express-number/README.md) | Hard | Process the base-x digits from the lowest: each digit is paid directly or by overshooting and borrowing from the next power; Memoised recursion on (power index, remaining quotient) with the same two choices | local tests only |
+| 965 | [Univalued Binary Tree](../problems/0965-univalued-binary-tree/README.md) | Easy | Traverse the tree and compare every value with the root's | local tests only |
+| 966 | [Vowel Spellchecker](../problems/0966-vowel-spellchecker/README.md) | Medium | Three dictionaries: exact words, lower-cased words, and words with vowels masked; query them in that order | local tests only |
+| 967 | [Numbers With Same Consecutive Differences](../problems/0967-numbers-with-same-consecutive-differences/README.md) | Medium | Start from the digits 1-9 and append last + k and last - k, n - 1 times | local tests only |
+| 968 | [Binary Tree Cameras](../problems/0968-binary-tree-cameras/README.md) | Hard | Post-order with three states: a node gets a camera exactly when one of its children is still uncovered; Tree DP with three costs per node: camera here, covered without a camera, or waiting to be covered by the parent | local tests only |
+| 969 | [Pancake Sorting](../problems/0969-pancake-sorting/README.md) | Medium | For each size from n down to 2: flip the maximum to the front, then flip it to its final position | local tests only |
+| 970 | [Powerful Integers](../problems/0970-powerful-integers/README.md) | Medium | Enumerate the powers of x and of y up to the bound and collect the sums in a set | local tests only |

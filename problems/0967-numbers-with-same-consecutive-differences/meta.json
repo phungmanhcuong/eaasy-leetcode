@@ -1,0 +1,39 @@
+{
+  "id": 967,
+  "slug": "numbers-with-same-consecutive-differences",
+  "title": "Numbers With Same Consecutive Differences",
+  "difficulty": "Medium",
+  "topics": [
+    "backtracking",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "build-numbers-digit-by-digit",
+    "bfs-over-partial-numbers",
+    "avoid-duplicates-when-k-is-zero"
+  ],
+  "signature": {
+    "name": "numsSameConsecDiff",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "extend_digit_by_digit",
+      "name": "Start from the digits 1-9 and append last + k and last - k, n - 1 times",
+      "time": "O(2^n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

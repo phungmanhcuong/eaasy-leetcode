@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [3, 7], "expected": [181, 292, 707, 818, 929]},
+    {"name": "example 2", "args": [2, 1], "expected": [10, 12, 21, 23, 32, 34, 43, 45, 54, 56, 65, 67, 76, 78, 87, 89, 98]},
+    {"name": "difference zero: no duplicates", "args": [2, 0], "expected": [11, 22, 33, 44, 55, 66, 77, 88, 99]},
+    {"name": "difference nine", "args": [2, 9], "expected": [90]},
+    {"name": "three digits, difference nine", "args": [3, 9], "expected": [909]},
+    {"name": "difference five", "args": [2, 5], "expected": [16, 27, 38, 49, 50, 61, 72, 83, 94]},
+    {"name": "three digits, difference zero", "args": [3, 0], "expected": [111, 222, 333, 444, 555, 666, 777, 888, 999]},
+    {"name": "three digits, difference eight", "args": [3, 8], "expected": [191, 808, 919]}
+  ]
+}
