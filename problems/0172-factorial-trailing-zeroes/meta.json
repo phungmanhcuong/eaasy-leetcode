@@ -1,0 +1,39 @@
+{
+  "id": 172,
+  "slug": "factorial-trailing-zeroes",
+  "title": "Factorial Trailing Zeroes",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math-prime-factors",
+    "legendre-formula"
+  ],
+  "signature": {
+    "name": "trailingZeroes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_fives",
+      "name": "Count the factors of 5 in 1..n: n/5 + n/25 + n/125 + ...",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "per_number",
+      "name": "Add the factors of 5 of every multiple of 5",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

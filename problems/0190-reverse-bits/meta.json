@@ -1,0 +1,42 @@
+{
+  "id": 190,
+  "slug": "reverse-bits",
+  "title": "Reverse Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "divide-and-conquer",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "divide-and-conquer-on-bits",
+    "lookup-table"
+  ],
+  "signature": {
+    "name": "reverseBits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "bit_by_bit",
+      "name": "Move the bits across one at a time",
+      "time": "O(32)",
+      "space": "O(1)"
+    },
+    {
+      "file": "swap_halves",
+      "name": "Swap halves, quarters, ... with masks (5 steps)",
+      "time": "O(log 32)",
+      "space": "O(1)"
+    }
+  ]
+}

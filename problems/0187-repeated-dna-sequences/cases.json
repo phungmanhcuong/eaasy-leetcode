@@ -1,0 +1,14 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT"], "expected": ["AAAAACCCCC", "CCCCCAAAAA"]},
+    {"name": "example 2, overlapping repeats", "args": ["AAAAAAAAAAAAA"], "expected": ["AAAAAAAAAA"]},
+    {"name": "shorter than 10", "args": ["ACGT"], "expected": []},
+    {"name": "exactly 10", "args": ["ACGTACGTAC"], "expected": []},
+    {"name": "eleven equal letters: two overlapping windows", "args": ["AAAAAAAAAAA"], "expected": ["AAAAAAAAAA"]},
+    {"name": "no repeats", "args": ["ACGTACGTTGCATGCAACGG"], "expected": []},
+    {"name": "three occurrences are reported once", "args": ["ACGTACGTACACGTACGTACACGTACGTAC"], "expected": ["ACGTACGTAC", "CGTACGTACA", "GTACGTACAC", "TACGTACACG", "ACGTACACGT", "CGTACACGTA", "GTACACGTAC", "TACACGTACG", "ACACGTACGT", "CACGTACGTA"]},
+    {"name": "repeat at the very end", "args": ["GGGGGGGGGGTTGGGGGGGGGG"], "expected": ["GGGGGGGGGG"]},
+    {"name": "all four letters", "args": ["TTTTTTTTTTACGTTTTTTTTTT"], "expected": ["TTTTTTTTTT"]}
+  ]
+}

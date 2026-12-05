@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1], "expected": "A"},
+    {"name": "example 2", "args": [28], "expected": "AB"},
+    {"name": "example 3", "args": [701], "expected": "ZY"},
+    {"name": "last single letter", "args": [26], "expected": "Z"},
+    {"name": "first double letter", "args": [27], "expected": "AA"},
+    {"name": "AZ", "args": [52], "expected": "AZ"},
+    {"name": "BA", "args": [53], "expected": "BA"},
+    {"name": "ZZ", "args": [702], "expected": "ZZ"},
+    {"name": "AAA", "args": [703], "expected": "AAA"},
+    {"name": "largest int", "args": [2147483647], "expected": "FXSHRXW"},
+    {"name": "multiple of 26 in the middle", "args": [676], "expected": "YZ"},
+    {"name": "ZZZ", "args": [18278], "expected": "ZZZ"}
+  ]
+}

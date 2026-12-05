@@ -1,0 +1,51 @@
+{
+  "id": 169,
+  "slug": "majority-element",
+  "title": "Majority Element",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "sorting",
+    "counting",
+    "boyer-moore-majority-vote-algorithm"
+  ],
+  "patterns": [
+    "boyer-moore-voting",
+    "hash-map-counts",
+    "majority"
+  ],
+  "signature": {
+    "name": "majorityElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "boyer_moore",
+      "name": "Boyer-Moore voting: cancel pairs of different values",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_map",
+      "name": "Count with a hash map",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_middle",
+      "name": "Sort and take the middle",
+      "time": "O(n log n)",
+      "space": "O(1) to O(n)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 188,
+  "slug": "best-time-to-buy-and-sell-stock-iv",
+  "title": "Best Time to Buy and Sell Stock IV",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "state-machine-dp",
+    "bounded-transactions"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "k_states",
+      "name": "2k running states: buy[j], sell[j] for each transaction",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "dp_days_transactions",
+      "name": "Table profit[t][day] with a running best 'buy' value",
+      "time": "O(n * k)",
+      "space": "O(n)"
+    }
+  ]
+}

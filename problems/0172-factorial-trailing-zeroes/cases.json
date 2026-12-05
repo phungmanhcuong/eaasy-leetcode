@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3], "expected": 0},
+    {"name": "example 2", "args": [5], "expected": 1},
+    {"name": "example 3", "args": [0], "expected": 0},
+    {"name": "four", "args": [4], "expected": 0},
+    {"name": "ten", "args": [10], "expected": 2},
+    {"name": "just below 25", "args": [24], "expected": 4},
+    {"name": "25 adds two at once", "args": [25], "expected": 6},
+    {"name": "hundred", "args": [100], "expected": 24},
+    {"name": "125 adds three at once", "args": [125], "expected": 31},
+    {"name": "thousand", "args": [1000], "expected": 249},
+    {"name": "the limit", "args": [10000], "expected": 2499},
+    {"name": "one", "args": [1], "expected": 0}
+  ]
+}

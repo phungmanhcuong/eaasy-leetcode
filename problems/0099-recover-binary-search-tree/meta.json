@@ -1,0 +1,47 @@
+{
+  "id": 99,
+  "slug": "recover-binary-search-tree",
+  "title": "Recover Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-traversal",
+    "bst-invariant",
+    "inorder-with-previous",
+    "morris-traversal"
+  ],
+  "signature": {
+    "name": "recoverTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_two_drops",
+      "name": "Inorder walk: find the one or two places where the order drops",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "morris",
+      "name": "The same with Morris traversal",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

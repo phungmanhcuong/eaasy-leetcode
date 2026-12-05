@@ -1,0 +1,42 @@
+{
+  "id": 174,
+  "slug": "dungeon-game",
+  "title": "Dungeon Game",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp",
+    "backward-dp",
+    "minimax-along-path"
+  ],
+  "signature": {
+    "name": "calculateMinimumHP",
+    "params": [
+      {
+        "name": "dungeon",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_from_the_end",
+      "name": "Health needed to enter each cell, filled from the princess backwards",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "binary_search_health",
+      "name": "Binary search on the starting health with a forward feasibility check",
+      "time": "O(m * n * log(answer))",
+      "space": "O(n)"
+    }
+  ]
+}

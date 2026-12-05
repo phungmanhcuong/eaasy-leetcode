@@ -1,0 +1,53 @@
+{
+  "id": 200,
+  "slug": "number-of-islands",
+  "title": "Number of Islands",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-flood-fill",
+    "connected-components",
+    "union-find",
+    "bfs",
+    "dfs"
+  ],
+  "signature": {
+    "name": "numIslands",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "flood_fill_stack",
+      "name": "Flood fill with an explicit stack, sinking each island",
+      "time": "O(m * n)",
+      "space": "O(m * n) worst case"
+    },
+    {
+      "file": "bfs",
+      "name": "Breadth-first flood fill",
+      "time": "O(m * n)",
+      "space": "O(min(m, n)) queue"
+    },
+    {
+      "file": "union_find",
+      "name": "Union-find over land cells",
+      "time": "O(m * n * alpha)",
+      "space": "O(m * n)"
+    }
+  ]
+}

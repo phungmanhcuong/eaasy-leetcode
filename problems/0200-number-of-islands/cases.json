@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["1","1","1","1","0"],["1","1","0","1","0"],["1","1","0","0","0"],["0","0","0","0","0"]]], "expected": 1},
+    {"name": "example 2", "args": [[["1","1","0","0","0"],["1","1","0","0","0"],["0","0","1","0","0"],["0","0","0","1","1"]]], "expected": 3},
+    {"name": "one land cell", "args": [[["1"]]], "expected": 1},
+    {"name": "one water cell", "args": [[["0"]]], "expected": 0},
+    {"name": "all water", "args": [[["0","0"],["0","0"]]], "expected": 0},
+    {"name": "all land", "args": [[["1","1"],["1","1"]]], "expected": 1},
+    {"name": "diagonal cells are separate islands", "args": [[["1","0"],["0","1"]]], "expected": 2},
+    {"name": "checkerboard", "args": [[["1","0","1"],["0","1","0"],["1","0","1"]]], "expected": 5},
+    {"name": "a ring with a lake", "args": [[["1","1","1"],["1","0","1"],["1","1","1"]]], "expected": 1},
+    {"name": "single row", "args": [[["1","0","1","1","0","1"]]], "expected": 3},
+    {"name": "single column", "args": [[["1"],["1"],["0"],["1"]]], "expected": 2},
+    {"name": "snake", "args": [[["1","1","1","1"],["0","0","0","1"],["1","1","0","1"],["1","0","0","1"],["1","1","1","1"]]], "expected": 1},
+    {"name": "two islands that almost touch", "args": [[["1","1","0","1","1"],["1","0","0","0","1"],["1","1","0","1","1"]]], "expected": 2}
+  ]
+}

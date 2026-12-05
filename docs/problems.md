@@ -2,7 +2,7 @@
 
 # Problems by number
 
-154 problems solved.
+169 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -104,6 +104,7 @@
 | 96 | [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) | Medium | Count by root: the Catalan recurrence; Closed form with a running product | local tests only |
 | 97 | [Interleaving String](../problems/0097-interleaving-string/README.md) | Medium | Table over (letters used from s1, letters used from s2), one row kept; Recursion with memo | local tests only |
 | 98 | [Validate Binary Search Tree](../problems/0098-validate-binary-search-tree/README.md) | Medium | Pass the allowed value range down the tree; Inorder walk must be strictly increasing | local tests only |
+| 99 | [Recover Binary Search Tree](../problems/0099-recover-binary-search-tree/README.md) | Medium | Inorder walk: find the one or two places where the order drops; The same with Morris traversal | local tests only |
 | 100 | [Same Tree](../problems/0100-same-tree/README.md) | Easy | Recursion on both trees together; Loop with a stack of node pairs | local tests only |
 | 101 | [Symmetric Tree](../problems/0101-symmetric-tree/README.md) | Easy | Recursion on mirrored pairs; Loop with a queue of mirrored pairs | local tests only |
 | 102 | [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) | Medium | Breadth-first with a queue, one level per loop pass; Depth-first, carrying the depth | local tests only |
@@ -159,4 +160,18 @@
 | 165 | [Compare Version Numbers](../problems/0165-compare-version-numbers/README.md) | Medium | Split on dots, compare part by part (missing parts count as 0); Parse both strings in step, without splitting | local tests only |
 | 166 | [Fraction to Recurring Decimal](../problems/0166-fraction-to-recurring-decimal/README.md) | Medium | Long division, remembering where each remainder first appeared | local tests only |
 | 167 | [Two Sum II - Input Array Is Sorted](../problems/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Two pointers from both ends; For each number, binary search for its partner | local tests only |
+| 168 | [Excel Sheet Column Title](../problems/0168-excel-sheet-column-title/README.md) | Easy | Repeated division by 26 after subtracting 1; Recursion: the title of the higher part, then the last letter | local tests only |
+| 169 | [Majority Element](../problems/0169-majority-element/README.md) | Easy | Boyer-Moore voting: cancel pairs of different values; Count with a hash map; Sort and take the middle | local tests only |
+| 171 | [Excel Sheet Column Number](../problems/0171-excel-sheet-column-number/README.md) | Easy | Left to right: result * 26 + letter value; Right to left with growing powers of 26 | local tests only |
+| 172 | [Factorial Trailing Zeroes](../problems/0172-factorial-trailing-zeroes/README.md) | Medium | Count the factors of 5 in 1..n: n/5 + n/25 + n/125 + ...; Add the factors of 5 of every multiple of 5 | local tests only |
+| 173 | [Binary Search Tree Iterator](../problems/0173-binary-search-tree-iterator/README.md) | Medium | Controlled inorder: a stack of the left spine; Flatten the tree into an array up front | local tests only |
+| 174 | [Dungeon Game](../problems/0174-dungeon-game/README.md) | Hard | Health needed to enter each cell, filled from the princess backwards; Binary search on the starting health with a forward feasibility check | local tests only |
+| 179 | [Largest Number](../problems/0179-largest-number/README.md) | Medium | Sort the numbers as strings by comparing a+b with b+a | local tests only |
+| 187 | [Repeated DNA Sequences](../problems/0187-repeated-dna-sequences/README.md) | Medium | Rolling 20-bit code of the window (2 bits per letter); Hash set of the 10-letter substrings | local tests only |
+| 188 | [Best Time to Buy and Sell Stock IV](../problems/0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | 2k running states: buy[j], sell[j] for each transaction; Table profit[t][day] with a running best 'buy' value | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |
+| 190 | [Reverse Bits](../problems/0190-reverse-bits/README.md) | Easy | Move the bits across one at a time; Swap halves, quarters, ... with masks (5 steps) | local tests only |
+| 191 | [Number of 1 Bits](../problems/0191-number-of-1-bits/README.md) | Easy | Clear the lowest set bit until nothing is left; Test each of the 32 bits; Add neighbouring fields in parallel (5 steps) | local tests only |
+| 198 | [House Robber](../problems/0198-house-robber/README.md) | Medium | Best loot up to each house, two rolling values; Recursion from each house with memo | local tests only |
+| 199 | [Binary Tree Right Side View](../problems/0199-binary-tree-right-side-view/README.md) | Medium | Breadth-first: the last node of each level; Depth-first, right child first: the first node seen at each depth | local tests only |
+| 200 | [Number of Islands](../problems/0200-number-of-islands/README.md) | Medium | Flood fill with an explicit stack, sinking each island; Breadth-first flood fill; Union-find over land cells | local tests only |

@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["A"], "expected": 1},
+    {"name": "example 2", "args": ["AB"], "expected": 28},
+    {"name": "example 3", "args": ["ZY"], "expected": 701},
+    {"name": "last single letter", "args": ["Z"], "expected": 26},
+    {"name": "first double letter", "args": ["AA"], "expected": 27},
+    {"name": "AZ", "args": ["AZ"], "expected": 52},
+    {"name": "BA", "args": ["BA"], "expected": 53},
+    {"name": "ZZ", "args": ["ZZ"], "expected": 702},
+    {"name": "AAA", "args": ["AAA"], "expected": 703},
+    {"name": "largest allowed title", "args": ["FXSHRXW"], "expected": 2147483647},
+    {"name": "ZZZ", "args": ["ZZZ"], "expected": 18278}
+  ]
+}

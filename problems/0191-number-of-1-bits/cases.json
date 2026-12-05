@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [11], "expected": 3},
+    {"name": "example 2", "args": [128], "expected": 1},
+    {"name": "example 3", "args": [2147483645], "expected": 30},
+    {"name": "one", "args": [1], "expected": 1},
+    {"name": "largest int: 31 ones", "args": [2147483647], "expected": 31},
+    {"name": "power of two", "args": [1073741824], "expected": 1},
+    {"name": "alternating bits", "args": [1431655765], "expected": 16},
+    {"name": "low byte full", "args": [255], "expected": 8},
+    {"name": "two bits far apart", "args": [1073741825], "expected": 2},
+    {"name": "seven", "args": [7], "expected": 3}
+  ]
+}

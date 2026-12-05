@@ -1,0 +1,40 @@
+{
+  "id": 171,
+  "slug": "excel-sheet-column-number",
+  "title": "Excel Sheet Column Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "base-conversion",
+    "horner-rule"
+  ],
+  "signature": {
+    "name": "titleToNumber",
+    "params": [
+      {
+        "name": "columnTitle",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "horner",
+      "name": "Left to right: result * 26 + letter value",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "powers_from_right",
+      "name": "Right to left with growing powers of 26",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

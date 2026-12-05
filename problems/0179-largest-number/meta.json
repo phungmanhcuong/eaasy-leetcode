@@ -1,0 +1,36 @@
+{
+  "id": 179,
+  "slug": "largest-number",
+  "title": "Largest Number",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "custom-sort-comparator",
+    "greedy-by-pairwise-order"
+  ],
+  "signature": {
+    "name": "largestNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_concatenation",
+      "name": "Sort the numbers as strings by comparing a+b with b+a",
+      "time": "O(n log n) comparisons of short strings",
+      "space": "O(n)"
+    }
+  ]
+}

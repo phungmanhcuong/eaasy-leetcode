@@ -1,0 +1,48 @@
+{
+  "id": 191,
+  "slug": "number-of-1-bits",
+  "title": "Number of 1 Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "divide-and-conquer",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "clear-lowest-set-bit",
+    "population-count"
+  ],
+  "signature": {
+    "name": "hammingWeight",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "clear_lowest_bit",
+      "name": "Clear the lowest set bit until nothing is left",
+      "time": "O(number of set bits)",
+      "space": "O(1)"
+    },
+    {
+      "file": "check_each_bit",
+      "name": "Test each of the 32 bits",
+      "time": "O(32)",
+      "space": "O(1)"
+    },
+    {
+      "file": "parallel_count",
+      "name": "Add neighbouring fields in parallel (5 steps)",
+      "time": "O(log 32)",
+      "space": "O(1)"
+    }
+  ]
+}

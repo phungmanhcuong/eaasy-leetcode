@@ -1,0 +1,40 @@
+{
+  "id": 168,
+  "slug": "excel-sheet-column-title",
+  "title": "Excel Sheet Column Title",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "base-conversion",
+    "bijective-numeration"
+  ],
+  "signature": {
+    "name": "convertToTitle",
+    "params": [
+      {
+        "name": "columnNumber",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Repeated division by 26 after subtracting 1",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: the title of the higher part, then the last letter",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

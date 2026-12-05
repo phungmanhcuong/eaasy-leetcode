@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[10, 2]], "expected": "210"},
+    {"name": "example 2", "args": [[3, 30, 34, 5, 9]], "expected": "9534330"},
+    {"name": "one number", "args": [[1]], "expected": "1"},
+    {"name": "all zeros give a single 0", "args": [[0, 0, 0]], "expected": "0"},
+    {"name": "single zero", "args": [[0]], "expected": "0"},
+    {"name": "zero among others goes last", "args": [[0, 1, 10]], "expected": "1100"},
+    {"name": "prefix cases: 12 before 121", "args": [[121, 12]], "expected": "12121"},
+    {"name": "prefix cases: 9 before 98, 98 before 989?", "args": [[9, 98, 989]], "expected": "998998"},
+    {"name": "equal numbers", "args": [[5, 5, 5]], "expected": "555"},
+    {"name": "a number that is a repeat of another", "args": [[432, 43243]], "expected": "43243432"},
+    {"name": "large values", "args": [[999999998, 999999997, 999999999]], "expected": "999999999999999998999999997"},
+    {"name": "824 and 8247", "args": [[824, 8247]], "expected": "8248247"},
+    {"name": "mixed lengths", "args": [[1, 20, 23, 4, 8]], "expected": "8423201"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [43261596], "expected": 964176192},
+    {"name": "example 2", "args": [2147483644], "expected": 1073741822},
+    {"name": "zero", "args": [0], "expected": 0},
+    {"name": "lowest bit set: becomes the highest bit", "args": [1], "expected": 2147483648},
+    {"name": "two", "args": [2], "expected": 1073741824},
+    {"name": "bit 30 set: becomes bit 1", "args": [1073741824], "expected": 2},
+    {"name": "a palindrome in binary", "args": [2147483649], "expected": 2147483649},
+    {"name": "all ones", "args": [4294967295], "expected": 4294967295},
+    {"name": "high bit only", "args": [2147483648], "expected": 1},
+    {"name": "alternating bits", "args": [1431655765], "expected": 2863311530},
+    {"name": "largest even below 2^31", "args": [2147483646], "expected": 2147483646},
+    {"name": "low byte", "args": [255], "expected": 4278190080}
+  ]
+}

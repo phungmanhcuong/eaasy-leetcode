@@ -1,0 +1,44 @@
+{
+  "id": 199,
+  "slug": "binary-tree-right-side-view",
+  "title": "Binary Tree Right Side View",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-by-level",
+    "dfs-with-depth",
+    "tree-traversal"
+  ],
+  "signature": {
+    "name": "rightSideView",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_last_of_level",
+      "name": "Breadth-first: the last node of each level",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_right_first",
+      "name": "Depth-first, right child first: the first node seen at each depth",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

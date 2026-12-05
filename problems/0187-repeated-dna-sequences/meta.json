@@ -1,0 +1,48 @@
+{
+  "id": 187,
+  "slug": "repeated-dna-sequences",
+  "title": "Repeated DNA Sequences",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "sliding-window",
+    "rolling-hash",
+    "hash-function",
+    "z-algorithm",
+    "boyer-moore-string-search-algorithm"
+  ],
+  "patterns": [
+    "sliding-window-fixed",
+    "hash-set-seen",
+    "rolling-hash",
+    "bit-packing"
+  ],
+  "signature": {
+    "name": "findRepeatedDnaSequences",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_window",
+      "name": "Rolling 20-bit code of the window (2 bits per letter)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "substring_set",
+      "name": "Hash set of the 10-letter substrings",
+      "time": "O(n * 10)",
+      "space": "O(n * 10)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 198,
+  "slug": "house-robber",
+  "title": "House Robber",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp",
+    "take-or-skip",
+    "rolling-variables"
+  ],
+  "signature": {
+    "name": "rob",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_variables",
+      "name": "Best loot up to each house, two rolling values",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion from each house with memo",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
