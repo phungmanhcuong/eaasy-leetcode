@@ -1,0 +1,37 @@
+{
+  "id": 3146,
+  "slug": "permutation-difference-between-two-strings",
+  "title": "Permutation Difference between Two Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "positions-map"
+  ],
+  "signature": {
+    "name": "findPermutationDifference",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "position_gaps",
+      "name": "Record where each letter sits in s; add up how far it moved in t",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 3144,
+  "slug": "minimum-substring-partition-of-equal-character-frequency",
+  "title": "Minimum Substring Partition of Equal Character Frequency",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "counting"
+  ],
+  "patterns": [
+    "dp-over-prefixes"
+  ],
+  "signature": {
+    "name": "minimumSubstringsInPartition",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balanced_dp",
+      "name": "best[i] = fewest pieces for the first i letters; for each end i, grow the last piece to the left, keeping letter counts; the piece is balanced when (biggest count) x (different letters) equals its length",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2365 problems solved.
+2377 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2371,3 +2371,15 @@
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](../problems/3137-minimum-number-of-operations-to-make-word-k-periodic/README.md) | Medium | Cut the word into blocks of length k; keep the most common block and replace every other block with it | local tests only |
 | 3138 | [Minimum Length of Anagram Concatenation](../problems/3138-minimum-length-of-anagram-concatenation/README.md) | Medium | The base string's length must divide n; try each divisor from small to large and check that every block of that length has the same letter counts as the first block | local tests only |
 | 3139 | [Minimum Cost to Equalize Array](../problems/3139-minimum-cost-to-equalize-array/README.md) | Hard | If a pair costs no less than two singles, use singles only; otherwise try every final value T from max to 2 * max: pair up the needed +1s as much as possible (the biggest gap limits pairing) and pay singles for the rest | local tests only |
+| 3142 | [Check if Grid Satisfies Conditions](../problems/3142-check-if-grid-satisfies-conditions/README.md) | Easy | Check every cell: it must equal the cell below it and differ from the cell to its right | local tests only |
+| 3143 | [Maximum Points Inside the Square](../problems/3143-maximum-points-inside-the-square/README.md) | Medium | A point fits a square of half-size r when max(|x|, |y|) <= r; for each tag, the square must stop before its second-closest point; take the smallest such limit over all tags and count the points strictly inside it | local tests only |
+| 3144 | [Minimum Substring Partition of Equal Character Frequency](../problems/3144-minimum-substring-partition-of-equal-character-frequency/README.md) | Medium | best[i] = fewest pieces for the first i letters; for each end i, grow the last piece to the left, keeping letter counts; the piece is balanced when (biggest count) x (different letters) equals its length | local tests only |
+| 3145 | [Find Products of Elements of Big Array](../problems/3145-find-products-of-elements-of-big-array/README.md) | Hard | Every element is a power of two, so a product is 2 to the sum of exponents; with per-bit counting, find how many numbers fit in the first N elements (binary search) and the sum of their exponents; add the low bits of the next number for the leftover elements | local tests only |
+| 3146 | [Permutation Difference between Two Strings](../problems/3146-permutation-difference-between-two-strings/README.md) | Easy | Record where each letter sits in s; add up how far it moved in t | local tests only |
+| 3147 | [Taking Maximum Energy From the Mystic Dungeon](../problems/3147-taking-maximum-energy-from-the-mystic-dungeon/README.md) | Medium | Starting at i you collect energy[i], energy[i + k], ... to the end; compute these sums from the back with gain[i] = energy[i] + gain[i + k], and take the best start | local tests only |
+| 3148 | [Maximum Difference Score in a Grid](../problems/3148-maximum-difference-score-in-a-grid/README.md) | Medium | A chain of moves scores (end value) - (start value), so only the start and end matter; for each end cell, the best start is the smallest value up and to the left of it (not the cell itself); keep a running 2D minimum | local tests only |
+| 3149 | [Find the Minimum Cost Array Permutation](../problems/3149-find-the-minimum-cost-array-permutation/README.md) | Hard | The score is a cycle, so the order can always start at 0 (that is also the smallest start); cost(mask, last) = cheapest way to finish; then rebuild the order, always taking the smallest next number that still reaches the best cost | local tests only |
+| 3151 | [Special Array I](../problems/3151-special-array-i/README.md) | Easy | Every two neighbours must have different parity (one even, one odd) | local tests only |
+| 3152 | [Special Array II](../problems/3152-special-array-ii/README.md) | Medium | Count, for each position, how many bad neighbour pairs (same parity) come before it; a range is special when it contains no bad pair, which is one subtraction | local tests only |
+| 3153 | [Sum of Digit Differences of All Pairs](../problems/3153-sum-of-digit-differences-of-all-pairs/README.md) | Medium | Handle each digit position on its own: count how many numbers have each digit there; pairs that differ there are all pairs minus pairs with the same digit | local tests only |
+| 3154 | [Find Number of Ways to Reach the K-th Stair](../problems/3154-find-number-of-ways-to-reach-the-k-th-stair/README.md) | Hard | After j up-jumps you have climbed 2^j - 1; so the number of down-steps is d = 2^j - k, and they can go in any of the j + 1 gaps, at most one per gap: C(j + 1, d) ways; add over j | local tests only |

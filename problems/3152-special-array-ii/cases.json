@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 4, 1, 2, 6], [[0, 4]]], "expected": [false]},
+    {"name": "example 2", "args": [[4, 3, 1, 6], [[0, 2], [2, 3]]], "expected": [false, true]},
+    {"name": "single number range", "args": [[2, 2], [[1, 1]]], "expected": [true]}
+  ]
+}

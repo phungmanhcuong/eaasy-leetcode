@@ -1,0 +1,32 @@
+{
+  "id": 3151,
+  "slug": "special-array-i",
+  "title": "Special Array I",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "compare-neighbours"
+  ],
+  "signature": {
+    "name": "isArraySpecial",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_check",
+      "name": "Every two neighbours must have different parity (one even, one odd)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

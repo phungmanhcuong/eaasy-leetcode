@@ -1,0 +1,35 @@
+{
+  "id": 3149,
+  "slug": "find-the-minimum-cost-array-permutation",
+  "title": "Find the Minimum Cost Array Permutation",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-with-rebuild"
+  ],
+  "signature": {
+    "name": "findPermutation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_dp",
+      "name": "The score is a cycle, so the order can always start at 0 (that is also the smallest start); cost(mask, last) = cheapest way to finish; then rebuild the order, always taking the smallest next number that still reaches the best cost",
+      "time": "O(2^n * n^2)",
+      "space": "O(2^n * n)"
+    }
+  ]
+}

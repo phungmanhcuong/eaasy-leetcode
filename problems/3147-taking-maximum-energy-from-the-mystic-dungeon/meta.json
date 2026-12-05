@@ -1,0 +1,38 @@
+{
+  "id": 3147,
+  "slug": "taking-maximum-energy-from-the-mystic-dungeon",
+  "title": "Taking Maximum Energy From the Mystic Dungeon",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-from-the-back"
+  ],
+  "signature": {
+    "name": "maximumEnergy",
+    "params": [
+      {
+        "name": "energy",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jump_sums",
+      "name": "Starting at i you collect energy[i], energy[i + k], ... to the end; compute these sums from the back with gain[i] = energy[i] + gain[i + k], and take the best start",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

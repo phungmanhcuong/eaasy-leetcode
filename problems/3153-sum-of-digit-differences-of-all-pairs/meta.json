@@ -1,0 +1,35 @@
+{
+  "id": 3153,
+  "slug": "sum-of-digit-differences-of-all-pairs",
+  "title": "Sum of Digit Differences of All Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "count-per-digit-position"
+  ],
+  "signature": {
+    "name": "sumDigitDifferences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_position",
+      "name": "Handle each digit position on its own: count how many numbers have each digit there; pairs that differ there are all pairs minus pairs with the same digit",
+      "time": "O(n * d)",
+      "space": "O(10)"
+    }
+  ]
+}

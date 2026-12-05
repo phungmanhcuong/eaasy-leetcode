@@ -1,0 +1,36 @@
+{
+  "id": 3154,
+  "slug": "find-number-of-ways-to-reach-the-k-th-stair",
+  "title": "Find Number of Ways to Reach the K-th Stair",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "memoization",
+    "combinatorics"
+  ],
+  "patterns": [
+    "count-by-number-of-jumps"
+  ],
+  "signature": {
+    "name": "waysToReachStair",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jumps_and_downs",
+      "name": "After j up-jumps you have climbed 2^j - 1; so the number of down-steps is d = 2^j - k, and they can go in any of the j + 1 gaps, at most one per gap: C(j + 1, d) ways; add over j",
+      "time": "O(log k)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3145,
+  "slug": "find-products-of-elements-of-big-array",
+  "title": "Find Products of Elements of Big Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-bits-up-to-n"
+  ],
+  "signature": {
+    "name": "findProductsOfElements",
+    "params": [
+      {
+        "name": "queries",
+        "type": "long[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "exponent_prefix",
+      "name": "Every element is a power of two, so a product is 2 to the sum of exponents; with per-bit counting, find how many numbers fit in the first N elements (binary search) and the sum of their exponents; add the low bits of the next number for the leftover elements",
+      "time": "O(q * 50^2)",
+      "space": "O(1)"
+    }
+  ]
+}

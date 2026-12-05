@@ -1,0 +1,40 @@
+{
+  "id": 3143,
+  "slug": "maximum-points-inside-the-square",
+  "title": "Maximum Points Inside the Square",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "second-closest-per-tag"
+  ],
+  "signature": {
+    "name": "maxPointsInsideSquare",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "second_closest",
+      "name": "A point fits a square of half-size r when max(|x|, |y|) <= r; for each tag, the square must stop before its second-closest point; take the smallest such limit over all tags and count the points strictly inside it",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

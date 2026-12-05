@@ -1,0 +1,33 @@
+{
+  "id": 3142,
+  "slug": "check-if-grid-satisfies-conditions",
+  "title": "Check if Grid Satisfies Conditions",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "check-neighbours"
+  ],
+  "signature": {
+    "name": "satisfiesConditions",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_cells",
+      "name": "Check every cell: it must equal the cell below it and differ from the cell to its right",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

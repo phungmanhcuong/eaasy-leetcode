@@ -1,0 +1,34 @@
+{
+  "id": 3148,
+  "slug": "maximum-difference-score-in-a-grid",
+  "title": "Maximum Difference Score in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "prefix-minimum-2d"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "grid",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_start_before",
+      "name": "A chain of moves scores (end value) - (start value), so only the start and end matter; for each end cell, the best start is the smallest value up and to the left of it (not the cell itself); keep a running 2D minimum",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
