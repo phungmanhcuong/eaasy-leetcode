@@ -1,0 +1,33 @@
+{
+  "id": 2951,
+  "slug": "find-the-peaks",
+  "title": "Find the Peaks",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "compare-neighbours"
+  ],
+  "signature": {
+    "name": "findPeaks",
+    "params": [
+      {
+        "name": "mountain",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_neighbours",
+      "name": "A peak is strictly bigger than both neighbours; the first and last numbers are never peaks",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

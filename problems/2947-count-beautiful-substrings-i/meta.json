@@ -1,0 +1,41 @@
+{
+  "id": 2947,
+  "slug": "count-beautiful-substrings-i",
+  "title": "Count Beautiful Substrings I",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "enumeration",
+    "number-theory",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "grow-subarrays"
+  ],
+  "signature": {
+    "name": "beautifulSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_substrings",
+      "name": "Fix the start, grow the end, and count vowels and consonants as you go; count the substrings with equal counts and (vowels * consonants) % k == 0",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

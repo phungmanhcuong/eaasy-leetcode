@@ -1,0 +1,34 @@
+{
+  "id": 2938,
+  "slug": "separate-black-and-white-balls",
+  "title": "Separate Black and White Balls",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "count-crossings"
+  ],
+  "signature": {
+    "name": "minimumSteps",
+    "params": [
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_ones_before",
+      "name": "Each 0 must swap past every 1 that is to its left; walk once, counting the 1s seen, and add that count at every 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2940,
+  "slug": "find-building-where-alice-and-bob-can-meet",
+  "title": "Find Building Where Alice and Bob Can Meet",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "stack",
+    "binary-indexed-tree",
+    "segment-tree",
+    "heap-priority-queue",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "offline-queries-with-a-heap"
+  ],
+  "signature": {
+    "name": "leftmostBuildingQueries",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "waiting_heap",
+      "name": "Easy cases first: same building, or the right one is already taller; otherwise the meeting point is the first building to the right of b that is taller than both; walk left to right with a min-heap of waiting queries keyed by the height they need",
+      "time": "O((n + q) log q)",
+      "space": "O(q)"
+    }
+  ]
+}

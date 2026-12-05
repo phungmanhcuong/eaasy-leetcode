@@ -1,0 +1,38 @@
+{
+  "id": 2952,
+  "slug": "minimum-number-of-coins-to-be-added",
+  "title": "Minimum Number of Coins to be Added",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-reachable-range"
+  ],
+  "signature": {
+    "name": "minimumAddedCoins",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_reach",
+      "name": "Sort the coins; if every sum 1..reach can be made, a coin up to reach + 1 extends that to reach + coin; when the next coin is too big, add the coin reach + 1 (the biggest useful one)",
+      "time": "O(n log n + log target)",
+      "space": "O(1)"
+    }
+  ]
+}

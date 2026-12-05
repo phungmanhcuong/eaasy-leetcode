@@ -1,0 +1,39 @@
+{
+  "id": 2946,
+  "slug": "matrix-similarity-after-cyclic-shifts",
+  "title": "Matrix Similarity After Cyclic Shifts",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "rotation-check"
+  ],
+  "signature": {
+    "name": "areSimilar",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotate_check",
+      "name": "Shifting a row left or right by k gives the same row exactly when the row equals itself rotated by k; check every row",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

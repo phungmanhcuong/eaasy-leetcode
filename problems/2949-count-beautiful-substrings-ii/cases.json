@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "baeyh",
+        2
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "abba",
+        1
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "bcdf",
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "name": "k is a square",
+      "args": [
+        "abababab",
+        4
+      ],
+      "expected": 6
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2939,
+  "slug": "maximum-xor-product",
+  "title": "Maximum Xor Product",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "greedy-bits-balance"
+  ],
+  "signature": {
+    "name": "maximumXorProduct",
+    "params": [
+      {
+        "name": "a",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_bits",
+      "name": "Bits from n upwards cannot change; for each lower bit from the top: if a and b agree, set it to 1 in both; if they differ, one of them gets a 1, so give it to the one that is smaller so far (a fixed sum is best split evenly)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

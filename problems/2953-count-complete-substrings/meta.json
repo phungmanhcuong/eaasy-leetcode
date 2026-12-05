@@ -1,0 +1,38 @@
+{
+  "id": 2953,
+  "slug": "count-complete-substrings",
+  "title": "Count Complete Substrings",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-window-per-letter-count"
+  ],
+  "signature": {
+    "name": "countCompleteSubstrings",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "windows_by_letter_count",
+      "name": "Cut the word wherever neighbours differ by more than 2; inside a piece, a complete substring with d different letters has length exactly d * k; for each d from 1 to 26 slide a window of that length and check that every letter in it appears exactly k times",
+      "time": "O(26 * 26 * n)",
+      "space": "O(26)"
+    }
+  ]
+}

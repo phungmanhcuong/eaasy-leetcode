@@ -1,0 +1,37 @@
+{
+  "id": 2942,
+  "slug": "find-words-containing-character",
+  "title": "Find Words Containing Character",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "filter"
+  ],
+  "signature": {
+    "name": "findWordsContaining",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "character",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contains_letter",
+      "name": "Return the indexes of the words that contain the letter",
+      "time": "O(total length)",
+      "space": "O(n)"
+    }
+  ]
+}

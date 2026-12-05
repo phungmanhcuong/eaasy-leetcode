@@ -1,0 +1,40 @@
+{
+  "id": 2949,
+  "slug": "count-beautiful-substrings-ii",
+  "title": "Count Beautiful Substrings II",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "number-theory",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-key-counting"
+  ],
+  "signature": {
+    "name": "beautifulSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_and_position",
+      "name": "v * v must be divisible by k, which means v is a multiple of the smallest m with m * m % k == 0; so a good substring has equal vowels and consonants and a length that is a multiple of 2m; count pairs of prefixes with the same (balance, index mod 2m)",
+      "time": "O(n + sqrt(k))",
+      "space": "O(n)"
+    }
+  ]
+}

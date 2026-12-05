@@ -1,0 +1,39 @@
+{
+  "id": 2945,
+  "slug": "find-maximum-non-decreasing-array-length",
+  "title": "Find Maximum Non-decreasing Array Length",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "stack",
+    "queue",
+    "monotonic-stack",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "dp-with-monotonic-queue"
+  ],
+  "signature": {
+    "name": "findMaximumLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_queue",
+      "name": "With prefix sums, the last piece ending at i can start after j when its sum pre[i] - pre[j] is at least the piece before it (last[j]); take the largest such j (it gives the most pieces and the smallest last piece); a monotonic queue on pre[j] + last[j] finds it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

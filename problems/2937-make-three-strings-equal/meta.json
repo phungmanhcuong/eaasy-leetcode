@@ -1,0 +1,40 @@
+{
+  "id": 2937,
+  "slug": "make-three-strings-equal",
+  "title": "Make Three Strings Equal",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "common-prefix"
+  ],
+  "signature": {
+    "name": "findMinimumOperations",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      },
+      {
+        "type": "string",
+        "name": "s3"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "common_prefix",
+      "name": "Deleting from the right keeps a prefix, so the strings can only meet on their common prefix; keep the longest one and delete the rest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

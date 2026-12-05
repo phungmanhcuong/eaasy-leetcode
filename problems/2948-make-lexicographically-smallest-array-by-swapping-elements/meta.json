@@ -1,0 +1,38 @@
+{
+  "id": 2948,
+  "slug": "make-lexicographically-smallest-array-by-swapping-elements",
+  "title": "Make Lexicographically Smallest Array by Swapping Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "union-find",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-group-close-values"
+  ],
+  "signature": {
+    "name": "lexicographicallySmallestArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_groups",
+      "name": "Values that are within limit of each other (directly or through a chain) can be swapped into any order; sort the values, cut them into groups where the gap to the next is above limit, and put each group's values into that group's positions in sorted order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

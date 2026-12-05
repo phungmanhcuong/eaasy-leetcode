@@ -1,0 +1,36 @@
+{
+  "id": 2944,
+  "slug": "minimum-number-of-coins-for-fruits",
+  "title": "Minimum Number of Coins for Fruits",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "queue",
+    "heap-priority-queue",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "dp-from-the-back"
+  ],
+  "signature": {
+    "name": "minimumCoins",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "back_dp",
+      "name": "cost[i] = cheapest way to get fruits i..n when fruit i is bought; buying fruit i (1-based) makes the next i fruits free, so the next fruit we must pay for is somewhere in i+1 .. 2i+1",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

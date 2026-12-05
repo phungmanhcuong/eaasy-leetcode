@@ -1,0 +1,45 @@
+{
+  "id": 2943,
+  "slug": "maximize-area-of-square-hole-in-grid",
+  "title": "Maximize Area of Square Hole in Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "longest-run-of-consecutive"
+  ],
+  "signature": {
+    "name": "maximizeSquareHoleArea",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer[]",
+        "name": "hBars"
+      },
+      {
+        "type": "integer[]",
+        "name": "vBars"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_runs",
+      "name": "Removing r bars in a row makes a gap of r + 1; find the longest run of consecutive bar numbers in each direction; the square's side is the smaller gap",
+      "time": "O(h log h + v log v)",
+      "space": "O(1)"
+    }
+  ]
+}
