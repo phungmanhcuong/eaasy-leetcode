@@ -1,0 +1,37 @@
+{
+  "id": 3904,
+  "slug": "smallest-stable-index-ii",
+  "title": "Smallest Stable Index II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-max-suffix-min"
+  ],
+  "signature": {
+    "name": "firstStableIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_and_suffix",
+      "name": "Compute the largest number up to each index and the smallest number from each index on; return the first index where the difference is at most k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

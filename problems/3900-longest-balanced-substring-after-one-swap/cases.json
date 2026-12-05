@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "100001"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "111"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "already balanced",
+      "args": [
+        "0101"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "swap helps a long run",
+      "args": [
+        "11011100100"
+      ],
+      "expected": 10
+    }
+  ]
+}

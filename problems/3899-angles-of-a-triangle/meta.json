@@ -1,0 +1,34 @@
+{
+  "id": 3899,
+  "slug": "angles-of-a-triangle",
+  "title": "Angles of a Triangle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "geometry"
+  ],
+  "signature": {
+    "name": "internalAngles",
+    "params": [
+      {
+        "name": "sides",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "law_of_cosines",
+      "name": "The sides form a triangle when each is shorter than the other two together; then each angle comes from the law of cosines, converted to degrees and sorted",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

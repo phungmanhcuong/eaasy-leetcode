@@ -1,0 +1,43 @@
+{
+  "id": 3901,
+  "slug": "good-subsequence-queries",
+  "title": "Good Subsequence Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "segment-tree",
+    "number-theory"
+  ],
+  "patterns": [
+    "segment-tree-gcd"
+  ],
+  "signature": {
+    "name": "countGoodSubseq",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "p"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_tree",
+      "name": "Only multiples of p can be used, and the gcd of a subset is a multiple of the gcd of all multiples; so a good subsequence exists when that gcd is exactly p and either some number is not a multiple, or (all are) a subset of size below n reaches p, which always holds for n >= 8 and is checked directly for smaller n; a gcd segment tree handles the updates",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3897,
+  "slug": "maximum-value-of-concatenated-binary-segments",
+  "title": "Maximum Value of Concatenated Binary Segments",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-exchange-argument"
+  ],
+  "signature": {
+    "name": "maxValue",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums0"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "order_segments",
+      "name": "Put the all-ones segments first; then order the others by more ones first, and on a tie fewer zeros first (swapping two neighbours in any other order makes the string smaller); build the value mod 10^9 + 7 with fast powers of 2",
+      "time": "O(n log n + n log L)",
+      "space": "O(n)"
+    }
+  ]
+}

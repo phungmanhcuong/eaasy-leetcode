@@ -1,0 +1,34 @@
+{
+  "id": 3898,
+  "slug": "find-the-degree-of-each-vertex",
+  "title": "Find the Degree of Each Vertex",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "graph",
+    "matrix"
+  ],
+  "patterns": [
+    "matrix-sums"
+  ],
+  "signature": {
+    "name": "findDegrees",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_sums",
+      "name": "A vertex's degree is the number of 1s in its row",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

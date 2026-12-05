@@ -1,0 +1,9 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [[3, 4, 5]], "expected": [36.86989764584402, 53.13010235415598, 90.0]},
+    {"name": "example 2", "args": [[2, 4, 2]], "expected": []},
+    {"name": "equilateral", "args": [[7, 7, 7]], "expected": [60.0, 60.0, 60.0]},
+    {"name": "far too long", "args": [[1, 1, 1000]], "expected": []}
+  ]
+}

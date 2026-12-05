@@ -1,0 +1,34 @@
+{
+  "id": 3900,
+  "slug": "longest-balanced-substring-after-one-swap",
+  "title": "Longest Balanced Substring After One Swap",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-balance-with-position-lists"
+  ],
+  "signature": {
+    "name": "longestBalanced",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_balance",
+      "name": "Count +1 for a '1' and -1 for a '0'; a balanced substring has equal prefix values at its ends; one swap with a character outside fixes a substring whose balance is +2 (if a '0' is left outside) or -2 (if a '1' is left outside), which caps its length; for each end, binary-search the earliest start with the needed prefix value within that cap",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2968 problems solved.
+2976 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2974,3 +2974,11 @@
 | 3894 | [Traffic Signal Color](../problems/3894-traffic-signal-color/README.md) | Easy | Check the three rules in order and fall back to Invalid | local tests only |
 | 3895 | [Count Digit Appearances](../problems/3895-count-digit-appearances/README.md) | Medium | Peel off each number's digits with % 10 and count the ones equal to digit | local tests only |
 | 3896 | [Minimum Operations to Transform Array into Alternating Prime](../problems/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Medium | Mark primes up to a bit above 10^5 with a sieve; an even index moves up to the next prime; an odd index that holds a prime moves up to the next non-prime (one step, except 2 which needs two) | local tests only |
+| 3897 | [Maximum Value of Concatenated Binary Segments](../problems/3897-maximum-value-of-concatenated-binary-segments/README.md) | Hard | Put the all-ones segments first; then order the others by more ones first, and on a tie fewer zeros first (swapping two neighbours in any other order makes the string smaller); build the value mod 10^9 + 7 with fast powers of 2 | local tests only |
+| 3898 | [Find the Degree of Each Vertex](../problems/3898-find-the-degree-of-each-vertex/README.md) | Easy | A vertex's degree is the number of 1s in its row | local tests only |
+| 3899 | [Angles of a Triangle](../problems/3899-angles-of-a-triangle/README.md) | Medium | The sides form a triangle when each is shorter than the other two together; then each angle comes from the law of cosines, converted to degrees and sorted | local tests only |
+| 3900 | [Longest Balanced Substring After One Swap](../problems/3900-longest-balanced-substring-after-one-swap/README.md) | Medium | Count +1 for a '1' and -1 for a '0'; a balanced substring has equal prefix values at its ends; one swap with a character outside fixes a substring whose balance is +2 (if a '0' is left outside) or -2 (if a '1' is left outside), which caps its length; for each end, binary-search the earliest start with the needed prefix value within that cap | local tests only |
+| 3901 | [Good Subsequence Queries](../problems/3901-good-subsequence-queries/README.md) | Hard | Only multiples of p can be used, and the gcd of a subset is a multiple of the gcd of all multiples; so a good subsequence exists when that gcd is exactly p and either some number is not a multiple, or (all are) a subset of size below n reaches p, which always holds for n >= 8 and is checked directly for smaller n; a gcd segment tree handles the updates | local tests only |
+| 3903 | [Smallest Stable Index I](../problems/3903-smallest-stable-index-i/README.md) | Easy | Compute the largest number up to each index and the smallest number from each index on; return the first index where the difference is at most k | local tests only |
+| 3904 | [Smallest Stable Index II](../problems/3904-smallest-stable-index-ii/README.md) | Medium | Compute the largest number up to each index and the smallest number from each index on; return the first index where the difference is at most k | local tests only |
+| 3905 | [Multi Source Flood Fill](../problems/3905-multi-source-flood-fill/README.md) | Medium | Spread from all sources at once, one BFS level at a time; collect every uncoloured cell reached in a level with the largest colour that reaches it, and colour them only after the whole level is done | local tests only |

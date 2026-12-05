@@ -1,0 +1,42 @@
+{
+  "id": 3905,
+  "slug": "multi-source-flood-fill",
+  "title": "Multi Source Flood Fill",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-bfs"
+  ],
+  "signature": {
+    "name": "colorGrid",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer[][]",
+        "name": "sources"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_by_level",
+      "name": "Spread from all sources at once, one BFS level at a time; collect every uncoloured cell reached in a level with the largest colour that reaches it, and colour them only after the whole level is done",
+      "time": "O(n * m)",
+      "space": "O(n * m)"
+    }
+  ]
+}
