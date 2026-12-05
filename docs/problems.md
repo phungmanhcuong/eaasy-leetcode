@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1290 problems solved.
+1302 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1296,3 +1296,15 @@
 | 1678 | [Goal Parser Interpretation](../problems/1678-goal-parser-interpretation/README.md) | Easy | Replace '()' with 'o' and '(al)' with 'al' | local tests only |
 | 1679 | [Max Number of K-Sum Pairs](../problems/1679-max-number-of-k-sum-pairs/README.md) | Medium | Walk the numbers; if a waiting partner k - x exists, pair them; otherwise wait | local tests only |
 | 1680 | [Concatenation of Consecutive Binary Numbers](../problems/1680-concatenation-of-consecutive-binary-numbers/README.md) | Medium | Go from 1 to n: shift the result left by the bit length of i and add i, keeping it modulo 10^9 + 7 | local tests only |
+| 1681 | [Minimum Incompatibility](../problems/1681-minimum-incompatibility/README.md) | Hard | Precompute the cost of every valid group (right size, no repeated value); dp[used] = cheapest way to fill groups with those numbers; the next group always contains the lowest unused number | local tests only |
+| 1684 | [Count the Number of Consistent Strings](../problems/1684-count-the-number-of-consistent-strings/README.md) | Easy | Put the allowed letters in a set; count words whose letters are all in it | local tests only |
+| 1685 | [Sum of Absolute Differences in a Sorted Array](../problems/1685-sum-of-absolute-differences-in-a-sorted-array/README.md) | Medium | In sorted order, numbers to the left are smaller and to the right larger; with prefix sums, the distance sum at i is (i * x - left sum) + (right sum - (n - 1 - i) * x) | local tests only |
+| 1686 | [Stone Game VI](../problems/1686-stone-game-vi/README.md) | Medium | Taking a stone gives you your value and denies the other player theirs, so both players take stones in order of alice + bob value | local tests only |
+| 1687 | [Delivering Boxes from Storage to Ports](../problems/1687-delivering-boxes-from-storage-to-ports/README.md) | Hard | dp[i] = fewest trips to deliver the first i boxes; the last ship load is boxes j+1..i and costs 2 + port changes inside it; a monotonic deque keeps the best j inside the box and weight limits | local tests only |
+| 1688 | [Count of Matches in Tournament](../problems/1688-count-of-matches-in-tournament/README.md) | Easy | Every match knocks out exactly one team and all but the winner are knocked out, so there are n - 1 matches | local tests only |
+| 1689 | [Partitioning Into Minimum Number Of Deci-Binary Numbers](../problems/1689-partitioning-into-minimum-number-of-deci-binary-numbers/README.md) | Medium | Each deci-binary number adds at most 1 to each digit, so the largest digit is how many are needed, and that many is always enough | local tests only |
+| 1690 | [Stone Game VII](../problems/1690-stone-game-vii/README.md) | Medium | best[i][j] = largest (my score - opponent's score) on stones i..j: remove the left stone (score = sum of i+1..j) or the right one (sum of i..j-1), minus the opponent's best on what is left | local tests only |
+| 1691 | [Maximum Height by Stacking Cuboids ](../problems/1691-maximum-height-by-stacking-cuboids/README.md) | Hard | Turn each cuboid so its largest side is the height (sort its sides), then sort the cuboids; a stack is a chain where every side fits, found with a longest-increasing-subsequence DP on heights | local tests only |
+| 1694 | [Reformat Phone Number](../problems/1694-reformat-phone-number/README.md) | Easy | Keep only the digits; take blocks of 3 while more than 4 digits remain; finish with 2 + 2 for four digits, or one block of 2 or 3 | local tests only |
+| 1695 | [Maximum Erasure Value](../problems/1695-maximum-erasure-value/README.md) | Medium | Grow a window to the right; when a value repeats, shrink from the left until it is unique again; track the largest window sum | local tests only |
+| 1696 | [Jump Game VI](../problems/1696-jump-game-vi/README.md) | Medium | best[i] = nums[i] + the best of the previous k positions; a decreasing deque gives that maximum in O(1) | local tests only |

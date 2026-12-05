@@ -1,0 +1,34 @@
+{
+  "id": 1685,
+  "slug": "sum-of-absolute-differences-in-a-sorted-array",
+  "title": "Sum of Absolute Differences in a Sorted Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-on-sorted-data"
+  ],
+  "signature": {
+    "name": "getSumAbsoluteDifferences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_and_right_sums",
+      "name": "In sorted order, numbers to the left are smaller and to the right larger; with prefix sums, the distance sum at i is (i * x - left sum) + (right sum - (n - 1 - i) * x)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

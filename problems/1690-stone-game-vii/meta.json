@@ -1,0 +1,38 @@
+{
+  "id": 1690,
+  "slug": "stone-game-vii",
+  "title": "Stone Game VII",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "minimax-algorithm",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-dp-on-intervals",
+    "score-difference"
+  ],
+  "signature": {
+    "name": "stoneGameVII",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_difference",
+      "name": "best[i][j] = largest (my score - opponent's score) on stones i..j: remove the left stone (score = sum of i+1..j) or the right one (sum of i..j-1), minus the opponent's best on what is left",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

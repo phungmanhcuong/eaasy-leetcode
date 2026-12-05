@@ -1,0 +1,32 @@
+{
+  "id": 1694,
+  "slug": "reformat-phone-number",
+  "title": "Reformat Phone Number",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "group-digits-with-a-special-ending"
+  ],
+  "signature": {
+    "name": "reformatNumber",
+    "params": [
+      {
+        "name": "number",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_of_three",
+      "name": "Keep only the digits; take blocks of 3 while more than 4 digits remain; finish with 2 + 2 for four digits, or one block of 2 or 3",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

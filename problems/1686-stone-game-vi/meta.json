@@ -1,0 +1,43 @@
+{
+  "id": 1686,
+  "slug": "stone-game-vi",
+  "title": "Stone Game VI",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "minimax-algorithm",
+    "sorting",
+    "heap-priority-queue",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "greedy-by-combined-value"
+  ],
+  "signature": {
+    "name": "stoneGameVI",
+    "params": [
+      {
+        "name": "aliceValues",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "bobValues"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_sum",
+      "name": "Taking a stone gives you your value and denies the other player theirs, so both players take stones in order of alice + bob value",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

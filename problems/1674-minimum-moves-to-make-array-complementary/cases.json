@@ -40,7 +40,7 @@
       "expected": 0
     },
     {
-      "name": "both must change",
+      "name": "pair sums already equal",
       "args": [
         [
           1,

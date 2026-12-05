@@ -1,0 +1,51 @@
+{
+  "id": 1687,
+  "slug": "delivering-boxes-from-storage-to-ports",
+  "title": "Delivering Boxes from Storage to Ports",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "segment-tree",
+    "queue",
+    "heap-priority-queue",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "dp-with-sliding-window-minimum",
+    "count-port-changes-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "boxDelivering",
+    "params": [
+      {
+        "name": "boxes",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "portsCount"
+      },
+      {
+        "type": "integer",
+        "name": "maxBoxes"
+      },
+      {
+        "type": "integer",
+        "name": "maxWeight"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_deque",
+      "name": "dp[i] = fewest trips to deliver the first i boxes; the last ship load is boxes j+1..i and costs 2 + port changes inside it; a monotonic deque keeps the best j inside the box and weight limits",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

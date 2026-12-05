@@ -1,0 +1,34 @@
+{
+  "id": 1691,
+  "slug": "maximum-height-by-stacking-cuboids",
+  "title": "Maximum Height by Stacking Cuboids ",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-dimensions-then-lis"
+  ],
+  "signature": {
+    "name": "maxHeight",
+    "params": [
+      {
+        "name": "cuboids",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_lis",
+      "name": "Turn each cuboid so its largest side is the height (sort its sides), then sort the cuboids; a stack is a chain where every side fits, found with a longest-increasing-subsequence DP on heights",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

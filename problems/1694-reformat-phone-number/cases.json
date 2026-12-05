@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1-23-45 6"], "expected": "123-456"},
+    {"name": "example 2", "args": ["123 4-567"], "expected": "123-45-67"},
+    {"name": "example 3", "args": ["123 4-5678"], "expected": "123-456-78"},
+    {"name": "two digits", "args": ["12"], "expected": "12"},
+    {"name": "messy input", "args": ["--17-5 229 35-39475 "], "expected": "175-229-353-94-75"}
+  ]
+}

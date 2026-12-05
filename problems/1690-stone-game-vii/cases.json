@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          5,
+          3,
+          1,
+          4,
+          2
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          7,
+          90,
+          5,
+          1,
+          100,
+          10,
+          10,
+          2
+        ]
+      ],
+      "expected": 122
+    },
+    {
+      "name": "two stones",
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "three stones",
+      "args": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "expected": 1
+    }
+  ]
+}

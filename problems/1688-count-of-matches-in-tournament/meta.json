@@ -1,0 +1,33 @@
+{
+  "id": 1688,
+  "slug": "count-of-matches-in-tournament",
+  "title": "Count of Matches in Tournament",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "each-match-removes-one-team"
+  ],
+  "signature": {
+    "name": "numberOfMatches",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_loser_per_match",
+      "name": "Every match knocks out exactly one team and all but the winner are knocked out, so there are n - 1 matches",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

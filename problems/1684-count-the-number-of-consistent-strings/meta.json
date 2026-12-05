@@ -1,0 +1,40 @@
+{
+  "id": 1684,
+  "slug": "count-the-number-of-consistent-strings",
+  "title": "Count the Number of Consistent Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "counting"
+  ],
+  "patterns": [
+    "set-membership"
+  ],
+  "signature": {
+    "name": "countConsistentStrings",
+    "params": [
+      {
+        "name": "allowed",
+        "type": "string"
+      },
+      {
+        "type": "string[]",
+        "name": "words"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "allowed_set",
+      "name": "Put the allowed letters in a set; count words whose letters are all in it",
+      "time": "O(total length)",
+      "space": "O(26)"
+    }
+  ]
+}

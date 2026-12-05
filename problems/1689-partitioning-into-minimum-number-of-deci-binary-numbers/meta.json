@@ -1,0 +1,33 @@
+{
+  "id": 1689,
+  "slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+  "title": "Partitioning Into Minimum Number Of Deci-Binary Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "largest-digit"
+  ],
+  "signature": {
+    "name": "minPartitions",
+    "params": [
+      {
+        "name": "n",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_digit",
+      "name": "Each deci-binary number adds at most 1 to each digit, so the largest digit is how many are needed, and that many is always enough",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

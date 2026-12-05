@@ -1,0 +1,34 @@
+{
+  "id": 1695,
+  "slug": "maximum-erasure-value",
+  "title": "Maximum Erasure Value",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-unique-values"
+  ],
+  "signature": {
+    "name": "maximumUniqueSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "unique_window",
+      "name": "Grow a window to the right; when a value repeats, shrink from the left until it is unique again; track the largest window sum",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
