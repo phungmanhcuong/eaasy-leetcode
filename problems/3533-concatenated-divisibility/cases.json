@@ -43,7 +43,7 @@
       "expected": []
     },
     {
-      "name": "order matters",
+      "name": "digit sum not divisible by 3",
       "args": [
         [
           7,

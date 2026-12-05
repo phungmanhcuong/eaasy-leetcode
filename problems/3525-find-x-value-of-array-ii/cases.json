@@ -1,7 +1,7 @@
 {
   "cases": [
     {
-      "name": "example 1",
+      "name": "three queries, one changes the answer",
       "args": [
         [
           1,
