@@ -1,0 +1,91 @@
+{
+  "id": 1993,
+  "slug": "operations-on-tree",
+  "title": "Operations on Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "design"
+  ],
+  "patterns": [
+    "tree-walks-up-and-down",
+    "design"
+  ],
+  "signature": {
+    "classname": "LockingTree",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "parent"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          },
+          {
+            "type": "integer",
+            "name": "user"
+          }
+        ],
+        "name": "lock",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          },
+          {
+            "type": "integer",
+            "name": "user"
+          }
+        ],
+        "name": "unlock",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          },
+          {
+            "type": "integer",
+            "name": "user"
+          }
+        ],
+        "name": "upgrade",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "walk_up_and_down",
+      "name": "Store who locked each node; lock and unlock check one node; upgrade walks up to check no ancestor is locked and down to find and clear locked descendants",
+      "time": "O(1) lock and unlock, O(n) upgrade",
+      "space": "O(n)"
+    }
+  ]
+}

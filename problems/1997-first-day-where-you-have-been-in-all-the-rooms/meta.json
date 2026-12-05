@@ -1,0 +1,33 @@
+{
+  "id": 1997,
+  "slug": "first-day-where-you-have-been-in-all-the-rooms",
+  "title": "First Day Where You Have Been in All the Rooms",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-first-visit-day"
+  ],
+  "signature": {
+    "name": "firstDayBeenInAllRooms",
+    "params": [
+      {
+        "name": "nextVisit",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_visit_dp",
+      "name": "To move past room i you visit it twice; between the visits you go back to nextVisit[i] and walk up again, which takes day[i] - day[nextVisit[i]] days; day[i+1] = 2 * day[i] - day[nextVisit[i]] + 2",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

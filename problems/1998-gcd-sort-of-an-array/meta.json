@@ -1,0 +1,40 @@
+{
+  "id": 1998,
+  "slug": "gcd-sort-of-an-array",
+  "title": "GCD Sort of an Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "union-find",
+    "sorting",
+    "number-theory",
+    "prime-factorization",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "union-by-prime-factors",
+    "sort-and-compare-groups"
+  ],
+  "signature": {
+    "name": "gcdSort",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_primes",
+      "name": "Numbers sharing a prime factor can swap, and swaps chain; join each number with its prime factors (smallest-prime-factor sieve); the array can be sorted when every position's value and its sorted value are in the same group",
+      "time": "O(max log log max + n log n)",
+      "space": "O(max)"
+    }
+  ]
+}

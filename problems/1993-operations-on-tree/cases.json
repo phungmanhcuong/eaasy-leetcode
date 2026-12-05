@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "LockingTree",
+        "lock",
+        "unlock",
+        "unlock",
+        "lock",
+        "upgrade",
+        "lock"
+      ],
+      "args": [
+        [
+          [
+            -1,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2
+          ]
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        null,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "name": "upgrade needs a locked descendant",
+      "ops": [
+        "LockingTree",
+        "upgrade",
+        "lock",
+        "upgrade"
+      ],
+      "args": [
+        [
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        null,
+        false,
+        true,
+        false
+      ]
+    }
+  ]
+}

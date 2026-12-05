@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1524 problems solved.
+1531 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1530,3 +1530,10 @@
 | 1987 | [Number of Unique Good Subsequences](../problems/1987-number-of-unique-good-subsequences/README.md) | Hard | Count distinct subsequences starting with 1, split by their last digit; each new digit extends all of them (and a 1 can start a new one); add 1 if a lone 0 exists | local tests only |
 | 1991 | [Find the Middle Index in Array](../problems/1991-find-the-middle-index-in-array/README.md) | Easy | Walk left to right keeping the left sum; index i works when left sum equals total - left sum - nums[i] | local tests only |
 | 1992 | [Find All Groups of Farmland](../problems/1992-find-all-groups-of-farmland/README.md) | Medium | Farmland blocks are rectangles that never touch; a cell starts a block when there is no farmland above or to its left; walk right and down to find the opposite corner | local tests only |
+| 1993 | [Operations on Tree](../problems/1993-operations-on-tree/README.md) | Medium | Store who locked each node; lock and unlock check one node; upgrade walks up to check no ancestor is locked and down to find and clear locked descendants | local tests only |
+| 1994 | [The Number of Good Subsets](../problems/1994-the-number-of-good-subsets/README.md) | Hard | Only numbers 2..30 with no repeated prime factor can be used; give each a mask of its 10 possible primes; count subsets whose masks do not overlap with a DP over masks; each 1 can be added or not (times 2 per 1) | local tests only |
+| 1995 | [Count Special Quadruplets](../problems/1995-count-special-quadruplets/README.md) | Easy | Go through c from right to left; keep how often each value of nums[d] - nums[c] appears for d > c; for each pair a < b < c, add the count of nums[a] + nums[b] | local tests only |
+| 1996 | [The Number of Weak Characters in the Game](../problems/1996-the-number-of-weak-characters-in-the-game/README.md) | Medium | Sort by attack from high to low, and by defense from low to high for equal attack; scanning, a character is weak if some earlier one had a higher defense | local tests only |
+| 1997 | [First Day Where You Have Been in All the Rooms](../problems/1997-first-day-where-you-have-been-in-all-the-rooms/README.md) | Medium | To move past room i you visit it twice; between the visits you go back to nextVisit[i] and walk up again, which takes day[i] - day[nextVisit[i]] days; day[i+1] = 2 * day[i] - day[nextVisit[i]] + 2 | local tests only |
+| 1998 | [GCD Sort of an Array](../problems/1998-gcd-sort-of-an-array/README.md) | Hard | Numbers sharing a prime factor can swap, and swaps chain; join each number with its prime factors (smallest-prime-factor sieve); the array can be sorted when every position's value and its sorted value are in the same group | local tests only |
+| 2000 | [Reverse Prefix of Word](../problems/2000-reverse-prefix-of-word/README.md) | Easy | Find the first ch; reverse everything up to and including it | local tests only |

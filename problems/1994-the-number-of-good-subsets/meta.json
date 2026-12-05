@@ -1,0 +1,41 @@
+{
+  "id": 1994,
+  "slug": "the-number-of-good-subsets",
+  "title": "The Number of Good Subsets",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "counting",
+    "number-theory",
+    "bitmask",
+    "sieve-theory"
+  ],
+  "patterns": [
+    "bitmask-of-primes",
+    "counting-with-counts-of-values"
+  ],
+  "signature": {
+    "name": "numberOfGoodSubsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_masks",
+      "name": "Only numbers 2..30 with no repeated prime factor can be used; give each a mask of its 10 possible primes; count subsets whose masks do not overlap with a DP over masks; each 1 can be added or not (times 2 per 1)",
+      "time": "O(30 * 2^10)",
+      "space": "O(2^10)"
+    }
+  ]
+}

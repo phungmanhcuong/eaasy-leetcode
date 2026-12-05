@@ -1,0 +1,38 @@
+{
+  "id": 2000,
+  "slug": "reverse-prefix-of-word",
+  "title": "Reverse Prefix of Word",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "reverse-a-prefix"
+  ],
+  "signature": {
+    "name": "reversePrefix",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "character",
+        "name": "ch"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_up_to_ch",
+      "name": "Find the first ch; reverse everything up to and including it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

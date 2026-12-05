@@ -1,0 +1,36 @@
+{
+  "id": 1996,
+  "slug": "the-number-of-weak-characters-in-the-game",
+  "title": "The Number of Weak Characters in the Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "greedy",
+    "sorting",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "sort-one-key-scan-the-other"
+  ],
+  "signature": {
+    "name": "numberOfWeakCharacters",
+    "params": [
+      {
+        "name": "properties",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_attack_desc",
+      "name": "Sort by attack from high to low, and by defense from low to high for equal attack; scanning, a character is weak if some earlier one had a higher defense",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

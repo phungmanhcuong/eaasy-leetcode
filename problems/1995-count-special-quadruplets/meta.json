@@ -1,0 +1,34 @@
+{
+  "id": 1995,
+  "slug": "count-special-quadruplets",
+  "title": "Count Special Quadruplets",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "enumeration"
+  ],
+  "patterns": [
+    "count-pairs-from-the-right"
+  ],
+  "signature": {
+    "name": "countQuadruplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_differences",
+      "name": "Go through c from right to left; keep how often each value of nums[d] - nums[c] appears for d > c; for each pair a < b < c, add the count of nums[a] + nums[b]",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}
