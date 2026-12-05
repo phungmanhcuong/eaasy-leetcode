@@ -2,7 +2,7 @@
 
 # Problems by number
 
-461 problems solved.
+471 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -467,3 +467,13 @@
 | 598 | [Range Addition II](../problems/0598-range-addition-ii/README.md) | Easy | The cells incremented by every operation form the rectangle min(a) x min(b) | local tests only |
 | 599 | [Minimum Index Sum of Two Lists](../problems/0599-minimum-index-sum-of-two-lists/README.md) | Easy | Map the first list's strings to their indices; scan the second list keeping the smallest index sum; Try index sums in increasing order and stop at the first sum with a match | local tests only |
 | 600 | [Non-negative Integers without Consecutive Ones](../problems/0600-non-negative-integers-without-consecutive-ones/README.md) | Hard | Walk the bits of n from the top; at each 1 bit add the count of valid suffixes (Fibonacci); Generate every valid number up to n by appending bits | local tests only |
+| 605 | [Can Place Flowers](../problems/0605-can-place-flowers/README.md) | Easy | Plant at the first empty plot whose neighbours are empty, and move on; Count the runs of empty plots: a run of length L holds (L - 1) / 2 flowers | local tests only |
+| 606 | [Construct String from Binary Tree](../problems/0606-construct-string-from-binary-tree/README.md) | Medium | Preorder recursion appending to one string builder; Explicit stack with a visited set to know when to close a bracket | local tests only |
+| 609 | [Find Duplicate File in System](../problems/0609-find-duplicate-file-in-system/README.md) | Medium | Parse every entry and group the full paths by file content | local tests only |
+| 611 | [Valid Triangle Number](../problems/0611-valid-triangle-number/README.md) | Medium | Sort; fix the longest side and count pairs with two pointers; Sort; for every pair binary search how many third sides are short enough | local tests only |
+| 617 | [Merge Two Binary Trees](../problems/0617-merge-two-binary-trees/README.md) | Easy | Recurse on both trees together: add where both exist, take the other where one is missing; Stack of node pairs, merging into the first tree | local tests only |
+| 621 | [Task Scheduler](../problems/0621-task-scheduler/README.md) | Medium | The most frequent task builds a frame of (max - 1) * (n + 1) slots; the answer is max(frame + ties, number of tasks); Simulate: always run the available task with the most remaining copies | local tests only |
+| 622 | [Design Circular Queue](../problems/0622-design-circular-queue/README.md) | Medium | Fixed array with a head index and a count; positions wrap around with modulo; Singly linked list with head and tail pointers and a size limit | local tests only |
+| 623 | [Add One Row to Tree](../problems/0623-add-one-row-to-tree/README.md) | Medium | Breadth-first search down to depth - 1, then give every node there two new children; Depth-first search carrying the current depth | local tests only |
+| 624 | [Maximum Distance in Arrays](../problems/0624-maximum-distance-in-arrays/README.md) | Medium | Keep the smallest first element and the largest last element seen in earlier arrays; Compare the ends of every pair of arrays | local tests only |
+| 628 | [Maximum Product of Three Numbers](../problems/0628-maximum-product-of-three-numbers/README.md) | Easy | One pass tracking the three largest and the two smallest values; Sort; the answer is the product of the last three or of the first two with the last | local tests only |

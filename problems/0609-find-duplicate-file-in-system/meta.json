@@ -1,0 +1,36 @@
+{
+  "id": 609,
+  "slug": "find-duplicate-file-in-system",
+  "title": "Find Duplicate File in System",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "group-by-key",
+    "hash-map-of-lists",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "findDuplicate",
+    "params": [
+      {
+        "name": "paths",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_by_content",
+      "name": "Parse every entry and group the full paths by file content",
+      "time": "O(total length of the input)",
+      "space": "O(total length of the input)"
+    }
+  ]
+}

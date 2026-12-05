@@ -1,0 +1,45 @@
+{
+  "id": 605,
+  "slug": "can-place-flowers",
+  "title": "Can Place Flowers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-earliest-placement",
+    "run-length-counting",
+    "neighbour-check"
+  ],
+  "signature": {
+    "name": "canPlaceFlowers",
+    "params": [
+      {
+        "name": "flowerbed",
+        "type": "integer[]"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_scan",
+      "name": "Plant at the first empty plot whose neighbours are empty, and move on",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_zero_runs",
+      "name": "Count the runs of empty plots: a run of length L holds (L - 1) / 2 flowers",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

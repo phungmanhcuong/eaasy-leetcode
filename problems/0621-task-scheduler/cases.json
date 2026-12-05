@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["A", "A", "A", "B", "B", "B"], 2], "expected": 8},
+    {"name": "example 2, enough different tasks: no idle time", "args": [["A", "C", "A", "B", "D", "B"], 1], "expected": 6},
+    {"name": "example 3", "args": [["A", "A", "A", "B", "B", "B"], 3], "expected": 10},
+    {"name": "no cooldown", "args": [["A", "A", "A", "B", "B", "B"], 0], "expected": 6},
+    {"name": "one task", "args": [["A"], 5], "expected": 1},
+    {"name": "one task twice", "args": [["A", "A"], 2], "expected": 4},
+    {"name": "one dominant task, fillers for some gaps", "args": [["A", "A", "A", "A", "A", "A", "B", "C", "D", "E", "F", "G"], 2], "expected": 16},
+    {"name": "all different", "args": [["A", "B", "C", "D"], 3], "expected": 4},
+    {"name": "more tasks than the frame holds", "args": [["A", "A", "A", "B", "B", "B", "C", "C", "C", "D", "D", "E"], 2], "expected": 12},
+    {"name": "three tasks tied for the maximum", "args": [["A", "A", "B", "B", "C", "C"], 2], "expected": 6},
+    {"name": "two tied, long cooldown", "args": [["A", "A", "B", "B"], 5], "expected": 8}
+  ]
+}

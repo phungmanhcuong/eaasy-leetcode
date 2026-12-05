@@ -1,0 +1,43 @@
+{
+  "id": 606,
+  "slug": "construct-string-from-binary-tree",
+  "title": "Construct String from Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-preorder",
+    "string-building",
+    "tree-to-text"
+  ],
+  "signature": {
+    "name": "tree2str",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_builder",
+      "name": "Preorder recursion appending to one string builder",
+      "time": "O(n)",
+      "space": "O(h) besides the output"
+    },
+    {
+      "file": "iterative_stack",
+      "name": "Explicit stack with a visited set to know when to close a bracket",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

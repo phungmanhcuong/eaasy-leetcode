@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3]], "expected": 6},
+    {"name": "example 2", "args": [[1, 2, 3, 4]], "expected": 24},
+    {"name": "example 3, all negative", "args": [[-1, -2, -3]], "expected": -6},
+    {"name": "two large negatives beat the positives", "args": [[-100, -98, -1, 2, 3, 4]], "expected": 39200},
+    {"name": "two negatives and the largest positive", "args": [[-5, -4, 1, 2]], "expected": 40},
+    {"name": "zeros", "args": [[0, 0, 0]], "expected": 0},
+    {"name": "four negatives: the three closest to zero", "args": [[-1, -2, -3, -4]], "expected": -6},
+    {"name": "negatives with a positive", "args": [[-10, -10, 5, 2]], "expected": 500},
+    {"name": "a zero saves a negative product", "args": [[-3, -2, -1, 0]], "expected": 0},
+    {"name": "extreme values", "args": [[1000, 1000, 1000]], "expected": 1000000000},
+    {"name": "one negative among positives", "args": [[-7, 1, 2, 3]], "expected": 6},
+    {"name": "duplicates of the maximum", "args": [[5, 5, 5, 1]], "expected": 125}
+  ]
+}

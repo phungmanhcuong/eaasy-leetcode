@@ -1,0 +1,42 @@
+{
+  "id": 628,
+  "slug": "maximum-product-of-three-numbers",
+  "title": "Maximum Product of Three Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "sorting"
+  ],
+  "patterns": [
+    "top-k-with-variables",
+    "sign-case-analysis",
+    "sort-and-take-ends"
+  ],
+  "signature": {
+    "name": "maximumProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "five_extremes",
+      "name": "One pass tracking the three largest and the two smallest values",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sort_and_compare",
+      "name": "Sort; the answer is the product of the last three or of the first two with the last",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 624,
+  "slug": "maximum-distance-in-arrays",
+  "title": "Maximum Distance in Arrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "running-extremes",
+    "pair-from-different-groups",
+    "one-pass"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "arrays",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_min_max",
+      "name": "Keep the smallest first element and the largest last element seen in earlier arrays",
+      "time": "O(m)",
+      "space": "O(1)"
+    },
+    {
+      "file": "all_pairs_of_arrays",
+      "name": "Compare the ends of every pair of arrays",
+      "time": "O(m^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

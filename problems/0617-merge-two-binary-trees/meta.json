@@ -1,0 +1,49 @@
+{
+  "id": 617,
+  "slug": "merge-two-binary-trees",
+  "title": "Merge Two Binary Trees",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "simultaneous-tree-recursion",
+    "tree-merge",
+    "reuse-subtrees"
+  ],
+  "signature": {
+    "name": "mergeTrees",
+    "params": [
+      {
+        "name": "root1",
+        "type": "TreeNode",
+        "dealloc": false
+      },
+      {
+        "name": "root2",
+        "type": "TreeNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_merge",
+      "name": "Recurse on both trees together: add where both exist, take the other where one is missing",
+      "time": "O(min(m, n))",
+      "space": "O(height)"
+    },
+    {
+      "file": "iterative_pairs",
+      "name": "Stack of node pairs, merging into the first tree",
+      "time": "O(min(m, n))",
+      "space": "O(height)"
+    }
+  ]
+}

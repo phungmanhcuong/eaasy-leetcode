@@ -1,0 +1,13 @@
+{
+  "check": "any_order_deep",
+  "cases": [
+    {"name": "example 1", "args": [["root/a 1.txt(abcd) 2.txt(efgh)", "root/c 3.txt(abcd)", "root/c/d 4.txt(efgh)", "root 4.txt(efgh)"]], "expected": [["root/a/2.txt", "root/c/d/4.txt", "root/4.txt"], ["root/a/1.txt", "root/c/3.txt"]]},
+    {"name": "example 2", "args": [["root/a 1.txt(abcd) 2.txt(efgh)", "root/c 3.txt(abcd)", "root/c/d 4.txt(efgh)"]], "expected": [["root/a/2.txt", "root/c/d/4.txt"], ["root/a/1.txt", "root/c/3.txt"]]},
+    {"name": "no duplicates", "args": [["root/a 1.txt(x)", "root/b 2.txt(y)"]], "expected": []},
+    {"name": "duplicates in the same directory", "args": [["root 1.txt(a) 2.txt(a)"]], "expected": [["root/1.txt", "root/2.txt"]]},
+    {"name": "one file", "args": [["root 1.txt(a)"]], "expected": []},
+    {"name": "the same file name in different directories", "args": [["a f.txt(1)", "b f.txt(1)", "c f.txt(2)"]], "expected": [["a/f.txt", "b/f.txt"]]},
+    {"name": "content that looks like a file name", "args": [["d a.txt(b.txt) b.txt(a.txt)", "e c.txt(b.txt)"]], "expected": [["d/a.txt", "e/c.txt"]]},
+    {"name": "three copies", "args": [["x 1(k)", "y 2(k)", "z 3(k)"]], "expected": [["x/1", "y/2", "z/3"]]}
+  ]
+}

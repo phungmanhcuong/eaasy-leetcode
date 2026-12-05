@@ -1,0 +1,50 @@
+{
+  "id": 621,
+  "slug": "task-scheduler",
+  "title": "Task Scheduler",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-most-frequent-first",
+    "counting-argument",
+    "max-heap-simulation",
+    "scheduling-with-cooldown"
+  ],
+  "signature": {
+    "name": "leastInterval",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "character[]"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "frame_formula",
+      "name": "The most frequent task builds a frame of (max - 1) * (n + 1) slots; the answer is max(frame + ties, number of tasks)",
+      "time": "O(tasks)",
+      "space": "O(1)"
+    },
+    {
+      "file": "heap_simulation",
+      "name": "Simulate: always run the available task with the most remaining copies",
+      "time": "O(result * log 26)",
+      "space": "O(26)"
+    }
+  ]
+}

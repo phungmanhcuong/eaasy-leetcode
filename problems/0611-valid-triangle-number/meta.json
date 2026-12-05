@@ -1,0 +1,44 @@
+{
+  "id": 611,
+  "slug": "valid-triangle-number",
+  "title": "Valid Triangle Number",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-two-pointers",
+    "count-pairs-under-a-bound",
+    "fix-the-largest-element"
+  ],
+  "signature": {
+    "name": "triangleNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort; fix the longest side and count pairs with two pointers",
+      "time": "O(n^2)",
+      "space": "O(n) for the sorted copy"
+    },
+    {
+      "file": "sort_binary_search",
+      "name": "Sort; for every pair binary search how many third sides are short enough",
+      "time": "O(n^2 log n)",
+      "space": "O(n) for the sorted copy"
+    }
+  ]
+}
