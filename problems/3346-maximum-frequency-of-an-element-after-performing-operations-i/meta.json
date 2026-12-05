@@ -1,0 +1,44 @@
+{
+  "id": 3346,
+  "slug": "maximum-frequency-of-an-element-after-performing-operations-i",
+  "title": "Maximum Frequency of an Element After Performing Operations I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sweep-target-values"
+  ],
+  "signature": {
+    "name": "maxFrequency",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "numOperations"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_values",
+      "name": "Try every target value v; numbers already equal to v are free, and numbers within k of v can each be moved there with one operation (at most numOperations of them); prefix counts over the values give both numbers fast",
+      "time": "O(n + V)",
+      "space": "O(V)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3340,
+  "slug": "check-balanced-string",
+  "title": "Check Balanced String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "two-sums"
+  ],
+  "signature": {
+    "name": "isBalanced",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "even_odd_sums",
+      "name": "Add the digits at even positions and at odd positions separately and compare",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

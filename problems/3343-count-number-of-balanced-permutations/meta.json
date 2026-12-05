@@ -1,0 +1,35 @@
+{
+  "id": 3343,
+  "slug": "count-number-of-balanced-permutations",
+  "title": "Count Number of Balanced Permutations",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "counting-with-factorials"
+  ],
+  "signature": {
+    "name": "countBalancedPermutations",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_digits_dp",
+      "name": "Decide how many copies of each digit go to the even positions; a DP over digits tracks how many even positions are used and their digit sum, weighting each choice by 1 / (k! (c - k)!); the answer is evens! * odds! times the weight for a half-sum split",
+      "time": "O(10 * n * S * c)",
+      "space": "O(n * S)"
+    }
+  ]
+}

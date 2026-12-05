@@ -1,0 +1,33 @@
+{
+  "id": 3350,
+  "slug": "adjacent-increasing-subarrays-detection-ii",
+  "title": "Adjacent Increasing Subarrays Detection II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "run-lengths"
+  ],
+  "signature": {
+    "name": "maxIncreasingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_k",
+      "name": "Same runs as 3349; the best k is the larger of half of one run, and the smaller of two touching runs",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

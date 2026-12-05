@@ -1,0 +1,40 @@
+{
+  "id": 3348,
+  "slug": "smallest-divisible-digit-product-ii",
+  "title": "Smallest Divisible Digit Product II",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "backtracking",
+    "greedy",
+    "number-theory"
+  ],
+  "patterns": [
+    "prefix-then-fill-greedy"
+  ],
+  "signature": {
+    "name": "smallestNumber",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      },
+      {
+        "type": "long",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_prefix",
+      "name": "t must only use the primes 2, 3, 5, 7; keep the longest possible prefix of num, raise the next digit as little as possible, and fill the rest with 1s followed by the fewest digits that cover the missing primes (9s and 8s first, sorted small to large); if nothing fits, use a longer number",
+      "time": "O(n * 9 * 4)",
+      "space": "O(n)"
+    }
+  ]
+}

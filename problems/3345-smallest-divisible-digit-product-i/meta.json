@@ -1,0 +1,37 @@
+{
+  "id": 3345,
+  "slug": "smallest-divisible-digit-product-i",
+  "title": "Smallest Divisible Digit Product I",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-each-number"
+  ],
+  "signature": {
+    "name": "smallestNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_up",
+      "name": "Count up from n; the first number whose digit product is divisible by t is the answer (a number with a 0 digit always works, so this stops quickly)",
+      "time": "O(10 * d)",
+      "space": "O(1)"
+    }
+  ]
+}

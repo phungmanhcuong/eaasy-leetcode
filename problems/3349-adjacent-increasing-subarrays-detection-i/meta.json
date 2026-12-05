@@ -1,0 +1,36 @@
+{
+  "id": 3349,
+  "slug": "adjacent-increasing-subarrays-detection-i",
+  "title": "Adjacent Increasing Subarrays Detection I",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "run-lengths"
+  ],
+  "signature": {
+    "name": "hasIncreasingSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "neighbour_runs",
+      "name": "Split the array into increasing runs; two adjacent good subarrays fit inside one run of length 2k or across two touching runs that are each at least k",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

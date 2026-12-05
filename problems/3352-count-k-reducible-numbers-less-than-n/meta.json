@@ -1,0 +1,39 @@
+{
+  "id": 3352,
+  "slug": "count-k-reducible-numbers-less-than-n",
+  "title": "Count K-Reducible Numbers Less Than N",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "count-by-popcount"
+  ],
+  "signature": {
+    "name": "countKReducibleNumbers",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "popcount_count",
+      "name": "One operation turns x into its number of 1 bits, so x is k-reducible when its 1-bit count c needs at most k - 1 more steps to reach 1; count the numbers below n with each c by walking the bits of s (binomial coefficients), and add up the good c",
+      "time": "O(L^2)",
+      "space": "O(L^2)"
+    }
+  ]
+}

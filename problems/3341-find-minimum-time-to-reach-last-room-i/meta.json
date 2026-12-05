@@ -1,0 +1,36 @@
+{
+  "id": 3341,
+  "slug": "find-minimum-time-to-reach-last-room-i",
+  "title": "Find Minimum Time to Reach Last Room I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "graph",
+    "heap-priority-queue",
+    "matrix",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-with-waiting"
+  ],
+  "signature": {
+    "name": "minTimeToReach",
+    "params": [
+      {
+        "name": "moveTime",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_wait",
+      "name": "Dijkstra on the grid: you can step into a room only once its time has come, so the arrival time is max(now, moveTime) + 1",
+      "time": "O(mn log(mn))",
+      "space": "O(mn)"
+    }
+  ]
+}

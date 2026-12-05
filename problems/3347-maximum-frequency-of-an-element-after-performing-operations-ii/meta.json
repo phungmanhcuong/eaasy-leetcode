@@ -1,0 +1,44 @@
+{
+  "id": 3347,
+  "slug": "maximum-frequency-of-an-element-after-performing-operations-ii",
+  "title": "Maximum Frequency of an Element After Performing Operations II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "candidate-targets-binary-search"
+  ],
+  "signature": {
+    "name": "maxFrequency",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "numOperations"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "candidates",
+      "name": "The best target is a value already in the array or a value at the edge of some number's reach (x + k); sort, and for each candidate count the numbers in [v - k, v + k] and the numbers equal to v with binary search",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
