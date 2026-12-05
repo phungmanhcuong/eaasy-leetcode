@@ -1,0 +1,42 @@
+{
+  "id": 3519,
+  "slug": "count-numbers-with-non-decreasing-digits",
+  "title": "Count Numbers with Non-Decreasing Digits ",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp-in-base-b"
+  ],
+  "signature": {
+    "name": "countNumbers",
+    "params": [
+      {
+        "name": "l",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "r"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "non_decreasing_digits",
+      "name": "Write r and l in base b (dividing the decimal string by b again and again); count numbers up to x whose digits never go down with a digit DP that tracks the last digit and whether we are still on x's digits; answer = count(r) - count(l) + (l itself)",
+      "time": "O(L * b)",
+      "space": "O(L + b)"
+    }
+  ]
+}

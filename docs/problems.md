@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2656 problems solved.
+2661 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2662,3 +2662,8 @@
 | 3512 | [Minimum Operations to Make Array Sum Divisible by K](../problems/3512-minimum-operations-to-make-array-sum-divisible-by-k/README.md) | Easy | Each operation lowers the sum by 1, so the fewest operations is the sum modulo k | local tests only |
 | 3513 | [Number of Unique XOR Triplets I](../problems/3513-number-of-unique-xor-triplets-i/README.md) | Medium | With all of 1..n available (n >= 3), XORs of three of them reach every number below the next power of two above n; so the answer is that power of two (n = 1 gives 1, n = 2 gives 2) | local tests only |
 | 3514 | [Number of Unique XOR Triplets II](../problems/3514-number-of-unique-xor-triplets-ii/README.md) | Medium | Values are below 2048, so the set of pair XORs has at most 2048 values; build it from all pairs, then XOR each with every number to collect the triplet values | local tests only |
+| 3515 | [Shortest Path in a Weighted Tree](../problems/3515-shortest-path-in-a-weighted-tree/README.md) | Hard | Number the nodes in DFS order so each subtree is one range; changing the weight of the edge above node c changes the root distance of every node in c's subtree by the same amount, which is a range add on a Fenwick tree; a distance query is a point read | local tests only |
+| 3516 | [Find Closest Person](../problems/3516-find-closest-person/README.md) | Easy | Compare |x - z| with |y - z|: the smaller one arrives first; equal means a tie | local tests only |
+| 3517 | [Smallest Palindromic Rearrangement I](../problems/3517-smallest-palindromic-rearrangement-i/README.md) | Medium | A palindrome is fixed by its first half; sort the first half, keep the middle letter (if any), and mirror the sorted half | local tests only |
+| 3518 | [Smallest Palindromic Rearrangement II](../problems/3518-smallest-palindromic-rearrangement-ii/README.md) | Hard | Build the first half letter by letter; for each candidate letter (smallest first), count the different arrangements of the remaining half letters (a multinomial, capped above k); skip whole groups while k is larger, then mirror the half | local tests only |
+| 3519 | [Count Numbers with Non-Decreasing Digits ](../problems/3519-count-numbers-with-non-decreasing-digits/README.md) | Hard | Write r and l in base b (dividing the decimal string by b again and again); count numbers up to x whose digits never go down with a digit DP that tracks the last digit and whether we are still on x's digits; answer = count(r) - count(l) + (l itself) | local tests only |

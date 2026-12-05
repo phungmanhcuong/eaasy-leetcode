@@ -1,0 +1,40 @@
+{
+  "id": 3516,
+  "slug": "find-closest-person",
+  "title": "Find Closest Person",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "findClosest",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      },
+      {
+        "type": "integer",
+        "name": "z"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_distances",
+      "name": "Compare |x - z| with |y - z|: the smaller one arrives first; equal means a tie",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

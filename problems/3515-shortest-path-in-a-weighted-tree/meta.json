@@ -1,0 +1,44 @@
+{
+  "id": 3515,
+  "slug": "shortest-path-in-a-weighted-tree",
+  "title": "Shortest Path in a Weighted Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "euler-tour-with-fenwick"
+  ],
+  "signature": {
+    "name": "treeQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtree_range_add",
+      "name": "Number the nodes in DFS order so each subtree is one range; changing the weight of the edge above node c changes the root distance of every node in c's subtree by the same amount, which is a range add on a Fenwick tree; a distance query is a point read",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

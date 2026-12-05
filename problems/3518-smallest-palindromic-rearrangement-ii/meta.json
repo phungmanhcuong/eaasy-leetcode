@@ -1,0 +1,40 @@
+{
+  "id": 3518,
+  "slug": "smallest-palindromic-rearrangement-ii",
+  "title": "Smallest Palindromic Rearrangement II",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "combinatorics",
+    "counting"
+  ],
+  "patterns": [
+    "kth-by-counting"
+  ],
+  "signature": {
+    "name": "smallestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kth_half",
+      "name": "Build the first half letter by letter; for each candidate letter (smallest first), count the different arrangements of the remaining half letters (a multinomial, capped above k); skip whole groups while k is larger, then mirror the half",
+      "time": "O(n * 26 * 26)",
+      "space": "O(n)"
+    }
+  ]
+}

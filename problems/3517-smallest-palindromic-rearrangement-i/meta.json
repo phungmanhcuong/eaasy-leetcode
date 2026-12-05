@@ -1,0 +1,34 @@
+{
+  "id": 3517,
+  "slug": "smallest-palindromic-rearrangement-i",
+  "title": "Smallest Palindromic Rearrangement I",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sorting",
+    "counting-sort"
+  ],
+  "patterns": [
+    "sort-half"
+  ],
+  "signature": {
+    "name": "smallestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_half",
+      "name": "A palindrome is fixed by its first half; sort the first half, keep the middle letter (if any), and mirror the sorted half",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
