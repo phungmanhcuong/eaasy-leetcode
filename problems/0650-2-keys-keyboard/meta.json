@@ -1,0 +1,41 @@
+{
+  "id": 650,
+  "slug": "2-keys-keyboard",
+  "title": "2 Keys Keyboard",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "prime-factorization",
+    "linear-dp-over-divisors",
+    "math-observation"
+  ],
+  "signature": {
+    "name": "minSteps",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_of_prime_factors",
+      "name": "The answer is the sum of the prime factors of n",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_over_divisors",
+      "name": "DP: steps(i) = min over divisors d of steps(d) + i / d",
+      "time": "O(n * sqrt(n))",
+      "space": "O(n)"
+    }
+  ]
+}

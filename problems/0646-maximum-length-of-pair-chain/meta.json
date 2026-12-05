@@ -1,0 +1,44 @@
+{
+  "id": 646,
+  "slug": "maximum-length-of-pair-chain",
+  "title": "Maximum Length of Pair Chain",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "sorting",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "interval-scheduling",
+    "greedy-earliest-end",
+    "longest-chain-dp"
+  ],
+  "signature": {
+    "name": "findLongestChain",
+    "params": [
+      {
+        "name": "pairs",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_earliest_end",
+      "name": "Sort by the second number; take every pair that starts after the last taken pair ends",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "dp_longest_chain",
+      "name": "Sort by the first number; longest chain ending at each pair",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

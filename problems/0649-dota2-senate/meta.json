@@ -1,0 +1,42 @@
+{
+  "id": 649,
+  "slug": "dota2-senate",
+  "title": "Dota2 Senate",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "queue"
+  ],
+  "patterns": [
+    "greedy-ban-the-next-opponent",
+    "two-queues-of-indices",
+    "round-robin-simulation"
+  ],
+  "signature": {
+    "name": "predictPartyVictory",
+    "params": [
+      {
+        "name": "senate",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_queues",
+      "name": "A queue of positions per party; the earlier senator bans the other and re-enters at position + n",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "pending_bans",
+      "name": "Simulate the rounds with a counter of pending bans against each party",
+      "time": "O(n log n) amortised rounds",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 648,
+  "slug": "replace-words",
+  "title": "Replace Words",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "trie-prefix-lookup",
+    "shortest-matching-prefix",
+    "hash-set-of-prefixes"
+  ],
+  "signature": {
+    "name": "replaceWords",
+    "params": [
+      {
+        "name": "dictionary",
+        "type": "list<string>"
+      },
+      {
+        "name": "sentence",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trie",
+      "name": "Trie of the roots; walk each word and stop at the first root end",
+      "time": "O(dictionary length + sentence length)",
+      "space": "O(dictionary length)"
+    },
+    {
+      "file": "prefix_set",
+      "name": "Set of roots; test the prefixes of each word from the shortest",
+      "time": "O(sentence length * longest root)",
+      "space": "O(dictionary length)"
+    }
+  ]
+}

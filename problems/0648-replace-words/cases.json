@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["cat", "bat", "rat"], "the cattle was rattled by the battery"], "expected": "the cat was rat by the bat"},
+    {"name": "example 2", "args": [["a", "b", "c"], "aadsfasf absbs bbab cadsfafs"], "expected": "a a b c"},
+    {"name": "several roots match: the shortest wins", "args": [["a", "aa", "aaa", "aaaa"], "a aa a aaaa aaa aaa aaa aaaaaa bbb baba ababa"], "expected": "a a a a a a a a bbb baba a"},
+    {"name": "a longer root listed first", "args": [["catt", "cat", "bat", "rat"], "the cattle was rattled by the battery"], "expected": "the cat was rat by the bat"},
+    {"name": "roots that are whole words", "args": [["ac", "ab"], "it is abnormal that this solution is accepted"], "expected": "it is ab that this solution is ac"},
+    {"name": "no root matches", "args": [["x"], "hello world"], "expected": "hello world"},
+    {"name": "a root longer than the word", "args": [["catalog"], "cat"], "expected": "cat"},
+    {"name": "a single word", "args": [["go"], "going"], "expected": "go"},
+    {"name": "root equal to the word", "args": [["same"], "same"], "expected": "same"}
+  ]
+}

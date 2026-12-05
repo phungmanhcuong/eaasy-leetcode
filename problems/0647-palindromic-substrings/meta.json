@@ -1,0 +1,42 @@
+{
+  "id": 647,
+  "slug": "palindromic-substrings",
+  "title": "Palindromic Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "expand-around-centre",
+    "palindrome-dp",
+    "count-substrings"
+  ],
+  "signature": {
+    "name": "countSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expand_around_centres",
+      "name": "Expand around each of the 2n - 1 centres, counting every palindrome found",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_table",
+      "name": "DP table: s[i..j] is a palindrome when the ends match and the inside is one",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

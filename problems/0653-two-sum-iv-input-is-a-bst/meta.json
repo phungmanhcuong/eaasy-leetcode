@@ -1,0 +1,50 @@
+{
+  "id": 653,
+  "slug": "two-sum-iv-input-is-a-bst",
+  "title": "Two Sum IV - Input is a BST",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "two-pointers",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "two-sum-with-hash-set",
+    "bst-inorder-is-sorted",
+    "two-pointers-converging"
+  ],
+  "signature": {
+    "name": "findTarget",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_set_dfs",
+      "name": "Traverse the tree with a set of the values seen; look up the complement",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "inorder_two_pointers",
+      "name": "Inorder traversal into a sorted list, then two pointers from both ends",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

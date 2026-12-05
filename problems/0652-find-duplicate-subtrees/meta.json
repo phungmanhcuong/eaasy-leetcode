@@ -1,0 +1,43 @@
+{
+  "id": 652,
+  "slug": "find-duplicate-subtrees",
+  "title": "Find Duplicate Subtrees",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "subtree-identity-by-serialization",
+    "hash-map-counts",
+    "postorder-returns-subtree-value"
+  ],
+  "signature": {
+    "name": "findDuplicateSubtrees",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<TreeNode>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "serialize_subtrees",
+      "name": "Postorder: serialise every subtree to a string and count the strings",
+      "time": "O(n^2) in the worst case (long strings)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "subtree_ids",
+      "name": "Postorder: give each distinct (value, left id, right id) triple a small integer id",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

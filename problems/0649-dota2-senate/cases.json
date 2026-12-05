@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "RD"
+      ],
+      "expected": "Radiant"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "RDD"
+      ],
+      "expected": "Dire"
+    },
+    {
+      "name": "one Radiant senator",
+      "args": [
+        "R"
+      ],
+      "expected": "Radiant"
+    },
+    {
+      "name": "one Dire senator",
+      "args": [
+        "D"
+      ],
+      "expected": "Dire"
+    },
+    {
+      "name": "Dire moves first with two against three",
+      "args": [
+        "DDRRR"
+      ],
+      "expected": "Dire"
+    },
+    {
+      "name": "Radiant moves first with two against three",
+      "args": [
+        "RRDDD"
+      ],
+      "expected": "Radiant"
+    },
+    {
+      "name": "alternating, Dire first",
+      "args": [
+        "DRRDRDRDRDDRDRDR"
+      ],
+      "expected": "Radiant"
+    },
+    {
+      "name": "equal numbers, Dire first",
+      "args": [
+        "DR"
+      ],
+      "expected": "Dire"
+    },
+    {
+      "name": "the majority at the end still wins",
+      "args": [
+        "RDDD"
+      ],
+      "expected": "Dire"
+    },
+    {
+      "name": "several rounds needed",
+      "args": [
+        "RDRDD"
+      ],
+      "expected": "Radiant"
+    },
+    {
+      "name": "only Radiant",
+      "args": [
+        "RRR"
+      ],
+      "expected": "Radiant"
+    },
+    {
+      "name": "Dire outnumbered by one, moving first",
+      "args": [
+        "DRR"
+      ],
+      "expected": "Radiant"
+    }
+  ]
+}

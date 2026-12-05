@@ -1,0 +1,44 @@
+{
+  "id": 643,
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window",
+    "running-sum"
+  ],
+  "signature": {
+    "name": "findMaxAverage",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sliding_sum",
+      "name": "Slide a window of size k, adding the entering element and removing the leaving one",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_sums",
+      "name": "Prefix sums; every window sum is a difference",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

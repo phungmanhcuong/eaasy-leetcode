@@ -2,7 +2,7 @@
 
 # Problems by number
 
-481 problems solved.
+491 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -487,3 +487,13 @@
 | 639 | [Decode Ways II](../problems/0639-decode-ways-ii/README.md) | Hard | DP with two rolling values; count the ways for one character and for a pair; The same recurrence top-down | local tests only |
 | 640 | [Solve the Equation](../problems/0640-solve-the-equation/README.md) | Medium | Scan both sides collecting the coefficient of x and the constant; solve a * x = b | local tests only |
 | 641 | [Design Circular Deque](../problems/0641-design-circular-deque/README.md) | Medium | Fixed array with a head index and a count; both ends move with modular arithmetic; Doubly linked list with two sentinels and a size limit | local tests only |
+| 643 | [Maximum Average Subarray I](../problems/0643-maximum-average-subarray-i/README.md) | Easy | Slide a window of size k, adding the entering element and removing the leaving one; Prefix sums; every window sum is a difference | local tests only |
+| 645 | [Set Mismatch](../problems/0645-set-mismatch/README.md) | Easy | Negate the cell each value points to: a second visit reveals the duplicate, an unmarked cell the missing number; Two equations from the sum and the sum of squares | local tests only |
+| 646 | [Maximum Length of Pair Chain](../problems/0646-maximum-length-of-pair-chain/README.md) | Medium | Sort by the second number; take every pair that starts after the last taken pair ends; Sort by the first number; longest chain ending at each pair | local tests only |
+| 647 | [Palindromic Substrings](../problems/0647-palindromic-substrings/README.md) | Medium | Expand around each of the 2n - 1 centres, counting every palindrome found; DP table: s[i..j] is a palindrome when the ends match and the inside is one | local tests only |
+| 648 | [Replace Words](../problems/0648-replace-words/README.md) | Medium | Trie of the roots; walk each word and stop at the first root end; Set of roots; test the prefixes of each word from the shortest | local tests only |
+| 649 | [Dota2 Senate](../problems/0649-dota2-senate/README.md) | Medium | A queue of positions per party; the earlier senator bans the other and re-enters at position + n; Simulate the rounds with a counter of pending bans against each party | local tests only |
+| 650 | [2 Keys Keyboard](../problems/0650-2-keys-keyboard/README.md) | Medium | The answer is the sum of the prime factors of n; DP: steps(i) = min over divisors d of steps(d) + i / d | local tests only |
+| 652 | [Find Duplicate Subtrees](../problems/0652-find-duplicate-subtrees/README.md) | Medium | Postorder: serialise every subtree to a string and count the strings; Postorder: give each distinct (value, left id, right id) triple a small integer id | local tests only |
+| 653 | [Two Sum IV - Input is a BST](../problems/0653-two-sum-iv-input-is-a-bst/README.md) | Easy | Traverse the tree with a set of the values seen; look up the complement; Inorder traversal into a sorted list, then two pointers from both ends | local tests only |
+| 654 | [Maximum Binary Tree](../problems/0654-maximum-binary-tree/README.md) | Medium | Build the tree left to right with a decreasing stack; Recursion: the maximum is the root; build the two sides | local tests only |

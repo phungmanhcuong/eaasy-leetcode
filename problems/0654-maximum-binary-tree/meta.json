@@ -1,0 +1,47 @@
+{
+  "id": 654,
+  "slug": "maximum-binary-tree",
+  "title": "Maximum Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "stack",
+    "tree",
+    "monotonic-stack",
+    "binary-tree",
+    "cartesian-tree"
+  ],
+  "patterns": [
+    "divide-and-conquer-on-the-maximum",
+    "monotonic-stack",
+    "cartesian-tree"
+  ],
+  "signature": {
+    "name": "constructMaximumBinaryTree",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "TreeNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack",
+      "name": "Build the tree left to right with a decreasing stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "recursive_max_split",
+      "name": "Recursion: the maximum is the root; build the two sides",
+      "time": "O(n^2) worst case",
+      "space": "O(n)"
+    }
+  ]
+}

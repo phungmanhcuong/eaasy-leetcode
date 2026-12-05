@@ -1,0 +1,44 @@
+{
+  "id": 645,
+  "slug": "set-mismatch",
+  "title": "Set Mismatch",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "index-as-hash",
+    "sign-marking",
+    "sum-and-sum-of-squares",
+    "xor-partition"
+  ],
+  "signature": {
+    "name": "findErrorNums",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sign_marking",
+      "name": "Negate the cell each value points to: a second visit reveals the duplicate, an unmarked cell the missing number",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sum_and_squares",
+      "name": "Two equations from the sum and the sum of squares",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
