@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2637 problems solved.
+2645 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2643,3 +2643,11 @@
 | 3488 | [Closest Equal Element Queries](../problems/3488-closest-equal-element-queries/README.md) | Medium | Group the positions of each value in order; for a position, the closest equal value is its neighbour in that list (the first and last wrap around); the distance on the circle is min(d, n - d) | local tests only |
 | 3489 | [Zero Array Transformation IV](../problems/3489-zero-array-transformation-iv/README.md) | Medium | Each index is on its own: it reaches 0 when some of the queries covering it add up to exactly its value; add queries one at a time, updating each index's set of reachable sums, and stop when every index can reach its value | local tests only |
 | 3490 | [Count Beautiful Numbers](../problems/3490-count-beautiful-numbers/README.md) | Hard | Count beautiful numbers up to x with a digit DP whose state is (position, digit sum, digit product, started); there are few different products, so memoising works; the answer is count(r) - count(l - 1) | local tests only |
+| 3492 | [Maximum Containers on a Ship](../problems/3492-maximum-containers-on-a-ship/README.md) | Easy | There are n * n cells and the weight allows maxWeight / w containers; the answer is the smaller of the two | local tests only |
+| 3493 | [Properties Graph](../problems/3493-properties-graph/README.md) | Medium | Turn each row into a set of values; join two rows in a union-find when they share at least k different values; count the groups | local tests only |
+| 3494 | [Find the Minimum Amount of Time to Brew Potions](../problems/3494-find-the-minimum-amount-of-time-to-brew-potions/README.md) | Medium | Keep when each wizard finishes the previous potion; a new potion that starts at time s reaches wizard i at s + mana * (skill of wizards before i), so s must be at least done[i] minus that for every i; take the largest and update the finish times | local tests only |
+| 3495 | [Minimum Operations to Make Array Elements Zero](../problems/3495-minimum-operations-to-make-array-elements-zero/README.md) | Hard | A number x needs (number of base-4 digits of x) divisions by 4 to reach 0; each operation does two such steps, so a query needs ceil(total steps / 2); count total steps over a range by splitting it at powers of 4 | local tests only |
+| 3498 | [Reverse Degree of a String](../problems/3498-reverse-degree-of-a-string/README.md) | Easy | Add up (reversed alphabet position) * (1-based position in the string) over all letters; 'a' is worth 26 and 'z' is worth 1 | local tests only |
+| 3499 | [Maximize Active Section with Trade I](../problems/3499-maximize-active-section-with-trade-i/README.md) | Medium | Removing a block of 1s that sits between two blocks of 0s joins them, and the joined block then turns into 1s; so the gain is the size of two neighbouring 0 blocks; answer = number of 1s + the best such pair | local tests only |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](../problems/3500-minimum-cost-to-divide-array-into-subarrays/README.md) | Hard | The k * i part of each cost can be rewritten: every cut adds k times the cost of everything after it; with that, best[r] = min over l of best[l] + prefixNums[r] * (cost of l..r) + k * (cost from l to the end) | local tests only |
+| 3502 | [Minimum Cost to Reach Every Position](../problems/3502-minimum-cost-to-reach-every-position/README.md) | Easy | To reach position i you pay one person at or before i to swap with you, then move back for free; so the answer for i is the smallest cost among positions 0..i | local tests only |

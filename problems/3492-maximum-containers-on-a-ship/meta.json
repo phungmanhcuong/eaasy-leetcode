@@ -1,0 +1,40 @@
+{
+  "id": 3492,
+  "slug": "maximum-containers-on-a-ship",
+  "title": "Maximum Containers on a Ship",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "maxContainers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "w"
+      },
+      {
+        "type": "integer",
+        "name": "maxWeight"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_limits",
+      "name": "There are n * n cells and the weight allows maxWeight / w containers; the answer is the smaller of the two",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 3500,
+  "slug": "minimum-cost-to-divide-array-into-subarrays",
+  "title": "Minimum Cost to Divide Array Into Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum",
+    "li-chao-tree"
+  ],
+  "patterns": [
+    "dp-with-rewritten-cost"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_cost_trick",
+      "name": "The k * i part of each cost can be rewritten: every cut adds k times the cost of everything after it; with that, best[r] = min over l of best[l] + prefixNums[r] * (cost of l..r) + k * (cost from l to the end)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

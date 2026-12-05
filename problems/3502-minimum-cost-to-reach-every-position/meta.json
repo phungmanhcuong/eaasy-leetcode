@@ -1,0 +1,32 @@
+{
+  "id": 3502,
+  "slug": "minimum-cost-to-reach-every-position",
+  "title": "Minimum Cost to Reach Every Position",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "prefix-minimum"
+  ],
+  "signature": {
+    "name": "minCosts",
+    "params": [
+      {
+        "name": "cost",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_min",
+      "name": "To reach position i you pay one person at or before i to swap with you, then move back for free; so the answer for i is the smallest cost among positions 0..i",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

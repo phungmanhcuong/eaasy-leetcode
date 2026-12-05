@@ -1,0 +1,41 @@
+{
+  "id": 3493,
+  "slug": "properties-graph",
+  "title": "Properties Graph",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find"
+  ],
+  "signature": {
+    "name": "numberOfComponents",
+    "params": [
+      {
+        "name": "properties",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shared_values",
+      "name": "Turn each row into a set of values; join two rows in a union-find when they share at least k different values; count the groups",
+      "time": "O(n^2 * m)",
+      "space": "O(n * m)"
+    }
+  ]
+}

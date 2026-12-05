@@ -1,0 +1,33 @@
+{
+  "id": 3498,
+  "slug": "reverse-degree-of-a-string",
+  "title": "Reverse Degree of a String",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "reverseDegree",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weighted_sum",
+      "name": "Add up (reversed alphabet position) * (1-based position in the string) over all letters; 'a' is worth 26 and 'z' is worth 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

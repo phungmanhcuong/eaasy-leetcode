@@ -1,0 +1,38 @@
+{
+  "id": 3494,
+  "slug": "find-the-minimum-amount-of-time-to-brew-potions",
+  "title": "Find the Minimum Amount of Time to Brew Potions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "simulate-with-offsets"
+  ],
+  "signature": {
+    "name": "minTime",
+    "params": [
+      {
+        "name": "skill",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "mana"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "earliest_start",
+      "name": "Keep when each wizard finishes the previous potion; a new potion that starts at time s reaches wizard i at s + mana * (skill of wizards before i), so s must be at least done[i] minus that for every i; take the largest and update the finish times",
+      "time": "O(n * m)",
+      "space": "O(n)"
+    }
+  ]
+}

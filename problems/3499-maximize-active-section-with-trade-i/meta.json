@@ -1,0 +1,33 @@
+{
+  "id": 3499,
+  "slug": "maximize-active-section-with-trade-i",
+  "title": "Maximize Active Section with Trade I",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "blocks"
+  ],
+  "signature": {
+    "name": "maxActiveSectionsAfterTrade",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "neighbour_zero_blocks",
+      "name": "Removing a block of 1s that sits between two blocks of 0s joins them, and the joined block then turns into 1s; so the gain is the size of two neighbouring 0 blocks; answer = number of 1s + the best such pair",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
