@@ -1,0 +1,33 @@
+{
+  "id": 3914,
+  "slug": "minimum-operations-to-make-array-non-decreasing",
+  "title": "Minimum Operations to Make Array Non Decreasing",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "sum-of-drops"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_up_drops",
+      "name": "Each drop nums[i] > nums[i + 1] must be closed by raising a block that starts at i + 1, which costs at least the drop; raising nums[i + 1 ..] to the end closes it without opening a new one, so the answer is the sum of all drops",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

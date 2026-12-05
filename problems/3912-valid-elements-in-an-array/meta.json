@@ -1,0 +1,32 @@
+{
+  "id": 3912,
+  "slug": "valid-elements-in-an-array",
+  "title": "Valid Elements in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "prefix-max-suffix-max"
+  ],
+  "signature": {
+    "name": "findValidElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "beats_one_side",
+      "name": "Compute the largest number before each index and after each index; keep a number if it beats everything on its left or everything on its right",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 3908,
+  "slug": "valid-digit-number",
+  "title": "Valid Digit Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "string-check"
+  ],
+  "signature": {
+    "name": "validDigit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_digits",
+      "name": "Write n as a string; it is valid when it contains the digit x and its first character is not x",
+      "time": "O(digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

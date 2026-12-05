@@ -1,0 +1,34 @@
+{
+  "id": 3913,
+  "slug": "sort-vowels-by-frequency",
+  "title": "Sort Vowels by Frequency",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-and-refill"
+  ],
+  "signature": {
+    "name": "sortVowels",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "refill_vowel_slots",
+      "name": "Count each vowel and note where it first appears; order the vowels by count (high first), then by first appearance; write them back into the vowel positions in that order, each repeated as often as it appears",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

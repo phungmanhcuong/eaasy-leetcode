@@ -1,0 +1,32 @@
+{
+  "id": 3909,
+  "slug": "compare-sums-of-bitonic-parts",
+  "title": "Compare Sums of Bitonic Parts",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "find-the-peak"
+  ],
+  "signature": {
+    "name": "compareBitonicSums",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_both_sides",
+      "name": "Find the peak (the largest number), add the numbers up to it and from it, and compare the two sums",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

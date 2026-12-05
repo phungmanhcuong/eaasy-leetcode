@@ -1,0 +1,40 @@
+{
+  "id": 3906,
+  "slug": "count-good-integers-on-a-grid-path",
+  "title": "Count Good Integers on a Grid Path",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "countGoodIntegersOnPath",
+    "params": [
+      {
+        "name": "l",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "r"
+      },
+      {
+        "type": "string",
+        "name": "directions"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "path_digit_dp",
+      "name": "A right/down path visits grid cells in increasing row-major order, so the 7 path digits are just 7 of the 16 digit positions, read left to right; count numbers up to x whose digits at those positions never go down, with a digit DP that remembers the last path digit",
+      "time": "O(16 * 10 * 10)",
+      "space": "O(16 * 10)"
+    }
+  ]
+}

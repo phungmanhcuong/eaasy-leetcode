@@ -1,0 +1,42 @@
+{
+  "id": 3910,
+  "slug": "count-connected-subgraphs-with-even-node-sum",
+  "title": "Count Connected Subgraphs with Even Node Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "enumeration"
+  ],
+  "patterns": [
+    "subset-enumeration"
+  ],
+  "signature": {
+    "name": "evenSumSubgraphs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_every_subset",
+      "name": "With at most 13 nodes there are at most 8,191 subsets; for each, check that its node values add up to an even number and that a search from one of its nodes reaches all of them using only nodes inside the subset",
+      "time": "O(2^n * n)",
+      "space": "O(n)"
+    }
+  ]
+}

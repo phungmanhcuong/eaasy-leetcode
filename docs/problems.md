@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2976 problems solved.
+2984 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2982,3 +2982,11 @@
 | 3903 | [Smallest Stable Index I](../problems/3903-smallest-stable-index-i/README.md) | Easy | Compute the largest number up to each index and the smallest number from each index on; return the first index where the difference is at most k | local tests only |
 | 3904 | [Smallest Stable Index II](../problems/3904-smallest-stable-index-ii/README.md) | Medium | Compute the largest number up to each index and the smallest number from each index on; return the first index where the difference is at most k | local tests only |
 | 3905 | [Multi Source Flood Fill](../problems/3905-multi-source-flood-fill/README.md) | Medium | Spread from all sources at once, one BFS level at a time; collect every uncoloured cell reached in a level with the largest colour that reaches it, and colour them only after the whole level is done | local tests only |
+| 3906 | [Count Good Integers on a Grid Path](../problems/3906-count-good-integers-on-a-grid-path/README.md) | Hard | A right/down path visits grid cells in increasing row-major order, so the 7 path digits are just 7 of the 16 digit positions, read left to right; count numbers up to x whose digits at those positions never go down, with a digit DP that remembers the last path digit | local tests only |
+| 3908 | [Valid Digit Number](../problems/3908-valid-digit-number/README.md) | Easy | Write n as a string; it is valid when it contains the digit x and its first character is not x | local tests only |
+| 3909 | [Compare Sums of Bitonic Parts](../problems/3909-compare-sums-of-bitonic-parts/README.md) | Medium | Find the peak (the largest number), add the numbers up to it and from it, and compare the two sums | local tests only |
+| 3910 | [Count Connected Subgraphs with Even Node Sum](../problems/3910-count-connected-subgraphs-with-even-node-sum/README.md) | Hard | With at most 13 nodes there are at most 8,191 subsets; for each, check that its node values add up to an even number and that a search from one of its nodes reaches all of them using only nodes inside the subset | local tests only |
+| 3911 | [K-th Smallest Remaining Even Integer in Subarray Queries](../problems/3911-k-th-smallest-remaining-even-integer-in-subarray-queries/README.md) | Hard | The even numbers inside nums[l..r] form one block of the sorted list of all even numbers in nums; the j-th removed even E_j has E_j/2 - j survivors before it, which only grows with j; binary-search how many removed evens come before the answer, then the answer is 2 * (k + that count) | local tests only |
+| 3912 | [Valid Elements in an Array](../problems/3912-valid-elements-in-an-array/README.md) | Easy | Compute the largest number before each index and after each index; keep a number if it beats everything on its left or everything on its right | local tests only |
+| 3913 | [Sort Vowels by Frequency](../problems/3913-sort-vowels-by-frequency/README.md) | Medium | Count each vowel and note where it first appears; order the vowels by count (high first), then by first appearance; write them back into the vowel positions in that order, each repeated as often as it appears | local tests only |
+| 3914 | [Minimum Operations to Make Array Non Decreasing](../problems/3914-minimum-operations-to-make-array-non-decreasing/README.md) | Medium | Each drop nums[i] > nums[i + 1] must be closed by raising a block that starts at i + 1, which costs at least the drop; raising nums[i + 1 ..] to the end closes it without opening a new one, so the answer is the sum of all drops | local tests only |

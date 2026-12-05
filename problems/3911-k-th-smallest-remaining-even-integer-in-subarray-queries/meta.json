@@ -1,0 +1,37 @@
+{
+  "id": 3911,
+  "slug": "k-th-smallest-remaining-even-integer-in-subarray-queries",
+  "title": "K-th Smallest Remaining Even Integer in Subarray Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "kth-missing-with-binary-search"
+  ],
+  "signature": {
+    "name": "kthRemainingInteger",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "removed_evens",
+      "name": "The even numbers inside nums[l..r] form one block of the sorted list of all even numbers in nums; the j-th removed even E_j has E_j/2 - j survivors before it, which only grows with j; binary-search how many removed evens come before the answer, then the answer is 2 * (k + that count)",
+      "time": "O(n + q log n)",
+      "space": "O(n)"
+    }
+  ]
+}
