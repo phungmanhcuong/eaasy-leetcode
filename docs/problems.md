@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2161 problems solved.
+2173 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2167,3 +2167,15 @@
 | 2849 | [Determine if a Cell Is Reachable at a Given Time](../problems/2849-determine-if-a-cell-is-reachable-at-a-given-time/README.md) | Medium | Moving one step in any of 8 directions, the fewest steps is max(|dx|, |dy|); any later time also works by wasting steps, except that standing still for exactly 1 second is impossible | local tests only |
 | 2850 | [Minimum Moves to Spread Stones Over Grid](../problems/2850-minimum-moves-to-spread-stones-over-grid/README.md) | Medium | List one entry per extra stone and one per empty cell (at most 8 each); try every way to match them and add the grid distances; keep the cheapest | local tests only |
 | 2851 | [String Transformation](../problems/2851-string-transformation/README.md) | Hard | Every operation is a rotation by 1..n-1 places; count the rotations that turn s into t with KMP; the number of k-step sequences that end at a given total rotation has a closed formula ((n - 1)^k +/- ...) / n | local tests only |
+| 2855 | [Minimum Right Shifts to Sort the Array](../problems/2855-minimum-right-shifts-to-sort-the-array/README.md) | Easy | A sorted array that was rotated goes down at most once; find that drop; it must be the only one, and the last number must be smaller than the first; then n - (drop index) shifts put it back | local tests only |
+| 2856 | [Minimum Array Length After Pair Removals](../problems/2856-minimum-array-length-after-pair-removals/README.md) | Medium | Each removal takes two different values; if one value fills more than half the array, its extra copies stay (2f - n); otherwise everything pairs up except one number when n is odd | local tests only |
+| 2857 | [Count Pairs of Points With Distance k](../problems/2857-count-pairs-of-points-with-distance-k/README.md) | Medium | k is at most 100, so try every split k = a + b; a partner of (x, y) must be (x XOR a, y XOR b); count earlier points with a map | local tests only |
+| 2858 | [Minimum Edge Reversals So Every Node Is Reachable](../problems/2858-minimum-edge-reversals-so-every-node-is-reachable/README.md) | Hard | Count the reversals needed from node 0 with one walk; moving the root across an edge changes the count by exactly 1 (+1 if the edge pointed away from the old root, -1 if towards it), so a second walk gives every answer | local tests only |
+| 2859 | [Sum of Values at Indices With K Set Bits](../problems/2859-sum-of-values-at-indices-with-k-set-bits/README.md) | Easy | Add the numbers whose index has exactly k bits set to 1 | local tests only |
+| 2860 | [Happy Students](../problems/2860-happy-students/README.md) | Medium | Sort; if k students are chosen, they must be the k with the smallest numbers, and it works when the k-th smallest is below k and the next one is above k; try every k | local tests only |
+| 2861 | [Maximum Number of Alloys](../problems/2861-maximum-number-of-alloys/README.md) | Medium | All alloys must come from one machine; for each machine, binary search the largest count whose missing metal costs at most the budget | local tests only |
+| 2862 | [Maximum Element-Sum of a Complete Subset of Indices](../problems/2862-maximum-element-sum-of-a-complete-subset-of-indices/README.md) | Hard | Two 1-based indexes multiply to a perfect square exactly when they share the same 'square-free part'; every group looks like i * 1, i * 4, i * 9, ...; add up each group and keep the biggest | local tests only |
+| 2864 | [Maximum Odd Binary Number](../problems/2864-maximum-odd-binary-number/README.md) | Easy | An odd binary number ends in 1; put one 1 at the end and all the other 1s at the front, with the 0s in between | local tests only |
+| 2865 | [Beautiful Towers I](../problems/2865-beautiful-towers-i/README.md) | Medium | Try each tower as the peak; walking away from it, each height is the smaller of its own limit and the height next to it; add them up and keep the best | local tests only |
+| 2866 | [Beautiful Towers II](../problems/2866-beautiful-towers-ii/README.md) | Medium | left[i] = best total of a non-decreasing run ending at i; a monotonic stack finds the last smaller limit j, so left[i] = left[j] + heights[i] * (i - j); do the same from the right and combine at each peak | local tests only |
+| 2867 | [Count Valid Paths in a Tree](../problems/2867-count-valid-paths-in-a-tree/README.md) | Hard | Group the non-prime nodes into connected pieces (union-find); a good path has exactly one prime node, so for each prime count paths that end at it plus paths that pass through it between two different neighbouring pieces | local tests only |

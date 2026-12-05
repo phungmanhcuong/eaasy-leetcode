@@ -1,0 +1,34 @@
+{
+  "id": 2866,
+  "slug": "beautiful-towers-ii",
+  "title": "Beautiful Towers II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-prefix-sums"
+  ],
+  "signature": {
+    "name": "maximumSumOfHeights",
+    "params": [
+      {
+        "name": "maxHeights",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_sides",
+      "name": "left[i] = best total of a non-decreasing run ending at i; a monotonic stack finds the last smaller limit j, so left[i] = left[j] + heights[i] * (i - j); do the same from the right and combine at each peak",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

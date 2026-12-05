@@ -1,0 +1,38 @@
+{
+  "id": 2857,
+  "slug": "count-pairs-of-points-with-distance-k",
+  "title": "Count Pairs of Points With Distance k",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "split-k-and-look-up"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "coordinates",
+        "type": "list<list<integer>>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_split",
+      "name": "k is at most 100, so try every split k = a + b; a partner of (x, y) must be (x XOR a, y XOR b); count earlier points with a map",
+      "time": "O(n * k)",
+      "space": "O(n)"
+    }
+  ]
+}

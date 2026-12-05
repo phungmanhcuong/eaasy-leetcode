@@ -1,0 +1,39 @@
+{
+  "id": 2858,
+  "slug": "minimum-edge-reversals-so-every-node-is-reachable",
+  "title": "Minimum Edge Reversals So Every Node Is Reachable",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "rerooting"
+  ],
+  "signature": {
+    "name": "minEdgeReversals",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reroot",
+      "name": "Count the reversals needed from node 0 with one walk; moving the root across an edge changes the count by exactly 1 (+1 if the edge pointed away from the old root, -1 if towards it), so a second walk gives every answer",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

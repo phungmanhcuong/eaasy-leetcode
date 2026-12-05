@@ -1,0 +1,37 @@
+{
+  "id": 2856,
+  "slug": "minimum-array-length-after-pair-removals",
+  "title": "Minimum Array Length After Pair Removals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "most-frequent-value-decides"
+  ],
+  "signature": {
+    "name": "minLengthAfterRemovals",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_group",
+      "name": "Each removal takes two different values; if one value fills more than half the array, its extra copies stay (2f - n); otherwise everything pairs up except one number when n is odd",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 2861,
+  "slug": "maximum-number-of-alloys",
+  "title": "Maximum Number of Alloys",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maxNumberOfAlloys",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "budget"
+      },
+      {
+        "type": "list<list<integer>>",
+        "name": "composition"
+      },
+      {
+        "type": "list<integer>",
+        "name": "stock"
+      },
+      {
+        "type": "list<integer>",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_each_machine",
+      "name": "All alloys must come from one machine; for each machine, binary search the largest count whose missing metal costs at most the budget",
+      "time": "O(k * n * log(budget + stock))",
+      "space": "O(1)"
+    }
+  ]
+}

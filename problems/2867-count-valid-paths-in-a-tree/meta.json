@@ -1,0 +1,43 @@
+{
+  "id": 2867,
+  "slug": "count-valid-paths-in-a-tree",
+  "title": "Count Valid Paths in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "number-theory",
+    "primality-test",
+    "sieve-theory",
+    "prime-number-sieve"
+  ],
+  "patterns": [
+    "components-around-each-prime"
+  ],
+  "signature": {
+    "name": "countPaths",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_hubs",
+      "name": "Group the non-prime nodes into connected pieces (union-find); a good path has exactly one prime node, so for each prime count paths that end at it plus paths that pass through it between two different neighbouring pieces",
+      "time": "O(n log log n + n α(n))",
+      "space": "O(n)"
+    }
+  ]
+}

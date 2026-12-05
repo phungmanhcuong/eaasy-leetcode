@@ -1,0 +1,37 @@
+{
+  "id": 2859,
+  "slug": "sum-of-values-at-indices-with-k-set-bits",
+  "title": "Sum of Values at Indices With K Set Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-count"
+  ],
+  "signature": {
+    "name": "sumIndicesWithKSetBits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bits",
+      "name": "Add the numbers whose index has exactly k bits set to 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

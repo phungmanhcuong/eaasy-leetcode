@@ -1,0 +1,34 @@
+{
+  "id": 2865,
+  "slug": "beautiful-towers-i",
+  "title": "Beautiful Towers I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "try-each-peak"
+  ],
+  "signature": {
+    "name": "maximumSumOfHeights",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "each_peak",
+      "name": "Try each tower as the peak; walking away from it, each height is the smaller of its own limit and the height next to it; add them up and keep the best",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

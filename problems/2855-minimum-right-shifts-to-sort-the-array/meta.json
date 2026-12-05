@@ -1,0 +1,32 @@
+{
+  "id": 2855,
+  "slug": "minimum-right-shifts-to-sort-the-array",
+  "title": "Minimum Right Shifts to Sort the Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "find-the-rotation-point"
+  ],
+  "signature": {
+    "name": "minimumRightShifts",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_drop",
+      "name": "A sorted array that was rotated goes down at most once; find that drop; it must be the only one, and the last number must be smaller than the first; then n - (drop index) shifts put it back",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
