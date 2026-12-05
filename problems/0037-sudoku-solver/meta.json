@@ -1,0 +1,49 @@
+{
+  "id": 37,
+  "slug": "sudoku-solver",
+  "title": "Sudoku Solver",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "backtracking",
+    "matrix",
+    "algorithm-x",
+    "dancing-links"
+  ],
+  "patterns": [
+    "backtracking",
+    "bitmask",
+    "constraint-propagation",
+    "most-constrained-first"
+  ],
+  "signature": {
+    "name": "solveSudoku",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmask_most_constrained",
+      "name": "Backtracking with bitmasks, fewest-candidates cell first",
+      "time": "exponential worst case; fast in practice",
+      "space": "O(81)"
+    },
+    {
+      "file": "simple_backtracking",
+      "name": "Backtracking cell by cell with a rule check",
+      "time": "exponential worst case",
+      "space": "O(81)"
+    }
+  ]
+}

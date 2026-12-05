@@ -1,0 +1,50 @@
+{
+  "id": 42,
+  "slug": "trapping-rain-water",
+  "title": "Trapping Rain Water",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "dynamic-programming",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "two-pointers-opposite-ends",
+    "prefix-suffix-max",
+    "monotonic-stack"
+  ],
+  "signature": {
+    "name": "trap",
+    "params": [
+      {
+        "name": "height",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Two pointers with running maxima",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_suffix_max",
+      "name": "Highest wall to the left and to the right of each cell",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "monotonic_stack",
+      "name": "Monotonic stack, fill layer by layer",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

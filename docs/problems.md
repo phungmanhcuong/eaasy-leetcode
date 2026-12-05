@@ -2,7 +2,7 @@
 
 # Problems by number
 
-42 problems solved.
+48 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -42,8 +42,14 @@
 | 34 | [Find First and Last Position of Element in Sorted Array](../problems/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Lower bound of target and of target + 1; Two searches: leftmost and rightmost hit | local tests only |
 | 35 | [Search Insert Position](../problems/0035-search-insert-position/README.md) | Easy | Lower bound; The standard library's binary search | local tests only |
 | 36 | [Valid Sudoku](../problems/0036-valid-sudoku/README.md) | Medium | One pass, a bitmask per row, column and box; One pass, one set of tagged entries | local tests only |
+| 37 | [Sudoku Solver](../problems/0037-sudoku-solver/README.md) | Hard | Backtracking with bitmasks, fewest-candidates cell first; Backtracking cell by cell with a rule check | local tests only |
 | 38 | [Count and Say](../problems/0038-count-and-say/README.md) | Medium | Build term after term by grouping runs; Recursion on the previous term | local tests only |
 | 39 | [Combination Sum](../problems/0039-combination-sum/README.md) | Medium | Backtracking over sorted candidates with a start index; Table of combinations per sum (unbounded knapsack) | local tests only |
+| 40 | [Combination Sum II](../problems/0040-combination-sum-ii/README.md) | Medium | Sort, backtrack, skip equal values at the same level; Backtrack over distinct values with their counts | local tests only |
+| 41 | [First Missing Positive](../problems/0041-first-missing-positive/README.md) | Hard | Put each value v at index v - 1; Mark presence with the sign of the cell; Hash set of the values | local tests only |
+| 42 | [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) | Hard | Two pointers with running maxima; Highest wall to the left and to the right of each cell; Monotonic stack, fill layer by layer | local tests only |
+| 43 | [Multiply Strings](../problems/0043-multiply-strings/README.md) | Medium | Collect digit products by position, then carry; School method: one shifted row per digit, added up | local tests only |
+| 44 | [Wildcard Matching](../problems/0044-wildcard-matching/README.md) | Hard | Greedy with a return point at the last star; Table over (text position, pattern position), one row kept | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |

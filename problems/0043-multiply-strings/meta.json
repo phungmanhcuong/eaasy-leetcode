@@ -1,0 +1,46 @@
+{
+  "id": 43,
+  "slug": "multiply-strings",
+  "title": "Multiply Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "digit-by-digit-arithmetic",
+    "grid-of-products",
+    "big-number"
+  ],
+  "signature": {
+    "name": "multiply",
+    "params": [
+      {
+        "name": "num1",
+        "type": "string"
+      },
+      {
+        "name": "num2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "position_products",
+      "name": "Collect digit products by position, then carry",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    },
+    {
+      "file": "add_shifted_rows",
+      "name": "School method: one shifted row per digit, added up",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

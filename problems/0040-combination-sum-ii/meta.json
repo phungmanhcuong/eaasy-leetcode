@@ -1,0 +1,47 @@
+{
+  "id": 40,
+  "slug": "combination-sum-ii",
+  "title": "Combination Sum II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "skip-duplicates",
+    "pruning",
+    "combinations-without-reuse"
+  ],
+  "signature": {
+    "name": "combinationSum2",
+    "params": [
+      {
+        "name": "candidates",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_skip",
+      "name": "Sort, backtrack, skip equal values at the same level",
+      "time": "O(2^n) worst case",
+      "space": "O(n)"
+    },
+    {
+      "file": "backtracking_counts",
+      "name": "Backtrack over distinct values with their counts",
+      "time": "O(2^n) worst case",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -4,7 +4,11 @@
 
 Topics are LeetCode's own tags.
 
-[array](#array) (16) · [backtracking](#backtracking) (3) · [binary-search](#binary-search) (4) · [binary-tree](#binary-tree) (2) · [bit-manipulation](#bit-manipulation) (1) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (2) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (4) · [greedy](#greedy) (1) · [hash-table](#hash-table) (8) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (7) · [manacher](#manacher) (1) · [math](#math) (7) · [matrix](#matrix) (1) · [merge-sort](#merge-sort) (1) · [recursion](#recursion) (5) · [sliding-window](#sliding-window) (2) · [sorting](#sorting) (3) · [stack](#stack) (3) · [string](#string) (15) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (11) · [z-algorithm](#z-algorithm) (1)
+[algorithm-x](#algorithm-x) (1) · [array](#array) (20) · [backtracking](#backtracking) (5) · [binary-search](#binary-search) (4) · [binary-tree](#binary-tree) (2) · [bit-manipulation](#bit-manipulation) (1) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (2) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (6) · [greedy](#greedy) (2) · [hash-table](#hash-table) (10) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (7) · [manacher](#manacher) (1) · [math](#math) (8) · [matrix](#matrix) (2) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (1) · [recursion](#recursion) (6) · [simulation](#simulation) (1) · [sliding-window](#sliding-window) (2) · [sorting](#sorting) (3) · [stack](#stack) (4) · [string](#string) (17) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (12) · [z-algorithm](#z-algorithm) (1)
+
+## algorithm-x
+
+- 37. [Sudoku Solver](../problems/0037-sudoku-solver/README.md) (Hard)
 
 ## array
 
@@ -22,14 +26,20 @@ Topics are LeetCode's own tags.
 - 34. [Find First and Last Position of Element in Sorted Array](../problems/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) (Medium)
 - 35. [Search Insert Position](../problems/0035-search-insert-position/README.md) (Easy)
 - 36. [Valid Sudoku](../problems/0036-valid-sudoku/README.md) (Medium)
+- 37. [Sudoku Solver](../problems/0037-sudoku-solver/README.md) (Hard)
 - 39. [Combination Sum](../problems/0039-combination-sum/README.md) (Medium)
+- 40. [Combination Sum II](../problems/0040-combination-sum-ii/README.md) (Medium)
+- 41. [First Missing Positive](../problems/0041-first-missing-positive/README.md) (Hard)
+- 42. [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) (Hard)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## backtracking
 
 - 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
 - 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
+- 37. [Sudoku Solver](../problems/0037-sudoku-solver/README.md) (Hard)
 - 39. [Combination Sum](../problems/0039-combination-sum/README.md) (Medium)
+- 40. [Combination Sum II](../problems/0040-combination-sum-ii/README.md) (Medium)
 
 ## binary-search
 
@@ -61,6 +71,10 @@ Topics are LeetCode's own tags.
 
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
 
+## dancing-links
+
+- 37. [Sudoku Solver](../problems/0037-sudoku-solver/README.md) (Hard)
+
 ## depth-first-search
 
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
@@ -85,10 +99,13 @@ Topics are LeetCode's own tags.
 - 10. [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) (Hard)
 - 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
 - 32. [Longest Valid Parentheses](../problems/0032-longest-valid-parentheses/README.md) (Hard)
+- 42. [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) (Hard)
+- 44. [Wildcard Matching](../problems/0044-wildcard-matching/README.md) (Hard)
 
 ## greedy
 
 - 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
+- 44. [Wildcard Matching](../problems/0044-wildcard-matching/README.md) (Hard)
 
 ## hash-table
 
@@ -99,6 +116,8 @@ Topics are LeetCode's own tags.
 - 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
 - 30. [Substring with Concatenation of All Words](../problems/0030-substring-with-concatenation-of-all-words/README.md) (Hard)
 - 36. [Valid Sudoku](../problems/0036-valid-sudoku/README.md) (Medium)
+- 37. [Sudoku Solver](../problems/0037-sudoku-solver/README.md) (Hard)
+- 41. [First Missing Positive](../problems/0041-first-missing-positive/README.md) (Hard)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## heap-priority-queue
@@ -131,15 +150,21 @@ Topics are LeetCode's own tags.
 - 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
 - 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
 - 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
+- 43. [Multiply Strings](../problems/0043-multiply-strings/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## matrix
 
 - 36. [Valid Sudoku](../problems/0036-valid-sudoku/README.md) (Medium)
+- 37. [Sudoku Solver](../problems/0037-sudoku-solver/README.md) (Hard)
 
 ## merge-sort
 
 - 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
+
+## monotonic-stack
+
+- 42. [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) (Hard)
 
 ## recursion
 
@@ -148,6 +173,11 @@ Topics are LeetCode's own tags.
 - 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
 - 24. [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) (Medium)
 - 25. [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) (Hard)
+- 44. [Wildcard Matching](../problems/0044-wildcard-matching/README.md) (Hard)
+
+## simulation
+
+- 43. [Multiply Strings](../problems/0043-multiply-strings/README.md) (Medium)
 
 ## sliding-window
 
@@ -164,6 +194,7 @@ Topics are LeetCode's own tags.
 
 - 20. [Valid Parentheses](../problems/0020-valid-parentheses/README.md) (Easy)
 - 32. [Longest Valid Parentheses](../problems/0032-longest-valid-parentheses/README.md) (Hard)
+- 42. [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) (Hard)
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
 
 ## string
@@ -183,6 +214,8 @@ Topics are LeetCode's own tags.
 - 30. [Substring with Concatenation of All Words](../problems/0030-substring-with-concatenation-of-all-words/README.md) (Hard)
 - 32. [Longest Valid Parentheses](../problems/0032-longest-valid-parentheses/README.md) (Hard)
 - 38. [Count and Say](../problems/0038-count-and-say/README.md) (Medium)
+- 43. [Multiply Strings](../problems/0043-multiply-strings/README.md) (Medium)
+- 44. [Wildcard Matching](../problems/0044-wildcard-matching/README.md) (Hard)
 
 ## string-matching
 
@@ -213,6 +246,7 @@ Topics are LeetCode's own tags.
 - 27. [Remove Element](../problems/0027-remove-element/README.md) (Easy)
 - 28. [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) (Easy)
 - 31. [Next Permutation](../problems/0031-next-permutation/README.md) (Medium)
+- 42. [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) (Hard)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## z-algorithm

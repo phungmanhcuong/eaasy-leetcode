@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aa", "a"], "expected": false},
+    {"name": "example 2, star matches all", "args": ["aa", "*"], "expected": true},
+    {"name": "example 3, question mark is one character", "args": ["cb", "?a"], "expected": false},
+    {"name": "star must stop early", "args": ["adceb", "*a*b"], "expected": true},
+    {"name": "no way to finish", "args": ["acdcb", "a*c?b"], "expected": false},
+    {"name": "both empty", "args": ["", ""], "expected": true},
+    {"name": "empty text, stars", "args": ["", "***"], "expected": true},
+    {"name": "empty text, question mark", "args": ["", "?"], "expected": false},
+    {"name": "empty pattern", "args": ["a", ""], "expected": false},
+    {"name": "star matches nothing", "args": ["abc", "a*bc"], "expected": true},
+    {"name": "trailing stars", "args": ["abc", "abc***"], "expected": true},
+    {"name": "trailing letter after star missing", "args": ["abc", "abc*d"], "expected": false},
+    {"name": "star has to be extended several times", "args": ["aaab", "*ab"], "expected": true},
+    {"name": "second star rescues", "args": ["abcabczzzde", "*abc???de*"], "expected": true},
+    {"name": "mississippi", "args": ["mississippi", "m??*ss*?i*pi"], "expected": false},
+    {"name": "question marks only", "args": ["abc", "???"], "expected": true},
+    {"name": "too many question marks", "args": ["ab", "???"], "expected": false},
+    {"name": "many stars against a long text", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaab", "*a*a*a*a*a*a*a*c"], "expected": false}
+  ]
+}

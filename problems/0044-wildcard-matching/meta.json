@@ -1,0 +1,46 @@
+{
+  "id": 44,
+  "slug": "wildcard-matching",
+  "title": "Wildcard Matching",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "recursion"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "greedy-backtrack-last-star"
+  ],
+  "signature": {
+    "name": "isMatch",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "p",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_last_star",
+      "name": "Greedy with a return point at the last star",
+      "time": "O(m * n) worst, O(m + n) typical",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp",
+      "name": "Table over (text position, pattern position), one row kept",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

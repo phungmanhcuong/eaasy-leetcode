@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["2", "3"], "expected": "6"},
+    {"name": "example 2", "args": ["123", "456"], "expected": "56088"},
+    {"name": "zero times something", "args": ["0", "12345"], "expected": "0"},
+    {"name": "something times zero", "args": ["9133", "0"], "expected": "0"},
+    {"name": "zero times zero", "args": ["0", "0"], "expected": "0"},
+    {"name": "one", "args": ["1", "987654321"], "expected": "987654321"},
+    {"name": "carries everywhere", "args": ["99", "99"], "expected": "9801"},
+    {"name": "nines", "args": ["999", "999"], "expected": "998001"},
+    {"name": "different lengths", "args": ["9", "99999"], "expected": "899991"},
+    {"name": "trailing zeros", "args": ["100", "1000"], "expected": "100000"},
+    {"name": "beyond 64 bits", "args": ["123456789012345678901234567890", "987654321098765432109876543210"], "expected": "121932631137021795226185032733622923332237463801111263526900"},
+    {"name": "single digits with carry", "args": ["9", "9"], "expected": "81"},
+    {"name": "no leading zero in the result", "args": ["10", "10"], "expected": "100"}
+  ]
+}

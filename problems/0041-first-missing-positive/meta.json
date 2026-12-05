@@ -1,0 +1,47 @@
+{
+  "id": 41,
+  "slug": "first-missing-positive",
+  "title": "First Missing Positive",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "cyclic-sort",
+    "index-as-hash",
+    "in-place-array"
+  ],
+  "signature": {
+    "name": "firstMissingPositive",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cyclic_sort",
+      "name": "Put each value v at index v - 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sign_marking",
+      "name": "Mark presence with the sign of the cell",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_set",
+      "name": "Hash set of the values",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
