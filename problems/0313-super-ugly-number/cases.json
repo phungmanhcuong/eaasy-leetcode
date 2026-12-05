@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        12,
+        [
+          2,
+          7,
+          13,
+          19
+        ]
+      ],
+      "expected": 32
+    },
+    {
+      "name": "example 2, the first is always 1",
+      "args": [
+        1,
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "same as ugly numbers",
+      "args": [
+        10,
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "expected": 12
+    },
+    {
+      "name": "one prime: its powers",
+      "args": [
+        5,
+        [
+          2
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "name": "one prime, larger",
+      "args": [
+        4,
+        [
+          7
+        ]
+      ],
+      "expected": 343
+    },
+    {
+      "name": "second number is the smallest prime",
+      "args": [
+        2,
+        [
+          3,
+          5,
+          7
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "values reached in several ways are counted once",
+      "args": [
+        7,
+        [
+          2,
+          3
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "two primes",
+      "args": [
+        10,
+        [
+          2,
+          3
+        ]
+      ],
+      "expected": 18
+    },
+    {
+      "name": "large primes",
+      "args": [
+        5,
+        [
+          11,
+          13
+        ]
+      ],
+      "expected": 143
+    },
+    {
+      "name": "many small primes",
+      "args": [
+        15,
+        [
+          2,
+          3,
+          5,
+          7,
+          11
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "name": "longer",
+      "args": [
+        100,
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "expected": 1536
+    },
+    {
+      "name": "near the 32-bit limit",
+      "args": [
+        1000,
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "expected": 51200000
+    }
+  ]
+}

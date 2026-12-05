@@ -1,0 +1,16 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [4, [[1, 0], [1, 2], [1, 3]]], "expected": [1]},
+    {"name": "example 2, two centres", "args": [6, [[3, 0], [3, 1], [3, 2], [3, 4], [5, 4]]], "expected": [3, 4]},
+    {"name": "one node", "args": [1, []], "expected": [0]},
+    {"name": "two nodes", "args": [2, [[0, 1]]], "expected": [0, 1]},
+    {"name": "a path of three", "args": [3, [[0, 1], [1, 2]]], "expected": [1]},
+    {"name": "a path of four", "args": [4, [[0, 1], [1, 2], [2, 3]]], "expected": [1, 2]},
+    {"name": "a path of five", "args": [5, [[0, 1], [1, 2], [2, 3], [3, 4]]], "expected": [2]},
+    {"name": "a star", "args": [5, [[0, 1], [0, 2], [0, 3], [0, 4]]], "expected": [0]},
+    {"name": "the centre is not the node of highest degree", "args": [7, [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [4, 6]]], "expected": [2, 3]},
+    {"name": "long arm and short arms", "args": [8, [[0, 1], [1, 2], [2, 3], [3, 4], [2, 5], [2, 6], [2, 7]]], "expected": [2]},
+    {"name": "edges in mixed order", "args": [6, [[0, 3], [1, 3], [2, 3], [4, 3], [5, 4]]], "expected": [3, 4]}
+  ]
+}

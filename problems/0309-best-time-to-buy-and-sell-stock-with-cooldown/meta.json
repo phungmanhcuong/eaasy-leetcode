@@ -1,0 +1,40 @@
+{
+  "id": 309,
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "title": "Best Time to Buy and Sell Stock with Cooldown",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "state-machine-dp",
+    "cooldown"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_states",
+      "name": "Three states per day: holding, just sold, resting",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_take_or_skip",
+      "name": "DP by day: skip the day, or buy here and try every selling day",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 312,
+  "slug": "burst-balloons",
+  "title": "Burst Balloons",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp",
+    "think-about-the-last-step",
+    "memoized-recursion"
+  ],
+  "signature": {
+    "name": "maxCoins",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp",
+      "name": "Interval DP: choose the balloon that is burst LAST in each open interval",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "The same recurrence, top-down with memo",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-239 problems solved.
+249 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -245,3 +245,13 @@
 | 299 | [Bulls and Cows](../problems/0299-bulls-and-cows/README.md) | Medium | Count unmatched digits on both sides; cows = sum of the minima; One pass with a balance per digit | local tests only |
 | 300 | [Longest Increasing Subsequence](../problems/0300-longest-increasing-subsequence/README.md) | Medium | Smallest possible tail for each length, updated by binary search; Longest increasing subsequence ending at each index | local tests only |
 | 301 | [Remove Invalid Parentheses](../problems/0301-remove-invalid-parentheses/README.md) | Hard | Count the surplus brackets first, then backtrack removing exactly those; Breadth-first search by number of removals; stop at the first level with valid strings | local tests only |
+| 303 | [Range Sum Query - Immutable](../problems/0303-range-sum-query-immutable/README.md) | Easy | Prefix sums built once; each query is one subtraction | local tests only |
+| 304 | [Range Sum Query 2D - Immutable](../problems/0304-range-sum-query-2d-immutable/README.md) | Medium | Two-dimensional prefix sums; each query is four lookups; A prefix sum per row; each query adds the rows | local tests only |
+| 306 | [Additive Number](../problems/0306-additive-number/README.md) | Medium | Choose the first two numbers; the rest of the string is then forced | local tests only |
+| 307 | [Range Sum Query - Mutable](../problems/0307-range-sum-query-mutable/README.md) | Medium | Fenwick tree (binary indexed tree); Iterative segment tree; Blocks of size sqrt(n) | local tests only |
+| 309 | [Best Time to Buy and Sell Stock with Cooldown](../problems/0309-best-time-to-buy-and-sell-stock-with-cooldown/README.md) | Medium | Three states per day: holding, just sold, resting; DP by day: skip the day, or buy here and try every selling day | local tests only |
+| 310 | [Minimum Height Trees](../problems/0310-minimum-height-trees/README.md) | Medium | Remove leaves layer by layer until one or two nodes remain; The middle of a longest path (two breadth-first searches) | local tests only |
+| 312 | [Burst Balloons](../problems/0312-burst-balloons/README.md) | Hard | Interval DP: choose the balloon that is burst LAST in each open interval; The same recurrence, top-down with memo | local tests only |
+| 313 | [Super Ugly Number](../problems/0313-super-ugly-number/README.md) | Medium | One pointer per prime (the k-way version of Ugly Number II); Min-heap of (candidate, prime, index): each candidate is produced once | local tests only |
+| 315 | [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) | Hard | Merge sort on indices, counting during the merge; Scan from the right with a Fenwick tree over the values; Scan from the right, inserting into a sorted list | local tests only |
+| 316 | [Remove Duplicate Letters](../problems/0316-remove-duplicate-letters/README.md) | Medium | Monotonic stack: pop a larger letter if it occurs again later; Pick the smallest letter that still leaves every letter available | local tests only |

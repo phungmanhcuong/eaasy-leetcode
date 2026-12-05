@@ -1,0 +1,75 @@
+{
+  "id": 303,
+  "slug": "range-sum-query-immutable",
+  "title": "Range Sum Query - Immutable",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "design",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum",
+    "design",
+    "precomputation"
+  ],
+  "signature": {
+    "classname": "NumArray",
+    "maxbytesperline": 135000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "nums"
+        },
+        {
+          "type": "integer",
+          "name": "numsSize",
+          "lang": "c",
+          "value": "size_1"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "sumRange",
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_sums",
+      "name": "Prefix sums built once; each query is one subtraction",
+      "time": "O(n) to build, O(1) per query",
+      "space": "O(n)"
+    }
+  ]
+}

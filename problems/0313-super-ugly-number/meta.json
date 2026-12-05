@@ -1,0 +1,46 @@
+{
+  "id": 313,
+  "slug": "super-ugly-number",
+  "title": "Super Ugly Number",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "heap-k-way-merge",
+    "k-pointers-merge",
+    "generate-in-order"
+  ],
+  "signature": {
+    "name": "nthSuperUglyNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "primes",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "k_pointers",
+      "name": "One pointer per prime (the k-way version of Ugly Number II)",
+      "time": "O(n * k)",
+      "space": "O(n + k)"
+    },
+    {
+      "file": "min_heap",
+      "name": "Min-heap of (candidate, prime, index): each candidate is produced once",
+      "time": "O(n log k) plus duplicate pops",
+      "space": "O(n + k)"
+    }
+  ]
+}

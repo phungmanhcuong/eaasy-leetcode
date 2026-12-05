@@ -1,0 +1,43 @@
+{
+  "id": 316,
+  "slug": "remove-duplicate-letters",
+  "title": "Remove Duplicate Letters",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "greedy-lexicographic",
+    "last-occurrence"
+  ],
+  "signature": {
+    "name": "removeDuplicateLetters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack",
+      "name": "Monotonic stack: pop a larger letter if it occurs again later",
+      "time": "O(n)",
+      "space": "O(alphabet)"
+    },
+    {
+      "file": "greedy_recursive",
+      "name": "Pick the smallest letter that still leaves every letter available",
+      "time": "O(n * alphabet)",
+      "space": "O(n * alphabet) with the copies"
+    }
+  ]
+}

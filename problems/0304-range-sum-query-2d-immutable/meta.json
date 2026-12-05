@@ -1,0 +1,97 @@
+{
+  "id": 304,
+  "slug": "range-sum-query-2d-immutable",
+  "title": "Range Sum Query 2D - Immutable",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "design",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-2d",
+    "inclusion-exclusion",
+    "design",
+    "precomputation"
+  ],
+  "signature": {
+    "classname": "NumMatrix",
+    "maxbytesperline": 150000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[][]",
+          "name": "matrix"
+        },
+        {
+          "type": "integer",
+          "name": "matrixRowSize",
+          "lang": "c",
+          "value": "size_1"
+        },
+        {
+          "type": "integer",
+          "name": "matrixColSize",
+          "lang": "c",
+          "value": "col_size_1"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "sumRegion",
+        "params": [
+          {
+            "type": "integer",
+            "name": "row1"
+          },
+          {
+            "type": "integer",
+            "name": "col1"
+          },
+          {
+            "type": "integer",
+            "name": "row2"
+          },
+          {
+            "type": "integer",
+            "name": "col2"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_2d",
+      "name": "Two-dimensional prefix sums; each query is four lookups",
+      "time": "O(m * n) to build, O(1) per query",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "row_prefix",
+      "name": "A prefix sum per row; each query adds the rows",
+      "time": "O(m * n) to build, O(rows) per query",
+      "space": "O(m * n)"
+    }
+  ]
+}

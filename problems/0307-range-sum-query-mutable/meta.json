@@ -1,0 +1,101 @@
+{
+  "id": 307,
+  "slug": "range-sum-query-mutable",
+  "title": "Range Sum Query - Mutable",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "design",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sqrt-decomposition"
+  ],
+  "patterns": [
+    "fenwick-tree",
+    "segment-tree",
+    "design",
+    "point-update-range-query"
+  ],
+  "signature": {
+    "classname": "NumArray",
+    "maxbytesperline": 170000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "nums"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "update",
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          },
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "name": "sumRange",
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "fenwick_tree",
+      "name": "Fenwick tree (binary indexed tree)",
+      "time": "O(n) to build, O(log n) per update and query",
+      "space": "O(n)"
+    },
+    {
+      "file": "segment_tree",
+      "name": "Iterative segment tree",
+      "time": "O(n) to build, O(log n) per update and query",
+      "space": "O(n)"
+    },
+    {
+      "file": "sqrt_blocks",
+      "name": "Blocks of size sqrt(n)",
+      "time": "O(1) per update, O(sqrt(n)) per query",
+      "space": "O(n)"
+    }
+  ]
+}

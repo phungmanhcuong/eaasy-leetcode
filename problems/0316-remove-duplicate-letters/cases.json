@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["bcabc"], "expected": "abc"},
+    {"name": "example 2", "args": ["cbacdcbc"], "expected": "acdb"},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "all equal", "args": ["aaaa"], "expected": "a"},
+    {"name": "already the answer", "args": ["abc"], "expected": "abc"},
+    {"name": "no letter can be moved", "args": ["cba"], "expected": "cba"},
+    {"name": "a later copy allows a smaller start", "args": ["bab"], "expected": "ab"},
+    {"name": "the last copy must be kept", "args": ["abacb"], "expected": "abc"},
+    {"name": "a letter already used must be skipped, not pushed again", "args": ["abab"], "expected": "ab"},
+    {"name": "classic", "args": ["cdadabcc"], "expected": "adbc"},
+    {"name": "pop several", "args": ["edcbae"], "expected": "dcbae"},
+    {"name": "leetcode", "args": ["leetcode"], "expected": "letcod"},
+    {"name": "bbcaac", "args": ["bbcaac"], "expected": "bac"}
+  ]
+}

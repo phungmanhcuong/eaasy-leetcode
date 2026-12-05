@@ -1,0 +1,48 @@
+{
+  "id": 310,
+  "slug": "minimum-height-trees",
+  "title": "Minimum Height Trees",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort"
+  ],
+  "patterns": [
+    "topological-sort",
+    "peel-leaves",
+    "tree-centre",
+    "tree-diameter"
+  ],
+  "signature": {
+    "name": "findMinHeightTrees",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "peel_leaves",
+      "name": "Remove leaves layer by layer until one or two nodes remain",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "diameter_middle",
+      "name": "The middle of a longest path (two breadth-first searches)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 315,
+  "slug": "count-of-smaller-numbers-after-self",
+  "title": "Count of Smaller Numbers After Self",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "ordered-set",
+    "treap"
+  ],
+  "patterns": [
+    "merge-sort-counting",
+    "fenwick-tree",
+    "inversions",
+    "coordinate-compression"
+  ],
+  "signature": {
+    "name": "countSmaller",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_sort",
+      "name": "Merge sort on indices, counting during the merge",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "fenwick_tree",
+      "name": "Scan from the right with a Fenwick tree over the values",
+      "time": "O(n log V)",
+      "space": "O(V)"
+    },
+    {
+      "file": "sorted_insert",
+      "name": "Scan from the right, inserting into a sorted list",
+      "time": "O(n^2) worst case (O(n log n) searches + shifting)",
+      "space": "O(n)"
+    }
+  ]
+}

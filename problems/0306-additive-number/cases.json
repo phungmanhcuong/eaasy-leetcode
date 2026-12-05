@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "112358"
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 2, multi-digit numbers",
+      "args": [
+        "199100199"
+      ],
+      "expected": true
+    },
+    {
+      "name": "too short for three numbers",
+      "args": [
+        "12"
+      ],
+      "expected": false
+    },
+    {
+      "name": "three digits, valid",
+      "args": [
+        "123"
+      ],
+      "expected": true
+    },
+    {
+      "name": "three digits, invalid",
+      "args": [
+        "124"
+      ],
+      "expected": false
+    },
+    {
+      "name": "zeros: 0 + 0 = 0",
+      "args": [
+        "000"
+      ],
+      "expected": true
+    },
+    {
+      "name": "a number may be the single digit 0",
+      "args": [
+        "101"
+      ],
+      "expected": true
+    },
+    {
+      "name": "leading zero makes 03 invalid",
+      "args": [
+        "1203"
+      ],
+      "expected": false
+    },
+    {
+      "name": "leading zero in the sum",
+      "args": [
+        "1023"
+      ],
+      "expected": false
+    },
+    {
+      "name": "sum has more digits than the addends",
+      "args": [
+        "99911000"
+      ],
+      "expected": true
+    },
+    {
+      "name": "long chain",
+      "args": [
+        "011235813213455"
+      ],
+      "expected": true
+    },
+    {
+      "name": "leading zero in the first number",
+      "args": [
+        "0235813"
+      ],
+      "expected": false
+    },
+    {
+      "name": "numbers beyond 64 bits",
+      "args": [
+        "100000000000000000000100000000000000000000200000000000000000000"
+      ],
+      "expected": true
+    },
+    {
+      "name": "only two numbers fit",
+      "args": [
+        "1123"
+      ],
+      "expected": true
+    },
+    {
+      "name": "breaks at the last number",
+      "args": [
+        "112359"
+      ],
+      "expected": false
+    }
+  ]
+}

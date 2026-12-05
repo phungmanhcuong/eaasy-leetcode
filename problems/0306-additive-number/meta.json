@@ -1,0 +1,36 @@
+{
+  "id": 306,
+  "slug": "additive-number",
+  "title": "Additive Number",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "string-partition",
+    "big-number",
+    "pruning"
+  ],
+  "signature": {
+    "name": "isAdditiveNumber",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_first_two",
+      "name": "Choose the first two numbers; the rest of the string is then forced",
+      "time": "O(n^3)",
+      "space": "O(n)"
+    }
+  ]
+}
