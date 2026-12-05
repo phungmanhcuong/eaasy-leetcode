@@ -21,7 +21,7 @@ number as small as possible.
 
 ## The general form
 
-See [problem 484](../0484-find-permutation/README.md): smallest permutation following an I/D pattern: reverse the D runs.
+*Smallest order that follows an I/D pattern: start sorted, reverse each run of D's.*
 
 - 2375 Construct Smallest Number From DI String.
 - 942 DI String Match.
