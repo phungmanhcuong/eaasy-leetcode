@@ -1,0 +1,35 @@
+{
+  "id": 1370,
+  "slug": "increasing-decreasing-string",
+  "title": "Increasing Decreasing String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "counting-sort-of-letters",
+    "zigzag-over-the-alphabet"
+  ],
+  "signature": {
+    "name": "sortString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_and_down_counts",
+      "name": "Count the letters; repeatedly sweep a to z then z to a, taking one of each letter that is left",
+      "time": "O(n + 26 * rounds)",
+      "space": "O(26)"
+    }
+  ]
+}

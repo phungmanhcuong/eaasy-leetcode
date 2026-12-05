@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, null, 1, 1, 1, null, null, 1, 1, null, 1, null, null, null, 1]], "expected": 3},
+    {"name": "example 2", "args": [[1, 1, 1, null, 1, null, null, 1, 1, null, 1]], "expected": 4},
+    {"name": "example 3", "args": [[1]], "expected": 0},
+    {"name": "a straight chain", "args": [[1, 1, null, 1]], "expected": 1},
+    {"name": "two children", "args": [[1, 1, 1]], "expected": 1},
+    {"name": "a perfect zigzag", "args": [[1, 1, null, null, 1, 1]], "expected": 3}
+  ]
+}

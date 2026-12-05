@@ -1,0 +1,76 @@
+{
+  "id": 1381,
+  "slug": "design-a-stack-with-increment-operation",
+  "title": "Design a Stack With Increment Operation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "design"
+  ],
+  "patterns": [
+    "lazy-increments-on-a-stack",
+    "design"
+  ],
+  "signature": {
+    "classname": "CustomStack",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "maxSize"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "x"
+          }
+        ],
+        "name": "push",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "pop",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "k"
+          },
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "increment",
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "lazy_increments",
+      "name": "Store each increment at the top affected position only; when popping, pass that amount down to the element below",
+      "time": "O(1) per operation",
+      "space": "O(maxSize)"
+    }
+  ]
+}

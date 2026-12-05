@@ -67,7 +67,7 @@
       "expected": "0"
     },
     {
-      "name": "remove the smallest matching digit",
+      "name": "already divisible, four digits",
       "args": [
         [
           1,

@@ -1,0 +1,39 @@
+{
+  "id": 1367,
+  "slug": "linked-list-in-binary-tree",
+  "title": "Linked List in Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "match-a-path-from-every-tree-node"
+  ],
+  "signature": {
+    "name": "isSubPath",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "type": "TreeNode",
+        "name": "root"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_every_start",
+      "name": "From each tree node, try to follow the list downward; if any start matches the whole list, answer yes",
+      "time": "O(n * m)",
+      "space": "O(h)"
+    }
+  ]
+}

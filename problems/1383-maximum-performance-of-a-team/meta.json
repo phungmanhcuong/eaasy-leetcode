@@ -1,0 +1,48 @@
+{
+  "id": 1383,
+  "slug": "maximum-performance-of-a-team",
+  "title": "Maximum Performance of a Team",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-by-one-key-heap-for-the-other",
+    "fix-the-minimum-efficiency"
+  ],
+  "signature": {
+    "name": "maxPerformance",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "speed"
+      },
+      {
+        "type": "integer[]",
+        "name": "efficiency"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_heap",
+      "name": "Go through engineers from most to least efficient; the current one sets the team's efficiency; keep the k largest speeds in a min-heap",
+      "time": "O(n log n)",
+      "space": "O(k)"
+    }
+  ]
+}

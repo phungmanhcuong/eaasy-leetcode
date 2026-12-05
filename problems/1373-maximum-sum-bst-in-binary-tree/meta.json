@@ -1,0 +1,38 @@
+{
+  "id": 1373,
+  "slug": "maximum-sum-bst-in-binary-tree",
+  "title": "Maximum Sum BST in Binary Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "post-order-returning-several-values",
+    "bst-check-with-min-max"
+  ],
+  "signature": {
+    "name": "maxSumBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtree_info",
+      "name": "Each subtree reports whether it is a BST, its min, its max and its sum; a node forms a BST when both children do and the values fit",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1374,
+  "slug": "generate-a-string-with-characters-that-have-odd-counts",
+  "title": "Generate a String With Characters That Have Odd Counts",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "construct-by-parity"
+  ],
+  "signature": {
+    "name": "generateTheString",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_letter_or_two",
+      "name": "Odd n: n copies of one letter; even n: n - 1 copies of one letter and one of another",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

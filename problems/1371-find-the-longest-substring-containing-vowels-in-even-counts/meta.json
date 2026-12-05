@@ -1,0 +1,36 @@
+{
+  "id": 1371,
+  "slug": "find-the-longest-substring-containing-vowels-in-even-counts",
+  "title": "Find the Longest Substring Containing Vowels in Even Counts",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-parity-bitmask",
+    "first-occurrence-of-each-mask"
+  ],
+  "signature": {
+    "name": "findTheLongestSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_mask_first_seen",
+      "name": "Keep a 5-bit mask of vowel parities; the longest substring with all vowels even is between two equal masks, so remember where each mask first appeared",
+      "time": "O(n)",
+      "space": "O(32)"
+    }
+  ]
+}

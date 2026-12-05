@@ -1,0 +1,47 @@
+{
+  "id": 1376,
+  "slug": "time-needed-to-inform-all-employees",
+  "title": "Time Needed to Inform All Employees",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "longest-root-to-leaf-path-with-weights",
+    "tree-from-parent-array"
+  ],
+  "signature": {
+    "name": "numOfMinutes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "headID"
+      },
+      {
+        "type": "integer[]",
+        "name": "manager"
+      },
+      {
+        "type": "integer[]",
+        "name": "informTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_from_head",
+      "name": "Build the reports-to tree and walk it from the head, adding each manager's inform time; the answer is the largest total",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

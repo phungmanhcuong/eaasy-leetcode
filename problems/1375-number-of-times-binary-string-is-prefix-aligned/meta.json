@@ -1,0 +1,32 @@
+{
+  "id": 1375,
+  "slug": "number-of-times-binary-string-is-prefix-aligned",
+  "title": "Number of Times Binary String Is Prefix-Aligned",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "running-maximum-equals-count"
+  ],
+  "signature": {
+    "name": "numTimesAllBlue",
+    "params": [
+      {
+        "name": "flips",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_equals_step",
+      "name": "After step i, the first i bits are all ones exactly when the largest position flipped so far equals i",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

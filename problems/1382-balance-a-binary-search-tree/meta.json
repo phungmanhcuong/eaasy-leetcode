@@ -1,0 +1,37 @@
+{
+  "id": 1382,
+  "slug": "balance-a-binary-search-tree",
+  "title": "Balance a Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "divide-and-conquer",
+    "greedy",
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "inorder-then-build-from-middle"
+  ],
+  "signature": {
+    "name": "balanceBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_rebuild",
+      "name": "Read the values in sorted order (inorder), then build a balanced tree by choosing the middle as the root, recursively",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

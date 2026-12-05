@@ -1,0 +1,48 @@
+{
+  "id": 1377,
+  "slug": "frog-position-after-t-seconds",
+  "title": "Frog Position After T Seconds",
+  "difficulty": "Hard",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "probability-walk-down-a-tree",
+    "stay-when-no-unvisited-neighbour"
+  ],
+  "signature": {
+    "name": "frogPosition",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "t"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_with_probability",
+      "name": "Walk from vertex 1, splitting the probability evenly among unvisited neighbours; at the target the frog must be stuck or arrive exactly at time t",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

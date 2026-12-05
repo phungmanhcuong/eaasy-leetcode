@@ -1,0 +1,40 @@
+{
+  "check": "custom",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        4
+      ],
+      "expected": "pppz"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        2
+      ],
+      "expected": "xy"
+    },
+    {
+      "name": "example 3",
+      "args": [
+        7
+      ],
+      "expected": "holasss"
+    },
+    {
+      "name": "one",
+      "args": [
+        1
+      ],
+      "expected": "a"
+    },
+    {
+      "name": "large even",
+      "args": [
+        500
+      ],
+      "expected": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+    }
+  ]
+}

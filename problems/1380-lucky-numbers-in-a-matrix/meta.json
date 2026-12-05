@@ -1,0 +1,33 @@
+{
+  "id": 1380,
+  "slug": "lucky-numbers-in-a-matrix",
+  "title": "Lucky Numbers in a Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "row-minimums-and-column-maximums"
+  ],
+  "signature": {
+    "name": "luckyNumbers",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_min_col_max",
+      "name": "Compute the minimum of each row and the maximum of each column; a lucky number is both",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

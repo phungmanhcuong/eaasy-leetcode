@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "aaaabbbbcccc"
+      ],
+      "expected": "abccbaabccba"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "rat"
+      ],
+      "expected": "art"
+    },
+    {
+      "name": "one letter",
+      "args": [
+        "z"
+      ],
+      "expected": "z"
+    },
+    {
+      "name": "all the same letter",
+      "args": [
+        "aaa"
+      ],
+      "expected": "aaa"
+    },
+    {
+      "name": "uneven counts",
+      "args": [
+        "aabbbc"
+      ],
+      "expected": "abcbab"
+    }
+  ]
+}

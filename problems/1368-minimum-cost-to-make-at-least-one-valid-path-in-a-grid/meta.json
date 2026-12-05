@@ -1,0 +1,40 @@
+{
+  "id": 1368,
+  "slug": "minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
+  "title": "Minimum Cost to Make at Least One Valid Path in a Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "matrix",
+    "shortest-path",
+    "0-1-bfs",
+    "dijkstra"
+  ],
+  "patterns": [
+    "0-1-bfs",
+    "follow-the-arrow-for-free"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_one_bfs",
+      "name": "Moving the way the arrow points costs 0, any other direction costs 1; 0-1 BFS with a deque finds the cheapest path",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

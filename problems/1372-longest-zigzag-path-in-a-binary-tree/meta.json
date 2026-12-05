@@ -1,0 +1,37 @@
+{
+  "id": 1372,
+  "slug": "longest-zigzag-path-in-a-binary-tree",
+  "title": "Longest ZigZag Path in a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-dp-with-direction",
+    "carry-length-and-last-turn"
+  ],
+  "signature": {
+    "name": "longestZigZag",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "carry_direction",
+      "name": "Walk down carrying the zigzag length so far and the direction just taken; going the other way extends it, the same way restarts at 1",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

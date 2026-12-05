@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1047 problems solved.
+1061 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1053,3 +1053,17 @@
 | 1363 | [Largest Multiple of Three](../problems/1363-largest-multiple-of-three/README.md) | Hard | Count the digits; if the digit sum leaves remainder r, remove one digit with remainder r or else two with remainder 3 - r (smallest first); print the rest from 9 down | local tests only |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](../problems/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | Easy | Count each value (0..100); the number of smaller values is the sum of the counts below | local tests only |
 | 1366 | [Rank Teams by Votes](../problems/1366-rank-teams-by-votes/README.md) | Medium | For each team count its votes at every rank; sort teams by those counts (more first, rank by rank), then by letter | local tests only |
+| 1367 | [Linked List in Binary Tree](../problems/1367-linked-list-in-binary-tree/README.md) | Medium | From each tree node, try to follow the list downward; if any start matches the whole list, answer yes | local tests only |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](../problems/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/README.md) | Hard | Moving the way the arrow points costs 0, any other direction costs 1; 0-1 BFS with a deque finds the cheapest path | local tests only |
+| 1370 | [Increasing Decreasing String](../problems/1370-increasing-decreasing-string/README.md) | Easy | Count the letters; repeatedly sweep a to z then z to a, taking one of each letter that is left | local tests only |
+| 1371 | [Find the Longest Substring Containing Vowels in Even Counts](../problems/1371-find-the-longest-substring-containing-vowels-in-even-counts/README.md) | Medium | Keep a 5-bit mask of vowel parities; the longest substring with all vowels even is between two equal masks, so remember where each mask first appeared | local tests only |
+| 1372 | [Longest ZigZag Path in a Binary Tree](../problems/1372-longest-zigzag-path-in-a-binary-tree/README.md) | Medium | Walk down carrying the zigzag length so far and the direction just taken; going the other way extends it, the same way restarts at 1 | local tests only |
+| 1373 | [Maximum Sum BST in Binary Tree](../problems/1373-maximum-sum-bst-in-binary-tree/README.md) | Hard | Each subtree reports whether it is a BST, its min, its max and its sum; a node forms a BST when both children do and the values fit | local tests only |
+| 1374 | [Generate a String With Characters That Have Odd Counts](../problems/1374-generate-a-string-with-characters-that-have-odd-counts/README.md) | Easy | Odd n: n copies of one letter; even n: n - 1 copies of one letter and one of another | local tests only |
+| 1375 | [Number of Times Binary String Is Prefix-Aligned](../problems/1375-number-of-times-binary-string-is-prefix-aligned/README.md) | Medium | After step i, the first i bits are all ones exactly when the largest position flipped so far equals i | local tests only |
+| 1376 | [Time Needed to Inform All Employees](../problems/1376-time-needed-to-inform-all-employees/README.md) | Medium | Build the reports-to tree and walk it from the head, adding each manager's inform time; the answer is the largest total | local tests only |
+| 1377 | [Frog Position After T Seconds](../problems/1377-frog-position-after-t-seconds/README.md) | Hard | Walk from vertex 1, splitting the probability evenly among unvisited neighbours; at the target the frog must be stuck or arrive exactly at time t | local tests only |
+| 1380 | [Lucky Numbers in a Matrix](../problems/1380-lucky-numbers-in-a-matrix/README.md) | Easy | Compute the minimum of each row and the maximum of each column; a lucky number is both | local tests only |
+| 1381 | [Design a Stack With Increment Operation](../problems/1381-design-a-stack-with-increment-operation/README.md) | Medium | Store each increment at the top affected position only; when popping, pass that amount down to the element below | local tests only |
+| 1382 | [Balance a Binary Search Tree](../problems/1382-balance-a-binary-search-tree/README.md) | Medium | Read the values in sorted order (inorder), then build a balanced tree by choosing the middle as the root, recursively | local tests only |
+| 1383 | [Maximum Performance of a Team](../problems/1383-maximum-performance-of-a-team/README.md) | Hard | Go through engineers from most to least efficient; the current one sets the team's efficiency; keep the k largest speeds in a min-heap | local tests only |
