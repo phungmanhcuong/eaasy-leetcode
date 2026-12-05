@@ -1,0 +1,33 @@
+{
+  "id": 3646,
+  "slug": "next-special-palindrome-number",
+  "title": "Next Special Palindrome Number",
+  "difficulty": "Hard",
+  "topics": [
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "generate-all-candidates"
+  ],
+  "signature": {
+    "name": "specialPalindrome",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_special_palindromes",
+      "name": "A special number uses each chosen digit d exactly d times, and a palindrome allows at most one digit with an odd count; build every such palindrome up to 17 digits from half of its digits (all orders of the half), sort them, and binary search the first one above n",
+      "time": "O(C log C)",
+      "space": "O(C)"
+    }
+  ]
+}

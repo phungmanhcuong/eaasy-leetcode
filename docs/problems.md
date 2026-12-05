@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2757 problems solved.
+2765 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2763,3 +2763,11 @@
 | 3638 | [Maximum Balanced Shipments](../problems/3638-maximum-balanced-shipments/README.md) | Medium | Scan left to right keeping the largest weight since the last shipment; as soon as a weight is smaller than that, close a shipment here (ending early leaves the most room) and start over | local tests only |
 | 3639 | [Minimum Time to Activate String](../problems/3639-minimum-time-to-activate-string/README.md) | Medium | More stars never lower the count, so binary search the time; for a time t, star the first t + 1 positions of order and count substrings with a star as all substrings minus those inside star-free gaps | local tests only |
 | 3640 | [Trionic Array II](../problems/3640-trionic-array-ii/README.md) | Hard | Walk left to right keeping the best sum of a subarray ending here in each phase: first rise (at least 2 numbers), fall after a rise, and final rise after a fall; each step either extends the same phase or moves to the next; equal neighbours break everything | local tests only |
+| 3643 | [Flip Square Submatrix Vertically](../problems/3643-flip-square-submatrix-vertically/README.md) | Easy | Inside the k x k square, swap its top row piece with its bottom row piece, then the next pair inward, until the middle | local tests only |
+| 3644 | [Maximum K to Sort a Permutation](../problems/3644-maximum-k-to-sort-a-permutation/README.md) | Medium | Every number that is out of place has to be swapped, and a swap needs both numbers to contain all bits of k; the AND of all misplaced numbers is the largest k that works (0 is always in place to help), or 0 if nothing is misplaced | local tests only |
+| 3645 | [Maximum Total from Optimal Activation Order](../problems/3645-maximum-total-from-optimal-activation-order/README.md) | Medium | Group the elements by limit; elements with limit L can only be useful while fewer than L are active, so at most L of them can be taken, and taking the L largest values of each group in order of rising limit is always possible | local tests only |
+| 3646 | [Next Special Palindrome Number](../problems/3646-next-special-palindrome-number/README.md) | Hard | A special number uses each chosen digit d exactly d times, and a palindrome allows at most one digit with an odd count; build every such palindrome up to 17 digits from half of its digits (all orders of the half), sort them, and binary search the first one above n | local tests only |
+| 3648 | [Minimum Sensors to Cover Grid](../problems/3648-minimum-sensors-to-cover-grid/README.md) | Medium | One sensor covers a square of side 2k + 1, so the grid needs ceil(n / (2k + 1)) * ceil(m / (2k + 1)) sensors placed in a regular pattern | local tests only |
+| 3649 | [Number of Perfect Pairs](../problems/3649-number-of-perfect-pairs/README.md) | Medium | With x = |a| <= y = |b|, the conditions reduce to y <= 2x; sort the absolute values and, for each one, count the earlier values at least half of it with a moving pointer | local tests only |
+| 3650 | [Minimum Cost Path with Edge Reversals](../problems/3650-minimum-cost-path-with-edge-reversals/README.md) | Medium | A switch lets you walk an incoming edge backwards for twice its weight; a shortest path never visits a node twice, so just add every edge reversed with double weight and run Dijkstra | local tests only |
+| 3651 | [Minimum Cost Path with Teleportations](../problems/3651-minimum-cost-path-with-teleportations/README.md) | Hard | best_t[cell] = least cost to reach a cell using at most t teleports; a teleport layer gives each cell the best cost of any cell with an equal or larger value (a suffix minimum over cells sorted by value); then a right/down pass adds normal moves | local tests only |

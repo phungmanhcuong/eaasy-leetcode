@@ -1,0 +1,38 @@
+{
+  "id": 3651,
+  "slug": "minimum-cost-path-with-teleportations",
+  "title": "Minimum Cost Path with Teleportations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "layered-dp"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "teleport_layers",
+      "name": "best_t[cell] = least cost to reach a cell using at most t teleports; a teleport layer gives each cell the best cost of any cell with an equal or larger value (a suffix minimum over cells sorted by value); then a right/down pass adds normal moves",
+      "time": "O(k * m * n log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

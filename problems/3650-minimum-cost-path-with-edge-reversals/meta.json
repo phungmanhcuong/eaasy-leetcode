@@ -1,0 +1,38 @@
+{
+  "id": 3650,
+  "slug": "minimum-cost-path-with-edge-reversals",
+  "title": "Minimum Cost Path with Edge Reversals",
+  "difficulty": "Medium",
+  "topics": [
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "with_reversed_edges",
+      "name": "A switch lets you walk an incoming edge backwards for twice its weight; a shortest path never visits a node twice, so just add every edge reversed with double weight and run Dijkstra",
+      "time": "O(E log V)",
+      "space": "O(V + E)"
+    }
+  ]
+}

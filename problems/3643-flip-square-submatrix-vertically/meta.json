@@ -1,0 +1,46 @@
+{
+  "id": 3643,
+  "slug": "flip-square-submatrix-vertically",
+  "title": "Flip Square Submatrix Vertically",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "matrix"
+  ],
+  "patterns": [
+    "swap-rows"
+  ],
+  "signature": {
+    "name": "reverseSubmatrix",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "swap_row_pieces",
+      "name": "Inside the k x k square, swap its top row piece with its bottom row piece, then the next pair inward, until the middle",
+      "time": "O(k^2)",
+      "space": "O(1)"
+    }
+  ]
+}

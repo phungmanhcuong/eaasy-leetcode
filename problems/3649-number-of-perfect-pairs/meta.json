@@ -1,0 +1,35 @@
+{
+  "id": 3649,
+  "slug": "number-of-perfect-pairs",
+  "title": "Number of Perfect Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "two-pointers-after-sorting"
+  ],
+  "signature": {
+    "name": "perfectPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "within_double",
+      "name": "With x = |a| <= y = |b|, the conditions reduce to y <= 2x; sort the absolute values and, for each one, count the earlier values at least half of it with a moving pointer",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

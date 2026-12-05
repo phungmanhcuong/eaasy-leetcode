@@ -1,0 +1,40 @@
+{
+  "id": 3645,
+  "slug": "maximum-total-from-optimal-activation-order",
+  "title": "Maximum Total from Optimal Activation Order",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "group-and-take-top"
+  ],
+  "signature": {
+    "name": "maxTotal",
+    "params": [
+      {
+        "name": "value",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_per_limit",
+      "name": "Group the elements by limit; elements with limit L can only be useful while fewer than L are active, so at most L of them can be taken, and taking the L largest values of each group in order of rising limit is always possible",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

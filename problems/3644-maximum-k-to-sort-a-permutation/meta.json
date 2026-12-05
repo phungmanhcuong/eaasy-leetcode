@@ -1,0 +1,33 @@
+{
+  "id": 3644,
+  "slug": "maximum-k-to-sort-a-permutation",
+  "title": "Maximum K to Sort a Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-and"
+  ],
+  "signature": {
+    "name": "sortPermutation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "and_of_misplaced",
+      "name": "Every number that is out of place has to be swapped, and a swap needs both numbers to contain all bits of k; the AND of all misplaced numbers is the largest k that works (0 is always in place to help), or 0 if nothing is misplaced",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
