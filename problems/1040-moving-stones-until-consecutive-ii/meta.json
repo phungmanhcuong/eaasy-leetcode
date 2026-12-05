@@ -1,0 +1,37 @@
+{
+  "id": 1040,
+  "slug": "moving-stones-until-consecutive-ii",
+  "title": "Moving Stones Until Consecutive II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "sliding-window",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-sliding-window",
+    "extremal-argument-for-the-maximum",
+    "special-case-one-gap"
+  ],
+  "signature": {
+    "name": "numMovesStonesII",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_and_end_gaps",
+      "name": "Maximum: give up the smaller outer gap, then use every other free cell. Minimum: the fullest window of n consecutive positions, with one special case",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

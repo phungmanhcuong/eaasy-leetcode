@@ -1,0 +1,35 @@
+{
+  "id": 1037,
+  "slug": "valid-boomerang",
+  "title": "Valid Boomerang",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "cross-product-collinearity",
+    "integer-geometry"
+  ],
+  "signature": {
+    "name": "isBoomerang",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cross_product",
+      "name": "Three points form a boomerang iff the cross product of the two edge vectors from the first point is non-zero",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

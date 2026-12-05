@@ -1,0 +1,46 @@
+{
+  "id": 1036,
+  "slug": "escape-a-large-maze",
+  "title": "Escape a Large Maze",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "depth-first-search",
+    "breadth-first-search",
+    "bidirectional-search"
+  ],
+  "patterns": [
+    "bounded-bfs",
+    "enclosed-area-bound",
+    "search-from-both-ends"
+  ],
+  "signature": {
+    "name": "isEscapePossible",
+    "params": [
+      {
+        "name": "blocked",
+        "type": "integer[][]"
+      },
+      {
+        "name": "source",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bounded_bfs_both_ends",
+      "name": "BFS from the source and from the target, each stopped once it has visited more cells than the blockers could possibly enclose",
+      "time": "O(B^2)",
+      "space": "O(B^2)"
+    }
+  ]
+}

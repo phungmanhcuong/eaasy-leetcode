@@ -1,0 +1,49 @@
+{
+  "id": 1034,
+  "slug": "coloring-a-border",
+  "title": "Coloring A Border",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill-with-border-detection",
+    "collect-then-recolour",
+    "connected-component"
+  ],
+  "signature": {
+    "name": "colorBorder",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "name": "row",
+        "type": "integer"
+      },
+      {
+        "name": "col",
+        "type": "integer"
+      },
+      {
+        "name": "color",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_then_colour_border",
+      "name": "Flood-fill the component; a cell is on its border if it touches the grid edge or a cell outside the component; recolour those afterwards",
+      "time": "O(rows * cols)",
+      "space": "O(rows * cols)"
+    }
+  ]
+}

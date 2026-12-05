@@ -1,0 +1,36 @@
+{
+  "id": 1038,
+  "slug": "binary-search-tree-to-greater-sum-tree",
+  "title": "Binary Search Tree to Greater Sum Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "reverse-inorder-running-sum",
+    "bst-traversal-in-descending-order"
+  ],
+  "signature": {
+    "name": "bstToGst",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_inorder",
+      "name": "Visit the nodes from the largest to the smallest (right, node, left) keeping a running sum",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

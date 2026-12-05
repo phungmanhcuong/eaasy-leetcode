@@ -1,0 +1,44 @@
+{
+  "id": 1031,
+  "slug": "maximum-sum-of-two-non-overlapping-subarrays",
+  "title": "Maximum Sum of Two Non-Overlapping Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "prefix-sums",
+    "best-window-so-far-on-the-left",
+    "two-orders-of-two-windows"
+  ],
+  "signature": {
+    "name": "maxSumTwoNoOverlap",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "firstLen",
+        "type": "integer"
+      },
+      {
+        "name": "secondLen",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_best_left_window",
+      "name": "Slide the right window; keep the best left window that ends before it; do it for both orders of the two lengths",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

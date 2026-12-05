@@ -2,7 +2,7 @@
 
 # Problems by number
 
-841 problems solved.
+851 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -847,3 +847,13 @@
 | 1028 | [Recover a Tree From Preorder Traversal](../problems/1028-recover-a-tree-from-preorder-traversal/README.md) | Hard | Read (depth, value) tokens; keep the current root-to-node path on a stack and cut it back to the token's depth | local tests only |
 | 1029 | [Two City Scheduling](../problems/1029-two-city-scheduling/README.md) | Medium | Send everyone to city B, then refund the n people for whom switching to A saves the most (smallest costA - costB); DP over people and the number sent to city A | local tests only |
 | 1030 | [Matrix Cells in Distance Order](../problems/1030-matrix-cells-in-distance-order/README.md) | Easy | List all cells and sort them by Manhattan distance to the centre; Bucket the cells by distance (at most R + C different values) and concatenate the buckets | local tests only |
+| 1031 | [Maximum Sum of Two Non-Overlapping Subarrays](../problems/1031-maximum-sum-of-two-non-overlapping-subarrays/README.md) | Medium | Slide the right window; keep the best left window that ends before it; do it for both orders of the two lengths | local tests only |
+| 1032 | [Stream of Characters](../problems/1032-stream-of-characters/README.md) | Hard | Store the words reversed in a trie; on each query walk the trie along the stream backwards | local tests only |
+| 1033 | [Moving Stones Until Consecutive](../problems/1033-moving-stones-until-consecutive/README.md) | Medium | Sort the three positions; the maximum is the number of free cells between the ends, the minimum is 0, 1 or 2 depending on the gaps | local tests only |
+| 1034 | [Coloring A Border](../problems/1034-coloring-a-border/README.md) | Medium | Flood-fill the component; a cell is on its border if it touches the grid edge or a cell outside the component; recolour those afterwards | local tests only |
+| 1035 | [Uncrossed Lines](../problems/1035-uncrossed-lines/README.md) | Medium | The lines are a common subsequence: classic LCS DP with two rows | local tests only |
+| 1036 | [Escape a Large Maze](../problems/1036-escape-a-large-maze/README.md) | Hard | BFS from the source and from the target, each stopped once it has visited more cells than the blockers could possibly enclose | local tests only |
+| 1037 | [Valid Boomerang](../problems/1037-valid-boomerang/README.md) | Easy | Three points form a boomerang iff the cross product of the two edge vectors from the first point is non-zero | local tests only |
+| 1038 | [Binary Search Tree to Greater Sum Tree](../problems/1038-binary-search-tree-to-greater-sum-tree/README.md) | Medium | Visit the nodes from the largest to the smallest (right, node, left) keeping a running sum | local tests only |
+| 1039 | [Minimum Score Triangulation of Polygon](../problems/1039-minimum-score-triangulation-of-polygon/README.md) | Medium | Interval DP: the edge (i, j) belongs to exactly one triangle; try every apex k between them; The same recurrence with memoised recursion | local tests only |
+| 1040 | [Moving Stones Until Consecutive II](../problems/1040-moving-stones-until-consecutive-ii/README.md) | Medium | Maximum: give up the smaller outer gap, then use every other free cell. Minimum: the fullest window of n consecutive positions, with one special case | local tests only |

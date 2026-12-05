@@ -1,0 +1,40 @@
+{
+  "id": 1035,
+  "slug": "uncrossed-lines",
+  "title": "Uncrossed Lines",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "longest-common-subsequence"
+  ],
+  "patterns": [
+    "longest-common-subsequence",
+    "two-sequence-dp",
+    "non-crossing-matching"
+  ],
+  "signature": {
+    "name": "maxUncrossedLines",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lcs_rolling_rows",
+      "name": "The lines are a common subsequence: classic LCS DP with two rows",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

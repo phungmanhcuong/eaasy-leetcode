@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1, 2, 5], "expected": [1, 2]},
+    {"name": "example 2: already consecutive", "args": [4, 3, 2], "expected": [0, 0]},
+    {"name": "example 3", "args": [3, 5, 1], "expected": [1, 2]},
+    {"name": "both gaps large", "args": [1, 5, 9], "expected": [2, 6]},
+    {"name": "a gap of exactly one cell", "args": [1, 3, 10], "expected": [1, 7]},
+    {"name": "two adjacent, one far", "args": [7, 8, 20], "expected": [1, 11]},
+    {"name": "unsorted input", "args": [10, 1, 4], "expected": [2, 7]},
+    {"name": "one free cell in total", "args": [1, 2, 4], "expected": [1, 1]},
+    {"name": "gaps of one cell on both sides", "args": [1, 3, 5], "expected": [1, 2]}
+  ]
+}

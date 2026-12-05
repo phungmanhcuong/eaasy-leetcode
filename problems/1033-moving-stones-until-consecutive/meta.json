@@ -1,0 +1,42 @@
+{
+  "id": 1033,
+  "slug": "moving-stones-until-consecutive",
+  "title": "Moving Stones Until Consecutive",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "brainteaser"
+  ],
+  "patterns": [
+    "case-analysis-on-gaps",
+    "three-sorted-positions"
+  ],
+  "signature": {
+    "name": "numMovesStones",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "name": "b",
+        "type": "integer"
+      },
+      {
+        "name": "c",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gap_analysis",
+      "name": "Sort the three positions; the maximum is the number of free cells between the ends, the minimum is 0, 1 or 2 depending on the gaps",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

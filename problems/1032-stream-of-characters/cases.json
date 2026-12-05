@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "StreamChecker",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query"
+      ],
+      "args": [
+        [
+          [
+            "cd",
+            "f",
+            "kl"
+          ]
+        ],
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d"
+        ],
+        [
+          "e"
+        ],
+        [
+          "f"
+        ],
+        [
+          "g"
+        ],
+        [
+          "h"
+        ],
+        [
+          "i"
+        ],
+        [
+          "j"
+        ],
+        [
+          "k"
+        ],
+        [
+          "l"
+        ]
+      ],
+      "expected": [
+        null,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "a word that is a suffix of another",
+      "ops": [
+        "StreamChecker",
+        "query",
+        "query",
+        "query",
+        "query"
+      ],
+      "args": [
+        [
+          [
+            "abc",
+            "c"
+          ]
+        ],
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "expected": [
+        null,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "overlapping occurrences",
+      "ops": [
+        "StreamChecker",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query"
+      ],
+      "args": [
+        [
+          [
+            "aa"
+          ]
+        ],
+        [
+          "a"
+        ],
+        [
+          "a"
+        ],
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "expected": [
+        null,
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "the stream is longer than every word",
+      "ops": [
+        "StreamChecker",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query",
+        "query"
+      ],
+      "args": [
+        [
+          [
+            "xyz"
+          ]
+        ],
+        [
+          "x"
+        ],
+        [
+          "x"
+        ],
+        [
+          "y"
+        ],
+        [
+          "z"
+        ],
+        [
+          "x"
+        ],
+        [
+          "y"
+        ]
+      ],
+      "expected": [
+        null,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "single letters",
+      "ops": [
+        "StreamChecker",
+        "query",
+        "query",
+        "query"
+      ],
+      "args": [
+        [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        [
+          "a"
+        ],
+        [
+          "c"
+        ],
+        [
+          "b"
+        ]
+      ],
+      "expected": [
+        null,
+        true,
+        false,
+        true
+      ]
+    }
+  ]
+}
