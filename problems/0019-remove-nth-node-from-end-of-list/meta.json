@@ -1,0 +1,53 @@
+{
+  "id": 19,
+  "slug": "remove-nth-node-from-end-of-list",
+  "title": "Remove Nth Node From End of List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "linked-list",
+    "fast-slow-gap",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "removeNthFromEnd",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass_gap",
+      "name": "One pass, two pointers n apart",
+      "time": "O(L)",
+      "space": "O(1)"
+    },
+    {
+      "file": "two_pass_length",
+      "name": "Two passes: count, then remove",
+      "time": "O(L)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion, count on the way back",
+      "time": "O(L)",
+      "space": "O(L) stack"
+    }
+  ]
+}

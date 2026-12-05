@@ -1,0 +1,46 @@
+{
+  "id": 10,
+  "slug": "regular-expression-matching",
+  "title": "Regular Expression Matching",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "recursion"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "memoized-recursion",
+    "regex"
+  ],
+  "signature": {
+    "name": "isMatch",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "p",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_bottom_up",
+      "name": "Table over (text position, pattern position)",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion with memo",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

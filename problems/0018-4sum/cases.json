@@ -1,0 +1,16 @@
+{
+  "check": "any_order_deep",
+  "cases": [
+    {"name": "example 1", "args": [[1, 0, -1, 0, -2, 2], 0], "expected": [[-2, -1, 1, 2], [-2, 0, 0, 2], [-1, 0, 0, 1]]},
+    {"name": "example 2, all equal", "args": [[2, 2, 2, 2, 2], 8], "expected": [[2, 2, 2, 2]]},
+    {"name": "fewer than four values", "args": [[1, 2, 3], 6], "expected": []},
+    {"name": "no quadruple", "args": [[1, 2, 3, 4], 100], "expected": []},
+    {"name": "sum overflows 32 bits (positive)", "args": [[1000000000, 1000000000, 1000000000, 1000000000], -294967296], "expected": []},
+    {"name": "sum overflows 32 bits (negative)", "args": [[-1000000000, -1000000000, -1000000000, -1000000000], 294967296], "expected": []},
+    {"name": "large values, real answer", "args": [[1000000000, 1000000000, -1000000000, -1000000000, 0], 0], "expected": [[-1000000000, -1000000000, 1000000000, 1000000000]]},
+    {"name": "zeros", "args": [[0, 0, 0, 0, 0, 0], 0], "expected": [[0, 0, 0, 0]]},
+    {"name": "negative target", "args": [[-3, -2, -1, 0, 0, 1, 2, 3], -6], "expected": [[-3, -2, -1, 0]]},
+    {"name": "several quadruples with duplicates", "args": [[-2, -1, -1, 1, 1, 2, 2], 0], "expected": [[-2, -1, 1, 2], [-1, -1, 1, 1]]},
+    {"name": "exactly four values", "args": [[4, 3, 2, 1], 10], "expected": [[1, 2, 3, 4]]}
+  ]
+}

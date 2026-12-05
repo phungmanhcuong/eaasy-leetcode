@@ -1,0 +1,39 @@
+{
+  "id": 8,
+  "slug": "string-to-integer-atoi",
+  "title": "String to Integer (atoi)",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "parsing-state-machine",
+    "overflow-check"
+  ],
+  "signature": {
+    "name": "myAtoi",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan",
+      "name": "One scan in four phases, clamp before overflow",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "state_machine",
+      "name": "Explicit state machine",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

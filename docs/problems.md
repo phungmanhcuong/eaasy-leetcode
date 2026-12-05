@@ -2,7 +2,7 @@
 
 # Problems by number
 
-19 problems solved.
+27 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -13,13 +13,21 @@
 | 5 | [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) | Medium | Expand around each centre; Manacher's algorithm; Table over all intervals | local tests only |
 | 6 | [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) | Medium | Fill the rows while walking down and up; Read each row directly with the period 2(r - 1) | local tests only |
 | 7 | [Reverse Integer](../problems/0007-reverse-integer/README.md) | Medium | Pop and push digits, check before overflow; Reverse the decimal text, check the range | local tests only |
+| 8 | [String to Integer (atoi)](../problems/0008-string-to-integer-atoi/README.md) | Medium | One scan in four phases, clamp before overflow; Explicit state machine | local tests only |
 | 9 | [Palindrome Number](../problems/0009-palindrome-number/README.md) | Easy | Reverse only the lower half; Compare the decimal text with its reverse | local tests only |
+| 10 | [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) | Hard | Table over (text position, pattern position); Recursion with memo | local tests only |
 | 11 | [Container With Most Water](../problems/0011-container-with-most-water/README.md) | Medium | Two pointers, move the shorter wall; Brute force, every pair | local tests only |
 | 12 | [Integer to Roman](../problems/0012-integer-to-roman/README.md) | Medium | Greedy over 13 symbols; One table per decimal digit | local tests only |
 | 13 | [Roman to Integer](../problems/0013-roman-to-integer/README.md) | Easy | Subtract a symbol that stands before a larger one; From the right, compare with the largest seen | local tests only |
 | 14 | [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) | Easy | Column by column; Compare only the smallest and largest string; Shrink a candidate prefix string by string | local tests only |
 | 15 | [3Sum](../problems/0015-3sum/README.md) | Medium | Sort, fix one value, two pointers; Fix one value, hash set for the pair | local tests only |
+| 16 | [3Sum Closest](../problems/0016-3sum-closest/README.md) | Medium | Sort, fix one value, two pointers, track the best distance; Brute force, every triple | local tests only |
+| 17 | [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) | Medium | Backtracking, one digit per level; Build level by level | local tests only |
+| 18 | [4Sum](../problems/0018-4sum/README.md) | Medium | Sort, fix two values, two pointers; General k-sum by recursion | local tests only |
+| 19 | [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) | Medium | One pass, two pointers n apart; Two passes: count, then remove; Recursion, count on the way back | local tests only |
 | 20 | [Valid Parentheses](../problems/0020-valid-parentheses/README.md) | Easy | Stack of expected closers; Remove inner pairs until nothing changes | local tests only |
+| 21 | [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) | Easy | Loop with a dummy head; Recursion: smaller head, then merge the rest | local tests only |
+| 22 | [Generate Parentheses](../problems/0022-generate-parentheses/README.md) | Medium | Backtracking with open/close counts; Split at the partner of the first bracket | local tests only |
 | 26 | [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Read pointer and write pointer; General form: keep at most k copies | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |

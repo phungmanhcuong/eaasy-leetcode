@@ -1,0 +1,48 @@
+{
+  "id": 21,
+  "slug": "merge-two-sorted-lists",
+  "title": "Merge Two Sorted Lists",
+  "difficulty": "Easy",
+  "topics": [
+    "linked-list",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "merge",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "mergeTwoLists",
+    "params": [
+      {
+        "name": "list1",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "list2",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Loop with a dummy head",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: smaller head, then merge the rest",
+      "time": "O(m + n)",
+      "space": "O(m + n) stack"
+    }
+  ]
+}

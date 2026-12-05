@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[-1, 2, 1, -4], 1], "expected": 2},
+    {"name": "example 2, zeros", "args": [[0, 0, 0], 1], "expected": 0},
+    {"name": "exact hit", "args": [[1, 2, 3, 4, 5], 9], "expected": 9},
+    {"name": "target far above", "args": [[1, 1, 1, 0], 100], "expected": 3},
+    {"name": "target far below", "args": [[1, 1, 1, 0], -100], "expected": 2},
+    {"name": "three values only", "args": [[5, -7, 3], 0], "expected": 1},
+    {"name": "negative target", "args": [[-10, -4, -1, 0, 3, 8], -6], "expected": -6},
+    {"name": "closest from above", "args": [[1, 2, 5, 10, 11], 12], "expected": 13},
+    {"name": "duplicates", "args": [[2, 2, 2, 2], 7], "expected": 6},
+    {"name": "large values, exact hit with mixed signs", "args": [[1000, -1000, 999, -999, 1], 2], "expected": 2},
+    {"name": "closest uses the two ends", "args": [[-100, -5, 0, 4, 100], 1], "expected": 0}
+  ]
+}

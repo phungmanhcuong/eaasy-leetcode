@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["23"], "expected": ["ad", "ae", "af", "bd", "be", "bf", "cd", "ce", "cf"]},
+    {"name": "example 2, no digits", "args": [""], "expected": []},
+    {"name": "example 3, one digit", "args": ["2"], "expected": ["a", "b", "c"]},
+    {"name": "a digit with four letters", "args": ["7"], "expected": ["p", "q", "r", "s"]},
+    {"name": "nine has four letters", "args": ["9"], "expected": ["w", "x", "y", "z"]},
+    {"name": "same digit twice", "args": ["22"], "expected": ["aa", "ab", "ac", "ba", "bb", "bc", "ca", "cb", "cc"]},
+    {"name": "three and four letters", "args": ["79"], "expected": ["pw", "px", "py", "pz", "qw", "qx", "qy", "qz", "rw", "rx", "ry", "rz", "sw", "sx", "sy", "sz"]},
+    {"name": "three digits", "args": ["234"], "expected": ["adg", "adh", "adi", "aeg", "aeh", "aei", "afg", "afh", "afi", "bdg", "bdh", "bdi", "beg", "beh", "bei", "bfg", "bfh", "bfi", "cdg", "cdh", "cdi", "ceg", "ceh", "cei", "cfg", "cfh", "cfi"]}
+  ]
+}

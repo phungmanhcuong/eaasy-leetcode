@@ -134,6 +134,9 @@ def pick_result(cases: dict, sig: dict, res: dict):
         else:
             mode = "return"
     if mode == "return":
+        # an empty list or tree is null in Java and None in Python; LeetCode prints it as []
+        if res["value"] is None and sig.get("return", {}).get("type") in ("ListNode", "TreeNode"):
+            return []
         return res["value"]
     if mode.startswith("arg:"):
         return res["args"][int(mode[4:])]

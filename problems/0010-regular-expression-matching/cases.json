@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aa", "a"], "expected": false},
+    {"name": "example 2, star repeats", "args": ["aa", "a*"], "expected": true},
+    {"name": "example 3, dot star matches anything", "args": ["ab", ".*"], "expected": true},
+    {"name": "star as zero copies", "args": ["aab", "c*a*b"], "expected": true},
+    {"name": "classic false", "args": ["mississippi", "mis*is*p*."], "expected": false},
+    {"name": "classic true", "args": ["mississippi", "mis*is*ip*."], "expected": true},
+    {"name": "empty text, stars only", "args": ["", "a*b*c*"], "expected": true},
+    {"name": "empty text, a letter needed", "args": ["", "a"], "expected": false},
+    {"name": "dot needs one character", "args": ["", "."], "expected": false},
+    {"name": "star must give characters back", "args": ["aaa", "a*a"], "expected": true},
+    {"name": "star then more of the same", "args": ["aaa", "ab*a*c*a"], "expected": true},
+    {"name": "dot star then a required letter", "args": ["abcd", ".*d"], "expected": true},
+    {"name": "dot star then a missing letter", "args": ["abcd", ".*e"], "expected": false},
+    {"name": "pattern longer than text", "args": ["a", "ab*a"], "expected": false},
+    {"name": "text longer than pattern", "args": ["ab", "a"], "expected": false},
+    {"name": "many stars, no match at the end", "args": ["aaaaaaaaaaaaaaaaaaab", "a*a*a*a*a*a*a*a*a*c"], "expected": false},
+    {"name": "dot is one character only", "args": ["abc", "a.c"], "expected": true},
+    {"name": "bbbba", "args": ["bbbba", ".*a*a"], "expected": true}
+  ]
+}

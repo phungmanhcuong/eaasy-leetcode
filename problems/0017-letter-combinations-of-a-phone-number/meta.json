@@ -1,0 +1,42 @@
+{
+  "id": 17,
+  "slug": "letter-combinations-of-a-phone-number",
+  "title": "Letter Combinations of a Phone Number",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "cartesian-product",
+    "bfs-build-up"
+  ],
+  "signature": {
+    "name": "letterCombinations",
+    "params": [
+      {
+        "name": "digits",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Backtracking, one digit per level",
+      "time": "O(n * 4^n)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "iterative",
+      "name": "Build level by level",
+      "time": "O(n * 4^n)",
+      "space": "O(n * 4^n)"
+    }
+  ]
+}

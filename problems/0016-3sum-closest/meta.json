@@ -1,0 +1,46 @@
+{
+  "id": 16,
+  "slug": "3sum-closest",
+  "title": "3Sum Closest",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-two-pointers",
+    "k-sum"
+  ],
+  "signature": {
+    "name": "threeSumClosest",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort, fix one value, two pointers, track the best distance",
+      "time": "O(n^2)",
+      "space": "O(log n) to O(n) for the sort"
+    },
+    {
+      "file": "brute_force",
+      "name": "Brute force, every triple",
+      "time": "O(n^3)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 18,
+  "slug": "4sum",
+  "title": "4Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-two-pointers",
+    "k-sum",
+    "skip-duplicates",
+    "overflow-check"
+  ],
+  "signature": {
+    "name": "fourSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "colsize": 4,
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort, fix two values, two pointers",
+      "time": "O(n^3)",
+      "space": "O(log n) to O(n) for the sort"
+    },
+    {
+      "file": "k_sum",
+      "name": "General k-sum by recursion",
+      "time": "O(n^(k-1))",
+      "space": "O(k) stack"
+    }
+  ]
+}

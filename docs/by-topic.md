@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[array](#array) (7) · [binary-search](#binary-search) (1) · [binary-tree](#binary-tree) (2) · [bracket-sequences](#bracket-sequences) (1) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (1) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (1) · [greedy](#greedy) (1) · [hash-table](#hash-table) (5) · [linked-list](#linked-list) (2) · [manacher](#manacher) (1) · [math](#math) (6) · [recursion](#recursion) (1) · [sliding-window](#sliding-window) (1) · [sorting](#sorting) (1) · [stack](#stack) (2) · [string](#string) (7) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (5)
+[array](#array) (9) · [backtracking](#backtracking) (2) · [binary-search](#binary-search) (1) · [binary-tree](#binary-tree) (2) · [bracket-sequences](#bracket-sequences) (2) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (1) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (3) · [greedy](#greedy) (1) · [hash-table](#hash-table) (6) · [linked-list](#linked-list) (4) · [manacher](#manacher) (1) · [math](#math) (6) · [recursion](#recursion) (3) · [sliding-window](#sliding-window) (1) · [sorting](#sorting) (3) · [stack](#stack) (2) · [string](#string) (11) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (8)
 
 ## array
 
@@ -13,8 +13,15 @@ Topics are LeetCode's own tags.
 - 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
 - 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
+- 16. [3Sum Closest](../problems/0016-3sum-closest/README.md) (Medium)
+- 18. [4Sum](../problems/0018-4sum/README.md) (Medium)
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
+
+## backtracking
+
+- 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
+- 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
 
 ## binary-search
 
@@ -28,6 +35,7 @@ Topics are LeetCode's own tags.
 ## bracket-sequences
 
 - 20. [Valid Parentheses](../problems/0020-valid-parentheses/README.md) (Easy)
+- 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
 
 ## breadth-first-search
 
@@ -53,6 +61,8 @@ Topics are LeetCode's own tags.
 ## dynamic-programming
 
 - 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+- 10. [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) (Hard)
+- 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
 
 ## greedy
 
@@ -64,11 +74,14 @@ Topics are LeetCode's own tags.
 - 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
 - 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
 - 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
+- 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## linked-list
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
+- 19. [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) (Medium)
+- 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## manacher
@@ -87,6 +100,8 @@ Topics are LeetCode's own tags.
 ## recursion
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
+- 10. [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) (Hard)
+- 21. [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) (Easy)
 
 ## sliding-window
 
@@ -95,6 +110,8 @@ Topics are LeetCode's own tags.
 ## sorting
 
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
+- 16. [3Sum Closest](../problems/0016-3sum-closest/README.md) (Medium)
+- 18. [4Sum](../problems/0018-4sum/README.md) (Medium)
 
 ## stack
 
@@ -106,10 +123,14 @@ Topics are LeetCode's own tags.
 - 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
 - 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
 - 6. [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) (Medium)
+- 8. [String to Integer (atoi)](../problems/0008-string-to-integer-atoi/README.md) (Medium)
+- 10. [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) (Hard)
 - 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
 - 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
 - 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
+- 17. [Letter Combinations of a Phone Number](../problems/0017-letter-combinations-of-a-phone-number/README.md) (Medium)
 - 20. [Valid Parentheses](../problems/0020-valid-parentheses/README.md) (Easy)
+- 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
 
 ## tree
 
@@ -125,5 +146,8 @@ Topics are LeetCode's own tags.
 - 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
 - 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
+- 16. [3Sum Closest](../problems/0016-3sum-closest/README.md) (Medium)
+- 18. [4Sum](../problems/0018-4sum/README.md) (Medium)
+- 19. [Remove Nth Node From End of List](../problems/0019-remove-nth-node-from-end-of-list/README.md) (Medium)
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
