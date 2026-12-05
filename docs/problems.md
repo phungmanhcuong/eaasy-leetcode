@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2613 problems solved.
+2620 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2619,3 +2619,10 @@
 | 3457 | [Eat Pizzas!](../problems/3457-eat-pizzas/README.md) | Medium | Sort from big to small; odd days take the largest pizzas outright (one each); each even day then needs two of the remaining big ones and gains the smaller, so take every second one after that | local tests only |
 | 3458 | [Select K Disjoint Special Substrings](../problems/3458-select-k-disjoint-special-substrings/README.md) | Medium | A special substring must hold all copies of every letter in it, so the shortest ones start at a letter's first copy and stretch to cover every letter they meet; build those (at most 26), drop the whole string, and count how many fit without overlapping by taking the earliest ends first | local tests only |
 | 3459 | [Length of Longest V-Shaped Diagonal Segment](../problems/3459-length-of-longest-v-shaped-diagonal-segment/README.md) | Hard | For each cell and diagonal direction, first compute how far the 2, 0, 2, 0 pattern runs straight from there; then the best length with one clockwise turn still allowed is either going straight (same table, one cell on) or turning now (the straight table of the next direction); start from every 1 | local tests only |
+| 3461 | [Check If Digits Are Equal in String After Operations I](../problems/3461-check-if-digits-are-equal-in-string-after-operations-i/README.md) | Easy | Replace the string by the sums of neighbouring digits mod 10 until two digits are left, then compare them | local tests only |
+| 3462 | [Maximum Sum With at Most K Elements](../problems/3462-maximum-sum-with-at-most-k-elements/README.md) | Medium | From each row only its limits[i] largest numbers are ever worth taking; put those together and take the k largest | local tests only |
+| 3463 | [Check If Digits Are Equal in String After Operations II](../problems/3463-check-if-digits-are-equal-in-string-after-operations-ii/README.md) | Hard | After all the rounds, each final digit is a sum of the original digits times binomial coefficients C(n - 2, i), mod 10; get C mod 2 and C mod 5 with Lucas' theorem and join them into C mod 10 | local tests only |
+| 3464 | [Maximize the Distance Between Points on a Square](../problems/3464-maximize-the-distance-between-points-on-a-square/README.md) | Hard | Unroll the square's border into one line of length 4 * side; binary search the distance d; for each start point, jump greedily to the next point at least d further along (binary search) k - 1 times and check the last one is still at least d before the start, going around | local tests only |
+| 3467 | [Transform Array by Parity](../problems/3467-transform-array-by-parity/README.md) | Easy | Count the even numbers; the answer is that many 0s followed by 1s for the rest | local tests only |
+| 3468 | [Find the Number of Copy Arrays](../problems/3468-find-the-number-of-copy-arrays/README.md) | Medium | A copy keeps the same differences, so it is the original shifted by one amount c; each position limits c to a range; count the whole numbers in the overlap of all those ranges | local tests only |
+| 3469 | [Find Minimum Cost to Remove Array Elements](../problems/3469-find-minimum-cost-to-remove-array-elements/README.md) | Medium | The front of the array is always one kept number plus everything from some index i on; state (kept index, i); each step removes two of the three front numbers in one of three ways, paying the larger; fewer than three left means removing all | local tests only |

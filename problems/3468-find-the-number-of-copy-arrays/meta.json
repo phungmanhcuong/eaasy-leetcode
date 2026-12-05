@@ -1,0 +1,37 @@
+{
+  "id": 3468,
+  "slug": "find-the-number-of-copy-arrays",
+  "title": "Find the Number of Copy Arrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "intersect-ranges"
+  ],
+  "signature": {
+    "name": "countArrays",
+    "params": [
+      {
+        "name": "original",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "bounds"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shift_range",
+      "name": "A copy keeps the same differences, so it is the original shifted by one amount c; each position limits c to a range; count the whole numbers in the overlap of all those ranges",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

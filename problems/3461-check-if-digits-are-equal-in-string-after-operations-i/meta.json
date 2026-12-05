@@ -1,0 +1,36 @@
+{
+  "id": 3461,
+  "slug": "check-if-digits-are-equal-in-string-after-operations-i",
+  "title": "Check If Digits Are Equal in String After Operations I",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "simulation",
+    "combinatorics",
+    "number-theory"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "hasSameDigits",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_until_two",
+      "name": "Replace the string by the sums of neighbouring digits mod 10 until two digits are left, then compare them",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

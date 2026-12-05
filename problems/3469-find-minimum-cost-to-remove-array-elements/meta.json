@@ -1,0 +1,33 @@
+{
+  "id": 3469,
+  "slug": "find-minimum-cost-to-remove-array-elements",
+  "title": "Find Minimum Cost to Remove Array Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-kept-element"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kept_and_next",
+      "name": "The front of the array is always one kept number plus everything from some index i on; state (kept index, i); each step removes two of the three front numbers in one of three ways, paying the larger; fewer than three left means removing all",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

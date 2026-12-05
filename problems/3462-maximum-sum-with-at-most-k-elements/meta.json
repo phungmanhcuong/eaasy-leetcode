@@ -1,0 +1,44 @@
+{
+  "id": 3462,
+  "slug": "maximum-sum-with-at-most-k-elements",
+  "title": "Maximum Sum With at Most K Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "greedy-top-k"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "limits"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_of_each_row",
+      "name": "From each row only its limits[i] largest numbers are ever worth taking; put those together and take the k largest",
+      "time": "O(mn log n)",
+      "space": "O(mn)"
+    }
+  ]
+}

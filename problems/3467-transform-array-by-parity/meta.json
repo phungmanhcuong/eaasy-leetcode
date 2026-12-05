@@ -1,0 +1,34 @@
+{
+  "id": 3467,
+  "slug": "transform-array-by-parity",
+  "title": "Transform Array by Parity",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-and-rebuild"
+  ],
+  "signature": {
+    "name": "transformArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zeros_then_ones",
+      "name": "Count the even numbers; the answer is that many 0s followed by 1s for the rest",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

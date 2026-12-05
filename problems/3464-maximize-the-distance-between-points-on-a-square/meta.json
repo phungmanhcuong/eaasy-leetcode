@@ -1,0 +1,44 @@
+{
+  "id": 3464,
+  "slug": "maximize-the-distance-between-points-on-a-square",
+  "title": "Maximize the Distance Between Points on a Square",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "geometry",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "side",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "points"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_the_border",
+      "name": "Unroll the square's border into one line of length 4 * side; binary search the distance d; for each start point, jump greedily to the next point at least d further along (binary search) k - 1 times and check the last one is still at least d before the start, going around",
+      "time": "O(n * k * log n * log side)",
+      "space": "O(n)"
+    }
+  ]
+}
