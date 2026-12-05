@@ -1,0 +1,48 @@
+{
+  "id": 4033,
+  "slug": "valid-k-unique-subarrays-i",
+  "title": "Valid K-Unique Subarrays I",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sliding-window",
+    "hash-function",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "xor-hashing",
+    "offline-distinct-count"
+  ],
+  "signature": {
+    "name": "validSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_and_fenwick",
+      "name": "Give every value a random-looking 64-bit tag; all counts in a range are even exactly when the XOR of the tags in it is 0, which prefix XORs answer in O(1); count the distinct values in each range offline, sorting queries by right end and keeping only each value's last position in a Fenwick tree",
+      "time": "O((n + q) log n)",
+      "space": "O(n + q)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 4036,
+  "slug": "lexicographically-largest-string-after-pair-transformations",
+  "title": "Lexicographically Largest String After Pair Transformations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "binary-representation"
+  ],
+  "signature": {
+    "name": "largestString",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_powers",
+      "name": "A letter c stands for 2^c original a's, and any split of x into powers of two (up to 2^25 for z) can be built in any order; the largest string takes the biggest letter possible each time, which is x written in binary from the top, with extra z's when x is at least 2^25",
+      "time": "O(n * 30)",
+      "space": "O(1) per string"
+    }
+  ]
+}

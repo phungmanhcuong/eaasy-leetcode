@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 2, 1], 2, [[0, 1], [0, 3], [1, 2]]], "expected": [false, true, false]},
+    {"name": "example 2", "args": [[3, 3, 3], 1, [[1, 2], [0, 2]]], "expected": [true, false]},
+    {"name": "even but wrong count", "args": [[5, 5, 6, 6, 7, 7], 2, [[0, 5], [0, 3], [2, 5]]], "expected": [false, true, true]}
+  ]
+}

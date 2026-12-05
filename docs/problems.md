@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3082 problems solved.
+3090 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3088,3 +3088,11 @@
 | 4026 | [Maximum Gap Between Stations](../problems/4026-maximum-gap-between-stations/README.md) | Medium | Match the workers to stations as early as possible from the left and as late as possible from the right; the widest gap between workers i - 1 and i puts everyone before the gap as early as possible and everyone after it as late as possible | local tests only |
 | 4027 | [Elevator Requests III](../problems/4027-elevator-requests-iii/README.md) | Hard | With at most 16 requests, try orders with a bitmask DP: earliest[mask][last] = the earliest time all requests in mask are done, standing at the last one's floor; going to the next request takes the floor distance, and if it has not arrived yet the elevator waits | local tests only |
 | 4030 | [Check ASCII Palindromic](../problems/4030-check-ascii-palindromic/README.md) | Easy | Write each letter as its 8-bit ASCII code, join them, and compare the result with its reverse | local tests only |
+| 4031 | [Find All Numbers Disappeared in an Array II](../problems/4031-find-all-numbers-disappeared-in-an-array-ii/README.md) | Medium | Mark which numbers appear, then walk from lower to upper and turn each run of unmarked numbers into one range | local tests only |
+| 4032 | [Longest Subarray With at Most K Distinct Prime Factors](../problems/4032-longest-subarray-with-at-most-k-distinct-prime-factors/README.md) | Medium | Find each number's prime factors with a smallest-factor sieve; slide a window, counting how many numbers in it have each prime, and shrink from the left while more than k different primes are present | local tests only |
+| 4033 | [Valid K-Unique Subarrays I](../problems/4033-valid-k-unique-subarrays-i/README.md) | Hard | Give every value a random-looking 64-bit tag; all counts in a range are even exactly when the XOR of the tags in it is 0, which prefix XORs answer in O(1); count the distinct values in each range offline, sorting queries by right end and keeping only each value's last position in a Fenwick tree | local tests only |
+| 4034 | [Minimum Bishop Moves to Reach Target](../problems/4034-minimum-bishop-moves-to-reach-target/README.md) | Medium | A bishop never changes square colour, so different colours mean -1; on the same diagonal it takes 1 move; otherwise 2 moves always suffice (through a square on both diagonals) | local tests only |
+| 4035 | [Maximum Valid Split Positions I](../problems/4035-maximum-valid-split-positions-i/README.md) | Medium | Try removing each element (or none); for the remaining array, build prefix and suffix gcds and count the split positions where they are equal | local tests only |
+| 4036 | [Lexicographically Largest String After Pair Transformations](../problems/4036-lexicographically-largest-string-after-pair-transformations/README.md) | Medium | A letter c stands for 2^c original a's, and any split of x into powers of two (up to 2^25 for z) can be built in any order; the largest string takes the biggest letter possible each time, which is x written in binary from the top, with extra z's when x is at least 2^25 | local tests only |
+| 4037 | [Maximum Valid Split Positions II](../problems/4037-maximum-valid-split-positions-ii/README.md) | Hard | A split is valid exactly when both sides have gcd equal to the gcd G of the whole array, so the valid splits are the positions between the first prefix that reaches G and the last suffix that keeps G; for each removal, find those two positions by binary search with O(1) range gcds from a sparse table | local tests only |
+| 4038 | [Count Integers Appearing in a Single Block](../problems/4038-count-integers-appearing-in-a-single-block/README.md) | Easy | A value forms one block exactly when (last position - first position + 1) equals its number of copies | local tests only |

@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          10,
+          30,
+          15,
+          10
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          2,
+          10,
+          14
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          2,
+          4
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "all equal",
+      "args": [
+        [
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "removal in the middle",
+      "args": [
+        [
+          4,
+          8,
+          3,
+          12,
+          4,
+          6,
+          2
+        ]
+      ],
+      "expected": 1
+    }
+  ]
+}

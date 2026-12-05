@@ -1,0 +1,42 @@
+{
+  "id": 4031,
+  "slug": "find-all-numbers-disappeared-in-an-array-ii",
+  "title": "Find All Numbers Disappeared in an Array II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "mark-and-scan"
+  ],
+  "signature": {
+    "name": "findDisappearedNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "lower"
+      },
+      {
+        "type": "integer",
+        "name": "upper"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mark_then_scan",
+      "name": "Mark which numbers appear, then walk from lower to upper and turn each run of unmarked numbers into one range",
+      "time": "O(n + V)",
+      "space": "O(V)"
+    }
+  ]
+}

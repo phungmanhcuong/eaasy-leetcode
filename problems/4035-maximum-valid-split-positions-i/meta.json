@@ -1,0 +1,35 @@
+{
+  "id": 4035,
+  "slug": "maximum-valid-split-positions-i",
+  "title": "Maximum Valid Split Positions I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "try-every-removal"
+  ],
+  "signature": {
+    "name": "maxValidSplits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_and_count",
+      "name": "Try removing each element (or none); for the remaining array, build prefix and suffix gcds and count the split positions where they are equal",
+      "time": "O(n^2 log V)",
+      "space": "O(n)"
+    }
+  ]
+}

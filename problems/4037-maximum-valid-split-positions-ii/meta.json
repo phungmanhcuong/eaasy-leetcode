@@ -1,0 +1,36 @@
+{
+  "id": 4037,
+  "slug": "maximum-valid-split-positions-ii",
+  "title": "Maximum Valid Split Positions II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "sparse-table-gcd",
+    "binary-search"
+  ],
+  "signature": {
+    "name": "maxValidSplits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_reach_search",
+      "name": "A split is valid exactly when both sides have gcd equal to the gcd G of the whole array, so the valid splits are the positions between the first prefix that reaches G and the last suffix that keeps G; for each removal, find those two positions by binary search with O(1) range gcds from a sparse table",
+      "time": "O(n log n log V)",
+      "space": "O(n log n)"
+    }
+  ]
+}

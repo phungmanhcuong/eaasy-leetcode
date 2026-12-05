@@ -1,0 +1,34 @@
+{
+  "id": 4038,
+  "slug": "count-integers-appearing-in-a-single-block",
+  "title": "Count Integers Appearing in a Single Block",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "first-last-count"
+  ],
+  "signature": {
+    "name": "countSpecialIntegers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "span_equals_count",
+      "name": "A value forms one block exactly when (last position - first position + 1) equals its number of copies",
+      "time": "O(n)",
+      "space": "O(V)"
+    }
+  ]
+}

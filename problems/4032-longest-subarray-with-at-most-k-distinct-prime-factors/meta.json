@@ -1,0 +1,41 @@
+{
+  "id": 4032,
+  "slug": "longest-subarray-with-at-most-k-distinct-prime-factors",
+  "title": "Longest Subarray With at Most K Distinct Prime Factors",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "sliding-window",
+    "number-theory"
+  ],
+  "patterns": [
+    "sliding-window-with-counts",
+    "sieve"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_of_primes",
+      "name": "Find each number's prime factors with a smallest-factor sieve; slide a window, counting how many numbers in it have each prime, and shrink from the left while more than k different primes are present",
+      "time": "O(V log log V + n * 6)",
+      "space": "O(V)"
+    }
+  ]
+}
