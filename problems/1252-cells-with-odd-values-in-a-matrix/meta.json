@@ -1,0 +1,43 @@
+{
+  "id": 1252,
+  "slug": "cells-with-odd-values-in-a-matrix",
+  "title": "Cells with Odd Values in a Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "row-and-column-parity-counters",
+    "count-by-independence"
+  ],
+  "signature": {
+    "name": "oddCells",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "indices"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_and_column_parities",
+      "name": "Only the parity of increments per row and per column matters; a cell is odd iff exactly one of its row and column was incremented an odd number of times",
+      "time": "O(m + n + indices)",
+      "space": "O(m + n)"
+    }
+  ]
+}

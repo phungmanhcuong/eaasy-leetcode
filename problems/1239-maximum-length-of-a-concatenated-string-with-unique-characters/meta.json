@@ -1,0 +1,37 @@
+{
+  "id": 1239,
+  "slug": "maximum-length-of-a-concatenated-string-with-unique-characters",
+  "title": "Maximum Length of a Concatenated String with Unique Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bitmask-of-letters",
+    "subset-search-with-disjointness",
+    "backtracking"
+  ],
+  "signature": {
+    "name": "maxLength",
+    "params": [
+      {
+        "name": "arr",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "masks_and_backtracking",
+      "name": "Turn each word with distinct letters into a 26-bit mask; backtrack over the words, adding a word only if its mask is disjoint from the current one",
+      "time": "O(2^n)",
+      "space": "O(n)"
+    }
+  ]
+}

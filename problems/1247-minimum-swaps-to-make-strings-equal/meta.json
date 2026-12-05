@@ -1,0 +1,40 @@
+{
+  "id": 1247,
+  "slug": "minimum-swaps-to-make-strings-equal",
+  "title": "Minimum Swaps to Make Strings Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "count-mismatch-types",
+    "pair-same-type-mismatches",
+    "parity-feasibility"
+  ],
+  "signature": {
+    "name": "minimumSwap",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_xy_and_yx",
+      "name": "Count positions with (x, y) and with (y, x); two equal mismatches cost one swap, a leftover pair of different kinds costs two",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

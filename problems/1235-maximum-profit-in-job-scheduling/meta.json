@@ -1,0 +1,45 @@
+{
+  "id": 1235,
+  "slug": "maximum-profit-in-job-scheduling",
+  "title": "Maximum Profit in Job Scheduling",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "weighted-interval-scheduling",
+    "sort-by-end-and-binary-search",
+    "dp-take-or-skip"
+  ],
+  "signature": {
+    "name": "jobScheduling",
+    "params": [
+      {
+        "name": "startTime",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "endTime"
+      },
+      {
+        "type": "integer[]",
+        "name": "profit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_sorted_by_end",
+      "name": "Sort jobs by end time; best[i] = max(skip job i, its profit + best of the jobs ending by its start), found by binary search",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

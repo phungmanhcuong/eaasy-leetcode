@@ -1,0 +1,39 @@
+{
+  "id": 1250,
+  "slug": "check-if-it-is-a-good-array",
+  "title": "Check If It Is a Good Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "number-theory",
+    "bezouts-lemma",
+    "euclidean-algorithm",
+    "greatest-common-divisor",
+    "extended-euclidean-algorithm"
+  ],
+  "patterns": [
+    "bezout-identity",
+    "gcd-of-the-whole-array"
+  ],
+  "signature": {
+    "name": "isGoodArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_is_one",
+      "name": "An integer combination equal to 1 exists iff the gcd of all numbers is 1",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

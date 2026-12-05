@@ -1,0 +1,41 @@
+{
+  "id": 1249,
+  "slug": "minimum-remove-to-make-valid-parentheses",
+  "title": "Minimum Remove to Make Valid Parentheses",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack-of-unmatched-indices",
+    "two-pass-balance",
+    "remove-minimum-brackets"
+  ],
+  "signature": {
+    "name": "minRemoveToMakeValid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_open_indices",
+      "name": "Stack of the indices of open brackets; drop every unmatched ')' on the fly and every '(' left on the stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_passes",
+      "name": "Left-to-right pass drops unmatched ')'; right-to-left pass drops the surplus '('",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

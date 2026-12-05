@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["un", "iq", "ue"]], "expected": 4},
+    {"name": "example 2", "args": [["cha", "r", "act", "ers"]], "expected": 6},
+    {"name": "example 3", "args": [["abcdefghijklmnopqrstuvwxyz"]], "expected": 26},
+    {"name": "a word with a repeated letter is useless", "args": [["aa", "bb"]], "expected": 0},
+    {"name": "all conflict", "args": [["ab", "bc", "ca"]], "expected": 2},
+    {"name": "greedy by length fails", "args": [["abcd", "ae", "bf", "cg", "dh"]], "expected": 8},
+    {"name": "one word", "args": [["xyz"]], "expected": 3},
+    {"name": "duplicates", "args": [["a", "a", "b"]], "expected": 2}
+  ]
+}

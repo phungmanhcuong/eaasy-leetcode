@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[12, 5, 7, 23]], "expected": true},
+    {"name": "example 2", "args": [[29, 6, 10]], "expected": true},
+    {"name": "example 3", "args": [[3, 6]], "expected": false},
+    {"name": "contains one", "args": [[1]], "expected": true},
+    {"name": "single number above one", "args": [[7]], "expected": false},
+    {"name": "pairwise not coprime, together coprime", "args": [[6, 10, 15]], "expected": true},
+    {"name": "all even", "args": [[2, 4, 8]], "expected": false},
+    {"name": "large values", "args": [[1000000000, 999999999]], "expected": true}
+  ]
+}

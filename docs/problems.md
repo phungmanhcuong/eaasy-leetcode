@@ -2,7 +2,7 @@
 
 # Problems by number
 
-949 problems solved.
+959 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -955,3 +955,13 @@
 | 1232 | [Check If It Is a Straight Line](../problems/1232-check-if-it-is-a-straight-line/README.md) | Easy | Every point must be collinear with the first two: the cross product of the two difference vectors is zero | local tests only |
 | 1233 | [Remove Sub-Folders from the Filesystem](../problems/1233-remove-sub-folders-from-the-filesystem/README.md) | Medium | Sort the paths; a folder is a sub-folder iff it starts with the last kept folder followed by a slash; Put all folders in a set; a folder is removed if one of its proper parent paths is in the set | local tests only |
 | 1234 | [Replace the Substring for Balanced String](../problems/1234-replace-the-substring-for-balanced-string/README.md) | Medium | Find the shortest window such that, outside it, no letter occurs more than n / 4 times | local tests only |
+| 1235 | [Maximum Profit in Job Scheduling](../problems/1235-maximum-profit-in-job-scheduling/README.md) | Hard | Sort jobs by end time; best[i] = max(skip job i, its profit + best of the jobs ending by its start), found by binary search | local tests only |
+| 1237 | [Find Positive Integer Solution for a Given Equation](../problems/1237-find-positive-integer-solution-for-a-given-equation/README.md) | Medium | Start at x = 1, y = 1000: if f is too small increase x, if too large decrease y | local tests only |
+| 1238 | [Circular Permutation in Binary Representation](../problems/1238-circular-permutation-in-binary-representation/README.md) | Medium | The Gray code i ^ (i >> 1) changes one bit per step and is cyclic; XOR every element with start | local tests only |
+| 1239 | [Maximum Length of a Concatenated String with Unique Characters](../problems/1239-maximum-length-of-a-concatenated-string-with-unique-characters/README.md) | Medium | Turn each word with distinct letters into a 26-bit mask; backtrack over the words, adding a word only if its mask is disjoint from the current one | local tests only |
+| 1240 | [Tiling a Rectangle with the Fewest Squares](../problems/1240-tiling-a-rectangle-with-the-fewest-squares/README.md) | Hard | Fill the lowest, leftmost free cell with a square of every possible size (largest first), pruning when the count reaches the best known | local tests only |
+| 1247 | [Minimum Swaps to Make Strings Equal](../problems/1247-minimum-swaps-to-make-strings-equal/README.md) | Medium | Count positions with (x, y) and with (y, x); two equal mismatches cost one swap, a leftover pair of different kinds costs two | local tests only |
+| 1248 | [Count Number of Nice Subarrays](../problems/1248-count-number-of-nice-subarrays/README.md) | Medium | Count earlier prefixes with exactly (current odd count - k) odd numbers; Subarrays with at most k odd numbers minus those with at most k - 1 | local tests only |
+| 1249 | [Minimum Remove to Make Valid Parentheses](../problems/1249-minimum-remove-to-make-valid-parentheses/README.md) | Medium | Stack of the indices of open brackets; drop every unmatched ')' on the fly and every '(' left on the stack; Left-to-right pass drops unmatched ')'; right-to-left pass drops the surplus '(' | local tests only |
+| 1250 | [Check If It Is a Good Array](../problems/1250-check-if-it-is-a-good-array/README.md) | Hard | An integer combination equal to 1 exists iff the gcd of all numbers is 1 | local tests only |
+| 1252 | [Cells with Odd Values in a Matrix](../problems/1252-cells-with-odd-values-in-a-matrix/README.md) | Easy | Only the parity of increments per row and per column matters; a cell is odd iff exactly one of its row and column was incremented an odd number of times | local tests only |

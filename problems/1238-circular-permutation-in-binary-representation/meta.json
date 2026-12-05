@@ -1,0 +1,40 @@
+{
+  "id": 1238,
+  "slug": "circular-permutation-in-binary-representation",
+  "title": "Circular Permutation in Binary Representation",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "gray-code",
+    "xor-with-a-start-value",
+    "reflected-binary-construction"
+  ],
+  "signature": {
+    "name": "circularPermutation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gray_code_xor_start",
+      "name": "The Gray code i ^ (i >> 1) changes one bit per step and is cyclic; XOR every element with start",
+      "time": "O(2^n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

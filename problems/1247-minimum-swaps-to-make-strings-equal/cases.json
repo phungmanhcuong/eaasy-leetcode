@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["xx", "yy"], "expected": 1},
+    {"name": "example 2", "args": ["xy", "yx"], "expected": 2},
+    {"name": "example 3: impossible", "args": ["xx", "xy"], "expected": -1},
+    {"name": "already equal", "args": ["xyxy", "xyxy"], "expected": 0},
+    {"name": "mixed", "args": ["xxyyxyxyxx", "xyyxyxxxyx"], "expected": 4},
+    {"name": "two of each kind", "args": ["xxyy", "yyxx"], "expected": 2},
+    {"name": "three of one kind, one of the other", "args": ["xxxy", "yyyx"], "expected": 3},
+    {"name": "odd total mismatches", "args": ["x", "y"], "expected": -1}
+  ]
+}

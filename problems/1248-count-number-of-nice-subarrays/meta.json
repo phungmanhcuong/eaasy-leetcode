@@ -1,0 +1,48 @@
+{
+  "id": 1248,
+  "slug": "count-number-of-nice-subarrays",
+  "title": "Count Number of Nice Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "exactly-k-as-at-most-k-minus-at-most-k-1",
+    "prefix-count-map",
+    "map-to-zero-one"
+  ],
+  "signature": {
+    "name": "numberOfSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_odd_counts",
+      "name": "Count earlier prefixes with exactly (current odd count - k) odd numbers",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "at_most_difference",
+      "name": "Subarrays with at most k odd numbers minus those with at most k - 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1240,
+  "slug": "tiling-a-rectangle-with-the-fewest-squares",
+  "title": "Tiling a Rectangle with the Fewest Squares",
+  "difficulty": "Hard",
+  "topics": [
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking-on-a-skyline",
+    "largest-square-first",
+    "branch-and-bound"
+  ],
+  "signature": {
+    "name": "tilingRectangle",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "skyline_backtracking",
+      "name": "Fill the lowest, leftmost free cell with a square of every possible size (largest first), pruning when the count reaches the best known",
+      "time": "exponential, fast for n, m <= 13",
+      "space": "O(m)"
+    }
+  ]
+}
