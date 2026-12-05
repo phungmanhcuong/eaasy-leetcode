@@ -1,0 +1,34 @@
+{
+  "id": 3873,
+  "slug": "maximum-points-activated-with-one-addition",
+  "title": "Maximum Points Activated with One Addition",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "union-find"
+  ],
+  "patterns": [
+    "union-find"
+  ],
+  "signature": {
+    "name": "maxActivated",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_two_biggest",
+      "name": "Points sharing a row or column end up in one group (union-find on the x and y values); the new point can join the column of one group with the row of another, so the answer is the two largest groups plus 1 (or the only group plus 1)",
+      "time": "O(n alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

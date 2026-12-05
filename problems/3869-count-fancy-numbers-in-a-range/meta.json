@@ -1,0 +1,38 @@
+{
+  "id": 3869,
+  "slug": "count-fancy-numbers-in-a-range",
+  "title": "Count Fancy Numbers in a Range",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp",
+    "enumerate-small-set"
+  ],
+  "signature": {
+    "name": "countFancy",
+    "params": [
+      {
+        "name": "l",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_dp_plus_list",
+      "name": "Count the numbers whose digit sum is good with a digit DP over the sum (sums are at most 144); then add the good numbers themselves (only about 1,500 exist, listed from digit subsets) whose digit sum is not good",
+      "time": "O(16 * 145 * 10 + 1500)",
+      "space": "O(145)"
+    }
+  ]
+}

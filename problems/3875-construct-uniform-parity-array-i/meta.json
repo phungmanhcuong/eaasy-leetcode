@@ -1,0 +1,33 @@
+{
+  "id": 3875,
+  "slug": "construct-uniform-parity-array-i",
+  "title": "Construct Uniform Parity Array I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "parity"
+  ],
+  "signature": {
+    "name": "uniformArray",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "always_possible",
+      "name": "If all numbers already share a parity, keep them; otherwise both parities exist, and every even number minus an odd number is odd, so all-odd always works",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

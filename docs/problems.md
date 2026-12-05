@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2944 problems solved.
+2952 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2950,3 +2950,11 @@
 | 3866 | [First Unique Even Element](../problems/3866-first-unique-even-element/README.md) | Easy | Count every number, then return the first even number whose count is 1 | local tests only |
 | 3867 | [Sum of GCD of Formed Pairs](../problems/3867-sum-of-gcd-of-formed-pairs/README.md) | Medium | Build prefixGcd with a running maximum, sort it, and add gcd(smallest, largest) for each pair from the outside in | local tests only |
 | 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../problems/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Medium | Free swaps inside an array mean only the counts matter; each value's total count must be even, and each array needs half of it; one paid swap moves one surplus value from nums1 and one from nums2 at once, so the answer is nums1's total surplus | local tests only |
+| 3869 | [Count Fancy Numbers in a Range](../problems/3869-count-fancy-numbers-in-a-range/README.md) | Hard | Count the numbers whose digit sum is good with a digit DP over the sum (sums are at most 144); then add the good numbers themselves (only about 1,500 exist, listed from digit subsets) whose digit sum is not good | local tests only |
+| 3870 | [Count Commas in Range](../problems/3870-count-commas-in-range/README.md) | Easy | Every number from 1,000 on has a first comma, every number from 1,000,000 on a second one, and so on; add up how many numbers pass each threshold | local tests only |
+| 3871 | [Count Commas in Range II](../problems/3871-count-commas-in-range-ii/README.md) | Medium | Every number from 1,000 on has a first comma, every number from 1,000,000 on a second one, and so on; add up how many numbers pass each threshold | local tests only |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](../problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md) | Medium | An arithmetic subarray is a run of equal neighbour differences; changing one number can extend a run by one at either end, or replace nums[i] by the average of its neighbours and join the runs on both sides that use that same step | local tests only |
+| 3873 | [Maximum Points Activated with One Addition](../problems/3873-maximum-points-activated-with-one-addition/README.md) | Hard | Points sharing a row or column end up in one group (union-find on the x and y values); the new point can join the column of one group with the row of another, so the answer is the two largest groups plus 1 (or the only group plus 1) | local tests only |
+| 3875 | [Construct Uniform Parity Array I](../problems/3875-construct-uniform-parity-array-i/README.md) | Easy | If all numbers already share a parity, keep them; otherwise both parities exist, and every even number minus an odd number is odd, so all-odd always works | local tests only |
+| 3876 | [Construct Uniform Parity Array II](../problems/3876-construct-uniform-parity-array-ii/README.md) | Medium | All-even needs a smaller odd number for every odd number, which fails for the smallest odd one, so it works only with no odd numbers; all-odd needs a smaller odd number for every even number, which holds when the smallest odd number is below the smallest even one | local tests only |
+| 3877 | [Minimum Removals to Achieve Target XOR](../problems/3877-minimum-removals-to-achieve-target-xor/README.md) | Medium | Values are below 2^14, so track, for every possible XOR, the most numbers that can be kept to reach it; each number is kept or removed; the answer is n minus the most kept for target | local tests only |

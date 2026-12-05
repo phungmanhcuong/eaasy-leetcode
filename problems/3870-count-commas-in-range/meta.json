@@ -1,0 +1,32 @@
+{
+  "id": 3870,
+  "slug": "count-commas-in-range",
+  "title": "Count Commas in Range",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "count-by-threshold"
+  ],
+  "signature": {
+    "name": "countCommas",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_comma_threshold",
+      "name": "Every number from 1,000 on has a first comma, every number from 1,000,000 on a second one, and so on; add up how many numbers pass each threshold",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

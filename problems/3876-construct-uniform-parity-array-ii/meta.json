@@ -1,0 +1,33 @@
+{
+  "id": 3876,
+  "slug": "construct-uniform-parity-array-ii",
+  "title": "Construct Uniform Parity Array II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "parity"
+  ],
+  "signature": {
+    "name": "uniformArray",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_odd_first",
+      "name": "All-even needs a smaller odd number for every odd number, which fails for the smallest odd one, so it works only with no odd numbers; all-odd needs a smaller odd number for every even number, which holds when the smallest odd number is below the smallest even one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

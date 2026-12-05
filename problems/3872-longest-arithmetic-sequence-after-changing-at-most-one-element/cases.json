@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          9,
+          7,
+          5,
+          10,
+          1
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          2,
+          6,
+          7
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "already arithmetic",
+      "args": [
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "bridge two runs",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          9,
+          5,
+          6,
+          7,
+          1,
+          1
+        ]
+      ],
+      "expected": 7
+    }
+  ]
+}

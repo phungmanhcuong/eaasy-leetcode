@@ -1,0 +1,33 @@
+{
+  "id": 3872,
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "runs-of-equal-differences"
+  ],
+  "signature": {
+    "name": "longestArithmetic",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_and_bridge",
+      "name": "An arithmetic subarray is a run of equal neighbour differences; changing one number can extend a run by one at either end, or replace nums[i] by the average of its neighbours and join the runs on both sides that use that same step",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

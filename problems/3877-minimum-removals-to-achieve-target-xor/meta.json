@@ -1,0 +1,38 @@
+{
+  "id": 3877,
+  "slug": "minimum-removals-to-achieve-target-xor",
+  "title": "Minimum Removals to Achieve Target XOR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "dp-over-xor-values"
+  ],
+  "signature": {
+    "name": "minRemovals",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_most",
+      "name": "Values are below 2^14, so track, for every possible XOR, the most numbers that can be kept to reach it; each number is kept or removed; the answer is n minus the most kept for target",
+      "time": "O(n * 2^14)",
+      "space": "O(2^14)"
+    }
+  ]
+}
