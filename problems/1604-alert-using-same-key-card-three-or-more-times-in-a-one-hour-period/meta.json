@@ -1,0 +1,39 @@
+{
+  "id": 1604,
+  "slug": "alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
+  "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "group-sort-and-window-of-three"
+  ],
+  "signature": {
+    "name": "alertNames",
+    "params": [
+      {
+        "name": "keyName",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "keyTime"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_and_check",
+      "name": "Group the times by name, turn them into minutes and sort; a name gets an alert if some three uses in a row fit within 60 minutes",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

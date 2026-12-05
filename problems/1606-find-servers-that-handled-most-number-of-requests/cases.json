@@ -1,0 +1,10 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [3, [1, 2, 3, 4, 5], [5, 2, 3, 3, 3]], "expected": [1]},
+    {"name": "example 2", "args": [3, [1, 2, 3, 4], [1, 2, 1, 2]], "expected": [0]},
+    {"name": "example 3", "args": [3, [1, 2, 3], [10, 12, 11]], "expected": [0, 1, 2]},
+    {"name": "one server", "args": [1, [1, 2, 3], [1, 1, 1]], "expected": [0]},
+    {"name": "dropped requests", "args": [2, [1, 2, 3, 4], [10, 10, 1, 1]], "expected": [0, 1]}
+  ]
+}

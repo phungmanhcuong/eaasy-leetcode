@@ -1,0 +1,40 @@
+{
+  "id": 1601,
+  "slug": "maximum-number-of-achievable-transfer-requests",
+  "title": "Maximum Number of Achievable Transfer Requests",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset",
+    "net-change-per-node"
+  ],
+  "signature": {
+    "name": "maximumRequests",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "requests"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_subsets",
+      "name": "Try every subset of requests (at most 2^16); a subset works when every building's moves in and out balance; keep the largest",
+      "time": "O(2^r * (r + n))",
+      "space": "O(n)"
+    }
+  ]
+}

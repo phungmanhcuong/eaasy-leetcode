@@ -1,0 +1,36 @@
+{
+  "id": 1611,
+  "slug": "minimum-one-bit-operations-to-make-integers-zero",
+  "title": "Minimum One Bit Operations to Make Integers Zero",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "recursion",
+    "memoization"
+  ],
+  "patterns": [
+    "gray-code"
+  ],
+  "signature": {
+    "name": "minimumOneBitOperations",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gray_inverse",
+      "name": "The allowed moves walk the Gray code sequence, so the answer is n's position in that sequence: XOR of n, n >> 1, n >> 2, …",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

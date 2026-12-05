@@ -1,0 +1,39 @@
+{
+  "id": 1605,
+  "slug": "find-valid-matrix-given-row-and-column-sums",
+  "title": "Find Valid Matrix Given Row and Column Sums",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "matrix",
+    "flow-network"
+  ],
+  "patterns": [
+    "greedy-fill-with-the-smaller-need"
+  ],
+  "signature": {
+    "name": "restoreMatrix",
+    "params": [
+      {
+        "name": "rowSum",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "colSum"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_min",
+      "name": "Fill cells one by one with min(what the row still needs, what the column still needs), then subtract it from both",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

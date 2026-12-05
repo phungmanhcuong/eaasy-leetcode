@@ -1,0 +1,45 @@
+{
+  "id": 1610,
+  "slug": "maximum-number-of-visible-points",
+  "title": "Maximum Number of Visible Points",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "sliding-window",
+    "sorting"
+  ],
+  "patterns": [
+    "angles-then-sliding-window",
+    "duplicate-for-wraparound"
+  ],
+  "signature": {
+    "name": "visiblePoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "list<list<integer>>"
+      },
+      {
+        "type": "integer",
+        "name": "angle"
+      },
+      {
+        "type": "list<integer>",
+        "name": "location"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "angle_window",
+      "name": "Turn every point into its angle from your location, sort, add each angle + 360 to handle wrapping, and slide a window of width `angle`; points on your own spot are always visible",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

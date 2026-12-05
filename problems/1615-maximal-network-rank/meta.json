@@ -1,0 +1,36 @@
+{
+  "id": 1615,
+  "slug": "maximal-network-rank",
+  "title": "Maximal Network Rank",
+  "difficulty": "Medium",
+  "topics": [
+    "graph"
+  ],
+  "patterns": [
+    "degrees-of-a-pair"
+  ],
+  "signature": {
+    "name": "maximalNetworkRank",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "roads"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_degrees",
+      "name": "Count each city's roads; for every pair the rank is degree(a) + degree(b), minus 1 if a road joins them (it would be counted twice)",
+      "time": "O(n^2 + roads)",
+      "space": "O(n^2)"
+    }
+  ]
+}

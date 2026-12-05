@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[2, 1], [2, 2], [3, 3]], 90, [1, 1]], "expected": 3},
+    {"name": "example 2", "args": [[[2, 1], [2, 2], [3, 4], [1, 1]], 90, [1, 1]], "expected": 4},
+    {"name": "example 3", "args": [[[1, 0], [2, 1]], 13, [1, 1]], "expected": 1},
+    {"name": "only points on your spot", "args": [[[1, 1], [1, 1]], 0, [1, 1]], "expected": 2},
+    {"name": "wrapping past 360", "args": [[[2, 1], [2, 0]], 90, [1, 1]], "expected": 2},
+    {"name": "same direction, angle 0", "args": [[[2, 2], [3, 3], [1, 2]], 0, [1, 1]], "expected": 2}
+  ]
+}

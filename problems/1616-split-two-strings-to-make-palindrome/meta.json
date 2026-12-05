@@ -1,0 +1,37 @@
+{
+  "id": 1616,
+  "slug": "split-two-strings-to-make-palindrome",
+  "title": "Split Two Strings to Make Palindrome",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "match-from-the-outside-then-check-the-middle"
+  ],
+  "signature": {
+    "name": "checkPalindromeFormation",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "outside_in",
+      "name": "Match a's start with b's end from the outside in as far as possible; the middle part must then be a palindrome in a or in b; try both (a, b) and (b, a)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

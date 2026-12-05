@@ -1,0 +1,60 @@
+{
+  "id": 1603,
+  "slug": "design-parking-system",
+  "title": "Design Parking System",
+  "difficulty": "Easy",
+  "topics": [
+    "design",
+    "simulation",
+    "counting"
+  ],
+  "patterns": [
+    "counters",
+    "design"
+  ],
+  "signature": {
+    "classname": "ParkingSystem",
+    "constructor": {
+      "params": [
+        {
+          "name": "big",
+          "type": "integer"
+        },
+        {
+          "name": "medium",
+          "type": "integer"
+        },
+        {
+          "name": "small",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "carType"
+          }
+        ],
+        "name": "addCar",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "free_spaces",
+      "name": "Keep the number of free spaces for each car size; a car parks if its size still has a free space",
+      "time": "O(1) per call",
+      "space": "O(1)"
+    }
+  ]
+}

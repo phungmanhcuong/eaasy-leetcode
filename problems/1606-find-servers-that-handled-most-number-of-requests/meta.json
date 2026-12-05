@@ -1,0 +1,44 @@
+{
+  "id": 1606,
+  "slug": "find-servers-that-handled-most-number-of-requests",
+  "title": "Find Servers That Handled Most Number of Requests",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "heap-priority-queue",
+    "simulation",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-set-of-free-servers",
+    "heap-of-busy-servers"
+  ],
+  "signature": {
+    "name": "busiestServers",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "arrival"
+      },
+      {
+        "type": "integer[]",
+        "name": "load"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_set_busy_heap",
+      "name": "Keep free servers in a sorted set and busy servers in a heap by finish time; for request i take the first free server at or after i mod k, wrapping around",
+      "time": "O(n log k)",
+      "space": "O(k)"
+    }
+  ]
+}

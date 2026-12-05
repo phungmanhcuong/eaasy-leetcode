@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "ParkingSystem",
+        "addCar",
+        "addCar",
+        "addCar",
+        "addCar"
+      ],
+      "args": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "expected": [
+        null,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "small spaces only",
+      "ops": [
+        "ParkingSystem",
+        "addCar",
+        "addCar",
+        "addCar"
+      ],
+      "args": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "expected": [
+        null,
+        true,
+        true,
+        false
+      ]
+    }
+  ]
+}

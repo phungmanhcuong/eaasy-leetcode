@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["daniel", "daniel", "daniel", "luis", "luis", "luis", "luis"], ["10:00", "10:40", "11:00", "09:00", "11:00", "13:00", "15:00"]], "expected": ["daniel"]},
+    {"name": "example 2", "args": [["alice", "alice", "alice", "bob", "bob", "bob", "bob"], ["12:01", "12:00", "18:00", "21:00", "21:20", "21:30", "23:00"]], "expected": ["bob"]},
+    {"name": "exactly one hour counts", "args": [["a", "a", "a"], ["10:00", "10:30", "11:00"]], "expected": ["a"]},
+    {"name": "no wrapping past midnight", "args": [["a", "a", "a"], ["23:50", "00:10", "00:20"]], "expected": []},
+    {"name": "names in alphabetical order", "args": [["zed", "zed", "zed", "amy", "amy", "amy"], ["01:00", "01:10", "01:20", "02:00", "02:01", "02:02"]], "expected": ["amy", "zed"]}
+  ]
+}

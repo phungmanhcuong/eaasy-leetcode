@@ -1,0 +1,34 @@
+{
+  "id": 1609,
+  "slug": "even-odd-tree",
+  "title": "Even Odd Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "level-order-with-rules-per-level"
+  ],
+  "signature": {
+    "name": "isEvenOddTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_levels",
+      "name": "Walk the tree level by level; on even levels values must be odd and strictly increasing, on odd levels even and strictly decreasing",
+      "time": "O(n)",
+      "space": "O(width)"
+    }
+  ]
+}

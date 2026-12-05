@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1230 problems solved.
+1242 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1236,3 +1236,15 @@
 | 1598 | [Crawler Log Folder](../problems/1598-crawler-log-folder/README.md) | Easy | Keep the folder depth: '../' goes up one (not above the main folder), './' stays, anything else goes down one | local tests only |
 | 1599 | [Maximum Profit of Operating a Centennial Wheel](../problems/1599-maximum-profit-of-operating-a-centennial-wheel/README.md) | Medium | Rotate step by step while people are waiting or still arriving; board up to 4 each time, track the profit and remember the rotation where it was highest | local tests only |
 | 1600 | [Throne Inheritance](../problems/1600-throne-inheritance/README.md) | Medium | Keep each person's children in birth order and a set of the dead; the inheritance order is a pre-order walk from the king that skips the dead | local tests only |
+| 1601 | [Maximum Number of Achievable Transfer Requests](../problems/1601-maximum-number-of-achievable-transfer-requests/README.md) | Hard | Try every subset of requests (at most 2^16); a subset works when every building's moves in and out balance; keep the largest | local tests only |
+| 1603 | [Design Parking System](../problems/1603-design-parking-system/README.md) | Easy | Keep the number of free spaces for each car size; a car parks if its size still has a free space | local tests only |
+| 1604 | [Alert Using Same Key-Card Three or More Times in a One Hour Period](../problems/1604-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period/README.md) | Medium | Group the times by name, turn them into minutes and sort; a name gets an alert if some three uses in a row fit within 60 minutes | local tests only |
+| 1605 | [Find Valid Matrix Given Row and Column Sums](../problems/1605-find-valid-matrix-given-row-and-column-sums/README.md) | Medium | Fill cells one by one with min(what the row still needs, what the column still needs), then subtract it from both | local tests only |
+| 1606 | [Find Servers That Handled Most Number of Requests](../problems/1606-find-servers-that-handled-most-number-of-requests/README.md) | Hard | Keep free servers in a sorted set and busy servers in a heap by finish time; for request i take the first free server at or after i mod k, wrapping around | local tests only |
+| 1608 | [Special Array With X Elements Greater Than or Equal X](../problems/1608-special-array-with-x-elements-greater-than-or-equal-x/README.md) | Easy | x can only be 0..n; for each x count the numbers that are at least x | local tests only |
+| 1609 | [Even Odd Tree](../problems/1609-even-odd-tree/README.md) | Medium | Walk the tree level by level; on even levels values must be odd and strictly increasing, on odd levels even and strictly decreasing | local tests only |
+| 1610 | [Maximum Number of Visible Points](../problems/1610-maximum-number-of-visible-points/README.md) | Hard | Turn every point into its angle from your location, sort, add each angle + 360 to handle wrapping, and slide a window of width `angle`; points on your own spot are always visible | local tests only |
+| 1611 | [Minimum One Bit Operations to Make Integers Zero](../problems/1611-minimum-one-bit-operations-to-make-integers-zero/README.md) | Hard | The allowed moves walk the Gray code sequence, so the answer is n's position in that sequence: XOR of n, n >> 1, n >> 2, … | local tests only |
+| 1614 | [Maximum Nesting Depth of the Parentheses](../problems/1614-maximum-nesting-depth-of-the-parentheses/README.md) | Easy | Add 1 for '(' and subtract 1 for ')'; the answer is the highest value reached | local tests only |
+| 1615 | [Maximal Network Rank](../problems/1615-maximal-network-rank/README.md) | Medium | Count each city's roads; for every pair the rank is degree(a) + degree(b), minus 1 if a road joins them (it would be counted twice) | local tests only |
+| 1616 | [Split Two Strings to Make Palindrome](../problems/1616-split-two-strings-to-make-palindrome/README.md) | Medium | Match a's start with b's end from the outside in as far as possible; the middle part must then be a palindrome in a or in b; try both (a, b) and (b, a) | local tests only |
