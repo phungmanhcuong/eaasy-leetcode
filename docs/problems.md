@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1074 problems solved.
+1077 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1022,6 +1022,7 @@
 | 1326 | [Minimum Number of Taps to Open to Water a Garden](../problems/1326-minimum-number-of-taps-to-open-to-water-a-garden/README.md) | Hard | For each left end record the farthest right end of any tap; then cover the garden like Jump Game II | local tests only |
 | 1328 | [Break a Palindrome](../problems/1328-break-a-palindrome/README.md) | Medium | Change the first letter in the first half that is not 'a' into 'a'; if all are 'a', change the last letter into 'b' | local tests only |
 | 1329 | [Sort the Matrix Diagonally](../problems/1329-sort-the-matrix-diagonally/README.md) | Medium | Cells on one diagonal share row - column; collect each diagonal, sort it, and write it back | local tests only |
+| 1330 | [Reverse Subarray To Maximize Array Value](../problems/1330-reverse-subarray-to-maximize-array-value/README.md) | Hard | Reversing a middle part only changes the two pairs at its ends; check reversals touching an end of the array, and for the middle use 2 * (largest pair minimum - smallest pair maximum); Try every subarray to reverse and compute the gain from its two boundary pairs | local tests only |
 | 1331 | [Rank Transform of an Array](../problems/1331-rank-transform-of-an-array/README.md) | Easy | Sort the distinct values, number them 1, 2, 3, ..., and replace each element by its number | local tests only |
 | 1332 | [Remove Palindromic Subsequences](../problems/1332-remove-palindromic-subsequences/README.md) | Easy | If the string is a palindrome remove it in one step; otherwise remove all a's, then all b's: two steps | local tests only |
 | 1333 | [Filter Restaurants by Vegan-Friendly, Price and Distance](../problems/1333-filter-restaurants-by-vegan-friendly-price-and-distance/README.md) | Medium | Keep restaurants meeting the three conditions, sort by rating then id (both largest first), return the ids | local tests only |
@@ -1063,6 +1064,7 @@
 | 1375 | [Number of Times Binary String Is Prefix-Aligned](../problems/1375-number-of-times-binary-string-is-prefix-aligned/README.md) | Medium | After step i, the first i bits are all ones exactly when the largest position flipped so far equals i | local tests only |
 | 1376 | [Time Needed to Inform All Employees](../problems/1376-time-needed-to-inform-all-employees/README.md) | Medium | Build the reports-to tree and walk it from the head, adding each manager's inform time; the answer is the largest total | local tests only |
 | 1377 | [Frog Position After T Seconds](../problems/1377-frog-position-after-t-seconds/README.md) | Hard | Walk from vertex 1, splitting the probability evenly among unvisited neighbours; at the target the frog must be stuck or arrive exactly at time t | local tests only |
+| 1379 | [Find a Corresponding Node of a Binary Tree in a Clone of That Tree](../problems/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/README.md) | Easy | Walk the original and the cloned tree side by side; when the original node is the target, return the cloned node at the same place | local tests only |
 | 1380 | [Lucky Numbers in a Matrix](../problems/1380-lucky-numbers-in-a-matrix/README.md) | Easy | Compute the minimum of each row and the maximum of each column; a lucky number is both | local tests only |
 | 1381 | [Design a Stack With Increment Operation](../problems/1381-design-a-stack-with-increment-operation/README.md) | Medium | Store each increment at the top affected position only; when popping, pass that amount down to the element below | local tests only |
 | 1382 | [Balance a Binary Search Tree](../problems/1382-balance-a-binary-search-tree/README.md) | Medium | Read the values in sorted order (inorder), then build a balanced tree by choosing the middle as the root, recursively | local tests only |
@@ -1078,5 +1080,6 @@
 | 1394 | [Find Lucky Integer in an Array](../problems/1394-find-lucky-integer-in-an-array/README.md) | Easy | Count each value; a lucky number appears exactly as many times as its value; return the largest | local tests only |
 | 1395 | [Count Number of Teams](../problems/1395-count-number-of-teams/README.md) | Medium | For each middle soldier count smaller and larger soldiers on each side; increasing teams = left smaller * right larger, decreasing = left larger * right smaller | local tests only |
 | 1396 | [Design Underground System](../problems/1396-design-underground-system/README.md) | Medium | One map remembers each traveller's open check-in; another keeps total time and trip count per (start, end) pair | local tests only |
+| 1397 | [Find All Good Strings](../problems/1397-find-all-good-strings/README.md) | Hard | Build the string letter by letter; the state is (position, still equal to s1, still equal to s2, how much of evil is currently matched); KMP tells how the match changes | local tests only |
 | 1399 | [Count Largest Group](../problems/1399-count-largest-group/README.md) | Easy | Count how many numbers 1..n have each digit sum; return how many digit sums share the largest count | local tests only |
 | 1400 | [Construct K Palindrome Strings](../problems/1400-construct-k-palindrome-strings/README.md) | Medium | Possible iff k is at most the length and at least the number of letters with an odd count | local tests only |

@@ -1,0 +1,47 @@
+{
+  "id": 1397,
+  "slug": "find-all-good-strings",
+  "title": "Find All Good Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "string-matching"
+  ],
+  "patterns": [
+    "digit-dp-with-two-bounds",
+    "kmp-automaton-for-a-forbidden-word"
+  ],
+  "signature": {
+    "name": "findGoodStrings",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "string",
+        "name": "s1"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      },
+      {
+        "type": "string",
+        "name": "evil"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp_kmp",
+      "name": "Build the string letter by letter; the state is (position, still equal to s1, still equal to s2, how much of evil is currently matched); KMP tells how the match changes",
+      "time": "O(n * m * 26)",
+      "space": "O(n * m)"
+    }
+  ]
+}

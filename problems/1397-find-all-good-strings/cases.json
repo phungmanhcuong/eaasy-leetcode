@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        2,
+        "aa",
+        "da",
+        "b"
+      ],
+      "expected": 51
+    },
+    {
+      "name": "example 2",
+      "args": [
+        8,
+        "leetcode",
+        "leetgoes",
+        "leet"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "example 3",
+      "args": [
+        2,
+        "gx",
+        "gz",
+        "x"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "one letter, whole alphabet",
+      "args": [
+        1,
+        "a",
+        "z",
+        "q"
+      ],
+      "expected": 25
+    },
+    {
+      "name": "bounds are equal",
+      "args": [
+        3,
+        "abc",
+        "abc",
+        "d"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "bounds equal to the evil word",
+      "args": [
+        3,
+        "abc",
+        "abc",
+        "bc"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "an overlapping evil word",
+      "args": [
+        3,
+        "aaa",
+        "aaz",
+        "aa"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "evil longer than the string",
+      "args": [
+        2,
+        "aa",
+        "zz",
+        "abc"
+      ],
+      "expected": 676
+    },
+    {
+      "name": "long range",
+      "args": [
+        3,
+        "abc",
+        "xyz",
+        "ab"
+      ],
+      "expected": 16123
+    }
+  ]
+}

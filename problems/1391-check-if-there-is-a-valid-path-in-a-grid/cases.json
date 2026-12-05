@@ -88,7 +88,7 @@
       "expected": true
     },
     {
-      "name": "pieces that do not face each other",
+      "name": "a path through turning pieces",
       "args": [
         [
           [

@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[7, 4, 3, null, null, 6, 19], 3], "expected": 3},
+    {"name": "example 2: one node", "args": [[7], 7], "expected": 7},
+    {"name": "example 3: a chain", "args": [[8, null, 6, null, 5, null, 4, null, 3, null, 2, null, 1], 4], "expected": 4},
+    {"name": "target is a leaf", "args": [[1, 2, 3, 4, 5], 5], "expected": 5},
+    {"name": "target is the root", "args": [[1, 2, 3], 1], "expected": 1}
+  ]
+}
