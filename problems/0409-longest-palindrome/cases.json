@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abccccdd"], "expected": 7},
+    {"name": "example 2", "args": ["a"], "expected": 1},
+    {"name": "one pair", "args": ["bb"], "expected": 2},
+    {"name": "case matters", "args": ["Aa"], "expected": 1},
+    {"name": "all different", "args": ["abc"], "expected": 1},
+    {"name": "an odd count is used almost fully", "args": ["aaa"], "expected": 3},
+    {"name": "only pairs: no centre needed", "args": ["aabbcc"], "expected": 6},
+    {"name": "upper-case and lower-case pairs", "args": ["AAbb"], "expected": 4},
+    {"name": "odd and even counts", "args": ["zzzZZ"], "expected": 5},
+    {"name": "several odd counts: only one centre", "args": ["aaabbbccc"], "expected": 7},
+    {"name": "five of one letter", "args": ["ccccc"], "expected": 5}
+  ]
+}

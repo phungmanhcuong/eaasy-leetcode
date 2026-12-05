@@ -1,0 +1,42 @@
+{
+  "id": 412,
+  "slug": "fizz-buzz",
+  "title": "Fizz Buzz",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation",
+    "modular-arithmetic",
+    "string-building"
+  ],
+  "signature": {
+    "name": "fizzBuzz",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "conditions",
+      "name": "Test divisibility by 15, 3 and 5",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "concatenate",
+      "name": "Build each word by concatenating the parts that apply",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

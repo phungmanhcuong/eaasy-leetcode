@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[7, 2, 5, 10, 8], 2], "expected": 18},
+    {"name": "example 2", "args": [[1, 2, 3, 4, 5], 2], "expected": 9},
+    {"name": "every number alone", "args": [[1, 4, 4], 3], "expected": 4},
+    {"name": "one number", "args": [[1], 1], "expected": 1},
+    {"name": "longer", "args": [[10, 5, 13, 4, 8, 4, 5, 11, 14, 9, 16, 10, 20, 8], 8], "expected": 25},
+    {"name": "zeros", "args": [[0, 0, 0], 2], "expected": 0},
+    {"name": "more parts than needed for the maximum", "args": [[2, 3, 1, 2, 4, 3], 5], "expected": 4},
+    {"name": "all ones, one part each", "args": [[1, 1, 1, 1], 4], "expected": 1},
+    {"name": "a single part: the total", "args": [[1000000, 1000000], 1], "expected": 2000000},
+    {"name": "one large element dominates", "args": [[1, 1, 100, 1, 1], 3], "expected": 100},
+    {"name": "balanced split", "args": [[5, 5, 5, 5], 2], "expected": 10},
+    {"name": "three parts", "args": [[1, 2, 3, 4, 5], 3], "expected": 6}
+  ]
+}

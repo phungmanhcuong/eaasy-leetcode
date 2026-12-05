@@ -1,0 +1,48 @@
+{
+  "id": 402,
+  "slug": "remove-k-digits",
+  "title": "Remove K Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "greedy-lexicographic",
+    "removal-budget"
+  ],
+  "signature": {
+    "name": "removeKdigits",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack",
+      "name": "Monotonic stack: pop a larger digit while removals remain",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "remove_first_descent",
+      "name": "k times: delete the first digit that is larger than its successor",
+      "time": "O(n * k)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

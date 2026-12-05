@@ -1,0 +1,42 @@
+{
+  "id": 403,
+  "slug": "frog-jump",
+  "title": "Frog Jump",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-state-sets",
+    "hash-map-of-sets",
+    "memoized-dfs",
+    "reachability"
+  ],
+  "signature": {
+    "name": "canCross",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jump_sets",
+      "name": "For every stone, the set of jump lengths that can land on it",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "memo_dfs",
+      "name": "Depth-first search over (stone, last jump) with a memo",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

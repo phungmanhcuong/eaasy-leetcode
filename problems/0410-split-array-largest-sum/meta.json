@@ -1,0 +1,49 @@
+{
+  "id": 410,
+  "slug": "split-array-largest-sum",
+  "title": "Split Array Largest Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "greedy-feasibility-check",
+    "partition-dp",
+    "minimize-the-maximum"
+  ],
+  "signature": {
+    "name": "splitArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_answer",
+      "name": "Binary search on the largest allowed sum, with a greedy count of parts",
+      "time": "O(n log(sum))",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_partitions",
+      "name": "DP: best[j][i] = smallest largest-sum for the first i numbers in j parts",
+      "time": "O(k * n^2)",
+      "space": "O(k * n)"
+    }
+  ]
+}

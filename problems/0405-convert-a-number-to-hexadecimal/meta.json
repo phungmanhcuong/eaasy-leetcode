@@ -1,0 +1,37 @@
+{
+  "id": 405,
+  "slug": "convert-a-number-to-hexadecimal",
+  "title": "Convert a Number to Hexadecimal",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "base-conversion",
+    "twos-complement",
+    "unsigned-shift"
+  ],
+  "signature": {
+    "name": "toHex",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_bits_at_a_time",
+      "name": "Take 4 bits at a time with a mask and an unsigned shift",
+      "time": "O(1) (at most 8 digits)",
+      "space": "O(1)"
+    }
+  ]
+}

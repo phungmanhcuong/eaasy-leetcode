@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[7, 0], [4, 4], [7, 1], [5, 0], [6, 1], [5, 2]]], "expected": [[5, 0], [7, 0], [5, 2], [6, 1], [4, 4], [7, 1]]},
+    {"name": "example 2", "args": [[[6, 0], [5, 0], [4, 0], [3, 2], [2, 2], [1, 4]]], "expected": [[4, 0], [5, 0], [2, 2], [3, 2], [1, 4], [6, 0]]},
+    {"name": "one person", "args": [[[1, 0]]], "expected": [[1, 0]]},
+    {"name": "two people, both see nobody taller", "args": [[[2, 0], [1, 0]]], "expected": [[1, 0], [2, 0]]},
+    {"name": "the shorter one stands behind", "args": [[[1, 1], [2, 0]]], "expected": [[2, 0], [1, 1]]},
+    {"name": "equal heights count as taller or equal", "args": [[[5, 2], [5, 0], [5, 1]]], "expected": [[5, 0], [5, 1], [5, 2]]},
+    {"name": "increasing heights", "args": [[[1, 0], [2, 0], [3, 0]]], "expected": [[1, 0], [2, 0], [3, 0]]},
+    {"name": "decreasing heights", "args": [[[3, 0], [2, 1], [1, 2]]], "expected": [[3, 0], [2, 1], [1, 2]]},
+    {"name": "equal heights mixed with others", "args": [[[9, 0], [7, 0], [1, 9], [3, 0], [2, 7], [5, 3], [6, 0], [3, 4], [6, 2], [5, 2]]], "expected": [[3, 0], [6, 0], [7, 0], [5, 2], [3, 4], [5, 3], [6, 2], [2, 7], [9, 0], [1, 9]]}
+  ]
+}

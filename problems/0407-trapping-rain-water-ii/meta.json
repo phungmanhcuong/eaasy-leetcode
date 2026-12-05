@@ -1,0 +1,44 @@
+{
+  "id": 407,
+  "slug": "trapping-rain-water-ii",
+  "title": "Trapping Rain Water II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "priority-queue-flood-from-border",
+    "dijkstra-minimax-path",
+    "grid-bfs"
+  ],
+  "signature": {
+    "name": "trapRainWater",
+    "params": [
+      {
+        "name": "heightMap",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_from_border",
+      "name": "Min-heap of the boundary: always process the lowest wall and flood inwards",
+      "time": "O(m * n * log(m * n))",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "relaxation",
+      "name": "Repeat until stable: level = max(height, lowest neighbouring level)",
+      "time": "O((m * n)^2) worst case",
+      "space": "O(m * n)",
+      "judge": "slow"
+    }
+  ]
+}

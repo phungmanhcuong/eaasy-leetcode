@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1432219", 3], "expected": "1219"},
+    {"name": "example 2, leading zeros disappear", "args": ["10200", 1], "expected": "200"},
+    {"name": "example 3, everything removed", "args": ["10", 2], "expected": "0"},
+    {"name": "one digit", "args": ["9", 1], "expected": "0"},
+    {"name": "equal digits in front", "args": ["112", 1], "expected": "11"},
+    {"name": "increasing: remove from the end", "args": ["12345", 2], "expected": "123"},
+    {"name": "decreasing: remove from the front", "args": ["54321", 2], "expected": "321"},
+    {"name": "result is all zeros", "args": ["100", 1], "expected": "0"},
+    {"name": "only the zero remains", "args": ["1234567890", 9], "expected": "0"},
+    {"name": "zeros in the middle", "args": ["10001", 4], "expected": "0"},
+    {"name": "remove a 1 in front of a 0", "args": ["1107", 1], "expected": "107"},
+    {"name": "two digits, one removal", "args": ["10", 1], "expected": "0"},
+    {"name": "k = 0 is not allowed by the limits; smallest k", "args": ["4321", 1], "expected": "321"},
+    {"name": "budget left over after the scan", "args": ["1111", 2], "expected": "11"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 409,
+  "slug": "longest-palindrome",
+  "title": "Longest Palindrome",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "parity-counting",
+    "greedy-pairs"
+  ],
+  "signature": {
+    "name": "longestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_pairs",
+      "name": "Use every pair of equal letters, plus one single letter for the centre",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "odd_set",
+      "name": "Toggle letters in a set: each completed pair adds 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

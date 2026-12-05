@@ -2,7 +2,7 @@
 
 # Problems by number
 
-313 problems solved.
+323 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -319,3 +319,13 @@
 | 398 | [Random Pick Index](../problems/0398-random-pick-index/README.md) | Medium | Map each value to the list of its indices; pick a random entry; Reservoir sampling over the positions that hold the target | local tests only |
 | 399 | [Evaluate Division](../problems/0399-evaluate-division/README.md) | Medium | Union-find where every node stores its ratio to the root; Graph with edge weights a/b; each query is a search multiplying along the path | local tests only |
 | 400 | [Nth Digit](../problems/0400-nth-digit/README.md) | Medium | Skip whole blocks of 1-digit, 2-digit, ... numbers, then locate the number and the digit; Write the numbers out until the n-th digit is reached | local tests only |
+| 401 | [Binary Watch](../problems/0401-binary-watch/README.md) | Easy | Try all 12 * 60 times and keep those with the right number of 1 bits; Backtracking: choose which of the 10 LEDs are on | local tests only |
+| 402 | [Remove K Digits](../problems/0402-remove-k-digits/README.md) | Medium | Monotonic stack: pop a larger digit while removals remain; k times: delete the first digit that is larger than its successor | local tests only |
+| 403 | [Frog Jump](../problems/0403-frog-jump/README.md) | Hard | For every stone, the set of jump lengths that can land on it; Depth-first search over (stone, last jump) with a memo | local tests only |
+| 404 | [Sum of Left Leaves](../problems/0404-sum-of-left-leaves/README.md) | Easy | Depth-first search passing down whether the node is a left child; Iterative traversal: from each node, look at its left child | local tests only |
+| 405 | [Convert a Number to Hexadecimal](../problems/0405-convert-a-number-to-hexadecimal/README.md) | Easy | Take 4 bits at a time with a mask and an unsigned shift | local tests only |
+| 406 | [Queue Reconstruction by Height](../problems/0406-queue-reconstruction-by-height/README.md) | Medium | Tallest first; insert each person at index k; Shortest first; put each person in the k-th still empty slot | local tests only |
+| 407 | [Trapping Rain Water II](../problems/0407-trapping-rain-water-ii/README.md) | Hard | Min-heap of the boundary: always process the lowest wall and flood inwards; Repeat until stable: level = max(height, lowest neighbouring level) | local tests only |
+| 409 | [Longest Palindrome](../problems/0409-longest-palindrome/README.md) | Easy | Use every pair of equal letters, plus one single letter for the centre; Toggle letters in a set: each completed pair adds 2 | local tests only |
+| 410 | [Split Array Largest Sum](../problems/0410-split-array-largest-sum/README.md) | Hard | Binary search on the largest allowed sum, with a greedy count of parts; DP: best[j][i] = smallest largest-sum for the first i numbers in j parts | local tests only |
+| 412 | [Fizz Buzz](../problems/0412-fizz-buzz/README.md) | Easy | Test divisibility by 15, 3 and 5; Build each word by concatenating the parts that apply | local tests only |

@@ -1,0 +1,44 @@
+{
+  "id": 406,
+  "slug": "queue-reconstruction-by-height",
+  "title": "Queue Reconstruction by Height",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-sort-then-insert",
+    "process-in-a-safe-order",
+    "kth-empty-slot"
+  ],
+  "signature": {
+    "name": "reconstructQueue",
+    "params": [
+      {
+        "name": "people",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]",
+      "colsize": "2"
+    }
+  },
+  "approaches": [
+    {
+      "file": "tallest_first_insert",
+      "name": "Tallest first; insert each person at index k",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "shortest_first_slots",
+      "name": "Shortest first; put each person in the k-th still empty slot",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

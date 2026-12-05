@@ -1,0 +1,43 @@
+{
+  "id": 404,
+  "slug": "sum-of-left-leaves",
+  "title": "Sum of Left Leaves",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-dfs-with-context",
+    "pass-information-down",
+    "bfs-level-order"
+  ],
+  "signature": {
+    "name": "sumOfLeftLeaves",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_flag",
+      "name": "Depth-first search passing down whether the node is a left child",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "iterative_check_child",
+      "name": "Iterative traversal: from each node, look at its left child",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
