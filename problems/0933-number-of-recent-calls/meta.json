@@ -1,0 +1,66 @@
+{
+  "id": 933,
+  "slug": "number-of-recent-calls",
+  "title": "Number of Recent Calls",
+  "difficulty": "Easy",
+  "topics": [
+    "design",
+    "queue",
+    "data-stream"
+  ],
+  "patterns": [
+    "sliding-time-window-queue",
+    "monotone-timestamps",
+    "design"
+  ],
+  "signature": {
+    "classname": "RecentCounter",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "ping",
+        "params": [
+          {
+            "name": "t",
+            "type": "integer"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "queue_of_timestamps",
+      "name": "Queue of timestamps: append the new one, drop those older than t - 3000",
+      "time": "amortised O(1) per call",
+      "space": "O(window)"
+    },
+    {
+      "file": "binary_search_in_log",
+      "name": "Keep every timestamp and binary-search the first one inside the window",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

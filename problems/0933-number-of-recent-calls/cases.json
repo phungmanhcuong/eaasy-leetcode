@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["RecentCounter", "ping", "ping", "ping", "ping"],
+     "args": [[], [1], [100], [3001], [3002]],
+     "expected": [null, 1, 2, 3, 3]},
+    {"name": "the window boundary is inclusive",
+     "ops": ["RecentCounter", "ping", "ping", "ping"],
+     "args": [[], [1], [3001], [3002]],
+     "expected": [null, 1, 2, 2]},
+    {"name": "long gaps",
+     "ops": ["RecentCounter", "ping", "ping", "ping"],
+     "args": [[], [1], [10000], [20000]],
+     "expected": [null, 1, 1, 1]},
+    {"name": "dense pings",
+     "ops": ["RecentCounter", "ping", "ping", "ping", "ping", "ping"],
+     "args": [[], [10], [11], [12], [13], [3011]],
+     "expected": [null, 1, 2, 3, 4, 4]},
+    {"name": "one ping",
+     "ops": ["RecentCounter", "ping"],
+     "args": [[], [642]],
+     "expected": [null, 1]}
+  ]
+}

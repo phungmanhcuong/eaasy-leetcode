@@ -2,7 +2,7 @@
 
 # Problems by number
 
-741 problems solved.
+751 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -747,3 +747,13 @@
 | 928 | [Minimize Malware Spread II](../problems/0928-minimize-malware-spread-ii/README.md) | Hard | Union the clean nodes; a clean component is saved by removing node u iff u is the only infected node adjacent to it; Delete each candidate in turn and spread the malware from the others | local tests only |
 | 929 | [Unique Email Addresses](../problems/0929-unique-email-addresses/README.md) | Easy | Normalise the local name (cut at '+', drop dots), keep the domain, collect in a set | local tests only |
 | 930 | [Binary Subarrays With Sum](../problems/0930-binary-subarrays-with-sum/README.md) | Medium | Count earlier prefix sums equal to (current prefix sum - goal); Sliding window: subarrays with sum at most goal minus those with sum at most goal - 1 | local tests only |
+| 931 | [Minimum Falling Path Sum](../problems/0931-minimum-falling-path-sum/README.md) | Medium | Row by row: the best path sum ending in each cell is its value plus the smallest of the three cells above | local tests only |
+| 932 | [Beautiful Array](../problems/0932-beautiful-array/README.md) | Medium | Build from a beautiful array of half the size: its values mapped to odd numbers, followed by its values mapped to even numbers; Grow [1] by repeatedly mapping to 2x - 1 and 2x, dropping values above n | local tests only |
+| 933 | [Number of Recent Calls](../problems/0933-number-of-recent-calls/README.md) | Easy | Queue of timestamps: append the new one, drop those older than t - 3000; Keep every timestamp and binary-search the first one inside the window | local tests only |
+| 934 | [Shortest Bridge](../problems/0934-shortest-bridge/README.md) | Medium | Flood-fill one island, then BFS outwards from all its cells until the other island is touched | local tests only |
+| 935 | [Knight Dialer](../problems/0935-knight-dialer/README.md) | Medium | DP over hops: the number of dialled numbers ending on each key, propagated along knight moves; The same DP on four classes of equivalent keys (corners, sides, top-bottom middle, zero) | local tests only |
+| 936 | [Stamping The Sequence](../problems/0936-stamping-the-sequence/README.md) | Hard | Work backwards: repeatedly find a window that matches the stamp (wildcards allowed), erase it to wildcards, and reverse the order at the end | local tests only |
+| 937 | [Reorder Data in Log Files](../problems/0937-reorder-data-in-log-files/README.md) | Medium | Separate letter-logs from digit-logs; sort the letter-logs by (content, identifier); append the digit-logs unchanged | local tests only |
+| 938 | [Range Sum of BST](../problems/0938-range-sum-of-bst/README.md) | Easy | Traverse with pruning: go left only if the value is above low, right only if it is below high; Visit every node and add the values inside the range | local tests only |
+| 939 | [Minimum Area Rectangle](../problems/0939-minimum-area-rectangle/README.md) | Medium | Treat every pair of points as a diagonal and look up the other two corners in a hash set; Sweep the columns in x order; for every pair of y values in a column remember the last column that had the same pair | local tests only |
+| 940 | [Distinct Subsequences II](../problems/0940-distinct-subsequences-ii/README.md) | Hard | Keep, per letter, the number of distinct subsequences ending with it; a new letter c sets its count to (total of all letters + 1); Doubling DP: every character doubles the count, minus what its previous occurrence already produced | local tests only |

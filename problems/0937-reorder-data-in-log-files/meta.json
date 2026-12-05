@@ -1,0 +1,36 @@
+{
+  "id": 937,
+  "slug": "reorder-data-in-log-files",
+  "title": "Reorder Data in Log Files",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "custom-sort-key",
+    "stable-partition",
+    "multi-level-comparison"
+  ],
+  "signature": {
+    "name": "reorderLogFiles",
+    "params": [
+      {
+        "name": "logs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "partition_and_sort",
+      "name": "Separate letter-logs from digit-logs; sort the letter-logs by (content, identifier); append the digit-logs unchanged",
+      "time": "O(M * n log n) for total length M per comparison",
+      "space": "O(n)"
+    }
+  ]
+}

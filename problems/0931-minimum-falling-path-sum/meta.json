@@ -1,0 +1,36 @@
+{
+  "id": 931,
+  "slug": "minimum-falling-path-sum",
+  "title": "Minimum Falling Path Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-row-by-row",
+    "three-predecessors",
+    "rolling-row"
+  ],
+  "signature": {
+    "name": "minFallingPathSum",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_by_row",
+      "name": "Row by row: the best path sum ending in each cell is its value plus the smallest of the three cells above",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["dig1 8 1 5 1", "let1 art can", "dig2 3 6", "let2 own kit dig", "let3 art zero"]], "expected": ["let1 art can", "let3 art zero", "let2 own kit dig", "dig1 8 1 5 1", "dig2 3 6"]},
+    {"name": "example 2", "args": [["a1 9 2 3 1", "g1 act car", "zo4 4 7", "ab1 off key dog", "a8 act zoo"]], "expected": ["g1 act car", "a8 act zoo", "ab1 off key dog", "a1 9 2 3 1", "zo4 4 7"]},
+    {"name": "equal contents: the identifier decides", "args": [["b2 same text", "a1 same text", "d1 0"]], "expected": ["a1 same text", "b2 same text", "d1 0"]},
+    {"name": "digit-logs keep their order", "args": [["z9 2 2", "a1 1 1", "m5 0"]], "expected": ["z9 2 2", "a1 1 1", "m5 0"]},
+    {"name": "only letter-logs", "args": [["x b", "y a"]], "expected": ["y a", "x b"]},
+    {"name": "a content that is a prefix of another", "args": [["a1 art can", "b1 art", "c1 art cab"]], "expected": ["b1 art", "c1 art cab", "a1 art can"]},
+    {"name": "one log", "args": [["only 1"]], "expected": ["only 1"]},
+    {"name": "identifiers with digits and letters", "args": [["j mo", "5 m w", "g 07", "o 2 0", "t q h"]], "expected": ["5 m w", "j mo", "t q h", "g 07", "o 2 0"]}
+  ]
+}

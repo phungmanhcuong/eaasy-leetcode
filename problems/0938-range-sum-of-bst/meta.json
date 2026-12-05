@@ -1,0 +1,50 @@
+{
+  "id": 938,
+  "slug": "range-sum-of-bst",
+  "title": "Range Sum of BST",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-range-pruning",
+    "iterative-tree-traversal"
+  ],
+  "signature": {
+    "name": "rangeSumBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "low",
+        "type": "integer"
+      },
+      {
+        "name": "high",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pruned_traversal",
+      "name": "Traverse with pruning: go left only if the value is above low, right only if it is below high",
+      "time": "O(h + k)-style pruning, O(n) worst case",
+      "space": "O(h)"
+    },
+    {
+      "file": "visit_everything",
+      "name": "Visit every node and add the values inside the range",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

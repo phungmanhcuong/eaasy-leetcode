@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abc"], "expected": 7},
+    {"name": "example 2", "args": ["aba"], "expected": 6},
+    {"name": "example 3", "args": ["aaa"], "expected": 3},
+    {"name": "one letter", "args": ["a"], "expected": 1},
+    {"name": "two different", "args": ["ab"], "expected": 3},
+    {"name": "repeated pair", "args": ["abab"], "expected": 11},
+    {"name": "longer", "args": ["lee"], "expected": 5},
+    {"name": "all letters distinct", "args": ["abcdefghij"], "expected": 1023},
+    {"name": "a long string (the modulus matters)", "args": ["zchmliaqdgvwncfatcfivphddpzjkgyygueikthqzyeeiebczqbqhdytkoawkehkbizdmcnilcjjlpoeoqqoqpswtqdpvszfaksn"], "expected": 97915677}
+  ]
+}

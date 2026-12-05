@@ -1,0 +1,44 @@
+{
+  "id": 939,
+  "slug": "minimum-area-rectangle",
+  "title": "Minimum Area Rectangle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry",
+    "sorting"
+  ],
+  "patterns": [
+    "point-set-lookup",
+    "enumerate-diagonals",
+    "pairs-of-ys-per-column"
+  ],
+  "signature": {
+    "name": "minAreaRect",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "diagonal_pairs",
+      "name": "Treat every pair of points as a diagonal and look up the other two corners in a hash set",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "column_pairs",
+      "name": "Sweep the columns in x order; for every pair of y values in a column remember the last column that had the same pair",
+      "time": "O(n^2) worst case",
+      "space": "O(n^2) worst case"
+    }
+  ]
+}

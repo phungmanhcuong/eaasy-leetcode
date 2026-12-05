@@ -1,0 +1,40 @@
+{
+  "id": 935,
+  "slug": "knight-dialer",
+  "title": "Knight Dialer",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-graph-walks",
+    "counting-paths-of-fixed-length",
+    "state-per-key"
+  ],
+  "signature": {
+    "name": "knightDialer",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_per_key",
+      "name": "DP over hops: the number of dialled numbers ending on each key, propagated along knight moves",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "symmetry_classes",
+      "name": "The same DP on four classes of equivalent keys (corners, sides, top-bottom middle, zero)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

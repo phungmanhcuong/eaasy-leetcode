@@ -1,0 +1,41 @@
+{
+  "id": 940,
+  "slug": "distinct-subsequences-ii",
+  "title": "Distinct Subsequences II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-distinct-subsequences",
+    "subtract-what-the-same-letter-added-last-time",
+    "dp-by-last-character"
+  ],
+  "signature": {
+    "name": "distinctSubseqII",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ends_with_letter",
+      "name": "Keep, per letter, the number of distinct subsequences ending with it; a new letter c sets its count to (total of all letters + 1)",
+      "time": "O(26 n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "double_and_subtract",
+      "name": "Doubling DP: every character doubles the count, minus what its previous occurrence already produced",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

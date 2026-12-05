@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "trailing zeros must fit after each part",
+      "name": "a trailing zero repeated in every part",
       "args": [
         [
           1,

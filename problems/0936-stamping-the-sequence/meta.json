@@ -1,0 +1,41 @@
+{
+  "id": 936,
+  "slug": "stamping-the-sequence",
+  "title": "Stamping The Sequence",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "queue"
+  ],
+  "patterns": [
+    "work-backwards",
+    "greedy-unstamping-with-wildcards",
+    "reverse-the-operations"
+  ],
+  "signature": {
+    "name": "movesToStamp",
+    "params": [
+      {
+        "name": "stamp",
+        "type": "string"
+      },
+      {
+        "name": "target",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "unstamp_in_reverse",
+      "name": "Work backwards: repeatedly find a window that matches the stamp (wildcards allowed), erase it to wildcards, and reverse the order at the end",
+      "time": "O(n * (n - m) * m)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 932,
+  "slug": "beautiful-array",
+  "title": "Beautiful Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "divide-and-conquer"
+  ],
+  "patterns": [
+    "divide-and-conquer-by-parity",
+    "affine-maps-preserve-the-property",
+    "construction"
+  ],
+  "signature": {
+    "name": "beautifulArray",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "odds_then_evens",
+      "name": "Build from a beautiful array of half the size: its values mapped to odd numbers, followed by its values mapped to even numbers",
+      "time": "O(n log n)",
+      "space": "O(n log n) with memoisation"
+    },
+    {
+      "file": "grow_iteratively",
+      "name": "Grow [1] by repeatedly mapping to 2x - 1 and 2x, dropping values above n",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

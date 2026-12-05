@@ -1,0 +1,37 @@
+{
+  "id": 934,
+  "slug": "shortest-bridge",
+  "title": "Shortest Bridge",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill-then-multi-source-bfs",
+    "distance-between-two-regions",
+    "grid-graph"
+  ],
+  "signature": {
+    "name": "shortestBridge",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mark_then_expand",
+      "name": "Flood-fill one island, then BFS outwards from all its cells until the other island is touched",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

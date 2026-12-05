@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1], "expected": 10},
+    {"name": "example 2", "args": [2], "expected": 20},
+    {"name": "example 3", "args": [3131], "expected": 136006598},
+    {"name": "three digits", "args": [3], "expected": 46},
+    {"name": "four digits", "args": [4], "expected": 104},
+    {"name": "five digits", "args": [5], "expected": 240},
+    {"name": "the maximum length", "args": [5000], "expected": 406880451},
+    {"name": "ten digits", "args": [10], "expected": 14912}
+  ]
+}

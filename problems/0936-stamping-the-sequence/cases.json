@@ -1,0 +1,15 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["abc", "ababc"], "expected": [0, 2]},
+    {"name": "example 2", "args": ["abca", "aabcaca"], "expected": [3, 0, 1]},
+    {"name": "stamp equals target", "args": ["abc", "abc"], "expected": [0]},
+    {"name": "impossible: wrong first letter", "args": ["abc", "bbc"], "expected": []},
+    {"name": "impossible: no full stamp remains", "args": ["abc", "abab"], "expected": []},
+    {"name": "one letter", "args": ["a", "aaaa"], "expected": [0, 1, 2, 3]},
+    {"name": "overlaps from both sides", "args": ["abc", "aabcc"], "expected": [0, 2, 1]},
+    {"name": "repeated stamps", "args": ["ab", "ababab"], "expected": [0, 2, 4]},
+    {"name": "impossible: a foreign letter", "args": ["ab", "abxab"], "expected": []},
+    {"name": "long overlap chain", "args": ["abcd", "aaabcdd"], "expected": [0, 3, 1, 2]}
+  ]
+}
