@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, 3, 5], "expected": 3},
+    {"name": "example 2", "args": [2, 3, 6], "expected": 6},
+    {"name": "one cell", "args": [1, 1, 1], "expected": 1},
+    {"name": "the smallest", "args": [3, 3, 1], "expected": 1},
+    {"name": "the largest", "args": [3, 3, 9], "expected": 9},
+    {"name": "a value that occurs twice", "args": [3, 3, 4], "expected": 3},
+    {"name": "one row", "args": [1, 7, 4], "expected": 4},
+    {"name": "one column", "args": [7, 1, 4], "expected": 4},
+    {"name": "medium table", "args": [45, 12, 471], "expected": 312},
+    {"name": "the largest table, the last entry", "args": [30000, 30000, 900000000], "expected": 900000000, "skip": ["heap_merge_rows"]},
+    {"name": "large table, k in the middle", "args": [9895, 28405, 100787757], "expected": 31666344, "skip": ["heap_merge_rows"]}
+  ]
+}

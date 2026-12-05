@@ -1,0 +1,43 @@
+{
+  "id": 655,
+  "slug": "print-binary-tree",
+  "title": "Print Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-to-grid-layout",
+    "height-first-then-place",
+    "halving-offsets"
+  ],
+  "signature": {
+    "name": "printTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_place",
+      "name": "Compute the height, then place each node recursively at the middle of its column range",
+      "time": "O(h * 2^h)",
+      "space": "O(h * 2^h)"
+    },
+    {
+      "file": "bfs_place",
+      "name": "The same layout with a queue of (node, row, column)",
+      "time": "O(h * 2^h)",
+      "space": "O(h * 2^h)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 665,
+  "slug": "non-decreasing-array",
+  "title": "Non-decreasing Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "greedy-local-repair",
+    "one-violation-allowed",
+    "array-monotonicity"
+  ],
+  "signature": {
+    "name": "checkPossibility",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_repair",
+      "name": "At the first descent, lower the left element if possible, otherwise raise the right one; a second descent fails",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "try_both_repairs",
+      "name": "Find the first descent and test both ways of repairing it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

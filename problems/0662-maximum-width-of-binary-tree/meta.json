@@ -1,0 +1,43 @@
+{
+  "id": 662,
+  "slug": "maximum-width-of-binary-tree",
+  "title": "Maximum Width of Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "heap-indexing-of-tree-nodes",
+    "bfs-level-order",
+    "index-normalisation-against-overflow"
+  ],
+  "signature": {
+    "name": "widthOfBinaryTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_positions",
+      "name": "Breadth-first search carrying each node's position within its level",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_first_position",
+      "name": "Depth-first search remembering the first position seen on each depth",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

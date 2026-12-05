@@ -1,0 +1,43 @@
+{
+  "id": 659,
+  "slug": "split-array-into-consecutive-subsequences",
+  "title": "Split Array into Consecutive Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-extend-before-starting",
+    "hash-map-of-open-chains",
+    "min-heap-per-ending-value"
+  ],
+  "signature": {
+    "name": "isPossible",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_extend_first",
+      "name": "Append each number to a subsequence ending just before it if one exists; otherwise start a new one of length 3",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "shortest_chain_heaps",
+      "name": "For each ending value a min-heap of lengths: always extend the shortest subsequence",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

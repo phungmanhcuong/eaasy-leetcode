@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aaabbb"], "expected": 2},
+    {"name": "example 2", "args": ["aba"], "expected": 2},
+    {"name": "one letter", "args": ["a"], "expected": 1},
+    {"name": "alternating", "args": ["abab"], "expected": 3},
+    {"name": "abc twice", "args": ["abcabc"], "expected": 5},
+    {"name": "nested blocks", "args": ["aabbaa"], "expected": 2},
+    {"name": "a palindrome of three letters", "args": ["abcba"], "expected": 3},
+    {"name": "six letters", "args": ["tbgtgb"], "expected": 4},
+    {"name": "all different", "args": ["abcd"], "expected": 4},
+    {"name": "all equal", "args": ["zzzzzz"], "expected": 1},
+    {"name": "a longer mix", "args": ["baacdddaaddaaaaccbddbcabdaabdbbcdcbbbacbddcabcaaa"], "expected": 19}
+  ]
+}

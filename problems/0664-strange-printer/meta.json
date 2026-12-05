@@ -1,0 +1,41 @@
+{
+  "id": 664,
+  "slug": "strange-printer",
+  "title": "Strange Printer",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp",
+    "merge-equal-ends",
+    "remove-boxes-family"
+  ],
+  "signature": {
+    "name": "strangePrinter",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp_first_char",
+      "name": "Interval DP: print s[i] alone, or let it share a turn with a later equal character",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "memo_equal_ends",
+      "name": "Top-down: equal ends cost nothing extra; otherwise split the interval",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

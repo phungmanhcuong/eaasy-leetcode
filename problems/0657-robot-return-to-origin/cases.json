@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["UD"], "expected": true},
+    {"name": "example 2", "args": ["LL"], "expected": false},
+    {"name": "one move", "args": ["U"], "expected": false},
+    {"name": "a square", "args": ["URDL"], "expected": true},
+    {"name": "right and down", "args": ["RRDD"], "expected": false},
+    {"name": "unbalanced horizontally", "args": ["LDRRLRUULR"], "expected": false},
+    {"name": "left and right", "args": ["LR"], "expected": true},
+    {"name": "balanced in a mixed order", "args": ["UUDDLRLR"], "expected": true},
+    {"name": "vertical balanced, horizontal not", "args": ["UDL"], "expected": false}
+  ]
+}

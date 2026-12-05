@@ -1,0 +1,50 @@
+{
+  "id": 668,
+  "slug": "kth-smallest-number-in-multiplication-table",
+  "title": "Kth Smallest Number in Multiplication Table",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "count-values-at-most-x",
+    "kth-smallest-in-implicit-sorted-matrix"
+  ],
+  "signature": {
+    "name": "findKthNumber",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_count",
+      "name": "Binary search on the value; count the entries <= mid row by row",
+      "time": "O(m log(m * n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "heap_merge_rows",
+      "name": "Merge the m sorted rows with a heap, popping k times",
+      "time": "O(k log m)",
+      "space": "O(m)",
+      "judge": "slow"
+    }
+  ]
+}

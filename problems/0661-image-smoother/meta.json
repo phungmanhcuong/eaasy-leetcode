@@ -1,0 +1,41 @@
+{
+  "id": 661,
+  "slug": "image-smoother",
+  "title": "Image Smoother",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "matrix-neighbourhood",
+    "2d-prefix-sums",
+    "box-filter"
+  ],
+  "signature": {
+    "name": "imageSmoother",
+    "params": [
+      {
+        "name": "img",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "direct_neighbours",
+      "name": "For each cell, average the cells of its 3 x 3 block that exist",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "prefix_sums_2d",
+      "name": "2-D prefix sums; each block sum is four lookups",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

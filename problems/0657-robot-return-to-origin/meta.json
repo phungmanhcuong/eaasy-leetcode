@@ -1,0 +1,41 @@
+{
+  "id": 657,
+  "slug": "robot-return-to-origin",
+  "title": "Robot Return to Origin",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation",
+    "counting",
+    "net-displacement"
+  ],
+  "signature": {
+    "name": "judgeCircle",
+    "params": [
+      {
+        "name": "moves",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "track_position",
+      "name": "Follow the moves, tracking x and y",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_moves",
+      "name": "Count the letters: as many U as D and as many L as R",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

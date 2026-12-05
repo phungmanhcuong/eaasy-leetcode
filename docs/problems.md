@@ -2,7 +2,7 @@
 
 # Problems by number
 
-491 problems solved.
+501 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -497,3 +497,13 @@
 | 652 | [Find Duplicate Subtrees](../problems/0652-find-duplicate-subtrees/README.md) | Medium | Postorder: serialise every subtree to a string and count the strings; Postorder: give each distinct (value, left id, right id) triple a small integer id | local tests only |
 | 653 | [Two Sum IV - Input is a BST](../problems/0653-two-sum-iv-input-is-a-bst/README.md) | Easy | Traverse the tree with a set of the values seen; look up the complement; Inorder traversal into a sorted list, then two pointers from both ends | local tests only |
 | 654 | [Maximum Binary Tree](../problems/0654-maximum-binary-tree/README.md) | Medium | Build the tree left to right with a decreasing stack; Recursion: the maximum is the root; build the two sides | local tests only |
+| 655 | [Print Binary Tree](../problems/0655-print-binary-tree/README.md) | Medium | Compute the height, then place each node recursively at the middle of its column range; The same layout with a queue of (node, row, column) | local tests only |
+| 657 | [Robot Return to Origin](../problems/0657-robot-return-to-origin/README.md) | Easy | Follow the moves, tracking x and y; Count the letters: as many U as D and as many L as R | local tests only |
+| 658 | [Find K Closest Elements](../problems/0658-find-k-closest-elements/README.md) | Medium | Binary search for the left end of the window of k elements; Start with the whole array and drop the farther end until k remain | local tests only |
+| 659 | [Split Array into Consecutive Subsequences](../problems/0659-split-array-into-consecutive-subsequences/README.md) | Medium | Append each number to a subsequence ending just before it if one exists; otherwise start a new one of length 3; For each ending value a min-heap of lengths: always extend the shortest subsequence | local tests only |
+| 661 | [Image Smoother](../problems/0661-image-smoother/README.md) | Easy | For each cell, average the cells of its 3 x 3 block that exist; 2-D prefix sums; each block sum is four lookups | local tests only |
+| 662 | [Maximum Width of Binary Tree](../problems/0662-maximum-width-of-binary-tree/README.md) | Medium | Breadth-first search carrying each node's position within its level; Depth-first search remembering the first position seen on each depth | local tests only |
+| 664 | [Strange Printer](../problems/0664-strange-printer/README.md) | Hard | Interval DP: print s[i] alone, or let it share a turn with a later equal character; Top-down: equal ends cost nothing extra; otherwise split the interval | local tests only |
+| 665 | [Non-decreasing Array](../problems/0665-non-decreasing-array/README.md) | Medium | At the first descent, lower the left element if possible, otherwise raise the right one; a second descent fails; Find the first descent and test both ways of repairing it | local tests only |
+| 667 | [Beautiful Arrangement II](../problems/0667-beautiful-arrangement-ii/README.md) | Medium | Interleave 1, k+1, 2, k, ... to make the differences k, k-1, ..., 1; then continue ascending; Ascend first (differences of 1), then zigzag over the last k + 1 numbers | local tests only |
+| 668 | [Kth Smallest Number in Multiplication Table](../problems/0668-kth-smallest-number-in-multiplication-table/README.md) | Hard | Binary search on the value; count the entries <= mid row by row; Merge the m sorted rows with a heap, popping k times | local tests only |

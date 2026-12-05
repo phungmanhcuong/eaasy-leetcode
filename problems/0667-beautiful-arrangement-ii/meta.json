@@ -1,0 +1,45 @@
+{
+  "id": 667,
+  "slug": "beautiful-arrangement-ii",
+  "title": "Beautiful Arrangement II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "constructive",
+    "zigzag-low-high",
+    "permutation-with-property"
+  ],
+  "signature": {
+    "name": "constructArray",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zigzag_then_ascending",
+      "name": "Interleave 1, k+1, 2, k, ... to make the differences k, k-1, ..., 1; then continue ascending",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "ascending_then_zigzag",
+      "name": "Ascend first (differences of 1), then zigzag over the last k + 1 numbers",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

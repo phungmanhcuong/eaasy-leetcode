@@ -1,0 +1,53 @@
+{
+  "id": 658,
+  "slug": "find-k-closest-elements",
+  "title": "Find K Closest Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sliding-window",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "binary-search-on-window-start",
+    "two-pointers-shrinking",
+    "sorted-array"
+  ],
+  "signature": {
+    "name": "findClosestElements",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "x",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_window",
+      "name": "Binary search for the left end of the window of k elements",
+      "time": "O(log(n - k) + k)",
+      "space": "O(1)"
+    },
+    {
+      "file": "shrink_from_both_ends",
+      "name": "Start with the whole array and drop the farther end until k remain",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
