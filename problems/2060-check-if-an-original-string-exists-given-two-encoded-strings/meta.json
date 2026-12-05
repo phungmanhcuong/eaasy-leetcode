@@ -1,0 +1,37 @@
+{
+  "id": 2060,
+  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+  "title": "Check if an Original String Exists Given Two Encoded Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-with-a-difference-counter"
+  ],
+  "signature": {
+    "name": "possiblyEquals",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_with_difference",
+      "name": "Read both strings at once, remembering how many more wildcard letters one side has than the other; a digit run can be cut into numbers in several ways; letters are compared only when neither side has wildcards waiting; memoise on (i, j, difference)",
+      "time": "O(n1 * n2 * D) states, D = possible differences",
+      "space": "O(n1 * n2 * D)"
+    }
+  ]
+}

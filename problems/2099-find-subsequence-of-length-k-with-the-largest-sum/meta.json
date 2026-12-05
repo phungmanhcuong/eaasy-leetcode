@@ -1,0 +1,39 @@
+{
+  "id": 2099,
+  "slug": "find-subsequence-of-length-k-with-the-largest-sum",
+  "title": "Find Subsequence of Length K With the Largest Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "top-k-then-restore-order"
+  ],
+  "signature": {
+    "name": "maxSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_k_in_order",
+      "name": "Pick the indexes of the k largest numbers, then sort those indexes so the numbers keep their original order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

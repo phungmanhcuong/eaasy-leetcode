@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1603 problems solved.
+1608 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1579,9 +1579,11 @@
 | 2053 | [Kth Distinct String in an Array](../problems/2053-kth-distinct-string-in-an-array/README.md) | Easy | Count every string; walk the array in order and return the k-th one whose count is 1 | local tests only |
 | 2054 | [Two Best Non-Overlapping Events](../problems/2054-two-best-non-overlapping-events/README.md) | Medium | Sort events by start; keep the best value among events starting at or after each position (suffix maximum); for each event, binary search the first event that starts after it ends | local tests only |
 | 2055 | [Plates Between Candles](../problems/2055-plates-between-candles/README.md) | Medium | Precompute plates-so-far, the nearest candle at or right of each index and at or left of each index; a query counts the plates between its first and last candle | local tests only |
+| 2056 | [Number of Valid Move Combinations On Chessboard](../problems/2056-number-of-valid-move-combinations-on-chessboard/README.md) | Hard | List every move of each piece (a direction and a distance, or staying); try every combination (at most 4 pieces); simulate second by second and reject it if two pieces stand on the same square at the same time | local tests only |
 | 2057 | [Smallest Index With Equal Value](../problems/2057-smallest-index-with-equal-value/README.md) | Easy | Return the first index with i mod 10 equal to nums[i] | local tests only |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](../problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/README.md) | Medium | Walk the list with the previous value; record the first and the latest critical position; the smallest gap is the closest consecutive pair, the largest is last minus first | local tests only |
 | 2059 | [Minimum Operations to Convert Number](../problems/2059-minimum-operations-to-convert-number/README.md) | Medium | BFS from start; from x (only while 0 <= x <= 1000) try x + n, x - n and x XOR n for every n; stop as soon as a result equals goal, even outside the range | local tests only |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](../problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md) | Hard | Read both strings at once, remembering how many more wildcard letters one side has than the other; a digit run can be cut into numbers in several ways; letters are compared only when neither side has wildcards waiting; memoise on (i, j, difference) | local tests only |
 | 2062 | [Count Vowel Substrings of a String](../problems/2062-count-vowel-substrings-of-a-string/README.md) | Easy | For each start, extend the substring while the letters are vowels; count it once all five vowels have appeared | local tests only |
 | 2063 | [Vowels of All Substrings](../problems/2063-vowels-of-all-substrings/README.md) | Medium | A vowel at index i is inside (i + 1) * (n - i) substrings; add that for every vowel | local tests only |
 | 2064 | [Minimized Maximum of Products Distributed to Any Store](../problems/2064-minimized-maximum-of-products-distributed-to-any-store/README.md) | Medium | Binary search the largest load x; with load x a product of quantity q needs ceil(q / x) stores; x works when the total is at most n | local tests only |
@@ -1609,3 +1611,6 @@
 | 2094 | [Finding 3-Digit Even Numbers](../problems/2094-finding-3-digit-even-numbers/README.md) | Easy | Try every even number from 100 to 998; keep it if the digits it needs are available in the counts | local tests only |
 | 2095 | [Delete the Middle Node of a Linked List](../problems/2095-delete-the-middle-node-of-a-linked-list/README.md) | Medium | Move a slow pointer one step and a fast pointer two steps, starting the fast one ahead, so the slow one stops just before the middle; unlink the middle | local tests only |
 | 2096 | [Step-By-Step Directions From a Binary Tree Node to Another](../problems/2096-step-by-step-directions-from-a-binary-tree-node-to-another/README.md) | Medium | Write the path from the root to each of the two nodes as L/R letters; drop the part they share; climb up ('U') for every remaining letter of the start path, then follow the rest of the destination path | local tests only |
+| 2097 | [Valid Arrangement of Pairs](../problems/2097-valid-arrangement-of-pairs/README.md) | Hard | Treat each pair as a directed edge; the arrangement is a path using every edge once (an Eulerian path); start at the node with one more outgoing than incoming edge (or anywhere) and use Hierholzer's algorithm | local tests only |
+| 2099 | [Find Subsequence of Length K With the Largest Sum](../problems/2099-find-subsequence-of-length-k-with-the-largest-sum/README.md) | Easy | Pick the indexes of the k largest numbers, then sort those indexes so the numbers keep their original order | local tests only |
+| 2100 | [Find Good Days to Rob the Bank](../problems/2100-find-good-days-to-rob-the-bank/README.md) | Medium | Count, for each day, how many days in a row before it the guards did not go up, and how many days in a row after it they did not go down; a day is good when both counts are at least time | local tests only |

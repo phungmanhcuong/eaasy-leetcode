@@ -1,0 +1,37 @@
+{
+  "id": 2097,
+  "slug": "valid-arrangement-of-pairs",
+  "title": "Valid Arrangement of Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "graph",
+    "eulerian-circuit",
+    "eulerian-path",
+    "semi-eulerian-graph"
+  ],
+  "patterns": [
+    "eulerian-path"
+  ],
+  "signature": {
+    "name": "validArrangement",
+    "params": [
+      {
+        "name": "pairs",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hierholzer",
+      "name": "Treat each pair as a directed edge; the arrangement is a path using every edge once (an Eulerian path); start at the node with one more outgoing than incoming edge (or anywhere) and use Hierholzer's algorithm",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "internationalization",
+        "i18n"
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "l123e",
+        "44"
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "a5b",
+        "c5b"
+      ],
+      "expected": false
+    },
+    {
+      "name": "number against letters",
+      "args": [
+        "3",
+        "abc"
+      ],
+      "expected": true
+    },
+    {
+      "name": "lengths differ",
+      "args": [
+        "ab",
+        "a2"
+      ],
+      "expected": false
+    },
+    {
+      "name": "split the digits",
+      "args": [
+        "a12",
+        "a1b2"
+      ],
+      "expected": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2100,
+  "slug": "find-good-days-to-rob-the-bank",
+  "title": "Find Good Days to Rob the Bank",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-run-lengths"
+  ],
+  "signature": {
+    "name": "goodDaysToRobBank",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "security"
+      },
+      {
+        "type": "integer",
+        "name": "time"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_both_sides",
+      "name": "Count, for each day, how many days in a row before it the guards did not go up, and how many days in a row after it they did not go down; a day is good when both counts are at least time",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

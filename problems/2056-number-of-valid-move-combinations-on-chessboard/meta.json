@@ -1,0 +1,39 @@
+{
+  "id": 2056,
+  "slug": "number-of-valid-move-combinations-on-chessboard",
+  "title": "Number of Valid Move Combinations On Chessboard",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "backtracking",
+    "simulation"
+  ],
+  "patterns": [
+    "try-every-combination-and-simulate"
+  ],
+  "signature": {
+    "name": "countCombinations",
+    "params": [
+      {
+        "name": "pieces",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "positions"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_combinations",
+      "name": "List every move of each piece (a direction and a distance, or staying); try every combination (at most 4 pieces); simulate second by second and reject it if two pieces stand on the same square at the same time",
+      "time": "O(moves^pieces * 8 * pieces^2)",
+      "space": "O(moves * pieces)"
+    }
+  ]
+}
