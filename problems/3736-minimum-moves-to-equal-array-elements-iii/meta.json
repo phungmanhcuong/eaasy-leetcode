@@ -1,0 +1,33 @@
+{
+  "id": 3736,
+  "slug": "minimum-moves-to-equal-array-elements-iii",
+  "title": "Minimum Moves to Equal Array Elements III",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "raise_to_max",
+      "name": "Numbers can only go up, so every number must reach the largest one; the moves are max * n - sum",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

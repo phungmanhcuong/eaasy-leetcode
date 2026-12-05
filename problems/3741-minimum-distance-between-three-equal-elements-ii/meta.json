@@ -1,0 +1,33 @@
+{
+  "id": 3741,
+  "slug": "minimum-distance-between-three-equal-elements-ii",
+  "title": "Minimum Distance Between Three Equal Elements II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "group-positions-by-value"
+  ],
+  "signature": {
+    "name": "minimumDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closest_triples",
+      "name": "Same as part I: the distance of three equal values is 2 * (last - first), so check every three neighbouring positions of each value; it is already linear, so it handles 10^5 numbers",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

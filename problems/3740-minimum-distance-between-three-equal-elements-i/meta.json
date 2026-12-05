@@ -1,0 +1,33 @@
+{
+  "id": 3740,
+  "slug": "minimum-distance-between-three-equal-elements-i",
+  "title": "Minimum Distance Between Three Equal Elements I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "group-positions-by-value"
+  ],
+  "signature": {
+    "name": "minimumDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closest_triples",
+      "name": "For three equal values at i < j < k the distance is 2 * (k - i); so for each value, look at its positions in order and take the smallest gap between a position and the one two places later",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

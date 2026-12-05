@@ -1,0 +1,37 @@
+{
+  "id": 3743,
+  "slug": "maximize-cyclic-partition-score",
+  "title": "Maximize Cyclic Partition Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "stock-style-dp"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "plus_minus_pairs",
+      "name": "A piece's score max - min equals the best +a - b inside it, so the total is the best way to pick up to k pairs (one plus, one minus) in order, without overlap; on a circle, cut the circle just before or just after the largest number and run that DP on the straight array",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

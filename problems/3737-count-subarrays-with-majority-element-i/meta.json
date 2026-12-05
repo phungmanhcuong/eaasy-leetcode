@@ -1,0 +1,42 @@
+{
+  "id": 3737,
+  "slug": "count-subarrays-with-majority-element-i",
+  "title": "Count Subarrays With Majority Element I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "segment-tree",
+    "merge-sort",
+    "counting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "countMajoritySubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_and_count",
+      "name": "From each start, grow the subarray counting copies of target; it counts when target appears more than half the time",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

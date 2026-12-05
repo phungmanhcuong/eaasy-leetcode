@@ -1,0 +1,33 @@
+{
+  "id": 3738,
+  "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "left-and-right-runs"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_two_runs",
+      "name": "Compute the non-decreasing run ending at each index and starting at each index; replacing nums[i] can join the run before it and the run after it when nums[i - 1] <= nums[i + 1], otherwise it extends one of them by one",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

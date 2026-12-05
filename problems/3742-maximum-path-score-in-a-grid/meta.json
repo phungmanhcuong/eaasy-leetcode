@@ -1,0 +1,38 @@
+{
+  "id": 3742,
+  "slug": "maximum-path-score-in-a-grid",
+  "title": "Maximum Path Score in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-with-budget"
+  ],
+  "signature": {
+    "name": "maxPathScore",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "score_by_cost",
+      "name": "best[i][j][c] = highest score reaching (i, j) having spent exactly c (cells with 1 or 2 cost 1, cells with 0 are free); a path has at most m + n - 1 cells, so the budget can be capped there",
+      "time": "O(m * n * min(k, m + n))",
+      "space": "O(n * min(k, m + n))"
+    }
+  ]
+}

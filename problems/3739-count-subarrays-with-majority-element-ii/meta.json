@@ -1,0 +1,41 @@
+{
+  "id": 3739,
+  "slug": "count-subarrays-with-majority-element-ii",
+  "title": "Count Subarrays With Majority Element II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "segment-tree",
+    "merge-sort",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-with-fenwick"
+  ],
+  "signature": {
+    "name": "countMajoritySubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_smaller_prefixes",
+      "name": "Score +1 for target and -1 for anything else; target is the majority of a subarray exactly when its score is positive, that is when its end prefix sum is bigger than its start prefix sum; count those pairs with a Fenwick tree over prefix sums",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
