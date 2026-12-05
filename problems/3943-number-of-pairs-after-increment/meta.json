@@ -1,0 +1,43 @@
+{
+  "id": 3943,
+  "slug": "number-of-pairs-after-increment",
+  "title": "Number of Pairs After Increment",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "counting"
+  ],
+  "patterns": [
+    "sqrt-decomposition"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "blocks_with_counts",
+      "name": "Cut nums2 into blocks of about sqrt(n) numbers; each block keeps a count of its values and one pending 'add' for the whole block; a range add touches the two end blocks one by one and only bumps the pending add of the blocks in between; a pair count asks every block how many of its values equal tot - nums1[j]",
+      "time": "O(sqrt(n)) per update, O(|nums1| * sqrt(n)) per count",
+      "space": "O(n)"
+    }
+  ]
+}

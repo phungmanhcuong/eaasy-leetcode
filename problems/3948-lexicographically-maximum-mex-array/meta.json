@@ -1,0 +1,35 @@
+{
+  "id": 3948,
+  "slug": "lexicographically-maximum-mex-array",
+  "title": "Lexicographically Maximum MEX Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "queue"
+  ],
+  "patterns": [
+    "greedy-shortest-prefix"
+  ],
+  "signature": {
+    "name": "maximumMEX",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shortest_prefix_with_max_mex",
+      "name": "The best first value is the MEX of everything that is left; take the shortest prefix that already reaches it, so more is left for later; suffix MEX values computed from the right tell the target at every step",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

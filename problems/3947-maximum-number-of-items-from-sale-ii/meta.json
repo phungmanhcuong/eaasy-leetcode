@@ -1,0 +1,39 @@
+{
+  "id": 3947,
+  "slug": "maximum-number-of-items-from-sale-ii",
+  "title": "Maximum Number of Items From Sale II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-two-unit-values"
+  ],
+  "signature": {
+    "name": "maximumSaleItems",
+    "params": [
+      {
+        "name": "items",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "budget"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cheap_doubles_first",
+      "name": "Item i can give at most one free copy per other item with a multiple factor, so its first b_i bought copies are worth 2 and later ones 1; buy 'worth 2' copies from the cheapest item up while one costs at most twice the cheapest price, then spend the rest on the cheapest item at 1 per copy",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

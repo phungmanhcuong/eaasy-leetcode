@@ -1,0 +1,39 @@
+{
+  "id": 3952,
+  "slug": "maximum-total-value-of-covered-indices",
+  "title": "Maximum Total Value of Covered Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "take-or-skip-dp"
+  ],
+  "signature": {
+    "name": "maxTotal",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stay_or_step_left",
+      "name": "Each token either stays or steps one place left; go left to right keeping two best totals: index i covered by its own token, or not; a token that steps left adds nums[i - 1] only if that index is not covered yet",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          9,
+          2,
+          6,
+          1
+        ],
+        "0101"
+      ],
+      "expected": 15
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          5,
+          1,
+          4
+        ],
+        "001"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          9,
+          3,
+          5
+        ],
+        "011"
+      ],
+      "expected": 14
+    },
+    {
+      "name": "no tokens",
+      "args": [
+        [
+          7,
+          7
+        ],
+        "00"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "chain of moves",
+      "args": [
+        [
+          8,
+          1,
+          7,
+          1,
+          9,
+          1
+        ],
+        "011111"
+      ],
+      "expected": 26
+    }
+  ]
+}

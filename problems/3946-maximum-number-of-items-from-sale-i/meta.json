@@ -1,0 +1,38 @@
+{
+  "id": 3946,
+  "slug": "maximum-number-of-items-from-sale-i",
+  "title": "Maximum Number of Items From Sale I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "knapsack-plus-filler"
+  ],
+  "signature": {
+    "name": "maximumSaleItems",
+    "params": [
+      {
+        "name": "items",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "budget"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "knapsack_then_cheapest",
+      "name": "Buying the first copy of item i is worth 1 plus the number of other items whose factor it divides; more copies are worth 1 each, so extra money is best spent on the cheapest item; run a 0/1 knapsack on the first copies and fill the rest of the budget with the cheapest item",
+      "time": "O(n * budget + F log F)",
+      "space": "O(budget + F)"
+    }
+  ]
+}

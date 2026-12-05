@@ -1,0 +1,41 @@
+{
+  "id": 3951,
+  "slug": "minimum-energy-to-maintain-brightness",
+  "title": "Minimum Energy to Maintain Brightness",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "merge-intervals"
+  ],
+  "signature": {
+    "name": "minEnergy",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "brightness"
+      },
+      {
+        "type": "integer[][]",
+        "name": "intervals"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bulbs_times_time",
+      "name": "One bulb lights at most 3 positions, and ceil(b / 3) bulbs can always light b positions; so every required time costs ceil(b / 3); merge the intervals to count the required times",
+      "time": "O(m log m)",
+      "space": "O(m)"
+    }
+  ]
+}

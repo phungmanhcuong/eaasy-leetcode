@@ -1,0 +1,33 @@
+{
+  "id": 3945,
+  "slug": "digit-frequency-score",
+  "title": "Digit Frequency Score",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "math"
+  ],
+  "patterns": [
+    "digit-counting"
+  ],
+  "signature": {
+    "name": "digitFrequencyScore",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_sum",
+      "name": "Adding d times the number of copies of d over all digits is just adding up all the digits",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

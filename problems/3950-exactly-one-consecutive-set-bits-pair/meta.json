@@ -1,0 +1,32 @@
+{
+  "id": 3950,
+  "slug": "exactly-one-consecutive-set-bits-pair",
+  "title": "Exactly One Consecutive Set Bits Pair",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-tricks"
+  ],
+  "signature": {
+    "name": "consecutiveSetBits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "and_with_shift",
+      "name": "n & (n >> 1) has a 1 exactly where two neighbouring bits of n are both 1; the answer is whether it has exactly one 1",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3008 problems solved.
+3016 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3014,3 +3014,11 @@
 | 3940 | [Limit Occurrences in Sorted Array](../problems/3940-limit-occurrences-in-sorted-array/README.md) | Easy | The array is sorted, so equal numbers sit together; keep a number only if fewer than k copies of it have been kept so far (comparing with the element k places back in the output) | local tests only |
 | 3941 | [Password Strength](../problems/3941-password-strength/README.md) | Medium | Put the characters in a set, then add 1, 2, 3 or 5 points for each distinct character depending on its kind | local tests only |
 | 3942 | [Minimum Operations to Sort a Permutation](../problems/3942-minimum-operations-to-sort-a-permutation/README.md) | Medium | Every reachable array is a rotation of nums or of nums reversed, so describe it by (direction, starting offset): only 2n states; BFS over them with the two moves, and stop at a state that reads 0, 1, ..., n - 1 | local tests only |
+| 3943 | [Number of Pairs After Increment](../problems/3943-number-of-pairs-after-increment/README.md) | Hard | Cut nums2 into blocks of about sqrt(n) numbers; each block keeps a count of its values and one pending 'add' for the whole block; a range add touches the two end blocks one by one and only bumps the pending add of the blocks in between; a pair count asks every block how many of its values equal tot - nums1[j] | local tests only |
+| 3945 | [Digit Frequency Score](../problems/3945-digit-frequency-score/README.md) | Easy | Adding d times the number of copies of d over all digits is just adding up all the digits | local tests only |
+| 3946 | [Maximum Number of Items From Sale I](../problems/3946-maximum-number-of-items-from-sale-i/README.md) | Medium | Buying the first copy of item i is worth 1 plus the number of other items whose factor it divides; more copies are worth 1 each, so extra money is best spent on the cheapest item; run a 0/1 knapsack on the first copies and fill the rest of the budget with the cheapest item | local tests only |
+| 3947 | [Maximum Number of Items From Sale II](../problems/3947-maximum-number-of-items-from-sale-ii/README.md) | Medium | Item i can give at most one free copy per other item with a multiple factor, so its first b_i bought copies are worth 2 and later ones 1; buy 'worth 2' copies from the cheapest item up while one costs at most twice the cheapest price, then spend the rest on the cheapest item at 1 per copy | local tests only |
+| 3948 | [Lexicographically Maximum MEX Array](../problems/3948-lexicographically-maximum-mex-array/README.md) | Hard | The best first value is the MEX of everything that is left; take the shortest prefix that already reaches it, so more is left for later; suffix MEX values computed from the right tell the target at every step | local tests only |
+| 3950 | [Exactly One Consecutive Set Bits Pair](../problems/3950-exactly-one-consecutive-set-bits-pair/README.md) | Easy | n & (n >> 1) has a 1 exactly where two neighbouring bits of n are both 1; the answer is whether it has exactly one 1 | local tests only |
+| 3951 | [Minimum Energy to Maintain Brightness](../problems/3951-minimum-energy-to-maintain-brightness/README.md) | Medium | One bulb lights at most 3 positions, and ceil(b / 3) bulbs can always light b positions; so every required time costs ceil(b / 3); merge the intervals to count the required times | local tests only |
+| 3952 | [Maximum Total Value of Covered Indices](../problems/3952-maximum-total-value-of-covered-indices/README.md) | Medium | Each token either stays or steps one place left; go left to right keeping two best totals: index i covered by its own token, or not; a token that steps left adds nums[i - 1] only if that index is not covered yet | local tests only |
