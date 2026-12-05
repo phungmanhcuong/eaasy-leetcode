@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abccba"], "expected": "aaccba"},
+    {"name": "example 2: one letter", "args": ["a"], "expected": ""},
+    {"name": "all a", "args": ["aaa"], "expected": "aab"},
+    {"name": "middle letter of an odd palindrome does not help", "args": ["aba"], "expected": "abb"},
+    {"name": "two letters", "args": ["bb"], "expected": "ab"},
+    {"name": "long all a", "args": ["aaaa"], "expected": "aaab"}
+  ]
+}

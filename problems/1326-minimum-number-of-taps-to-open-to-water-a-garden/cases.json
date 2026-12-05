@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5, [3, 4, 1, 1, 0, 0]], "expected": 1},
+    {"name": "example 2: impossible", "args": [3, [0, 0, 0, 0]], "expected": -1},
+    {"name": "one tap covers it", "args": [2, [0, 2, 0]], "expected": 1},
+    {"name": "two taps needed", "args": [4, [1, 0, 0, 0, 1]], "expected": -1},
+    {"name": "two taps cover", "args": [4, [1, 1, 1, 1, 1]], "expected": 2},
+    {"name": "a gap in the middle", "args": [6, [1, 0, 0, 0, 0, 0, 1]], "expected": -1},
+    {"name": "large ranges", "args": [7, [1, 2, 1, 0, 2, 1, 0, 1]], "expected": 3}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1331,
+  "slug": "rank-transform-of-an-array",
+  "title": "Rank Transform of an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "rank-by-sorted-distinct-values",
+    "coordinate-compression"
+  ],
+  "signature": {
+    "name": "arrayRankTransform",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_distinct_ranks",
+      "name": "Sort the distinct values, number them 1, 2, 3, ..., and replace each element by its number",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

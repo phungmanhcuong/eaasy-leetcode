@@ -1,0 +1,33 @@
+{
+  "id": 1323,
+  "slug": "maximum-69-number",
+  "title": "Maximum 69 Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-change-the-first-six"
+  ],
+  "signature": {
+    "name": "maximum69Number",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_six",
+      "name": "Change the leftmost 6 into a 9 (if there is one)",
+      "time": "O(digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

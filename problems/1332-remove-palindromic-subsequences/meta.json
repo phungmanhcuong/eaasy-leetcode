@@ -1,0 +1,34 @@
+{
+  "id": 1332,
+  "slug": "remove-palindromic-subsequences",
+  "title": "Remove Palindromic Subsequences",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "only-two-letters",
+    "palindrome-check"
+  ],
+  "signature": {
+    "name": "removePalindromeSub",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_or_two",
+      "name": "If the string is a palindrome remove it in one step; otherwise remove all a's, then all b's: two steps",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

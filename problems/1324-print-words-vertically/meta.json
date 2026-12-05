@@ -1,0 +1,35 @@
+{
+  "id": 1324,
+  "slug": "print-words-vertically",
+  "title": "Print Words Vertically",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "read-a-grid-by-columns",
+    "trim-trailing-spaces"
+  ],
+  "signature": {
+    "name": "printVertically",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_by_column",
+      "name": "For each column index take that letter of every word (space if the word is too short), then strip trailing spaces",
+      "time": "O(words * longest)",
+      "space": "O(words * longest)"
+    }
+  ]
+}

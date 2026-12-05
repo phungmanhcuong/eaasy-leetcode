@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1009 problems solved.
+1020 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1015,3 +1015,14 @@
 | 1317 | [Convert Integer to the Sum of Two No-Zero Integers](../problems/1317-convert-integer-to-the-sum-of-two-no-zero-integers/README.md) | Easy | Try a = 1, 2, ...; return the first split where neither a nor n - a contains a zero | local tests only |
 | 1318 | [Minimum Flips to Make a OR b Equal to c](../problems/1318-minimum-flips-to-make-a-or-b-equal-to-c/README.md) | Medium | Look at each bit: if c's bit is 1, need one flip when both a and b are 0; if c's bit is 0, flip every 1 in a and b | local tests only |
 | 1319 | [Number of Operations to Make Network Connected](../problems/1319-number-of-operations-to-make-network-connected/README.md) | Medium | If there are fewer than n - 1 cables it is impossible; otherwise the answer is (number of connected groups) - 1 | local tests only |
+| 1320 | [Minimum Distance to Type a Word Using Two Fingers](../problems/1320-minimum-distance-to-type-a-word-using-two-fingers/README.md) | Hard | One finger is always on the last typed letter; DP keeps, for each position of the other finger, the least distance so far | local tests only |
+| 1323 | [Maximum 69 Number](../problems/1323-maximum-69-number/README.md) | Easy | Change the leftmost 6 into a 9 (if there is one) | local tests only |
+| 1324 | [Print Words Vertically](../problems/1324-print-words-vertically/README.md) | Medium | For each column index take that letter of every word (space if the word is too short), then strip trailing spaces | local tests only |
+| 1325 | [Delete Leaves With a Given Value](../problems/1325-delete-leaves-with-a-given-value/README.md) | Medium | Clean the children first; then a node that is now a leaf with the target value is removed by returning null | local tests only |
+| 1326 | [Minimum Number of Taps to Open to Water a Garden](../problems/1326-minimum-number-of-taps-to-open-to-water-a-garden/README.md) | Hard | For each left end record the farthest right end of any tap; then cover the garden like Jump Game II | local tests only |
+| 1328 | [Break a Palindrome](../problems/1328-break-a-palindrome/README.md) | Medium | Change the first letter in the first half that is not 'a' into 'a'; if all are 'a', change the last letter into 'b' | local tests only |
+| 1329 | [Sort the Matrix Diagonally](../problems/1329-sort-the-matrix-diagonally/README.md) | Medium | Cells on one diagonal share row - column; collect each diagonal, sort it, and write it back | local tests only |
+| 1331 | [Rank Transform of an Array](../problems/1331-rank-transform-of-an-array/README.md) | Easy | Sort the distinct values, number them 1, 2, 3, ..., and replace each element by its number | local tests only |
+| 1332 | [Remove Palindromic Subsequences](../problems/1332-remove-palindromic-subsequences/README.md) | Easy | If the string is a palindrome remove it in one step; otherwise remove all a's, then all b's: two steps | local tests only |
+| 1333 | [Filter Restaurants by Vegan-Friendly, Price and Distance](../problems/1333-filter-restaurants-by-vegan-friendly-price-and-distance/README.md) | Medium | Keep restaurants meeting the three conditions, sort by rating then id (both largest first), return the ids | local tests only |
+| 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](../problems/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/README.md) | Medium | Floyd-Warshall gives every pairwise shortest distance; count the cities within the threshold and pick the smallest count (largest index on ties) | local tests only |

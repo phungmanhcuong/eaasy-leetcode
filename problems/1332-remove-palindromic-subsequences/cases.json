@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ababa"], "expected": 1},
+    {"name": "example 2", "args": ["abb"], "expected": 2},
+    {"name": "example 3", "args": ["baabb"], "expected": 2},
+    {"name": "one letter", "args": ["a"], "expected": 1},
+    {"name": "all the same letter", "args": ["bbbb"], "expected": 1},
+    {"name": "two different letters", "args": ["ab"], "expected": 2}
+  ]
+}

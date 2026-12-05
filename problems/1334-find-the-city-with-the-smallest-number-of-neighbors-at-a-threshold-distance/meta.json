@@ -1,0 +1,47 @@
+{
+  "id": 1334,
+  "slug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+  "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "graph",
+    "shortest-path",
+    "dijkstra",
+    "bellman-ford-algorithm",
+    "floyd-warshall-algorithm"
+  ],
+  "patterns": [
+    "all-pairs-shortest-paths",
+    "floyd-warshall",
+    "count-within-threshold"
+  ],
+  "signature": {
+    "name": "findTheCity",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "distanceThreshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "floyd_warshall",
+      "name": "Floyd-Warshall gives every pairwise shortest distance; count the cities within the threshold and pick the smallest count (largest index on ties)",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

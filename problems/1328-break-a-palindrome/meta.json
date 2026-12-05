@@ -1,0 +1,33 @@
+{
+  "id": 1328,
+  "slug": "break-a-palindrome",
+  "title": "Break a Palindrome",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-first-non-a-in-the-first-half"
+  ],
+  "signature": {
+    "name": "breakPalindrome",
+    "params": [
+      {
+        "name": "palindrome",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_half_change",
+      "name": "Change the first letter in the first half that is not 'a' into 'a'; if all are 'a', change the last letter into 'b'",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

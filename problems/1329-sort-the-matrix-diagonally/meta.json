@@ -1,0 +1,35 @@
+{
+  "id": 1329,
+  "slug": "sort-the-matrix-diagonally",
+  "title": "Sort the Matrix Diagonally",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "group-cells-by-diagonal-key",
+    "sort-each-group"
+  ],
+  "signature": {
+    "name": "diagonalSort",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_diagonal",
+      "name": "Cells on one diagonal share row - column; collect each diagonal, sort it, and write it back",
+      "time": "O(m * n * log(min(m, n)))",
+      "space": "O(m * n)"
+    }
+  ]
+}

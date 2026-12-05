@@ -1,0 +1,34 @@
+{
+  "id": 1320,
+  "slug": "minimum-distance-to-type-a-word-using-two-fingers",
+  "title": "Minimum Distance to Type a Word Using Two Fingers",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-the-other-finger",
+    "one-finger-always-on-the-last-letter"
+  ],
+  "signature": {
+    "name": "minimumDistance",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_free_finger",
+      "name": "One finger is always on the last typed letter; DP keeps, for each position of the other finger, the least distance so far",
+      "time": "O(n * 27)",
+      "space": "O(27)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1326,
+  "slug": "minimum-number-of-taps-to-open-to-water-a-garden",
+  "title": "Minimum Number of Taps to Open to Water a Garden",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "interval-cover-greedy",
+    "farthest-reach-per-start",
+    "jump-game-ii"
+  ],
+  "signature": {
+    "name": "minTaps",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "ranges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "farthest_reach",
+      "name": "For each left end record the farthest right end of any tap; then cover the garden like Jump Game II",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

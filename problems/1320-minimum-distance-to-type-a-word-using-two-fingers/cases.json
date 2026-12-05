@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["CAKE"], "expected": 3},
+    {"name": "example 2", "args": ["HAPPY"], "expected": 6},
+    {"name": "two letters", "args": ["AZ"], "expected": 0},
+    {"name": "repeated letter", "args": ["AAA"], "expected": 0},
+    {"name": "three far letters", "args": ["AZA"], "expected": 0},
+    {"name": "a longer word", "args": ["YEAR"], "expected": 7},
+    {"name": "back and forth", "args": ["ABAB"], "expected": 0},
+    {"name": "one finger is not enough", "args": ["AZBY"], "expected": 2}
+  ]
+}

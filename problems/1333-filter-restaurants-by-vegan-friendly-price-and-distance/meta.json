@@ -1,0 +1,45 @@
+{
+  "id": 1333,
+  "slug": "filter-restaurants-by-vegan-friendly-price-and-distance",
+  "title": "Filter Restaurants by Vegan-Friendly, Price and Distance",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "filter-then-sort-by-two-keys"
+  ],
+  "signature": {
+    "name": "filterRestaurants",
+    "params": [
+      {
+        "name": "restaurants",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "veganFriendly"
+      },
+      {
+        "type": "integer",
+        "name": "maxPrice"
+      },
+      {
+        "type": "integer",
+        "name": "maxDistance"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "filter_sort",
+      "name": "Keep restaurants meeting the three conditions, sort by rating then id (both largest first), return the ids",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
