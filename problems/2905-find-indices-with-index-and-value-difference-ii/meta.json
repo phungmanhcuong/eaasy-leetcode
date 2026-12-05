@@ -1,0 +1,41 @@
+{
+  "id": 2905,
+  "slug": "find-indices-with-index-and-value-difference-ii",
+  "title": "Find Indices With Index and Value Difference II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "running-min-and-max"
+  ],
+  "signature": {
+    "name": "findIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "indexDifference"
+      },
+      {
+        "type": "integer",
+        "name": "valueDifference"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "far_min_max",
+      "name": "For each j, all indexes i <= j - indexDifference are allowed; keep the index of the smallest and the largest value among them; the best partner for nums[j] is one of those two",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

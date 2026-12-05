@@ -1,0 +1,37 @@
+{
+  "id": 2904,
+  "slug": "shortest-and-lexicographically-smallest-beautiful-string",
+  "title": "Shortest and Lexicographically Smallest Beautiful String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-exact-count"
+  ],
+  "signature": {
+    "name": "shortestBeautifulSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ones_window",
+      "name": "Every best substring starts and ends with a 1, so it is k consecutive 1s from the list of 1 positions; try each group of k consecutive 1s and keep the shortest, then the smallest",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2901,
+  "slug": "longest-unequal-adjacent-groups-subsequence-ii",
+  "title": "Longest Unequal Adjacent Groups Subsequence II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "longest-path-dp-with-parent"
+  ],
+  "signature": {
+    "name": "getWordsInLongestSubsequence",
+    "params": [
+      {
+        "type": "string[]",
+        "name": "words"
+      },
+      {
+        "type": "integer[]",
+        "name": "groups"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_with_parent",
+      "name": "best[i] = longest valid list ending at word i; try every earlier word j that can come right before it (different group, same length, one letter different); remember j to rebuild the list",
+      "time": "O(n^2 * L)",
+      "space": "O(n)"
+    }
+  ]
+}

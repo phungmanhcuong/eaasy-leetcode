@@ -1,0 +1,33 @@
+{
+  "id": 2909,
+  "slug": "minimum-sum-of-mountain-triplets-ii",
+  "title": "Minimum Sum of Mountain Triplets II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-minimum"
+  ],
+  "signature": {
+    "name": "minimumSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_on_both_sides",
+      "name": "Try each number as the peak; the best left partner is the smallest number before it and the best right partner is the smallest number after it; keep prefix and suffix minimums",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

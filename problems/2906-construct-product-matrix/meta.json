@@ -1,0 +1,55 @@
+{
+  "id": 2906,
+  "slug": "construct-product-matrix",
+  "title": "Construct Product Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "product-of-all-others"
+  ],
+  "signature": {
+    "name": "constructProductMatrix",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "c",
+      "csharp",
+      "javascript",
+      "ruby",
+      "swift",
+      "golang",
+      "python3",
+      "scala",
+      "kotlin",
+      "rust",
+      "php",
+      "typescript",
+      "racket",
+      "erlang",
+      "elixir",
+      "dart"
+    ]
+  },
+  "approaches": [
+    {
+      "file": "before_and_after",
+      "name": "Read the grid as one long list; each answer is (product of everything before it) times (product of everything after it), all modulo 12345; two passes build both",
+      "time": "O(n * m)",
+      "space": "O(n * m)"
+    }
+  ]
+}

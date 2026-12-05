@@ -1,0 +1,45 @@
+{
+  "id": 2902,
+  "slug": "count-of-sub-multisets-with-bounded-sum",
+  "title": "Count of Sub-Multisets With Bounded Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "sliding-window",
+    "knapsack-problem",
+    "multiple-knapsack"
+  ],
+  "patterns": [
+    "bounded-knapsack-count"
+  ],
+  "signature": {
+    "name": "countSubMultisets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sliding_sums",
+      "name": "Group equal values; for a value v that appears c times, the new count for sum s adds up the old counts at s, s - v, ..., s - c*v; a running sum per step of v makes each update O(1); zeros multiply the answer by (zeros + 1)",
+      "time": "O(sqrt(S) * S)",
+      "space": "O(S)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2911,
+  "slug": "minimum-changes-to-make-k-semi-palindromes",
+  "title": "Minimum Changes to Make K Semi-palindromes",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "partition-dp-with-precomputed-cost"
+  ],
+  "signature": {
+    "name": "minimumChanges",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cost_then_split",
+      "name": "First work out, for every substring, the fewest changes that make it a semi-palindrome (try every divisor d of its length); then dp[i][p] = fewest changes to cut the first i letters into p good pieces",
+      "time": "O(n^3 + n^2 * k)",
+      "space": "O(n^2)"
+    }
+  ]
+}

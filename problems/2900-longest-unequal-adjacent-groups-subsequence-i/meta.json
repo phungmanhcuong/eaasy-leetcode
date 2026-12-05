@@ -1,0 +1,39 @@
+{
+  "id": 2900,
+  "slug": "longest-unequal-adjacent-groups-subsequence-i",
+  "title": "Longest Unequal Adjacent Groups Subsequence I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-take-when-it-changes"
+  ],
+  "signature": {
+    "name": "getLongestSubsequence",
+    "params": [
+      {
+        "type": "string[]",
+        "name": "words"
+      },
+      {
+        "type": "integer[]",
+        "name": "groups"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "take_on_change",
+      "name": "Take the first word, then every word whose group differs from the last word taken; this keeps one word from each run of equal groups, which is the most possible",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

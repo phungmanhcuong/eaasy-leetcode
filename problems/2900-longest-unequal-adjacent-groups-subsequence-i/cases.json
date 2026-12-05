@@ -1,0 +1,8 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [["e", "a", "b"], [0, 0, 1]], "expected": ["e", "b"]},
+    {"name": "example 2", "args": [["a", "b", "c", "d"], [1, 0, 1, 1]], "expected": ["a", "b", "c"]},
+    {"name": "one group", "args": [["x", "y"], [1, 1]], "expected": ["x"]}
+  ]
+}

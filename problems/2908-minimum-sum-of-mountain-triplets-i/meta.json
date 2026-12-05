@@ -1,0 +1,32 @@
+{
+  "id": 2908,
+  "slug": "minimum-sum-of-mountain-triplets-i",
+  "title": "Minimum Sum of Mountain Triplets I",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "try-every-triple"
+  ],
+  "signature": {
+    "name": "minimumSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_triples",
+      "name": "The array has at most 50 numbers, so try every i < j < k with nums[i] < nums[j] > nums[k] and keep the smallest sum",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

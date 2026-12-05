@@ -1,0 +1,8 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [["bab", "dab", "cab"], [1, 2, 2]], "expected": ["bab", "cab"]},
+    {"name": "example 2", "args": [["a", "b", "c", "d"], [1, 2, 3, 4]], "expected": ["a", "b", "c", "d"]},
+    {"name": "different lengths", "args": [["ab", "a", "b"], [1, 2, 3]], "expected": ["a", "b"]}
+  ]
+}
