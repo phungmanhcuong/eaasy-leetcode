@@ -1,0 +1,41 @@
+{
+  "id": 1599,
+  "slug": "maximum-profit-of-operating-a-centennial-wheel",
+  "title": "Maximum Profit of Operating a Centennial Wheel",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-and-track-the-best"
+  ],
+  "signature": {
+    "name": "minOperationsMaxProfit",
+    "params": [
+      {
+        "name": "customers",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "boardingCost"
+      },
+      {
+        "type": "integer",
+        "name": "runningCost"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_wheel",
+      "name": "Rotate step by step while people are waiting or still arriving; board up to 4 each time, track the profit and remember the rotation where it was highest",
+      "time": "O(n + total customers / 4)",
+      "space": "O(1)"
+    }
+  ]
+}

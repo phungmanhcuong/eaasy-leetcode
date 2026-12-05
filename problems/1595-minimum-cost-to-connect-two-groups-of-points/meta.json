@@ -1,0 +1,42 @@
+{
+  "id": 1595,
+  "slug": "minimum-cost-to-connect-two-groups-of-points",
+  "title": "Minimum Cost to Connect Two Groups of Points",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "matrix",
+    "bitmask",
+    "bipartite-graph",
+    "successive-shortest-path-algorithm",
+    "matching-graph",
+    "minimum-cost-flow",
+    "flow-network"
+  ],
+  "patterns": [
+    "bitmask-dp-over-the-smaller-group",
+    "cheapest-edge-for-leftovers"
+  ],
+  "signature": {
+    "name": "connectTwoGroups",
+    "params": [
+      {
+        "name": "cost",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_dp_then_leftovers",
+      "name": "Give each point of group 1 one edge, tracking which points of group 2 are covered (bitmask); at the end connect every uncovered group-2 point by its cheapest edge",
+      "time": "O(m * n * 2^n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

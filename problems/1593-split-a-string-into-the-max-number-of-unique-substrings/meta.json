@@ -1,0 +1,34 @@
+{
+  "id": 1593,
+  "slug": "split-a-string-into-the-max-number-of-unique-substrings",
+  "title": "Split a String Into the Max Number of Unique Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking-with-a-used-set"
+  ],
+  "signature": {
+    "name": "maxUniqueSplit",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtrack_cuts",
+      "name": "Try every next piece starting at the current position, skip pieces already used, and recurse; stop early when even all remaining single letters cannot beat the best",
+      "time": "O(2^n * n) worst case",
+      "space": "O(n)"
+    }
+  ]
+}

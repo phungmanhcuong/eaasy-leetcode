@@ -1,0 +1,34 @@
+{
+  "id": 1598,
+  "slug": "crawler-log-folder",
+  "title": "Crawler Log Folder",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "depth-counter"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "logs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "track_depth",
+      "name": "Keep the folder depth: '../' goes up one (not above the main folder), './' stays, anything else goes down one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

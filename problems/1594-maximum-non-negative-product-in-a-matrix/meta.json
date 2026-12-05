@@ -1,0 +1,34 @@
+{
+  "id": 1594,
+  "slug": "maximum-non-negative-product-in-a-matrix",
+  "title": "Maximum Non Negative Product in a Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "keep-max-and-min-products"
+  ],
+  "signature": {
+    "name": "maxProductPath",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_min_grid",
+      "name": "For each cell keep the largest and the smallest product of a path reaching it; a negative number swaps their roles",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

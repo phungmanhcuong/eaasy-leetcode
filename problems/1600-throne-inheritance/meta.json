@@ -1,0 +1,76 @@
+{
+  "id": 1600,
+  "slug": "throne-inheritance",
+  "title": "Throne Inheritance",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "design"
+  ],
+  "patterns": [
+    "family-tree-preorder",
+    "design"
+  ],
+  "signature": {
+    "classname": "ThroneInheritance",
+    "constructor": {
+      "params": [
+        {
+          "type": "string",
+          "name": "kingName"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "parentName"
+          },
+          {
+            "type": "string",
+            "name": "childName"
+          }
+        ],
+        "name": "birth",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "name"
+          }
+        ],
+        "name": "death",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "list<string>"
+        },
+        "name": "getInheritanceOrder"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "tree_preorder",
+      "name": "Keep each person's children in birth order and a set of the dead; the inheritance order is a pre-order walk from the king that skips the dead",
+      "time": "O(1) birth and death, O(n) for the order",
+      "space": "O(n)"
+    }
+  ]
+}

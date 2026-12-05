@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1224 problems solved.
+1230 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1230,3 +1230,9 @@
 | 1590 | [Make Sum Divisible by P](../problems/1590-make-sum-divisible-by-p/README.md) | Medium | We must remove a subarray whose sum has the same remainder as the total; with prefix sums mod p, remember the last index of each remainder and look up the one we need | local tests only |
 | 1591 | [Strange Printer II](../problems/1591-strange-printer-ii/README.md) | Hard | Each colour was printed as its bounding rectangle; any other colour seen inside that rectangle was printed later; the grid is printable when this 'must come before' graph has no cycle | local tests only |
 | 1592 | [Rearrange Spaces Between Words](../problems/1592-rearrange-spaces-between-words/README.md) | Easy | Count spaces and words; put spaces / (words - 1) between each pair of words and the rest at the end | local tests only |
+| 1593 | [Split a String Into the Max Number of Unique Substrings](../problems/1593-split-a-string-into-the-max-number-of-unique-substrings/README.md) | Medium | Try every next piece starting at the current position, skip pieces already used, and recurse; stop early when even all remaining single letters cannot beat the best | local tests only |
+| 1594 | [Maximum Non Negative Product in a Matrix](../problems/1594-maximum-non-negative-product-in-a-matrix/README.md) | Medium | For each cell keep the largest and the smallest product of a path reaching it; a negative number swaps their roles | local tests only |
+| 1595 | [Minimum Cost to Connect Two Groups of Points](../problems/1595-minimum-cost-to-connect-two-groups-of-points/README.md) | Hard | Give each point of group 1 one edge, tracking which points of group 2 are covered (bitmask); at the end connect every uncovered group-2 point by its cheapest edge | local tests only |
+| 1598 | [Crawler Log Folder](../problems/1598-crawler-log-folder/README.md) | Easy | Keep the folder depth: '../' goes up one (not above the main folder), './' stays, anything else goes down one | local tests only |
+| 1599 | [Maximum Profit of Operating a Centennial Wheel](../problems/1599-maximum-profit-of-operating-a-centennial-wheel/README.md) | Medium | Rotate step by step while people are waiting or still arriving; board up to 4 each time, track the profit and remember the rotation where it was highest | local tests only |
+| 1600 | [Throne Inheritance](../problems/1600-throne-inheritance/README.md) | Medium | Keep each person's children in birth order and a set of the dead; the inheritance order is a pre-order walk from the king that skips the dead | local tests only |

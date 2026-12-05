@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["ThroneInheritance", "birth", "birth", "birth", "birth", "birth", "birth", "getInheritanceOrder", "death", "getInheritanceOrder"],
+     "args": [["king"], ["king", "andy"], ["king", "bob"], ["king", "catherine"], ["andy", "matthew"], ["bob", "alex"], ["bob", "asha"], [], ["bob"], []],
+     "expected": [null, null, null, null, null, null, null, ["king", "andy", "matthew", "bob", "alex", "asha", "catherine"], null, ["king", "andy", "matthew", "alex", "asha", "catherine"]]},
+    {"name": "the king dies",
+     "ops": ["ThroneInheritance", "birth", "death", "getInheritanceOrder"],
+     "args": [["k"], ["k", "a"], ["k"], []],
+     "expected": [null, null, null, ["a"]]}
+  ]
+}
