@@ -1,0 +1,39 @@
+{
+  "id": 952,
+  "slug": "largest-component-size-by-common-factor",
+  "title": "Largest Component Size by Common Factor",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "union-find",
+    "number-theory",
+    "prime-factorization"
+  ],
+  "patterns": [
+    "union-find-through-prime-factors",
+    "connect-via-shared-attribute-nodes",
+    "factorisation"
+  ],
+  "signature": {
+    "name": "largestComponentSize",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_with_prime_factors",
+      "name": "Union every number with each of its prime factors; the largest group of numbers sharing a root is the answer",
+      "time": "O(n * sqrt(V) * alpha)",
+      "space": "O(V)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 959,
+  "slug": "regions-cut-by-slashes",
+  "title": "Regions Cut By Slashes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix",
+    "planar-graph"
+  ],
+  "patterns": [
+    "subdivide-cells-then-union-find",
+    "upscale-grid-then-flood-fill",
+    "planar-regions"
+  ],
+  "signature": {
+    "name": "regionsBySlashes",
+    "params": [
+      {
+        "name": "grid",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_triangles_union_find",
+      "name": "Split every cell into four triangles; union them according to the character, and with the neighbouring cells; count components",
+      "time": "O(n^2 * alpha)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "upscale_and_flood_fill",
+      "name": "Draw each cell as 3 x 3 pixels with the slash as a wall, then count connected regions of free pixels",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

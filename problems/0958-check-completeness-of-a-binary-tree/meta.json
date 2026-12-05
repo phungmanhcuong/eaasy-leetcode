@@ -1,0 +1,42 @@
+{
+  "id": 958,
+  "slug": "check-completeness-of-a-binary-tree",
+  "title": "Check Completeness of a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "level-order-with-nulls",
+    "no-node-after-a-gap",
+    "heap-index-check"
+  ],
+  "signature": {
+    "name": "isCompleteTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_until_gap",
+      "name": "Level order including missing children: once a gap is seen, no further node may appear",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "heap_indices",
+      "name": "Number the nodes like a heap (children 2i and 2i + 1); the tree is complete iff the largest index equals the node count",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

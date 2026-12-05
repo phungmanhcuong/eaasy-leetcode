@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          " /",
+          "/ "
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          " /",
+          "  "
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          "/\\",
+          "\\/"
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "one empty cell",
+      "args": [
+        [
+          " "
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "one slash",
+      "args": [
+        [
+          "/"
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "one backslash",
+      "args": [
+        [
+          "\\"
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "a diamond",
+      "args": [
+        [
+          "\\/",
+          "/\\"
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "parallel slashes",
+      "args": [
+        [
+          "//",
+          "/ "
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "three by three",
+      "args": [
+        [
+          " / ",
+          "/ \\",
+          "\\ /"
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "all backslashes",
+      "args": [
+        [
+          "\\\\",
+          "\\\\"
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

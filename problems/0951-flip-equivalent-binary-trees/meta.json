@@ -1,0 +1,46 @@
+{
+  "id": 951,
+  "slug": "flip-equivalent-binary-trees",
+  "title": "Flip Equivalent Binary Trees",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "simultaneous-tree-recursion",
+    "two-way-child-matching",
+    "canonical-form"
+  ],
+  "signature": {
+    "name": "flipEquiv",
+    "params": [
+      {
+        "name": "root1",
+        "type": "TreeNode"
+      },
+      {
+        "name": "root2",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_match",
+      "name": "Recurse on both trees: the children match either straight or crossed",
+      "time": "O(min(n1, n2))",
+      "space": "O(h)"
+    },
+    {
+      "file": "canonical_order",
+      "name": "Bring both trees into a canonical shape (smaller child value first) and compare their traversals",
+      "time": "O(n1 + n2)",
+      "space": "O(n1 + n2)"
+    }
+  ]
+}

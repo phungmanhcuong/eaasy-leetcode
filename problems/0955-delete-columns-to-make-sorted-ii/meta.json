@@ -1,0 +1,36 @@
+{
+  "id": 955,
+  "slug": "delete-columns-to-make-sorted-ii",
+  "title": "Delete Columns to Make Sorted II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-column-by-column",
+    "track-resolved-neighbour-pairs",
+    "lexicographic-order-of-rows"
+  ],
+  "signature": {
+    "name": "minDeletionSize",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_with_resolved_pairs",
+      "name": "Scan the columns left to right; keep a column unless it breaks a pair of adjacent rows that is still tied",
+      "time": "O(rows * columns)",
+      "space": "O(rows)"
+    }
+  ]
+}

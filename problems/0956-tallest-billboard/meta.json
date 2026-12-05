@@ -1,0 +1,38 @@
+{
+  "id": 956,
+  "slug": "tallest-billboard",
+  "title": "Tallest Billboard",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "meet-in-the-middle",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "dp-on-difference-of-two-sums",
+    "three-way-choice-per-item",
+    "knapsack-variant"
+  ],
+  "signature": {
+    "name": "tallestBillboard",
+    "params": [
+      {
+        "name": "rods",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_difference",
+      "name": "DP keyed by the height difference of the two supports, storing the tallest shorter support",
+      "time": "O(n * S)",
+      "space": "O(S)"
+    }
+  ]
+}

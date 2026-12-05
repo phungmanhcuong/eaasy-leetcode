@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5, 6]], "expected": true},
+    {"name": "example 2: a gap in the last level", "args": [[1, 2, 3, 4, 5, null, 7]], "expected": false},
+    {"name": "one node", "args": [[1]], "expected": true},
+    {"name": "only a right child", "args": [[1, null, 2]], "expected": false},
+    {"name": "only a left child", "args": [[1, 2]], "expected": true},
+    {"name": "perfect tree", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": true},
+    {"name": "a level not full but a deeper level exists", "args": [[1, 2, 3, 4, null, null, null, 5]], "expected": false},
+    {"name": "deeper on the right", "args": [[1, 2, 3, null, null, 6, 7]], "expected": false},
+    {"name": "last level starts but leaves a hole", "args": [[1, 2, 3, 4, 5, 6, 7, 8, null, 10]], "expected": false},
+    {"name": "last level filled from the left", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9]], "expected": true}
+  ]
+}

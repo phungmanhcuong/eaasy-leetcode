@@ -36,9 +36,9 @@ simulation follows the *only* possible schedule.
 **O(1) extra space.** The prefix of `pushed` already consumed can store the stack itself (the write index
 never passes the read index): the same trick as in-place stack simulations for strings (1047, 844).
 
-**Background fact.** The pop orders obtainable from pushing `1 … n` are exactly the **231-avoiding**
-permutations... equivalently those with no `i < j < k` with `popped` containing the pattern "largest,
-smallest, middle" of three pushed positions (`3 1 2` in the test cases); there are Catalan(n) of them.
+**Background fact.** The pop orders obtainable from pushing `1 … n` are exactly the permutations that avoid
+the pattern 3-1-2: no three pops `a, b, c` in this order with `b < c < a` (the test case `3 1 2`). There are
+Catalan(n) of them.
 
 ## Approaches
 

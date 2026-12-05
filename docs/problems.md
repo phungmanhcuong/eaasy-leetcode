@@ -2,7 +2,7 @@
 
 # Problems by number
 
-761 problems solved.
+771 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -767,3 +767,13 @@
 | 948 | [Bag of Tokens](../problems/0948-bag-of-tokens/README.md) | Medium | Sort; spend power on the cheapest token for a point, and when stuck trade a point for the most expensive token | local tests only |
 | 949 | [Largest Time for Given Digits](../problems/0949-largest-time-for-given-digits/README.md) | Medium | Try the 24 orders of the digits; keep the largest valid time; Walk the clock down from 23:59 and return the first time whose digits are the given ones | local tests only |
 | 950 | [Reveal Cards In Increasing Order](../problems/0950-reveal-cards-in-increasing-order/README.md) | Medium | Run the reveal process on a queue of positions and hand out the sorted cards in the order the positions are revealed; Undo the process from the largest card: rotate the bottom card to the top, then put the next card on top | local tests only |
+| 951 | [Flip Equivalent Binary Trees](../problems/0951-flip-equivalent-binary-trees/README.md) | Medium | Recurse on both trees: the children match either straight or crossed; Bring both trees into a canonical shape (smaller child value first) and compare their traversals | local tests only |
+| 952 | [Largest Component Size by Common Factor](../problems/0952-largest-component-size-by-common-factor/README.md) | Hard | Union every number with each of its prime factors; the largest group of numbers sharing a root is the answer | local tests only |
+| 953 | [Verifying an Alien Dictionary](../problems/0953-verifying-an-alien-dictionary/README.md) | Easy | Map each letter to its rank; every adjacent pair of words must be in order (first differing letter, or prefix rule); Translate every word into its list of ranks and let the built-in comparison check the order | local tests only |
+| 954 | [Array of Doubled Pairs](../problems/0954-array-of-doubled-pairs/README.md) | Medium | Process the values in order of absolute value; every remaining x must be paired with a 2x | local tests only |
+| 955 | [Delete Columns to Make Sorted II](../problems/0955-delete-columns-to-make-sorted-ii/README.md) | Medium | Scan the columns left to right; keep a column unless it breaks a pair of adjacent rows that is still tied | local tests only |
+| 956 | [Tallest Billboard](../problems/0956-tallest-billboard/README.md) | Hard | DP keyed by the height difference of the two supports, storing the tallest shorter support | local tests only |
+| 957 | [Prison Cells After N Days](../problems/0957-prison-cells-after-n-days/README.md) | Medium | Simulate day by day, remembering when each state was seen; once a state repeats, skip whole cycles; Use the known period: simulate only (n - 1) mod 14 + 1 days | local tests only |
+| 958 | [Check Completeness of a Binary Tree](../problems/0958-check-completeness-of-a-binary-tree/README.md) | Medium | Level order including missing children: once a gap is seen, no further node may appear; Number the nodes like a heap (children 2i and 2i + 1); the tree is complete iff the largest index equals the node count | local tests only |
+| 959 | [Regions Cut By Slashes](../problems/0959-regions-cut-by-slashes/README.md) | Medium | Split every cell into four triangles; union them according to the character, and with the neighbouring cells; count components; Draw each cell as 3 x 3 pixels with the slash as a wall, then count connected regions of free pixels | local tests only |
+| 960 | [Delete Columns to Make Sorted III](../problems/0960-delete-columns-to-make-sorted-iii/README.md) | Hard | Longest chain of columns such that every row is non-decreasing along the chain; delete the rest | local tests only |

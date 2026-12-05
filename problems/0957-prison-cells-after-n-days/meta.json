@@ -1,0 +1,48 @@
+{
+  "id": 957,
+  "slug": "prison-cells-after-n-days",
+  "title": "Prison Cells After N Days",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "bit-manipulation",
+    "floyds-cycle-finding-algorithm"
+  ],
+  "patterns": [
+    "cycle-detection-in-a-finite-state-machine",
+    "fast-forward-by-period",
+    "simulation"
+  ],
+  "signature": {
+    "name": "prisonAfterNDays",
+    "params": [
+      {
+        "name": "cells",
+        "type": "integer[]"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "detect_cycle",
+      "name": "Simulate day by day, remembering when each state was seen; once a state repeats, skip whole cycles",
+      "time": "O(states) = O(2^6 * 8)",
+      "space": "O(states)"
+    },
+    {
+      "file": "period_fourteen",
+      "name": "Use the known period: simulate only (n - 1) mod 14 + 1 days",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

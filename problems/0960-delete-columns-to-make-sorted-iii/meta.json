@@ -1,0 +1,36 @@
+{
+  "id": 960,
+  "slug": "delete-columns-to-make-sorted-iii",
+  "title": "Delete Columns to Make Sorted III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "longest-increasing-subsequence-over-columns",
+    "all-rows-must-agree",
+    "quadratic-dp"
+  ],
+  "signature": {
+    "name": "minDeletionSize",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lis_over_columns",
+      "name": "Longest chain of columns such that every row is non-decreasing along the chain; delete the rest",
+      "time": "O(m^2 * n)",
+      "space": "O(m)"
+    }
+  ]
+}

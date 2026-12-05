@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          "babca",
+          "bbazb"
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          "edcba"
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          "ghi",
+          "def",
+          "abc"
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "one column",
+      "args": [
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "equal letters are allowed",
+      "args": [
+        [
+          "aaa",
+          "aaa"
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "rows disagree",
+      "args": [
+        [
+          "ab",
+          "ba"
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "the best chain skips columns",
+      "args": [
+        [
+          "azbc",
+          "aybd"
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "name": "single row LIS",
+      "args": [
+        [
+          "abcabc"
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "three rows",
+      "args": [
+        [
+          "bca",
+          "aab",
+          "abc"
+        ]
+      ],
+      "expected": 1
+    }
+  ]
+}

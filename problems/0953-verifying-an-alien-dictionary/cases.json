@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["hello", "leetcode"], "hlabcdefgijkmnopqrstuvwxyz"], "expected": true},
+    {"name": "example 2", "args": [["word", "world", "row"], "worldabcefghijkmnpqstuvxyz"], "expected": false},
+    {"name": "example 3: a longer word before its prefix", "args": [["apple", "app"], "abcdefghijklmnopqrstuvwxyz"], "expected": false},
+    {"name": "prefix first is fine", "args": [["app", "apple"], "abcdefghijklmnopqrstuvwxyz"], "expected": true},
+    {"name": "one word", "args": [["z"], "abcdefghijklmnopqrstuvwxyz"], "expected": true},
+    {"name": "equal words", "args": [["aa", "aa"], "abcdefghijklmnopqrstuvwxyz"], "expected": true},
+    {"name": "reversed alphabet", "args": [["z", "y", "a"], "zyxwvutsrqponmlkjihgfedcba"], "expected": true},
+    {"name": "only the last pair is wrong", "args": [["a", "b", "a"], "abcdefghijklmnopqrstuvwxyz"], "expected": false},
+    {"name": "decided at the second letter", "args": [["kuvp", "q"], "ngxlkthsjuoqcpavbfdermiywz"], "expected": true}
+  ]
+}

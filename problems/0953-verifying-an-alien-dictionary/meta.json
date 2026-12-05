@@ -1,0 +1,46 @@
+{
+  "id": 953,
+  "slug": "verifying-an-alien-dictionary",
+  "title": "Verifying an Alien Dictionary",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "custom-alphabet-rank",
+    "compare-adjacent-pairs",
+    "lexicographic-comparison"
+  ],
+  "signature": {
+    "name": "isAlienSorted",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "name": "order",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_neighbours",
+      "name": "Map each letter to its rank; every adjacent pair of words must be in order (first differing letter, or prefix rule)",
+      "time": "O(total letters)",
+      "space": "O(1)"
+    },
+    {
+      "file": "translate_and_compare",
+      "name": "Translate every word into its list of ranks and let the built-in comparison check the order",
+      "time": "O(total letters)",
+      "space": "O(total letters)"
+    }
+  ]
+}
