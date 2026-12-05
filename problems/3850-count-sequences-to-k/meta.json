@@ -1,0 +1,40 @@
+{
+  "id": 3850,
+  "slug": "count-sequences-to-k",
+  "title": "Count Sequences to K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "memoization",
+    "number-theory"
+  ],
+  "patterns": [
+    "dp-over-prime-exponents"
+  ],
+  "signature": {
+    "name": "countSequences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "exponent_states",
+      "name": "Every number is at most 6, so the value is always 2^a * 3^b * 5^c; count the ways to reach each (a, b, c) one number at a time (multiply adds the number's exponents, divide subtracts them, skip keeps them), then read the count at k's exponents",
+      "time": "O(n * states)",
+      "space": "O(states)"
+    }
+  ]
+}

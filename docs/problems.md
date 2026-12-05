@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2928 problems solved.
+2936 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2934,3 +2934,11 @@
 | 3847 | [Find the Score Difference in a Game](../problems/3847-find-the-score-difference-in-a-game/README.md) | Medium | Track who is active; before each game, swap on an odd score and swap again on every 6th game; add the score to the active player | local tests only |
 | 3848 | [Check Digitorial Permutation](../problems/3848-check-digitorial-permutation/README.md) | Medium | The sum of digit factorials is the same for every reordering of n; so compute it once and check whether it uses exactly the same digits as n | local tests only |
 | 3849 | [Maximum Bitwise XOR After Rearrangement](../problems/3849-maximum-bitwise-xor-after-rearrangement/README.md) | Medium | Count the ones and zeros of t; going from the left, give each position the bit that makes the XOR 1 (the opposite of s's bit) while any is left, otherwise the other bit | local tests only |
+| 3850 | [Count Sequences to K](../problems/3850-count-sequences-to-k/README.md) | Hard | Every number is at most 6, so the value is always 2^a * 3^b * 5^c; count the ways to reach each (a, b, c) one number at a time (multiply adds the number's exponents, divide subtracts them, skip keeps them), then read the count at k's exponents | local tests only |
+| 3852 | [Smallest Pair With Different Frequencies](../problems/3852-smallest-pair-with-different-frequencies/README.md) | Easy | Count each value; take the distinct values in increasing order and, for the smallest x that has a larger value with a different count, return the first such y | local tests only |
+| 3853 | [Merge Close Characters](../problems/3853-merge-close-characters/README.md) | Medium | The string is short, so repeat: find the close equal pair with the smallest left index (then smallest right index), delete its right character, until no pair is left | local tests only |
+| 3854 | [Minimum Operations to Make Array Parity Alternating](../problems/3854-minimum-operations-to-make-array-parity-alternating/README.md) | Medium | Only two parity patterns exist; each number with the wrong parity costs exactly 1 (move it up or down), so pick the pattern(s) with fewer wrong numbers; to shrink max - min, sort the numbers that must move and try every split where the smaller ones go up and the larger ones go down | local tests only |
+| 3855 | [Sum of K-Digit Numbers in a Range](../problems/3855-sum-of-k-digit-numbers-in-a-range/README.md) | Hard | Each of the k positions holds every allowed digit equally often (m^(k-1) times each, with m allowed digits); so the total is (digit sum) * m^(k-1) * 111...1 (k ones), all mod 10^9 + 7 | local tests only |
+| 3856 | [Trim Trailing Vowels](../problems/3856-trim-trailing-vowels/README.md) | Easy | Move left from the end while the character is a vowel, and keep everything before that point | local tests only |
+| 3857 | [Minimum Cost to Split into Ones](../problems/3857-minimum-cost-to-split-into-ones/README.md) | Medium | Splitting a + b costs a * b, which is the number of pairs of ones that end up on different sides; every pair of the n ones gets separated exactly once, so the total is always n(n - 1)/2 | local tests only |
+| 3858 | [Minimum Bitwise OR From Grid](../problems/3858-minimum-bitwise-or-from-grid/README.md) | Medium | Decide bits from the highest: try to keep a bit out of the answer by forbidding it, and keep the ban only if every row still has a number that avoids all banned bits; the answer is every bit that could not be banned | local tests only |

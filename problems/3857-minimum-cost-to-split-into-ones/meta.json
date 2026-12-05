@@ -1,0 +1,33 @@
+{
+  "id": 3857,
+  "slug": "minimum-cost-to-split-into-ones",
+  "title": "Minimum Cost to Split into Ones",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "invariant"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_pairs",
+      "name": "Splitting a + b costs a * b, which is the number of pairs of ones that end up on different sides; every pair of the n ones gets separated exactly once, so the total is always n(n - 1)/2",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3854,
+  "slug": "minimum-operations-to-make-array-parity-alternating",
+  "title": "Minimum Operations to Make Array Parity Alternating",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "two-patterns-and-greedy-split"
+  ],
+  "signature": {
+    "name": "makeParityAlternating",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "patterns_and_split",
+      "name": "Only two parity patterns exist; each number with the wrong parity costs exactly 1 (move it up or down), so pick the pattern(s) with fewer wrong numbers; to shrink max - min, sort the numbers that must move and try every split where the smaller ones go up and the larger ones go down",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 3855,
+  "slug": "sum-of-k-digit-numbers-in-a-range",
+  "title": "Sum of K-Digit Numbers in a Range",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "divide-and-conquer",
+    "combinatorics",
+    "number-theory"
+  ],
+  "patterns": [
+    "contribution-counting"
+  ],
+  "signature": {
+    "name": "sumOfNumbers",
+    "params": [
+      {
+        "name": "l",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_position_sum",
+      "name": "Each of the k positions holds every allowed digit equally often (m^(k-1) times each, with m allowed digits); so the total is (digit sum) * m^(k-1) * 111...1 (k ones), all mod 10^9 + 7",
+      "time": "O(log k)",
+      "space": "O(1)"
+    }
+  ]
+}

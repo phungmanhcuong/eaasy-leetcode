@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abca", 3], "expected": "abc"},
+    {"name": "example 2", "args": ["aabca", 2], "expected": "abca"},
+    {"name": "example 3", "args": ["yybyzybz", 2], "expected": "ybzybz"},
+    {"name": "nothing close", "args": ["abab", 1], "expected": "abab"}
+  ]
+}

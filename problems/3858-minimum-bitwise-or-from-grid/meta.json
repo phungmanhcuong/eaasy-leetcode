@@ -1,0 +1,35 @@
+{
+  "id": 3858,
+  "slug": "minimum-bitwise-or-from-grid",
+  "title": "Minimum Bitwise OR From Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation",
+    "matrix"
+  ],
+  "patterns": [
+    "greedy-bit-by-bit"
+  ],
+  "signature": {
+    "name": "minimumOR",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "forbid_bits_from_top",
+      "name": "Decide bits from the highest: try to keep a bit out of the answer by forbidding it, and keep the ban only if every row still has a number that avoids all banned bits; the answer is every bit that could not be banned",
+      "time": "O(17 * m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

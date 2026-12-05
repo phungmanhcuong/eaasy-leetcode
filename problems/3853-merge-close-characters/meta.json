@@ -1,0 +1,38 @@
+{
+  "id": 3853,
+  "slug": "merge-close-characters",
+  "title": "Merge Close Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "mergeCharacters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_step_by_step",
+      "name": "The string is short, so repeat: find the close equal pair with the smallest left index (then smallest right index), delete its right character, until no pair is left",
+      "time": "O(n^2 * k)",
+      "space": "O(n)"
+    }
+  ]
+}

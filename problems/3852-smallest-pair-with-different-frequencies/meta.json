@@ -1,0 +1,34 @@
+{
+  "id": 3852,
+  "slug": "smallest-pair-with-different-frequencies",
+  "title": "Smallest Pair With Different Frequencies",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-scan"
+  ],
+  "signature": {
+    "name": "minDistinctFreqPair",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_pair",
+      "name": "Count each value; take the distinct values in increasing order and, for the smallest x that has a larger value with a different count, return the first such y",
+      "time": "O(n + V^2)",
+      "space": "O(V)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 3856,
+  "slug": "trim-trailing-vowels",
+  "title": "Trim Trailing Vowels",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "scan-from-the-right"
+  ],
+  "signature": {
+    "name": "trimTrailingVowels",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_trailing",
+      "name": "Move left from the end while the character is a vowel, and keep everything before that point",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
