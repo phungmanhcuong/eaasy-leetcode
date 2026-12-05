@@ -1,0 +1,75 @@
+{
+  "id": 528,
+  "slug": "random-pick-with-weight",
+  "title": "Random Pick with Weight",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "prefix-sum",
+    "randomized"
+  ],
+  "patterns": [
+    "weighted-random-choice",
+    "prefix-sum-binary-search",
+    "inverse-transform-sampling",
+    "design"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "name": "w",
+          "type": "integer[]"
+        },
+        {
+          "name": "wSize",
+          "type": "integer",
+          "lang": "c",
+          "value": "size_1"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "pickIndex",
+        "params": [],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_binary_search",
+      "name": "Prefix sums of the weights; binary search for a random point in the total",
+      "time": "O(n) to build, O(log n) per pick",
+      "space": "O(n)"
+    },
+    {
+      "file": "prefix_linear_scan",
+      "name": "The same prefix sums, located by a linear scan",
+      "time": "O(n) per pick",
+      "space": "O(n)"
+    }
+  ]
+}

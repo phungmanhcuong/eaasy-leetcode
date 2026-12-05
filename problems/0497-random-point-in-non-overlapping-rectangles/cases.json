@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1, two rectangles", "args": [[[-2, -2, 1, 1], [2, 2, 4, 6]]], "expected": "uniform"},
+    {"name": "one rectangle with few points", "args": [[[0, 0, 1, 1]]], "expected": "uniform"},
+    {"name": "a single point", "args": [[[5, 5, 5, 5]]], "expected": "uniform"},
+    {"name": "a segment and a square: weights are point counts, not areas", "args": [[[0, 0, 0, 3], [2, 0, 3, 1]]], "expected": "uniform"},
+    {"name": "three rectangles of different sizes", "args": [[[0, 0, 1, 2], [3, 0, 5, 1], [7, 7, 8, 8]]], "expected": "uniform"},
+    {"name": "negative and large coordinates", "args": [[[-1000000000, -1000000000, -999999999, -999999999], [999999998, 999999998, 1000000000, 1000000000]]], "expected": "uniform"}
+  ]
+}

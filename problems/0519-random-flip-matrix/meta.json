@@ -1,0 +1,79 @@
+{
+  "id": 519,
+  "slug": "random-flip-matrix",
+  "title": "Random Flip Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "reservoir-sampling",
+    "randomized"
+  ],
+  "patterns": [
+    "fisher-yates-on-a-virtual-array",
+    "hash-map-as-sparse-array",
+    "sampling-without-replacement",
+    "design"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "name": "m",
+          "type": "integer"
+        },
+        {
+          "name": "n",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "flip",
+        "params": [],
+        "return": {
+          "type": "integer[]"
+        }
+      },
+      {
+        "name": "reset",
+        "params": [],
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "virtual_swap_map",
+      "name": "Partial Fisher-Yates over the cell indices, with a hash map standing in for the array",
+      "time": "O(1) per flip",
+      "space": "O(number of flips)"
+    },
+    {
+      "file": "rejection_with_set",
+      "name": "Draw random cells until one is found that has not been flipped",
+      "time": "O(1) expected while few cells are flipped; grows as the matrix fills",
+      "space": "O(number of flips)"
+    }
+  ]
+}

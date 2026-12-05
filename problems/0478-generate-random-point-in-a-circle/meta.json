@@ -1,0 +1,76 @@
+{
+  "id": 478,
+  "slug": "generate-random-point-in-a-circle",
+  "title": "Generate Random Point in a Circle",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "geometry",
+    "rejection-sampling",
+    "randomized"
+  ],
+  "patterns": [
+    "rejection-sampling",
+    "polar-coordinates-with-square-root",
+    "uniform-random",
+    "geometry"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "name": "radius",
+          "type": "double"
+        },
+        {
+          "name": "x_center",
+          "type": "double"
+        },
+        {
+          "name": "y_center",
+          "type": "double"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "randPoint",
+        "params": [],
+        "return": {
+          "type": "double[]"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "rejection_in_square",
+      "name": "Draw points in the bounding square until one falls inside the circle",
+      "time": "O(1) expected (1.27 attempts)",
+      "space": "O(1)"
+    },
+    {
+      "file": "polar_sqrt",
+      "name": "Polar coordinates: a uniform angle and radius = R * sqrt(uniform)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

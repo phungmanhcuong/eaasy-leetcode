@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "uniform over 1..10, first run", "args": [100000], "expected": "uniform"},
+    {"name": "uniform over 1..10, second run", "args": [100000], "expected": "uniform"},
+    {"name": "uniform over 1..10, third run", "args": [100000], "expected": "uniform"}
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-455 problems solved.
+460 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -375,12 +375,14 @@
 | 466 | [Count The Repetitions](../problems/0466-count-the-repetitions/README.md) | Hard | Simulate copies of s1, remember the position in s2 after each; fast-forward once a position repeats; Scan all n1 copies of s1 character by character | local tests only |
 | 467 | [Unique Substrings in Wraparound String](../problems/0467-unique-substrings-in-wraparound-string/README.md) | Medium | For each letter keep the longest consecutive run that ends with it; the answer is the sum; Collect every valid substring in a set | local tests only |
 | 468 | [Validate IP Address](../problems/0468-validate-ip-address/README.md) | Medium | Split on the separator and validate every part against the rules | local tests only |
+| 470 | [Implement Rand10() Using Rand7()](../problems/0470-implement-rand10-using-rand7/README.md) | Medium | Two draws give a uniform number in 1..49; accept 1..40, otherwise draw again; The same, but a rejected value is reused as part of the next attempt | local tests only |
 | 472 | [Concatenated Words](../problems/0472-concatenated-words/README.md) | Hard | Sort by length; test each word with word-break DP against the shorter words; Depth-first search with a memo per start position; the dictionary is all words | local tests only |
 | 473 | [Matchsticks to Square](../problems/0473-matchsticks-to-square/README.md) | Medium | Backtracking: put each stick (longest first) on one of the four sides; Bitmask DP: fill the sides one after the other; a state is the set of used sticks | local tests only |
 | 474 | [Ones and Zeroes](../problems/0474-ones-and-zeroes/README.md) | Medium | 0/1 knapsack with two capacities: zeros and ones | local tests only |
 | 475 | [Heaters](../problems/0475-heaters/README.md) | Medium | Sort the heaters; for each house binary search the nearest heater; Sort both; advance the heater pointer while the next heater is at least as close | local tests only |
 | 476 | [Number Complement](../problems/0476-number-complement/README.md) | Easy | XOR with a mask of ones as wide as the number; Rebuild the number, writing the opposite of every bit | local tests only |
 | 477 | [Total Hamming Distance](../problems/0477-total-hamming-distance/README.md) | Medium | For each bit position: (numbers with a 1) * (numbers with a 0) pairs differ there; XOR every pair and count the bits | local tests only |
+| 478 | [Generate Random Point in a Circle](../problems/0478-generate-random-point-in-a-circle/README.md) | Medium | Draw points in the bounding square until one falls inside the circle; Polar coordinates: a uniform angle and radius = R * sqrt(uniform) | local tests only |
 | 479 | [Largest Palindrome Product](../problems/0479-largest-palindrome-product/README.md) | Hard | Write the factors as 10^n - x and 10^n - y; search x + y upwards and test a discriminant; Build palindromes from the largest left half down and look for an n-digit divisor | local tests only |
 | 480 | [Sliding Window Median](../problems/0480-sliding-window-median/README.md) | Hard | Two heaps as in problem 295, with deletions postponed until an element reaches a top; Keep the window as a sorted array: binary search to insert and remove | local tests only |
 | 481 | [Magical String](../problems/0481-magical-string/README.md) | Medium | Generate the string with a read pointer that says how long each group is | local tests only |
@@ -395,6 +397,7 @@
 | 494 | [Target Sum](../problems/0494-target-sum/README.md) | Medium | Reduce to counting subsets with a fixed sum, then a 0/1 knapsack count; DP over the numbers with a map from running total to number of ways | local tests only |
 | 495 | [Teemo Attacking](../problems/0495-teemo-attacking/README.md) | Easy | Each attack adds min(duration, gap to the next attack); Keep the time until which the poison lasts; add only the part beyond it | local tests only |
 | 496 | [Next Greater Element I](../problems/0496-next-greater-element-i/README.md) | Easy | One pass over nums2 with a decreasing stack; a map from value to its next greater value; For each query, find it in nums2 and scan to the right | local tests only |
+| 497 | [Random Point in Non-overlapping Rectangles](../problems/0497-random-point-in-non-overlapping-rectangles/README.md) | Medium | Prefix sums of the number of integer points per rectangle; binary search a random point index; Weighted reservoir sampling over the rectangles on every pick | local tests only |
 | 498 | [Diagonal Traverse](../problems/0498-diagonal-traverse/README.md) | Medium | Walk cell by cell, bouncing off the borders; For each diagonal r + c = d, list its cells and reverse every other one | local tests only |
 | 500 | [Keyboard Row](../problems/0500-keyboard-row/README.md) | Easy | Map every letter to its keyboard row; a word passes if all its letters have the same row; A word passes if its set of letters is a subset of one row | local tests only |
 | 501 | [Find Mode in Binary Search Tree](../problems/0501-find-mode-in-binary-search-tree/README.md) | Easy | Inorder traversal: equal values are adjacent; track the current streak and the best one; Count every value in a hash map | local tests only |
@@ -411,6 +414,7 @@
 | 516 | [Longest Palindromic Subsequence](../problems/0516-longest-palindromic-subsequence/README.md) | Medium | Interval DP: match the two ends or drop one of them; Longest common subsequence of the string and its reverse | local tests only |
 | 517 | [Super Washing Machines](../problems/0517-super-washing-machines/README.md) | Hard | Answer = max over machines of max(|flow across the boundary|, surplus of the machine) | local tests only |
 | 518 | [Coin Change II](../problems/0518-coin-change-ii/README.md) | Medium | DP with the coins in the outer loop: each combination is counted once; Recursion on (coin index, remaining amount): use this coin again or move to the next | local tests only |
+| 519 | [Random Flip Matrix](../problems/0519-random-flip-matrix/README.md) | Medium | Partial Fisher-Yates over the cell indices, with a hash map standing in for the array; Draw random cells until one is found that has not been flipped | local tests only |
 | 520 | [Detect Capital](../problems/0520-detect-capital/README.md) | Easy | Count the capitals: none, all, or exactly one at the front; Compare the word with its three allowed forms | local tests only |
 | 521 | [Longest Uncommon Subsequence I](../problems/0521-longest-uncommon-subsequence-i/README.md) | Easy | If the strings differ, the longer one itself is the answer | local tests only |
 | 522 | [Longest Uncommon Subsequence II](../problems/0522-longest-uncommon-subsequence-ii/README.md) | Medium | A string is the answer if it is not a subsequence of any other string; take the longest such | local tests only |
@@ -418,6 +422,7 @@
 | 524 | [Longest Word in Dictionary through Deleting](../problems/0524-longest-word-in-dictionary-through-deleting/README.md) | Medium | Test every dictionary word with the subsequence scan; keep the best by (length, alphabet); Sort the words by (longest first, alphabetical), return the first that is a subsequence | local tests only |
 | 525 | [Contiguous Array](../problems/0525-contiguous-array/README.md) | Medium | Running balance (+1 for 1, -1 for 0); the same balance twice bounds a balanced subarray; Check every subarray | local tests only |
 | 526 | [Beautiful Arrangement](../problems/0526-beautiful-arrangement/README.md) | Medium | Fill the positions one by one with any unused number that fits; DP over the set of used numbers: the position is the size of the set | local tests only |
+| 528 | [Random Pick with Weight](../problems/0528-random-pick-with-weight/README.md) | Medium | Prefix sums of the weights; binary search for a random point in the total; The same prefix sums, located by a linear scan | local tests only |
 | 529 | [Minesweeper](../problems/0529-minesweeper/README.md) | Medium | Depth-first reveal: a cell with adjacent mines shows the count and stops the spread; The same reveal with a queue | local tests only |
 | 530 | [Minimum Absolute Difference in BST](../problems/0530-minimum-absolute-difference-in-bst/README.md) | Easy | Inorder traversal keeping the previous value: the minimum gap is between neighbours; Collect all values, sort, compare neighbours | local tests only |
 | 532 | [K-diff Pairs in an Array](../problems/0532-k-diff-pairs-in-an-array/README.md) | Medium | Count the values; for each distinct value look up value + k (or a second copy when k = 0); Sort, then two pointers that keep a gap of k, skipping duplicates | local tests only |

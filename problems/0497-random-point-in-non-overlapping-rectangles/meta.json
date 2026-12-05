@@ -1,0 +1,77 @@
+{
+  "id": 497,
+  "slug": "random-point-in-non-overlapping-rectangles",
+  "title": "Random Point in Non-overlapping Rectangles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "reservoir-sampling",
+    "prefix-sum",
+    "ordered-set",
+    "randomized"
+  ],
+  "patterns": [
+    "weighted-random-choice",
+    "prefix-sum-binary-search",
+    "reservoir-sampling",
+    "count-lattice-points"
+  ],
+  "signature": {
+    "classname": "Solution",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "name": "rects",
+          "type": "integer[][]"
+        },
+        {
+          "type": "integer",
+          "name": "rectsSize",
+          "lang": "c",
+          "value": "size_1"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "pick",
+        "params": [],
+        "return": {
+          "type": "integer[]"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_counts_binary_search",
+      "name": "Prefix sums of the number of integer points per rectangle; binary search a random point index",
+      "time": "O(n) to build, O(log n) per pick",
+      "space": "O(n)"
+    },
+    {
+      "file": "reservoir_over_rectangles",
+      "name": "Weighted reservoir sampling over the rectangles on every pick",
+      "time": "O(n) per pick",
+      "space": "O(1) extra"
+    }
+  ]
+}

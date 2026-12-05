@@ -1,0 +1,42 @@
+{
+  "id": 470,
+  "slug": "implement-rand10-using-rand7",
+  "title": "Implement Rand10() Using Rand7()",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "rejection-sampling",
+    "randomized",
+    "probability-and-statistics"
+  ],
+  "patterns": [
+    "rejection-sampling",
+    "uniform-random",
+    "combine-two-draws"
+  ],
+  "signature": {
+    "name": "rand10",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "manual": true,
+    "typescriptCustomType": "function rand7(): number {\n    return Math.floor(Math.random() * (7)) + 1;\n}"
+  },
+  "approaches": [
+    {
+      "file": "rejection_sampling",
+      "name": "Two draws give a uniform number in 1..49; accept 1..40, otherwise draw again",
+      "time": "O(1) expected (2.45 calls of rand7)",
+      "space": "O(1)"
+    },
+    {
+      "file": "reuse_leftovers",
+      "name": "The same, but a rejected value is reused as part of the next attempt",
+      "time": "O(1) expected (about 2.19 calls of rand7)",
+      "space": "O(1)"
+    }
+  ]
+}
