@@ -1,0 +1,33 @@
+{
+  "id": 2698,
+  "slug": "find-the-punishment-number-of-an-integer",
+  "title": "Find the Punishment Number of an Integer",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking-over-splits"
+  ],
+  "signature": {
+    "name": "punishmentNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_square",
+      "name": "For each i, try every way to cut the digits of i * i into pieces and see if the pieces can add up to i; if yes, add i * i",
+      "time": "O(n * 2^d)",
+      "space": "O(d)"
+    }
+  ]
+}

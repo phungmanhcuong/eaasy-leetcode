@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2062 problems solved.
+2065 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2068,3 +2068,6 @@
 | 2684 | [Maximum Number of Moves in a Grid](../problems/2684-maximum-number-of-moves-in-a-grid/README.md) | Medium | Start with every cell of the first column reachable; go column by column, marking a cell reachable if a neighbour in the previous column (up-left, left, down-left) is reachable and smaller; the answer is the last column reached | local tests only |
 | 2685 | [Count the Number of Complete Components](../problems/2685-count-the-number-of-complete-components/README.md) | Medium | Find each connected group; it is complete when it has every possible edge: with v nodes, exactly v(v - 1) / 2 edges | local tests only |
 | 2696 | [Minimum String Length After Removing Substrings](../problems/2696-minimum-string-length-after-removing-substrings/README.md) | Easy | Push letters onto a stack; when the top and the new letter form 'AB' or 'CD', remove the top instead of pushing | local tests only |
+| 2697 | [Lexicographically Smallest Palindrome](../problems/2697-lexicographically-smallest-palindrome/README.md) | Easy | Compare the letters at both ends moving inwards; when they differ, change the larger one to the smaller one (one change per pair, and the smallest result) | local tests only |
+| 2698 | [Find the Punishment Number of an Integer](../problems/2698-find-the-punishment-number-of-an-integer/README.md) | Medium | For each i, try every way to cut the digits of i * i into pieces and see if the pieces can add up to i; if yes, add i * i | local tests only |
+| 2699 | [Modify Graph Edge Weights](../problems/2699-modify-graph-edge-weights/README.md) | Hard | First Dijkstra with every unknown edge set to 1 gives the shortest possible distances; if that is already above target, give up; a second Dijkstra fixes each unknown edge as it is first used, making it just long enough that the path through it reaches the target exactly; unused unknown edges become huge | local tests only |

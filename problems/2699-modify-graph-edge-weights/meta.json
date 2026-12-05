@@ -1,0 +1,50 @@
+{
+  "id": 2699,
+  "slug": "modify-graph-edge-weights",
+  "title": "Modify Graph Edge Weights",
+  "difficulty": "Hard",
+  "topics": [
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "two-dijkstra-runs"
+  ],
+  "signature": {
+    "name": "modifiedGraphEdges",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "source"
+      },
+      {
+        "type": "integer",
+        "name": "destination"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_runs",
+      "name": "First Dijkstra with every unknown edge set to 1 gives the shortest possible distances; if that is already above target, give up; a second Dijkstra fixes each unknown edge as it is first used, making it just long enough that the path through it reaches the target exactly; unused unknown edges become huge",
+      "time": "O(n^2 + E)",
+      "space": "O(n + E)"
+    }
+  ]
+}

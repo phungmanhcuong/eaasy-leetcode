@@ -1,0 +1,34 @@
+{
+  "id": 2697,
+  "slug": "lexicographically-smallest-palindrome",
+  "title": "Lexicographically Smallest Palindrome",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "two-pointers-from-both-ends"
+  ],
+  "signature": {
+    "name": "makeSmallestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smaller_of_pair",
+      "name": "Compare the letters at both ends moving inwards; when they differ, change the larger one to the smaller one (one change per pair, and the smallest result)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
