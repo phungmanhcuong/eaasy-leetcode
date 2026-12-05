@@ -1,0 +1,37 @@
+{
+  "id": 3336,
+  "slug": "find-the-number-of-subsequences-with-equal-gcd",
+  "title": "Find the Number of Subsequences With Equal GCD",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "dp-over-gcd-pairs"
+  ],
+  "signature": {
+    "name": "subsequencePairCount",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_gcds",
+      "name": "Go through the numbers; each one goes to the first sequence, the second, or neither; keep how many ways lead to each pair (gcd of first, gcd of second), using 0 for 'still empty'; count the pairs with equal non-zero gcds",
+      "time": "O(n * M^2 * log M)",
+      "space": "O(M^2)"
+    }
+  ]
+}

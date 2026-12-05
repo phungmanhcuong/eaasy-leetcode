@@ -1,0 +1,41 @@
+{
+  "id": 3327,
+  "slug": "check-if-dfs-strings-are-palindromes",
+  "title": "Check if DFS Strings Are Palindromes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "tree",
+    "depth-first-search",
+    "hash-function"
+  ],
+  "patterns": [
+    "euler-tour-plus-manacher"
+  ],
+  "signature": {
+    "name": "findAnswer",
+    "params": [
+      {
+        "name": "parent",
+        "type": "integer[]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "tour_and_palindromes",
+      "name": "One DFS from the root (children in increasing order) writes one long string; every subtree's string is a piece of it; Manacher's algorithm then tells for every piece whether it is a palindrome in O(1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

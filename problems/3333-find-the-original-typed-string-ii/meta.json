@@ -1,0 +1,38 @@
+{
+  "id": 3333,
+  "slug": "find-the-original-typed-string-ii",
+  "title": "Find the Original Typed String II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "total-minus-too-short"
+  ],
+  "signature": {
+    "name": "possibleStringCount",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtract_short",
+      "name": "Each run of L equal letters could have been 1 to L long, so there are (product of run lengths) originals in total; subtract the ones shorter than k, counted with a DP over runs and prefix sums (only needed when there are fewer than k runs)",
+      "time": "O(n + k^2)",
+      "space": "O(k)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3324,
+  "slug": "find-the-sequence-of-strings-appeared-on-the-screen",
+  "title": "Find the Sequence of Strings Appeared on the Screen",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "stringSequence",
+    "params": [
+      {
+        "name": "target",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "type_it",
+      "name": "For each letter of the target, press 'add a' once and then 'next letter' until it is right; record the screen after every press",
+      "time": "O(n^2 * 26)",
+      "space": "O(n^2 * 26)"
+    }
+  ]
+}

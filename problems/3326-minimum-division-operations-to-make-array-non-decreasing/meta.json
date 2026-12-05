@@ -1,0 +1,35 @@
+{
+  "id": 3326,
+  "slug": "minimum-division-operations-to-make-array-non-decreasing",
+  "title": "Minimum Division Operations to Make Array Non Decreasing",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "number-theory"
+  ],
+  "patterns": [
+    "greedy-from-the-right"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_factor",
+      "name": "Dividing a number by its greatest proper divisor leaves its smallest prime factor; walk from the right and shrink a number only when it is bigger than the one after it; if even its smallest prime factor is too big, it is impossible",
+      "time": "O(M log log M + n)",
+      "space": "O(M)"
+    }
+  ]
+}

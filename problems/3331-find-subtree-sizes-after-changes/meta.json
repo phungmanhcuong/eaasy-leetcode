@@ -1,0 +1,40 @@
+{
+  "id": 3331,
+  "slug": "find-subtree-sizes-after-changes",
+  "title": "Find Subtree Sizes After Changes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "dfs-with-ancestor-stacks"
+  ],
+  "signature": {
+    "name": "findSubtreeSizes",
+    "params": [
+      {
+        "name": "parent",
+        "type": "integer[]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_stacks",
+      "name": "Walk the tree with a DFS, keeping for every letter the closest ancestor with that letter; that ancestor becomes the new parent; then add subtree sizes from the leaves up (the original preorder still lists parents before children)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

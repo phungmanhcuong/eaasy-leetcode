@@ -1,0 +1,32 @@
+{
+  "id": 3330,
+  "slug": "find-the-original-typed-string-i",
+  "title": "Find the Original Typed String I",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "count-by-runs"
+  ],
+  "signature": {
+    "name": "possibleStringCount",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_extras",
+      "name": "At most one key was held too long, and only inside a run of equal letters; a run of length L allows L - 1 shorter originals; add those to the 1 case where nothing went wrong",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

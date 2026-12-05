@@ -1,0 +1,40 @@
+{
+  "id": 3335,
+  "slug": "total-characters-in-string-after-transformations-i",
+  "title": "Total Characters in String After Transformations I",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "dynamic-programming",
+    "counting"
+  ],
+  "patterns": [
+    "count-letters-over-time"
+  ],
+  "signature": {
+    "name": "lengthAfterTransformations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_counts",
+      "name": "Only how many of each letter there are matters; each step moves every count one letter up, and the z count becomes both a and b; repeat t times",
+      "time": "O(26 t)",
+      "space": "O(26)"
+    }
+  ]
+}

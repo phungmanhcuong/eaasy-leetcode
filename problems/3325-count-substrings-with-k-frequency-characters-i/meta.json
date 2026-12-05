@@ -1,0 +1,38 @@
+{
+  "id": 3325,
+  "slug": "count-substrings-with-k-frequency-characters-i",
+  "title": "Count Substrings With K-Frequency Characters I",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-count-starts"
+  ],
+  "signature": {
+    "name": "numberOfSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_on_k",
+      "name": "Adding a letter can only push that letter to k copies; when it does, move the start right until it drops below k again; every start before the new start gives a good substring",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

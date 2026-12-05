@@ -1,0 +1,46 @@
+{
+  "id": 3332,
+  "slug": "maximum-points-tourist-can-earn",
+  "title": "Maximum Points Tourist Can Earn",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "dp-over-days"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "stayScore"
+      },
+      {
+        "type": "integer[][]",
+        "name": "travelScore"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "day_by_day",
+      "name": "best[c] = top score so far when the tourist is in city c; each day either stay (add stayScore) or move from any city p (add travelScore[p][c]); start anywhere with 0",
+      "time": "O(k * n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

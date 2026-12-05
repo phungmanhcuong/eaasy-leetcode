@@ -1,0 +1,35 @@
+{
+  "id": 3334,
+  "slug": "find-the-maximum-factor-score-of-array",
+  "title": "Find the Maximum Factor Score of Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory",
+    "least-common-multiple"
+  ],
+  "patterns": [
+    "try-each-removal"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_each",
+      "name": "The array is small: try removing nothing and removing each number in turn; compute gcd times lcm of what is left and keep the biggest",
+      "time": "O(n^2 log V)",
+      "space": "O(1)"
+    }
+  ]
+}
