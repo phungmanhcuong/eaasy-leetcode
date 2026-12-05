@@ -1,0 +1,37 @@
+{
+  "id": 1652,
+  "slug": "defuse-the-bomb",
+  "title": "Defuse the Bomb",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "circular-sums"
+  ],
+  "signature": {
+    "name": "decrypt",
+    "params": [
+      {
+        "name": "code",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_neighbours",
+      "name": "For each position add up the next k (or previous |k|) numbers, wrapping around the end",
+      "time": "O(n * |k|)",
+      "space": "O(n)"
+    }
+  ]
+}

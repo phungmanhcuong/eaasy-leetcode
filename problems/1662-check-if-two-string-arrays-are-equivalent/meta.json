@@ -1,0 +1,37 @@
+{
+  "id": 1662,
+  "slug": "check-if-two-string-arrays-are-equivalent",
+  "title": "Check If Two String Arrays are Equivalent",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "join-and-compare"
+  ],
+  "signature": {
+    "name": "arrayStringsAreEqual",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_both",
+      "name": "Join each list of pieces into one string and compare",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

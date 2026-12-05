@@ -1,0 +1,37 @@
+{
+  "id": 1663,
+  "slug": "smallest-string-with-a-given-numeric-value",
+  "title": "Smallest String With A Given Numeric Value",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-fill-from-the-right"
+  ],
+  "signature": {
+    "name": "getSmallestString",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_from_right",
+      "name": "Start with all 'a'; then from the right end, raise each letter as much as the remaining value allows (up to 'z')",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

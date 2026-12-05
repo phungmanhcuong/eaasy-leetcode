@@ -1,0 +1,39 @@
+{
+  "id": 1657,
+  "slug": "determine-if-two-strings-are-close",
+  "title": "Determine if Two Strings Are Close",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "compare-letter-sets-and-count-multisets"
+  ],
+  "signature": {
+    "name": "closeStrings",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letters_and_counts",
+      "name": "Swapping positions keeps the letter counts; swapping letter names permutes the counts; so the strings are close iff they use the same letters and the same multiset of counts",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

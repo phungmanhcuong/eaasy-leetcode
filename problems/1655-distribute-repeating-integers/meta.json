@@ -1,0 +1,43 @@
+{
+  "id": 1655,
+  "slug": "distribute-repeating-integers",
+  "title": "Distribute Repeating Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "counting",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-over-customers",
+    "subset-sums"
+  ],
+  "signature": {
+    "name": "canDistribute",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "quantity"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_over_customers",
+      "name": "Only the counts of each number matter; go through the counts one by one, keeping which customers are already served (bitmask); a count can serve any group of customers whose total need fits",
+      "time": "O(k * 3^m)",
+      "space": "O(2^m)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1664,
+  "slug": "ways-to-make-a-fair-array",
+  "title": "Ways to Make a Fair Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-parity-sums"
+  ],
+  "signature": {
+    "name": "waysToMakeFair",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_sums_swap",
+      "name": "Removing index i makes every later element change from even to odd index and back; compare even and odd totals using prefix sums before i and suffix sums after i (swapped)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

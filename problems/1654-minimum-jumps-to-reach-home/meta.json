@@ -1,0 +1,47 @@
+{
+  "id": 1654,
+  "slug": "minimum-jumps-to-reach-home",
+  "title": "Minimum Jumps to Reach Home",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-with-direction-in-the-state",
+    "bounded-search-area"
+  ],
+  "signature": {
+    "name": "minimumJumps",
+    "params": [
+      {
+        "name": "forbidden",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_pos_and_last_move",
+      "name": "BFS over (position, did the last jump go back?); never two backward jumps in a row; positions above max(x, largest forbidden) + a + b are never needed",
+      "time": "O(limit)",
+      "space": "O(limit)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1658,
+  "slug": "minimum-operations-to-reduce-x-to-zero",
+  "title": "Minimum Operations to Reduce X to Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "take-from-both-ends-equals-leave-a-middle-window"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_middle",
+      "name": "Removing x from the two ends leaves a middle block with sum total - x; find the longest such block with a sliding window (all numbers are positive)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

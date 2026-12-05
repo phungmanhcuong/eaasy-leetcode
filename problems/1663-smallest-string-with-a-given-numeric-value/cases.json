@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, 27], "expected": "aay"},
+    {"name": "example 2", "args": [5, 73], "expected": "aaszz"},
+    {"name": "one letter", "args": [1, 26], "expected": "z"},
+    {"name": "all a", "args": [3, 3], "expected": "aaa"},
+    {"name": "all z", "args": [2, 52], "expected": "zz"}
+  ]
+}

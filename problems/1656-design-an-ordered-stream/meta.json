@@ -1,0 +1,57 @@
+{
+  "id": 1656,
+  "slug": "design-an-ordered-stream",
+  "title": "Design an Ordered Stream",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "data-stream"
+  ],
+  "patterns": [
+    "pointer-to-next-missing",
+    "design"
+  ],
+  "signature": {
+    "classname": "OrderedStream",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "idKey"
+          },
+          {
+            "type": "string",
+            "name": "value"
+          }
+        ],
+        "name": "insert",
+        "return": {
+          "type": "list<string>"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "array_and_pointer",
+      "name": "Store values by id; keep a pointer to the next id to output and move it forward while the values there are present",
+      "time": "O(1) amortised per insert",
+      "space": "O(n)"
+    }
+  ]
+}

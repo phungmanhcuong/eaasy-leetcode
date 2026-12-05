@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "OrderedStream",
+        "insert",
+        "insert",
+        "insert",
+        "insert",
+        "insert"
+      ],
+      "args": [
+        [
+          5
+        ],
+        [
+          3,
+          "ccccc"
+        ],
+        [
+          1,
+          "aaaaa"
+        ],
+        [
+          2,
+          "bbbbb"
+        ],
+        [
+          5,
+          "eeeee"
+        ],
+        [
+          4,
+          "ddddd"
+        ]
+      ],
+      "expected": [
+        null,
+        [],
+        [
+          "aaaaa"
+        ],
+        [
+          "bbbbb",
+          "ccccc"
+        ],
+        [],
+        [
+          "ddddd",
+          "eeeee"
+        ]
+      ]
+    },
+    {
+      "name": "in order",
+      "ops": [
+        "OrderedStream",
+        "insert",
+        "insert"
+      ],
+      "args": [
+        [
+          2
+        ],
+        [
+          1,
+          "x"
+        ],
+        [
+          2,
+          "y"
+        ]
+      ],
+      "expected": [
+        null,
+        [
+          "x"
+        ],
+        [
+          "y"
+        ]
+      ]
+    }
+  ]
+}

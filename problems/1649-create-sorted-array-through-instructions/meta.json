@@ -1,0 +1,38 @@
+{
+  "id": 1649,
+  "slug": "create-sorted-array-through-instructions",
+  "title": "Create Sorted Array through Instructions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "ordered-set"
+  ],
+  "patterns": [
+    "fenwick-tree-counts-below-and-above"
+  ],
+  "signature": {
+    "name": "createSortedArray",
+    "params": [
+      {
+        "name": "instructions",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fenwick_counts",
+      "name": "Keep a Fenwick tree of the values inserted so far; each insertion costs min(count smaller, count larger)",
+      "time": "O(n log max)",
+      "space": "O(max)"
+    }
+  ]
+}

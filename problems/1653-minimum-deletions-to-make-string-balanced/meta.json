@@ -1,0 +1,34 @@
+{
+  "id": 1653,
+  "slug": "minimum-deletions-to-make-string-balanced",
+  "title": "Minimum Deletions to Make String Balanced",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "stack"
+  ],
+  "patterns": [
+    "dp-with-a-running-count"
+  ],
+  "signature": {
+    "name": "minimumDeletions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bs_so_far",
+      "name": "Scan once; at each 'a', either delete it (one more deletion) or delete every 'b' before it; keep the cheaper",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

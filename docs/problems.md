@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1266 problems solved.
+1278 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1272,3 +1272,15 @@
 | 1646 | [Get Maximum in Generated Array](../problems/1646-get-maximum-in-generated-array/README.md) | Easy | Build the array with the given rule (even index: copy, odd index: sum of two) and take the largest value | local tests only |
 | 1647 | [Minimum Deletions to Make Character Frequencies Unique](../problems/1647-minimum-deletions-to-make-character-frequencies-unique/README.md) | Medium | Go through the letter counts from largest to smallest; lower each count until it is below the previous one (or 0), counting the deletions | local tests only |
 | 1648 | [Sell Diminishing-Valued Colored Balls](../problems/1648-sell-diminishing-valued-colored-balls/README.md) | Medium | Binary search the lowest price we sell down to; sell everything above it with arithmetic-series sums, then the remaining orders at that price | local tests only |
+| 1649 | [Create Sorted Array through Instructions](../problems/1649-create-sorted-array-through-instructions/README.md) | Hard | Keep a Fenwick tree of the values inserted so far; each insertion costs min(count smaller, count larger) | local tests only |
+| 1652 | [Defuse the Bomb](../problems/1652-defuse-the-bomb/README.md) | Easy | For each position add up the next k (or previous |k|) numbers, wrapping around the end | local tests only |
+| 1653 | [Minimum Deletions to Make String Balanced](../problems/1653-minimum-deletions-to-make-string-balanced/README.md) | Medium | Scan once; at each 'a', either delete it (one more deletion) or delete every 'b' before it; keep the cheaper | local tests only |
+| 1654 | [Minimum Jumps to Reach Home](../problems/1654-minimum-jumps-to-reach-home/README.md) | Medium | BFS over (position, did the last jump go back?); never two backward jumps in a row; positions above max(x, largest forbidden) + a + b are never needed | local tests only |
+| 1655 | [Distribute Repeating Integers](../problems/1655-distribute-repeating-integers/README.md) | Hard | Only the counts of each number matter; go through the counts one by one, keeping which customers are already served (bitmask); a count can serve any group of customers whose total need fits | local tests only |
+| 1656 | [Design an Ordered Stream](../problems/1656-design-an-ordered-stream/README.md) | Easy | Store values by id; keep a pointer to the next id to output and move it forward while the values there are present | local tests only |
+| 1657 | [Determine if Two Strings Are Close](../problems/1657-determine-if-two-strings-are-close/README.md) | Medium | Swapping positions keeps the letter counts; swapping letter names permutes the counts; so the strings are close iff they use the same letters and the same multiset of counts | local tests only |
+| 1658 | [Minimum Operations to Reduce X to Zero](../problems/1658-minimum-operations-to-reduce-x-to-zero/README.md) | Medium | Removing x from the two ends leaves a middle block with sum total - x; find the longest such block with a sliding window (all numbers are positive) | local tests only |
+| 1659 | [Maximize Grid Happiness](../problems/1659-maximize-grid-happiness/README.md) | Hard | Fill the grid cell by cell, remembering the last n cells (empty / introvert / extrovert, base 3); the cell above is the oldest of them and the cell to the left the newest; add each new person's score and the change to its neighbours | local tests only |
+| 1662 | [Check If Two String Arrays are Equivalent](../problems/1662-check-if-two-string-arrays-are-equivalent/README.md) | Easy | Join each list of pieces into one string and compare | local tests only |
+| 1663 | [Smallest String With A Given Numeric Value](../problems/1663-smallest-string-with-a-given-numeric-value/README.md) | Medium | Start with all 'a'; then from the right end, raise each letter as much as the remaining value allows (up to 'z') | local tests only |
+| 1664 | [Ways to Make a Fair Array](../problems/1664-ways-to-make-a-fair-array/README.md) | Medium | Removing index i makes every later element change from even to odd index and back; compare even and odd totals using prefix sums before i and suffix sums after i (swapped) | local tests only |

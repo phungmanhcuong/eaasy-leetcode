@@ -1,0 +1,48 @@
+{
+  "id": 1659,
+  "slug": "maximize-grid-happiness",
+  "title": "Maximize Grid Happiness",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "bit-manipulation",
+    "memoization",
+    "bitmask"
+  ],
+  "patterns": [
+    "broken-profile-dp",
+    "base-3-row-state"
+  ],
+  "signature": {
+    "name": "getMaxGridHappiness",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "introvertsCount"
+      },
+      {
+        "type": "integer",
+        "name": "extrovertsCount"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cell_by_cell_profile",
+      "name": "Fill the grid cell by cell, remembering the last n cells (empty / introvert / extrovert, base 3); the cell above is the oldest of them and the cell to the left the newest; add each new person's score and the change to its neighbours",
+      "time": "O(m * n * I * E * 3^n)",
+      "space": "O(m * n * I * E * 3^n)"
+    }
+  ]
+}
