@@ -1,0 +1,35 @@
+{
+  "id": 3681,
+  "slug": "maximum-xor-of-subsequences",
+  "title": "Maximum XOR of Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "xor-basis"
+  ],
+  "signature": {
+    "name": "maxXorSubsequences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_span_xor",
+      "name": "The XOR of two subsequences' XORs is again the XOR of some numbers, and every such value is reachable; so the answer is the largest XOR of any subset, found with a linear basis",
+      "time": "O(n * B)",
+      "space": "O(B)"
+    }
+  ]
+}

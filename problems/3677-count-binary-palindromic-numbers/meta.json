@@ -1,0 +1,33 @@
+{
+  "id": 3677,
+  "slug": "count-binary-palindromic-numbers",
+  "title": "Count Binary Palindromic Numbers",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-palindromes-by-half"
+  ],
+  "signature": {
+    "name": "countBinaryPalindromes",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "by_length_and_half",
+      "name": "A binary palindrome is fixed by its first half; shorter lengths are all below n (2^(half - 1) each), and for n's own length count the halves up to n's half, minus one if that last palindrome is above n; add 1 for the number 0",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

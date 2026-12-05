@@ -1,0 +1,35 @@
+{
+  "id": 3671,
+  "slug": "sum-of-beautiful-subsequences",
+  "title": "Sum of Beautiful Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-indexed-tree",
+    "number-theory"
+  ],
+  "patterns": [
+    "count-by-gcd-with-fenwick"
+  ],
+  "signature": {
+    "name": "totalBeauty",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_divisor_counts",
+      "name": "For each d, count the strictly increasing subsequences made only of multiples of d (a Fenwick tree over values counts them in one pass); subtract the counts of the multiples of d, from large d down, to get the subsequences whose gcd is exactly d; add d times that",
+      "time": "O(V log V + n * divisors * log V)",
+      "space": "O(V log V)"
+    }
+  ]
+}

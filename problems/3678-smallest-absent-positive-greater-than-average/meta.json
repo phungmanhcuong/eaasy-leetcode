@@ -1,0 +1,33 @@
+{
+  "id": 3678,
+  "slug": "smallest-absent-positive-greater-than-average",
+  "title": "Smallest Absent Positive Greater Than Average",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "scan-upwards"
+  ],
+  "signature": {
+    "name": "smallestAbsent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_free_above_average",
+      "name": "Start at the smallest positive whole number above the average (x * n > sum) and move up until a number not in the array is found",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

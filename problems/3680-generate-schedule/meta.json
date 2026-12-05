@@ -1,0 +1,34 @@
+{
+  "id": 3680,
+  "slug": "generate-schedule",
+  "title": "Generate Schedule",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-construction"
+  ],
+  "signature": {
+    "name": "generateSchedule",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "busiest_teams_first",
+      "name": "With 4 or fewer teams it cannot work; otherwise build the schedule day by day, each day choosing a remaining match whose teams did not play yesterday and that still have the most matches left (so no team is stranded at the end)",
+      "time": "O(n^4)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3676,
+  "slug": "count-bowl-subarrays",
+  "title": "Count Bowl Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-pairs"
+  ],
+  "signature": {
+    "name": "bowlSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "visible_pairs",
+      "name": "A bowl is a pair of ends with everything between them smaller than both; walking left to right with a decreasing stack, each number forms such a pair with every number it pops and with the number left on top; count the pairs that have something between them",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 3679,
+  "slug": "minimum-discards-to-balance-inventory",
+  "title": " Minimum Discards to Balance Inventory",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "simulation",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-sliding-window"
+  ],
+  "signature": {
+    "name": "minArrivalsToDiscard",
+    "params": [
+      {
+        "name": "arrivals",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "w"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_if_room",
+      "name": "Go day by day keeping counts of the kept items in the last w days; keep today's item if its type has fewer than m kept in the window, otherwise discard it (keeping earlier items is never worse, since later windows only lose them sooner)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

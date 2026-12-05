@@ -1,0 +1,11 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [3], "expected": []},
+    {"name": "example 2", "args": [5], "expected": [[0, 1]]},
+    {"name": "four teams", "args": [4], "expected": []},
+    {"name": "six teams", "args": [6], "expected": [[0, 1]]},
+    {"name": "seven teams", "args": [7], "expected": [[0, 1]]},
+    {"name": "fifty teams", "args": [50], "expected": [[0, 1]]}
+  ]
+}

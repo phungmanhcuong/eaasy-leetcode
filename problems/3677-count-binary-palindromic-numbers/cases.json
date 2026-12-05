@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        9
+      ],
+      "expected": 6
+    },
+    {
+      "name": "example 2",
+      "args": [
+        0
+      ],
+      "expected": 1
+    },
+    {
+      "name": "large",
+      "args": [
+        1000000000000000
+      ],
+      "expected": 63356754
+    }
+  ]
+}

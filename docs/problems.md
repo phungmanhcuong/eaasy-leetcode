@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2782 problems solved.
+2789 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2786,5 +2786,12 @@
 | 3668 | [Restore Finishing Order](../problems/3668-restore-finishing-order/README.md) | Easy | Put the friends in a set and walk the finishing order, keeping only the friends | local tests only |
 | 3669 | [Balanced K-Factor Decomposition](../problems/3669-balanced-k-factor-decomposition/README.md) | Medium | Try every way to write n as a product of k factors in non-decreasing order (each factor is a divisor of what is left and at least the previous one); keep the one with the smallest max - min | local tests only |
 | 3670 | [Maximum Product of Two Integers With No Common Bits](../problems/3670-maximum-product-of-two-integers-with-no-common-bits/README.md) | Medium | For every bit mask, find the largest number in nums whose bits all lie inside the mask (sum-over-subsets DP); then each number x pairs best with the largest number inside the bits x does not use | local tests only |
+| 3671 | [Sum of Beautiful Subsequences](../problems/3671-sum-of-beautiful-subsequences/README.md) | Hard | For each d, count the strictly increasing subsequences made only of multiples of d (a Fenwick tree over values counts them in one pass); subtract the counts of the multiples of d, from large d down, to get the subsequences whose gcd is exactly d; add d times that | local tests only |
 | 3674 | [Minimum Operations to Equalize Array](../problems/3674-minimum-operations-to-equalize-array/README.md) | Easy | If all numbers are already equal, nothing is needed; otherwise one operation on the whole array sets every number to the AND of all of them | local tests only |
 | 3675 | [Minimum Operations to Transform String](../problems/3675-minimum-operations-to-transform-string/README.md) | Medium | Shifting the smallest letter (other than 'a') forward carries every bigger letter along when it catches up, so the steps needed are the distance from that smallest letter around to 'a' | local tests only |
+| 3676 | [Count Bowl Subarrays](../problems/3676-count-bowl-subarrays/README.md) | Medium | A bowl is a pair of ends with everything between them smaller than both; walking left to right with a decreasing stack, each number forms such a pair with every number it pops and with the number left on top; count the pairs that have something between them | local tests only |
+| 3677 | [Count Binary Palindromic Numbers](../problems/3677-count-binary-palindromic-numbers/README.md) | Hard | A binary palindrome is fixed by its first half; shorter lengths are all below n (2^(half - 1) each), and for n's own length count the halves up to n's half, minus one if that last palindrome is above n; add 1 for the number 0 | local tests only |
+| 3678 | [Smallest Absent Positive Greater Than Average](../problems/3678-smallest-absent-positive-greater-than-average/README.md) | Easy | Start at the smallest positive whole number above the average (x * n > sum) and move up until a number not in the array is found | local tests only |
+| 3679 | [ Minimum Discards to Balance Inventory](../problems/3679-minimum-discards-to-balance-inventory/README.md) | Medium | Go day by day keeping counts of the kept items in the last w days; keep today's item if its type has fewer than m kept in the window, otherwise discard it (keeping earlier items is never worse, since later windows only lose them sooner) | local tests only |
+| 3680 | [Generate Schedule](../problems/3680-generate-schedule/README.md) | Medium | With 4 or fewer teams it cannot work; otherwise build the schedule day by day, each day choosing a remaining match whose teams did not play yesterday and that still have the most matches left (so no team is stranded at the end) | local tests only |
+| 3681 | [Maximum XOR of Subsequences](../problems/3681-maximum-xor-of-subsequences/README.md) | Hard | The XOR of two subsequences' XORs is again the XOR of some numbers, and every such value is reachable; so the answer is the largest XOR of any subset, found with a linear basis | local tests only |
