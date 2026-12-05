@@ -43,7 +43,7 @@
       "file": "k_sum",
       "name": "General k-sum by recursion",
       "time": "O(n^(k-1))",
-      "space": "O(k) stack"
+      "space": "O(k) stack, plus what the sort uses"
     }
   ]
 }

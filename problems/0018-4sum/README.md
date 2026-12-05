@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Sort, fix two values, two pointers | O(n^3) | O(log n) to O(n) for the sort | [code](java/sort_two_pointers.java) · not submitted | [code](python/sort_two_pointers.py) · not submitted |
-| 2 | General k-sum by recursion | O(n^(k-1)) | O(k) stack | [code](java/k_sum.java) · not submitted | [code](python/k_sum.py) · not submitted |
+| 2 | General k-sum by recursion | O(n^(k-1)) | O(k) stack, plus what the sort uses | [code](java/k_sum.java) · not submitted | [code](python/k_sum.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
