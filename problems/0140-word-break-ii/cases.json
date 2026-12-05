@@ -1,0 +1,14 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["catsanddog", ["cat", "cats", "and", "sand", "dog"]], "expected": ["cats and dog", "cat sand dog"]},
+    {"name": "example 2", "args": ["pineapplepenapple", ["apple", "pen", "applepen", "pine", "pineapple"]], "expected": ["pine apple pen apple", "pineapple pen apple", "pine applepen apple"]},
+    {"name": "example 3, impossible", "args": ["catsandog", ["cats", "dog", "sand", "and", "cat"]], "expected": []},
+    {"name": "single word", "args": ["a", ["a"]], "expected": ["a"]},
+    {"name": "absent", "args": ["b", ["a"]], "expected": []},
+    {"name": "all splits of aaa", "args": ["aaa", ["a", "aa", "aaa"]], "expected": ["a a a", "a aa", "aa a", "aaa"]},
+    {"name": "dead ends must not cost exponential time", "args": ["aaaaaaaaaaaaaaaaaab", ["a", "aa", "aaa", "aaaa"]], "expected": []},
+    {"name": "word used twice", "args": ["abab", ["ab"]], "expected": ["ab ab"]},
+    {"name": "whole string and its parts", "args": ["abcd", ["ab", "cd", "abcd"]], "expected": ["ab cd", "abcd"]}
+  ]
+}

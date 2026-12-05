@@ -1,0 +1,50 @@
+{
+  "id": 145,
+  "slug": "binary-tree-postorder-traversal",
+  "title": "Binary Tree Postorder Traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-traversal",
+    "explicit-stack",
+    "reverse-preorder"
+  ],
+  "signature": {
+    "name": "postorderTraversal",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "reversed_preorder",
+      "name": "Preorder with the children swapped, then reversed",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "stack_last_visited",
+      "name": "One stack with a 'last visited' pointer (true postorder)",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 137,
+  "slug": "single-number-ii",
+  "title": "Single Number II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "bit-counting-modulo",
+    "state-machine-bits"
+  ],
+  "signature": {
+    "name": "singleNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bits_mod3",
+      "name": "Count each bit position modulo 3",
+      "time": "O(32 n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "ones_twos",
+      "name": "Two bit masks as a per-bit counter modulo 3",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_map",
+      "name": "Count with a hash map",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

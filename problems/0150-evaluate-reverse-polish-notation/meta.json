@@ -1,0 +1,42 @@
+{
+  "id": 150,
+  "slug": "evaluate-reverse-polish-notation",
+  "title": "Evaluate Reverse Polish Notation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "stack"
+  ],
+  "patterns": [
+    "stack",
+    "expression-evaluation",
+    "postfix-notation"
+  ],
+  "signature": {
+    "name": "evalRPN",
+    "params": [
+      {
+        "name": "tokens",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "Stack of operands",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "recursive_from_end",
+      "name": "Recursive evaluation from the last token",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    }
+  ]
+}

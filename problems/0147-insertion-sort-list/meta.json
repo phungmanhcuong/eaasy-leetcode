@@ -1,0 +1,37 @@
+{
+  "id": 147,
+  "slug": "insertion-sort-list",
+  "title": "Insertion Sort List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "sorting"
+  ],
+  "patterns": [
+    "linked-list",
+    "insertion-sort",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "insertionSortList",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "insertion_sort",
+      "name": "Insertion sort with a dummy head and a fast path for the tail",
+      "time": "O(n^2) worst case, O(n) on sorted input",
+      "space": "O(1)"
+    }
+  ]
+}

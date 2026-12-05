@@ -1,0 +1,45 @@
+{
+  "id": 149,
+  "slug": "max-points-on-a-line",
+  "title": "Max Points on a Line",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "geometry",
+    "hash-map-slopes",
+    "gcd-normalisation"
+  ],
+  "signature": {
+    "name": "maxPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "slope_map",
+      "name": "For each point, group the others by their reduced direction",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "triples",
+      "name": "Every pair defines a line; count the points on it with cross products",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

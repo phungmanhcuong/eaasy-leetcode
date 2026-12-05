@@ -1,0 +1,47 @@
+{
+  "id": 148,
+  "slug": "sort-list",
+  "title": "Sort List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers",
+    "divide-and-conquer",
+    "sorting",
+    "merge-sort"
+  ],
+  "patterns": [
+    "linked-list",
+    "merge-sort",
+    "fast-slow-pointers",
+    "divide-and-conquer"
+  ],
+  "signature": {
+    "name": "sortList",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_sort_top_down",
+      "name": "Merge sort, top-down: split at the middle, sort both, merge",
+      "time": "O(n log n)",
+      "space": "O(log n) stack"
+    },
+    {
+      "file": "merge_sort_bottom_up",
+      "name": "Merge sort, bottom-up: merge runs of length 1, 2, 4, ...",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

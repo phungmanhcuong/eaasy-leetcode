@@ -1,0 +1,50 @@
+{
+  "id": 144,
+  "slug": "binary-tree-preorder-traversal",
+  "title": "Binary Tree Preorder Traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-traversal",
+    "explicit-stack",
+    "morris-traversal"
+  ],
+  "signature": {
+    "name": "preorderTraversal",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<integer>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "iterative_stack",
+      "name": "Loop with a stack: push right, then left",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "morris",
+      "name": "Morris traversal (threads, no stack)",
+      "time": "O(n)",
+      "space": "O(1) extra"
+    }
+  ]
+}

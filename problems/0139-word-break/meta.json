@@ -1,0 +1,51 @@
+{
+  "id": 139,
+  "slug": "word-break",
+  "title": "Word Break",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "trie",
+    "memoization",
+    "brute-force-search"
+  ],
+  "patterns": [
+    "linear-dp",
+    "string-partition",
+    "hash-set-lookup",
+    "trie"
+  ],
+  "signature": {
+    "name": "wordBreak",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "wordDict",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_prefix",
+      "name": "Can each prefix be segmented? Try every last word",
+      "time": "O(n * L) hash lookups of length up to L",
+      "space": "O(n + dictionary)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion from each position with memo",
+      "time": "O(n * L)",
+      "space": "O(n + dictionary)"
+    }
+  ]
+}

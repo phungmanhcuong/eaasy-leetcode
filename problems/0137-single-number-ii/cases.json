@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 2, 3, 2]], "expected": 3},
+    {"name": "example 2", "args": [[0, 1, 0, 1, 0, 1, 99]], "expected": 99},
+    {"name": "one element", "args": [[7]], "expected": 7},
+    {"name": "negative single", "args": [[-2, -2, 1, 1, 4, 1, 4, 4, -4, -2]], "expected": -4},
+    {"name": "single is zero", "args": [[5, 5, 5, 0]], "expected": 0},
+    {"name": "single is -1 (all bits set)", "args": [[3, 3, 3, -1]], "expected": -1},
+    {"name": "smallest int as the single one", "args": [[1, 1, 1, -2147483648]], "expected": -2147483648},
+    {"name": "largest int as the single one", "args": [[-1, -1, -1, 2147483647]], "expected": 2147483647},
+    {"name": "triples of negatives", "args": [[-7, -7, -7, 6]], "expected": 6},
+    {"name": "not grouped", "args": [[9, 1, 7, 9, 7, 9, 7]], "expected": 1}
+  ]
+}

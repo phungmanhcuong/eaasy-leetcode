@@ -2,7 +2,7 @@
 
 # Problems by number
 
-134 problems solved.
+144 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -138,5 +138,15 @@
 | 134 | [Gas Station](../problems/0134-gas-station/README.md) | Medium | One pass: restart after the station where the tank ran dry; Start right after the lowest point of the running balance | local tests only |
 | 135 | [Candy](../problems/0135-candy/README.md) | Hard | Left-to-right pass, right-to-left pass, take the maximum; One pass counting rising and falling slopes | local tests only |
 | 136 | [Single Number](../problems/0136-single-number/README.md) | Easy | XOR of everything; Hash set: add on first sight, remove on second | local tests only |
+| 137 | [Single Number II](../problems/0137-single-number-ii/README.md) | Medium | Count each bit position modulo 3; Two bit masks as a per-bit counter modulo 3; Count with a hash map | local tests only |
+| 139 | [Word Break](../problems/0139-word-break/README.md) | Medium | Can each prefix be segmented? Try every last word; Recursion from each position with memo | local tests only |
+| 140 | [Word Break II](../problems/0140-word-break-ii/README.md) | Hard | Recursion that returns all sentences of a suffix, with memo; Reachability table first, then backtracking over good positions only | local tests only |
+| 143 | [Reorder List](../problems/0143-reorder-list/README.md) | Medium | Find the middle, reverse the second half, weave the halves; Put the nodes in an array, relink from both ends | local tests only |
+| 144 | [Binary Tree Preorder Traversal](../problems/0144-binary-tree-preorder-traversal/README.md) | Easy | Recursion; Loop with a stack: push right, then left; Morris traversal (threads, no stack) | local tests only |
+| 145 | [Binary Tree Postorder Traversal](../problems/0145-binary-tree-postorder-traversal/README.md) | Easy | Recursion; Preorder with the children swapped, then reversed; One stack with a 'last visited' pointer (true postorder) | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
+| 147 | [Insertion Sort List](../problems/0147-insertion-sort-list/README.md) | Medium | Insertion sort with a dummy head and a fast path for the tail | local tests only |
+| 148 | [Sort List](../problems/0148-sort-list/README.md) | Medium | Merge sort, top-down: split at the middle, sort both, merge; Merge sort, bottom-up: merge runs of length 1, 2, 4, ... | local tests only |
+| 149 | [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) | Hard | For each point, group the others by their reduced direction; Every pair defines a line; count the points on it with cross products | local tests only |
+| 150 | [Evaluate Reverse Polish Notation](../problems/0150-evaluate-reverse-polish-notation/README.md) | Medium | Stack of operands; Recursive evaluation from the last token | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |

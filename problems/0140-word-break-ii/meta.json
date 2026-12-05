@@ -1,0 +1,51 @@
+{
+  "id": 140,
+  "slug": "word-break-ii",
+  "title": "Word Break II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "backtracking",
+    "trie",
+    "memoization"
+  ],
+  "patterns": [
+    "backtracking",
+    "memoized-recursion",
+    "string-partition"
+  ],
+  "signature": {
+    "name": "wordBreak",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "wordDict",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "list<string>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_sentences",
+      "name": "Recursion that returns all sentences of a suffix, with memo",
+      "time": "O(n * 2^n) worst case (size of the output)",
+      "space": "the same"
+    },
+    {
+      "file": "prune_then_backtrack",
+      "name": "Reachability table first, then backtracking over good positions only",
+      "time": "O(n * 2^n) worst case",
+      "space": "O(n) besides the output"
+    }
+  ]
+}

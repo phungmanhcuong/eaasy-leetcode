@@ -1,0 +1,47 @@
+{
+  "id": 143,
+  "slug": "reorder-list",
+  "title": "Reorder List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "fast-slow-pointers",
+    "reverse-sublist",
+    "merge"
+  ],
+  "signature": {
+    "name": "reorderList",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "middle_reverse_merge",
+      "name": "Find the middle, reverse the second half, weave the halves",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "array_of_nodes",
+      "name": "Put the nodes in an array, relink from both ends",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
