@@ -1,0 +1,35 @@
+{
+  "id": 1021,
+  "slug": "remove-outermost-parentheses",
+  "title": "Remove Outermost Parentheses",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "stack",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "nesting-depth-counter",
+    "primitive-decomposition"
+  ],
+  "signature": {
+    "name": "removeOuterParentheses",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "depth_counter",
+      "name": "Track the nesting depth: keep an opening bracket unless it opens depth 1, and a closing bracket unless it closes depth 1",
+      "time": "O(n)",
+      "space": "O(n) for the output"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1-2--3--4-5--6--7"], "expected": [1, 2, 5, 3, 4, 6, 7]},
+    {"name": "example 2", "args": ["1-2--3---4-5--6---7"], "expected": [1, 2, 5, 3, null, 6, null, 4, null, 7]},
+    {"name": "example 3", "args": ["1-401--349---90--88"], "expected": [1, 401, null, 349, 88, 90]},
+    {"name": "one node", "args": ["7"], "expected": [7]},
+    {"name": "multi-digit root", "args": ["123-45"], "expected": [123, 45]},
+    {"name": "a left chain", "args": ["1-2--3---4"], "expected": [1, 2, null, 3, null, 4]},
+    {"name": "two children", "args": ["10-20-30"], "expected": [10, 20, 30]},
+    {"name": "return from a deep branch", "args": ["1-2--3---4-5"], "expected": [1, 2, 5, 3, null, null, null, 4]}
+  ]
+}

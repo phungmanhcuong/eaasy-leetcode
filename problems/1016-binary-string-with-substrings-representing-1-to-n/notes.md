@@ -10,7 +10,7 @@ contain?**
 
 **Enumerate substrings as numbers.** A binary representation has no leading zero, so only substrings
 starting with `1` count. From each such start, extend to the right while the value stays `≤ n`; since the
-value at least doubles... grows with every added character, at most `log₂ n + 1 ≈ 30` extensions are made per
+value at least doubles with every added character, at most `log₂ n + 1 ≈ 30` extensions are made per
 start. Collect the values in a set: at most `30 · |s|` of them.
 
 **Counting finishes the job.** All collected values lie in `[1, n]`. They cover the whole range iff there

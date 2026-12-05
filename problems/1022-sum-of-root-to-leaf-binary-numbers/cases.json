@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 0, 1, 0, 1, 0, 1]], "expected": 22},
+    {"name": "example 2: single zero", "args": [[0]], "expected": 0},
+    {"name": "single one", "args": [[1]], "expected": 1},
+    {"name": "a chain", "args": [[1, 1, null, 0, null, 1]], "expected": 13},
+    {"name": "leading zeros", "args": [[0, 1, 1]], "expected": 2},
+    {"name": "a node with one child is not a leaf", "args": [[1, 0, null, 1]], "expected": 5},
+    {"name": "leaves at different depths", "args": [[1, 1, 0, null, null, 1, 1]], "expected": 13}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 1023,
+  "slug": "camelcase-matching",
+  "title": "Camelcase Matching",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string",
+    "trie",
+    "string-matching"
+  ],
+  "patterns": [
+    "two-pointer-subsequence-match",
+    "uppercase-letters-must-match",
+    "pattern-matching"
+  ],
+  "signature": {
+    "name": "camelMatch",
+    "params": [
+      {
+        "name": "queries",
+        "type": "string[]"
+      },
+      {
+        "name": "pattern",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Walk the query: a character equal to the next pattern character consumes it; any other character must be lowercase",
+      "time": "O(total length)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

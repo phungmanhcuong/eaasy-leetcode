@@ -1,0 +1,43 @@
+{
+  "id": 1027,
+  "slug": "longest-arithmetic-subsequence",
+  "title": "Longest Arithmetic Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-last-index-and-difference",
+    "longest-chain-with-fixed-step",
+    "pairwise-transitions"
+  ],
+  "signature": {
+    "name": "longestArithSeqLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_index_and_difference",
+      "name": "For every index a table: common difference -> longest arithmetic subsequence ending there",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "dp_by_last_two_indices",
+      "name": "DP on the last two elements: the element before them is determined, look up its latest position",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

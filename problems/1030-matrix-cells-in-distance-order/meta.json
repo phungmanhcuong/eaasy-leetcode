@@ -1,0 +1,56 @@
+{
+  "id": 1030,
+  "slug": "matrix-cells-in-distance-order",
+  "title": "Matrix Cells in Distance Order",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "sort-by-distance",
+    "bucket-by-distance",
+    "bfs-rings"
+  ],
+  "signature": {
+    "name": "allCellsDistOrder",
+    "params": [
+      {
+        "name": "rows",
+        "type": "integer"
+      },
+      {
+        "name": "cols",
+        "type": "integer"
+      },
+      {
+        "name": "rCenter",
+        "type": "integer"
+      },
+      {
+        "name": "cCenter",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_cells",
+      "name": "List all cells and sort them by Manhattan distance to the centre",
+      "time": "O(RC log(RC))",
+      "space": "O(RC)"
+    },
+    {
+      "file": "bucket_by_distance",
+      "name": "Bucket the cells by distance (at most R + C different values) and concatenate the buckets",
+      "time": "O(RC)",
+      "space": "O(RC)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 1024,
+  "slug": "video-stitching",
+  "title": "Video Stitching",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "interval-cover-greedy",
+    "farthest-reach-per-start",
+    "jump-game-ii"
+  ],
+  "signature": {
+    "name": "videoStitching",
+    "params": [
+      {
+        "name": "clips",
+        "type": "integer[][]"
+      },
+      {
+        "name": "time",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "farthest_reach_greedy",
+      "name": "Record the farthest end for every start, then sweep like Jump Game II: extend the current clip only when it runs out",
+      "time": "O(n + T)",
+      "space": "O(T)"
+    },
+    {
+      "file": "dp_over_time",
+      "name": "DP over time: fewest clips needed to cover [0, t]",
+      "time": "O(n * T)",
+      "space": "O(T)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 1026,
+  "slug": "maximum-difference-between-node-and-ancestor",
+  "title": "Maximum Difference Between Node and Ancestor",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "pass-min-and-max-down-the-path",
+    "top-down-tree-dp",
+    "ancestor-descendant-pairs"
+  ],
+  "signature": {
+    "name": "maxAncestorDiff",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "path_min_max",
+      "name": "Carry the minimum and maximum of the current root-to-node path; every node compares itself with both",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

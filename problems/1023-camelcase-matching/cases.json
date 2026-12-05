@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FB"], "expected": [true, false, true, true, false]},
+    {"name": "example 2", "args": [["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FoBa"], "expected": [true, false, true, false, false]},
+    {"name": "example 3", "args": [["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FoBaT"], "expected": [false, true, false, false, false]},
+    {"name": "pattern not finished", "args": [["Foo"], "FB"], "expected": [false]},
+    {"name": "lowercase pattern", "args": [["abc", "aXbc", "axbyc"], "abc"], "expected": [true, false, true]},
+    {"name": "an extra capital before the match", "args": [["XFooBar"], "FB"], "expected": [false]},
+    {"name": "identical", "args": [["FB"], "FB"], "expected": [true]},
+    {"name": "lowercase letter of the pattern must be found in order", "args": [["FoBr", "FrBo"], "FoB"], "expected": [true, false]}
+  ]
+}

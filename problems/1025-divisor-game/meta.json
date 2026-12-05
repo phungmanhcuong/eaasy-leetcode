@@ -1,0 +1,43 @@
+{
+  "id": 1025,
+  "slug": "divisor-game",
+  "title": "Divisor Game",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "brainteaser",
+    "game-theory",
+    "impartial-game"
+  ],
+  "patterns": [
+    "parity-invariant",
+    "game-dp-win-lose-states"
+  ],
+  "signature": {
+    "name": "divisorGame",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity",
+      "name": "Alice wins exactly when n is even",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "game_dp",
+      "name": "DP over n: a position wins if some divisor move leads to a losing position",
+      "time": "O(n sqrt(n))",
+      "space": "O(n)"
+    }
+  ]
+}

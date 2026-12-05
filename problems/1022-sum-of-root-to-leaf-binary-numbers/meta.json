@@ -1,0 +1,36 @@
+{
+  "id": 1022,
+  "slug": "sum-of-root-to-leaf-binary-numbers",
+  "title": "Sum of Root To Leaf Binary Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "root-to-leaf-accumulation",
+    "horner-rule-on-a-path",
+    "iterative-dfs"
+  ],
+  "signature": {
+    "name": "sumRootToLeaf",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_with_value",
+      "name": "DFS carrying the number formed so far (value * 2 + bit); add it up at the leaves",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

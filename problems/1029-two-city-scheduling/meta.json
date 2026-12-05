@@ -1,0 +1,44 @@
+{
+  "id": 1029,
+  "slug": "two-city-scheduling",
+  "title": "Two City Scheduling",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "hungarian-algorithm",
+    "successive-shortest-path-algorithm"
+  ],
+  "patterns": [
+    "sort-by-cost-difference",
+    "greedy-exchange-argument",
+    "balanced-assignment"
+  ],
+  "signature": {
+    "name": "twoCitySchedCost",
+    "params": [
+      {
+        "name": "costs",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_difference",
+      "name": "Send everyone to city B, then refund the n people for whom switching to A saves the most (smallest costA - costB)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_count_to_a",
+      "name": "DP over people and the number sent to city A",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

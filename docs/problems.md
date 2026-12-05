@@ -2,7 +2,7 @@
 
 # Problems by number
 
-831 problems solved.
+841 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -837,3 +837,13 @@
 | 1018 | [Binary Prefix Divisible By 5](../problems/1018-binary-prefix-divisible-by-5/README.md) | Easy | Keep the prefix value modulo 5: appending a bit doubles it and adds the bit | local tests only |
 | 1019 | [Next Greater Node In Linked List](../problems/1019-next-greater-node-in-linked-list/README.md) | Medium | Walk the list keeping a stack of positions still waiting for a larger value | local tests only |
 | 1020 | [Number of Enclaves](../problems/1020-number-of-enclaves/README.md) | Medium | Flood-fill every land cell connected to the border, then count the land that remains | local tests only |
+| 1021 | [Remove Outermost Parentheses](../problems/1021-remove-outermost-parentheses/README.md) | Easy | Track the nesting depth: keep an opening bracket unless it opens depth 1, and a closing bracket unless it closes depth 1 | local tests only |
+| 1022 | [Sum of Root To Leaf Binary Numbers](../problems/1022-sum-of-root-to-leaf-binary-numbers/README.md) | Easy | DFS carrying the number formed so far (value * 2 + bit); add it up at the leaves | local tests only |
+| 1023 | [Camelcase Matching](../problems/1023-camelcase-matching/README.md) | Medium | Walk the query: a character equal to the next pattern character consumes it; any other character must be lowercase | local tests only |
+| 1024 | [Video Stitching](../problems/1024-video-stitching/README.md) | Medium | Record the farthest end for every start, then sweep like Jump Game II: extend the current clip only when it runs out; DP over time: fewest clips needed to cover [0, t] | local tests only |
+| 1025 | [Divisor Game](../problems/1025-divisor-game/README.md) | Easy | Alice wins exactly when n is even; DP over n: a position wins if some divisor move leads to a losing position | local tests only |
+| 1026 | [Maximum Difference Between Node and Ancestor](../problems/1026-maximum-difference-between-node-and-ancestor/README.md) | Medium | Carry the minimum and maximum of the current root-to-node path; every node compares itself with both | local tests only |
+| 1027 | [Longest Arithmetic Subsequence](../problems/1027-longest-arithmetic-subsequence/README.md) | Medium | For every index a table: common difference -> longest arithmetic subsequence ending there; DP on the last two elements: the element before them is determined, look up its latest position | local tests only |
+| 1028 | [Recover a Tree From Preorder Traversal](../problems/1028-recover-a-tree-from-preorder-traversal/README.md) | Hard | Read (depth, value) tokens; keep the current root-to-node path on a stack and cut it back to the token's depth | local tests only |
+| 1029 | [Two City Scheduling](../problems/1029-two-city-scheduling/README.md) | Medium | Send everyone to city B, then refund the n people for whom switching to A saves the most (smallest costA - costB); DP over people and the number sent to city A | local tests only |
+| 1030 | [Matrix Cells in Distance Order](../problems/1030-matrix-cells-in-distance-order/README.md) | Easy | List all cells and sort them by Manhattan distance to the centre; Bucket the cells by distance (at most R + C different values) and concatenate the buckets | local tests only |

@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["(()())(())"], "expected": "()()()"},
+    {"name": "example 2", "args": ["(()())(())(()(()))"], "expected": "()()()()(())"},
+    {"name": "example 3", "args": ["()()"], "expected": ""},
+    {"name": "one pair", "args": ["()"], "expected": ""},
+    {"name": "deep nesting", "args": ["((()))"], "expected": "(())"},
+    {"name": "one primitive with several parts", "args": ["(()()())"], "expected": "()()()"},
+    {"name": "mixed", "args": ["()(())((()))"], "expected": "()(())"}
+  ]
+}

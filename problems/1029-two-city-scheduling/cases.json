@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[10, 20], [30, 200], [400, 50], [30, 20]]], "expected": 110},
+    {"name": "example 2", "args": [[[259, 770], [448, 54], [926, 667], [184, 139], [840, 118], [577, 469]]], "expected": 1859},
+    {"name": "example 3", "args": [[[515, 563], [451, 713], [537, 709], [343, 819], [855, 779], [457, 60], [650, 359], [631, 42]]], "expected": 3086},
+    {"name": "two people", "args": [[[1, 2], [3, 4]]], "expected": 5},
+    {"name": "everyone prefers A", "args": [[[1, 100], [2, 100], [3, 100], [4, 100]]], "expected": 203},
+    {"name": "equal costs", "args": [[[5, 5], [5, 5]]], "expected": 10},
+    {"name": "the cheapest individual choices are unbalanced", "args": [[[1, 10], [1, 10], [1, 2], [1, 3]]], "expected": 7},
+    {"name": "opposite preferences", "args": [[[10, 1], [1, 10]]], "expected": 2}
+  ]
+}

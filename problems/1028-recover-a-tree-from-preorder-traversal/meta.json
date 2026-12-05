@@ -1,0 +1,37 @@
+{
+  "id": 1028,
+  "slug": "recover-a-tree-from-preorder-traversal",
+  "title": "Recover a Tree From Preorder Traversal",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "parse-with-depth-markers",
+    "stack-of-the-current-path",
+    "tree-construction-from-preorder"
+  ],
+  "signature": {
+    "name": "recoverFromPreorder",
+    "params": [
+      {
+        "name": "traversal",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_by_depth",
+      "name": "Read (depth, value) tokens; keep the current root-to-node path on a stack and cut it back to the token's depth",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}
