@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2661 problems solved.
+2669 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2667,3 +2667,11 @@
 | 3517 | [Smallest Palindromic Rearrangement I](../problems/3517-smallest-palindromic-rearrangement-i/README.md) | Medium | A palindrome is fixed by its first half; sort the first half, keep the middle letter (if any), and mirror the sorted half | local tests only |
 | 3518 | [Smallest Palindromic Rearrangement II](../problems/3518-smallest-palindromic-rearrangement-ii/README.md) | Hard | Build the first half letter by letter; for each candidate letter (smallest first), count the different arrangements of the remaining half letters (a multinomial, capped above k); skip whole groups while k is larger, then mirror the half | local tests only |
 | 3519 | [Count Numbers with Non-Decreasing Digits ](../problems/3519-count-numbers-with-non-decreasing-digits/README.md) | Hard | Write r and l in base b (dividing the decimal string by b again and again); count numbers up to x whose digits never go down with a digit DP that tracks the last digit and whether we are still on x's digits; answer = count(r) - count(l) + (l itself) | local tests only |
+| 3522 | [Calculate Score After Performing Instructions](../problems/3522-calculate-score-after-performing-instructions/README.md) | Medium | Follow the instructions from index 0, marking each visited index; stop when the walk leaves the array or comes back to a visited index | local tests only |
+| 3523 | [Make Array Non-decreasing](../problems/3523-make-array-non-decreasing/README.md) | Medium | Walk left to right with the running maximum; every number at least that maximum can stay as its own element, and every smaller one is merged into the block before it | local tests only |
+| 3524 | [Find X Value of Array I](../problems/3524-find-x-value-of-array-i/README.md) | Medium | Keep, for the subarrays ending at the current index, how many have each product remainder mod k; multiplying by the next number moves those counts, and the number alone adds one more | local tests only |
+| 3527 | [Find the Most Common Response](../problems/3527-find-the-most-common-response/README.md) | Medium | Remove repeats inside each day, count how many days each response appears in, and return the most common one (the smallest in dictionary order on a tie) | local tests only |
+| 3528 | [Unit Conversion I](../problems/3528-unit-conversion-i/README.md) | Medium | The conversions form a tree rooted at unit 0; walk it from the root, and each unit's amount is its parent's amount times the conversion factor, modulo 10^9 + 7 | local tests only |
+| 3529 | [Count Cells in Overlapping Horizontal and Vertical Substrings](../problems/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings/README.md) | Medium | Read the grid row by row into one string and column by column into another; find every match of the pattern in each with KMP and mark the covered cells with a difference array; count the cells covered both ways | local tests only |
+| 3531 | [Count Covered Buildings](../problems/3531-count-covered-buildings/README.md) | Medium | A building is covered when it is strictly between the leftmost and rightmost buildings of its row and strictly between the top and bottom ones of its column; record those four extremes per row and column, then check each building | local tests only |
+| 3532 | [Path Existence Queries in a Graph I](../problems/3532-path-existence-queries-in-a-graph-i/README.md) | Medium | The numbers are sorted, so each connected group is a run of neighbours whose gaps are at most maxDiff; give each index its group number and compare the numbers for each query | local tests only |

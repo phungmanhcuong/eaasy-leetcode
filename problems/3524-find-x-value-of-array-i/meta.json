@@ -1,0 +1,38 @@
+{
+  "id": 3524,
+  "slug": "find-x-value-of-array-i",
+  "title": "Find X Value of Array I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "remainder-counts"
+  ],
+  "signature": {
+    "name": "resultArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "products_ending_here",
+      "name": "Keep, for the subarrays ending at the current index, how many have each product remainder mod k; multiplying by the next number moves those counts, and the number alone adds one more",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

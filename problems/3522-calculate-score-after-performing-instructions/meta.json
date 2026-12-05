@@ -1,0 +1,39 @@
+{
+  "id": 3522,
+  "slug": "calculate-score-after-performing-instructions",
+  "title": "Calculate Score After Performing Instructions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "calculateScore",
+    "params": [
+      {
+        "name": "instructions",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "values"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_until_repeat",
+      "name": "Follow the instructions from index 0, marking each visited index; stop when the walk leaves the array or comes back to a visited index",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

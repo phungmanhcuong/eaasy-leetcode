@@ -1,0 +1,35 @@
+{
+  "id": 3523,
+  "slug": "make-array-non-decreasing",
+  "title": "Make Array Non-decreasing",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "greedy"
+  ],
+  "signature": {
+    "name": "maximumPossibleSize",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_max",
+      "name": "Walk left to right with the running maximum; every number at least that maximum can stay as its own element, and every smaller one is merged into the block before it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

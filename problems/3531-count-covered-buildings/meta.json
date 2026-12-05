@@ -1,0 +1,38 @@
+{
+  "id": 3531,
+  "slug": "count-covered-buildings",
+  "title": "Count Covered Buildings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "min-max-per-line"
+  ],
+  "signature": {
+    "name": "countCoveredBuildings",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "buildings"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inside_both_ways",
+      "name": "A building is covered when it is strictly between the leftmost and rightmost buildings of its row and strictly between the top and bottom ones of its column; record those four extremes per row and column, then check each building",
+      "time": "O(b)",
+      "space": "O(n)"
+    }
+  ]
+}

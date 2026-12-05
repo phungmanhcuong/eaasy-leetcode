@@ -1,0 +1,35 @@
+{
+  "id": 3527,
+  "slug": "find-the-most-common-response",
+  "title": "Find the Most Common Response",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-with-dedup"
+  ],
+  "signature": {
+    "name": "findCommonResponse",
+    "params": [
+      {
+        "name": "responses",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_once_per_day",
+      "name": "Remove repeats inside each day, count how many days each response appears in, and return the most common one (the smallest in dictionary order on a tie)",
+      "time": "O(total length)",
+      "space": "O(distinct responses)"
+    }
+  ]
+}

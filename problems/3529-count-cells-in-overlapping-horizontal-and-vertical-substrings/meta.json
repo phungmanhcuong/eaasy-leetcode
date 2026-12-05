@@ -1,0 +1,41 @@
+{
+  "id": 3529,
+  "slug": "count-cells-in-overlapping-horizontal-and-vertical-substrings",
+  "title": "Count Cells in Overlapping Horizontal and Vertical Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "rolling-hash",
+    "string-matching",
+    "matrix",
+    "hash-function"
+  ],
+  "patterns": [
+    "string-matching-with-kmp"
+  ],
+  "signature": {
+    "name": "countCells",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      },
+      {
+        "type": "string",
+        "name": "pattern"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_and_column_reads",
+      "name": "Read the grid row by row into one string and column by column into another; find every match of the pattern in each with KMP and mark the covered cells with a difference array; count the cells covered both ways",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

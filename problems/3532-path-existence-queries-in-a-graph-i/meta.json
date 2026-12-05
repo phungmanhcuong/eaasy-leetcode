@@ -1,0 +1,48 @@
+{
+  "id": 3532,
+  "slug": "path-existence-queries-in-a-graph-i",
+  "title": "Path Existence Queries in a Graph I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "sorted-groups"
+  ],
+  "signature": {
+    "name": "pathExistenceQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      },
+      {
+        "type": "integer",
+        "name": "maxDiff"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_ids",
+      "name": "The numbers are sorted, so each connected group is a run of neighbours whose gaps are at most maxDiff; give each index its group number and compare the numbers for each query",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3528,
+  "slug": "unit-conversion-i",
+  "title": "Unit Conversion I",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "graph-walk-with-rates"
+  ],
+  "signature": {
+    "name": "baseUnitConversions",
+    "params": [
+      {
+        "name": "conversions",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiply_down_the_tree",
+      "name": "The conversions form a tree rooted at unit 0; walk it from the root, and each unit's amount is its parent's amount times the conversion factor, modulo 10^9 + 7",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

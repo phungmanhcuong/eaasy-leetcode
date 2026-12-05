@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["a", "a", "c", "c"], ["b", "b", "b", "c"], ["a", "a", "b", "a"], ["c", "a", "a", "c"], ["a", "a", "b", "a"]], "abaca"], "expected": 1},
+    {"name": "example 2", "args": [[["c", "a", "a", "a"], ["a", "a", "b", "a"], ["b", "b", "a", "a"], ["a", "a", "b", "a"]], "aba"], "expected": 4},
+    {"name": "example 3", "args": [[["a"]], "a"], "expected": 1}
+  ]
+}
