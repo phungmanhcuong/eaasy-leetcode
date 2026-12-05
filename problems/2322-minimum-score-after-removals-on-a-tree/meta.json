@@ -1,0 +1,39 @@
+{
+  "id": 2322,
+  "slug": "minimum-score-after-removals-on-a-tree",
+  "title": "Minimum Score After Removals on a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "subtree-xor-and-ancestor-check"
+  ],
+  "signature": {
+    "name": "minimumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_of_cuts",
+      "name": "Root the tree; compute each subtree's XOR and entry/exit times (to tell ancestors apart); removing the edges above nodes u and v gives three parts whose XORs depend on whether one is inside the other; try every pair",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

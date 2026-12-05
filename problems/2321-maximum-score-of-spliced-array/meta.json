@@ -1,0 +1,37 @@
+{
+  "id": 2321,
+  "slug": "maximum-score-of-spliced-array",
+  "title": "Maximum Score Of Spliced Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane-on-differences"
+  ],
+  "signature": {
+    "name": "maximumsSplicedArray",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_swap_gain",
+      "name": "Swapping a stretch into nums1 gains (nums2 - nums1) on that stretch: the best gain is a maximum subarray sum (Kadane); do it for both arrays and take the better total",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

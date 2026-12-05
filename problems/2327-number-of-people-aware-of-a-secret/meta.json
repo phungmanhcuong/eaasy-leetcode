@@ -1,0 +1,42 @@
+{
+  "id": 2327,
+  "slug": "number-of-people-aware-of-a-secret",
+  "title": "Number of People Aware of a Secret",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "queue",
+    "simulation"
+  ],
+  "patterns": [
+    "dp-new-people-per-day"
+  ],
+  "signature": {
+    "name": "peopleAwareOfSecret",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "delay"
+      },
+      {
+        "type": "integer",
+        "name": "forget"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "new_per_day",
+      "name": "new[d] = people who learn the secret on day d: the sum of new[d'] for the days d' whose people are sharing on day d (from d - forget + 1 to d - delay); at the end, add up those who have not forgotten",
+      "time": "O(n * forget)",
+      "space": "O(n)"
+    }
+  ]
+}

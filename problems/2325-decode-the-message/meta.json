@@ -1,0 +1,37 @@
+{
+  "id": 2325,
+  "slug": "decode-the-message",
+  "title": "Decode the Message",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "build-a-substitution-table"
+  ],
+  "signature": {
+    "name": "decodeMessage",
+    "params": [
+      {
+        "name": "key",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "message"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "substitution_table",
+      "name": "Read the key and map each new letter, in order of first appearance, to a, b, c, ...; then translate the message, keeping spaces",
+      "time": "O(key + message)",
+      "space": "O(1)"
+    }
+  ]
+}

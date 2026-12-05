@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        4
+      ],
+      "expected": 184
+    },
+    {
+      "name": "example 2",
+      "args": [
+        2
+      ],
+      "expected": 22
+    },
+    {
+      "name": "one roll",
+      "args": [
+        1
+      ],
+      "expected": 6
+    },
+    {
+      "name": "long",
+      "args": [
+        100
+      ],
+      "expected": 534856607
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2331,
+  "slug": "evaluate-boolean-binary-tree",
+  "title": "Evaluate Boolean Binary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "evaluate-expression-tree"
+  ],
+  "signature": {
+    "name": "evaluateTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "evaluate",
+      "name": "A leaf is its own value (0 or 1); an inner node is the OR (2) or the AND (3) of its two children's results",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

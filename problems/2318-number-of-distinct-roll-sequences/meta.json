@@ -1,0 +1,33 @@
+{
+  "id": 2318,
+  "slug": "number-of-distinct-roll-sequences",
+  "title": "Number of Distinct Roll Sequences",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "dp-over-the-last-two-values"
+  ],
+  "signature": {
+    "name": "distinctSequences",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_two_dp",
+      "name": "dp[a][b] = number of valid sequences so far ending with ... a, b; the next value c must have gcd(b, c) = 1, c != b and c != a; repeat n times",
+      "time": "O(n * 6^3)",
+      "space": "O(6^2)"
+    }
+  ]
+}

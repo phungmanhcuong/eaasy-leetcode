@@ -1,0 +1,43 @@
+{
+  "id": 2326,
+  "slug": "spiral-matrix-iv",
+  "title": "Spiral Matrix IV",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "linked-list",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "spiral-walk"
+  ],
+  "signature": {
+    "name": "spiralMatrix",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "ListNode",
+        "name": "head"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "turn_at_walls",
+      "name": "Fill a grid of -1s; walk in a spiral (right, down, left, up), turning when the next cell is outside or already filled, writing the list values until the list ends",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

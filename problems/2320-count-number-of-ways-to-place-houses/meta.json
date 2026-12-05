@@ -1,0 +1,33 @@
+{
+  "id": 2320,
+  "slug": "count-number-of-ways-to-place-houses",
+  "title": "Count Number of Ways to Place Houses",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "fibonacci-dp",
+    "independent-sides"
+  ],
+  "signature": {
+    "name": "countHousePlacements",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_side_squared",
+      "name": "The two sides of the street do not affect each other; one side with no two houses next to each other has a Fibonacci-like count (empty or house at each plot); the answer is that count squared",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1778 problems solved.
+1790 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1784,3 +1784,15 @@
 | 2312 | [Selling Pieces of Wood](../problems/2312-selling-pieces-of-wood/README.md) | Hard | best[h][w] = most money for an h x w piece: sell it as is (if there is a price), or cut it once horizontally or vertically and add the best of the two parts | local tests only |
 | 2315 | [Count Asterisks](../problems/2315-count-asterisks/README.md) | Easy | Walk the string with a flag that flips at every '|'; count the '*' while the flag says we are outside a pair | local tests only |
 | 2316 | [Count Unreachable Pairs of Nodes in an Undirected Graph](../problems/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/README.md) | Medium | Find the size of each connected group (union-find); a node can't reach anyone outside its own group, so add up size * (nodes in groups already counted) as you go | local tests only |
+| 2317 | [Maximum XOR After Operations ](../problems/2317-maximum-xor-after-operations/README.md) | Medium | The operation can only turn bits off, and it can turn off any bit in any number; so every bit that appears somewhere can be kept in exactly one number: the answer is the OR of all numbers | local tests only |
+| 2318 | [Number of Distinct Roll Sequences](../problems/2318-number-of-distinct-roll-sequences/README.md) | Hard | dp[a][b] = number of valid sequences so far ending with ... a, b; the next value c must have gcd(b, c) = 1, c != b and c != a; repeat n times | local tests only |
+| 2319 | [Check if Matrix Is X-Matrix](../problems/2319-check-if-matrix-is-x-matrix/README.md) | Easy | A cell is on a diagonal when r == c or r + c == n - 1; those must be non-zero and all other cells zero | local tests only |
+| 2320 | [Count Number of Ways to Place Houses](../problems/2320-count-number-of-ways-to-place-houses/README.md) | Medium | The two sides of the street do not affect each other; one side with no two houses next to each other has a Fibonacci-like count (empty or house at each plot); the answer is that count squared | local tests only |
+| 2321 | [Maximum Score Of Spliced Array](../problems/2321-maximum-score-of-spliced-array/README.md) | Hard | Swapping a stretch into nums1 gains (nums2 - nums1) on that stretch: the best gain is a maximum subarray sum (Kadane); do it for both arrays and take the better total | local tests only |
+| 2322 | [Minimum Score After Removals on a Tree](../problems/2322-minimum-score-after-removals-on-a-tree/README.md) | Hard | Root the tree; compute each subtree's XOR and entry/exit times (to tell ancestors apart); removing the edges above nodes u and v gives three parts whose XORs depend on whether one is inside the other; try every pair | local tests only |
+| 2325 | [Decode the Message](../problems/2325-decode-the-message/README.md) | Easy | Read the key and map each new letter, in order of first appearance, to a, b, c, ...; then translate the message, keeping spaces | local tests only |
+| 2326 | [Spiral Matrix IV](../problems/2326-spiral-matrix-iv/README.md) | Medium | Fill a grid of -1s; walk in a spiral (right, down, left, up), turning when the next cell is outside or already filled, writing the list values until the list ends | local tests only |
+| 2327 | [Number of People Aware of a Secret](../problems/2327-number-of-people-aware-of-a-secret/README.md) | Medium | new[d] = people who learn the secret on day d: the sum of new[d'] for the days d' whose people are sharing on day d (from d - forget + 1 to d - delay); at the end, add up those who have not forgotten | local tests only |
+| 2328 | [Number of Increasing Paths in a Grid](../problems/2328-number-of-increasing-paths-in-a-grid/README.md) | Hard | paths[cell] = increasing paths that end at that cell = 1 + the paths ending at each smaller neighbour; handle cells from small to large values so neighbours are ready; add everything up | local tests only |
+| 2331 | [Evaluate Boolean Binary Tree](../problems/2331-evaluate-boolean-binary-tree/README.md) | Easy | A leaf is its own value (0 or 1); an inner node is the OR (2) or the AND (3) of its two children's results | local tests only |
+| 2332 | [The Latest Time to Catch a Bus](../problems/2332-the-latest-time-to-catch-a-bus/README.md) | Medium | Sort buses and passengers and simulate who boards; on the last bus, you can arrive at its departure time if it has room, otherwise just before the last passenger who boarded it; then step back past any time already taken | local tests only |
