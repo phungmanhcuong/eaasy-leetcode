@@ -1,0 +1,35 @@
+{
+  "id": 4056,
+  "slug": "number-of-intersecting-interval-pairs-i",
+  "title": "Number of Intersecting Interval Pairs I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "countIntersectingIntervals",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_pairs",
+      "name": "Two closed intervals meet exactly when the larger start is at most the smaller end; check every pair",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

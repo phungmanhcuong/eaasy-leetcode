@@ -1,0 +1,40 @@
+{
+  "id": 4055,
+  "slug": "count-shadow-pairs-ii",
+  "title": "Count Shadow Pairs II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "stack",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sorting",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "divide-and-conquer",
+    "fenwick-counting"
+  ],
+  "signature": {
+    "name": "shadowPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_and_count",
+      "name": "A pair is valid when the box between its two points (positions and values) has no point strictly inside; split the array in half; for i on the left, the partner's value must not exceed the smallest bigger value after i in the left half, and for j on the right, the partner's value must be at least the largest smaller value before j in the right half; count the crossing pairs with a Fenwick tree, and recurse on each half",
+      "time": "O(n log^2 n)",
+      "space": "O(n)"
+    }
+  ]
+}

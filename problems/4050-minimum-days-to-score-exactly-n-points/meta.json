@@ -1,0 +1,33 @@
+{
+  "id": 4050,
+  "slug": "minimum-days-to-score-exactly-n-points",
+  "title": "Minimum Days to Score Exactly N Points",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "unbounded-knapsack"
+  ],
+  "signature": {
+    "name": "minDays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "streak_knapsack",
+      "name": "A streak of k days scores k(k + 1)/2; a plan is a list of streaks with one skipped day between them; best[v] = fewest days (counting a skip after every streak) to score exactly v, trying every length for the last streak; the answer drops the final skip",
+      "time": "O(n sqrt n)",
+      "space": "O(n)"
+    }
+  ]
+}

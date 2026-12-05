@@ -1,0 +1,34 @@
+{
+  "id": 4054,
+  "slug": "count-shadow-pairs-i",
+  "title": "Count Shadow Pairs I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "next-smaller-element"
+  ],
+  "signature": {
+    "name": "shadowPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "until_next_smaller",
+      "name": "For each i, a partner j must come before the first smaller number after i; everything up to there is at least nums[i], so count those positions minus the copies equal to nums[i] (binary search in that value's position list)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 4053,
+  "slug": "minimum-operations-to-make-every-element-palindromic",
+  "title": "Minimum Operations to Make Every Element Palindromic",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "nearest-palindrome"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nearest_same_parity_palindrome",
+      "name": "Steps of 2 keep the parity, so each number must reach the nearest positive palindrome with the same parity; a palindrome's parity is its first digit's, so the candidates are the palindromes from the number's own first half (and its neighbours), plus the first and last palindrome for every first digit and nearby length; take the closest one with the right parity",
+      "time": "O(n * 60 * digits)",
+      "space": "O(1)"
+    }
+  ]
+}

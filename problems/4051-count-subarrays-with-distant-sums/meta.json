@@ -1,0 +1,45 @@
+{
+  "id": 4051,
+  "slug": "count-subarrays-with-distant-sums",
+  "title": "Count Subarrays with Distant Sums",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "binary-indexed-tree",
+    "segment-tree",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "complement-counting",
+    "fenwick-counting"
+  ],
+  "signature": {
+    "name": "distantSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "goal"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_near_and_subtract",
+      "name": "Count the subarrays whose sum is strictly between goal - k and goal + k (the 'near' ones), and subtract from the total; near subarrays are pairs of prefix sums whose difference lies in that open range, counted with a Fenwick tree over the sorted prefix sums",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

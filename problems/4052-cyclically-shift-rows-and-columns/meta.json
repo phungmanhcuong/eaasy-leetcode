@@ -1,0 +1,46 @@
+{
+  "id": 4052,
+  "slug": "cyclically-shift-rows-and-columns",
+  "title": "Cyclically Shift Rows and Columns",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "cyclicShift",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "grid"
+      },
+      {
+        "type": "integer[]",
+        "name": "rowShift"
+      },
+      {
+        "type": "integer[]",
+        "name": "colShift"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shift_rows_then_columns",
+      "name": "Build the grid after the row shifts (the new [i][j] is the old [i][(j + shift) % n]), then do the same for the columns",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

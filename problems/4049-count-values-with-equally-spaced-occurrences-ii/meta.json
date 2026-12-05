@@ -1,0 +1,33 @@
+{
+  "id": 4049,
+  "slug": "count-values-with-equally-spaced-occurrences-ii",
+  "title": "Count Values With Equally Spaced Occurrences II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "positions-per-value"
+  ],
+  "signature": {
+    "name": "countSpecialIntegers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "equal_gaps",
+      "name": "List each value's positions; it is special when it has at least three and every gap between neighbouring positions is the same",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
