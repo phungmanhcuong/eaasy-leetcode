@@ -1,0 +1,36 @@
+{
+  "id": 1963,
+  "slug": "minimum-number-of-swaps-to-make-the-string-balanced",
+  "title": "Minimum Number of Swaps to Make the String Balanced",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "stack",
+    "greedy",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "count-unmatched-brackets"
+  ],
+  "signature": {
+    "name": "minSwaps",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "unmatched_closes",
+      "name": "Scan with a balance counter; count the ']' that have no '[' to match; each swap fixes two of them, so the answer is (unmatched + 1) / 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

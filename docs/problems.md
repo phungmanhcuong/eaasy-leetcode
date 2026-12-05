@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1500 problems solved.
+1512 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1506,3 +1506,15 @@
 | 1957 | [Delete Characters to Make Fancy String](../problems/1957-delete-characters-to-make-fancy-string/README.md) | Easy | Build the result letter by letter, skipping a letter that would be the third equal one in a row | local tests only |
 | 1958 | [Check if Move is Legal](../problems/1958-check-if-move-is-legal/README.md) | Medium | From the move, walk in each of 8 directions over the other colour; the move is legal if some direction then reaches our colour after at least one opposite cell | local tests only |
 | 1959 | [Minimum Total Space Wasted With K Resizing Operations](../problems/1959-minimum-total-space-wasted-with-k-resizing-operations/README.md) | Medium | k resizes split the timeline into k + 1 blocks; a block costs max * length - sum; dp over (end of the block, blocks used) | local tests only |
+| 1960 | [Maximum Product of the Length of Two Palindromic Substrings](../problems/1960-maximum-product-of-the-length-of-two-palindromic-substrings/README.md) | Hard | Manacher's algorithm gives the longest odd palindrome around every centre; from it build the best palindrome ending at or before each index and starting at or after it; try every split point | local tests only |
+| 1961 | [Check If String Is a Prefix of Array](../problems/1961-check-if-string-is-a-prefix-of-array/README.md) | Easy | Join the words one by one; as soon as the joined text is as long as s, compare | local tests only |
+| 1962 | [Remove Stones to Minimize the Total](../problems/1962-remove-stones-to-minimize-the-total/README.md) | Medium | Each time, take the largest pile from a max-heap and remove floor(pile / 2) stones | local tests only |
+| 1963 | [Minimum Number of Swaps to Make the String Balanced](../problems/1963-minimum-number-of-swaps-to-make-the-string-balanced/README.md) | Medium | Scan with a balance counter; count the ']' that have no '[' to match; each swap fixes two of them, so the answer is (unmatched + 1) / 2 | local tests only |
+| 1964 | [Find the Longest Valid Obstacle Course at Each Position](../problems/1964-find-the-longest-valid-obstacle-course-at-each-position/README.md) | Hard | The longest non-decreasing subsequence ending at each index: keep the smallest possible last value for every length, and find each obstacle's place with an upper-bound binary search | local tests only |
+| 1967 | [Number of Strings That Appear as Substrings in Word](../problems/1967-number-of-strings-that-appear-as-substrings-in-word/README.md) | Easy | Count the patterns that appear inside word | local tests only |
+| 1968 | [Array With Elements Not Equal to Average of Neighbors](../problems/1968-array-with-elements-not-equal-to-average-of-neighbors/README.md) | Medium | Sort, then alternate small and large halves; each middle number is then smaller (or larger) than both neighbours, so it cannot be their average | local tests only |
+| 1969 | [Minimum Non-Zero Product of the Array Elements](../problems/1969-minimum-non-zero-product-of-the-array-elements/README.md) | Medium | Bit swaps can pair up the numbers into (1, 2^p - 2); the minimum product is (2^p - 1) * (2^p - 2)^(2^(p-1) - 1), computed with fast modular power | local tests only |
+| 1970 | [Last Day Where You Can Still Cross](../problems/1970-last-day-where-you-can-still-cross/README.md) | Hard | If you can cross on day d, you can cross on every earlier day; binary search the day and check with a BFS from the top row over land | local tests only |
+| 1971 | [Find if Path Exists in Graph](../problems/1971-find-if-path-exists-in-graph/README.md) | Easy | Join the ends of every edge with union-find; a path exists when source and destination end up in the same group | local tests only |
+| 1974 | [Minimum Time to Type Word Using Special Typewriter](../problems/1974-minimum-time-to-type-word-using-special-typewriter/README.md) | Easy | Move the pointer the shorter way around the 26-letter circle to each next letter, plus one second to type it | local tests only |
+| 1975 | [Maximum Matrix Sum](../problems/1975-maximum-matrix-sum/README.md) | Medium | Flipping neighbouring pairs can move a minus sign anywhere and cancel minus signs in pairs; so with an even count of negatives every value counts positively, otherwise the smallest absolute value stays negative | local tests only |

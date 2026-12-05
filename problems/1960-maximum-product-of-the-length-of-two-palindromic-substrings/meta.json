@@ -1,0 +1,38 @@
+{
+  "id": 1960,
+  "slug": "maximum-product-of-the-length-of-two-palindromic-substrings",
+  "title": "Maximum Product of the Length of Two Palindromic Substrings",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "rolling-hash",
+    "hash-function",
+    "manacher",
+    "palindromic-tree"
+  ],
+  "patterns": [
+    "manacher-odd-palindromes",
+    "best-on-each-side-of-a-split"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "manacher_split",
+      "name": "Manacher's algorithm gives the longest odd palindrome around every centre; from it build the best palindrome ending at or before each index and starting at or after it; try every split point",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

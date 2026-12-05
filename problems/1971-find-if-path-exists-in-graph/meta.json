@@ -1,0 +1,47 @@
+{
+  "id": 1971,
+  "slug": "find-if-path-exists-in-graph",
+  "title": "Find if Path Exists in Graph",
+  "difficulty": "Easy",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-or-bfs-reachability"
+  ],
+  "signature": {
+    "name": "validPath",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "source"
+      },
+      {
+        "type": "integer",
+        "name": "destination"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_find",
+      "name": "Join the ends of every edge with union-find; a path exists when source and destination end up in the same group",
+      "time": "O((n + E) α(n))",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1961,
+  "slug": "check-if-string-is-a-prefix-of-array",
+  "title": "Check If String Is a Prefix of Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "build-prefix-and-compare"
+  ],
+  "signature": {
+    "name": "isPrefixString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string[]",
+        "name": "words"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_until_long_enough",
+      "name": "Join the words one by one; as soon as the joined text is as long as s, compare",
+      "time": "O(len(s))",
+      "space": "O(len(s))"
+    }
+  ]
+}

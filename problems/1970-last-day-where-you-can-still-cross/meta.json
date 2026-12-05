@@ -1,0 +1,46 @@
+{
+  "id": 1970,
+  "slug": "last-day-where-you-can-still-cross",
+  "title": "Last Day Where You Can Still Cross",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "binary-search-on-the-day",
+    "bfs-check"
+  ],
+  "signature": {
+    "name": "latestDayToCross",
+    "params": [
+      {
+        "name": "row",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "col"
+      },
+      {
+        "type": "integer[][]",
+        "name": "cells"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_day_bfs",
+      "name": "If you can cross on day d, you can cross on every earlier day; binary search the day and check with a BFS from the top row over land",
+      "time": "O(row * col * log(row * col))",
+      "space": "O(row * col)"
+    }
+  ]
+}

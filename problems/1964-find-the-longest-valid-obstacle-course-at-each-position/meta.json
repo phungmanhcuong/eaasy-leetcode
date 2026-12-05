@@ -1,0 +1,35 @@
+{
+  "id": 1964,
+  "slug": "find-the-longest-valid-obstacle-course-at-each-position",
+  "title": "Find the Longest Valid Obstacle Course at Each Position",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "binary-indexed-tree",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "lis-with-binary-search"
+  ],
+  "signature": {
+    "name": "longestObstacleCourseAtEachPosition",
+    "params": [
+      {
+        "name": "obstacles",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "tails_upper_bound",
+      "name": "The longest non-decreasing subsequence ending at each index: keep the smallest possible last value for every length, and find each obstacle's place with an upper-bound binary search",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

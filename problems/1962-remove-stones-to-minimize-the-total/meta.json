@@ -1,0 +1,38 @@
+{
+  "id": 1962,
+  "slug": "remove-stones-to-minimize-the-total",
+  "title": "Remove Stones to Minimize the Total",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "max-heap-greedy"
+  ],
+  "signature": {
+    "name": "minStoneSum",
+    "params": [
+      {
+        "name": "piles",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halve_largest",
+      "name": "Each time, take the largest pile from a max-heap and remove floor(pile / 2) stones",
+      "time": "O(n + k log n)",
+      "space": "O(n)"
+    }
+  ]
+}

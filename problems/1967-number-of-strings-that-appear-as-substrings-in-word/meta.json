@@ -1,0 +1,37 @@
+{
+  "id": 1967,
+  "slug": "number-of-strings-that-appear-as-substrings-in-word",
+  "title": "Number of Strings That Appear as Substrings in Word",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "substring-check"
+  ],
+  "signature": {
+    "name": "numOfStrings",
+    "params": [
+      {
+        "name": "patterns",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "word"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contains_each",
+      "name": "Count the patterns that appear inside word",
+      "time": "O(total pattern length * len(word))",
+      "space": "O(1)"
+    }
+  ]
+}

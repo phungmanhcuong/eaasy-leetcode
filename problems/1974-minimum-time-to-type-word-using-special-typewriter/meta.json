@@ -1,0 +1,33 @@
+{
+  "id": 1974,
+  "slug": "minimum-time-to-type-word-using-special-typewriter",
+  "title": "Minimum Time to Type Word Using Special Typewriter",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "shortest-way-around-a-circle"
+  ],
+  "signature": {
+    "name": "minTimeToType",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "circle_distance",
+      "name": "Move the pointer the shorter way around the 26-letter circle to each next letter, plus one second to type it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

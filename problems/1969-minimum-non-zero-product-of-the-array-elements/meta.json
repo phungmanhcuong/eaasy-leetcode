@@ -1,0 +1,35 @@
+{
+  "id": 1969,
+  "slug": "minimum-non-zero-product-of-the-array-elements",
+  "title": "Minimum Non-Zero Product of the Array Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy",
+    "recursion"
+  ],
+  "patterns": [
+    "pair-into-one-and-max-minus-one",
+    "fast-power"
+  ],
+  "signature": {
+    "name": "minNonZeroProduct",
+    "params": [
+      {
+        "name": "p",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_formula",
+      "name": "Bit swaps can pair up the numbers into (1, 2^p - 2); the minimum product is (2^p - 1) * (2^p - 2)^(2^(p-1) - 1), computed with fast modular power",
+      "time": "O(p)",
+      "space": "O(1)"
+    }
+  ]
+}

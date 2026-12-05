@@ -1,0 +1,34 @@
+{
+  "id": 1968,
+  "slug": "array-with-elements-not-equal-to-average-of-neighbors",
+  "title": "Array With Elements Not Equal to Average of Neighbors",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-interleave"
+  ],
+  "signature": {
+    "name": "rearrangeArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "small_large_alternate",
+      "name": "Sort, then alternate small and large halves; each middle number is then smaller (or larger) than both neighbours, so it cannot be their average",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
