@@ -1,0 +1,37 @@
+{
+  "id": 3030,
+  "slug": "find-the-grid-of-region-average",
+  "title": "Find the Grid of Region Average",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-simulation"
+  ],
+  "signature": {
+    "name": "resultGrid",
+    "params": [
+      {
+        "name": "image",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "regions_then_average",
+      "name": "Check every 3x3 square: if all side-by-side neighbours inside differ by at most threshold, it is a region and its value is its rounded-down average; each cell then takes the rounded-down average of the region values it belongs to, or keeps its own value",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

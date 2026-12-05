@@ -1,0 +1,38 @@
+{
+  "id": 3026,
+  "slug": "maximum-good-subarray-sum",
+  "title": "Maximum Good Subarray Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-with-best-start"
+  ],
+  "signature": {
+    "name": "maximumSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_start_by_value",
+      "name": "A good subarray starts with value v and ends with v + k or v - k; with prefix sums, for each value keep the smallest prefix sum just before one of its copies; each end then looks up the best start",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

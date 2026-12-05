@@ -1,0 +1,39 @@
+{
+  "id": 3031,
+  "slug": "minimum-time-to-revert-word-to-initial-state-ii",
+  "title": "Minimum Time to Revert Word to Initial State II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "z-function"
+  ],
+  "signature": {
+    "name": "minimumTimeToInitialState",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "z_function",
+      "name": "Same idea as 3029: the word can be back after t seconds when word[t*k:] is a prefix of word; the Z-function tells, for every position, how long the matching prefix is, so each check is O(1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

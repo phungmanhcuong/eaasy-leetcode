@@ -1,0 +1,32 @@
+{
+  "id": 3019,
+  "slug": "number-of-changing-keys",
+  "title": "Number of Changing Keys",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "compare-neighbours"
+  ],
+  "signature": {
+    "name": "countKeyChanges",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lowercase_compare",
+      "name": "Ignore upper and lower case; count the places where a letter differs from the one before it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

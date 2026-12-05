@@ -1,0 +1,41 @@
+{
+  "id": 3017,
+  "slug": "count-the-number-of-houses-at-a-certain-distance-ii",
+  "title": "Count the Number of Houses at a Certain Distance II",
+  "difficulty": "Hard",
+  "topics": [
+    "graph",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "split-into-parts-then-count"
+  ],
+  "signature": {
+    "name": "countOfPairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cycle_and_tails",
+      "name": "The street plus the extra road is a cycle (houses x..y) with a tail on each side; count pairs inside each tail, inside the cycle, between a tail and the cycle, and between the two tails, adding whole ranges of distances with a difference array",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 3021,
+  "slug": "alice-and-bob-playing-flower-game",
+  "title": "Alice and Bob Playing Flower Game",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "parity-counting"
+  ],
+  "signature": {
+    "name": "flowerGame",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "odd_total",
+      "name": "Alice wins exactly when the total number of flowers is odd; count the pairs with one odd and one even number: that is n * m / 2 rounded down",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

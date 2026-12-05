@@ -1,0 +1,36 @@
+{
+  "id": 3027,
+  "slug": "find-the-number-of-ways-to-place-people-ii",
+  "title": "Find the Number of Ways to Place People II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "sort-then-scan-with-a-bound"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_scan",
+      "name": "Sort by x (and by y from high to low on ties); for each A, scan the points after it: a point B not higher than A counts if it is higher than every such point seen so far, otherwise something blocks the rectangle",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

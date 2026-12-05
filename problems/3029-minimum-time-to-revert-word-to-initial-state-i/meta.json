@@ -1,0 +1,39 @@
+{
+  "id": 3029,
+  "slug": "minimum-time-to-revert-word-to-initial-state-i",
+  "title": "Minimum Time to Revert Word to Initial State I",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "rolling-hash",
+    "string-matching",
+    "hash-function"
+  ],
+  "patterns": [
+    "suffix-equals-prefix"
+  ],
+  "signature": {
+    "name": "minimumTimeToInitialState",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_suffixes",
+      "name": "After t seconds the first t*k letters are gone and the end can be anything; so the word can be back once word[t*k:] is a prefix of word, or once everything has been removed; try t = 1, 2, ...",
+      "time": "O(n^2 / k)",
+      "space": "O(n)"
+    }
+  ]
+}

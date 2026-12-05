@@ -1,0 +1,36 @@
+{
+  "id": 3025,
+  "slug": "find-the-number-of-ways-to-place-people-i",
+  "title": "Find the Number of Ways to Place People I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_pair",
+      "name": "There are at most 50 points, so for every pair where A is up and to the left of B, check that no other point lies in the rectangle between them (borders included)",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

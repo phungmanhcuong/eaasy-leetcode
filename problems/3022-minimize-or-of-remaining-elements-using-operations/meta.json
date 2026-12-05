@@ -1,0 +1,38 @@
+{
+  "id": 3022,
+  "slug": "minimize-or-of-remaining-elements-using-operations",
+  "title": "Minimize OR of Remaining Elements Using Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-greedy-from-the-top"
+  ],
+  "signature": {
+    "name": "minOrAfterOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_greedy",
+      "name": "Decide the answer's bits from the highest; try to make bit b 0 (together with the bits already forced to 0): count the merges needed when every group must AND to 0 on those bits; if that needs more than k merges, bit b has to stay 1",
+      "time": "O(30 n)",
+      "space": "O(1)"
+    }
+  ]
+}
