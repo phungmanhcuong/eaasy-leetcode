@@ -1,0 +1,36 @@
+{
+  "id": 2122,
+  "slug": "recover-the-original-array",
+  "title": "Recover the Original Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "guess-k-then-greedy-pairing"
+  ],
+  "signature": {
+    "name": "recoverArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_k",
+      "name": "The smallest number is some original minus k, so its partner (plus k) is one of the others: try each gap to it as 2k; for one k, pair the smallest unused number x with x + 2k, greedily, using counts",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

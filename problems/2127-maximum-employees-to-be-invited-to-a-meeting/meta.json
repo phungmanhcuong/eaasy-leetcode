@@ -1,0 +1,38 @@
+{
+  "id": 2127,
+  "slug": "maximum-employees-to-be-invited-to-a-meeting",
+  "title": "Maximum Employees to Be Invited to a Meeting",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "depth-first-search",
+    "graph",
+    "topological-sort",
+    "kosarajus-algorithm",
+    "tarjans-scc-algorithm"
+  ],
+  "patterns": [
+    "functional-graph-cycles-and-chains"
+  ],
+  "signature": {
+    "name": "maximumInvitations",
+    "params": [
+      {
+        "name": "favorite",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cycles_and_chains",
+      "name": "Each person points to their favorite, so the graph is cycles with chains hanging off them; peel the chains with a topological sort (recording each node's longest chain); the answer is the biggest cycle of 3 or more, or the sum over all pairs who like each other of 2 plus the longest chain into each",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

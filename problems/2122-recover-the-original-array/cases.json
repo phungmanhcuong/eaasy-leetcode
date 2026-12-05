@@ -1,0 +1,9 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [[2, 10, 6, 4, 8, 12]], "expected": [3, 7, 11]},
+    {"name": "example 2", "args": [[1, 1, 3, 3]], "expected": [2, 2]},
+    {"name": "example 3", "args": [[5, 435]], "expected": [220]},
+    {"name": "first gap is wrong", "args": [[1, 3, 5, 7]], "expected": [3, 5]}
+  ]
+}

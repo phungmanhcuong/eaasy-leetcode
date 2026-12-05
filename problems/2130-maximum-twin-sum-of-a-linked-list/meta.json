@@ -1,0 +1,35 @@
+{
+  "id": 2130,
+  "slug": "maximum-twin-sum-of-a-linked-list",
+  "title": "Maximum Twin Sum of a Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers",
+    "stack"
+  ],
+  "patterns": [
+    "fast-and-slow-pointers",
+    "reverse-half-a-list"
+  ],
+  "signature": {
+    "name": "pairSum",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_second_half",
+      "name": "Find the middle with fast and slow pointers, reverse the second half, then walk both halves together adding the twins",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

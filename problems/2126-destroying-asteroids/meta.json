@@ -1,0 +1,38 @@
+{
+  "id": 2126,
+  "slug": "destroying-asteroids",
+  "title": "Destroying Asteroids",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-smallest-first"
+  ],
+  "signature": {
+    "name": "asteroidsDestroyed",
+    "params": [
+      {
+        "name": "mass",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "asteroids"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_first",
+      "name": "Hit the asteroids from smallest to largest; the planet only grows, so if it cannot beat the next smallest one it cannot beat any later one",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

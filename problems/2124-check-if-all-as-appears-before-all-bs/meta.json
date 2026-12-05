@@ -1,0 +1,32 @@
+{
+  "id": 2124,
+  "slug": "check-if-all-as-appears-before-all-bs",
+  "title": "Check if All A's Appears Before All B's",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "look-for-a-forbidden-pattern"
+  ],
+  "signature": {
+    "name": "checkString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "no_ba",
+      "name": "All a's come before all b's exactly when 'ba' never appears",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

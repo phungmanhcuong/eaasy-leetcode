@@ -1,0 +1,35 @@
+{
+  "id": 2125,
+  "slug": "number-of-laser-beams-in-a-bank",
+  "title": "Number of Laser Beams in a Bank",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "string",
+    "matrix"
+  ],
+  "patterns": [
+    "skip-empty-rows"
+  ],
+  "signature": {
+    "name": "numberOfBeams",
+    "params": [
+      {
+        "name": "bank",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiply_neighbours",
+      "name": "Count the devices in each row, skip empty rows, and add the product of each pair of consecutive non-empty rows",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

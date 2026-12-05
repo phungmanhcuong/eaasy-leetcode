@@ -1,0 +1,41 @@
+{
+  "id": 2120,
+  "slug": "execution-of-all-suffix-instructions-staying-in-a-grid",
+  "title": "Execution of All Suffix Instructions Staying in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-each-start"
+  ],
+  "signature": {
+    "name": "executeInstructions",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "startPos"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_suffixes",
+      "name": "For each starting instruction, walk from the start cell until a move would leave the grid; count the moves made",
+      "time": "O(m^2)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2117,
+  "slug": "abbreviating-the-product-of-a-range",
+  "title": "Abbreviating the Product of a Range",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "leading-digits-with-logarithms",
+    "trailing-digits-with-modulo"
+  ],
+  "signature": {
+    "name": "abbreviateProduct",
+    "params": [
+      {
+        "name": "left",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "right"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "log_and_mod",
+      "name": "Trailing zeros = the number of 2-and-5 pairs, so remove that many 2s and 5s; keep the rest of the product exactly while it has at most 10 digits; beyond that, the last 5 digits come from the product mod 100000 and the first 5 from the sum of log10 values",
+      "time": "O(n log right)",
+      "space": "O(1)"
+    }
+  ]
+}

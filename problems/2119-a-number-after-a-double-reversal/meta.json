@@ -1,0 +1,32 @@
+{
+  "id": 2119,
+  "slug": "a-number-after-a-double-reversal",
+  "title": "A Number After a Double Reversal",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "number-reversal"
+  ],
+  "signature": {
+    "name": "isSameAfterReversals",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trailing_zero",
+      "name": "Reversing twice only loses the trailing zeros, so the number survives unless it ends in 0 (and is not 0 itself)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2116,
+  "slug": "check-if-a-parentheses-string-can-be-valid",
+  "title": "Check if a Parentheses String Can Be Valid",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "balance-check-from-both-sides"
+  ],
+  "signature": {
+    "name": "canBeValid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "locked"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_passes",
+      "name": "The length must be even; left to right, the brackets that can be '(' (unlocked or locked '(') must never be fewer than the locked ')'; right to left, the same for ')' against locked '('",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

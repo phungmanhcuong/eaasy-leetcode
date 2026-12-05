@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        1,
+        4
+      ],
+      "expected": "24e0"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        2,
+        11
+      ],
+      "expected": "399168e2"
+    },
+    {
+      "name": "example 3",
+      "args": [
+        371,
+        375
+      ],
+      "expected": "7219856259e3"
+    },
+    {
+      "name": "long product",
+      "args": [
+        1,
+        10000
+      ],
+      "expected": "28462...79008e2499"
+    },
+    {
+      "name": "middle range",
+      "args": [
+        999,
+        1500
+      ],
+      "expected": "11946...79232e128"
+    }
+  ]
+}

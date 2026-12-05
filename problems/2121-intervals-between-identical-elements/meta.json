@@ -1,0 +1,34 @@
+{
+  "id": 2121,
+  "slug": "intervals-between-identical-elements",
+  "title": "Intervals Between Identical Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sum-of-distances-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "getDistances",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_prefix_sums",
+      "name": "Group the indexes of each value; within a group, going left to right, the distance to all earlier indexes is count * i - their sum, and to all later ones their sum - count * i",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

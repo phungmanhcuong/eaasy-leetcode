@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1620 problems solved.
+1632 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1626,3 +1626,15 @@
 | 2111 | [Minimum Operations to Make the Array K-Increasing](../problems/2111-minimum-operations-to-make-the-array-k-increasing/README.md) | Hard | The rule only links positions k apart, so split the array into k chains; in each chain keep its longest non-decreasing subsequence and change the rest | local tests only |
 | 2114 | [Maximum Number of Words Found in Sentences](../problems/2114-maximum-number-of-words-found-in-sentences/README.md) | Easy | A sentence has one more word than spaces; take the largest | local tests only |
 | 2115 | [Find All Possible Recipes from Given Supplies](../problems/2115-find-all-possible-recipes-from-given-supplies/README.md) | Medium | Count how many ingredients each recipe still misses; start a queue with the supplies; each item you have lowers the count of the recipes that use it; a recipe whose count hits 0 can be made and joins the queue | local tests only |
+| 2116 | [Check if a Parentheses String Can Be Valid](../problems/2116-check-if-a-parentheses-string-can-be-valid/README.md) | Medium | The length must be even; left to right, the brackets that can be '(' (unlocked or locked '(') must never be fewer than the locked ')'; right to left, the same for ')' against locked '(' | local tests only |
+| 2117 | [Abbreviating the Product of a Range](../problems/2117-abbreviating-the-product-of-a-range/README.md) | Hard | Trailing zeros = the number of 2-and-5 pairs, so remove that many 2s and 5s; keep the rest of the product exactly while it has at most 10 digits; beyond that, the last 5 digits come from the product mod 100000 and the first 5 from the sum of log10 values | local tests only |
+| 2119 | [A Number After a Double Reversal](../problems/2119-a-number-after-a-double-reversal/README.md) | Easy | Reversing twice only loses the trailing zeros, so the number survives unless it ends in 0 (and is not 0 itself) | local tests only |
+| 2120 | [Execution of All Suffix Instructions Staying in a Grid](../problems/2120-execution-of-all-suffix-instructions-staying-in-a-grid/README.md) | Medium | For each starting instruction, walk from the start cell until a move would leave the grid; count the moves made | local tests only |
+| 2121 | [Intervals Between Identical Elements](../problems/2121-intervals-between-identical-elements/README.md) | Medium | Group the indexes of each value; within a group, going left to right, the distance to all earlier indexes is count * i - their sum, and to all later ones their sum - count * i | local tests only |
+| 2122 | [Recover the Original Array](../problems/2122-recover-the-original-array/README.md) | Hard | The smallest number is some original minus k, so its partner (plus k) is one of the others: try each gap to it as 2k; for one k, pair the smallest unused number x with x + 2k, greedily, using counts | local tests only |
+| 2124 | [Check if All A's Appears Before All B's](../problems/2124-check-if-all-as-appears-before-all-bs/README.md) | Easy | All a's come before all b's exactly when 'ba' never appears | local tests only |
+| 2125 | [Number of Laser Beams in a Bank](../problems/2125-number-of-laser-beams-in-a-bank/README.md) | Medium | Count the devices in each row, skip empty rows, and add the product of each pair of consecutive non-empty rows | local tests only |
+| 2126 | [Destroying Asteroids](../problems/2126-destroying-asteroids/README.md) | Medium | Hit the asteroids from smallest to largest; the planet only grows, so if it cannot beat the next smallest one it cannot beat any later one | local tests only |
+| 2127 | [Maximum Employees to Be Invited to a Meeting](../problems/2127-maximum-employees-to-be-invited-to-a-meeting/README.md) | Hard | Each person points to their favorite, so the graph is cycles with chains hanging off them; peel the chains with a topological sort (recording each node's longest chain); the answer is the biggest cycle of 3 or more, or the sum over all pairs who like each other of 2 plus the longest chain into each | local tests only |
+| 2129 | [Capitalize the Title](../problems/2129-capitalize-the-title/README.md) | Easy | Split into words; words of 1 or 2 letters become all lowercase, longer ones get an uppercase first letter and lowercase rest | local tests only |
+| 2130 | [Maximum Twin Sum of a Linked List](../problems/2130-maximum-twin-sum-of-a-linked-list/README.md) | Medium | Find the middle with fast and slow pointers, reverse the second half, then walk both halves together adding the twins | local tests only |
