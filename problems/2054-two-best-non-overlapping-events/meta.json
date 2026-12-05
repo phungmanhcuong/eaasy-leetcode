@@ -1,0 +1,36 @@
+{
+  "id": 2054,
+  "slug": "two-best-non-overlapping-events",
+  "title": "Two Best Non-Overlapping Events",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-and-best-so-far"
+  ],
+  "signature": {
+    "name": "maxTwoEvents",
+    "params": [
+      {
+        "name": "events",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_best_before",
+      "name": "Sort events by start; keep the best value among events starting at or after each position (suffix maximum); for each event, binary search the first event that starts after it ends",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

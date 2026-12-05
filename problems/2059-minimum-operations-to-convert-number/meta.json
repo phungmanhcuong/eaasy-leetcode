@@ -1,0 +1,41 @@
+{
+  "id": 2059,
+  "slug": "minimum-operations-to-convert-number",
+  "title": "Minimum Operations to Convert Number",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-over-values"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      },
+      {
+        "type": "integer",
+        "name": "goal"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_values",
+      "name": "BFS from start; from x (only while 0 <= x <= 1000) try x + n, x - n and x XOR n for every n; stop as soon as a result equals goal, even outside the range",
+      "time": "O(1001 * len(nums))",
+      "space": "O(1001)"
+    }
+  ]
+}

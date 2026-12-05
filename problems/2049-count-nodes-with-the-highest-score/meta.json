@@ -1,0 +1,36 @@
+{
+  "id": 2049,
+  "slug": "count-nodes-with-the-highest-score",
+  "title": "Count Nodes With the Highest Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "subtree-sizes"
+  ],
+  "signature": {
+    "name": "countHighestScoreNodes",
+    "params": [
+      {
+        "name": "parents",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtree_sizes",
+      "name": "Removing a node splits the tree into its children's subtrees and the rest (n minus its own subtree); compute subtree sizes, multiply the parts, count how often the best score appears",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

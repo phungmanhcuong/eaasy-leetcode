@@ -1,0 +1,32 @@
+{
+  "id": 2057,
+  "slug": "smallest-index-with-equal-value",
+  "title": "Smallest Index With Equal Value",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan"
+  ],
+  "signature": {
+    "name": "smallestEqual",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan",
+      "name": "Return the first index with i mod 10 equal to nums[i]",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

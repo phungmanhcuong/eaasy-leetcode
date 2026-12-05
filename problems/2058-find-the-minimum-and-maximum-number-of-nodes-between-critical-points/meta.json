@@ -1,0 +1,32 @@
+{
+  "id": 2058,
+  "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+  "title": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list-scan"
+  ],
+  "signature": {
+    "name": "nodesBetweenCriticalPoints",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "track_critical_points",
+      "name": "Walk the list with the previous value; record the first and the latest critical position; the smallest gap is the closest consecutive pair, the largest is last minus first",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

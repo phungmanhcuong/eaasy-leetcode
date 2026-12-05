@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1567 problems solved.
+1579 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1573,3 +1573,15 @@
 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](../problems/2044-count-number-of-maximum-bitwise-or-subsets/README.md) | Medium | The best OR is the OR of everything; count the subsets (at most 2^16) that reach it | local tests only |
 | 2045 | [Second Minimum Time to Reach Destination](../problems/2045-second-minimum-time-to-reach-destination/README.md) | Hard | BFS keeping the shortest and second-shortest number of edges to each node; all edges take the same time, so the second-fastest path is the one with the second-smallest edge count; then walk that many edges, waiting at red lights | local tests only |
 | 2047 | [Number of Valid Words in a Sentence](../problems/2047-number-of-valid-words-in-a-sentence/README.md) | Easy | Split by spaces; a token is a word if it has no digits, at most one hyphen with letters on both sides, and at most one punctuation mark at the very end | local tests only |
+| 2048 | [Next Greater Numerically Balanced Number](../problems/2048-next-greater-numerically-balanced-number/README.md) | Medium | Check n + 1, n + 2, ... until a balanced number appears; the answer is never above 1,224,444, so this stays small | local tests only |
+| 2049 | [Count Nodes With the Highest Score](../problems/2049-count-nodes-with-the-highest-score/README.md) | Medium | Removing a node splits the tree into its children's subtrees and the rest (n minus its own subtree); compute subtree sizes, multiply the parts, count how often the best score appears | local tests only |
+| 2050 | [Parallel Courses III](../problems/2050-parallel-courses-iii/README.md) | Hard | Go through courses in topological order; a course finishes at its own time plus the latest finish among its prerequisites; the answer is the latest finish | local tests only |
+| 2053 | [Kth Distinct String in an Array](../problems/2053-kth-distinct-string-in-an-array/README.md) | Easy | Count every string; walk the array in order and return the k-th one whose count is 1 | local tests only |
+| 2054 | [Two Best Non-Overlapping Events](../problems/2054-two-best-non-overlapping-events/README.md) | Medium | Sort events by start; keep the best value among events starting at or after each position (suffix maximum); for each event, binary search the first event that starts after it ends | local tests only |
+| 2055 | [Plates Between Candles](../problems/2055-plates-between-candles/README.md) | Medium | Precompute plates-so-far, the nearest candle at or right of each index and at or left of each index; a query counts the plates between its first and last candle | local tests only |
+| 2057 | [Smallest Index With Equal Value](../problems/2057-smallest-index-with-equal-value/README.md) | Easy | Return the first index with i mod 10 equal to nums[i] | local tests only |
+| 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](../problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/README.md) | Medium | Walk the list with the previous value; record the first and the latest critical position; the smallest gap is the closest consecutive pair, the largest is last minus first | local tests only |
+| 2059 | [Minimum Operations to Convert Number](../problems/2059-minimum-operations-to-convert-number/README.md) | Medium | BFS from start; from x (only while 0 <= x <= 1000) try x + n, x - n and x XOR n for every n; stop as soon as a result equals goal, even outside the range | local tests only |
+| 2062 | [Count Vowel Substrings of a String](../problems/2062-count-vowel-substrings-of-a-string/README.md) | Easy | For each start, extend the substring while the letters are vowels; count it once all five vowels have appeared | local tests only |
+| 2063 | [Vowels of All Substrings](../problems/2063-vowels-of-all-substrings/README.md) | Medium | A vowel at index i is inside (i + 1) * (n - i) substrings; add that for every vowel | local tests only |
+| 2064 | [Minimized Maximum of Products Distributed to Any Store](../problems/2064-minimized-maximum-of-products-distributed-to-any-store/README.md) | Medium | Binary search the largest load x; with load x a product of quantity q needs ceil(q / x) stores; x works when the total is at most n | local tests only |

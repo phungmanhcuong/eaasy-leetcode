@@ -1,0 +1,35 @@
+{
+  "id": 2063,
+  "slug": "vowels-of-all-substrings",
+  "title": "Vowels of All Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "count-contribution-of-each-position"
+  ],
+  "signature": {
+    "name": "countVowels",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contribution",
+      "name": "A vowel at index i is inside (i + 1) * (n - i) substrings; add that for every vowel",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

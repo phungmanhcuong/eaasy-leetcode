@@ -1,0 +1,33 @@
+{
+  "id": 2062,
+  "slug": "count-vowel-substrings-of-a-string",
+  "title": "Count Vowel Substrings of a String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "check-every-substring"
+  ],
+  "signature": {
+    "name": "countVowelSubstrings",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_from_each_start",
+      "name": "For each start, extend the substring while the letters are vowels; count it once all five vowels have appeared",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

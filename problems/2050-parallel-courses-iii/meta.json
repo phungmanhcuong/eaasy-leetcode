@@ -1,0 +1,44 @@
+{
+  "id": 2050,
+  "slug": "parallel-courses-iii",
+  "title": "Parallel Courses III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "topological-order-longest-path"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "relations"
+      },
+      {
+        "type": "integer[]",
+        "name": "time"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "topo_finish_times",
+      "name": "Go through courses in topological order; a course finishes at its own time plus the latest finish among its prerequisites; the answer is the latest finish",
+      "time": "O(n + E)",
+      "space": "O(n + E)"
+    }
+  ]
+}

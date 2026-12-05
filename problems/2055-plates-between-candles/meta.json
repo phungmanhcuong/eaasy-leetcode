@@ -1,0 +1,39 @@
+{
+  "id": 2055,
+  "slug": "plates-between-candles",
+  "title": "Plates Between Candles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "binary-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-counts-and-nearest-markers"
+  ],
+  "signature": {
+    "name": "platesBetweenCandles",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nearest_candles",
+      "name": "Precompute plates-so-far, the nearest candle at or right of each index and at or left of each index; a query counts the plates between its first and last candle",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

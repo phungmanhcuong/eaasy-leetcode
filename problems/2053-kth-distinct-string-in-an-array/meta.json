@@ -1,0 +1,39 @@
+{
+  "id": 2053,
+  "slug": "kth-distinct-string-in-an-array",
+  "title": "Kth Distinct String in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-then-scan"
+  ],
+  "signature": {
+    "name": "kthDistinct",
+    "params": [
+      {
+        "name": "arr",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_scan",
+      "name": "Count every string; walk the array in order and return the k-th one whose count is 1",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 2048,
+  "slug": "next-greater-numerically-balanced-number",
+  "title": "Next Greater Numerically Balanced Number",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "backtracking",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-the-next-numbers"
+  ],
+  "signature": {
+    "name": "nextBeautifulNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_upwards",
+      "name": "Check n + 1, n + 2, ... until a balanced number appears; the answer is never above 1,224,444, so this stays small",
+      "time": "O(answer - n) checks of 7 digits",
+      "space": "O(1)"
+    }
+  ]
+}
