@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[16, 16]], "expected": 2},
+    {"name": "example 2", "args": [[16, 17, 18]], "expected": 2},
+    {"name": "example 3", "args": [[20, 30, 100, 110, 120]], "expected": 3},
+    {"name": "fourteen is too young to send any request", "args": [[14, 14]], "expected": 0},
+    {"name": "fifteen", "args": [[15, 15]], "expected": 2},
+    {"name": "five different ages", "args": [[108, 115, 5, 24, 82]], "expected": 3},
+    {"name": "one person", "args": [[50]], "expected": 0},
+    {"name": "many of the same age", "args": [[30, 30, 30, 30]], "expected": 12},
+    {"name": "the 100 rule adds nothing", "args": [[99, 101, 120]], "expected": 3}
+  ]
+}

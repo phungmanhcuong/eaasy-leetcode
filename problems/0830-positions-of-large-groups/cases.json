@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abbxxxxzzy"], "expected": [[3, 6]]},
+    {"name": "example 2", "args": ["abc"], "expected": []},
+    {"name": "example 3", "args": ["abcdddeeeeaabbbcd"], "expected": [[3, 5], [6, 9], [12, 14]]},
+    {"name": "the whole string", "args": ["aaa"], "expected": [[0, 2]]},
+    {"name": "a group of two is not large", "args": ["aa"], "expected": []},
+    {"name": "two large groups side by side", "args": ["aaabbb"], "expected": [[0, 2], [3, 5]]},
+    {"name": "one character", "args": ["a"], "expected": []},
+    {"name": "a large group at the end", "args": ["abbbb"], "expected": [[1, 4]]}
+  ]
+}

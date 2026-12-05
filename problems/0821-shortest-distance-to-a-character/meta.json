@@ -1,0 +1,46 @@
+{
+  "id": 821,
+  "slug": "shortest-distance-to-a-character",
+  "title": "Shortest Distance to a Character",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pass-nearest-on-each-side",
+    "multi-source-bfs-on-a-line",
+    "distance-to-nearest-marker"
+  ],
+  "signature": {
+    "name": "shortestToChar",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "c",
+        "type": "character"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_passes",
+      "name": "Left to right for the nearest occurrence on the left, right to left for the nearest on the right",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "multi_source_bfs",
+      "name": "Breadth-first search started from every occurrence at once",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

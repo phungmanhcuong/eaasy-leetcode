@@ -1,0 +1,45 @@
+{
+  "id": 827,
+  "slug": "making-a-large-island",
+  "title": "Making A Large Island",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "label-components-then-combine",
+    "grid-flood-fill",
+    "distinct-neighbour-components"
+  ],
+  "signature": {
+    "name": "largestIsland",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "component_ids_and_sizes",
+      "name": "Label every island with an id and its size; for each water cell add the sizes of the distinct neighbouring islands",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "flip_each_zero",
+      "name": "Flip every water cell in turn and measure the island it creates",
+      "time": "O(n^4)",
+      "space": "O(n^2)",
+      "judge": "slow"
+    }
+  ]
+}

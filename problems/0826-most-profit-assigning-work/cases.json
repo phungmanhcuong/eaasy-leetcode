@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 4, 6, 8, 10], [10, 20, 30, 40, 50], [4, 5, 6, 7]], "expected": 100},
+    {"name": "example 2: nobody can do anything", "args": [[85, 47, 57], [24, 66, 99], [40, 25, 25]], "expected": 0},
+    {"name": "everyone does the same job", "args": [[1], [5], [1, 1, 1]], "expected": 15},
+    {"name": "the harder job pays less", "args": [[5, 1], [1, 10], [5]], "expected": 10},
+    {"name": "unsorted jobs", "args": [[13, 37, 58], [4, 90, 96], [34, 73, 45]], "expected": 190},
+    {"name": "duplicate difficulties with different profits", "args": [[3, 3, 3], [1, 9, 4], [3, 2]], "expected": 9},
+    {"name": "a worker stronger than every job", "args": [[2, 4], [7, 3], [100]], "expected": 7}
+  ]
+}

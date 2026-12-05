@@ -1,0 +1,42 @@
+{
+  "id": 828,
+  "slug": "count-unique-characters-of-all-substrings-of-a-given-string",
+  "title": "Count Unique Characters of All Substrings of a Given String",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "contribution-of-each-occurrence",
+    "previous-and-next-same-character",
+    "sum-over-all-substrings"
+  ],
+  "signature": {
+    "name": "uniqueLetterString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contribution_per_occurrence",
+      "name": "Each occurrence is the unique one in (i - prev) * (next - i) substrings",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "running_sum_by_end",
+      "name": "Maintain the total for substrings ending at i from the last two positions of the letter",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

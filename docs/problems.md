@@ -2,7 +2,7 @@
 
 # Problems by number
 
-631 problems solved.
+641 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -637,3 +637,13 @@
 | 818 | [Race Car](../problems/0818-race-car/README.md) | Hard | DP over positions: drive past the target and come back, or stop short, reverse a little, and continue; Breadth-first search over (position, speed) states within a bounded range | local tests only |
 | 819 | [Most Common Word](../problems/0819-most-common-word/README.md) | Easy | Lower-case, turn every non-letter into a separator, count the words that are not banned | local tests only |
 | 820 | [Short Encoding of Words](../problems/0820-short-encoding-of-words/README.md) | Medium | Put all words in a set and delete every proper suffix of every word; what remains must be written out; Insert the reversed words into a trie; only the words ending at leaves are needed | local tests only |
+| 821 | [Shortest Distance to a Character](../problems/0821-shortest-distance-to-a-character/README.md) | Easy | Left to right for the nearest occurrence on the left, right to left for the nearest on the right; Breadth-first search started from every occurrence at once | local tests only |
+| 822 | [Card Flipping Game](../problems/0822-card-flipping-game/README.md) | Medium | A number printed on both sides of one card can never be hidden; the answer is the smallest other number | local tests only |
+| 823 | [Binary Trees With Factors](../problems/0823-binary-trees-with-factors/README.md) | Medium | Sort; the number of trees rooted at x is 1 plus the sum over factor pairs a * b = x of trees(a) * trees(b) | local tests only |
+| 824 | [Goat Latin](../problems/0824-goat-latin/README.md) | Easy | Apply the three rules to each word in turn | local tests only |
+| 825 | [Friends Of Appropriate Ages](../problems/0825-friends-of-appropriate-ages/README.md) | Medium | Bucket the people by age (1..120) and test every pair of ages once; Sort; for each person binary-search the range of ages they would send a request to | local tests only |
+| 826 | [Most Profit Assigning Work](../problems/0826-most-profit-assigning-work/README.md) | Medium | Sort jobs by difficulty and workers by ability; sweep while keeping the best profit seen so far; Table indexed by difficulty with the best profit at or below it (a prefix maximum) | local tests only |
+| 827 | [Making A Large Island](../problems/0827-making-a-large-island/README.md) | Hard | Label every island with an id and its size; for each water cell add the sizes of the distinct neighbouring islands; Flip every water cell in turn and measure the island it creates | local tests only |
+| 828 | [Count Unique Characters of All Substrings of a Given String](../problems/0828-count-unique-characters-of-all-substrings-of-a-given-string/README.md) | Hard | Each occurrence is the unique one in (i - prev) * (next - i) substrings; Maintain the total for substrings ending at i from the last two positions of the letter | local tests only |
+| 829 | [Consecutive Numbers Sum](../problems/0829-consecutive-numbers-sum/README.md) | Hard | For each number of terms k, check whether n - k(k-1)/2 is a positive multiple of k; The answer equals the number of odd divisors of n | local tests only |
+| 830 | [Positions of Large Groups](../problems/0830-positions-of-large-groups/README.md) | Easy | Scan the string, closing a run whenever the character changes or the string ends | local tests only |

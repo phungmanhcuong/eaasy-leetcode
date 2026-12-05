@@ -1,0 +1,33 @@
+{
+  "id": 824,
+  "slug": "goat-latin",
+  "title": "Goat Latin",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "string-building",
+    "word-by-word-transformation"
+  ],
+  "signature": {
+    "name": "toGoatLatin",
+    "params": [
+      {
+        "name": "sentence",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "transform_each_word",
+      "name": "Apply the three rules to each word in turn",
+      "time": "O(n + w^2) for the growing suffixes",
+      "space": "O(n + w^2)"
+    }
+  ]
+}

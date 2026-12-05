@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ABC"], "expected": 10},
+    {"name": "example 2", "args": ["ABA"], "expected": 8},
+    {"name": "example 3", "args": ["LEETCODE"], "expected": 92},
+    {"name": "one letter", "args": ["A"], "expected": 1},
+    {"name": "two equal letters", "args": ["AA"], "expected": 2},
+    {"name": "three equal letters", "args": ["AAA"], "expected": 3},
+    {"name": "two pairs", "args": ["AABB"], "expected": 8},
+    {"name": "alternating", "args": ["ABAB"], "expected": 12}
+  ]
+}

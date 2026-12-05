@@ -1,0 +1,43 @@
+{
+  "id": 825,
+  "slug": "friends-of-appropriate-ages",
+  "title": "Friends Of Appropriate Ages",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "count-by-small-key-range",
+    "pairs-of-buckets",
+    "sorted-two-pointers"
+  ],
+  "signature": {
+    "name": "numFriendRequests",
+    "params": [
+      {
+        "name": "ages",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_age",
+      "name": "Bucket the people by age (1..120) and test every pair of ages once",
+      "time": "O(n + 120^2)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sort_and_binary_search",
+      "name": "Sort; for each person binary-search the range of ages they would send a request to",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": 826,
+  "slug": "most-profit-assigning-work",
+  "title": "Most Profit Assigning Work",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-jobs-and-workers",
+    "two-pointers-with-running-maximum",
+    "best-value-at-or-below-a-threshold"
+  ],
+  "signature": {
+    "name": "maxProfitAssignment",
+    "params": [
+      {
+        "name": "difficulty",
+        "type": "integer[]"
+      },
+      {
+        "name": "profit",
+        "type": "integer[]"
+      },
+      {
+        "name": "worker",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_two_pointers",
+      "name": "Sort jobs by difficulty and workers by ability; sweep while keeping the best profit seen so far",
+      "time": "O(n log n + m log m)",
+      "space": "O(n)"
+    },
+    {
+      "file": "best_profit_by_difficulty",
+      "name": "Table indexed by difficulty with the best profit at or below it (a prefix maximum)",
+      "time": "O(n + m + D)",
+      "space": "O(D)"
+    }
+  ]
+}

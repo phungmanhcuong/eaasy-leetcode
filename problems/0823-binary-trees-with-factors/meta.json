@@ -1,0 +1,37 @@
+{
+  "id": 823,
+  "slug": "binary-trees-with-factors",
+  "title": "Binary Trees With Factors",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-over-sorted-values",
+    "factor-pairs-with-a-hash-map",
+    "counting-trees"
+  ],
+  "signature": {
+    "name": "numFactoredBinaryTrees",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_dp_factor_pairs",
+      "name": "Sort; the number of trees rooted at x is 1 plus the sum over factor pairs a * b = x of trees(a) * trees(b)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

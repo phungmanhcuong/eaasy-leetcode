@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["I speak Goat Latin"], "expected": "Imaa peaksmaaa oatGmaaaa atinLmaaaaa"},
+    {"name": "example 2", "args": ["The quick brown fox jumped over the lazy dog"], "expected": "heTmaa uickqmaaa rownbmaaaa oxfmaaaaa umpedjmaaaaaa overmaaaaaaa hetmaaaaaaaa azylmaaaaaaaaa ogdmaaaaaaaaaa"},
+    {"name": "one vowel", "args": ["a"], "expected": "amaa"},
+    {"name": "one consonant", "args": ["b"], "expected": "bmaa"},
+    {"name": "upper-case vowel", "args": ["Apple egg"], "expected": "Applemaa eggmaaa"},
+    {"name": "upper-case consonant", "args": ["Goat"], "expected": "oatGmaa"},
+    {"name": "every vowel, both cases", "args": ["a E i O u"], "expected": "amaa Emaaa imaaaa Omaaaaa umaaaaaa"}
+  ]
+}

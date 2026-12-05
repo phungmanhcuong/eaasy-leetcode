@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["loveleetcode", "e"], "expected": [3, 2, 1, 0, 1, 0, 0, 1, 2, 2, 1, 0]},
+    {"name": "example 2", "args": ["aaab", "b"], "expected": [3, 2, 1, 0]},
+    {"name": "one character", "args": ["a", "a"], "expected": [0]},
+    {"name": "the only occurrence is first", "args": ["baaa", "b"], "expected": [0, 1, 2, 3]},
+    {"name": "an occurrence in the middle", "args": ["abaa", "b"], "expected": [1, 0, 1, 2]},
+    {"name": "between two occurrences", "args": ["bab", "b"], "expected": [0, 1, 0]},
+    {"name": "every character is the target", "args": ["ccc", "c"], "expected": [0, 0, 0]},
+    {"name": "a long gap", "args": ["xaaaaaax", "x"], "expected": [0, 1, 2, 3, 3, 2, 1, 0]}
+  ]
+}

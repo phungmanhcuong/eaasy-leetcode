@@ -1,0 +1,33 @@
+{
+  "id": 830,
+  "slug": "positions-of-large-groups",
+  "title": "Positions of Large Groups",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "run-length-scan",
+    "group-boundaries"
+  ],
+  "signature": {
+    "name": "largeGroupPositions",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_runs",
+      "name": "Scan the string, closing a run whenever the character changes or the string ends",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

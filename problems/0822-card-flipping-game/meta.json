@@ -1,0 +1,39 @@
+{
+  "id": 822,
+  "slug": "card-flipping-game",
+  "title": "Card Flipping Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "exclusion-set",
+    "hash-set",
+    "minimum-over-allowed-values"
+  ],
+  "signature": {
+    "name": "flipgame",
+    "params": [
+      {
+        "name": "fronts",
+        "type": "integer[]"
+      },
+      {
+        "name": "backs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "exclude_same_sided_cards",
+      "name": "A number printed on both sides of one card can never be hidden; the answer is the smallest other number",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

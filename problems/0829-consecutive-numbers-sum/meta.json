@@ -1,0 +1,41 @@
+{
+  "id": 829,
+  "slug": "consecutive-numbers-sum",
+  "title": "Consecutive Numbers Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "arithmetic-series-algebra",
+    "enumerate-the-number-of-terms",
+    "odd-divisors"
+  ],
+  "signature": {
+    "name": "consecutiveNumbersSum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_length",
+      "name": "For each number of terms k, check whether n - k(k-1)/2 is a positive multiple of k",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_odd_divisors",
+      "name": "The answer equals the number of odd divisors of n",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}
