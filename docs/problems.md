@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2089 problems solved.
+2097 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2095,3 +2095,11 @@
 | 2740 | [Find the Value of the Partition](../problems/2740-find-the-value-of-the-partition/README.md) | Medium | The best split puts everything up to some value in one part and the rest in the other; after sorting, the value is the smallest gap between neighbours | local tests only |
 | 2741 | [Special Permutations](../problems/2741-special-permutations/README.md) | Medium | ways[mask][last] = orders of the numbers in mask that end with nums[last] and follow the rule; extend with any unused number that divides or is divided by the last one | local tests only |
 | 2742 | [Painting the Walls](../problems/2742-painting-the-walls/README.md) | Hard | While the paid painter works on wall i for time[i], the free painter can paint time[i] other walls; so paying for wall i covers time[i] + 1 walls; find the cheapest set of paid walls covering at least n walls (a 0/1 knapsack on 'walls covered', capped at n) | local tests only |
+| 2744 | [Find Maximum Number of String Pairs](../problems/2744-find-maximum-number-of-string-pairs/README.md) | Easy | Go through the words; if a word's reverse was already seen, that is one pair; then remember the word | local tests only |
+| 2745 | [Construct the Longest New String](../problems/2745-construct-the-longest-new-string/README.md) | Medium | "AB" pieces can all go in a row; "AA" and "BB" must take turns, so use min(x, y) of each, plus one extra if the counts differ; every piece adds 2 letters | local tests only |
+| 2746 | [Decremental String Concatenation](../problems/2746-decremental-string-concatenation/README.md) | Medium | Only the first and last letters of the joined string matter for later joins; keep the shortest length for each (first, last) pair and add each word on the left or the right | local tests only |
+| 2747 | [Count Zero Request Servers](../problems/2747-count-zero-request-servers/README.md) | Medium | Sort the logs by time and the queries by time; slide a window [q - x, q] over the logs, keeping a request count per server and how many servers have at least one; answer n minus that | local tests only |
+| 2748 | [Number of Beautiful Pairs](../problems/2748-number-of-beautiful-pairs/README.md) | Easy | Keep how many earlier numbers start with each digit 1-9; for each number, add the counts of first digits that share no factor with its last digit | local tests only |
+| 2749 | [Minimum Operations to Make the Integer Zero](../problems/2749-minimum-operations-to-make-the-integer-zero/README.md) | Medium | With k operations, num1 - k * num2 must be a sum of exactly k powers of two; that works when its number of 1 bits is at most k and it is at least k; try k = 1..60 | local tests only |
+| 2750 | [Ways to Split Array Into Good Subarrays](../problems/2750-ways-to-split-array-into-good-subarrays/README.md) | Medium | Each piece needs exactly one 1; the cut between two neighbouring 1s can go in any of (distance between them) places; multiply those counts | local tests only |
+| 2751 | [Robot Collisions](../problems/2751-robot-collisions/README.md) | Hard | Sort robots by position; keep a stack of robots moving right; a left-moving robot fights the stack top: the weaker one is removed and the stronger loses 1 health, equal ones both go; report survivors in input order | local tests only |

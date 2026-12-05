@@ -1,0 +1,34 @@
+{
+  "id": 2746,
+  "slug": "decremental-string-concatenation",
+  "title": "Decremental String Concatenation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-end-letters"
+  ],
+  "signature": {
+    "name": "minimizeConcatenatedLength",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_last_dp",
+      "name": "Only the first and last letters of the joined string matter for later joins; keep the shortest length for each (first, last) pair and add each word on the left or the right",
+      "time": "O(n * 26^2)",
+      "space": "O(26^2)"
+    }
+  ]
+}

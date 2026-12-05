@@ -1,0 +1,36 @@
+{
+  "id": 2748,
+  "slug": "number-of-beautiful-pairs",
+  "title": "Number of Beautiful Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting",
+    "number-theory"
+  ],
+  "patterns": [
+    "count-by-digit"
+  ],
+  "signature": {
+    "name": "countBeautifulPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_digit_counts",
+      "name": "Keep how many earlier numbers start with each digit 1-9; for each number, add the counts of first digits that share no factor with its last digit",
+      "time": "O(n * 9)",
+      "space": "O(1)"
+    }
+  ]
+}

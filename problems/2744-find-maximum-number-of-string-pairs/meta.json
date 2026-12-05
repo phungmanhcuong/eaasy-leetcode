@@ -1,0 +1,35 @@
+{
+  "id": 2744,
+  "slug": "find-maximum-number-of-string-pairs",
+  "title": "Find Maximum Number of String Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "hash-set"
+  ],
+  "signature": {
+    "name": "maximumNumberOfStringPairs",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "seen_reversed",
+      "name": "Go through the words; if a word's reverse was already seen, that is one pair; then remember the word",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

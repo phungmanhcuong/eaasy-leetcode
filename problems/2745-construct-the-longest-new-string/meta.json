@@ -1,0 +1,43 @@
+{
+  "id": 2745,
+  "slug": "construct-the-longest-new-string",
+  "title": "Construct the Longest New String",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "greedy",
+    "brainteaser"
+  ],
+  "patterns": [
+    "formula"
+  ],
+  "signature": {
+    "name": "longestString",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      },
+      {
+        "type": "integer",
+        "name": "z"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_formula",
+      "name": "\"AB\" pieces can all go in a row; \"AA\" and \"BB\" must take turns, so use min(x, y) of each, plus one extra if the counts differ; every piece adds 2 letters",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

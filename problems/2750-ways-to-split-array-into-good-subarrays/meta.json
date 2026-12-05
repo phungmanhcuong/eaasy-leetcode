@@ -1,0 +1,34 @@
+{
+  "id": 2750,
+  "slug": "ways-to-split-array-into-good-subarrays",
+  "title": "Ways to Split Array Into Good Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "product-of-gaps"
+  ],
+  "signature": {
+    "name": "numberOfGoodSubarraySplits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gaps_between_ones",
+      "name": "Each piece needs exactly one 1; the cut between two neighbouring 1s can go in any of (distance between them) places; multiply those counts",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

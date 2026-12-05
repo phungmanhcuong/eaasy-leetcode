@@ -1,0 +1,47 @@
+{
+  "id": 2747,
+  "slug": "count-zero-request-servers",
+  "title": "Count Zero Request Servers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "sorting"
+  ],
+  "patterns": [
+    "sliding-window-over-sorted-times"
+  ],
+  "signature": {
+    "name": "countServers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "logs"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "time_window",
+      "name": "Sort the logs by time and the queries by time; slide a window [q - x, q] over the logs, keeping a request count per server and how many servers have at least one; answer n minus that",
+      "time": "O(L log L + Q log Q)",
+      "space": "O(n + Q)"
+    }
+  ]
+}

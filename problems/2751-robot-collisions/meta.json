@@ -1,0 +1,43 @@
+{
+  "id": 2751,
+  "slug": "robot-collisions",
+  "title": "Robot Collisions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "sorting",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-collisions"
+  ],
+  "signature": {
+    "name": "survivedRobotsHealths",
+    "params": [
+      {
+        "name": "positions",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "healths"
+      },
+      {
+        "type": "string",
+        "name": "directions"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "right_movers_stack",
+      "name": "Sort robots by position; keep a stack of robots moving right; a left-moving robot fights the stack top: the weaker one is removed and the stronger loses 1 health, equal ones both go; report survivors in input order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

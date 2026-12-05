@@ -1,0 +1,38 @@
+{
+  "id": 2749,
+  "slug": "minimum-operations-to-make-the-integer-zero",
+  "title": "Minimum Operations to Make the Integer Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "bit-manipulation",
+    "brainteaser",
+    "enumeration"
+  ],
+  "patterns": [
+    "powers-of-two-bit-count"
+  ],
+  "signature": {
+    "name": "makeTheIntegerZero",
+    "params": [
+      {
+        "name": "num1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "num2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_k",
+      "name": "With k operations, num1 - k * num2 must be a sum of exactly k powers of two; that works when its number of 1 bits is at most k and it is at least k; try k = 1..60",
+      "time": "O(60)",
+      "space": "O(1)"
+    }
+  ]
+}
