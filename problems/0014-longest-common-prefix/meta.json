@@ -1,0 +1,48 @@
+{
+  "id": 14,
+  "slug": "longest-common-prefix",
+  "title": "Longest Common Prefix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "vertical-scan",
+    "sorting-extremes",
+    "trie"
+  ],
+  "signature": {
+    "name": "longestCommonPrefix",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "vertical_scan",
+      "name": "Column by column",
+      "time": "O(S), S = total characters",
+      "space": "O(1)"
+    },
+    {
+      "file": "min_max",
+      "name": "Compare only the smallest and largest string",
+      "time": "O(S)",
+      "space": "O(1)"
+    },
+    {
+      "file": "shrink_prefix",
+      "name": "Shrink a candidate prefix string by string",
+      "time": "O(S)",
+      "space": "O(1)"
+    }
+  ]
+}

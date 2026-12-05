@@ -1,0 +1,41 @@
+{
+  "id": 13,
+  "slug": "roman-to-integer",
+  "title": "Roman to Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "lookup-table",
+    "compare-with-neighbour"
+  ],
+  "signature": {
+    "name": "romanToInt",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_to_right",
+      "name": "Subtract a symbol that stands before a larger one",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "right_to_left",
+      "name": "From the right, compare with the largest seen",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -12,15 +12,15 @@
 | Free, category Shell (not covered: no Java/Python function to write) | 4 |
 | Free, category pandas (not covered: no Java/Python function to write) | 15 |
 | **In scope: free algorithm problems** | **3169** |
-| Solved here (Java and Python, local tests pass) | 10 |
+| Solved here (Java and Python, local tests pass) | 19 |
 | of these, every approach Accepted by LeetCode in both languages | 0 |
-| Solution files | 50 |
+| Solution files | 92 |
 
 ## By range of problem numbers
 
 | Numbers | In scope | Solved | Judged | Missing |
 |---|---|---|---|---|
-| 1-200 | 176 | 10 | 0 | 166 |
+| 1-200 | 176 | 19 | 0 | 157 |
 | 201-400 | 137 | 0 | 0 | 137 |
 | 401-600 | 148 | 0 | 0 | 148 |
 | 601-800 | 150 | 0 | 0 | 150 |

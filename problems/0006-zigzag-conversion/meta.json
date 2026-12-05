@@ -1,0 +1,43 @@
+{
+  "id": 6,
+  "slug": "zigzag-conversion",
+  "title": "Zigzag Conversion",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "simulation",
+    "index-arithmetic"
+  ],
+  "signature": {
+    "name": "convert",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "numRows",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rows",
+      "name": "Fill the rows while walking down and up",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "by_formula",
+      "name": "Read each row directly with the period 2(r - 1)",
+      "time": "O(n)",
+      "space": "O(1) extra"
+    }
+  ]
+}

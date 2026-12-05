@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["III"], "expected": 3},
+    {"name": "example 2", "args": ["LVIII"], "expected": 58},
+    {"name": "example 3", "args": ["MCMXCIV"], "expected": 1994},
+    {"name": "one symbol", "args": ["I"], "expected": 1},
+    {"name": "four", "args": ["IV"], "expected": 4},
+    {"name": "nine", "args": ["IX"], "expected": 9},
+    {"name": "largest", "args": ["MMMCMXCIX"], "expected": 3999},
+    {"name": "all subtractive forms", "args": ["CMXLIV"], "expected": 944},
+    {"name": "forty", "args": ["XL"], "expected": 40},
+    {"name": "four hundred", "args": ["CD"], "expected": 400},
+    {"name": "longest numeral", "args": ["MMMDCCCLXXXVIII"], "expected": 3888},
+    {"name": "subtractive pair in the middle", "args": ["MCDLXXVI"], "expected": 1476}
+  ]
+}

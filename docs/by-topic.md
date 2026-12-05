@@ -4,12 +4,14 @@
 
 Topics are LeetCode's own tags.
 
-[array](#array) (5) · [binary-search](#binary-search) (1) · [binary-tree](#binary-tree) (2) · [bracket-sequences](#bracket-sequences) (1) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (1) · [doubly-linked-list](#doubly-linked-list) (1) · [hash-table](#hash-table) (2) · [linked-list](#linked-list) (2) · [math](#math) (2) · [recursion](#recursion) (1) · [sorting](#sorting) (1) · [stack](#stack) (2) · [string](#string) (1) · [tree](#tree) (2) · [two-pointers](#two-pointers) (3)
+[array](#array) (7) · [binary-search](#binary-search) (1) · [binary-tree](#binary-tree) (2) · [bracket-sequences](#bracket-sequences) (1) · [breadth-first-search](#breadth-first-search) (1) · [depth-first-search](#depth-first-search) (2) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (1) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (1) · [greedy](#greedy) (1) · [hash-table](#hash-table) (5) · [linked-list](#linked-list) (2) · [manacher](#manacher) (1) · [math](#math) (6) · [recursion](#recursion) (1) · [sliding-window](#sliding-window) (1) · [sorting](#sorting) (1) · [stack](#stack) (2) · [string](#string) (7) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (5)
 
 ## array
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md) (Easy)
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
+- 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
+- 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
@@ -48,9 +50,20 @@ Topics are LeetCode's own tags.
 
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
+## dynamic-programming
+
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+
+## greedy
+
+- 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
+
 ## hash-table
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md) (Easy)
+- 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
+- 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
+- 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## linked-list
@@ -58,14 +71,26 @@ Topics are LeetCode's own tags.
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
+## manacher
+
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+
 ## math
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
+- 7. [Reverse Integer](../problems/0007-reverse-integer/README.md) (Medium)
+- 9. [Palindrome Number](../problems/0009-palindrome-number/README.md) (Easy)
+- 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
+- 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## recursion
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
+
+## sliding-window
+
+- 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
 
 ## sorting
 
@@ -78,6 +103,12 @@ Topics are LeetCode's own tags.
 
 ## string
 
+- 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+- 6. [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) (Medium)
+- 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
+- 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
+- 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
 - 20. [Valid Parentheses](../problems/0020-valid-parentheses/README.md) (Easy)
 
 ## tree
@@ -85,8 +116,14 @@ Topics are LeetCode's own tags.
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
 
+## trie
+
+- 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
+
 ## two-pointers
 
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+- 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)

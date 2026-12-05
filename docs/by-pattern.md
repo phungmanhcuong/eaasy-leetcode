@@ -4,7 +4,7 @@
 
 A pattern is the reusable idea behind a solution. Each problem page explains it under *Background* and *The general form*.
 
-[bfs-by-level](#bfs-by-level) (1) · [binary-search-on-partition](#binary-search-on-partition) (1) · [cyclic-replacement](#cyclic-replacement) (1) · [design](#design) (1) · [digit-by-digit-arithmetic](#digit-by-digit-arithmetic) (1) · [dummy-head](#dummy-head) (1) · [explicit-stack](#explicit-stack) (1) · [hash-map-lookup](#hash-map-lookup) (1) · [hash-map-plus-linked-list](#hash-map-plus-linked-list) (1) · [in-place-array](#in-place-array) (1) · [in-place-compaction](#in-place-compaction) (1) · [k-sum](#k-sum) (1) · [k-th-of-two-sorted](#k-th-of-two-sorted) (1) · [linked-list](#linked-list) (1) · [matching-pairs](#matching-pairs) (1) · [merge](#merge) (1) · [morris-traversal](#morris-traversal) (1) · [ordered-map](#ordered-map) (1) · [skip-duplicates](#skip-duplicates) (1) · [sort-then-two-pointers](#sort-then-two-pointers) (1) · [stack](#stack) (1) · [three-reversals](#three-reversals) (1) · [tree-recursion-bottom-up](#tree-recursion-bottom-up) (1) · [tree-traversal](#tree-traversal) (1) · [two-pointers](#two-pointers) (1) · [two-pointers-read-write](#two-pointers-read-write) (1)
+[bfs-by-level](#bfs-by-level) (1) · [binary-search-on-partition](#binary-search-on-partition) (1) · [compare-with-neighbour](#compare-with-neighbour) (1) · [cyclic-replacement](#cyclic-replacement) (1) · [design](#design) (1) · [digit-by-digit-arithmetic](#digit-by-digit-arithmetic) (3) · [dummy-head](#dummy-head) (1) · [expand-around-center](#expand-around-center) (1) · [explicit-stack](#explicit-stack) (1) · [greedy-discard](#greedy-discard) (1) · [greedy-largest-first](#greedy-largest-first) (1) · [hash-map-last-seen](#hash-map-last-seen) (1) · [hash-map-lookup](#hash-map-lookup) (1) · [hash-map-plus-linked-list](#hash-map-plus-linked-list) (1) · [in-place-array](#in-place-array) (1) · [in-place-compaction](#in-place-compaction) (1) · [index-arithmetic](#index-arithmetic) (1) · [interval-dp](#interval-dp) (1) · [k-sum](#k-sum) (1) · [k-th-of-two-sorted](#k-th-of-two-sorted) (1) · [linked-list](#linked-list) (1) · [lookup-table](#lookup-table) (2) · [manacher](#manacher) (1) · [matching-pairs](#matching-pairs) (1) · [merge](#merge) (1) · [morris-traversal](#morris-traversal) (1) · [ordered-map](#ordered-map) (1) · [overflow-check](#overflow-check) (1) · [reverse-half](#reverse-half) (1) · [simulation](#simulation) (1) · [skip-duplicates](#skip-duplicates) (1) · [sliding-window](#sliding-window) (1) · [sort-then-two-pointers](#sort-then-two-pointers) (1) · [sorting-extremes](#sorting-extremes) (1) · [stack](#stack) (1) · [three-reversals](#three-reversals) (1) · [tree-recursion-bottom-up](#tree-recursion-bottom-up) (1) · [tree-traversal](#tree-traversal) (1) · [trie](#trie) (1) · [two-pointers](#two-pointers) (1) · [two-pointers-opposite-ends](#two-pointers-opposite-ends) (1) · [two-pointers-read-write](#two-pointers-read-write) (1) · [vertical-scan](#vertical-scan) (1)
 
 ## bfs-by-level
 
@@ -13,6 +13,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## binary-search-on-partition
 
 - 4. [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) (Hard)
+
+## compare-with-neighbour
+
+- 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
 
 ## cyclic-replacement
 
@@ -25,14 +29,32 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## digit-by-digit-arithmetic
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
+- 7. [Reverse Integer](../problems/0007-reverse-integer/README.md) (Medium)
+- 9. [Palindrome Number](../problems/0009-palindrome-number/README.md) (Easy)
 
 ## dummy-head
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
 
+## expand-around-center
+
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+
 ## explicit-stack
 
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
+
+## greedy-discard
+
+- 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
+
+## greedy-largest-first
+
+- 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
+
+## hash-map-last-seen
+
+- 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
 
 ## hash-map-lookup
 
@@ -50,6 +72,14 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
 
+## index-arithmetic
+
+- 6. [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) (Medium)
+
+## interval-dp
+
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
+
 ## k-sum
 
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
@@ -61,6 +91,15 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## linked-list
 
 - 2. [Add Two Numbers](../problems/0002-add-two-numbers/README.md) (Medium)
+
+## lookup-table
+
+- 12. [Integer to Roman](../problems/0012-integer-to-roman/README.md) (Medium)
+- 13. [Roman to Integer](../problems/0013-roman-to-integer/README.md) (Easy)
+
+## manacher
+
+- 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
 
 ## matching-pairs
 
@@ -78,13 +117,33 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
+## overflow-check
+
+- 7. [Reverse Integer](../problems/0007-reverse-integer/README.md) (Medium)
+
+## reverse-half
+
+- 9. [Palindrome Number](../problems/0009-palindrome-number/README.md) (Easy)
+
+## simulation
+
+- 6. [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) (Medium)
+
 ## skip-duplicates
 
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
 
+## sliding-window
+
+- 3. [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) (Medium)
+
 ## sort-then-two-pointers
 
 - 15. [3Sum](../problems/0015-3sum/README.md) (Medium)
+
+## sorting-extremes
+
+- 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
 
 ## stack
 
@@ -102,10 +161,22 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
 
+## trie
+
+- 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)
+
 ## two-pointers
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md) (Easy)
 
+## two-pointers-opposite-ends
+
+- 11. [Container With Most Water](../problems/0011-container-with-most-water/README.md) (Medium)
+
 ## two-pointers-read-write
 
 - 26. [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) (Easy)
+
+## vertical-scan
+
+- 14. [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) (Easy)

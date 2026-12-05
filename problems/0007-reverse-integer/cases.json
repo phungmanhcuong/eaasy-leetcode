@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [123], "expected": 321},
+    {"name": "example 2, negative", "args": [-123], "expected": -321},
+    {"name": "example 3, trailing zero", "args": [120], "expected": 21},
+    {"name": "zero", "args": [0], "expected": 0},
+    {"name": "overflow, positive", "args": [1534236469], "expected": 0},
+    {"name": "overflow, negative", "args": [-2147483648], "expected": 0},
+    {"name": "largest int", "args": [2147483647], "expected": 0},
+    {"name": "just fits: reverses to 2147483641", "args": [1463847412], "expected": 2147483641},
+    {"name": "just over: reverses to 2147483651", "args": [1563847412], "expected": 0},
+    {"name": "negative, just fits", "args": [-1463847412], "expected": -2147483641},
+    {"name": "single digit", "args": [-7], "expected": -7},
+    {"name": "many trailing zeros", "args": [1000000], "expected": 1}
+  ]
+}

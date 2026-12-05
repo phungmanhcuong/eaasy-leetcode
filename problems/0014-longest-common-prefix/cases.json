@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["flower", "flow", "flight"]], "expected": "fl"},
+    {"name": "example 2, nothing in common", "args": [["dog", "racecar", "car"]], "expected": ""},
+    {"name": "one string", "args": [["alone"]], "expected": "alone"},
+    {"name": "an empty string", "args": [["", "abc"]], "expected": ""},
+    {"name": "only empty", "args": [[""]], "expected": ""},
+    {"name": "all equal", "args": [["same", "same", "same"]], "expected": "same"},
+    {"name": "one is a prefix of the others", "args": [["ab", "abc", "abcd"]], "expected": "ab"},
+    {"name": "shortest string is last", "args": [["abcd", "abc", "a"]], "expected": "a"},
+    {"name": "difference at the first letter", "args": [["xabc", "yabc"]], "expected": ""},
+    {"name": "difference at the last letter", "args": [["abcx", "abcy", "abcz"]], "expected": "abc"},
+    {"name": "common suffix is not a prefix", "args": [["reflower", "flow", "flight"]], "expected": ""}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "slug": "reverse-integer",
+  "title": "Reverse Integer",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digit-by-digit-arithmetic",
+    "overflow-check"
+  ],
+  "signature": {
+    "name": "reverse",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pop_push_digits",
+      "name": "Pop and push digits, check before overflow",
+      "time": "O(log |x|)",
+      "space": "O(1)"
+    },
+    {
+      "file": "via_string",
+      "name": "Reverse the decimal text, check the range",
+      "time": "O(log |x|)",
+      "space": "O(log |x|)"
+    }
+  ]
+}

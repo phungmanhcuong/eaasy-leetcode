@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [121], "expected": true},
+    {"name": "example 2, negative", "args": [-121], "expected": false},
+    {"name": "example 3, trailing zero", "args": [10], "expected": false},
+    {"name": "zero", "args": [0], "expected": true},
+    {"name": "single digit", "args": [7], "expected": true},
+    {"name": "even number of digits", "args": [1221], "expected": true},
+    {"name": "even, not a palindrome", "args": [1231], "expected": false},
+    {"name": "largest int", "args": [2147483647], "expected": false},
+    {"name": "largest palindrome in int", "args": [2147447412], "expected": true},
+    {"name": "zeros inside", "args": [1001], "expected": true},
+    {"name": "ends with zero, long", "args": [1000], "expected": false},
+    {"name": "two different digits", "args": [12], "expected": false}
+  ]
+}

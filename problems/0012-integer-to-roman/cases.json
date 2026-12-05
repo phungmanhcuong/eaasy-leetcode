@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3749], "expected": "MMMDCCXLIX"},
+    {"name": "example 2", "args": [58], "expected": "LVIII"},
+    {"name": "example 3", "args": [1994], "expected": "MCMXCIV"},
+    {"name": "smallest", "args": [1], "expected": "I"},
+    {"name": "largest", "args": [3999], "expected": "MMMCMXCIX"},
+    {"name": "four", "args": [4], "expected": "IV"},
+    {"name": "nine", "args": [9], "expected": "IX"},
+    {"name": "forty", "args": [40], "expected": "XL"},
+    {"name": "four hundred", "args": [400], "expected": "CD"},
+    {"name": "all subtractive forms", "args": [944], "expected": "CMXLIV"},
+    {"name": "round thousand", "args": [2000], "expected": "MM"},
+    {"name": "zeros inside", "args": [1005], "expected": "MV"},
+    {"name": "longest numeral", "args": [3888], "expected": "MMMDCCCLXXXVIII"}
+  ]
+}

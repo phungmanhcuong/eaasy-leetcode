@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1, two answers", "args": ["babad"], "accept": ["bab", "aba"]},
+    {"name": "example 2, even length", "args": ["cbbd"], "expected": "bb"},
+    {"name": "one character", "args": ["a"], "expected": "a"},
+    {"name": "no palindrome longer than 1", "args": ["ac"], "accept": ["a", "c"]},
+    {"name": "whole string, odd", "args": ["racecar"], "expected": "racecar"},
+    {"name": "whole string, even", "args": ["abba"], "expected": "abba"},
+    {"name": "all equal", "args": ["aaaa"], "expected": "aaaa"},
+    {"name": "at the end", "args": ["xyzabcba"], "expected": "abcba"},
+    {"name": "at the start", "args": ["abcbaxyz"], "expected": "abcba"},
+    {"name": "nested candidates", "args": ["abacdfgdcaba"], "accept": ["aba"]},
+    {"name": "long even inside", "args": ["forgeeksskeegfor"], "expected": "geeksskeeg"},
+    {"name": "digits", "args": ["1221abc"], "expected": "1221"}
+  ]
+}

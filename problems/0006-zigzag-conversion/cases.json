@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1, three rows", "args": ["PAYPALISHIRING", 3], "expected": "PAHNAPLSIIGYIR"},
+    {"name": "example 2, four rows", "args": ["PAYPALISHIRING", 4], "expected": "PINALSIGYAHRPI"},
+    {"name": "example 3, one character", "args": ["A", 1], "expected": "A"},
+    {"name": "one row keeps the text", "args": ["ABCDE", 1], "expected": "ABCDE"},
+    {"name": "more rows than characters", "args": ["ABC", 5], "expected": "ABC"},
+    {"name": "two rows", "args": ["ABCDEF", 2], "expected": "ACEBDF"},
+    {"name": "rows equal to the length", "args": ["ABCD", 4], "expected": "ABCD"},
+    {"name": "punctuation", "args": ["A,B.C", 2], "expected": "ABC,."},
+    {"name": "five rows", "args": ["ABCDEFGHIJKLMNOP", 5], "expected": "AIBHJPCGKODFLNEM"}
+  ]
+}

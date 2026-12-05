@@ -1,0 +1,41 @@
+{
+  "id": 12,
+  "slug": "integer-to-roman",
+  "title": "Integer to Roman",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "greedy-largest-first",
+    "lookup-table"
+  ],
+  "signature": {
+    "name": "intToRoman",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_table",
+      "name": "Greedy over 13 symbols",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "digit_tables",
+      "name": "One table per decimal digit",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,13 +2,22 @@
 
 # Problems by number
 
-10 problems solved.
+19 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
 | 1 | [Two Sum](../problems/0001-two-sum/README.md) | Easy | Hash map, one pass; Sort, then two pointers; Brute force, every pair | local tests only |
 | 2 | [Add Two Numbers](../problems/0002-add-two-numbers/README.md) | Medium | One pass with a carry; Recursion with a carry | local tests only |
+| 3 | [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) | Medium | Sliding window, jump by last position; Sliding window with a set, shrink step by step; Brute force from every start | local tests only |
 | 4 | [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) | Hard | Binary search on the cut of the shorter array; k-th element, dropping k/2 per step; Merge until the middle | local tests only |
+| 5 | [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) | Medium | Expand around each centre; Manacher's algorithm; Table over all intervals | local tests only |
+| 6 | [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) | Medium | Fill the rows while walking down and up; Read each row directly with the period 2(r - 1) | local tests only |
+| 7 | [Reverse Integer](../problems/0007-reverse-integer/README.md) | Medium | Pop and push digits, check before overflow; Reverse the decimal text, check the range | local tests only |
+| 9 | [Palindrome Number](../problems/0009-palindrome-number/README.md) | Easy | Reverse only the lower half; Compare the decimal text with its reverse | local tests only |
+| 11 | [Container With Most Water](../problems/0011-container-with-most-water/README.md) | Medium | Two pointers, move the shorter wall; Brute force, every pair | local tests only |
+| 12 | [Integer to Roman](../problems/0012-integer-to-roman/README.md) | Medium | Greedy over 13 symbols; One table per decimal digit | local tests only |
+| 13 | [Roman to Integer](../problems/0013-roman-to-integer/README.md) | Easy | Subtract a symbol that stands before a larger one; From the right, compare with the largest seen | local tests only |
+| 14 | [Longest Common Prefix](../problems/0014-longest-common-prefix/README.md) | Easy | Column by column; Compare only the smallest and largest string; Shrink a candidate prefix string by string | local tests only |
 | 15 | [3Sum](../problems/0015-3sum/README.md) | Medium | Sort, fix one value, two pointers; Fix one value, hash set for the pair | local tests only |
 | 20 | [Valid Parentheses](../problems/0020-valid-parentheses/README.md) | Easy | Stack of expected closers; Remove inner pairs until nothing changes | local tests only |
 | 26 | [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Read pointer and write pointer; General form: keep at most k copies | local tests only |

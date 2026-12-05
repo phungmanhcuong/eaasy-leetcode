@@ -1,0 +1,49 @@
+{
+  "id": 5,
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming",
+    "manacher"
+  ],
+  "patterns": [
+    "expand-around-center",
+    "interval-dp",
+    "manacher"
+  ],
+  "signature": {
+    "name": "longestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expand_center",
+      "name": "Expand around each centre",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    },
+    {
+      "file": "manacher",
+      "name": "Manacher's algorithm",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_table",
+      "name": "Table over all intervals",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 8, 6, 2, 5, 4, 8, 3, 7]], "expected": 49},
+    {"name": "example 2, two walls", "args": [[1, 1]], "expected": 1},
+    {"name": "rising", "args": [[1, 2, 3, 4, 5]], "expected": 6},
+    {"name": "falling", "args": [[5, 4, 3, 2, 1]], "expected": 6},
+    {"name": "tall pair in the middle beats the wide pair", "args": [[1, 2, 100, 100, 2, 1]], "expected": 100},
+    {"name": "zeros at the ends", "args": [[0, 3, 4, 0]], "expected": 3},
+    {"name": "all zero", "args": [[0, 0, 0]], "expected": 0},
+    {"name": "equal walls", "args": [[4, 4, 4, 4]], "expected": 12},
+    {"name": "one tall wall alone", "args": [[1, 1000, 1]], "expected": 2},
+    {"name": "equal ends, better pair inside", "args": [[3, 9, 9, 3]], "expected": 9},
+    {"name": "wide low beats narrow high", "args": [[2, 3, 10, 5, 7, 8, 9]], "expected": 36}
+  ]
+}

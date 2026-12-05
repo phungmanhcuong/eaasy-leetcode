@@ -1,0 +1,47 @@
+{
+  "id": 3,
+  "slug": "longest-substring-without-repeating-characters",
+  "title": "Longest Substring Without Repeating Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window",
+    "hash-map-last-seen"
+  ],
+  "signature": {
+    "name": "lengthOfLongestSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_last_seen",
+      "name": "Sliding window, jump by last position",
+      "time": "O(n)",
+      "space": "O(min(n, alphabet))"
+    },
+    {
+      "file": "window_set",
+      "name": "Sliding window with a set, shrink step by step",
+      "time": "O(n)",
+      "space": "O(min(n, alphabet))"
+    },
+    {
+      "file": "brute_force",
+      "name": "Brute force from every start",
+      "time": "O(n * alphabet)",
+      "space": "O(alphabet)"
+    }
+  ]
+}

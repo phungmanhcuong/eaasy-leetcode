@@ -1,0 +1,42 @@
+{
+  "id": 11,
+  "slug": "container-with-most-water",
+  "title": "Container With Most Water",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy"
+  ],
+  "patterns": [
+    "two-pointers-opposite-ends",
+    "greedy-discard"
+  ],
+  "signature": {
+    "name": "maxArea",
+    "params": [
+      {
+        "name": "height",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Two pointers, move the shorter wall",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Brute force, every pair",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}
