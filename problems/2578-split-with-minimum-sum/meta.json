@@ -1,0 +1,35 @@
+{
+  "id": 2578,
+  "slug": "split-with-minimum-sum",
+  "title": "Split With Minimum Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-small-digits-in-front"
+  ],
+  "signature": {
+    "name": "splitNum",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "deal_digits",
+      "name": "Sort the digits and deal them out to the two numbers in turn, smallest first; the smallest digits get the highest places",
+      "time": "O(d log d)",
+      "space": "O(d)"
+    }
+  ]
+}

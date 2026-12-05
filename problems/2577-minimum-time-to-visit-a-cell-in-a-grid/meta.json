@@ -1,0 +1,37 @@
+{
+  "id": 2577,
+  "slug": "minimum-time-to-visit-a-cell-in-a-grid",
+  "title": "Minimum Time to Visit a Cell In a Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "matrix",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-with-waiting"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_parity",
+      "name": "Dijkstra on arrival times; you may never stand still but can step back and forth (2 seconds), so entering a cell happens at the first time >= its value with the right parity; only impossible if both first moves are blocked",
+      "time": "O(m * n log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

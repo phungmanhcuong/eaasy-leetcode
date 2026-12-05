@@ -1,0 +1,33 @@
+{
+  "id": 2574,
+  "slug": "left-and-right-sum-differences",
+  "title": "Left and Right Sum Differences",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "leftRightDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_sums",
+      "name": "Keep the sum to the left as you go; the sum to the right is the total minus the left sum minus the current number",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

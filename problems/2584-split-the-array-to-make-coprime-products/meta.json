@@ -1,0 +1,36 @@
+{
+  "id": 2584,
+  "slug": "split-the-array-to-make-coprime-products",
+  "title": "Split the Array to Make Coprime Products",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "number-theory",
+    "prime-factorization"
+  ],
+  "patterns": [
+    "last-occurrence-of-each-prime"
+  ],
+  "signature": {
+    "name": "findValidSplit",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_reach",
+      "name": "A split after index i works when no prime appears on both sides; record each prime's last index, then walk left to right tracking how far the primes seen so far reach; the first i where that reach is i itself is the answer",
+      "time": "O(n sqrt(max))",
+      "space": "O(number of primes)"
+    }
+  ]
+}

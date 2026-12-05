@@ -1,0 +1,39 @@
+{
+  "id": 2583,
+  "slug": "kth-largest-sum-in-a-binary-tree",
+  "title": "Kth Largest Sum in a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "sorting",
+    "binary-tree"
+  ],
+  "patterns": [
+    "level-sums"
+  ],
+  "signature": {
+    "name": "kthLargestLevelSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "level_sums",
+      "name": "Add up each level with a level-by-level walk; sort the sums from big to small and return the k-th, or -1 if there are fewer than k levels",
+      "time": "O(n + L log L)",
+      "space": "O(n)"
+    }
+  ]
+}

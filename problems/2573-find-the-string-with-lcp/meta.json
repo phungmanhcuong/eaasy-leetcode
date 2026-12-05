@@ -1,0 +1,37 @@
+{
+  "id": 2573,
+  "slug": "find-the-string-with-lcp",
+  "title": "Find the String with LCP",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "build-greedily-then-verify"
+  ],
+  "signature": {
+    "name": "findTheString",
+    "params": [
+      {
+        "name": "lcp",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "assign_then_check",
+      "name": "lcp[i][j] > 0 means positions i and j hold the same letter; give each new group the next smallest letter, then rebuild the whole lcp table from the string and compare",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

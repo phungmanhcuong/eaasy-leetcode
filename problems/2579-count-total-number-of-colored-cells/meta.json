@@ -1,0 +1,32 @@
+{
+  "id": 2579,
+  "slug": "count-total-number-of-colored-cells",
+  "title": "Count Total Number of Colored Cells",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "formula"
+  ],
+  "signature": {
+    "name": "coloredCells",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "diamond_formula",
+      "name": "After n minutes the coloured cells form a diamond: 1 + 4 * (1 + 2 + ... + (n - 1)) = 2n(n - 1) + 1",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

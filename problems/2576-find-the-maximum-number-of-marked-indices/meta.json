@@ -1,0 +1,36 @@
+{
+  "id": 2576,
+  "slug": "find-the-maximum-number-of-marked-indices",
+  "title": "Find the Maximum Number of Marked Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-pair-halves"
+  ],
+  "signature": {
+    "name": "maxNumOfMarkedIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halves_two_pointers",
+      "name": "Sort; the best pairs match small numbers from the lower half with numbers from the upper half; walk both halves with two pointers, pairing whenever 2 * small <= big",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

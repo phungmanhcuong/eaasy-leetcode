@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1988 problems solved.
+2000 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1994,3 +1994,15 @@
 | 2570 | [Merge Two 2D Arrays by Summing Values](../problems/2570-merge-two-2d-arrays-by-summing-values/README.md) | Easy | Both lists are sorted by id: walk them together, adding the values when the ids match and copying otherwise | local tests only |
 | 2571 | [Minimum Operations to Reduce an Integer to 0](../problems/2571-minimum-operations-to-reduce-an-integer-to-0/README.md) | Medium | Look at the lowest bits: a single 1 is cleared by subtracting it (1 step); a run of two or more 1s is cleared by adding 1 at its bottom, which carries it into one higher 1 (1 step); zeros are free | local tests only |
 | 2572 | [Count the Number of Square-Free Subsets](../problems/2572-count-the-number-of-square-free-subsets/README.md) | Medium | Numbers up to 30 have primes from a set of 10; a square-free product means no prime twice; ways[mask] counts subsets using exactly these primes; add each usable number (one by one) to subsets that do not share its primes | local tests only |
+| 2573 | [Find the String with LCP](../problems/2573-find-the-string-with-lcp/README.md) | Hard | lcp[i][j] > 0 means positions i and j hold the same letter; give each new group the next smallest letter, then rebuild the whole lcp table from the string and compare | local tests only |
+| 2574 | [Left and Right Sum Differences](../problems/2574-left-and-right-sum-differences/README.md) | Easy | Keep the sum to the left as you go; the sum to the right is the total minus the left sum minus the current number | local tests only |
+| 2575 | [Find the Divisibility Array of a String](../problems/2575-find-the-divisibility-array-of-a-string/README.md) | Medium | Read the digits left to right keeping only the remainder mod m (new remainder = old * 10 + digit, mod m); mark 1 when it is 0 | local tests only |
+| 2576 | [Find the Maximum Number of Marked Indices](../problems/2576-find-the-maximum-number-of-marked-indices/README.md) | Medium | Sort; the best pairs match small numbers from the lower half with numbers from the upper half; walk both halves with two pointers, pairing whenever 2 * small <= big | local tests only |
+| 2577 | [Minimum Time to Visit a Cell In a Grid](../problems/2577-minimum-time-to-visit-a-cell-in-a-grid/README.md) | Hard | Dijkstra on arrival times; you may never stand still but can step back and forth (2 seconds), so entering a cell happens at the first time >= its value with the right parity; only impossible if both first moves are blocked | local tests only |
+| 2578 | [Split With Minimum Sum](../problems/2578-split-with-minimum-sum/README.md) | Easy | Sort the digits and deal them out to the two numbers in turn, smallest first; the smallest digits get the highest places | local tests only |
+| 2579 | [Count Total Number of Colored Cells](../problems/2579-count-total-number-of-colored-cells/README.md) | Medium | After n minutes the coloured cells form a diamond: 1 + 4 * (1 + 2 + ... + (n - 1)) = 2n(n - 1) + 1 | local tests only |
+| 2580 | [Count Ways to Group Overlapping Ranges](../problems/2580-count-ways-to-group-overlapping-ranges/README.md) | Medium | Overlapping ranges must go to the same group, so merge them into connected blocks; each block picks one of the two groups on its own: 2^(number of blocks) | local tests only |
+| 2581 | [Count Number of Possible Root Nodes](../problems/2581-count-number-of-possible-root-nodes/README.md) | Hard | Count the correct guesses with node 0 as the root; moving the root across an edge p-c only changes that edge's direction: lose 1 if (p, c) was guessed, gain 1 if (c, p) was; spread the counts with one more walk | local tests only |
+| 2582 | [Pass the Pillow](../problems/2582-pass-the-pillow/README.md) | Easy | The pillow goes to the end and back every 2(n - 1) seconds; reduce time by that cycle, then it is either still going forward or already coming back | local tests only |
+| 2583 | [Kth Largest Sum in a Binary Tree](../problems/2583-kth-largest-sum-in-a-binary-tree/README.md) | Medium | Add up each level with a level-by-level walk; sort the sums from big to small and return the k-th, or -1 if there are fewer than k levels | local tests only |
+| 2584 | [Split the Array to Make Coprime Products](../problems/2584-split-the-array-to-make-coprime-products/README.md) | Hard | A split after index i works when no prime appears on both sides; record each prime's last index, then walk left to right tracking how far the primes seen so far reach; the first i where that reach is i itself is the answer | local tests only |

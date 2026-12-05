@@ -1,0 +1,44 @@
+{
+  "id": 2581,
+  "slug": "count-number-of-possible-root-nodes",
+  "title": "Count Number of Possible Root Nodes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "rerooting"
+  ],
+  "signature": {
+    "name": "rootCount",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "guesses"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reroot_count",
+      "name": "Count the correct guesses with node 0 as the root; moving the root across an edge p-c only changes that edge's direction: lose 1 if (p, c) was guessed, gain 1 if (c, p) was; spread the counts with one more walk",
+      "time": "O(n + g)",
+      "space": "O(n + g)"
+    }
+  ]
+}

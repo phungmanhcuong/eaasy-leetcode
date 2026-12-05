@@ -1,0 +1,33 @@
+{
+  "id": 2580,
+  "slug": "count-ways-to-group-overlapping-ranges",
+  "title": "Count Ways to Group Overlapping Ranges",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "merge-intervals-then-count"
+  ],
+  "signature": {
+    "name": "countWays",
+    "params": [
+      {
+        "name": "ranges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_groups",
+      "name": "Overlapping ranges must go to the same group, so merge them into connected blocks; each block picks one of the two groups on its own: 2^(number of blocks)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
