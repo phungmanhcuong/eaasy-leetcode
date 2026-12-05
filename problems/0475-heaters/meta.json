@@ -1,0 +1,47 @@
+{
+  "id": 475,
+  "slug": "heaters",
+  "title": "Heaters",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-nearest",
+    "sort-two-pointers",
+    "minimize-the-maximum"
+  ],
+  "signature": {
+    "name": "findRadius",
+    "params": [
+      {
+        "name": "houses",
+        "type": "integer[]"
+      },
+      {
+        "name": "heaters",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_nearest",
+      "name": "Sort the heaters; for each house binary search the nearest heater",
+      "time": "O((m + n) log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_pointers",
+      "name": "Sort both; advance the heater pointer while the next heater is at least as close",
+      "time": "O(m log m + n log n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

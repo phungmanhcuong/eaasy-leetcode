@@ -1,0 +1,42 @@
+{
+  "id": 467,
+  "slug": "unique-substrings-in-wraparound-string",
+  "title": "Unique Substrings in Wraparound String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-distinct-by-canonical-end",
+    "longest-run-ending-here",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "findSubstringInWraproundString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_run_per_letter",
+      "name": "For each letter keep the longest consecutive run that ends with it; the answer is the sum",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "set_of_substrings",
+      "name": "Collect every valid substring in a set",
+      "time": "O(n^2) substrings",
+      "space": "O(n^2)",
+      "judge": "slow"
+    }
+  ]
+}

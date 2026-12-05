@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 2, one digit: 9", "args": [1], "expected": 9},
+    {"name": "example 1: 99 x 91 = 9009", "args": [2], "expected": 987},
+    {"name": "three digits: 993 x 913 = 906609", "args": [3], "expected": 123},
+    {"name": "four digits", "args": [4], "expected": 597},
+    {"name": "five digits", "args": [5], "expected": 677},
+    {"name": "six digits", "args": [6], "expected": 1218},
+    {"name": "seven digits", "args": [7], "expected": 877, "skip": ["palindromes_descending"]},
+    {"name": "eight digits", "args": [8], "expected": 475, "skip": ["palindromes_descending"]}
+  ]
+}

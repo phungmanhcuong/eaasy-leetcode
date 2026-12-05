@@ -1,0 +1,45 @@
+{
+  "id": 472,
+  "slug": "concatenated-words",
+  "title": "Concatenated Words",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "depth-first-search",
+    "trie",
+    "sorting"
+  ],
+  "patterns": [
+    "word-break-dp",
+    "hash-set-dictionary",
+    "process-by-increasing-length"
+  ],
+  "signature": {
+    "name": "findAllConcatenatedWordsInADict",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_word_break",
+      "name": "Sort by length; test each word with word-break DP against the shorter words",
+      "time": "O(total length * L^2) worst case",
+      "space": "O(total length)"
+    },
+    {
+      "file": "dfs_memo",
+      "name": "Depth-first search with a memo per start position; the dictionary is all words",
+      "time": "O(total length * L^2) worst case",
+      "space": "O(total length)"
+    }
+  ]
+}

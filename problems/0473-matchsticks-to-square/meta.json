@@ -1,0 +1,45 @@
+{
+  "id": 473,
+  "slug": "matchsticks-to-square",
+  "title": "Matchsticks to Square",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "backtracking-into-bins",
+    "bitmask-dp",
+    "pruning",
+    "partition-into-equal-sums"
+  ],
+  "signature": {
+    "name": "makesquare",
+    "params": [
+      {
+        "name": "matchsticks",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_sides",
+      "name": "Backtracking: put each stick (longest first) on one of the four sides",
+      "time": "O(4^n) worst case, heavily pruned",
+      "space": "O(n)"
+    },
+    {
+      "file": "bitmask_dp",
+      "name": "Bitmask DP: fill the sides one after the other; a state is the set of used sticks",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

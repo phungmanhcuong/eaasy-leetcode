@@ -1,0 +1,34 @@
+{
+  "id": 468,
+  "slug": "validate-ip-address",
+  "title": "Validate IP Address",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "string-parsing",
+    "validation-rules",
+    "split-and-check"
+  ],
+  "signature": {
+    "name": "validIPAddress",
+    "params": [
+      {
+        "name": "queryIP",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_and_check",
+      "name": "Split on the separator and validate every part against the rules",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

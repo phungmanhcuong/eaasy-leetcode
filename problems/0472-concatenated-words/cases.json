@@ -1,0 +1,15 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["cat", "cats", "catsdogcats", "dog", "dogcatsdog", "hippopotamuses", "rat", "ratcatdogcat"]], "expected": ["catsdogcats", "dogcatsdog", "ratcatdogcat"]},
+    {"name": "example 2", "args": [["cat", "dog", "catdog"]], "expected": ["catdog"]},
+    {"name": "a longer word that is not made of the others", "args": [["a", "b", "ab", "abc"]], "expected": ["ab"]},
+    {"name": "one letter repeated", "args": [["a", "aa", "aaa"]], "expected": ["aa", "aaa"]},
+    {"name": "one word", "args": [["cat"]], "expected": []},
+    {"name": "a word built from a concatenated word", "args": [["ab", "cd", "abcd", "abcdab"]], "expected": ["abcd", "abcdab"]},
+    {"name": "prefix matches that lead nowhere", "args": [["cat", "cats", "catsx", "dog"]], "expected": []},
+    {"name": "the same short word twice", "args": [["ab", "abab"]], "expected": ["abab"]},
+    {"name": "needs the longer of two prefixes", "args": [["a", "ab", "abc", "abcd", "bcd"]], "expected": ["abcd"]},
+    {"name": "no concatenations", "args": [["x", "yy", "zzz"]], "expected": []}
+  ]
+}

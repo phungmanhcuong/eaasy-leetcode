@@ -1,0 +1,41 @@
+{
+  "id": 476,
+  "slug": "number-complement",
+  "title": "Number Complement",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "bit-mask-of-the-used-width",
+    "xor-flip"
+  ],
+  "signature": {
+    "name": "findComplement",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "xor_with_mask",
+      "name": "XOR with a mask of ones as wide as the number",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "flip_bit_by_bit",
+      "name": "Rebuild the number, writing the opposite of every bit",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

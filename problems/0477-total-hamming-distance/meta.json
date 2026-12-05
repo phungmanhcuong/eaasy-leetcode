@@ -1,0 +1,43 @@
+{
+  "id": 477,
+  "slug": "total-hamming-distance",
+  "title": "Total Hamming Distance",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-per-bit-position",
+    "contribution-counting",
+    "pairs-without-enumerating"
+  ],
+  "signature": {
+    "name": "totalHammingDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_bit_count",
+      "name": "For each bit position: (numbers with a 1) * (numbers with a 0) pairs differ there",
+      "time": "O(31 * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "all_pairs",
+      "name": "XOR every pair and count the bits",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

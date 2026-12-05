@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "a"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "cac"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 3, wrap from z to a",
+      "args": [
+        "zab"
+      ],
+      "expected": 6
+    },
+    {
+      "name": "a repeated letter adds nothing new",
+      "args": [
+        "zaba"
+      ],
+      "expected": 6
+    },
+    {
+      "name": "the whole alphabet",
+      "args": [
+        "abcdefghijklmnopqrstuvwxyz"
+      ],
+      "expected": 351
+    },
+    {
+      "name": "doubled letters break the run",
+      "args": [
+        "aabb"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "the same run twice",
+      "args": [
+        "abaab"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "a longer run later replaces a shorter one",
+      "args": [
+        "bcabc"
+      ],
+      "expected": 6
+    },
+    {
+      "name": "one letter many times",
+      "args": [
+        "zzzz"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "descending letters",
+      "args": [
+        "cba"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "more than one turn around the alphabet",
+      "args": [
+        "xyzabcdefghijklmnopqrstuvwxyzab"
+      ],
+      "expected": 481
+    }
+  ]
+}

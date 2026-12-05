@@ -1,0 +1,42 @@
+{
+  "id": 479,
+  "slug": "largest-palindrome-product",
+  "title": "Largest Palindrome Product",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "math-construct-candidates",
+    "palindrome-by-halves",
+    "quadratic-discriminant"
+  ],
+  "signature": {
+    "name": "largestPalindrome",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "offsets_from_power_of_ten",
+      "name": "Write the factors as 10^n - x and 10^n - y; search x + y upwards and test a discriminant",
+      "time": "fast in practice (a few thousand candidates)",
+      "space": "O(1)"
+    },
+    {
+      "file": "palindromes_descending",
+      "name": "Build palindromes from the largest left half down and look for an n-digit divisor",
+      "time": "O(10^n * 10^(n/2)) worst case",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

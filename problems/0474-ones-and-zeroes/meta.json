@@ -1,0 +1,46 @@
+{
+  "id": 474,
+  "slug": "ones-and-zeroes",
+  "title": "Ones and Zeroes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "zero-one-knapsack",
+    "two-dimensional-capacity",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "findMaxForm",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      },
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "knapsack_2d",
+      "name": "0/1 knapsack with two capacities: zeros and ones",
+      "time": "O(len(strs) * m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

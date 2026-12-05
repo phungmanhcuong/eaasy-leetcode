@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["172.16.254.1"], "expected": "IPv4"},
+    {"name": "example 2", "args": ["2001:0db8:85a3:0:0:8A2E:0370:7334"], "expected": "IPv6"},
+    {"name": "example 3, numbers too large", "args": ["256.256.256.256"], "expected": "Neither"},
+    {"name": "double colon and a bad character", "args": ["2001:0db8:85a3::8A2E:037j:7334"], "expected": "Neither"},
+    {"name": "a letter inside an IPv4 part", "args": ["1e1.4.5.6"], "expected": "Neither"},
+    {"name": "leading zeros in IPv4", "args": ["01.01.01.01"], "expected": "Neither"},
+    {"name": "trailing dot", "args": ["1.1.1.1."], "expected": "Neither"},
+    {"name": "trailing colon", "args": ["2001:0db8:85a3:0:0:8A2E:0370:7334:"], "expected": "Neither"},
+    {"name": "all zeros", "args": ["0.0.0.0"], "expected": "IPv4"},
+    {"name": "two zeros in a part", "args": ["192.168.1.00"], "expected": "Neither"},
+    {"name": "five hexadecimal digits in a group", "args": ["02001:0db8:85a3:0000:0000:8a2e:0370:7334"], "expected": "Neither"},
+    {"name": "empty string", "args": [""], "expected": "Neither"},
+    {"name": "three parts", "args": ["1.1.1"], "expected": "Neither"},
+    {"name": "only colons", "args": ["::"], "expected": "Neither"},
+    {"name": "empty part in the middle", "args": ["12..33.4"], "expected": "Neither"},
+    {"name": "shortest IPv6", "args": ["1:2:3:4:5:6:7:8"], "expected": "IPv6"},
+    {"name": "minus sign", "args": ["-1.1.1.1"], "expected": "Neither"},
+    {"name": "five parts", "args": ["1.1.1.1.1"], "expected": "Neither"},
+    {"name": "largest IPv4", "args": ["255.255.255.255"], "expected": "IPv4"},
+    {"name": "leading zeros are fine in IPv6", "args": ["0000:0000:0000:0000:0000:0000:0000:0000"], "expected": "IPv6"},
+    {"name": "mixed separators", "args": ["1.2:3.4"], "expected": "Neither"},
+    {"name": "a very long digit string", "args": ["1.1.1.99999999999999999999"], "expected": "Neither"}
+  ]
+}

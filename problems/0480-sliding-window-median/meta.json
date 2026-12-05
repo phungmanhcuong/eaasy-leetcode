@@ -1,0 +1,49 @@
+{
+  "id": 480,
+  "slug": "sliding-window-median",
+  "title": "Sliding Window Median",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "heap-priority-queue",
+    "treap"
+  ],
+  "patterns": [
+    "two-heaps",
+    "lazy-deletion",
+    "sliding-window",
+    "sorted-window"
+  ],
+  "signature": {
+    "name": "medianSlidingWindow",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_heaps_lazy_deletion",
+      "name": "Two heaps as in problem 295, with deletions postponed until an element reaches a top",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sorted_window",
+      "name": "Keep the window as a sorted array: binary search to insert and remove",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-363 problems solved.
+373 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -369,3 +369,13 @@
 | 463 | [Island Perimeter](../problems/0463-island-perimeter/README.md) | Easy | For each land cell count the sides that face water or the border; 4 per land cell, minus 2 for every pair of adjacent land cells | local tests only |
 | 464 | [Can I Win](../problems/0464-can-i-win/README.md) | Medium | Minimax over the set of used numbers (bitmask) with a memo | local tests only |
 | 466 | [Count The Repetitions](../problems/0466-count-the-repetitions/README.md) | Hard | Simulate copies of s1, remember the position in s2 after each; fast-forward once a position repeats; Scan all n1 copies of s1 character by character | local tests only |
+| 467 | [Unique Substrings in Wraparound String](../problems/0467-unique-substrings-in-wraparound-string/README.md) | Medium | For each letter keep the longest consecutive run that ends with it; the answer is the sum; Collect every valid substring in a set | local tests only |
+| 468 | [Validate IP Address](../problems/0468-validate-ip-address/README.md) | Medium | Split on the separator and validate every part against the rules | local tests only |
+| 472 | [Concatenated Words](../problems/0472-concatenated-words/README.md) | Hard | Sort by length; test each word with word-break DP against the shorter words; Depth-first search with a memo per start position; the dictionary is all words | local tests only |
+| 473 | [Matchsticks to Square](../problems/0473-matchsticks-to-square/README.md) | Medium | Backtracking: put each stick (longest first) on one of the four sides; Bitmask DP: fill the sides one after the other; a state is the set of used sticks | local tests only |
+| 474 | [Ones and Zeroes](../problems/0474-ones-and-zeroes/README.md) | Medium | 0/1 knapsack with two capacities: zeros and ones | local tests only |
+| 475 | [Heaters](../problems/0475-heaters/README.md) | Medium | Sort the heaters; for each house binary search the nearest heater; Sort both; advance the heater pointer while the next heater is at least as close | local tests only |
+| 476 | [Number Complement](../problems/0476-number-complement/README.md) | Easy | XOR with a mask of ones as wide as the number; Rebuild the number, writing the opposite of every bit | local tests only |
+| 477 | [Total Hamming Distance](../problems/0477-total-hamming-distance/README.md) | Medium | For each bit position: (numbers with a 1) * (numbers with a 0) pairs differ there; XOR every pair and count the bits | local tests only |
+| 479 | [Largest Palindrome Product](../problems/0479-largest-palindrome-product/README.md) | Hard | Write the factors as 10^n - x and 10^n - y; search x + y upwards and test a discriminant; Build palindromes from the largest left half down and look for an n-digit divisor | local tests only |
+| 480 | [Sliding Window Median](../problems/0480-sliding-window-median/README.md) | Hard | Two heaps as in problem 295, with deletions postponed until an element reaches a top; Keep the window as a sorted array: binary search to insert and remove | local tests only |
