@@ -1,0 +1,32 @@
+{
+  "id": 3863,
+  "slug": "minimum-operations-to-sort-a-string",
+  "title": "Minimum Operations to Sort a String",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "case-analysis"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_ends",
+      "name": "Sorted: 0. Length 2: impossible. If the first letter is already a smallest letter, or the last letter is a largest letter, one sort of the rest is enough. If a smallest letter can be brought to the front, or a largest to the back, with one sort that leaves the other end alone: 2. Otherwise 3",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

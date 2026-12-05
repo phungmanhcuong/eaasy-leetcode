@@ -1,0 +1,33 @@
+{
+  "id": 3862,
+  "slug": "find-the-smallest-balanced-index",
+  "title": "Find the Smallest Balanced Index",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-and-capped-suffix-product"
+  ],
+  "signature": {
+    "name": "smallestBalancedIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "capped_products",
+      "name": "Compute the product of everything right of each index from the end, capping it just above the largest possible sum so it never overflows; then walk left to right with a running sum and return the first index where they match",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

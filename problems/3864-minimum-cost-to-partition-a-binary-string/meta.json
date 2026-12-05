@@ -1,0 +1,42 @@
+{
+  "id": 3864,
+  "slug": "minimum-cost-to-partition-a-binary-string",
+  "title": "Minimum Cost to Partition a Binary String",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "divide-and-conquer",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "divide-and-conquer"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "encCost"
+      },
+      {
+        "type": "integer",
+        "name": "flatCost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halve_or_keep",
+      "name": "The best cost of a segment is the smaller of its own cost and (if its length is even) the best costs of its two halves added; recurse with prefix counts of ones",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

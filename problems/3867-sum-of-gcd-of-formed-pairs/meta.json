@@ -1,0 +1,37 @@
+{
+  "id": 3867,
+  "slug": "sum-of-gcd-of-formed-pairs",
+  "title": "Sum of GCD of Formed Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "two-pointers",
+    "sorting",
+    "simulation",
+    "number-theory"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "gcdSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_sort_pair",
+      "name": "Build prefixGcd with a running maximum, sort it, and add gcd(smallest, largest) for each pair from the outside in",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

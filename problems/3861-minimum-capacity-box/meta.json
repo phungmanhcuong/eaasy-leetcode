@@ -1,0 +1,36 @@
+{
+  "id": 3861,
+  "slug": "minimum-capacity-box",
+  "title": "Minimum Capacity Box",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "minimumIndex",
+    "params": [
+      {
+        "name": "capacity",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "itemSize"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_fitting_box",
+      "name": "Scan the boxes and keep the one with the smallest capacity that still fits the item (the first one on a tie)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2936 problems solved.
+2944 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2942,3 +2942,11 @@
 | 3856 | [Trim Trailing Vowels](../problems/3856-trim-trailing-vowels/README.md) | Easy | Move left from the end while the character is a vowel, and keep everything before that point | local tests only |
 | 3857 | [Minimum Cost to Split into Ones](../problems/3857-minimum-cost-to-split-into-ones/README.md) | Medium | Splitting a + b costs a * b, which is the number of pairs of ones that end up on different sides; every pair of the n ones gets separated exactly once, so the total is always n(n - 1)/2 | local tests only |
 | 3858 | [Minimum Bitwise OR From Grid](../problems/3858-minimum-bitwise-or-from-grid/README.md) | Medium | Decide bits from the highest: try to keep a bit out of the answer by forbidding it, and keep the ban only if every row still has a number that avoids all banned bits; the answer is every bit that could not be banned | local tests only |
+| 3859 | [Count Subarrays With K Distinct Integers](../problems/3859-count-subarrays-with-k-distinct-integers/README.md) | Hard | For each right end, the left ends with exactly k distinct values form one block (two 'at most' pointers find it); inside it the set of values is fixed, and each value v needs the left end at or before its m-th most recent position; a lazy min-heap gives the smallest such position among the window's values | local tests only |
+| 3861 | [Minimum Capacity Box](../problems/3861-minimum-capacity-box/README.md) | Easy | Scan the boxes and keep the one with the smallest capacity that still fits the item (the first one on a tie) | local tests only |
+| 3862 | [Find the Smallest Balanced Index](../problems/3862-find-the-smallest-balanced-index/README.md) | Medium | Compute the product of everything right of each index from the end, capping it just above the largest possible sum so it never overflows; then walk left to right with a running sum and return the first index where they match | local tests only |
+| 3863 | [Minimum Operations to Sort a String](../problems/3863-minimum-operations-to-sort-a-string/README.md) | Medium | Sorted: 0. Length 2: impossible. If the first letter is already a smallest letter, or the last letter is a largest letter, one sort of the rest is enough. If a smallest letter can be brought to the front, or a largest to the back, with one sort that leaves the other end alone: 2. Otherwise 3 | local tests only |
+| 3864 | [Minimum Cost to Partition a Binary String](../problems/3864-minimum-cost-to-partition-a-binary-string/README.md) | Hard | The best cost of a segment is the smaller of its own cost and (if its length is even) the best costs of its two halves added; recurse with prefix counts of ones | local tests only |
+| 3866 | [First Unique Even Element](../problems/3866-first-unique-even-element/README.md) | Easy | Count every number, then return the first even number whose count is 1 | local tests only |
+| 3867 | [Sum of GCD of Formed Pairs](../problems/3867-sum-of-gcd-of-formed-pairs/README.md) | Medium | Build prefixGcd with a running maximum, sort it, and add gcd(smallest, largest) for each pair from the outside in | local tests only |
+| 3868 | [Minimum Cost to Equalize Arrays Using Swaps](../problems/3868-minimum-cost-to-equalize-arrays-using-swaps/README.md) | Medium | Free swaps inside an array mean only the counts matter; each value's total count must be even, and each array needs half of it; one paid swap moves one surplus value from nums1 and one from nums2 at once, so the answer is nums1's total surplus | local tests only |

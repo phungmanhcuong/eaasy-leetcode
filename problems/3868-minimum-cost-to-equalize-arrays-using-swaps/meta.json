@@ -1,0 +1,39 @@
+{
+  "id": 3868,
+  "slug": "minimum-cost-to-equalize-arrays-using-swaps",
+  "title": "Minimum Cost to Equalize Arrays Using Swaps",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "count-surplus"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_surplus",
+      "name": "Free swaps inside an array mean only the counts matter; each value's total count must be even, and each array needs half of it; one paid swap moves one surplus value from nums1 and one from nums2 at once, so the answer is nums1's total surplus",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

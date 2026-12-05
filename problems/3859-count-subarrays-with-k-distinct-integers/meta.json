@@ -1,0 +1,43 @@
+{
+  "id": 3859,
+  "slug": "count-subarrays-with-k-distinct-integers",
+  "title": "Count Subarrays With K Distinct Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "counting"
+  ],
+  "patterns": [
+    "sliding-window-with-lazy-heap"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "windows_and_heap",
+      "name": "For each right end, the left ends with exactly k distinct values form one block (two 'at most' pointers find it); inside it the set of values is fixed, and each value v needs the left end at or before its m-th most recent position; a lazy min-heap gives the smallest such position among the window's values",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
