@@ -1,0 +1,66 @@
+{
+  "id": 3242,
+  "slug": "design-neighbor-sum-service",
+  "title": "Design Neighbor Sum Service",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "design",
+    "position-lookup"
+  ],
+  "signature": {
+    "classname": "NeighborSum",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[][]",
+          "name": "grid"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "name": "adjacentSum",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "name": "diagonalSum",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "value_positions",
+      "name": "Values are all different, so remember where each value sits; each question then adds up the 4 side neighbours or the 4 diagonal neighbours that are inside the grid",
+      "time": "O(n^2) setup, O(1) per call",
+      "space": "O(n^2)"
+    }
+  ]
+}

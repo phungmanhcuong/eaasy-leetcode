@@ -1,0 +1,45 @@
+{
+  "id": 3235,
+  "slug": "check-if-the-rectangle-corner-is-reachable",
+  "title": "Check if the Rectangle Corner Is Reachable",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "geometry"
+  ],
+  "patterns": [
+    "union-find-blocking-walls"
+  ],
+  "signature": {
+    "name": "canReachCorner",
+    "params": [
+      {
+        "name": "xCorner",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "yCorner"
+      },
+      {
+        "type": "integer[][]",
+        "name": "circles"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "wall_groups",
+      "name": "A path is blocked exactly when some chain of touching circles links the top or left side to the bottom or right side (or a circle covers a corner); join touching circles with union-find, counting a touch only when it happens inside the rectangle",
+      "time": "O(n^2 * α(n))",
+      "space": "O(n)"
+    }
+  ]
+}

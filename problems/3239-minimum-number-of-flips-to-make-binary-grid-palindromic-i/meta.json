@@ -1,0 +1,34 @@
+{
+  "id": 3239,
+  "slug": "minimum-number-of-flips-to-make-binary-grid-palindromic-i",
+  "title": "Minimum Number of Flips to Make Binary Grid Palindromic I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "matrix"
+  ],
+  "patterns": [
+    "mirror-pairs"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rows_or_columns",
+      "name": "Making a row a palindrome costs one flip per mismatched mirror pair; add that up for all rows, and separately for all columns, and take the cheaper",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3243,
+  "slug": "shortest-distance-after-road-addition-queries-i",
+  "title": "Shortest Distance After Road Addition Queries I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "bfs-after-each-query"
+  ],
+  "signature": {
+    "name": "shortestDistanceAfterQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_each_time",
+      "name": "The graph is small, so after adding each new road run a BFS from city 0 and record the distance to city n - 1",
+      "time": "O(q * (n + q))",
+      "space": "O(n + q)"
+    }
+  ]
+}

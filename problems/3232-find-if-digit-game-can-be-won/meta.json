@@ -1,0 +1,33 @@
+{
+  "id": 3232,
+  "slug": "find-if-digit-game-can-be-won",
+  "title": "Find if Digit Game Can Be Won",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "two-sums"
+  ],
+  "signature": {
+    "name": "canAliceWin",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_sums",
+      "name": "Alice takes either all one-digit numbers or all two-digit numbers and Bob gets the rest; she wins unless those two sums are equal",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

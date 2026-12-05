@@ -1,0 +1,34 @@
+{
+  "id": 3240,
+  "slug": "minimum-number-of-flips-to-make-binary-grid-palindromic-ii",
+  "title": "Minimum Number of Flips to Make Binary Grid Palindromic II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "matrix"
+  ],
+  "patterns": [
+    "groups-of-four-plus-parity"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_and_middle",
+      "name": "Cells fall into groups of 4 mirror cells (fix each to all 0s or all 1s, whichever is cheaper), mirror pairs on the middle row or column, and possibly the centre cell (must be 0); the pairs then decide whether the number of 1s can be made a multiple of 4",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

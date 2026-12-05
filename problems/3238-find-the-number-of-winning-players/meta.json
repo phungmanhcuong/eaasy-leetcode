@@ -1,0 +1,38 @@
+{
+  "id": 3238,
+  "slug": "find-the-number-of-winning-players",
+  "title": "Find the Number of Winning Players",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-per-player-and-colour"
+  ],
+  "signature": {
+    "name": "winningPlayerCount",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "pick"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "colour_counts",
+      "name": "Count balls per (player, colour); player i wins if any colour count is more than i",
+      "time": "O(n + p)",
+      "space": "O(n * 11)"
+    }
+  ]
+}

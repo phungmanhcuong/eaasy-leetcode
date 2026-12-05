@@ -1,0 +1,38 @@
+{
+  "id": 3233,
+  "slug": "find-the-count-of-numbers-which-are-not-special",
+  "title": "Find the Count of Numbers Which Are Not Special",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "sieve"
+  ],
+  "signature": {
+    "name": "nonSpecialCount",
+    "params": [
+      {
+        "name": "l",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_squares",
+      "name": "A number has exactly 2 proper divisors only when it is the square of a prime; count the prime squares in [l, r] with a sieve up to sqrt(r) and subtract",
+      "time": "O(sqrt(r) log log r)",
+      "space": "O(sqrt(r))"
+    }
+  ]
+}

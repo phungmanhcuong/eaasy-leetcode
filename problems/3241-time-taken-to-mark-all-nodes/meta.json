@@ -1,0 +1,36 @@
+{
+  "id": 3241,
+  "slug": "time-taken-to-mark-all-nodes",
+  "title": "Time Taken to Mark All Nodes",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "graph",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "rerooting"
+  ],
+  "signature": {
+    "name": "timeTaken",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reroot_weights",
+      "name": "Stepping into a node costs 1 if it is odd and 2 if it is even; the time from a start is the longest weighted path from it; compute the longest path down from every node, then pass the best path from above down to each child, using each node's two best child paths",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

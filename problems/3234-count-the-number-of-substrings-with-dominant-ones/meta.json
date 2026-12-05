@@ -1,0 +1,33 @@
+{
+  "id": 3234,
+  "slug": "count-the-number-of-substrings-with-dominant-ones",
+  "title": "Count the Number of Substrings With Dominant Ones",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "few-zeros"
+  ],
+  "signature": {
+    "name": "numberOfSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_zeros",
+      "name": "A dominant substring with z zeros needs at least z^2 ones, so z is at most about sqrt(n); for each right end, try every small z, and use the positions of the zeros to count the starts that give exactly z zeros and enough ones",
+      "time": "O(n sqrt(n))",
+      "space": "O(n)"
+    }
+  ]
+}
