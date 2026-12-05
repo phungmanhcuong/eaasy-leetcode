@@ -1,0 +1,34 @@
+{
+  "id": 4085,
+  "slug": "find-root-of-a-colored-tree",
+  "title": "Find Root of a Colored Tree",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "forced-edge-directions"
+  ],
+  "signature": {
+    "name": "findColoredRoot",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "string",
+        "name": "colors"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "direction_from_colours",
+      "name": "Along every edge the colour must step forward (R to B to W to R) going away from the root, so each edge points one fixed way, or the answer is -1 if its ends do not fit; the root must be the only node with no edge pointing into it, every other node needs exactly one, and the root may have at most two children",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": 4091,
+  "slug": "count-magical-substring-pairs-ii",
+  "title": "Count Magical Substring Pairs II",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "last-occurrence-positions"
+  ],
+  "signature": {
+    "name": "countMagicalPairs",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_by_last_positions",
+      "name": "For substrings ending at j, the number of different letters changes only at each letter's last position before j, so the count of substrings with d different letters is a gap between two of those positions (26 at most); do the same for substrings starting at j + 1 with next positions, and add left[d] * right[d] for every split",
+      "time": "O(26 n log 26)",
+      "space": "O(26)"
+    }
+  ]
+}

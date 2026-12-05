@@ -1,0 +1,30 @@
+{
+  "id": 4088,
+  "slug": "difference-between-peaks-and-valleys",
+  "title": "Difference Between Peaks and Valleys",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "peakValleyDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "peaks_minus_valleys",
+      "name": "Check every inside index against its two neighbours; add peaks and subtract valleys",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 4089,
+  "slug": "count-subarrays-with-loose-bounds",
+  "title": "Count Subarrays With Loose Bounds",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "count-runs"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "minK"
+      },
+      {
+        "type": "integer",
+        "name": "maxK"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_inside_bounds",
+      "name": "Walk through the array counting how long the current run of in-range numbers is; every in-range number ends as many good subarrays as that run's length",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 4086,
+  "slug": "minimum-interval-selection-to-cover-target-intervals",
+  "title": "Minimum Interval Selection to Cover Target Intervals",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "greedy-interval-cover"
+  ],
+  "signature": {
+    "name": "minSelection",
+    "params": [
+      {
+        "name": "availableIntervals",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "targetIntervals"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_cover",
+      "name": "Merge the target intervals that overlap or touch; then cover them from left to right, each time picking, among the available intervals that start no later than the first point still uncovered, the one that reaches furthest",
+      "time": "O((a + t) log(a + t))",
+      "space": "O(a + t)"
+    }
+  ]
+}

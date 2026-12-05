@@ -1,0 +1,30 @@
+{
+  "id": 4090,
+  "slug": "count-magical-substring-pairs-i",
+  "title": "Count Magical Substring Pairs I",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "grow-every-substring"
+  ],
+  "signature": {
+    "name": "countMagicalPairs",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counts_per_split",
+      "name": "For every split point, count the left substrings ending there and the right substrings starting after it by their number of different letters (growing them one letter at a time), and add up left count times right count for each number",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

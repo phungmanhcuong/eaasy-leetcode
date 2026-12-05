@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3130 problems solved.
+3138 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3136,3 +3136,11 @@
 | 4080 | [Design Bus Seat Booking System](../problems/4080-design-bus-seat-booking-system/README.md) | Medium | Remember the cost each booked seat paid when it was booked (1, or 3 for a window seat whose middle neighbour was already booked) and keep their sum; the best order books windows before middles, so the minimum is just the number of booked seats | local tests only |
 | 4081 | [Prime Subset Selection II](../problems/4081-prime-subset-selection-ii/README.md) | Hard | fewest[i][t] = fewest primes from the i-th prime on that add up to exactly t; take the largest reachable t up to s, then rebuild from the smallest prime up, taking a prime whenever the rest can still be finished with the fewest primes (taking smaller primes first gives the smallest list) | local tests only |
 | 4083 | [Minimum Deletions to Make Array Sharp](../problems/4083-minimum-deletions-to-make-array-sharp/README.md) | Easy | A non-zero XOR just means two different numbers; the longest result keeps one number from each run of equal neighbours, so the answer is n minus the number of runs | local tests only |
+| 4084 | [Last Visited Cell in a Directional Grid](../problems/4084-last-visited-cell-in-a-directional-grid/README.md) | Medium | Follow the arrows from (0, 0), marking each cell as visited, and stop when the next step would leave the grid or reach a visited cell | local tests only |
+| 4085 | [Find Root of a Colored Tree](../problems/4085-find-root-of-a-colored-tree/README.md) | Medium | Along every edge the colour must step forward (R to B to W to R) going away from the root, so each edge points one fixed way, or the answer is -1 if its ends do not fit; the root must be the only node with no edge pointing into it, every other node needs exactly one, and the root may have at most two children | local tests only |
+| 4086 | [Minimum Interval Selection to Cover Target Intervals](../problems/4086-minimum-interval-selection-to-cover-target-intervals/README.md) | Hard | Merge the target intervals that overlap or touch; then cover them from left to right, each time picking, among the available intervals that start no later than the first point still uncovered, the one that reaches furthest | local tests only |
+| 4088 | [Difference Between Peaks and Valleys](../problems/4088-difference-between-peaks-and-valleys/README.md) | Easy | Check every inside index against its two neighbours; add peaks and subtract valleys | local tests only |
+| 4089 | [Count Subarrays With Loose Bounds](../problems/4089-count-subarrays-with-loose-bounds/README.md) | Medium | Walk through the array counting how long the current run of in-range numbers is; every in-range number ends as many good subarrays as that run's length | local tests only |
+| 4090 | [Count Magical Substring Pairs I](../problems/4090-count-magical-substring-pairs-i/README.md) | Medium | For every split point, count the left substrings ending there and the right substrings starting after it by their number of different letters (growing them one letter at a time), and add up left count times right count for each number | local tests only |
+| 4091 | [Count Magical Substring Pairs II](../problems/4091-count-magical-substring-pairs-ii/README.md) | Hard | For substrings ending at j, the number of different letters changes only at each letter's last position before j, so the count of substrings with d different letters is a gap between two of those positions (26 at most); do the same for substrings starting at j + 1 with next positions, and add left[d] * right[d] for every split | local tests only |
+| 4092 | [Binary Digit Score](../problems/4092-binary-digit-score/README.md) | Easy | Count the 1-bits of each number; multiply them if the first count is at least the second, otherwise divide the second by the first (rounding down) | local tests only |

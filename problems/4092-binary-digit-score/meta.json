@@ -1,0 +1,34 @@
+{
+  "id": 4092,
+  "slug": "binary-digit-score",
+  "title": "Binary Digit Score",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "bit-counting"
+  ],
+  "signature": {
+    "name": "calculateScore",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bits",
+      "name": "Count the 1-bits of each number; multiply them if the first count is at least the second, otherwise divide the second by the first (rounding down)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": 4084,
+  "slug": "last-visited-cell-in-a-directional-grid",
+  "title": "Last Visited Cell in a Directional Grid",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "lastVisitedCell",
+    "params": [
+      {
+        "name": "grid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_until_blocked",
+      "name": "Follow the arrows from (0, 0), marking each cell as visited, and stop when the next step would leave the grid or reach a visited cell",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
