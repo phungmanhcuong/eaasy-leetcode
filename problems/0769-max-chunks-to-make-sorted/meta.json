@@ -1,0 +1,44 @@
+{
+  "id": 769,
+  "slug": "max-chunks-to-make-sorted",
+  "title": "Max Chunks To Make Sorted",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "greedy",
+    "sorting",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "prefix-max-equals-index",
+    "permutation-property",
+    "chunk-boundaries"
+  ],
+  "signature": {
+    "name": "maxChunksToSorted",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_max_equals_index",
+      "name": "A chunk can end at i exactly when the largest value seen so far is i",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_sum_matches",
+      "name": "A chunk can end at i when the prefix sum equals 0 + 1 + ... + i",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

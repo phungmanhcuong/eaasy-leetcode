@@ -1,0 +1,39 @@
+{
+  "id": 777,
+  "slug": "swap-adjacent-in-lr-string",
+  "title": "Swap Adjacent in LR String",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-over-non-blank-characters",
+    "invariant-order-and-direction",
+    "string-transformation"
+  ],
+  "signature": {
+    "name": "canTransform",
+    "params": [
+      {
+        "name": "start",
+        "type": "string"
+      },
+      {
+        "name": "result",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Match the non-X characters of both strings in order; L may only move left, R only right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

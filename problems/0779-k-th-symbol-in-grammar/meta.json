@@ -1,0 +1,46 @@
+{
+  "id": 779,
+  "slug": "k-th-symbol-in-grammar",
+  "title": "K-th Symbol in Grammar",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "recursion"
+  ],
+  "patterns": [
+    "recursive-structure-parent-child",
+    "parity-of-set-bits",
+    "thue-morse-sequence"
+  ],
+  "signature": {
+    "name": "kthGrammar",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recurse_to_parent",
+      "name": "Symbol k of row n comes from symbol ceil(k/2) of row n-1: copied for a left child, flipped for a right child",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    },
+    {
+      "file": "popcount_parity",
+      "name": "The answer is the parity of the number of 1 bits in k - 1",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

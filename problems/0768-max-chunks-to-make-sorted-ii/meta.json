@@ -1,0 +1,44 @@
+{
+  "id": 768,
+  "slug": "max-chunks-to-make-sorted-ii",
+  "title": "Max Chunks To Make Sorted II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "greedy",
+    "sorting",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "prefix-max-vs-suffix-min",
+    "monotonic-stack-of-chunk-maxima",
+    "chunk-boundaries"
+  ],
+  "signature": {
+    "name": "maxChunksToSorted",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_max_suffix_min",
+      "name": "A cut after i is valid when the maximum of the left part is at most the minimum of the right part",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "stack_of_chunk_maxima",
+      "name": "Stack holding the maximum of each chunk; a smaller element merges the chunks it invalidates",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

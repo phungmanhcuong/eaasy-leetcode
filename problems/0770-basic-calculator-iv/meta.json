@@ -1,0 +1,46 @@
+{
+  "id": 770,
+  "slug": "basic-calculator-iv",
+  "title": "Basic Calculator IV",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "math",
+    "string",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "recursive-descent-parser",
+    "polynomial-arithmetic-on-maps",
+    "canonical-term-ordering"
+  ],
+  "signature": {
+    "name": "basicCalculatorIV",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      },
+      {
+        "name": "evalvars",
+        "type": "string[]"
+      },
+      {
+        "name": "evalints",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parse_to_polynomial",
+      "name": "Parse with precedence into a polynomial (map from a sorted variable tuple to a coefficient), then format",
+      "time": "exponential in the nesting in the worst case (number of terms)",
+      "space": "O(terms)"
+    }
+  ]
+}

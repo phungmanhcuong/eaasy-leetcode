@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["RXXLRXRXL", "XRLXXRRLX"], "expected": true},
+    {"name": "example 2", "args": ["X", "L"], "expected": false},
+    {"name": "L and R cannot pass each other", "args": ["LLR", "RRL"], "expected": false},
+    {"name": "L moves left", "args": ["XL", "LX"], "expected": true},
+    {"name": "L cannot move right", "args": ["LX", "XL"], "expected": false},
+    {"name": "R moves right", "args": ["RX", "XR"], "expected": true},
+    {"name": "R cannot move left", "args": ["XR", "RX"], "expected": false},
+    {"name": "same letters, R and L would have to cross", "args": ["XXRXXLXXXX", "XXXXRXXLXX"], "expected": false},
+    {"name": "order of R and L differs", "args": ["RL", "LR"], "expected": false},
+    {"name": "identical strings", "args": ["X", "X"], "expected": true},
+    {"name": "different numbers of pieces", "args": ["RXR", "XXR"], "expected": false},
+    {"name": "several pieces move", "args": ["RXXXLXXR", "XXRLXXXR"], "expected": true},
+    {"name": "trailing piece missing in the target", "args": ["XXL", "XXX"], "expected": false}
+  ]
+}

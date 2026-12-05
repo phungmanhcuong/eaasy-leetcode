@@ -1,0 +1,45 @@
+{
+  "id": 767,
+  "slug": "reorganize-string",
+  "title": "Reorganize String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-most-frequent-first",
+    "interleave-by-filling-even-then-odd-slots",
+    "max-heap-of-counts"
+  ],
+  "signature": {
+    "name": "reorganizeString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_even_then_odd",
+      "name": "Place the letters by decreasing count into positions 0, 2, 4, ... and then 1, 3, 5, ...",
+      "time": "O(n + A log A)",
+      "space": "O(n)"
+    },
+    {
+      "file": "max_heap_alternate",
+      "name": "Repeatedly take the most frequent letter that differs from the last one placed",
+      "time": "O(n log A)",
+      "space": "O(A)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 771,
+  "slug": "jewels-and-stones",
+  "title": "Jewels and Stones",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "hash-set-membership",
+    "counting"
+  ],
+  "signature": {
+    "name": "numJewelsInStones",
+    "params": [
+      {
+        "name": "jewels",
+        "type": "string"
+      },
+      {
+        "name": "stones",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jewel_set",
+      "name": "Put the jewel types in a set; count the stones that are in it",
+      "time": "O(j + s)",
+      "space": "O(j)"
+    },
+    {
+      "file": "count_per_jewel",
+      "name": "For each jewel type count its occurrences among the stones",
+      "time": "O(j * s)",
+      "space": "O(1)"
+    }
+  ]
+}

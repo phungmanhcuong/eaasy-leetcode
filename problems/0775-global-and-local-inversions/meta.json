@@ -1,0 +1,41 @@
+{
+  "id": 775,
+  "slug": "global-and-local-inversions",
+  "title": "Global and Local Inversions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "permutation-value-vs-index",
+    "prefix-maximum",
+    "inversion-reasoning"
+  ],
+  "signature": {
+    "name": "isIdealPermutation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_within_one_of_index",
+      "name": "Every value must be within 1 of its index",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_max_two_back",
+      "name": "No element may be smaller than the maximum of everything at least two positions before it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

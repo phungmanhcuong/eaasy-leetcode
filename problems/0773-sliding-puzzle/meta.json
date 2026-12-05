@@ -1,0 +1,48 @@
+{
+  "id": 773,
+  "slug": "sliding-puzzle",
+  "title": "Sliding Puzzle",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "breadth-first-search",
+    "memoization",
+    "matrix",
+    "heuristic-search",
+    "bidirectional-search",
+    "a-search"
+  ],
+  "patterns": [
+    "bfs-on-board-states",
+    "state-as-string",
+    "precomputed-neighbour-table"
+  ],
+  "signature": {
+    "name": "slidingPuzzle",
+    "params": [
+      {
+        "name": "board",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_from_start",
+      "name": "Breadth-first search from the given board over the 720 arrangements",
+      "time": "O(6! * 6)",
+      "space": "O(6!)"
+    },
+    {
+      "file": "distances_from_goal",
+      "name": "One BFS from the solved board gives the distance of every arrangement; look the start up",
+      "time": "O(6! * 6)",
+      "space": "O(6!)"
+    }
+  ]
+}

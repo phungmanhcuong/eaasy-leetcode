@@ -1,0 +1,48 @@
+{
+  "id": 778,
+  "slug": "swim-in-rising-water",
+  "title": "Swim in Rising Water",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "minimax-algorithm",
+    "heap-priority-queue",
+    "matrix",
+    "dijkstra"
+  ],
+  "patterns": [
+    "minimax-path",
+    "dijkstra-with-max-instead-of-sum",
+    "binary-search-on-the-answer-with-reachability"
+  ],
+  "signature": {
+    "name": "swimInWater",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_minimax",
+      "name": "Dijkstra where the cost of a path is its highest cell: always expand the lowest reachable cell",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "binary_search_time",
+      "name": "Binary search on the time t; test whether the corner is reachable through cells of height <= t",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2)"
+    }
+  ]
+}

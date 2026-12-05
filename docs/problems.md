@@ -2,7 +2,7 @@
 
 # Problems by number
 
-581 problems solved.
+591 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -587,3 +587,13 @@
 | 764 | [Largest Plus Sign](../problems/0764-largest-plus-sign/README.md) | Medium | For every cell compute the run of ones in each of the four directions; the plus order is the minimum; From every cell grow the plus one layer at a time | local tests only |
 | 765 | [Couples Holding Hands](../problems/0765-couples-holding-hands/README.md) | Hard | For each pair of seats, swap the partner of the first person into the second seat if needed; Union the two couples found on each sofa; the answer is couples minus components | local tests only |
 | 766 | [Toeplitz Matrix](../problems/0766-toeplitz-matrix/README.md) | Easy | Every cell must equal its upper-left neighbour; Remember one value per diagonal, keyed by row - column | local tests only |
+| 767 | [Reorganize String](../problems/0767-reorganize-string/README.md) | Medium | Place the letters by decreasing count into positions 0, 2, 4, ... and then 1, 3, 5, ...; Repeatedly take the most frequent letter that differs from the last one placed | local tests only |
+| 768 | [Max Chunks To Make Sorted II](../problems/0768-max-chunks-to-make-sorted-ii/README.md) | Hard | A cut after i is valid when the maximum of the left part is at most the minimum of the right part; Stack holding the maximum of each chunk; a smaller element merges the chunks it invalidates | local tests only |
+| 769 | [Max Chunks To Make Sorted](../problems/0769-max-chunks-to-make-sorted/README.md) | Medium | A chunk can end at i exactly when the largest value seen so far is i; A chunk can end at i when the prefix sum equals 0 + 1 + ... + i | local tests only |
+| 770 | [Basic Calculator IV](../problems/0770-basic-calculator-iv/README.md) | Hard | Parse with precedence into a polynomial (map from a sorted variable tuple to a coefficient), then format | local tests only |
+| 771 | [Jewels and Stones](../problems/0771-jewels-and-stones/README.md) | Easy | Put the jewel types in a set; count the stones that are in it; For each jewel type count its occurrences among the stones | local tests only |
+| 773 | [Sliding Puzzle](../problems/0773-sliding-puzzle/README.md) | Hard | Breadth-first search from the given board over the 720 arrangements; One BFS from the solved board gives the distance of every arrangement; look the start up | local tests only |
+| 775 | [Global and Local Inversions](../problems/0775-global-and-local-inversions/README.md) | Medium | Every value must be within 1 of its index; No element may be smaller than the maximum of everything at least two positions before it | local tests only |
+| 777 | [Swap Adjacent in LR String](../problems/0777-swap-adjacent-in-lr-string/README.md) | Medium | Match the non-X characters of both strings in order; L may only move left, R only right | local tests only |
+| 778 | [Swim in Rising Water](../problems/0778-swim-in-rising-water/README.md) | Hard | Dijkstra where the cost of a path is its highest cell: always expand the lowest reachable cell; Binary search on the time t; test whether the corner is reachable through cells of height <= t | local tests only |
+| 779 | [K-th Symbol in Grammar](../problems/0779-k-th-symbol-in-grammar/README.md) | Medium | Symbol k of row n comes from symbol ceil(k/2) of row n-1: copied for a left child, flipped for a right child; The answer is the parity of the number of 1 bits in k - 1 | local tests only |

@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["e + 8 - a + 5", ["e"], [1]], "expected": ["-1*a", "14"]},
+    {"name": "example 2", "args": ["e - 8 + temperature - pressure", ["e", "temperature"], [1, 12]], "expected": ["-1*pressure", "5"]},
+    {"name": "example 3", "args": ["(e + 8) * (e - 8)", [], []], "expected": ["1*e*e", "-64"]},
+    {"name": "like terms in different orders", "args": ["a * b * c + b * a * c * 4", [], []], "expected": ["5*a*b*c"]},
+    {"name": "a large expansion", "args": ["((a - b) * (b - c) + (c - a)) * ((a - b) + (b - c) * (c - a))", [], []], "expected": ["-1*a*a*b*b", "2*a*a*b*c", "-1*a*a*c*c", "1*a*b*b*b", "-1*a*b*b*c", "-1*a*b*c*c", "1*a*c*c*c", "-1*b*b*b*c", "2*b*b*c*c", "-1*b*c*c*c", "2*a*a*b", "-2*a*a*c", "-2*a*b*b", "2*a*c*c", "1*b*b*b", "-1*b*b*c", "1*b*c*c", "-1*c*c*c", "-1*a*a", "1*a*b", "1*a*c", "-1*b*c"]},
+    {"name": "zero", "args": ["0", [], []], "expected": []},
+    {"name": "terms that cancel", "args": ["a - a", [], []], "expected": []},
+    {"name": "a constant", "args": ["7", [], []], "expected": ["7"]},
+    {"name": "a variable multiplied by zero", "args": ["x * 0 + 3", [], []], "expected": ["3"]},
+    {"name": "a substituted variable inside a product", "args": ["(a + b) * (a - b)", ["b"], [2]], "expected": ["1*a*a", "-4"]},
+    {"name": "precedence without brackets", "args": ["a + b * c - 2 * a", [], []], "expected": ["1*b*c", "-1*a"]},
+    {"name": "everything substituted", "args": ["x * y + z", ["x", "y", "z"], [3, 4, 5]], "expected": ["17"]}
+  ]
+}

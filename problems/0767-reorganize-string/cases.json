@@ -1,0 +1,18 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["aab"], "expected": "aba"},
+    {"name": "example 2: impossible", "args": ["aaab"], "expected": ""},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "two equal letters", "args": ["aa"], "expected": ""},
+    {"name": "two different letters", "args": ["ab"], "expected": "ab"},
+    {"name": "two pairs", "args": ["aabb"], "expected": "abab"},
+    {"name": "the most frequent letter exactly fits", "args": ["aaabc"], "expected": "abaca"},
+    {"name": "five letters", "args": ["vvvlo"], "expected": "vlvov"},
+    {"name": "three letters, three each", "args": ["aaabbbccc"], "expected": "abcabcabc"},
+    {"name": "three of one, two of another", "args": ["baaba"], "expected": "ababa"},
+    {"name": "one too many of the top letter", "args": ["aaaabc"], "expected": ""},
+    {"name": "even length, half of it one letter", "args": ["aaabbc"], "expected": "ababac"},
+    {"name": "many different letters", "args": ["abcdefghij"], "expected": "abcdefghij"}
+  ]
+}
