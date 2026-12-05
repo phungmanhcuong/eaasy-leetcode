@@ -1,0 +1,44 @@
+{
+  "id": 458,
+  "slug": "poor-pigs",
+  "title": "Poor Pigs",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "information-counting",
+    "base-k-encoding",
+    "math-logarithm"
+  ],
+  "signature": {
+    "name": "poorPigs",
+    "params": [
+      {
+        "name": "buckets",
+        "type": "integer"
+      },
+      {
+        "name": "minutesToDie",
+        "type": "integer"
+      },
+      {
+        "name": "minutesToTest",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "states_per_pig",
+      "name": "Each pig has (rounds + 1) outcomes: find the smallest p with (rounds + 1)^p >= buckets",
+      "time": "O(log buckets)",
+      "space": "O(1)"
+    }
+  ]
+}

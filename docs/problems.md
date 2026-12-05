@@ -2,7 +2,7 @@
 
 # Problems by number
 
-353 problems solved.
+363 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -359,3 +359,13 @@
 | 453 | [Minimum Moves to Equal Array Elements](../problems/0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Incrementing n-1 elements equals decrementing one: answer = sum - n * min; Sort and add up each element's distance to the minimum | local tests only |
 | 454 | [4Sum II](../problems/0454-4sum-ii/README.md) | Medium | Count the sums of the first two arrays; look up the negated sums of the last two; Hash the last array, loop over triples | local tests only |
 | 455 | [Assign Cookies](../problems/0455-assign-cookies/README.md) | Easy | Sort both; give the least greedy child the smallest cookie that satisfies it; Sort both; give the largest cookie to the greediest child it can satisfy | local tests only |
+| 456 | [132 Pattern](../problems/0456-132-pattern/README.md) | Medium | Scan from the right with a decreasing stack, keeping the best candidate for the '2'; For each j: the smallest value before it, then look for a k after it in between | local tests only |
+| 457 | [Circular Array Loop](../problems/0457-circular-array-loop/README.md) | Medium | Follow the single outgoing edge from each start, marking nodes with the start that reached them; Fast and slow pointers from each start, zeroing out dead paths | local tests only |
+| 458 | [Poor Pigs](../problems/0458-poor-pigs/README.md) | Hard | Each pig has (rounds + 1) outcomes: find the smallest p with (rounds + 1)^p >= buckets | local tests only |
+| 459 | [Repeated Substring Pattern](../problems/0459-repeated-substring-pattern/README.md) | Easy | s is periodic exactly when it occurs inside (s + s) without its first and last character; Try every divisor of the length as a period; KMP failure function: the longest border gives the smallest period | local tests only |
+| 460 | [LFU Cache](../problems/0460-lfu-cache/README.md) | Hard | Map key -> (value, frequency); per frequency an ordered set of keys; track the minimum frequency; Plain maps; on eviction scan for the least frequent, least recently used key | local tests only |
+| 461 | [Hamming Distance](../problems/0461-hamming-distance/README.md) | Easy | XOR marks the differing bits; count them by clearing the lowest set bit; Compare the two numbers bit by bit | local tests only |
+| 462 | [Minimum Moves to Equal Array Elements II](../problems/0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Sort; the cost is the sum of (largest - smallest) over pairs taken from both ends; Find the median with quickselect, then sum the distances to it | local tests only |
+| 463 | [Island Perimeter](../problems/0463-island-perimeter/README.md) | Easy | For each land cell count the sides that face water or the border; 4 per land cell, minus 2 for every pair of adjacent land cells | local tests only |
+| 464 | [Can I Win](../problems/0464-can-i-win/README.md) | Medium | Minimax over the set of used numbers (bitmask) with a memo | local tests only |
+| 466 | [Count The Repetitions](../problems/0466-count-the-repetitions/README.md) | Hard | Simulate copies of s1, remember the position in s2 after each; fast-forward once a position repeats; Scan all n1 copies of s1 character by character | local tests only |

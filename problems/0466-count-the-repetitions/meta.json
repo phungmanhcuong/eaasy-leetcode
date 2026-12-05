@@ -1,0 +1,55 @@
+{
+  "id": 466,
+  "slug": "count-the-repetitions",
+  "title": "Count The Repetitions",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "cycle-detection-in-states",
+    "simulation-with-fast-forward",
+    "pigeonhole-principle"
+  ],
+  "signature": {
+    "name": "getMaxRepetitions",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "n1",
+        "type": "integer"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      },
+      {
+        "name": "n2",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "find_the_cycle",
+      "name": "Simulate copies of s1, remember the position in s2 after each; fast-forward once a position repeats",
+      "time": "O(len(s1) * len(s2))",
+      "space": "O(len(s2))"
+    },
+    {
+      "file": "simulate_all",
+      "name": "Scan all n1 copies of s1 character by character",
+      "time": "O(n1 * len(s1))",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

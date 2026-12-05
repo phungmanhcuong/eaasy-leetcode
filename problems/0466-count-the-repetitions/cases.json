@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "acb",
+        4,
+        "ab",
+        2
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "acb",
+        1,
+        "acb",
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "overlapping matches across copies",
+      "args": [
+        "aaa",
+        3,
+        "aa",
+        1
+      ],
+      "expected": 4
+    },
+    {
+      "name": "a cycle longer than one copy",
+      "args": [
+        "baba",
+        11,
+        "baab",
+        1
+      ],
+      "expected": 7
+    },
+    {
+      "name": "one letter, many copies",
+      "args": [
+        "a",
+        1000000,
+        "a",
+        1
+      ],
+      "expected": 1000000
+    },
+    {
+      "name": "a letter of s2 is missing from s1",
+      "args": [
+        "abc",
+        3,
+        "abcd",
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "name": "s2 needs two copies of s1",
+      "args": [
+        "bacaba",
+        3,
+        "abacab",
+        1
+      ],
+      "expected": 2
+    },
+    {
+      "name": "n2 larger than what fits",
+      "args": [
+        "ab",
+        2,
+        "ab",
+        3
+      ],
+      "expected": 0
+    },
+    {
+      "name": "s2 spans copies and starts mid-copy",
+      "args": [
+        "abc",
+        4,
+        "ca",
+        1
+      ],
+      "expected": 3
+    },
+    {
+      "name": "division by n2",
+      "args": [
+        "ab",
+        10,
+        "ab",
+        3
+      ],
+      "expected": 3
+    },
+    {
+      "name": "many copies, fast-forward needed",
+      "args": [
+        "abcab",
+        1000000,
+        "bca",
+        7
+      ],
+      "expected": 142857
+    },
+    {
+      "name": "s1 shorter than s2",
+      "args": [
+        "ab",
+        7,
+        "abab",
+        1
+      ],
+      "expected": 3
+    }
+  ]
+}

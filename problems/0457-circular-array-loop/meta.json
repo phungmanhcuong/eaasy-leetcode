@@ -1,0 +1,44 @@
+{
+  "id": 457,
+  "slug": "circular-array-loop",
+  "title": "Circular Array Loop",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "floyds-cycle-finding-algorithm"
+  ],
+  "patterns": [
+    "cycle-detection",
+    "fast-slow-pointers",
+    "graph-coloring",
+    "functional-graph"
+  ],
+  "signature": {
+    "name": "circularArrayLoop",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "coloring",
+      "name": "Follow the single outgoing edge from each start, marking nodes with the start that reached them",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "fast_slow",
+      "name": "Fast and slow pointers from each start, zeroing out dead paths",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [4, 15, 15], "expected": 2},
+    {"name": "example 2", "args": [4, 15, 30], "expected": 2},
+    {"name": "classic: 1000 buckets, four rounds", "args": [1000, 15, 60], "expected": 5},
+    {"name": "one bucket needs no pig", "args": [1, 1, 1], "expected": 0},
+    {"name": "two buckets, one round", "args": [2, 1, 1], "expected": 1},
+    {"name": "exact power: 5^3", "args": [125, 1, 4], "expected": 3},
+    {"name": "exact power: 5^2", "args": [25, 15, 60], "expected": 2},
+    {"name": "one more than a power", "args": [26, 15, 60], "expected": 3},
+    {"name": "one round only: binary", "args": [8, 10, 10], "expected": 3},
+    {"name": "one round, nine buckets", "args": [9, 10, 10], "expected": 4},
+    {"name": "many rounds", "args": [1000, 1, 100], "expected": 2},
+    {"name": "testing time not a multiple of the dying time", "args": [10, 7, 20], "expected": 3}
+  ]
+}

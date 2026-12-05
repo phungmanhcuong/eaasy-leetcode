@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3]], "expected": 2},
+    {"name": "example 2", "args": [[1, 10, 2, 9]], "expected": 16},
+    {"name": "one element", "args": [[1]], "expected": 0},
+    {"name": "equal elements", "args": [[1, 1]], "expected": 0},
+    {"name": "an outlier does not pull the target", "args": [[1, 0, 0, 8, 6]], "expected": 14},
+    {"name": "extreme values: the sum exceeds 32 bits before the end", "args": [[-1000000000, 1000000000]], "expected": 2000000000},
+    {"name": "ten large values", "args": [[203125577, -349566234, 230332704, 48321315, 66379082, 386516853, 50986744, -250908656, -425653504, -212123143]], "expected": 2127271182},
+    {"name": "the mean would be wrong", "args": [[1, 2, 100]], "expected": 99},
+    {"name": "even count: any value between the two middle ones", "args": [[1, 2, 3, 4]], "expected": 4},
+    {"name": "duplicates of the median", "args": [[5, 5, 5, 1, 9]], "expected": 8}
+  ]
+}

@@ -39,8 +39,8 @@ and a letter that **is already in the result is skipped**.
   "… t …" by "… c … t" makes the result smaller at the position where it matters most.
 - *Why not popping is forced:* if the top letter has no later copy, removing it would lose the letter.
 - *Why skipping is right:* the invariant of the loop is that the letters on the stack, in their current order,
-  are the best choice for the prefix read so far. A letter already on the stack sits in front of only smaller
-  letters or letters with no later copy… pushing it again could only place it later, never earlier.
+  are the best choice for the prefix read so far. A letter already on the stack is followed only by letters that
+  could not be popped for it; pushing it again could only place it later, never earlier.
 
 **Bookkeeping:** the **last index** of every letter (to answer "does it occur again?" in O(1)) and a **set of
 letters on the stack**.
@@ -54,7 +54,7 @@ length requirement.
 
 ### 1. Monotonic stack: pop a larger letter if it occurs again later
 
-**Complexity.** Each letter is pushed and popped at most once per occurrence… at most 26 letters are on the
+**Complexity.** Each occurrence is pushed and popped at most once, and at most 26 letters are on the
 stack: O(n) time, O(alphabet) space.
 
 **Choose it when** asked this question.

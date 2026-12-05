@@ -1,0 +1,46 @@
+{
+  "id": 456,
+  "slug": "132-pattern",
+  "title": "132 Pattern",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "stack",
+    "monotonic-stack",
+    "ordered-set"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "scan-from-the-right",
+    "prefix-minimum",
+    "fix-the-middle-element"
+  ],
+  "signature": {
+    "name": "find132pattern",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_from_right",
+      "name": "Scan from the right with a decreasing stack, keeping the best candidate for the '2'",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "prefix_min_scan",
+      "name": "For each j: the smallest value before it, then look for a k after it in between",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 462,
+  "slug": "minimum-moves-to-equal-array-elements-ii",
+  "title": "Minimum Moves to Equal Array Elements II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "sorting"
+  ],
+  "patterns": [
+    "median-minimizes-absolute-deviation",
+    "sort-and-pair-ends",
+    "quickselect"
+  ],
+  "signature": {
+    "name": "minMoves2",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_pair_ends",
+      "name": "Sort; the cost is the sum of (largest - smallest) over pairs taken from both ends",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "quickselect_median",
+      "name": "Find the median with quickselect, then sum the distances to it",
+      "time": "O(n) average",
+      "space": "O(n)"
+    }
+  ]
+}

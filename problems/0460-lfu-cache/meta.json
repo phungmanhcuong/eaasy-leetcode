@@ -1,0 +1,90 @@
+{
+  "id": 460,
+  "slug": "lfu-cache",
+  "title": "LFU Cache",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "design",
+    "doubly-linked-list"
+  ],
+  "patterns": [
+    "hash-map-plus-linked-list",
+    "buckets-by-frequency",
+    "design",
+    "cache-eviction"
+  ],
+  "signature": {
+    "classname": "LFUCache",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "capacity"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "get",
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "name": "put",
+        "params": [
+          {
+            "type": "integer",
+            "name": "key"
+          },
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "frequency_buckets",
+      "name": "Map key -> (value, frequency); per frequency an ordered set of keys; track the minimum frequency",
+      "time": "O(1) per operation",
+      "space": "O(capacity)"
+    },
+    {
+      "file": "scan_for_victim",
+      "name": "Plain maps; on eviction scan for the least frequent, least recently used key",
+      "time": "get O(1), put O(n) when evicting",
+      "space": "O(capacity)",
+      "judge": "slow"
+    }
+  ]
+}

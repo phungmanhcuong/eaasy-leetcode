@@ -1,0 +1,43 @@
+{
+  "id": 463,
+  "slug": "island-perimeter",
+  "title": "Island Perimeter",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-scan",
+    "count-boundary-edges",
+    "local-contribution"
+  ],
+  "signature": {
+    "name": "islandPerimeter",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_exposed_sides",
+      "name": "For each land cell count the sides that face water or the border",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "four_minus_shared",
+      "name": "4 per land cell, minus 2 for every pair of adjacent land cells",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

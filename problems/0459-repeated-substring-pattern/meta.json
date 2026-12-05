@@ -1,0 +1,50 @@
+{
+  "id": 459,
+  "slug": "repeated-substring-pattern",
+  "title": "Repeated Substring Pattern",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "string-matching",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm"
+  ],
+  "patterns": [
+    "string-periodicity",
+    "doubled-string-trick",
+    "kmp-failure-function",
+    "divisors-of-the-length"
+  ],
+  "signature": {
+    "name": "repeatedSubstringPattern",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "doubled_string",
+      "name": "s is periodic exactly when it occurs inside (s + s) without its first and last character",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "try_divisors",
+      "name": "Try every divisor of the length as a period",
+      "time": "O(n * number of divisors)",
+      "space": "O(1)"
+    },
+    {
+      "file": "kmp_border",
+      "name": "KMP failure function: the longest border gives the smallest period",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [10, 11], "expected": false},
+    {"name": "example 2, nothing to reach", "args": [10, 0], "expected": true},
+    {"name": "example 3, the first pick wins", "args": [10, 1], "expected": true},
+    {"name": "a longer game", "args": [10, 40], "expected": false},
+    {"name": "small winning game", "args": [4, 6], "expected": true},
+    {"name": "the total cannot be reached at all", "args": [5, 50], "expected": false},
+    {"name": "18 numbers", "args": [18, 79], "expected": true},
+    {"name": "three numbers", "args": [3, 4], "expected": false},
+    {"name": "target equal to the largest number", "args": [7, 7], "expected": true},
+    {"name": "target exactly the sum of all numbers, odd count", "args": [5, 15], "expected": true},
+    {"name": "target exactly the sum of all numbers, even count", "args": [4, 10], "expected": false},
+    {"name": "one number, reachable", "args": [1, 1], "expected": true},
+    {"name": "one number, not reachable", "args": [1, 2], "expected": false}
+  ]
+}

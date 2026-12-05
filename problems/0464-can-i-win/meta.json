@@ -1,0 +1,44 @@
+{
+  "id": 464,
+  "slug": "can-i-win",
+  "title": "Can I Win",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "memoization",
+    "game-theory",
+    "bitmask"
+  ],
+  "patterns": [
+    "game-theory",
+    "bitmask-dp",
+    "memoized-minimax",
+    "winning-losing-positions"
+  ],
+  "signature": {
+    "name": "canIWin",
+    "params": [
+      {
+        "name": "maxChoosableInteger",
+        "type": "integer"
+      },
+      {
+        "name": "desiredTotal",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_bitmask",
+      "name": "Minimax over the set of used numbers (bitmask) with a memo",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

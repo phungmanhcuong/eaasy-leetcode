@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1, 4], "expected": 2},
+    {"name": "example 2", "args": [3, 1], "expected": 1},
+    {"name": "zeros", "args": [0, 0], "expected": 0},
+    {"name": "all 31 bits differ", "args": [0, 2147483647], "expected": 31},
+    {"name": "equal numbers", "args": [7, 7], "expected": 0},
+    {"name": "adjacent powers of two", "args": [1, 2], "expected": 2},
+    {"name": "one byte", "args": [255, 0], "expected": 8},
+    {"name": "high bit only", "args": [1073741824, 0], "expected": 1},
+    {"name": "alternating bit patterns", "args": [1431655765, 715827882], "expected": 31},
+    {"name": "differ in the lowest bit", "args": [6, 7], "expected": 1}
+  ]
+}
