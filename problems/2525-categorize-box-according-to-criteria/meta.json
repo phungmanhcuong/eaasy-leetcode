@@ -1,0 +1,44 @@
+{
+  "id": 2525,
+  "slug": "categorize-box-according-to-criteria",
+  "title": "Categorize Box According to Criteria",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "rules"
+  ],
+  "signature": {
+    "name": "categorizeBox",
+    "params": [
+      {
+        "name": "length",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "width"
+      },
+      {
+        "type": "integer",
+        "name": "height"
+      },
+      {
+        "type": "integer",
+        "name": "mass"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "apply_rules",
+      "name": "A box is bulky if a side is at least 10^4 or its volume is at least 10^9; heavy if its mass is at least 100; name the combination",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

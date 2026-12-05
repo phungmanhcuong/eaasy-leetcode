@@ -1,0 +1,46 @@
+{
+  "id": 2528,
+  "slug": "maximize-the-minimum-powered-city",
+  "title": "Maximize the Minimum Powered City",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "queue",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "greedy-with-a-difference-array"
+  ],
+  "signature": {
+    "name": "maxPower",
+    "params": [
+      {
+        "name": "stations",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_min_power",
+      "name": "Binary search the minimum power P; check it left to right: when a city is short of P, add the missing stations as far right as possible (at city + r) so they help the most later cities, tracking added power with a difference array",
+      "time": "O(n log(sum + k))",
+      "space": "O(n)"
+    }
+  ]
+}

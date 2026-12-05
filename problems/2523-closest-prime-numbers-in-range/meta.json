@@ -1,0 +1,40 @@
+{
+  "id": 2523,
+  "slug": "closest-prime-numbers-in-range",
+  "title": "Closest Prime Numbers in Range",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "number-theory",
+    "primality-test",
+    "sieve-theory",
+    "prime-number-sieve"
+  ],
+  "patterns": [
+    "sieve-then-scan"
+  ],
+  "signature": {
+    "name": "closestPrimes",
+    "params": [
+      {
+        "name": "left",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "right"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sieve_and_neighbours",
+      "name": "Mark the primes up to right with a sieve; walk the primes in [left, right] and keep the closest neighbouring pair (the first one on ties)",
+      "time": "O(right log log right)",
+      "space": "O(right)"
+    }
+  ]
+}

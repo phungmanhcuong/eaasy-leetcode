@@ -1,0 +1,40 @@
+{
+  "id": 2517,
+  "slug": "maximum-tastiness-of-candy-basket",
+  "title": "Maximum Tastiness of Candy Basket",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "greedy-pick-with-gaps"
+  ],
+  "signature": {
+    "name": "maximumTastiness",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "price"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_gap",
+      "name": "Binary search the smallest gap g; sort the prices and pick greedily from the cheapest, taking the next price at least g higher; g works if you can pick k candies",
+      "time": "O(n log n + n log max)",
+      "space": "O(n)"
+    }
+  ]
+}

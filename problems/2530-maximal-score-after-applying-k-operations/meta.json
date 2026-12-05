@@ -1,0 +1,38 @@
+{
+  "id": 2530,
+  "slug": "maximal-score-after-applying-k-operations",
+  "title": "Maximal Score After Applying K Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-a-max-heap"
+  ],
+  "signature": {
+    "name": "maxKelements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "take_largest",
+      "name": "Each time take the largest number (a max-heap), add it to the score and put back a third of it, rounded up",
+      "time": "O(n + k log n)",
+      "space": "O(n)"
+    }
+  ]
+}

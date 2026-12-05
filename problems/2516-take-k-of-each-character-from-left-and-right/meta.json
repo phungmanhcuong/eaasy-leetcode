@@ -1,0 +1,38 @@
+{
+  "id": 2516,
+  "slug": "take-k-of-each-character-from-left-and-right",
+  "title": "Take K of Each Character From Left and Right",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "keep-the-longest-middle"
+  ],
+  "signature": {
+    "name": "takeCharacters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_middle",
+      "name": "Taking from both ends leaves a middle part untouched; make that middle as long as possible while the letters outside it still hold k of each, with a sliding window",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

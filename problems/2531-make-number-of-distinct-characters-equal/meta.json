@@ -1,0 +1,38 @@
+{
+  "id": 2531,
+  "slug": "make-number-of-distinct-characters-equal",
+  "title": "Make Number of Distinct Characters Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "try-every-letter-pair"
+  ],
+  "signature": {
+    "name": "isItPossible",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_letter_pairs",
+      "name": "Only which letters are swapped matters; try every letter a from word1 with every letter b from word2 (26 x 26), update the letter counts as if swapped, and compare the numbers of different letters",
+      "time": "O(n + 26^3)",
+      "space": "O(1)"
+    }
+  ]
+}

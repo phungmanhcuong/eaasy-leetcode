@@ -1,0 +1,38 @@
+{
+  "id": 2518,
+  "slug": "number-of-great-partitions",
+  "title": "Number of Great Partitions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-the-opposite",
+    "knapsack-count-small-sums"
+  ],
+  "signature": {
+    "name": "countPartitions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bad_splits",
+      "name": "There are 2^n ways to split; a split is bad when one group sums to less than k; count subsets with sum below k (knapsack over sums up to k) and remove them twice (either group can be the small one)",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}

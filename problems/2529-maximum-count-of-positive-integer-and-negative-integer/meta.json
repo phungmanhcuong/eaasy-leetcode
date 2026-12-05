@@ -1,0 +1,34 @@
+{
+  "id": 2529,
+  "slug": "maximum-count-of-positive-integer-and-negative-integer",
+  "title": "Maximum Count of Positive Integer and Negative Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search",
+    "counting"
+  ],
+  "patterns": [
+    "binary-search-boundaries"
+  ],
+  "signature": {
+    "name": "maximumCount",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_boundaries",
+      "name": "The array is sorted: binary search where the non-negative numbers start and where the positive numbers start; compare the two counts",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

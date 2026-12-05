@@ -1,0 +1,32 @@
+{
+  "id": 2520,
+  "slug": "count-the-digits-that-divide-a-number",
+  "title": "Count the Digits That Divide a Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digits"
+  ],
+  "signature": {
+    "name": "countDigits",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_digits",
+      "name": "Look at each digit of num and count those that divide num (no digit is 0)",
+      "time": "O(log num)",
+      "space": "O(1)"
+    }
+  ]
+}

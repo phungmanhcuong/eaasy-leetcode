@@ -1,0 +1,58 @@
+{
+  "id": 2526,
+  "slug": "find-consecutive-integers-from-a-data-stream",
+  "title": "Find Consecutive Integers from a Data Stream",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "queue",
+    "counting",
+    "data-stream"
+  ],
+  "patterns": [
+    "run-counter",
+    "design"
+  ],
+  "signature": {
+    "classname": "DataStream",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "value"
+        },
+        {
+          "name": "k",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "consec",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "count_run",
+      "name": "Keep how many of the latest numbers in a row equal value; consec is true once that run reaches k",
+      "time": "O(1) per call",
+      "space": "O(1)"
+    }
+  ]
+}

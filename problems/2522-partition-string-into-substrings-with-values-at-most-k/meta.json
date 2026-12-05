@@ -1,0 +1,38 @@
+{
+  "id": 2522,
+  "slug": "partition-string-into-substrings-with-values-at-most-k",
+  "title": "Partition String Into Substrings With Values at Most K",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-longest-piece"
+  ],
+  "signature": {
+    "name": "minimumPartition",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "extend_while_fits",
+      "name": "Read the digits left to right and keep adding to the current piece while its value stays at most k; otherwise start a new piece; a single digit above k makes it impossible",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

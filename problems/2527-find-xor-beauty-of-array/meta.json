@@ -1,0 +1,34 @@
+{
+  "id": 2527,
+  "slug": "find-xor-beauty-of-array",
+  "title": "Find Xor-Beauty of Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "xor-symmetry"
+  ],
+  "signature": {
+    "name": "xorBeauty",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_all",
+      "name": "Terms ((a | b) & c) for (i, j, k) and (j, i, k) are equal and cancel in XOR; what remains reduces to the XOR of all numbers",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

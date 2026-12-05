@@ -1,0 +1,41 @@
+{
+  "id": 2521,
+  "slug": "distinct-prime-factors-of-product-of-array",
+  "title": "Distinct Prime Factors of Product of Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "number-theory",
+    "prime-factorization",
+    "euclidean-algorithm",
+    "primality-test",
+    "greatest-common-divisor",
+    "sieve-theory",
+    "prime-number-sieve"
+  ],
+  "patterns": [
+    "factor-each-number"
+  ],
+  "signature": {
+    "name": "distinctPrimeFactors",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "collect_primes",
+      "name": "The primes of a product are the primes of its factors; factor each number by trial division and collect the primes in a set",
+      "time": "O(n * sqrt(max))",
+      "space": "O(number of primes)"
+    }
+  ]
+}

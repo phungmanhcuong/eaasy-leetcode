@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1938 problems solved.
+1952 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1944,3 +1944,17 @@
 | 2513 | [Minimize the Maximum of Two Arrays](../problems/2513-minimize-the-maximum-of-two-arrays/README.md) | Medium | Binary search the largest number used, x; up to x, enough numbers must avoid divisor1, enough must avoid divisor2, and enough must avoid both together (inclusion-exclusion with the LCM) | local tests only |
 | 2514 | [Count Anagrams](../problems/2514-count-anagrams/README.md) | Hard | Each word is rearranged on its own; a word of length L with letter counts c1, c2, ... has L! / (c1! c2! ...) arrangements; multiply over the words, using factorials and modular inverses | local tests only |
 | 2515 | [Shortest Distance to Target String in a Circular Array](../problems/2515-shortest-distance-to-target-string-in-a-circular-array/README.md) | Easy | For every index holding the target, the distance from the start going around the circle is min(|i - start|, n - |i - start|); return the smallest, or -1 | local tests only |
+| 2516 | [Take K of Each Character From Left and Right](../problems/2516-take-k-of-each-character-from-left-and-right/README.md) | Medium | Taking from both ends leaves a middle part untouched; make that middle as long as possible while the letters outside it still hold k of each, with a sliding window | local tests only |
+| 2517 | [Maximum Tastiness of Candy Basket](../problems/2517-maximum-tastiness-of-candy-basket/README.md) | Medium | Binary search the smallest gap g; sort the prices and pick greedily from the cheapest, taking the next price at least g higher; g works if you can pick k candies | local tests only |
+| 2518 | [Number of Great Partitions](../problems/2518-number-of-great-partitions/README.md) | Hard | There are 2^n ways to split; a split is bad when one group sums to less than k; count subsets with sum below k (knapsack over sums up to k) and remove them twice (either group can be the small one) | local tests only |
+| 2520 | [Count the Digits That Divide a Number](../problems/2520-count-the-digits-that-divide-a-number/README.md) | Easy | Look at each digit of num and count those that divide num (no digit is 0) | local tests only |
+| 2521 | [Distinct Prime Factors of Product of Array](../problems/2521-distinct-prime-factors-of-product-of-array/README.md) | Medium | The primes of a product are the primes of its factors; factor each number by trial division and collect the primes in a set | local tests only |
+| 2522 | [Partition String Into Substrings With Values at Most K](../problems/2522-partition-string-into-substrings-with-values-at-most-k/README.md) | Medium | Read the digits left to right and keep adding to the current piece while its value stays at most k; otherwise start a new piece; a single digit above k makes it impossible | local tests only |
+| 2523 | [Closest Prime Numbers in Range](../problems/2523-closest-prime-numbers-in-range/README.md) | Medium | Mark the primes up to right with a sieve; walk the primes in [left, right] and keep the closest neighbouring pair (the first one on ties) | local tests only |
+| 2525 | [Categorize Box According to Criteria](../problems/2525-categorize-box-according-to-criteria/README.md) | Easy | A box is bulky if a side is at least 10^4 or its volume is at least 10^9; heavy if its mass is at least 100; name the combination | local tests only |
+| 2526 | [Find Consecutive Integers from a Data Stream](../problems/2526-find-consecutive-integers-from-a-data-stream/README.md) | Medium | Keep how many of the latest numbers in a row equal value; consec is true once that run reaches k | local tests only |
+| 2527 | [Find Xor-Beauty of Array](../problems/2527-find-xor-beauty-of-array/README.md) | Medium | Terms ((a | b) & c) for (i, j, k) and (j, i, k) are equal and cancel in XOR; what remains reduces to the XOR of all numbers | local tests only |
+| 2528 | [Maximize the Minimum Powered City](../problems/2528-maximize-the-minimum-powered-city/README.md) | Hard | Binary search the minimum power P; check it left to right: when a city is short of P, add the missing stations as far right as possible (at city + r) so they help the most later cities, tracking added power with a difference array | local tests only |
+| 2529 | [Maximum Count of Positive Integer and Negative Integer](../problems/2529-maximum-count-of-positive-integer-and-negative-integer/README.md) | Easy | The array is sorted: binary search where the non-negative numbers start and where the positive numbers start; compare the two counts | local tests only |
+| 2530 | [Maximal Score After Applying K Operations](../problems/2530-maximal-score-after-applying-k-operations/README.md) | Medium | Each time take the largest number (a max-heap), add it to the score and put back a third of it, rounded up | local tests only |
+| 2531 | [Make Number of Distinct Characters Equal](../problems/2531-make-number-of-distinct-characters-equal/README.md) | Medium | Only which letters are swapped matters; try every letter a from word1 with every letter b from word2 (26 x 26), update the letter counts as if swapped, and compare the numbers of different letters | local tests only |
