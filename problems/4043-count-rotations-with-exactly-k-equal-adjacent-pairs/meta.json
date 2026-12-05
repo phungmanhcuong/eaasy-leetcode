@@ -1,0 +1,38 @@
+{
+  "id": 4043,
+  "slug": "count-rotations-with-exactly-k-equal-adjacent-pairs",
+  "title": "Count Rotations With Exactly K Equal Adjacent Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "sliding-window",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-rotation"
+  ],
+  "signature": {
+    "name": "countRotations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_rotation",
+      "name": "For each of the n rotations, count neighbouring equal letters (not wrapping around) and compare with k",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

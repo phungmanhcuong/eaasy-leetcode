@@ -1,0 +1,37 @@
+{
+  "id": 4041,
+  "slug": "minimum-operations-to-form-subset-sum-ii",
+  "title": "Minimum Operations to Form Subset Sum II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "knapsack-with-options"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "sum"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halve_then_double_knapsack",
+      "name": "Doubling and then halving just undoes the doubling, so a cheapest sequence does all halvings first: x becomes floor(x / 2^b) * 2^a for b + a operations; run a knapsack over the sum where each element is skipped or used as one of these values",
+      "time": "O(n * S * T)",
+      "space": "O(S)"
+    }
+  ]
+}

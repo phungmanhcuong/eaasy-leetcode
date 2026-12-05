@@ -1,0 +1,38 @@
+{
+  "id": 4040,
+  "slug": "minimum-operations-to-form-subset-sum-i",
+  "title": "Minimum Operations to Form Subset Sum I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "knapsack-with-options"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "sum"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "options_knapsack",
+      "name": "With all doublings before all halvings, an element x can become x * 2^t (t doublings) or floor(x / 2^t) (t halvings), and nothing else is cheaper; run a knapsack over the sum where each element is skipped or used as one of these values at its cost",
+      "time": "O(n * S * 22)",
+      "space": "O(S)"
+    }
+  ]
+}

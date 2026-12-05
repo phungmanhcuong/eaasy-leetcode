@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3090 problems solved.
+3098 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3096,3 +3096,11 @@
 | 4036 | [Lexicographically Largest String After Pair Transformations](../problems/4036-lexicographically-largest-string-after-pair-transformations/README.md) | Medium | A letter c stands for 2^c original a's, and any split of x into powers of two (up to 2^25 for z) can be built in any order; the largest string takes the biggest letter possible each time, which is x written in binary from the top, with extra z's when x is at least 2^25 | local tests only |
 | 4037 | [Maximum Valid Split Positions II](../problems/4037-maximum-valid-split-positions-ii/README.md) | Hard | A split is valid exactly when both sides have gcd equal to the gcd G of the whole array, so the valid splits are the positions between the first prefix that reaches G and the last suffix that keeps G; for each removal, find those two positions by binary search with O(1) range gcds from a sparse table | local tests only |
 | 4038 | [Count Integers Appearing in a Single Block](../problems/4038-count-integers-appearing-in-a-single-block/README.md) | Easy | A value forms one block exactly when (last position - first position + 1) equals its number of copies | local tests only |
+| 4039 | [Sum of Decoded Numbers](../problems/4039-sum-of-decoded-numbers/README.md) | Medium | The last digit is the width w; the rest is split after its first w digits into x and y; add x to the power y with fast modular exponentiation | local tests only |
+| 4040 | [Minimum Operations to Form Subset Sum I](../problems/4040-minimum-operations-to-form-subset-sum-i/README.md) | Medium | With all doublings before all halvings, an element x can become x * 2^t (t doublings) or floor(x / 2^t) (t halvings), and nothing else is cheaper; run a knapsack over the sum where each element is skipped or used as one of these values at its cost | local tests only |
+| 4041 | [Minimum Operations to Form Subset Sum II](../problems/4041-minimum-operations-to-form-subset-sum-ii/README.md) | Hard | Doubling and then halving just undoes the doubling, so a cheapest sequence does all halvings first: x becomes floor(x / 2^b) * 2^a for b + a operations; run a knapsack over the sum where each element is skipped or used as one of these values | local tests only |
+| 4043 | [Count Rotations With Exactly K Equal Adjacent Pairs](../problems/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/README.md) | Easy | For each of the n rotations, count neighbouring equal letters (not wrapping around) and compare with k | local tests only |
+| 4044 | [Count Good Cyclic Rotations](../problems/4044-count-good-cyclic-rotations/README.md) | Medium | A rotation is good when its first half sums to more than half the total; slide a window of length n/2 around the circle and count the starts where 2 * window > total | local tests only |
+| 4045 | [Count Robot Groups](../problems/4045-count-robot-groups/README.md) | Medium | A group sits at its rightmost robot and moves at its speed, so a robot that merges into the one ahead simply disappears into it; going from right to left, find when each robot disappears: keep a stack of the robots ahead, skip those that vanish before this robot reaches them, and the robots that never disappear are the final groups | local tests only |
+| 4046 | [Minimum Cost Path With At Most K Turns](../problems/4046-minimum-cost-path-with-at-most-k-turns/README.md) | Hard | A path with t turns is t + 1 straight runs; best[t][cell][dir] = cheapest way to reach cell moving in dir after exactly t turns, found by sweeping each direction across the grid: continue straight from the previous cell, or turn there from a different direction of layer t - 1 | local tests only |
+| 4048 | [Count Values With Equally Spaced Occurrences I](../problems/4048-count-values-with-equally-spaced-occurrences-i/README.md) | Easy | Collect the positions of each value; it is special when it has exactly three positions with equal gaps | local tests only |

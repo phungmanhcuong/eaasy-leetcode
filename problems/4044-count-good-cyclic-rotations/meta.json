@@ -1,0 +1,34 @@
+{
+  "id": 4044,
+  "slug": "count-good-cyclic-rotations",
+  "title": "Count Good Cyclic Rotations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-on-a-circle"
+  ],
+  "signature": {
+    "name": "countGoodRotations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "half_window",
+      "name": "A rotation is good when its first half sums to more than half the total; slide a window of length n/2 around the circle and count the starts where 2 * window > total",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

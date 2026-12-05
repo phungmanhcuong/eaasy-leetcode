@@ -1,0 +1,42 @@
+{
+  "id": 4045,
+  "slug": "count-robot-groups",
+  "title": "Count Robot Groups",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-with-event-times"
+  ],
+  "signature": {
+    "name": "countGroups",
+    "params": [
+      {
+        "name": "position",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "speed"
+      },
+      {
+        "type": "integer",
+        "name": "distance"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "absorb_times_stack",
+      "name": "A group sits at its rightmost robot and moves at its speed, so a robot that merges into the one ahead simply disappears into it; going from right to left, find when each robot disappears: keep a stack of the robots ahead, skip those that vanish before this robot reaches them, and the robots that never disappear are the final groups",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

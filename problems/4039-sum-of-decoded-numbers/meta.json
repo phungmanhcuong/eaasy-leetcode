@@ -1,0 +1,34 @@
+{
+  "id": 4039,
+  "slug": "sum-of-decoded-numbers",
+  "title": "Sum of Decoded Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "digit-split-and-fast-power"
+  ],
+  "signature": {
+    "name": "sumDecoded",
+    "params": [
+      {
+        "name": "nums",
+        "type": "long[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_and_power",
+      "name": "The last digit is the width w; the rest is split after its first w digits into x and y; add x to the power y with fast modular exponentiation",
+      "time": "O(n log y)",
+      "space": "O(1)"
+    }
+  ]
+}
