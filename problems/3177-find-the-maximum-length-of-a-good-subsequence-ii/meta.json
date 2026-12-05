@@ -1,0 +1,38 @@
+{
+  "id": 3177,
+  "slug": "find-the-maximum-length-of-a-good-subsequence-ii",
+  "title": "Find the Maximum Length of a Good Subsequence II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-last-value"
+  ],
+  "signature": {
+    "name": "maximumLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "by_value_dp",
+      "name": "Keep, for each value and each change count j, the longest good subsequence ending with that value; a new number x either continues its own value (no change) or follows the best subsequence of any value with j - 1 changes",
+      "time": "O(n * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

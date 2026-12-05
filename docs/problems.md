@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2389 problems solved.
+2400 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2395,3 +2395,14 @@
 | 3169 | [Count Days Without Meetings](../problems/3169-count-days-without-meetings/README.md) | Medium | Sort the meetings by start and merge overlapping ones; add up the days the merged meetings cover and subtract from the total | local tests only |
 | 3170 | [Lexicographically Minimum String After Removing Stars](../problems/3170-lexicographically-minimum-string-after-removing-stars/README.md) | Medium | Walk the string; keep a min-heap of the letters not yet deleted, ordered by letter and then by later position first; each '*' deletes the top of the heap; finally keep the letters that were never deleted | local tests only |
 | 3171 | [Find Subarray With Bitwise OR Closest to K](../problems/3171-find-subarray-with-bitwise-or-closest-to-k/README.md) | Hard | For each end position, the ORs of all subarrays ending there take at most about 30 different values (bits only get added); keep that small set as you go and compare each value with k | local tests only |
+| 3174 | [Clear Digits](../problems/3174-clear-digits/README.md) | Easy | Push letters onto a stack; a digit removes the most recent letter still on the stack (the closest one to its left) | local tests only |
+| 3175 | [Find The First Player to win K Games in a Row](../problems/3175-find-the-first-player-to-win-k-games-in-a-row/README.md) | Medium | Walk the players in order, keeping the current winner and its streak; a stronger player takes over with streak 1; if no one reaches k wins in one pass, the strongest player wins | local tests only |
+| 3176 | [Find the Maximum Length of a Good Subsequence I](../problems/3176-find-the-maximum-length-of-a-good-subsequence-i/README.md) | Medium | best[i][j] = longest good subsequence ending at index i that uses j changes; extend from any earlier index, adding a change when the values differ | local tests only |
+| 3177 | [Find the Maximum Length of a Good Subsequence II](../problems/3177-find-the-maximum-length-of-a-good-subsequence-ii/README.md) | Hard | Keep, for each value and each change count j, the longest good subsequence ending with that value; a new number x either continues its own value (no change) or follows the best subsequence of any value with j - 1 changes | local tests only |
+| 3178 | [Find the Child Who Has the Ball After K Seconds](../problems/3178-find-the-child-who-has-the-ball-after-k-seconds/README.md) | Easy | The ball goes from child 0 to child n - 1 and back, a round trip of 2(n - 1) seconds; reduce k by that period and read the position going out or coming back | local tests only |
+| 3179 | [Find the N-th Value After K Seconds](../problems/3179-find-the-n-th-value-after-k-seconds/README.md) | Medium | Each second replaces the array with its prefix sums; do it k times (taking the remainder each time) and return the last value | local tests only |
+| 3180 | [Maximum Total Reward Using Operations I](../problems/3180-maximum-total-reward-using-operations-i/README.md) | Medium | Take rewards in increasing order; a reward v can be added only when the total so far is below v; keep the set of reachable totals and, for each v, add v to every reachable total smaller than v | local tests only |
+| 3181 | [Maximum Total Reward Using Operations II](../problems/3181-maximum-total-reward-using-operations-ii/README.md) | Hard | Same as 3180, but keep the reachable totals as a bitset: for each value v, take the bits below v, shift them left by v and OR them in; whole 64-bit words are handled at once | local tests only |
+| 3184 | [Count Pairs That Form a Complete Day I](../problems/3184-count-pairs-that-form-a-complete-day-i/README.md) | Easy | The list is tiny, so check every pair: their hours must add up to a multiple of 24 | local tests only |
+| 3185 | [Count Pairs That Form a Complete Day II](../problems/3185-count-pairs-that-form-a-complete-day-ii/README.md) | Medium | Only the remainder mod 24 matters; for each number, count the earlier numbers whose remainder completes it to a multiple of 24 | local tests only |
+| 3186 | [Maximum Total Damage With Spell Casting](../problems/3186-maximum-total-damage-with-spell-casting/README.md) | Medium | Group equal values (using one means using all its copies); sort the distinct values; best[i] = max(skip value i, take all its damage plus the best for values more than 2 below it) | local tests only |

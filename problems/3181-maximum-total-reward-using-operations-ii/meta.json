@@ -1,0 +1,35 @@
+{
+  "id": 3181,
+  "slug": "maximum-total-reward-using-operations-ii",
+  "title": "Maximum Total Reward Using Operations II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "reachable-sums-bitset"
+  ],
+  "signature": {
+    "name": "maxTotalReward",
+    "params": [
+      {
+        "name": "rewardValues",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitset_shift",
+      "name": "Same as 3180, but keep the reachable totals as a bitset: for each value v, take the bits below v, shift them left by v and OR them in; whole 64-bit words are handled at once",
+      "time": "O(n * max / 64)",
+      "space": "O(max / 64)"
+    }
+  ]
+}

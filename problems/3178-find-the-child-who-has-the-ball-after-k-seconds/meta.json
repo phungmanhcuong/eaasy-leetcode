@@ -1,0 +1,37 @@
+{
+  "id": 3178,
+  "slug": "find-the-child-who-has-the-ball-after-k-seconds",
+  "title": "Find the Child Who Has the Ball After K Seconds",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "back-and-forth-period"
+  ],
+  "signature": {
+    "name": "numberOfChild",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bounce",
+      "name": "The ball goes from child 0 to child n - 1 and back, a round trip of 2(n - 1) seconds; reduce k by that period and read the position going out or coming back",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3174,
+  "slug": "clear-digits",
+  "title": "Clear Digits",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack"
+  ],
+  "signature": {
+    "name": "clearDigits",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_stack",
+      "name": "Push letters onto a stack; a digit removes the most recent letter still on the stack (the closest one to its left)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

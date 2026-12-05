@@ -1,0 +1,38 @@
+{
+  "id": 3186,
+  "slug": "maximum-total-damage-with-spell-casting",
+  "title": "Maximum Total Damage With Spell Casting",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "dynamic-programming",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "dp-on-sorted-values"
+  ],
+  "signature": {
+    "name": "maximumTotalDamage",
+    "params": [
+      {
+        "name": "power",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_dp",
+      "name": "Group equal values (using one means using all its copies); sort the distinct values; best[i] = max(skip value i, take all its damage plus the best for values more than 2 below it)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

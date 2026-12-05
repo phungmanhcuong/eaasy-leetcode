@@ -1,0 +1,40 @@
+{
+  "id": 3179,
+  "slug": "find-the-n-th-value-after-k-seconds",
+  "title": "Find the N-th Value After K Seconds",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation",
+    "combinatorics",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "simulate-prefix-sums"
+  ],
+  "signature": {
+    "name": "valueAfterKSeconds",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "repeat_prefix_sums",
+      "name": "Each second replaces the array with its prefix sums; do it k times (taking the remainder each time) and return the last value",
+      "time": "O(n * k)",
+      "space": "O(n)"
+    }
+  ]
+}

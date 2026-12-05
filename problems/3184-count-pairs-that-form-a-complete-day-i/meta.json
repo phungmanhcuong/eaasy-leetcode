@@ -1,0 +1,34 @@
+{
+  "id": 3184,
+  "slug": "count-pairs-that-form-a-complete-day-i",
+  "title": "Count Pairs That Form a Complete Day I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "countCompleteDayPairs",
+    "params": [
+      {
+        "name": "hours",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_pairs",
+      "name": "The list is tiny, so check every pair: their hours must add up to a multiple of 24",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

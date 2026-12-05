@@ -1,0 +1,34 @@
+{
+  "id": 3185,
+  "slug": "count-pairs-that-form-a-complete-day-ii",
+  "title": "Count Pairs That Form a Complete Day II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-remainders"
+  ],
+  "signature": {
+    "name": "countCompleteDayPairs",
+    "params": [
+      {
+        "name": "hours",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_counts",
+      "name": "Only the remainder mod 24 matters; for each number, count the earlier numbers whose remainder completes it to a multiple of 24",
+      "time": "O(n)",
+      "space": "O(24)"
+    }
+  ]
+}

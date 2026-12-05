@@ -1,0 +1,37 @@
+{
+  "id": 3175,
+  "slug": "find-the-first-player-to-win-k-games-in-a-row",
+  "title": "Find The First Player to win K Games in a Row",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "one-pass-champion"
+  ],
+  "signature": {
+    "name": "findWinningPlayer",
+    "params": [
+      {
+        "name": "skills",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "winner_streak",
+      "name": "Walk the players in order, keeping the current winner and its streak; a stronger player takes over with streak 1; if no one reaches k wins in one pass, the strongest player wins",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
