@@ -1,0 +1,34 @@
+{
+  "id": 2567,
+  "slug": "minimum-score-by-changing-two-elements",
+  "title": "Minimum Score by Changing Two Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-try-the-ends"
+  ],
+  "signature": {
+    "name": "minimizeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_options",
+      "name": "Changing two numbers lets them copy others, so the low score becomes 0 and the high score is the spread of what remains; sort and try removing the two smallest, the two largest, or one of each",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

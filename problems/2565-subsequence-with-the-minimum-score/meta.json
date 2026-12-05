@@ -1,0 +1,38 @@
+{
+  "id": 2565,
+  "slug": "subsequence-with-the-minimum-score",
+  "title": "Subsequence With the Minimum Score",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "binary-search"
+  ],
+  "patterns": [
+    "prefix-and-suffix-subsequence-matches"
+  ],
+  "signature": {
+    "name": "minimumScore",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_prefix_and_suffix",
+      "name": "Removing t[i..j-1] keeps a prefix and a suffix of t; match t's prefixes greedily from the left of s and its suffixes from the right; with two pointers, find the shortest removed stretch whose kept parts fit without overlapping",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    }
+  ]
+}

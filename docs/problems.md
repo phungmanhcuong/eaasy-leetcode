@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1976 problems solved.
+1988 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1982,3 +1982,15 @@
 | 2558 | [Take Gifts From the Richest Pile](../problems/2558-take-gifts-from-the-richest-pile/README.md) | Easy | Each second take the largest pile (a max-heap) and leave its square root, rounded down; at the end add up the piles | local tests only |
 | 2559 | [Count Vowel Strings in Ranges](../problems/2559-count-vowel-strings-in-ranges/README.md) | Medium | Mark the words that start and end with a vowel; prefix counts answer each range query with one subtraction | local tests only |
 | 2560 | [House Robber IV](../problems/2560-house-robber-iv/README.md) | Medium | Binary search the capability c; check it greedily from the left: rob a house as soon as its money is at most c, then skip its neighbour; c works if you rob at least k houses | local tests only |
+| 2561 | [Rearranging Fruits](../problems/2561-rearranging-fruits/README.md) | Hard | Every fruit must appear an even number of times in total; list the extra copies each basket must give away; pair the cheapest extras with the dearest ones, paying for each swap either the cheaper fruit or twice the cheapest fruit overall (swapping through it) | local tests only |
+| 2562 | [Find the Array Concatenation Value](../problems/2562-find-the-array-concatenation-value/README.md) | Easy | Take the first and last numbers, write them side by side as one number and add it; move inwards; a middle number left alone is added as it is | local tests only |
+| 2563 | [Count the Number of Fair Pairs](../problems/2563-count-the-number-of-fair-pairs/README.md) | Medium | Sort; count pairs with sum at most upper and subtract the pairs with sum at most lower - 1; each count uses two pointers from both ends | local tests only |
+| 2564 | [Substring XOR Queries](../problems/2564-substring-xor-queries/README.md) | Medium | The wanted value is first XOR second, at most 30 bits long; record, for every start, the value of each substring up to 30 characters long (no leading zeros except '0' itself), keeping the leftmost; each query is a lookup | local tests only |
+| 2565 | [Subsequence With the Minimum Score](../problems/2565-subsequence-with-the-minimum-score/README.md) | Hard | Removing t[i..j-1] keeps a prefix and a suffix of t; match t's prefixes greedily from the left of s and its suffixes from the right; with two pointers, find the shortest removed stretch whose kept parts fit without overlapping | local tests only |
+| 2566 | [Maximum Difference by Remapping a Digit](../problems/2566-maximum-difference-by-remapping-a-digit/README.md) | Easy | For the largest value, turn every copy of the first digit that is not 9 into 9; for the smallest, turn every copy of the first digit into 0; return the difference | local tests only |
+| 2567 | [Minimum Score by Changing Two Elements](../problems/2567-minimum-score-by-changing-two-elements/README.md) | Medium | Changing two numbers lets them copy others, so the low score becomes 0 and the high score is the spread of what remains; sort and try removing the two smallest, the two largest, or one of each | local tests only |
+| 2568 | [Minimum Impossible OR](../problems/2568-minimum-impossible-or/README.md) | Medium | Every value that can be built by OR is a mix of bits that appear; the first value you cannot build is the smallest power of 2 not in the array | local tests only |
+| 2569 | [Handling Sum Queries After Update](../problems/2569-handling-sum-queries-after-update/README.md) | Hard | Only the count of 1s in nums1 matters for type-2 queries: keep it in a segment tree that can flip a range lazily (ones become length - ones); keep the sum of nums2 and add p * (number of 1s) on each type-2 query | local tests only |
+| 2570 | [Merge Two 2D Arrays by Summing Values](../problems/2570-merge-two-2d-arrays-by-summing-values/README.md) | Easy | Both lists are sorted by id: walk them together, adding the values when the ids match and copying otherwise | local tests only |
+| 2571 | [Minimum Operations to Reduce an Integer to 0](../problems/2571-minimum-operations-to-reduce-an-integer-to-0/README.md) | Medium | Look at the lowest bits: a single 1 is cleared by subtracting it (1 step); a run of two or more 1s is cleared by adding 1 at its bottom, which carries it into one higher 1 (1 step); zeros are free | local tests only |
+| 2572 | [Count the Number of Square-Free Subsets](../problems/2572-count-the-number-of-square-free-subsets/README.md) | Medium | Numbers up to 30 have primes from a set of 10; a square-free product means no prime twice; ways[mask] counts subsets using exactly these primes; add each usable number (one by one) to subsets that do not share its primes | local tests only |

@@ -1,0 +1,39 @@
+{
+  "id": 2561,
+  "slug": "rearranging-fruits",
+  "title": "Rearranging Fruits",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sort"
+  ],
+  "patterns": [
+    "greedy-swap-with-a-cheap-helper"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "basket1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "basket2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "extras_and_helper",
+      "name": "Every fruit must appear an even number of times in total; list the extra copies each basket must give away; pair the cheapest extras with the dearest ones, paying for each swap either the cheaper fruit or twice the cheapest fruit overall (swapping through it)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

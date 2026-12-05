@@ -1,0 +1,41 @@
+{
+  "id": 2569,
+  "slug": "handling-sum-queries-after-update",
+  "title": "Handling Sum Queries After Update",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "segment-tree"
+  ],
+  "patterns": [
+    "segment-tree-with-lazy-flip"
+  ],
+  "signature": {
+    "name": "handleQuery",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flip_tree",
+      "name": "Only the count of 1s in nums1 matters for type-2 queries: keep it in a segment tree that can flip a range lazily (ones become length - ones); keep the sum of nums2 and add p * (number of 1s) on each type-2 query",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

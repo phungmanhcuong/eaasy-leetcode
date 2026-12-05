@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abacaba", "bzaa"], "expected": 1},
+    {"name": "example 2", "args": ["cde", "xyz"], "expected": 3},
+    {"name": "already a subsequence", "args": ["abc", "ac"], "expected": 0}
+  ]
+}

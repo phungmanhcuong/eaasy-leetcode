@@ -1,0 +1,34 @@
+{
+  "id": 2562,
+  "slug": "find-the-array-concatenation-value",
+  "title": "Find the Array Concatenation Value",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "simulation"
+  ],
+  "patterns": [
+    "two-pointers-from-both-ends"
+  ],
+  "signature": {
+    "name": "findTheArrayConcVal",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_ends",
+      "name": "Take the first and last numbers, write them side by side as one number and add it; move inwards; a middle number left alone is added as it is",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 2563,
+  "slug": "count-the-number-of-fair-pairs",
+  "title": "Count the Number of Fair Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "count-pairs-at-most-with-two-pointers"
+  ],
+  "signature": {
+    "name": "countFairPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "lower"
+      },
+      {
+        "type": "integer",
+        "name": "upper"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "at_most_twice",
+      "name": "Sort; count pairs with sum at most upper and subtract the pairs with sum at most lower - 1; each count uses two pointers from both ends",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

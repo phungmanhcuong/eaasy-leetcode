@@ -1,0 +1,33 @@
+{
+  "id": 2566,
+  "slug": "maximum-difference-by-remapping-a-digit",
+  "title": "Maximum Difference by Remapping a Digit",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-digit-remap"
+  ],
+  "signature": {
+    "name": "minMaxDifference",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remap_first",
+      "name": "For the largest value, turn every copy of the first digit that is not 9 into 9; for the smallest, turn every copy of the first digit into 0; return the difference",
+      "time": "O(log num)",
+      "space": "O(log num)"
+    }
+  ]
+}

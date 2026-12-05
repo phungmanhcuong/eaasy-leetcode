@@ -1,0 +1,37 @@
+{
+  "id": 2572,
+  "slug": "count-the-number-of-square-free-subsets",
+  "title": "Count the Number of Square-Free Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "number-theory",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-of-primes"
+  ],
+  "signature": {
+    "name": "squareFreeSubsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_mask_dp",
+      "name": "Numbers up to 30 have primes from a set of 10; a square-free product means no prime twice; ways[mask] counts subsets using exactly these primes; add each usable number (one by one) to subsets that do not share its primes",
+      "time": "O(n * 2^10)",
+      "space": "O(2^10)"
+    }
+  ]
+}

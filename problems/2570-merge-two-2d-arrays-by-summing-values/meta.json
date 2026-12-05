@@ -1,0 +1,38 @@
+{
+  "id": 2570,
+  "slug": "merge-two-2d-arrays-by-summing-values",
+  "title": "Merge Two 2D Arrays by Summing Values",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers"
+  ],
+  "patterns": [
+    "merge-sorted-lists"
+  ],
+  "signature": {
+    "name": "mergeArrays",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_by_id",
+      "name": "Both lists are sorted by id: walk them together, adding the values when the ids match and copying otherwise",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

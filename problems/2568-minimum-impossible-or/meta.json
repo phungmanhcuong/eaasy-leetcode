@@ -1,0 +1,34 @@
+{
+  "id": 2568,
+  "slug": "minimum-impossible-or",
+  "title": "Minimum Impossible OR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "brainteaser"
+  ],
+  "patterns": [
+    "powers-of-two"
+  ],
+  "signature": {
+    "name": "minImpossibleOR",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_missing_power",
+      "name": "Every value that can be built by OR is a mix of bits that appear; the first value you cannot build is the smallest power of 2 not in the array",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

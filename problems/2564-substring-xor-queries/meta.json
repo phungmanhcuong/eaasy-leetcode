@@ -1,0 +1,39 @@
+{
+  "id": 2564,
+  "slug": "substring-xor-queries",
+  "title": "Substring XOR Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "precompute-all-short-substrings"
+  ],
+  "signature": {
+    "name": "substringXorQueries",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "map_values",
+      "name": "The wanted value is first XOR second, at most 30 bits long; record, for every start, the value of each substring up to 30 characters long (no leading zeros except '0' itself), keeping the leftmost; each query is a lookup",
+      "time": "O(30 n + q)",
+      "space": "O(30 n)"
+    }
+  ]
+}
