@@ -1,0 +1,33 @@
+{
+  "id": 2395,
+  "slug": "find-subarrays-with-equal-sum",
+  "title": "Find Subarrays With Equal Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "seen-set"
+  ],
+  "signature": {
+    "name": "findSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_sums",
+      "name": "Walk the neighbouring pairs and remember their sums; a repeated sum means two subarrays of length 2 with equal sums",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

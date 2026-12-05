@@ -1,0 +1,35 @@
+{
+  "id": 2384,
+  "slug": "largest-palindromic-number",
+  "title": "Largest Palindromic Number",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "build-palindrome-from-counts"
+  ],
+  "signature": {
+    "name": "largestPalindromic",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_from_counts",
+      "name": "Count digits; build the left half from pairs, largest digits first (but no leading zeros, so only use 0-pairs if a bigger digit is already in front); put the largest leftover digit in the middle; mirror",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 2383,
+  "slug": "minimum-hours-of-training-to-win-a-competition",
+  "title": "Minimum Hours of Training to Win a Competition",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "simulate-and-top-up"
+  ],
+  "signature": {
+    "name": "minNumberOfHours",
+    "params": [
+      {
+        "name": "initialEnergy",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "initialExperience"
+      },
+      {
+        "type": "integer[]",
+        "name": "energy"
+      },
+      {
+        "type": "integer[]",
+        "name": "experience"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "train_as_needed",
+      "name": "Energy: you need more than the total of all opponents, so train the shortfall once; experience: walk the opponents in order and, before each one you can't beat, train just enough to be 1 above them",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

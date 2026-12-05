@@ -1,0 +1,38 @@
+{
+  "id": 2386,
+  "slug": "find-the-k-sum-of-an-array",
+  "title": "Find the K-Sum of an Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "kth-smallest-subset-sum-with-a-heap"
+  ],
+  "signature": {
+    "name": "kSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_minus_kth_loss",
+      "name": "The largest sum takes every positive number; every other subsequence is that sum minus a 'loss' (dropping a positive or adding a negative costs its absolute value); the k-th largest sum = best minus the k-th smallest subset sum of the absolute values, found with a heap",
+      "time": "O(n log n + k log k)",
+      "space": "O(n + k)"
+    }
+  ]
+}

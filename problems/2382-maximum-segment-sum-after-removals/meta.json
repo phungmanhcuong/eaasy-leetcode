@@ -1,0 +1,39 @@
+{
+  "id": 2382,
+  "slug": "maximum-segment-sum-after-removals",
+  "title": "Maximum Segment Sum After Removals",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "union-find",
+    "prefix-sum",
+    "ordered-set"
+  ],
+  "patterns": [
+    "reverse-removals-with-union-find"
+  ],
+  "signature": {
+    "name": "maximumSegmentSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "removeQueries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_back_in_reverse",
+      "name": "Removing breaks segments apart, which is hard; adding is easy: go through the removals backwards, add each number back, join it with its neighbours' segments (union-find with sums), and track the best segment sum",
+      "time": "O(n alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

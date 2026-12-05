@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1826 problems solved.
+1838 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1832,3 +1832,15 @@
 | 2376 | [Count Special Integers](../problems/2376-count-special-integers/README.md) | Hard | Count the numbers with fewer digits than n directly (9 * 9 * 8 * ...); then go through n's digits: at each place, count the smaller unused digits that could go there, times the ways to fill the rest; stop if a digit repeats | local tests only |
 | 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](../problems/2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md) | Easy | Slide a window of k blocks and count the white ones inside; the fewest whites is the number of recolors | local tests only |
 | 2380 | [Time Needed to Rearrange a Binary String](../problems/2380-time-needed-to-rearrange-a-binary-string/README.md) | Medium | Each 1 must move past every 0 before it, one step per second, and can't overtake the 1 ahead; so its finish time is max(zeros before it, previous 1's time + 1) | local tests only |
+| 2381 | [Shifting Letters II](../problems/2381-shifting-letters-ii/README.md) | Medium | Record each shift as +1 / -1 at its start and the opposite right after its end; a running sum then gives each letter's total shift; apply it mod 26 | local tests only |
+| 2382 | [Maximum Segment Sum After Removals](../problems/2382-maximum-segment-sum-after-removals/README.md) | Hard | Removing breaks segments apart, which is hard; adding is easy: go through the removals backwards, add each number back, join it with its neighbours' segments (union-find with sums), and track the best segment sum | local tests only |
+| 2383 | [Minimum Hours of Training to Win a Competition](../problems/2383-minimum-hours-of-training-to-win-a-competition/README.md) | Easy | Energy: you need more than the total of all opponents, so train the shortfall once; experience: walk the opponents in order and, before each one you can't beat, train just enough to be 1 above them | local tests only |
+| 2384 | [Largest Palindromic Number](../problems/2384-largest-palindromic-number/README.md) | Medium | Count digits; build the left half from pairs, largest digits first (but no leading zeros, so only use 0-pairs if a bigger digit is already in front); put the largest leftover digit in the middle; mirror | local tests only |
+| 2385 | [Amount of Time for Binary Tree to Be Infected](../problems/2385-amount-of-time-for-binary-tree-to-be-infected/README.md) | Medium | Infection spreads to parents as well as children, so turn the tree into an undirected graph; the answer is the largest BFS distance from the start node | local tests only |
+| 2386 | [Find the K-Sum of an Array](../problems/2386-find-the-k-sum-of-an-array/README.md) | Hard | The largest sum takes every positive number; every other subsequence is that sum minus a 'loss' (dropping a positive or adding a negative costs its absolute value); the k-th largest sum = best minus the k-th smallest subset sum of the absolute values, found with a heap | local tests only |
+| 2389 | [Longest Subsequence With Limited Sum](../problems/2389-longest-subsequence-with-limited-sum/README.md) | Easy | To fit the most numbers under a limit, take the smallest ones; sort, build prefix sums, and binary search each query | local tests only |
+| 2390 | [Removing Stars From a String](../problems/2390-removing-stars-from-a-string/README.md) | Medium | Push letters onto a stack; a star pops the last letter | local tests only |
+| 2391 | [Minimum Amount of Time to Collect Garbage](../problems/2391-minimum-amount-of-time-to-collect-garbage/README.md) | Medium | Picking up costs 1 minute per bag, whoever picks it; each of the three trucks only drives as far as the last house with its kind of garbage; add the pickups and the three drives | local tests only |
+| 2392 | [Build a Matrix With Conditions](../problems/2392-build-a-matrix-with-conditions/README.md) | Hard | The row rules and the column rules are independent: a topological order of the row rules gives each number its row, one of the column rules gives its column; a cycle in either means no answer | local tests only |
+| 2395 | [Find Subarrays With Equal Sum](../problems/2395-find-subarrays-with-equal-sum/README.md) | Easy | Walk the neighbouring pairs and remember their sums; a repeated sum means two subarrays of length 2 with equal sums | local tests only |
+| 2396 | [Strictly Palindromic Number](../problems/2396-strictly-palindromic-number/README.md) | Medium | In base n - 2, every n >= 4 is written '12', which is not a palindrome; so the answer is always false | local tests only |

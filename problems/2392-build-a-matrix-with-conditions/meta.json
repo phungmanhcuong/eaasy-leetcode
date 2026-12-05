@@ -1,0 +1,44 @@
+{
+  "id": 2392,
+  "slug": "build-a-matrix-with-conditions",
+  "title": "Build a Matrix With Conditions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "graph",
+    "topological-sort",
+    "matrix",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "two-topological-orders"
+  ],
+  "signature": {
+    "name": "buildMatrix",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "rowConditions"
+      },
+      {
+        "type": "integer[][]",
+        "name": "colConditions"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_topo_sorts",
+      "name": "The row rules and the column rules are independent: a topological order of the row rules gives each number its row, one of the column rules gives its column; a cycle in either means no answer",
+      "time": "O(k + conditions)",
+      "space": "O(k + conditions)"
+    }
+  ]
+}

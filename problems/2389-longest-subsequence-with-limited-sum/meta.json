@@ -1,0 +1,40 @@
+{
+  "id": 2389,
+  "slug": "longest-subsequence-with-limited-sum",
+  "title": "Longest Subsequence With Limited Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sort-prefix-sums-binary-search"
+  ],
+  "signature": {
+    "name": "answerQueries",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_first",
+      "name": "To fit the most numbers under a limit, take the smallest ones; sort, build prefix sums, and binary search each query",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

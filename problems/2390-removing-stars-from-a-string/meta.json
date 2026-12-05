@@ -1,0 +1,34 @@
+{
+  "id": 2390,
+  "slug": "removing-stars-from-a-string",
+  "title": "Removing Stars From a String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack"
+  ],
+  "signature": {
+    "name": "removeStars",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "Push letters onto a stack; a star pops the last letter",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2381,
+  "slug": "shifting-letters-ii",
+  "title": "Shifting Letters II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array"
+  ],
+  "signature": {
+    "name": "shiftingLetters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "shifts"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_array",
+      "name": "Record each shift as +1 / -1 at its start and the opposite right after its end; a running sum then gives each letter's total shift; apply it mod 26",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2391,
+  "slug": "minimum-amount-of-time-to-collect-garbage",
+  "title": "Minimum Amount of Time to Collect Garbage",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "each-truck-goes-to-its-last-house"
+  ],
+  "signature": {
+    "name": "garbageCollection",
+    "params": [
+      {
+        "name": "garbage",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "travel"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_house_per_type",
+      "name": "Picking up costs 1 minute per bag, whoever picks it; each of the three trucks only drives as far as the last house with its kind of garbage; add the pickups and the three drives",
+      "time": "O(total length)",
+      "space": "O(n)"
+    }
+  ]
+}
