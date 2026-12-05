@@ -1,0 +1,44 @@
+{
+  "id": 947,
+  "slug": "most-stones-removed-with-same-row-or-column",
+  "title": "Most Stones Removed with Same Row or Column",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "depth-first-search",
+    "union-find",
+    "graph",
+    "bipartite-graph"
+  ],
+  "patterns": [
+    "union-find-rows-and-columns",
+    "components-in-a-bipartite-view",
+    "remove-all-but-one-per-component"
+  ],
+  "signature": {
+    "name": "removeStones",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_rows_and_columns",
+      "name": "Union each stone's row with its column; the answer is stones minus connected components",
+      "time": "O(n * alpha(n))",
+      "space": "O(n)"
+    },
+    {
+      "file": "dfs_over_stones",
+      "name": "DFS over stones through shared rows and columns to count components",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

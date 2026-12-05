@@ -1,0 +1,39 @@
+{
+  "id": 943,
+  "slug": "find-the-shortest-superstring",
+  "title": "Find the Shortest Superstring",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask",
+    "hamiltonian-path"
+  ],
+  "patterns": [
+    "bitmask-dp-over-orderings",
+    "travelling-salesman-on-overlaps",
+    "path-reconstruction"
+  ],
+  "signature": {
+    "name": "shortestSuperstring",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmask_tsp",
+      "name": "Maximise the total overlap of an ordering: DP over (set of words used, last word), then rebuild the string from parent pointers",
+      "time": "O(n^2 * 2^n + n^2 * L)",
+      "space": "O(n * 2^n)"
+    }
+  ]
+}

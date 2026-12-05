@@ -1,0 +1,13 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1: no overlaps", "args": [["alex", "loves", "leetcode"]], "expected": "alexlovesleetcode"},
+    {"name": "example 2", "args": [["catg", "ctaagt", "gcta", "ttca", "atgcatc"]], "expected": "gctaagttcatgcatc"},
+    {"name": "one word", "args": [["abc"]], "expected": "abc"},
+    {"name": "a chain of overlaps", "args": [["abc", "bcd", "cde"]], "expected": "abcde"},
+    {"name": "the greedy merge of the best pair is not optimal", "args": [["abcd", "cdef", "efab"]], "expected": "abcdefab"},
+    {"name": "two words overlapping both ways", "args": [["aba", "bab"]], "expected": "abab"},
+    {"name": "order must be found", "args": [["cde", "abc", "efg", "ghi"]], "expected": "abcdefghi"},
+    {"name": "long overlaps beat short ones", "args": [["xyzab", "abxyz", "zabx"]], "expected": "abxyzabx"}
+  ]
+}

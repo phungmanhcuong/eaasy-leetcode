@@ -1,0 +1,35 @@
+{
+  "id": 944,
+  "slug": "delete-columns-to-make-sorted",
+  "title": "Delete Columns to Make Sorted",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "column-scan",
+    "count-unsorted-columns"
+  ],
+  "signature": {
+    "name": "minDeletionSize",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_column",
+      "name": "For each column compare vertically adjacent characters; count the columns with a descent",
+      "time": "O(rows * columns)",
+      "space": "O(1)"
+    }
+  ]
+}

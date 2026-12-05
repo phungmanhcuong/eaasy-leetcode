@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["cba", "daf", "ghi"]], "expected": 1},
+    {"name": "example 2", "args": [["a", "b"]], "expected": 0},
+    {"name": "example 3", "args": [["zyx", "wvu", "tsr"]], "expected": 3},
+    {"name": "one row", "args": [["zyx"]], "expected": 0},
+    {"name": "equal letters are sorted", "args": [["aa", "aa", "ab"]], "expected": 0},
+    {"name": "descent only at the bottom", "args": [["ab", "bc", "ca"]], "expected": 1},
+    {"name": "one column unsorted", "args": [["b", "a"]], "expected": 1},
+    {"name": "mixed", "args": [["rrjk", "furt", "guzm"]], "expected": 2}
+  ]
+}

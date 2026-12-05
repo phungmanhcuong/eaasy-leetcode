@@ -1,0 +1,40 @@
+{
+  "id": 941,
+  "slug": "valid-mountain-array",
+  "title": "Valid Mountain Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "walk-up-then-down",
+    "single-peak-check",
+    "two-pointers-from-both-ends"
+  ],
+  "signature": {
+    "name": "validMountainArray",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "climb_then_descend",
+      "name": "Walk up while strictly increasing, then down while strictly decreasing; the peak must be inside and the walk must reach the end",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "two_climbers",
+      "name": "One climber from each end; they must meet on the same inner peak",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

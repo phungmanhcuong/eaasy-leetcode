@@ -1,0 +1,121 @@
+{
+  "cases": [
+    {
+      "name": "example 1: cannot afford the token",
+      "args": [
+        [
+          100
+        ],
+        50
+      ],
+      "expected": 0
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          200,
+          100
+        ],
+        150
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          100,
+          200,
+          300,
+          400
+        ],
+        200
+      ],
+      "expected": 2
+    },
+    {
+      "name": "no tokens",
+      "args": [
+        [],
+        85
+      ],
+      "expected": 0
+    },
+    {
+      "name": "enough power for all",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        10
+      ],
+      "expected": 3
+    },
+    {
+      "name": "selling the last token would be pointless",
+      "args": [
+        [
+          10,
+          20
+        ],
+        10
+      ],
+      "expected": 1
+    },
+    {
+      "name": "trade then gain two",
+      "args": [
+        [
+          25,
+          91,
+          62,
+          81
+        ],
+        100
+      ],
+      "expected": 2
+    },
+    {
+      "name": "power zero",
+      "args": [
+        [
+          5,
+          6
+        ],
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "name": "the best score occurs before the end",
+      "args": [
+        [
+          10,
+          10,
+          500,
+          600
+        ],
+        25
+      ],
+      "expected": 2
+    },
+    {
+      "name": "several trades",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          100,
+          100,
+          100
+        ],
+        3
+      ],
+      "expected": 2
+    }
+  ]
+}

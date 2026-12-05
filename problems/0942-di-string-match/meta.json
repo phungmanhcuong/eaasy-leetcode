@@ -1,0 +1,36 @@
+{
+  "id": 942,
+  "slug": "di-string-match",
+  "title": "DI String Match",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-with-low-and-high",
+    "construct-a-permutation-from-comparisons"
+  ],
+  "signature": {
+    "name": "diStringMatch",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "low_high",
+      "name": "For I take the smallest unused number, for D the largest; the last number is what remains",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

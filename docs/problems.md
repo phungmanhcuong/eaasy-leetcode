@@ -2,7 +2,7 @@
 
 # Problems by number
 
-751 problems solved.
+761 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -757,3 +757,13 @@
 | 938 | [Range Sum of BST](../problems/0938-range-sum-of-bst/README.md) | Easy | Traverse with pruning: go left only if the value is above low, right only if it is below high; Visit every node and add the values inside the range | local tests only |
 | 939 | [Minimum Area Rectangle](../problems/0939-minimum-area-rectangle/README.md) | Medium | Treat every pair of points as a diagonal and look up the other two corners in a hash set; Sweep the columns in x order; for every pair of y values in a column remember the last column that had the same pair | local tests only |
 | 940 | [Distinct Subsequences II](../problems/0940-distinct-subsequences-ii/README.md) | Hard | Keep, per letter, the number of distinct subsequences ending with it; a new letter c sets its count to (total of all letters + 1); Doubling DP: every character doubles the count, minus what its previous occurrence already produced | local tests only |
+| 941 | [Valid Mountain Array](../problems/0941-valid-mountain-array/README.md) | Easy | Walk up while strictly increasing, then down while strictly decreasing; the peak must be inside and the walk must reach the end; One climber from each end; they must meet on the same inner peak | local tests only |
+| 942 | [DI String Match](../problems/0942-di-string-match/README.md) | Easy | For I take the smallest unused number, for D the largest; the last number is what remains | local tests only |
+| 943 | [Find the Shortest Superstring](../problems/0943-find-the-shortest-superstring/README.md) | Hard | Maximise the total overlap of an ordering: DP over (set of words used, last word), then rebuild the string from parent pointers | local tests only |
+| 944 | [Delete Columns to Make Sorted](../problems/0944-delete-columns-to-make-sorted/README.md) | Easy | For each column compare vertically adjacent characters; count the columns with a descent | local tests only |
+| 945 | [Minimum Increment to Make Array Unique](../problems/0945-minimum-increment-to-make-array-unique/README.md) | Medium | Sort; every element is raised to at least one more than the previous element; Count each value; surplus copies of a value are carried to the next value, one move each | local tests only |
+| 946 | [Validate Stack Sequences](../problems/0946-validate-stack-sequences/README.md) | Medium | Push the values in order; after each push pop while the top equals the next value to be popped; The same simulation using the pushed array itself as the stack | local tests only |
+| 947 | [Most Stones Removed with Same Row or Column](../problems/0947-most-stones-removed-with-same-row-or-column/README.md) | Medium | Union each stone's row with its column; the answer is stones minus connected components; DFS over stones through shared rows and columns to count components | local tests only |
+| 948 | [Bag of Tokens](../problems/0948-bag-of-tokens/README.md) | Medium | Sort; spend power on the cheapest token for a point, and when stuck trade a point for the most expensive token | local tests only |
+| 949 | [Largest Time for Given Digits](../problems/0949-largest-time-for-given-digits/README.md) | Medium | Try the 24 orders of the digits; keep the largest valid time; Walk the clock down from 23:59 and return the first time whose digits are the given ones | local tests only |
+| 950 | [Reveal Cards In Increasing Order](../problems/0950-reveal-cards-in-increasing-order/README.md) | Medium | Run the reveal process on a queue of positions and hand out the sorted cards in the order the positions are revealed; Undo the process from the largest card: rotate the bottom card to the top, then put the next card on top | local tests only |

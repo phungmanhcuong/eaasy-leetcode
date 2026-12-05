@@ -1,0 +1,43 @@
+{
+  "id": 945,
+  "slug": "minimum-increment-to-make-array-unique",
+  "title": "Minimum Increment to Make Array Unique",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "sort-then-push-up",
+    "greedy-next-free-value",
+    "counting-with-carry"
+  ],
+  "signature": {
+    "name": "minIncrementForUnique",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_raise",
+      "name": "Sort; every element is raised to at least one more than the previous element",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "counting_with_carry",
+      "name": "Count each value; surplus copies of a value are carried to the next value, one move each",
+      "time": "O(n + V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

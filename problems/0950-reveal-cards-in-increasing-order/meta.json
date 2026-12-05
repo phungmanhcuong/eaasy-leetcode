@@ -1,0 +1,43 @@
+{
+  "id": 950,
+  "slug": "reveal-cards-in-increasing-order",
+  "title": "Reveal Cards In Increasing Order",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "queue",
+    "sorting",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-on-indices",
+    "reverse-the-process",
+    "queue-rotation"
+  ],
+  "signature": {
+    "name": "deckRevealedIncreasing",
+    "params": [
+      {
+        "name": "deck",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_positions",
+      "name": "Run the reveal process on a queue of positions and hand out the sorted cards in the order the positions are revealed",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "build_backwards",
+      "name": "Undo the process from the largest card: rotate the bottom card to the top, then put the next card on top",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

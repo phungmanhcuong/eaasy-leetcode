@@ -1,0 +1,45 @@
+{
+  "id": 946,
+  "slug": "validate-stack-sequences",
+  "title": "Validate Stack Sequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-simulation",
+    "greedy-pop-when-possible"
+  ],
+  "signature": {
+    "name": "validateStackSequences",
+    "params": [
+      {
+        "name": "pushed",
+        "type": "integer[]"
+      },
+      {
+        "name": "popped",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_stack",
+      "name": "Push the values in order; after each push pop while the top equals the next value to be popped",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "simulate_in_place",
+      "name": "The same simulation using the pushed array itself as the stack",
+      "time": "O(n)",
+      "space": "O(1) extra"
+    }
+  ]
+}

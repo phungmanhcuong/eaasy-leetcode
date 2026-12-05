@@ -1,0 +1,43 @@
+{
+  "id": 949,
+  "slug": "largest-time-for-given-digits",
+  "title": "Largest Time for Given Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "backtracking",
+    "enumeration"
+  ],
+  "patterns": [
+    "enumerate-permutations",
+    "validate-and-maximise",
+    "small-search-space"
+  ],
+  "signature": {
+    "name": "largestTimeFromDigits",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_permutations",
+      "name": "Try the 24 orders of the digits; keep the largest valid time",
+      "time": "O(4!)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_down_the_clock",
+      "name": "Walk the clock down from 23:59 and return the first time whose digits are the given ones",
+      "time": "O(1440)",
+      "space": "O(1)"
+    }
+  ]
+}

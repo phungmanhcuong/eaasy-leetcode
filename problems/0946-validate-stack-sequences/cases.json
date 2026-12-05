@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5], [4, 5, 3, 2, 1]], "expected": true},
+    {"name": "example 2", "args": [[1, 2, 3, 4, 5], [4, 3, 5, 1, 2]], "expected": false},
+    {"name": "one value", "args": [[1], [1]], "expected": true},
+    {"name": "pop immediately each time", "args": [[1, 2, 3], [1, 2, 3]], "expected": true},
+    {"name": "pop everything at the end", "args": [[1, 2, 3], [3, 2, 1]], "expected": true},
+    {"name": "the classic impossible order", "args": [[1, 2, 3], [3, 1, 2]], "expected": false},
+    {"name": "mixed", "args": [[2, 1, 0], [1, 2, 0]], "expected": true},
+    {"name": "another valid interleaving", "args": [[1, 2, 3, 4], [2, 1, 4, 3]], "expected": true},
+    {"name": "buried value requested too early", "args": [[1, 2, 3, 4], [1, 4, 2, 3]], "expected": false}
+  ]
+}
