@@ -1,0 +1,48 @@
+{
+  "id": 923,
+  "slug": "3sum-with-multiplicity",
+  "title": "3Sum With Multiplicity",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-by-value-then-combine",
+    "combinations-of-equal-values",
+    "three-sum-counting"
+  ],
+  "signature": {
+    "name": "threeSumMulti",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_value",
+      "name": "Count each value (0..100); enumerate value triples x <= y <= z and multiply the right binomials",
+      "time": "O(n + V^2)",
+      "space": "O(V)"
+    },
+    {
+      "file": "pairs_with_prefix_counts",
+      "name": "For every pair (j, k) add the number of earlier elements equal to target - arr[j] - arr[k]",
+      "time": "O(n^2)",
+      "space": "O(V)"
+    }
+  ]
+}

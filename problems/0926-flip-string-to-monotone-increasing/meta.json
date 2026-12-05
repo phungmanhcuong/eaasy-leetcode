@@ -1,0 +1,41 @@
+{
+  "id": 926,
+  "slug": "flip-string-to-monotone-increasing",
+  "title": "Flip String to Monotone Increasing",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "one-pass-dp-with-two-states",
+    "split-point-prefix-counts",
+    "monotone-binary-string"
+  ],
+  "signature": {
+    "name": "minFlipsMonoIncr",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass_dp",
+      "name": "One pass: at each 0 either flip it or flip all ones seen so far",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "split_point",
+      "name": "Try every split point: ones on the left plus zeros on the right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

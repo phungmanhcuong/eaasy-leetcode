@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["())"], "expected": 1},
+    {"name": "example 2", "args": ["((("], "expected": 3},
+    {"name": "already valid", "args": ["()"], "expected": 0},
+    {"name": "closing first", "args": [")("], "expected": 2},
+    {"name": "mixed", "args": ["()))(("], "expected": 4},
+    {"name": "one bracket", "args": [")"], "expected": 1},
+    {"name": "nested and valid", "args": ["(()())"], "expected": 0},
+    {"name": "only closing", "args": [")))"], "expected": 3}
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-731 problems solved.
+741 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -737,3 +737,13 @@
 | 918 | [Maximum Sum Circular Subarray](../problems/0918-maximum-sum-circular-subarray/README.md) | Medium | The best circular subarray is either an ordinary one or the total minus the smallest ordinary one; Prefix sums of the doubled array with a monotonic deque of the smallest prefixes in the last n positions | local tests only |
 | 919 | [Complete Binary Tree Inserter](../problems/0919-complete-binary-tree-inserter/README.md) | Medium | Keep, in level order, the nodes that still lack a child; the front of the queue is the next parent; Store the nodes in a list in level order; the parent of the node at index i is at (i - 1) / 2 | local tests only |
 | 920 | [Number of Music Playlists](../problems/0920-number-of-music-playlists/README.md) | Hard | DP over (songs placed, distinct songs used): the next song is new, or an old one outside the last k; The same recurrence top-down | local tests only |
+| 921 | [Minimum Add to Make Parentheses Valid](../problems/0921-minimum-add-to-make-parentheses-valid/README.md) | Medium | One pass with the number of open brackets waiting; a closing bracket with nothing open needs an insertion; Stack: cancel every matching pair, count what is left | local tests only |
+| 922 | [Sort Array By Parity II](../problems/0922-sort-array-by-parity-ii/README.md) | Easy | In place: for every even index holding an odd value, find the next odd index holding an even value and swap; New array with one write position for even values and one for odd values | local tests only |
+| 923 | [3Sum With Multiplicity](../problems/0923-3sum-with-multiplicity/README.md) | Medium | Count each value (0..100); enumerate value triples x <= y <= z and multiply the right binomials; For every pair (j, k) add the number of earlier elements equal to target - arr[j] - arr[k] | local tests only |
+| 924 | [Minimize Malware Spread](../problems/0924-minimize-malware-spread/README.md) | Hard | Union-find: removing a node helps only if it is the single infected node of its component; pick the largest such component; For each candidate, spread the malware from the remaining infected nodes and count | local tests only |
+| 925 | [Long Pressed Name](../problems/0925-long-pressed-name/README.md) | Easy | Walk typed; each character either matches the next character of name or repeats the previous typed character; Split both strings into runs: same letters in the same order, and every typed run at least as long | local tests only |
+| 926 | [Flip String to Monotone Increasing](../problems/0926-flip-string-to-monotone-increasing/README.md) | Medium | One pass: at each 0 either flip it or flip all ones seen so far; Try every split point: ones on the left plus zeros on the right | local tests only |
+| 927 | [Three Equal Parts](../problems/0927-three-equal-parts/README.md) | Hard | Each part must hold a third of the ones; the last part fixes the pattern, the other two are compared against it | local tests only |
+| 928 | [Minimize Malware Spread II](../problems/0928-minimize-malware-spread-ii/README.md) | Hard | Union the clean nodes; a clean component is saved by removing node u iff u is the only infected node adjacent to it; Delete each candidate in turn and spread the malware from the others | local tests only |
+| 929 | [Unique Email Addresses](../problems/0929-unique-email-addresses/README.md) | Easy | Normalise the local name (cut at '+', drop dots), keep the domain, collect in a set | local tests only |
+| 930 | [Binary Subarrays With Sum](../problems/0930-binary-subarrays-with-sum/README.md) | Medium | Count earlier prefix sums equal to (current prefix sum - goal); Sliding window: subarrays with sum at most goal minus those with sum at most goal - 1 | local tests only |

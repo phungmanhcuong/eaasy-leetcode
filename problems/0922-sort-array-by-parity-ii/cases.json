@@ -1,0 +1,13 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [[4, 2, 5, 7]], "expected": [4, 5, 2, 7]},
+    {"name": "example 2", "args": [[2, 3]], "expected": [2, 3]},
+    {"name": "swapped pair", "args": [[3, 2]], "expected": [2, 3]},
+    {"name": "already placed", "args": [[0, 1, 2, 3]], "expected": [0, 1, 2, 3]},
+    {"name": "all misplaced", "args": [[1, 0, 3, 2]], "expected": [0, 1, 2, 3]},
+    {"name": "evens first", "args": [[2, 4, 6, 1, 3, 5]], "expected": [2, 1, 4, 3, 6, 5]},
+    {"name": "duplicates", "args": [[1, 1, 2, 2]], "expected": [2, 1, 2, 1]},
+    {"name": "odds first", "args": [[1, 3, 5, 7, 0, 2, 4, 6]], "expected": [0, 1, 2, 3, 4, 5, 6, 7]}
+  ]
+}

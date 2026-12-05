@@ -1,0 +1,41 @@
+{
+  "id": 922,
+  "slug": "sort-array-by-parity-ii",
+  "title": "Sort Array By Parity II",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "two-write-pointers-by-parity",
+    "in-place-swap-of-misplaced-pairs"
+  ],
+  "signature": {
+    "name": "sortArrayByParityII",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "swap_misplaced",
+      "name": "In place: for every even index holding an odd value, find the next odd index holding an even value and swap",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "two_write_pointers",
+      "name": "New array with one write position for even values and one for odd values",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

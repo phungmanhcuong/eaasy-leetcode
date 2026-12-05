@@ -1,0 +1,193 @@
+{
+  "check": "custom",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        0,
+        3
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "all zeros: any split",
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "three ones",
+      "args": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "ones not divisible by three",
+      "args": [
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "name": "trailing zeros must fit after each part",
+      "args": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "leading zeros are free",
+      "args": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        2,
+        7
+      ]
+    },
+    {
+      "name": "two ones per part",
+      "args": [
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        2,
+        6
+      ]
+    },
+    {
+      "name": "longer parts",
+      "args": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        3,
+        8
+      ]
+    },
+    {
+      "name": "three zeros",
+      "args": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        0,
+        2
+      ]
+    }
+  ]
+}

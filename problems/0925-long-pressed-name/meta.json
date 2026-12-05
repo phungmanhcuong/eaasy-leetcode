@@ -1,0 +1,44 @@
+{
+  "id": 925,
+  "slug": "long-pressed-name",
+  "title": "Long Pressed Name",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-with-repeats",
+    "run-length-comparison"
+  ],
+  "signature": {
+    "name": "isLongPressedName",
+    "params": [
+      {
+        "name": "name",
+        "type": "string"
+      },
+      {
+        "name": "typed",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Walk typed; each character either matches the next character of name or repeats the previous typed character",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    },
+    {
+      "file": "compare_runs",
+      "name": "Split both strings into runs: same letters in the same order, and every typed run at least as long",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

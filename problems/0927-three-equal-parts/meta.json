@@ -1,0 +1,35 @@
+{
+  "id": 927,
+  "slug": "three-equal-parts",
+  "title": "Three Equal Parts",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "count-ones-and-divide",
+    "trailing-zeros-fix-the-pattern",
+    "three-pointer-comparison"
+  ],
+  "signature": {
+    "name": "threeEqualParts",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_ones",
+      "name": "Each part must hold a third of the ones; the last part fixes the pattern, the other two are compared against it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

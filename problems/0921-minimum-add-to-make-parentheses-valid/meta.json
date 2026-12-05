@@ -1,0 +1,43 @@
+{
+  "id": 921,
+  "slug": "minimum-add-to-make-parentheses-valid",
+  "title": "Minimum Add to Make Parentheses Valid",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "greedy",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "balance-counter",
+    "greedy-matching-of-brackets",
+    "stack"
+  ],
+  "signature": {
+    "name": "minAddToMakeValid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_counter",
+      "name": "One pass with the number of open brackets waiting; a closing bracket with nothing open needs an insertion",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "stack_of_unmatched",
+      "name": "Stack: cancel every matching pair, count what is left",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

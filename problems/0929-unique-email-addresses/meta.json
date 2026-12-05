@@ -1,0 +1,35 @@
+{
+  "id": 929,
+  "slug": "unique-email-addresses",
+  "title": "Unique Email Addresses",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "canonical-form-then-set",
+    "string-normalisation"
+  ],
+  "signature": {
+    "name": "numUniqueEmails",
+    "params": [
+      {
+        "name": "emails",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "normalise_and_collect",
+      "name": "Normalise the local name (cut at '+', drop dots), keep the domain, collect in a set",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}
