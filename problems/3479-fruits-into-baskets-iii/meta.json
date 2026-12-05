@@ -1,0 +1,39 @@
+{
+  "id": 3479,
+  "slug": "fruits-into-baskets-iii",
+  "title": "Fruits Into Baskets III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "segment-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "segment-tree-first-fit"
+  ],
+  "signature": {
+    "name": "numOfUnplacedFruits",
+    "params": [
+      {
+        "name": "fruits",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "baskets"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "leftmost_fit_tree",
+      "name": "A segment tree stores the largest capacity in each range of baskets; to place a fruit, walk down from the root, going left whenever the left half has a basket big enough; then set that basket to 0",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 3478,
+  "slug": "choose-k-elements-with-maximum-sum",
+  "title": "Choose K Elements With Maximum Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-and-heap"
+  ],
+  "signature": {
+    "name": "findMaxSum",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_with_heap",
+      "name": "Sort the indexes by nums1; walk them in that order, answering a whole group of equal nums1 values before adding the group; a min-heap keeps the k largest nums2 values seen so far and their sum",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

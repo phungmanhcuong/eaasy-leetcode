@@ -1,0 +1,40 @@
+{
+  "id": 3477,
+  "slug": "fruits-into-baskets-ii",
+  "title": "Fruits Into Baskets II",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search",
+    "segment-tree",
+    "simulation",
+    "ordered-set"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "numOfUnplacedFruits",
+    "params": [
+      {
+        "name": "fruits",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "baskets"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_fit",
+      "name": "For each fruit in order, scan the baskets from the left and use the first unused one that is big enough; count the fruits that find none",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

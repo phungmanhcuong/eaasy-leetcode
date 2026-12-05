@@ -1,0 +1,35 @@
+{
+  "id": 3483,
+  "slug": "unique-3-digit-even-numbers",
+  "title": "Unique 3-Digit Even Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "recursion",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-choice"
+  ],
+  "signature": {
+    "name": "totalNumbers",
+    "params": [
+      {
+        "name": "digits",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_three_digit_picks",
+      "name": "Try every ordered pick of 3 different positions; keep the numbers with no leading zero and an even last digit in a set, and return its size",
+      "time": "O(n^3)",
+      "space": "O(1)"
+    }
+  ]
+}

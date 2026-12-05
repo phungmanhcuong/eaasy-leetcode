@@ -1,0 +1,39 @@
+{
+  "id": 3480,
+  "slug": "maximize-subarrays-after-removing-one-conflicting-pair",
+  "title": "Maximize Subarrays After Removing One Conflicting Pair",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "segment-tree",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sweep-with-two-minimums"
+  ],
+  "signature": {
+    "name": "maxSubarrays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "conflictingPairs"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_pair_to_drop",
+      "name": "For a start l, a subarray may reach up to just before the smallest b among pairs (a, b) with a >= l; sweep l from right to left keeping the smallest and second smallest b; dropping the pair with the smallest b gains (second - smallest) at that start; add the gains per pair and take the best",
+      "time": "O(n + p)",
+      "space": "O(n + p)"
+    }
+  ]
+}

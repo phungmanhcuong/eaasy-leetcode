@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2625 problems solved.
+2631 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2631,3 +2631,9 @@
 | 3472 | [Longest Palindromic Subsequence After at Most K Operations](../problems/3472-longest-palindromic-subsequence-after-at-most-k-operations/README.md) | Medium | Longest palindromic subsequence DP with an extra budget: best[i][j][c] = longest one inside s[i..j] using at most c operations; matching the two ends costs the shorter way round the alphabet between their letters | local tests only |
 | 3473 | [Sum of K Subarrays With Length at Least M](../problems/3473-sum-of-k-subarrays-with-length-at-least-m/README.md) | Medium | best[t][i] = largest sum of t pieces inside the first i numbers; the t-th piece ends at i and starts at some j <= i - m, so keep the running max of best[t-1][j] - prefix[j] | local tests only |
 | 3474 | [Lexicographically Smallest Generated String](../problems/3474-lexicographically-smallest-generated-string/README.md) | Hard | Write str2 at every 'T' position (a clash means no answer) and fill the rest with 'a'; then for each 'F' position whose window still equals str2, change the last free letter of that window to 'b' | local tests only |
+| 3477 | [Fruits Into Baskets II](../problems/3477-fruits-into-baskets-ii/README.md) | Easy | For each fruit in order, scan the baskets from the left and use the first unused one that is big enough; count the fruits that find none | local tests only |
+| 3478 | [Choose K Elements With Maximum Sum](../problems/3478-choose-k-elements-with-maximum-sum/README.md) | Medium | Sort the indexes by nums1; walk them in that order, answering a whole group of equal nums1 values before adding the group; a min-heap keeps the k largest nums2 values seen so far and their sum | local tests only |
+| 3479 | [Fruits Into Baskets III](../problems/3479-fruits-into-baskets-iii/README.md) | Medium | A segment tree stores the largest capacity in each range of baskets; to place a fruit, walk down from the root, going left whenever the left half has a basket big enough; then set that basket to 0 | local tests only |
+| 3480 | [Maximize Subarrays After Removing One Conflicting Pair](../problems/3480-maximize-subarrays-after-removing-one-conflicting-pair/README.md) | Hard | For a start l, a subarray may reach up to just before the smallest b among pairs (a, b) with a >= l; sweep l from right to left keeping the smallest and second smallest b; dropping the pair with the smallest b gains (second - smallest) at that start; add the gains per pair and take the best | local tests only |
+| 3483 | [Unique 3-Digit Even Numbers](../problems/3483-unique-3-digit-even-numbers/README.md) | Easy | Try every ordered pick of 3 different positions; keep the numbers with no leading zero and an even last digit in a set, and return its size | local tests only |
+| 3484 | [Design Spreadsheet](../problems/3484-design-spreadsheet/README.md) | Medium | Keep only the cells that were set, in a hash map from cell name to value (a missing cell is 0); a formula is two parts joined by '+', each a number or a cell name | local tests only |

@@ -1,0 +1,81 @@
+{
+  "id": 3484,
+  "slug": "design-spreadsheet",
+  "title": "Design Spreadsheet",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "design",
+    "matrix"
+  ],
+  "patterns": [
+    "hash-map-design"
+  ],
+  "signature": {
+    "classname": "Spreadsheet",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "rows"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "cell"
+          },
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "name": "setCell",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "cell"
+          }
+        ],
+        "name": "resetCell",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "formula"
+          }
+        ],
+        "name": "getValue",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "cell_map",
+      "name": "Keep only the cells that were set, in a hash map from cell name to value (a missing cell is 0); a formula is two parts joined by '+', each a number or a cell name",
+      "time": "O(1) per call",
+      "space": "O(cells set)"
+    }
+  ]
+}
