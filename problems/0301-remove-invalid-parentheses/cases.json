@@ -1,0 +1,19 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["()())()"], "expected": ["(())()", "()()()"]},
+    {"name": "example 2, letters stay", "args": ["(a)())()"], "expected": ["(a())()", "(a)()()"]},
+    {"name": "example 3, everything must go", "args": [")("], "expected": [""]},
+    {"name": "already valid", "args": ["()"], "expected": ["()"]},
+    {"name": "no brackets", "args": ["abc"], "expected": ["abc"]},
+    {"name": "only openers", "args": ["((("], "expected": [""]},
+    {"name": "only closers", "args": ["))"], "expected": [""]},
+    {"name": "one surplus opener, several ways that give the same string", "args": ["(()"], "expected": ["()"]},
+    {"name": "surplus on both sides", "args": [")(()("], "expected": ["()"]},
+    {"name": "letters between brackets", "args": ["(a(b)"], "expected": ["a(b)", "(ab)"]},
+    {"name": "nested with one extra closer", "args": ["(()))"], "expected": ["(())"]},
+    {"name": "a single letter", "args": ["x"], "expected": ["x"]},
+    {"name": "closers first, then a valid part", "args": ["))()"], "expected": ["()"]},
+    {"name": "two different results from one extra opener", "args": ["(()()"], "expected": ["()()", "(())"]}
+  ]
+}

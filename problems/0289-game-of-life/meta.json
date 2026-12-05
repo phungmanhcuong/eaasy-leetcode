@@ -1,0 +1,45 @@
+{
+  "id": 289,
+  "slug": "game-of-life",
+  "title": "Game of Life",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "matrix-in-place-markers",
+    "simulation",
+    "state-encoding"
+  ],
+  "signature": {
+    "name": "gameOfLife",
+    "params": [
+      {
+        "name": "board",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_bits",
+      "name": "In place: keep the old state in bit 0, write the new state into bit 1",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "copy_board",
+      "name": "Compute the next generation from a copy",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

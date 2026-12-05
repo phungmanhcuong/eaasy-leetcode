@@ -1,0 +1,45 @@
+{
+  "id": 290,
+  "slug": "word-pattern",
+  "title": "Word Pattern",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "hash-map-bijection",
+    "canonical-key",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "wordPattern",
+    "params": [
+      {
+        "name": "pattern",
+        "type": "string"
+      },
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_maps",
+      "name": "Two maps: letter to word and word to letter",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "first_occurrence",
+      "name": "Compare the first-occurrence patterns",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

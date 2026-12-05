@@ -1,0 +1,43 @@
+{
+  "id": 301,
+  "slug": "remove-invalid-parentheses",
+  "title": "Remove Invalid Parentheses",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "backtracking",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "backtracking",
+    "bfs-shortest-path",
+    "pruning",
+    "parentheses"
+  ],
+  "signature": {
+    "name": "removeInvalidParentheses",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_counted_removals",
+      "name": "Count the surplus brackets first, then backtrack removing exactly those",
+      "time": "O(2^n) worst case",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "bfs_levels",
+      "name": "Breadth-first search by number of removals; stop at the first level with valid strings",
+      "time": "O(n * 2^n) worst case",
+      "space": "O(n * 2^n)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 300,
+  "slug": "longest-increasing-subsequence",
+  "title": "Longest Increasing Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "longest-increasing-subsequence",
+    "patience-sorting",
+    "binary-search-boundaries",
+    "linear-dp"
+  ],
+  "signature": {
+    "name": "lengthOfLIS",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "tails_binary_search",
+      "name": "Smallest possible tail for each length, updated by binary search",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_quadratic",
+      "name": "Longest increasing subsequence ending at each index",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

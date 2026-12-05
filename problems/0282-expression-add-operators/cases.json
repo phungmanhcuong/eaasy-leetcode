@@ -1,0 +1,18 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["123", 6], "expected": ["1*2*3", "1+2+3"]},
+    {"name": "example 2", "args": ["232", 8], "expected": ["2*3+2", "2+3*2"]},
+    {"name": "example 3, no way", "args": ["3456237490", 9191], "expected": []},
+    {"name": "single digit equal to the target", "args": ["5", 5], "expected": ["5"]},
+    {"name": "single digit, different", "args": ["5", 6], "expected": []},
+    {"name": "a number may use several digits", "args": ["105", 5], "expected": ["1*0+5", "10-5"]},
+    {"name": "no operand may have a leading zero", "args": ["00", 0], "expected": ["0+0", "0-0", "0*0"]},
+    {"name": "leading zero blocks multi-digit operands", "args": ["105", 105], "expected": ["105"]},
+    {"name": "multiplication after subtraction", "args": ["123", -5], "expected": ["1-2*3"]},
+    {"name": "whole string as one number", "args": ["2147483647", 2147483647], "expected": ["2147483647"]},
+    {"name": "intermediate values beyond 32 bits", "args": ["2147483648", -2147483648], "expected": []},
+    {"name": "zeros and a product", "args": ["1000", 0], "expected": ["1*0+0+0", "1*0+0-0", "1*0+0*0", "1*0-0+0", "1*0-0-0", "1*0-0*0", "1*0*0+0", "1*0*0-0", "1*0*0*0", "10*0+0", "10*0-0", "10*0*0", "100*0"]},
+    {"name": "target reached by subtraction only", "args": ["321", 0], "expected": ["3-2-1"]}
+  ]
+}

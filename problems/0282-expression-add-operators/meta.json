@@ -1,0 +1,41 @@
+{
+  "id": 282,
+  "slug": "expression-add-operators",
+  "title": "Expression Add Operators",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "expression-evaluation",
+    "last-term-trick",
+    "pruning"
+  ],
+  "signature": {
+    "name": "addOperators",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_last_term",
+      "name": "Backtracking over cut points and operators, carrying the value and the last term",
+      "time": "O(n * 4^n)",
+      "space": "O(n) besides the output"
+    }
+  ]
+}

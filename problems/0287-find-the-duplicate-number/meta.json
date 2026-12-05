@@ -1,0 +1,52 @@
+{
+  "id": 287,
+  "slug": "find-the-duplicate-number",
+  "title": "Find the Duplicate Number",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "bit-manipulation",
+    "pigeonhole-principle",
+    "floyds-cycle-finding-algorithm"
+  ],
+  "patterns": [
+    "cycle-detection",
+    "fast-slow-pointers",
+    "binary-search-on-answer",
+    "pigeonhole-principle"
+  ],
+  "signature": {
+    "name": "findDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "floyd",
+      "name": "Floyd's cycle detection on i -> nums[i]",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "binary_search_count",
+      "name": "Binary search on the value, counting how many numbers are <= mid",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "bit_counting",
+      "name": "Compare bit counts with the counts of 1..n",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 283,
+  "slug": "move-zeroes",
+  "title": "Move Zeroes",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pointers-read-write",
+    "in-place-compaction",
+    "stable-partition"
+  ],
+  "signature": {
+    "name": "moveZeroes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "write_then_fill",
+      "name": "Copy the non-zeros forward, fill the rest with zeros",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "swap",
+      "name": "Swap each non-zero with the first zero position",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1807", "7810"], "expected": "1A3B"},
+    {"name": "example 2, repeated digits", "args": ["1123", "0111"], "expected": "1A1B"},
+    {"name": "identical", "args": ["1234", "1234"], "expected": "4A0B"},
+    {"name": "nothing in common", "args": ["1234", "5678"], "expected": "0A0B"},
+    {"name": "all cows", "args": ["1234", "4321"], "expected": "0A4B"},
+    {"name": "one digit, bull", "args": ["1", "1"], "expected": "1A0B"},
+    {"name": "one digit, miss", "args": ["1", "0"], "expected": "0A0B"},
+    {"name": "a guessed digit must not be counted more often than it occurs", "args": ["11", "10"], "expected": "1A0B"},
+    {"name": "more copies in the guess than in the secret", "args": ["1122", "1222"], "expected": "3A0B"},
+    {"name": "bulls use up the digits first", "args": ["1122", "2211"], "expected": "0A4B"},
+    {"name": "repeated guess digit, single secret digit elsewhere", "args": ["1000", "0111"], "expected": "0A2B"},
+    {"name": "long with zeros", "args": ["00112233445566778899", "16872590340158679432"], "expected": "3A17B"}
+  ]
+}

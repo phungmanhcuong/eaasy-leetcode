@@ -1,0 +1,46 @@
+{
+  "id": 292,
+  "slug": "nim-game",
+  "title": "Nim Game",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "brainteaser",
+    "minimax-algorithm",
+    "game-theory",
+    "nim-game",
+    "impartial-game"
+  ],
+  "patterns": [
+    "game-theory",
+    "winning-losing-positions",
+    "math-modular"
+  ],
+  "signature": {
+    "name": "canWinNim",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mod_four",
+      "name": "The first player loses exactly when n is a multiple of 4",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_small",
+      "name": "Win/lose table, three states kept",
+      "time": "O(n)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 299,
+  "slug": "bulls-and-cows",
+  "title": "Bulls and Cows",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "counting-array",
+    "two-pass-matching"
+  ],
+  "signature": {
+    "name": "getHint",
+    "params": [
+      {
+        "name": "secret",
+        "type": "string"
+      },
+      {
+        "name": "guess",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counts_min",
+      "name": "Count unmatched digits on both sides; cows = sum of the minima",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "one_pass_balance",
+      "name": "One pass with a balance per digit",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

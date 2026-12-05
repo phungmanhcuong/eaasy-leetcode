@@ -2,7 +2,7 @@
 
 # Problems by number
 
-229 problems solved.
+239 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -235,3 +235,13 @@
 | 275 | [H-Index II](../problems/0275-h-index-ii/README.md) | Medium | Binary search for the first index where citations[i] >= n - i; Scan for the first such index | local tests only |
 | 278 | [First Bad Version](../problems/0278-first-bad-version/README.md) | Easy | Binary search for the first bad version | local tests only |
 | 279 | [Perfect Squares](../problems/0279-perfect-squares/README.md) | Medium | Fewest squares for every amount up to n (coin change with square coins); Breadth-first search over remainders; Lagrange and Legendre: the answer is 1, 2, 3 or 4, decided by tests | local tests only |
+| 282 | [Expression Add Operators](../problems/0282-expression-add-operators/README.md) | Hard | Backtracking over cut points and operators, carrying the value and the last term | local tests only |
+| 283 | [Move Zeroes](../problems/0283-move-zeroes/README.md) | Easy | Copy the non-zeros forward, fill the rest with zeros; Swap each non-zero with the first zero position | local tests only |
+| 287 | [Find the Duplicate Number](../problems/0287-find-the-duplicate-number/README.md) | Medium | Floyd's cycle detection on i -> nums[i]; Binary search on the value, counting how many numbers are <= mid; Compare bit counts with the counts of 1..n | local tests only |
+| 289 | [Game of Life](../problems/0289-game-of-life/README.md) | Medium | In place: keep the old state in bit 0, write the new state into bit 1; Compute the next generation from a copy | local tests only |
+| 290 | [Word Pattern](../problems/0290-word-pattern/README.md) | Easy | Two maps: letter to word and word to letter; Compare the first-occurrence patterns | local tests only |
+| 292 | [Nim Game](../problems/0292-nim-game/README.md) | Easy | The first player loses exactly when n is a multiple of 4; Win/lose table, three states kept | local tests only |
+| 295 | [Find Median from Data Stream](../problems/0295-find-median-from-data-stream/README.md) | Hard | A max-heap for the lower half and a min-heap for the upper half; Keep a sorted list, insert by binary search | local tests only |
+| 299 | [Bulls and Cows](../problems/0299-bulls-and-cows/README.md) | Medium | Count unmatched digits on both sides; cows = sum of the minima; One pass with a balance per digit | local tests only |
+| 300 | [Longest Increasing Subsequence](../problems/0300-longest-increasing-subsequence/README.md) | Medium | Smallest possible tail for each length, updated by binary search; Longest increasing subsequence ending at each index | local tests only |
+| 301 | [Remove Invalid Parentheses](../problems/0301-remove-invalid-parentheses/README.md) | Hard | Count the surplus brackets first, then backtrack removing exactly those; Breadth-first search by number of removals; stop at the first level with valid strings | local tests only |

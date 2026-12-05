@@ -1,0 +1,64 @@
+{
+  "id": 295,
+  "slug": "find-median-from-data-stream",
+  "title": "Find Median from Data Stream",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "design",
+    "sorting",
+    "heap-priority-queue",
+    "data-stream"
+  ],
+  "patterns": [
+    "two-heaps",
+    "design",
+    "running-median",
+    "streaming"
+  ],
+  "signature": {
+    "classname": "MedianFinder",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "addNum",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "findMedian",
+        "return": {
+          "type": "double"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "two_heaps",
+      "name": "A max-heap for the lower half and a min-heap for the upper half",
+      "time": "addNum O(log n), findMedian O(1)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sorted_insert",
+      "name": "Keep a sorted list, insert by binary search",
+      "time": "addNum O(n), findMedian O(1)",
+      "space": "O(n)"
+    }
+  ]
+}
