@@ -2,7 +2,7 @@
 
 # Problems by number
 
-176 problems solved.
+186 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -182,3 +182,13 @@
 | 198 | [House Robber](../problems/0198-house-robber/README.md) | Medium | Best loot up to each house, two rolling values; Recursion from each house with memo | local tests only |
 | 199 | [Binary Tree Right Side View](../problems/0199-binary-tree-right-side-view/README.md) | Medium | Breadth-first: the last node of each level; Depth-first, right child first: the first node seen at each depth | local tests only |
 | 200 | [Number of Islands](../problems/0200-number-of-islands/README.md) | Medium | Flood fill with an explicit stack, sinking each island; Breadth-first flood fill; Union-find over land cells | local tests only |
+| 201 | [Bitwise AND of Numbers Range](../problems/0201-bitwise-and-of-numbers-range/README.md) | Medium | Shift both ends right until they are equal; Clear the lowest set bit of the right end until it is not above the left end | local tests only |
+| 202 | [Happy Number](../problems/0202-happy-number/README.md) | Easy | Follow the sequence, remembering what was seen; Floyd's two pointers on the sequence | local tests only |
+| 203 | [Remove Linked List Elements](../problems/0203-remove-linked-list-elements/README.md) | Easy | Loop with a dummy head; Recursion: clean the rest, then decide about the head | local tests only |
+| 204 | [Count Primes](../problems/0204-count-primes/README.md) | Medium | Sieve of Eratosthenes, crossing out from p * p; Trial division up to the square root for each number | local tests only |
+| 205 | [Isomorphic Strings](../problems/0205-isomorphic-strings/README.md) | Easy | Two maps: s to t and t to s; Compare the first-occurrence patterns | local tests only |
+| 206 | [Reverse Linked List](../problems/0206-reverse-linked-list/README.md) | Easy | Loop with three pointers; Recursion: reverse the rest, then hang the head behind it | local tests only |
+| 207 | [Course Schedule](../problems/0207-course-schedule/README.md) | Medium | Kahn's algorithm: repeatedly take a course with no open prerequisites; Depth-first search with three states to find a cycle | local tests only |
+| 208 | [Implement Trie (Prefix Tree)](../problems/0208-implement-trie-prefix-tree/README.md) | Medium | Nodes with an array of 26 children; Nodes with a map of children | local tests only |
+| 209 | [Minimum Size Subarray Sum](../problems/0209-minimum-size-subarray-sum/README.md) | Medium | Sliding window: shrink while the sum is large enough; Prefix sums and a binary search per start | local tests only |
+| 210 | [Course Schedule II](../problems/0210-course-schedule-ii/README.md) | Medium | Kahn's algorithm: the order in which courses become takeable; Depth-first search: reverse of the finishing order | local tests only |

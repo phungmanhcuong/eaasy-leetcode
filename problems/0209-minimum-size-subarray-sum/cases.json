@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [7, [2, 3, 1, 2, 4, 3]], "expected": 2},
+    {"name": "example 2, one element is enough", "args": [4, [1, 4, 4]], "expected": 1},
+    {"name": "example 3, not reachable", "args": [11, [1, 1, 1, 1, 1, 1, 1, 1]], "expected": 0},
+    {"name": "the whole array is needed", "args": [15, [1, 2, 3, 4, 5]], "expected": 5},
+    {"name": "one element, enough", "args": [5, [5]], "expected": 1},
+    {"name": "one element, not enough", "args": [6, [5]], "expected": 0},
+    {"name": "best window at the end", "args": [9, [1, 1, 1, 1, 4, 5]], "expected": 2},
+    {"name": "best window at the start", "args": [9, [5, 4, 1, 1, 1, 1]], "expected": 2},
+    {"name": "exactly the target", "args": [6, [1, 2, 3]], "expected": 3},
+    {"name": "large value in the middle", "args": [100, [1, 2, 100, 3, 4]], "expected": 1},
+    {"name": "shrinking by several at once", "args": [8, [1, 1, 1, 1, 1, 9]], "expected": 1},
+    {"name": "sum of all just short", "args": [16, [1, 2, 3, 4, 5]], "expected": 0}
+  ]
+}

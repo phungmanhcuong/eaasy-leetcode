@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5, 7], "expected": 4},
+    {"name": "example 2", "args": [0, 0], "expected": 0},
+    {"name": "example 3, the range crosses a power of two", "args": [1, 2147483647], "expected": 0},
+    {"name": "single number", "args": [13, 13], "expected": 13},
+    {"name": "neighbours across a carry", "args": [3, 4], "expected": 0},
+    {"name": "neighbours without a carry into a new bit", "args": [6, 7], "expected": 6},
+    {"name": "range inside one power-of-two block", "args": [12, 15], "expected": 12},
+    {"name": "range from zero", "args": [0, 5], "expected": 0},
+    {"name": "largest int alone", "args": [2147483647, 2147483647], "expected": 2147483647},
+    {"name": "two largest ints", "args": [2147483646, 2147483647], "expected": 2147483646},
+    {"name": "wide range sharing high bits", "args": [1073741824, 1073741900], "expected": 1073741824},
+    {"name": "ten to eleven", "args": [10, 11], "expected": 10}
+  ]
+}

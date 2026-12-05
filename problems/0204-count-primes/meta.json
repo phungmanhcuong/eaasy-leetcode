@@ -1,0 +1,47 @@
+{
+  "id": 204,
+  "slug": "count-primes",
+  "title": "Count Primes",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "enumeration",
+    "number-theory",
+    "primality-test",
+    "sieve-theory",
+    "prime-number-sieve"
+  ],
+  "patterns": [
+    "sieve-of-eratosthenes",
+    "number-theory",
+    "precomputation"
+  ],
+  "signature": {
+    "name": "countPrimes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sieve",
+      "name": "Sieve of Eratosthenes, crossing out from p * p",
+      "time": "O(n log log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "trial_division",
+      "name": "Trial division up to the square root for each number",
+      "time": "O(n * sqrt(n))",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

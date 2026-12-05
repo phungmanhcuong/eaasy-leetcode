@@ -1,0 +1,49 @@
+{
+  "id": 207,
+  "slug": "course-schedule",
+  "title": "Course Schedule",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "topological-sort",
+    "cycle-detection-directed",
+    "kahn-algorithm",
+    "dfs-three-colours"
+  ],
+  "signature": {
+    "name": "canFinish",
+    "params": [
+      {
+        "name": "numCourses",
+        "type": "integer"
+      },
+      {
+        "name": "prerequisites",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kahn_bfs",
+      "name": "Kahn's algorithm: repeatedly take a course with no open prerequisites",
+      "time": "O(V + E)",
+      "space": "O(V + E)"
+    },
+    {
+      "file": "dfs_colours",
+      "name": "Depth-first search with three states to find a cycle",
+      "time": "O(V + E)",
+      "space": "O(V + E)"
+    }
+  ]
+}

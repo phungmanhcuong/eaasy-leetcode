@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [19], "expected": true},
+    {"name": "example 2", "args": [2], "expected": false},
+    {"name": "one", "args": [1], "expected": true},
+    {"name": "seven", "args": [7], "expected": true},
+    {"name": "four (in the cycle)", "args": [4], "expected": false},
+    {"name": "ten", "args": [10], "expected": true},
+    {"name": "eleven", "args": [11], "expected": false},
+    {"name": "hundred", "args": [100], "expected": true},
+    {"name": "largest int", "args": [2147483647], "expected": false},
+    {"name": "a large happy number", "args": [1111111], "expected": true},
+    {"name": "89 (in the cycle)", "args": [89], "expected": false},
+    {"name": "another happy number", "args": [986543210], "expected": true}
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 209,
+  "slug": "minimum-size-subarray-sum",
+  "title": "Minimum Size Subarray Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window",
+    "minimum-window",
+    "prefix-sum-binary-search"
+  ],
+  "signature": {
+    "name": "minSubArrayLen",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer"
+      },
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sliding_window",
+      "name": "Sliding window: shrink while the sum is large enough",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_binary_search",
+      "name": "Prefix sums and a binary search per start",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

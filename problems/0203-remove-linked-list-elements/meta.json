@@ -1,0 +1,47 @@
+{
+  "id": 203,
+  "slug": "remove-linked-list-elements",
+  "title": "Remove Linked List Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "linked-list",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "dummy-head",
+    "node-removal"
+  ],
+  "signature": {
+    "name": "removeElements",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "val",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Loop with a dummy head",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: clean the rest, then decide about the head",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 210,
+  "slug": "course-schedule-ii",
+  "title": "Course Schedule II",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort"
+  ],
+  "patterns": [
+    "topological-sort",
+    "kahn-algorithm",
+    "dfs-postorder"
+  ],
+  "signature": {
+    "name": "findOrder",
+    "params": [
+      {
+        "name": "numCourses",
+        "type": "integer"
+      },
+      {
+        "name": "prerequisites",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kahn_bfs",
+      "name": "Kahn's algorithm: the order in which courses become takeable",
+      "time": "O(V + E)",
+      "space": "O(V + E)"
+    },
+    {
+      "file": "dfs_postorder",
+      "name": "Depth-first search: reverse of the finishing order",
+      "time": "O(V + E)",
+      "space": "O(V + E)"
+    }
+  ]
+}

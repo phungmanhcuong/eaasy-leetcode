@@ -1,0 +1,79 @@
+{
+  "id": 208,
+  "slug": "implement-trie-prefix-tree",
+  "title": "Implement Trie (Prefix Tree)",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "design",
+    "trie"
+  ],
+  "patterns": [
+    "trie",
+    "design",
+    "prefix-tree"
+  ],
+  "signature": {
+    "classname": "Trie",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "word"
+          }
+        ],
+        "name": "insert",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "word"
+          }
+        ],
+        "name": "search",
+        "return": {
+          "type": "boolean"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "prefix"
+          }
+        ],
+        "name": "startsWith",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "array_children",
+      "name": "Nodes with an array of 26 children",
+      "time": "O(L) per operation",
+      "space": "O(26 * total characters) worst case"
+    },
+    {
+      "file": "map_children",
+      "name": "Nodes with a map of children",
+      "time": "O(L) per operation",
+      "space": "O(total characters)"
+    }
+  ]
+}

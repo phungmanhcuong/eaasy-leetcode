@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["egg", "add"], "expected": true},
+    {"name": "example 2", "args": ["foo", "bar"], "expected": false},
+    {"name": "example 3", "args": ["paper", "title"], "expected": true},
+    {"name": "two letters map to one (one-way map is not enough)", "args": ["ab", "aa"], "expected": false},
+    {"name": "one letter maps to two", "args": ["aa", "ab"], "expected": false},
+    {"name": "single characters", "args": ["a", "z"], "expected": true},
+    {"name": "identical strings", "args": ["abc", "abc"], "expected": true},
+    {"name": "a swap is allowed", "args": ["ab", "ba"], "expected": true},
+    {"name": "digits and symbols", "args": ["13", "42"], "expected": true},
+    {"name": "badc and baba", "args": ["badc", "baba"], "expected": false},
+    {"name": "pattern differs late", "args": ["abcabc", "xyzxyx"], "expected": false},
+    {"name": "a character mapped to itself and another to it", "args": ["abab", "baba"], "expected": true}
+  ]
+}

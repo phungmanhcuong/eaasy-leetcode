@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5]], "expected": [5, 4, 3, 2, 1]},
+    {"name": "example 2", "args": [[1, 2]], "expected": [2, 1]},
+    {"name": "example 3, empty list", "args": [[]], "expected": []},
+    {"name": "one node", "args": [[7]], "expected": [7]},
+    {"name": "three nodes", "args": [[1, 2, 3]], "expected": [3, 2, 1]},
+    {"name": "equal values", "args": [[4, 4, 4]], "expected": [4, 4, 4]},
+    {"name": "negatives", "args": [[-1, 0, 1]], "expected": [1, 0, -1]},
+    {"name": "palindrome", "args": [[1, 2, 1]], "expected": [1, 2, 1]}
+  ]
+}

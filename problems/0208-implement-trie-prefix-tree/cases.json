@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["Trie", "insert", "search", "search", "startsWith", "insert", "search"],
+     "args": [[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]],
+     "expected": [null, null, true, false, true, null, true]},
+    {"name": "empty trie",
+     "ops": ["Trie", "search", "startsWith"],
+     "args": [[], ["a"], ["a"]],
+     "expected": [null, false, false]},
+    {"name": "a word and a longer word that contains it",
+     "ops": ["Trie", "insert", "insert", "search", "search", "search", "startsWith", "startsWith"],
+     "args": [[], ["car"], ["card"], ["car"], ["card"], ["ca"], ["card"], ["cards"]],
+     "expected": [null, null, null, true, true, false, true, false]},
+    {"name": "inserting the same word twice",
+     "ops": ["Trie", "insert", "insert", "search", "startsWith"],
+     "args": [[], ["x"], ["x"], ["x"], ["x"]],
+     "expected": [null, null, null, true, true]},
+    {"name": "words that share no prefix",
+     "ops": ["Trie", "insert", "insert", "search", "search", "startsWith", "startsWith", "startsWith"],
+     "args": [[], ["dog"], ["cat"], ["dog"], ["cot"], ["do"], ["ca"], ["co"]],
+     "expected": [null, null, null, true, false, true, true, false]},
+    {"name": "prefix longer than every word",
+     "ops": ["Trie", "insert", "startsWith", "search"],
+     "args": [[], ["ab"], ["abc"], ["abc"]],
+     "expected": [null, null, false, false]},
+    {"name": "a whole word is a prefix of itself",
+     "ops": ["Trie", "insert", "startsWith", "search"],
+     "args": [[], ["zebra"], ["zebra"], ["zebr"]],
+     "expected": [null, null, true, false]}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 205,
+  "slug": "isomorphic-strings",
+  "title": "Isomorphic Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "hash-map-bijection",
+    "canonical-key",
+    "first-occurrence-encoding"
+  ],
+  "signature": {
+    "name": "isIsomorphic",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_maps",
+      "name": "Two maps: s to t and t to s",
+      "time": "O(n)",
+      "space": "O(alphabet)"
+    },
+    {
+      "file": "first_occurrence",
+      "name": "Compare the first-occurrence patterns",
+      "time": "O(n)",
+      "space": "O(alphabet)"
+    }
+  ]
+}

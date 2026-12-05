@@ -1,0 +1,44 @@
+{
+  "id": 202,
+  "slug": "happy-number",
+  "title": "Happy Number",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "math",
+    "two-pointers",
+    "floyds-cycle-finding-algorithm"
+  ],
+  "patterns": [
+    "cycle-detection",
+    "fast-slow-pointers",
+    "hash-set-seen",
+    "digit-by-digit-arithmetic"
+  ],
+  "signature": {
+    "name": "isHappy",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_set",
+      "name": "Follow the sequence, remembering what was seen",
+      "time": "O(log n) per step, few steps",
+      "space": "O(number of steps)"
+    },
+    {
+      "file": "floyd",
+      "name": "Floyd's two pointers on the sequence",
+      "time": "O(log n) per step, few steps",
+      "space": "O(1)"
+    }
+  ]
+}
