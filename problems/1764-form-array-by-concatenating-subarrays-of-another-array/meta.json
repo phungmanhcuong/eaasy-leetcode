@@ -1,0 +1,40 @@
+{
+  "id": 1764,
+  "slug": "form-array-by-concatenating-subarrays-of-another-array",
+  "title": "Form Array by Concatenating Subarrays of Another Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "string-matching",
+    "knuth-morris-pratt-algorithm"
+  ],
+  "patterns": [
+    "greedy-match-in-order"
+  ],
+  "signature": {
+    "name": "canChoose",
+    "params": [
+      {
+        "name": "groups",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_groups_in_order",
+      "name": "Find each group in nums, in order, starting right after the previous match; taking the earliest match is always safe",
+      "time": "O(n * total group length)",
+      "space": "O(1)"
+    }
+  ]
+}

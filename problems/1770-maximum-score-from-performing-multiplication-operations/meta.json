@@ -1,0 +1,37 @@
+{
+  "id": 1770,
+  "slug": "maximum-score-from-performing-multiplication-operations",
+  "title": "Maximum Score from Performing Multiplication Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-how-many-taken-from-the-left"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "multipliers"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_left_count",
+      "name": "After i operations, if `left` numbers came from the front then i - left came from the back, so the state is (i, left); try the front or the back for the next multiplier",
+      "time": "O(m^2)",
+      "space": "O(m)"
+    }
+  ]
+}

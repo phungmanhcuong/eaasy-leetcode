@@ -1,0 +1,34 @@
+{
+  "id": 1769,
+  "slug": "minimum-number-of-operations-to-move-all-balls-to-each-box",
+  "title": "Minimum Number of Operations to Move All Balls to Each Box",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "left-and-right-sweeps"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "boxes",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_sweeps",
+      "name": "Sweep left to right keeping how many balls are behind and the moves they need, then sweep right to left the same way; add both",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

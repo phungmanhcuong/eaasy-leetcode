@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1350 problems solved.
+1362 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1356,3 +1356,15 @@
 | 1758 | [Minimum Changes To Make Alternating Binary String](../problems/1758-minimum-changes-to-make-alternating-binary-string/README.md) | Easy | Count positions that differ from 0101...; the other pattern 1010... needs exactly the rest; take the smaller | local tests only |
 | 1759 | [Count Number of Homogenous Substrings](../problems/1759-count-number-of-homogenous-substrings/README.md) | Medium | Each letter ends as many one-letter substrings as the length of its current run; add the run length at every position | local tests only |
 | 1760 | [Minimum Limit of Balls in a Bag](../problems/1760-minimum-limit-of-balls-in-a-bag/README.md) | Medium | Binary search the largest bag size allowed; a bag of x balls needs (x - 1) / limit splits to get every part down to the limit | local tests only |
+| 1761 | [Minimum Degree of a Connected Trio in a Graph](../problems/1761-minimum-degree-of-a-connected-trio-in-a-graph/README.md) | Hard | For every edge (u, v) and every third node w linked to both, the trio's degree is deg(u) + deg(v) + deg(w) - 6; keep the smallest | local tests only |
+| 1763 | [Longest Nice Substring](../problems/1763-longest-nice-substring/README.md) | Easy | A letter whose other case is missing can never be inside a nice substring; split the string at it and solve each piece; a piece with no such letter is nice as a whole | local tests only |
+| 1764 | [Form Array by Concatenating Subarrays of Another Array](../problems/1764-form-array-by-concatenating-subarrays-of-another-array/README.md) | Medium | Find each group in nums, in order, starting right after the previous match; taking the earliest match is always safe | local tests only |
+| 1765 | [Map of Highest Peak](../problems/1765-map-of-highest-peak/README.md) | Medium | Start a BFS from every water cell at once; each land cell's height is its distance to the nearest water | local tests only |
+| 1766 | [Tree of Coprimes](../problems/1766-tree-of-coprimes/README.md) | Hard | Values are at most 50; during a DFS keep, for each value, the deepest ancestor with that value; a node's answer is the deepest such ancestor among the values coprime with its own | local tests only |
+| 1768 | [Merge Strings Alternately](../problems/1768-merge-strings-alternately/README.md) | Easy | Take letters from each word in turn; when one runs out, add the rest of the other | local tests only |
+| 1769 | [Minimum Number of Operations to Move All Balls to Each Box](../problems/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/README.md) | Medium | Sweep left to right keeping how many balls are behind and the moves they need, then sweep right to left the same way; add both | local tests only |
+| 1770 | [Maximum Score from Performing Multiplication Operations](../problems/1770-maximum-score-from-performing-multiplication-operations/README.md) | Hard | After i operations, if `left` numbers came from the front then i - left came from the back, so the state is (i, left); try the front or the back for the next multiplier | local tests only |
+| 1771 | [Maximize Palindrome Length From Subsequences](../problems/1771-maximize-palindrome-length-from-subsequences/README.md) | Hard | Compute the longest palindromic subsequence table on word1 + word2; only count palindromes whose outermost pair has one letter in word1 and the other in word2 | local tests only |
+| 1773 | [Count Items Matching a Rule](../problems/1773-count-items-matching-a-rule/README.md) | Easy | Turn the rule key into a column index (type, color, name) and count items with that value | local tests only |
+| 1774 | [Closest Dessert Cost](../problems/1774-closest-dessert-cost/README.md) | Medium | For each base, try 0, 1 or 2 of every topping (3^m combinations); keep the cost closest to the target, the lower one on ties | local tests only |
+| 1775 | [Equal Sum Arrays With Minimum Number of Operations](../problems/1775-equal-sum-arrays-with-minimum-number-of-operations/README.md) | Medium | Let the array with the bigger sum come down and the other go up; each number can close the gap by at most (its value - 1) or (6 - its value); use the biggest possible changes first | local tests only |

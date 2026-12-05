@@ -1,0 +1,37 @@
+{
+  "id": 1768,
+  "slug": "merge-strings-alternately",
+  "title": "Merge Strings Alternately",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "interleave-two-strings"
+  ],
+  "signature": {
+    "name": "mergeAlternately",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "alternate",
+      "name": "Take letters from each word in turn; when one runs out, add the rest of the other",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

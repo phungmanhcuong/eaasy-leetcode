@@ -1,0 +1,36 @@
+{
+  "id": 1763,
+  "slug": "longest-nice-substring",
+  "title": "Longest Nice Substring",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "divide-and-conquer",
+    "bit-manipulation",
+    "sliding-window"
+  ],
+  "patterns": [
+    "divide-at-a-letter-that-cannot-be-used"
+  ],
+  "signature": {
+    "name": "longestNiceSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_at_bad_letter",
+      "name": "A letter whose other case is missing can never be inside a nice substring; split the string at it and solve each piece; a piece with no such letter is nice as a whole",
+      "time": "O(n * 26) roughly",
+      "space": "O(n)"
+    }
+  ]
+}

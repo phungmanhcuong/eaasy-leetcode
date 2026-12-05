@@ -1,0 +1,39 @@
+{
+  "id": 1775,
+  "slug": "equal-sum-arrays-with-minimum-number-of-operations",
+  "title": "Equal Sum Arrays With Minimum Number of Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-biggest-change-first"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_gain_first",
+      "name": "Let the array with the bigger sum come down and the other go up; each number can close the gap by at most (its value - 1) or (6 - its value); use the biggest possible changes first",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

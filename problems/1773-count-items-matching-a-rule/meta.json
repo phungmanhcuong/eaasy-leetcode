@@ -1,0 +1,41 @@
+{
+  "id": 1773,
+  "slug": "count-items-matching-a-rule",
+  "title": "Count Items Matching a Rule",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "pick-a-column"
+  ],
+  "signature": {
+    "name": "countMatches",
+    "params": [
+      {
+        "name": "items",
+        "type": "list<list<string>>"
+      },
+      {
+        "type": "string",
+        "name": "ruleKey"
+      },
+      {
+        "type": "string",
+        "name": "ruleValue"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_match",
+      "name": "Turn the rule key into a column index (type, color, name) and count items with that value",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

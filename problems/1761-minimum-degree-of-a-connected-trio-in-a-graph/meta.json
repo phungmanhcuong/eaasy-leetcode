@@ -1,0 +1,37 @@
+{
+  "id": 1761,
+  "slug": "minimum-degree-of-a-connected-trio-in-a-graph",
+  "title": "Minimum Degree of a Connected Trio in a Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "graph",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-every-triangle"
+  ],
+  "signature": {
+    "name": "minTrioDegree",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "triangles_by_edge",
+      "name": "For every edge (u, v) and every third node w linked to both, the trio's degree is deg(u) + deg(v) + deg(w) - 6; keep the smallest",
+      "time": "O(E * n)",
+      "space": "O(n^2)"
+    }
+  ]
+}

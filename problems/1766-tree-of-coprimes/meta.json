@@ -1,0 +1,40 @@
+{
+  "id": 1766,
+  "slug": "tree-of-coprimes",
+  "title": "Tree of Coprimes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "tree",
+    "depth-first-search",
+    "number-theory"
+  ],
+  "patterns": [
+    "dfs-with-a-stack-per-value"
+  ],
+  "signature": {
+    "name": "getCoprimes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ancestors_by_value",
+      "name": "Values are at most 50; during a DFS keep, for each value, the deepest ancestor with that value; a node's answer is the deepest such ancestor among the values coprime with its own",
+      "time": "O(n * 50)",
+      "space": "O(n + 50 * 50)"
+    }
+  ]
+}

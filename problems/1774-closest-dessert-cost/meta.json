@@ -1,0 +1,44 @@
+{
+  "id": 1774,
+  "slug": "closest-dessert-cost",
+  "title": "Closest Dessert Cost",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "knapsack-problem",
+    "mixed-knapsack"
+  ],
+  "patterns": [
+    "try-every-combination-small"
+  ],
+  "signature": {
+    "name": "closestCost",
+    "params": [
+      {
+        "name": "baseCosts",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "toppingCosts"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_toppings",
+      "name": "For each base, try 0, 1 or 2 of every topping (3^m combinations); keep the cost closest to the target, the lower one on ties",
+      "time": "O(n * 3^m)",
+      "space": "O(m)"
+    }
+  ]
+}

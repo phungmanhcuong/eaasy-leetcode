@@ -1,0 +1,34 @@
+{
+  "id": 1765,
+  "slug": "map-of-highest-peak",
+  "title": "Map of Highest Peak",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-bfs"
+  ],
+  "signature": {
+    "name": "highestPeak",
+    "params": [
+      {
+        "name": "isWater",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_from_water",
+      "name": "Start a BFS from every water cell at once; each land cell's height is its distance to the nearest water",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
