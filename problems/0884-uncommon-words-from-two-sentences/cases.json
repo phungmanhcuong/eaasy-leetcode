@@ -1,0 +1,11 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["this apple is sweet", "this apple is sour"], "expected": ["sweet", "sour"]},
+    {"name": "example 2: repeated in the same sentence", "args": ["apple apple", "banana"], "expected": ["banana"]},
+    {"name": "the same word in both", "args": ["a", "a"], "expected": []},
+    {"name": "nothing shared", "args": ["a b", "c"], "expected": ["a", "b", "c"]},
+    {"name": "repeats and shared words", "args": ["s z z z s", "s z ejt"], "expected": ["ejt"]},
+    {"name": "a word twice in the second sentence only", "args": ["x", "y y"], "expected": ["x"]}
+  ]
+}

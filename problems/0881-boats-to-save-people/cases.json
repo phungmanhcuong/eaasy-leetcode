@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2], 3], "expected": 1},
+    {"name": "example 2", "args": [[3, 2, 2, 1], 3], "expected": 3},
+    {"name": "example 3: nobody can share", "args": [[3, 5, 3, 4], 5], "expected": 4},
+    {"name": "one person at the limit", "args": [[5], 5], "expected": 1},
+    {"name": "four light people", "args": [[1, 1, 1, 1], 2], "expected": 2},
+    {"name": "two exact pairs", "args": [[2, 4, 2, 4], 6], "expected": 2},
+    {"name": "one light person, three heavy", "args": [[1, 5, 5, 5], 6], "expected": 3},
+    {"name": "three people, at most two per boat", "args": [[1, 1, 1], 3], "expected": 2},
+    {"name": "unsorted", "args": [[5, 1, 4, 2], 6], "expected": 2}
+  ]
+}

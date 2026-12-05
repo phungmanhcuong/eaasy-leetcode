@@ -1,0 +1,48 @@
+{
+  "id": 881,
+  "slug": "boats-to-save-people",
+  "title": "Boats to Save People",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting",
+    "timsort"
+  ],
+  "patterns": [
+    "sort-and-two-pointers",
+    "pair-lightest-with-heaviest",
+    "greedy-matching"
+  ],
+  "signature": {
+    "name": "numRescueBoats",
+    "params": [
+      {
+        "name": "people",
+        "type": "integer[]"
+      },
+      {
+        "name": "limit",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_after_sort",
+      "name": "Sort; the heaviest person takes the lightest along if they fit together",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "counting_by_weight",
+      "name": "The same pairing on a count per weight instead of a sort",
+      "time": "O(n + limit)",
+      "space": "O(limit)"
+    }
+  ]
+}

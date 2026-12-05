@@ -1,0 +1,48 @@
+{
+  "id": 885,
+  "slug": "spiral-matrix-iii",
+  "title": "Spiral Matrix III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "spiral-walk-with-growing-side-length",
+    "direction-array",
+    "visit-only-in-bounds-cells"
+  ],
+  "signature": {
+    "name": "spiralMatrixIII",
+    "params": [
+      {
+        "name": "rows",
+        "type": "integer"
+      },
+      {
+        "name": "cols",
+        "type": "integer"
+      },
+      {
+        "name": "rStart",
+        "type": "integer"
+      },
+      {
+        "name": "cStart",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "growing_spiral",
+      "name": "Walk a spiral with side lengths 1, 1, 2, 2, 3, 3, ...; record the positions that lie inside the grid",
+      "time": "O(max(rows, cols)^2)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 887,
+  "slug": "super-egg-drop",
+  "title": "Super Egg Drop",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "binary-search",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "invert-the-dp-question",
+    "floors-coverable-with-m-moves",
+    "dp-with-binary-search-on-the-split"
+  ],
+  "signature": {
+    "name": "superEggDrop",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "floors_by_moves_and_eggs",
+      "name": "Count how many floors m moves and k eggs can distinguish; increase m until it reaches n",
+      "time": "O(k log n)",
+      "space": "O(k)"
+    },
+    {
+      "file": "dp_binary_search_split",
+      "name": "The classical DP over (eggs, floors) with a binary search for the best floor to drop from",
+      "time": "O(k * n log n)",
+      "space": "O(k * n)"
+    }
+  ]
+}

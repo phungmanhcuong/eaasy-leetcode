@@ -1,0 +1,49 @@
+{
+  "id": 886,
+  "slug": "possible-bipartition",
+  "title": "Possible Bipartition",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "graph-coloring",
+    "bipartite-graph"
+  ],
+  "patterns": [
+    "two-colouring",
+    "union-find-with-opposite-nodes",
+    "odd-cycle-detection"
+  ],
+  "signature": {
+    "name": "possibleBipartition",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "dislikes",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_two_colouring",
+      "name": "Colour every component with two alternating colours; a dislike edge inside one colour is a contradiction",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    },
+    {
+      "file": "union_find_enemy_nodes",
+      "name": "Union-find over 2n nodes: person a is merged with the 'opposite' of b and vice versa",
+      "time": "O((n + e) * alpha)",
+      "space": "O(n)"
+    }
+  ]
+}

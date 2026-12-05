@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1, 2], "expected": 2},
+    {"name": "example 2", "args": [2, 6], "expected": 3},
+    {"name": "example 3", "args": [3, 14], "expected": 4},
+    {"name": "one floor, one egg", "args": [1, 1], "expected": 1},
+    {"name": "one floor, two eggs", "args": [2, 1], "expected": 1},
+    {"name": "the classic: two eggs, one hundred floors", "args": [2, 100], "expected": 14},
+    {"name": "more eggs than binary search needs", "args": [100, 10000], "expected": 14},
+    {"name": "two eggs, ten thousand floors", "args": [2, 10000], "expected": 141},
+    {"name": "three eggs", "args": [3, 25], "expected": 5},
+    {"name": "one egg: every floor in turn", "args": [1, 500], "expected": 500}
+  ]
+}

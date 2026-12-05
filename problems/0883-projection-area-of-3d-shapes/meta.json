@@ -1,0 +1,36 @@
+{
+  "id": 883,
+  "slug": "projection-area-of-3d-shapes",
+  "title": "Projection Area of 3D Shapes",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "matrix"
+  ],
+  "patterns": [
+    "projection-as-row-and-column-maxima",
+    "matrix-aggregates"
+  ],
+  "signature": {
+    "name": "projectionArea",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_projections",
+      "name": "Top view: non-empty cells; front view: column maxima; side view: row maxima",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

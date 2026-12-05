@@ -2,7 +2,7 @@
 
 # Problems by number
 
-691 problems solved.
+701 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -697,3 +697,13 @@
 | 878 | [Nth Magical Number](../problems/0878-nth-magical-number/README.md) | Hard | Binary search the smallest x with x/a + x/b - x/lcm >= n; The pattern repeats every lcm(a, b): skip whole periods, then step through the remainder | local tests only |
 | 879 | [Profitable Schemes](../problems/0879-profitable-schemes/README.md) | Hard | 0/1 knapsack counting subsets by (members used, profit capped at minProfit); Top-down over (crime index, members left, profit still needed) | local tests only |
 | 880 | [Decoded String at Index](../problems/0880-decoded-string-at-index/README.md) | Medium | Compute the decoded length, then walk the encoded string backwards reducing k modulo the block lengths | local tests only |
+| 881 | [Boats to Save People](../problems/0881-boats-to-save-people/README.md) | Medium | Sort; the heaviest person takes the lightest along if they fit together; The same pairing on a count per weight instead of a sort | local tests only |
+| 882 | [Reachable Nodes In Subdivided Graph](../problems/0882-reachable-nodes-in-subdivided-graph/README.md) | Hard | Dijkstra on the original nodes; each edge's new nodes are covered from its two ends, capped by the edge's size | local tests only |
+| 883 | [Projection Area of 3D Shapes](../problems/0883-projection-area-of-3d-shapes/README.md) | Easy | Top view: non-empty cells; front view: column maxima; side view: row maxima | local tests only |
+| 884 | [Uncommon Words from Two Sentences](../problems/0884-uncommon-words-from-two-sentences/README.md) | Easy | Count the words of both sentences together; the uncommon ones have a total count of 1 | local tests only |
+| 885 | [Spiral Matrix III](../problems/0885-spiral-matrix-iii/README.md) | Medium | Walk a spiral with side lengths 1, 1, 2, 2, 3, 3, ...; record the positions that lie inside the grid | local tests only |
+| 886 | [Possible Bipartition](../problems/0886-possible-bipartition/README.md) | Medium | Colour every component with two alternating colours; a dislike edge inside one colour is a contradiction; Union-find over 2n nodes: person a is merged with the 'opposite' of b and vice versa | local tests only |
+| 887 | [Super Egg Drop](../problems/0887-super-egg-drop/README.md) | Hard | Count how many floors m moves and k eggs can distinguish; increase m until it reaches n; The classical DP over (eggs, floors) with a binary search for the best floor to drop from | local tests only |
+| 888 | [Fair Candy Swap](../problems/0888-fair-candy-swap/README.md) | Easy | The two boxes must differ by half the difference of the totals; look the partner up in a set; Sort both arrays and walk two pointers towards the required difference | local tests only |
+| 889 | [Construct Binary Tree from Preorder and Postorder Traversal](../problems/0889-construct-binary-tree-from-preorder-and-postorder-traversal/README.md) | Medium | The second preorder value is the left child's root; its position in postorder gives the size of the left subtree; Read preorder creating nodes; a node is finished when its value comes up in postorder | local tests only |
+| 890 | [Find and Replace Pattern](../problems/0890-find-and-replace-pattern/README.md) | Medium | Build the letter mapping in both directions and reject any conflict; Normalise every string to the list of first-occurrence indices of its letters and compare | local tests only |

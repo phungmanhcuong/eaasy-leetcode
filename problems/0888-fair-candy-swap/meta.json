@@ -1,0 +1,47 @@
+{
+  "id": 888,
+  "slug": "fair-candy-swap",
+  "title": "Fair Candy Swap",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "two-sum-with-a-fixed-difference",
+    "hash-set-lookup",
+    "algebra-on-sums"
+  ],
+  "signature": {
+    "name": "fairCandySwap",
+    "params": [
+      {
+        "name": "aliceSizes",
+        "type": "integer[]"
+      },
+      {
+        "name": "bobSizes",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_and_set",
+      "name": "The two boxes must differ by half the difference of the totals; look the partner up in a set",
+      "time": "O(n + m)",
+      "space": "O(m)"
+    },
+    {
+      "file": "sort_and_two_pointers",
+      "name": "Sort both arrays and walk two pointers towards the required difference",
+      "time": "O(n log n + m log m)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

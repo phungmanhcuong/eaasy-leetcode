@@ -1,0 +1,48 @@
+{
+  "id": 889,
+  "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+  "title": "Construct Binary Tree from Preorder and Postorder Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "build-tree-from-two-traversals",
+    "recursive-range-splitting",
+    "index-map-of-values"
+  ],
+  "signature": {
+    "name": "constructFromPrePost",
+    "params": [
+      {
+        "name": "preorder",
+        "type": "integer[]"
+      },
+      {
+        "name": "postorder",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_split_by_left_root",
+      "name": "The second preorder value is the left child's root; its position in postorder gives the size of the left subtree",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "single_pass_with_stack",
+      "name": "Read preorder creating nodes; a node is finished when its value comes up in postorder",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

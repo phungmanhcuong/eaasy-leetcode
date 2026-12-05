@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["abc", "deq", "mee", "aqq", "dkd", "ccc"], "abb"], "expected": ["mee", "aqq"]},
+    {"name": "example 2", "args": [["a", "b", "c"], "a"], "expected": ["a", "b", "c"]},
+    {"name": "two pattern letters must not map to one letter... one letter to two", "args": [["ab", "aa"], "cc"], "expected": ["aa"]},
+    {"name": "all letters different", "args": [["abc", "cba", "xyx", "yxx", "yyx"], "abc"], "expected": ["abc", "cba"]},
+    {"name": "no match", "args": [["ccc"], "abb"], "expected": []},
+    {"name": "the word maps two letters onto one", "args": [["aaa", "abc"], "aba"], "expected": []},
+    {"name": "the pattern itself", "args": [["abab", "baba", "abba"], "xyxy"], "expected": ["abab", "baba"]}
+  ]
+}

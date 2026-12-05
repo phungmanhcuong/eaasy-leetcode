@@ -1,0 +1,12 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [[1, 1], [2, 2]], "expected": [1, 2]},
+    {"name": "example 2", "args": [[1, 2], [2, 3]], "expected": [1, 2]},
+    {"name": "example 3", "args": [[2], [1, 3]], "expected": [2, 3]},
+    {"name": "Alice gives the larger box", "args": [[1, 2, 5], [2, 4]], "expected": [5, 4]},
+    {"name": "one box each", "args": [[10], [4]], "expected": [10, 4]},
+    {"name": "several possible swaps", "args": [[1, 3, 5], [2, 4, 6]], "expected": [1, 2]},
+    {"name": "large values", "args": [[100000, 1], [3, 99998]], "expected": [100000, 99998]}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 882,
+  "slug": "reachable-nodes-in-subdivided-graph",
+  "title": "Reachable Nodes In Subdivided Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "graph",
+    "heap-priority-queue",
+    "shortest-path",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dijkstra-on-the-original-graph",
+    "edge-usage-from-both-ends",
+    "shortest-paths-then-counting"
+  ],
+  "signature": {
+    "name": "reachableNodes",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "name": "maxMoves",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_then_count_edges",
+      "name": "Dijkstra on the original nodes; each edge's new nodes are covered from its two ends, capped by the edge's size",
+      "time": "O(E log V)",
+      "space": "O(V + E)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 884,
+  "slug": "uncommon-words-from-two-sentences",
+  "title": "Uncommon Words from Two Sentences",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "word-frequency-across-two-texts",
+    "hash-map-count-equals-one"
+  ],
+  "signature": {
+    "name": "uncommonFromSentences",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_all_words",
+      "name": "Count the words of both sentences together; the uncommon ones have a total count of 1",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

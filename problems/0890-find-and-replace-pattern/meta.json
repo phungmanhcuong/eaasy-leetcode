@@ -1,0 +1,46 @@
+{
+  "id": 890,
+  "slug": "find-and-replace-pattern",
+  "title": "Find and Replace Pattern",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "bijection-between-letters",
+    "two-way-mapping",
+    "first-occurrence-signature"
+  ],
+  "signature": {
+    "name": "findAndReplacePattern",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "name": "pattern",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_way_mapping",
+      "name": "Build the letter mapping in both directions and reject any conflict",
+      "time": "O(words * L)",
+      "space": "O(1)"
+    },
+    {
+      "file": "first_occurrence_signature",
+      "name": "Normalise every string to the list of first-occurrence indices of its letters and compare",
+      "time": "O(words * L)",
+      "space": "O(L)"
+    }
+  ]
+}
