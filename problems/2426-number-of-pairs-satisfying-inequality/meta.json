@@ -1,0 +1,47 @@
+{
+  "id": 2426,
+  "slug": "number-of-pairs-satisfying-inequality",
+  "title": "Number of Pairs Satisfying Inequality",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "ordered-set"
+  ],
+  "patterns": [
+    "rewrite-the-condition",
+    "fenwick-tree-count-smaller-before"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "diff"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_and_bit",
+      "name": "Rewrite the condition as d[i] <= d[j] + diff with d = nums1 - nums2; walk j from left to right and count earlier d[i] values up to d[j] + diff with a Fenwick tree over the sorted values",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

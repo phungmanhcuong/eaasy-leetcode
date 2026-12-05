@@ -1,0 +1,39 @@
+{
+  "id": 2418,
+  "slug": "sort-the-people",
+  "title": "Sort the People",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-another-array"
+  ],
+  "signature": {
+    "name": "sortPeople",
+    "params": [
+      {
+        "type": "string[]",
+        "name": "names"
+      },
+      {
+        "type": "integer[]",
+        "name": "heights"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_indexes",
+      "name": "Sort the indexes by height, tallest first, and read the names in that order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

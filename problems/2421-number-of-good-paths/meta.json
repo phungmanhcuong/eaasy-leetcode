@@ -1,0 +1,41 @@
+{
+  "id": 2421,
+  "slug": "number-of-good-paths",
+  "title": "Number of Good Paths",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "union-find",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "union-find-by-increasing-value"
+  ],
+  "signature": {
+    "name": "numberOfGoodPaths",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "vals"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_in_value_order",
+      "name": "Add nodes from the smallest value up, joining each to neighbours already added; then every group only has values up to the current one, so nodes with the current value in the same group form good paths: c nodes give c(c - 1)/2 paths, plus each node alone",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

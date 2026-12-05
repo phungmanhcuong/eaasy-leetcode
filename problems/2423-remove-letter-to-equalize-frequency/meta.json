@@ -1,0 +1,34 @@
+{
+  "id": 2423,
+  "slug": "remove-letter-to-equalize-frequency",
+  "title": "Remove Letter To Equalize Frequency",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "try-each-removal"
+  ],
+  "signature": {
+    "name": "equalFrequency",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remove_each_letter",
+      "name": "Try removing one copy of each letter; check whether all remaining letters then appear equally often",
+      "time": "O(26 * 26)",
+      "space": "O(26)"
+    }
+  ]
+}

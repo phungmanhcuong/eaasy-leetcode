@@ -1,0 +1,32 @@
+{
+  "id": 2414,
+  "slug": "length-of-the-longest-alphabetical-continuous-substring",
+  "title": "Length of the Longest Alphabetical Continuous Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "run-length"
+  ],
+  "signature": {
+    "name": "longestContinuousSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "alphabet_runs",
+      "name": "Walk the string; the run grows while each letter is the next letter of the alphabet after the one before, otherwise it starts again at 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

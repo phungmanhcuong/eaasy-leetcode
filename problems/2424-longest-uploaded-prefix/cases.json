@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "LUPrefix",
+        "upload",
+        "longest",
+        "upload",
+        "longest",
+        "upload",
+        "longest"
+      ],
+      "args": [
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [],
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ],
+        []
+      ],
+      "expected": [
+        null,
+        null,
+        0,
+        null,
+        1,
+        null,
+        3
+      ]
+    }
+  ]
+}

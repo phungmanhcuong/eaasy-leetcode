@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1854 problems solved.
+1866 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1860,3 +1860,15 @@
 | 2411 | [Smallest Subarrays With Maximum Bitwise OR](../problems/2411-smallest-subarrays-with-maximum-bitwise-or/README.md) | Medium | Going from the right, remember the nearest position of each bit; the smallest subarray starting at i must reach the farthest of those positions (for the bits that appear from i on) | local tests only |
 | 2412 | [Minimum Money Required Before Transactions](../problems/2412-minimum-money-required-before-transactions/README.md) | Hard | The worst order does every losing transaction first; you need their total loss, plus enough for the hardest next step: for a losing one its cashback (it is already counted in the loss), for a winning one its cost | local tests only |
 | 2413 | [Smallest Even Multiple](../problems/2413-smallest-even-multiple/README.md) | Easy | The smallest multiple of both 2 and n is n if n is even, otherwise 2n | local tests only |
+| 2414 | [Length of the Longest Alphabetical Continuous Substring](../problems/2414-length-of-the-longest-alphabetical-continuous-substring/README.md) | Medium | Walk the string; the run grows while each letter is the next letter of the alphabet after the one before, otherwise it starts again at 1 | local tests only |
+| 2415 | [Reverse Odd Levels of Binary Tree](../problems/2415-reverse-odd-levels-of-binary-tree/README.md) | Medium | Go through the tree level by level; on odd levels, reverse the values by swapping the first node's value with the last's, the second with the second-to-last, and so on | local tests only |
+| 2416 | [Sum of Prefix Scores of Strings](../problems/2416-sum-of-prefix-scores-of-strings/README.md) | Hard | Put every word into a trie and count, at each node, how many words pass through it; a word's score is the sum of the counts along its path | local tests only |
+| 2418 | [Sort the People](../problems/2418-sort-the-people/README.md) | Easy | Sort the indexes by height, tallest first, and read the names in that order | local tests only |
+| 2419 | [Longest Subarray With Maximum Bitwise AND](../problems/2419-longest-subarray-with-maximum-bitwise-and/README.md) | Medium | AND never gets bigger than its smallest part, so the best AND is the largest number; the answer is the longest run of that number | local tests only |
+| 2420 | [Find All Good Indices](../problems/2420-find-all-good-indices/README.md) | Medium | Count, for each index, how long the non-increasing run ending just before it is, and how long the non-decreasing run starting just after it is; an index is good when both are at least k | local tests only |
+| 2421 | [Number of Good Paths](../problems/2421-number-of-good-paths/README.md) | Hard | Add nodes from the smallest value up, joining each to neighbours already added; then every group only has values up to the current one, so nodes with the current value in the same group form good paths: c nodes give c(c - 1)/2 paths, plus each node alone | local tests only |
+| 2423 | [Remove Letter To Equalize Frequency](../problems/2423-remove-letter-to-equalize-frequency/README.md) | Easy | Try removing one copy of each letter; check whether all remaining letters then appear equally often | local tests only |
+| 2424 | [Longest Uploaded Prefix](../problems/2424-longest-uploaded-prefix/README.md) | Medium | Mark uploaded videos; keep the length of the uploaded prefix and move it forward over uploaded videos after each upload | local tests only |
+| 2425 | [Bitwise XOR of All Pairings](../problems/2425-bitwise-xor-of-all-pairings/README.md) | Medium | Each number of nums1 appears in len(nums2) pairs, and XOR cancels in pairs; so nums1 counts only if len(nums2) is odd, and nums2 only if len(nums1) is odd | local tests only |
+| 2426 | [Number of Pairs Satisfying Inequality](../problems/2426-number-of-pairs-satisfying-inequality/README.md) | Hard | Rewrite the condition as d[i] <= d[j] + diff with d = nums1 - nums2; walk j from left to right and count earlier d[i] values up to d[j] + diff with a Fenwick tree over the sorted values | local tests only |
+| 2427 | [Number of Common Factors](../problems/2427-number-of-common-factors/README.md) | Easy | A common factor of a and b is exactly a divisor of gcd(a, b); count the divisors of the gcd | local tests only |

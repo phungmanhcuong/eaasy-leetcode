@@ -1,0 +1,64 @@
+{
+  "id": 2424,
+  "slug": "longest-uploaded-prefix",
+  "title": "Longest Uploaded Prefix",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "binary-search",
+    "union-find",
+    "design",
+    "binary-indexed-tree",
+    "segment-tree",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "advancing-pointer",
+    "design"
+  ],
+  "signature": {
+    "classname": "LUPrefix",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "video"
+          }
+        ],
+        "name": "upload",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "longest"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "move_pointer",
+      "name": "Mark uploaded videos; keep the length of the uploaded prefix and move it forward over uploaded videos after each upload",
+      "time": "O(1) amortised per call",
+      "space": "O(n)"
+    }
+  ]
+}

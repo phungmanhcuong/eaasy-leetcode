@@ -1,0 +1,40 @@
+{
+  "id": 2427,
+  "slug": "number-of-common-factors",
+  "title": "Number of Common Factors",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "enumeration",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "divisors-of-the-gcd"
+  ],
+  "signature": {
+    "name": "commonFactors",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "divisors_of_gcd",
+      "name": "A common factor of a and b is exactly a divisor of gcd(a, b); count the divisors of the gcd",
+      "time": "O(sqrt(min(a, b)))",
+      "space": "O(1)"
+    }
+  ]
+}

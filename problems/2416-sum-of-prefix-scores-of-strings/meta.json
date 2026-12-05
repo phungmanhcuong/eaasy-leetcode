@@ -1,0 +1,35 @@
+{
+  "id": 2416,
+  "slug": "sum-of-prefix-scores-of-strings",
+  "title": "Sum of Prefix Scores of Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "trie",
+    "counting"
+  ],
+  "patterns": [
+    "trie-with-counts"
+  ],
+  "signature": {
+    "name": "sumPrefixScores",
+    "params": [
+      {
+        "type": "string[]",
+        "name": "words"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "counting_trie",
+      "name": "Put every word into a trie and count, at each node, how many words pass through it; a word's score is the sum of the counts along its path",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2415,
+  "slug": "reverse-odd-levels-of-binary-tree",
+  "title": "Reverse Odd Levels of Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "level-by-level"
+  ],
+  "signature": {
+    "name": "reverseOddLevels",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "swap_level_values",
+      "name": "Go through the tree level by level; on odd levels, reverse the values by swapping the first node's value with the last's, the second with the second-to-last, and so on",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

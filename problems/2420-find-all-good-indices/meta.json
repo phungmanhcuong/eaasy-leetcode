@@ -1,0 +1,38 @@
+{
+  "id": 2420,
+  "slug": "find-all-good-indices",
+  "title": "Find All Good Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-run-lengths"
+  ],
+  "signature": {
+    "name": "goodIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_both_sides",
+      "name": "Count, for each index, how long the non-increasing run ending just before it is, and how long the non-decreasing run starting just after it is; an index is good when both are at least k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2425,
+  "slug": "bitwise-xor-of-all-pairings",
+  "title": "Bitwise XOR of All Pairings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "brainteaser"
+  ],
+  "patterns": [
+    "xor-cancels-in-pairs"
+  ],
+  "signature": {
+    "name": "xorAllNums",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_of_counts",
+      "name": "Each number of nums1 appears in len(nums2) pairs, and XOR cancels in pairs; so nums1 counts only if len(nums2) is odd, and nums2 only if len(nums1) is odd",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2419,
+  "slug": "longest-subarray-with-maximum-bitwise-and",
+  "title": "Longest Subarray With Maximum Bitwise AND",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "brainteaser"
+  ],
+  "patterns": [
+    "longest-run-of-the-max"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_of_max",
+      "name": "AND never gets bigger than its smallest part, so the best AND is the largest number; the answer is the longest run of that number",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
