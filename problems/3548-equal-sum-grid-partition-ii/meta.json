@@ -1,0 +1,36 @@
+{
+  "id": 3548,
+  "slug": "equal-sum-grid-partition-ii",
+  "title": "Equal Sum Grid Partition II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-with-value-counts"
+  ],
+  "signature": {
+    "name": "canPartitionGrid",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_then_remove_one",
+      "name": "Try every horizontal cut (and every vertical one, by turning the grid); if the sums differ by d, the bigger part must lose one cell worth exactly d and stay in one piece; a part at least 2 wide and 2 tall stays in one piece after losing any cell, while a single row or column may only lose an end cell; value counts kept for the top and bottom parts answer 'is there such a cell'",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

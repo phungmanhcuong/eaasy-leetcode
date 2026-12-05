@@ -1,0 +1,40 @@
+{
+  "id": 3545,
+  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-counts"
+  ],
+  "signature": {
+    "name": "minDeletion",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "drop_rarest",
+      "name": "Count each letter; if more than k letters appear, delete all copies of the rarest ones until only k remain",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

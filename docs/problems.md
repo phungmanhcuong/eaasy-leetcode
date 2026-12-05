@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2673 problems solved.
+2681 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2679,3 +2679,11 @@
 | 3532 | [Path Existence Queries in a Graph I](../problems/3532-path-existence-queries-in-a-graph-i/README.md) | Medium | The numbers are sorted, so each connected group is a run of neighbours whose gaps are at most maxDiff; give each index its group number and compare the numbers for each query | local tests only |
 | 3533 | [Concatenated Divisibility](../problems/3533-concatenated-divisibility/README.md) | Hard | can[mask][r] = whether the numbers not in mask can follow a prefix with remainder r and end at 0 mod k; then build the answer from the left, taking the smallest number that keeps it possible | local tests only |
 | 3534 | [Path Existence Queries in a Graph II](../problems/3534-path-existence-queries-in-a-graph-ii/README.md) | Hard | Sort the nodes by value; from each one the best single step goes to the furthest node within maxDiff; build doubling tables of those steps, then for a query count the fewest steps from the smaller value to reach the bigger one | local tests only |
+| 3536 | [Maximum Product of Two Digits](../problems/3536-maximum-product-of-two-digits/README.md) | Easy | The biggest product of two digits uses the two largest digits; sort the digits and multiply the top two | local tests only |
+| 3537 | [Fill a Special Grid](../problems/3537-fill-a-special-grid/README.md) | Medium | Fill the grid recursively: split it into four quadrants and give them the number ranges in the order top-right, bottom-right, bottom-left, top-left, each filled the same way | local tests only |
+| 3541 | [Find Most Frequent Vowel and Consonant](../problems/3541-find-most-frequent-vowel-and-consonant/README.md) | Easy | Count the letters; add the largest vowel count and the largest consonant count | local tests only |
+| 3542 | [Minimum Operations to Convert All Elements to Zero](../problems/3542-minimum-operations-to-convert-all-elements-to-zero/README.md) | Medium | Keep an increasing stack of values still waiting to be cleared; a smaller number (or a 0) ends every bigger value before it; a value needs a new operation unless the same value is already on top of the stack | local tests only |
+| 3543 | [Maximum Weighted K-Edge Path](../problems/3543-maximum-weighted-k-edge-path/README.md) | Medium | For each node keep a bitset of path weights below t that end there after j edges; build step j + 1 from step j by shifting along every edge; the answer is the highest weight reachable with exactly k edges | local tests only |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](../problems/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | Easy | Count each letter; if more than k letters appear, delete all copies of the rarest ones until only k remain | local tests only |
+| 3546 | [Equal Sum Grid Partition I](../problems/3546-equal-sum-grid-partition-i/README.md) | Medium | Add up the rows from the top and the columns from the left; a cut works when the part before it holds exactly half of the total | local tests only |
+| 3548 | [Equal Sum Grid Partition II](../problems/3548-equal-sum-grid-partition-ii/README.md) | Hard | Try every horizontal cut (and every vertical one, by turning the grid); if the sums differ by d, the bigger part must lose one cell worth exactly d and stay in one piece; a part at least 2 wide and 2 tall stays in one piece after losing any cell, while a single row or column may only lose an end cell; value counts kept for the top and bottom parts answer 'is there such a cell' | local tests only |

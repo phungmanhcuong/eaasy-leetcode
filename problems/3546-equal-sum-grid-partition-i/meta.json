@@ -1,0 +1,35 @@
+{
+  "id": 3546,
+  "slug": "equal-sum-grid-partition-i",
+  "title": "Equal Sum Grid Partition I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "canPartitionGrid",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_row_and_column_sums",
+      "name": "Add up the rows from the top and the columns from the left; a cut works when the part before it holds exactly half of the total",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "example 4",
+      "args": [
+        [
+          [
+            4,
+            1,
+            8
+          ],
+          [
+            3,
+            2,
+            6
+          ]
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "middle of a row cannot go",
+      "args": [
+        [
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "expected": false
+    }
+  ]
+}

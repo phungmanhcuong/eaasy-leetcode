@@ -1,0 +1,34 @@
+{
+  "id": 3537,
+  "slug": "fill-a-special-grid",
+  "title": "Fill a Special Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "matrix"
+  ],
+  "patterns": [
+    "divide-and-conquer"
+  ],
+  "signature": {
+    "name": "specialGrid",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_quadrants",
+      "name": "Fill the grid recursively: split it into four quadrants and give them the number ranges in the order top-right, bottom-right, bottom-left, top-left, each filled the same way",
+      "time": "O(4^n)",
+      "space": "O(4^n)"
+    }
+  ]
+}

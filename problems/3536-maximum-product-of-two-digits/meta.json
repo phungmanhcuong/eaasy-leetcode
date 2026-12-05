@@ -1,0 +1,33 @@
+{
+  "id": 3536,
+  "slug": "maximum-product-of-two-digits",
+  "title": "Maximum Product of Two Digits",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-digits"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_largest_digits",
+      "name": "The biggest product of two digits uses the two largest digits; sort the digits and multiply the top two",
+      "time": "O(d log d)",
+      "space": "O(d)"
+    }
+  ]
+}

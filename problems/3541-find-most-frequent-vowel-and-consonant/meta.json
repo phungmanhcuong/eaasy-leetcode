@@ -1,0 +1,34 @@
+{
+  "id": 3541,
+  "slug": "find-most-frequent-vowel-and-consonant",
+  "title": "Find Most Frequent Vowel and Consonant",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-letters"
+  ],
+  "signature": {
+    "name": "maxFreqSum",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_vowel_best_consonant",
+      "name": "Count the letters; add the largest vowel count and the largest consonant count",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

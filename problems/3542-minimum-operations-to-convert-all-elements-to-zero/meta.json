@@ -1,0 +1,36 @@
+{
+  "id": 3542,
+  "slug": "minimum-operations-to-convert-all-elements-to-zero",
+  "title": "Minimum Operations to Convert All Elements to Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "increasing_stack",
+      "name": "Keep an increasing stack of values still waiting to be cleared; a smaller number (or a 0) ends every bigger value before it; a value needs a new operation unless the same value is already on top of the stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

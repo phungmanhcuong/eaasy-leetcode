@@ -1,0 +1,46 @@
+{
+  "id": 3543,
+  "slug": "maximum-weighted-k-edge-path",
+  "title": "Maximum Weighted K-Edge Path",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "dynamic-programming",
+    "graph"
+  ],
+  "patterns": [
+    "dp-with-bitset"
+  ],
+  "signature": {
+    "name": "maxWeight",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sums_by_steps",
+      "name": "For each node keep a bitset of path weights below t that end there after j edges; build step j + 1 from step j by shifting along every edge; the answer is the highest weight reachable with exactly k edges",
+      "time": "O(k * E * t / 64)",
+      "space": "O(n * t)"
+    }
+  ]
+}
