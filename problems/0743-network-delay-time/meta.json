@@ -1,0 +1,54 @@
+{
+  "id": 743,
+  "slug": "network-delay-time",
+  "title": "Network Delay Time",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dijkstra-with-heap",
+    "single-source-shortest-paths",
+    "bellman-ford"
+  ],
+  "signature": {
+    "name": "networkDelayTime",
+    "params": [
+      {
+        "name": "times",
+        "type": "integer[][]"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_heap",
+      "name": "Dijkstra with a priority queue; the answer is the largest shortest distance",
+      "time": "O(E log V)",
+      "space": "O(V + E)"
+    },
+    {
+      "file": "bellman_ford",
+      "name": "Bellman-Ford: relax every edge V - 1 times",
+      "time": "O(V * E)",
+      "space": "O(V)"
+    }
+  ]
+}

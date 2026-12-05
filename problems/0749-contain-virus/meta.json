@@ -1,0 +1,38 @@
+{
+  "id": 749,
+  "slug": "contain-virus",
+  "title": "Contain Virus",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "grid-simulation-by-rounds",
+    "connected-components-with-frontier",
+    "greedy-per-round-as-specified"
+  ],
+  "signature": {
+    "name": "containVirus",
+    "params": [
+      {
+        "name": "isInfected",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_rounds",
+      "name": "Each round: find the regions, wall off the one that threatens the most cells, let the others spread",
+      "time": "O((m * n)^2) worst case",
+      "space": "O(m * n)"
+    }
+  ]
+}

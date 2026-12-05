@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1s3 PSt", ["step", "steps", "stripe", "stepple"]], "expected": "steps"},
+    {"name": "example 2: ties go to the first word", "args": ["1s3 456", ["looks", "pest", "stew", "show"]], "expected": "pest"},
+    {"name": "mixed case plate", "args": ["Ah71752", ["suggest", "letter", "of", "husband", "easy", "education", "drug", "prevent", "writer", "old"]], "expected": "husband"},
+    {"name": "four letters", "args": ["OgEu755", ["enough", "these", "play", "wide", "wonder", "box", "arrive", "money", "tax", "thus"]], "expected": "enough"},
+    {"name": "six letters", "args": ["iMSlpe4", ["claim", "consumer", "student", "camera", "public", "never", "wonder", "simple", "thought", "use"]], "expected": "simple"},
+    {"name": "a letter needed twice", "args": ["aA", ["a", "aa", "aaa"]], "expected": "aa"},
+    {"name": "equal length: the earlier word", "args": ["ab", ["ba", "ab"]], "expected": "ba"},
+    {"name": "a shorter word later in the list", "args": ["s 7", ["stairs", "sun", "as"]], "expected": "as"}
+  ]
+}

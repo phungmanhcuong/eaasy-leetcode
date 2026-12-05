@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[10, 15, 20]], "expected": 15},
+    {"name": "example 2", "args": [[1, 100, 1, 1, 1, 100, 1, 1, 100, 1]], "expected": 6},
+    {"name": "two free steps", "args": [[0, 0]], "expected": 0},
+    {"name": "two steps: start on the cheaper", "args": [[5, 3]], "expected": 3},
+    {"name": "three steps", "args": [[1, 2, 3]], "expected": 2},
+    {"name": "two steps, first cheaper", "args": [[10, 15]], "expected": 10},
+    {"name": "four steps", "args": [[0, 1, 2, 2]], "expected": 2},
+    {"name": "expensive steps at both ends", "args": [[999, 1, 1, 999]], "expected": 2},
+    {"name": "all equal", "args": [[4, 4, 4, 4, 4]], "expected": 8}
+  ]
+}

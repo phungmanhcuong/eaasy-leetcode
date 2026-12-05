@@ -1,0 +1,76 @@
+{
+  "id": 745,
+  "slug": "prefix-and-suffix-search",
+  "title": "Prefix and Suffix Search",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "design",
+    "trie"
+  ],
+  "patterns": [
+    "precompute-all-prefix-suffix-pairs",
+    "wrapped-word-trie",
+    "design"
+  ],
+  "signature": {
+    "classname": "WordFilter",
+    "constructor": {
+      "params": [
+        {
+          "type": "string[]",
+          "name": "words"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "f",
+        "params": [
+          {
+            "type": "string",
+            "name": "pref"
+          },
+          {
+            "type": "string",
+            "name": "suff"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_hash_map",
+      "name": "Hash map from every (prefix, suffix) pair of every word to the largest index",
+      "time": "build O(n * L^3), query O(L)",
+      "space": "O(n * L^3)"
+    },
+    {
+      "file": "wrapped_word_trie",
+      "name": "Trie of the strings suffix + '{' + word, each node storing the largest index below it",
+      "time": "build O(n * L^2), query O(L)",
+      "space": "O(n * L^2)"
+    }
+  ]
+}

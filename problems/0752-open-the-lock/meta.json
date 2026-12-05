@@ -1,0 +1,48 @@
+{
+  "id": 752,
+  "slug": "open-the-lock",
+  "title": "Open the Lock",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "breadth-first-search",
+    "bidirectional-search"
+  ],
+  "patterns": [
+    "bfs-on-implicit-state-graph",
+    "bidirectional-bfs",
+    "shortest-path-unweighted"
+  ],
+  "signature": {
+    "name": "openLock",
+    "params": [
+      {
+        "name": "deadends",
+        "type": "string[]"
+      },
+      {
+        "name": "target",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs",
+      "name": "Breadth-first search over the 10,000 lock states, never entering a deadend",
+      "time": "O(10^4 * 8)",
+      "space": "O(10^4)"
+    },
+    {
+      "file": "bidirectional_bfs",
+      "name": "Search from both ends, always expanding the smaller frontier",
+      "time": "O(10^4 * 8) worst case, far fewer states in practice",
+      "space": "O(10^4)"
+    }
+  ]
+}

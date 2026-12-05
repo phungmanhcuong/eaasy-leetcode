@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["0201", "0101", "0102", "1212", "2002"], "0202"], "expected": 6},
+    {"name": "example 2: one turn backwards", "args": [["8888"], "0009"], "expected": 1},
+    {"name": "example 3: the target is walled in", "args": [["8887", "8889", "8878", "8898", "8788", "8988", "7888", "9888"], "8888"], "expected": -1},
+    {"name": "the start is a deadend", "args": [["0000"], "8888"], "expected": -1},
+    {"name": "the target is the start", "args": [["1111"], "0000"], "expected": 0},
+    {"name": "the start is walled in", "args": [["1000", "9000", "0100", "0900", "0010", "0090", "0001", "0009"], "1111"], "expected": -1},
+    {"name": "a detour around one deadend", "args": [["0001"], "0002"], "expected": 4},
+    {"name": "the farthest state", "args": [["9999"], "5555"], "expected": 20},
+    {"name": "wrap-around is shorter", "args": [["1234"], "9999"], "expected": 4}
+  ]
+}

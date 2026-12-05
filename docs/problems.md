@@ -2,7 +2,7 @@
 
 # Problems by number
 
-561 problems solved.
+571 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -567,3 +567,13 @@
 | 736 | [Parse Lisp Expression](../problems/0736-parse-lisp-expression/README.md) | Hard | Tokenise, then evaluate recursively with a stack of scopes for let-bindings | local tests only |
 | 738 | [Monotone Increasing Digits](../problems/0738-monotone-increasing-digits/README.md) | Medium | Scan from the right: at every descent decrement the left digit and turn everything after it into 9; Build left to right: the largest digit whose repetition to the end still fits under n | local tests only |
 | 739 | [Daily Temperatures](../problems/0739-daily-temperatures/README.md) | Medium | Stack of days still waiting for a warmer day; a warmer day resolves them; Fill the answers from the right, jumping along the answers already known | local tests only |
+| 740 | [Delete and Earn](../problems/0740-delete-and-earn/README.md) | Medium | Total the points per value, then House Robber over the values 0..max; House Robber over the sorted distinct values; only values that differ by exactly 1 conflict | local tests only |
+| 741 | [Cherry Pickup](../problems/0741-cherry-pickup/README.md) | Hard | Two walkers go from the start together; DP over (step, row of walker 1, row of walker 2); The same recurrence top-down from the start | local tests only |
+| 743 | [Network Delay Time](../problems/0743-network-delay-time/README.md) | Medium | Dijkstra with a priority queue; the answer is the largest shortest distance; Bellman-Ford: relax every edge V - 1 times | local tests only |
+| 744 | [Find Smallest Letter Greater Than Target](../problems/0744-find-smallest-letter-greater-than-target/README.md) | Easy | Binary search for the first letter greater than the target; wrap to the first letter if there is none; Scan for the first greater letter | local tests only |
+| 745 | [Prefix and Suffix Search](../problems/0745-prefix-and-suffix-search/README.md) | Hard | Hash map from every (prefix, suffix) pair of every word to the largest index; Trie of the strings suffix + '{' + word, each node storing the largest index below it | local tests only |
+| 746 | [Min Cost Climbing Stairs](../problems/0746-min-cost-climbing-stairs/README.md) | Easy | DP on the cost to stand on each step, keeping the last two values; Top-down: cheapest way to reach the top from a step | local tests only |
+| 747 | [Largest Number At Least Twice of Others](../problems/0747-largest-number-at-least-twice-of-others/README.md) | Easy | One pass tracking the largest and the second largest value; Find the maximum, then check every other element against it | local tests only |
+| 748 | [Shortest Completing Word](../problems/0748-shortest-completing-word/README.md) | Easy | Count the plate's letters; keep the first shortest word whose counts cover them; Stable sort of the words by length; return the first one that covers the plate | local tests only |
+| 749 | [Contain Virus](../problems/0749-contain-virus/README.md) | Hard | Each round: find the regions, wall off the one that threatens the most cells, let the others spread | local tests only |
+| 752 | [Open the Lock](../problems/0752-open-the-lock/README.md) | Medium | Breadth-first search over the 10,000 lock states, never entering a deadend; Search from both ends, always expanding the smaller frontier | local tests only |

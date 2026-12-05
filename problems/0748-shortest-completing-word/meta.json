@@ -1,0 +1,46 @@
+{
+  "id": 748,
+  "slug": "shortest-completing-word",
+  "title": "Shortest Completing Word",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "letter-count-containment",
+    "frequency-vector",
+    "first-minimum-by-length"
+  ],
+  "signature": {
+    "name": "shortestCompletingWord",
+    "params": [
+      {
+        "name": "licensePlate",
+        "type": "string"
+      },
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_scan",
+      "name": "Count the plate's letters; keep the first shortest word whose counts cover them",
+      "time": "O(total letters)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sort_by_length",
+      "name": "Stable sort of the words by length; return the first one that covers the plate",
+      "time": "O(n log n + total letters)",
+      "space": "O(n)"
+    }
+  ]
+}

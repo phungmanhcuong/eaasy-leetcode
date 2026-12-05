@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 1, -1], [1, 0, -1], [1, 1, 1]]], "expected": 5},
+    {"name": "example 2: the corner cannot be reached", "args": [[[1, 1, -1], [1, -1, 1], [-1, 1, 1]]], "expected": 0},
+    {"name": "one cell with a cherry", "args": [[[1]]], "expected": 1},
+    {"name": "one empty cell", "args": [[[0]]], "expected": 0},
+    {"name": "full three by three", "args": [[[1, 1, 1], [1, 1, 1], [1, 1, 1]]], "expected": 8},
+    {"name": "greedy on the first trip is not optimal", "args": [[[1, 1, 1, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 1], [1, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 1, 1, 1]]], "expected": 15},
+    {"name": "two by two with a thorn", "args": [[[1, -1], [1, 1]]], "expected": 3},
+    {"name": "two by two, full", "args": [[[1, 1], [1, 1]]], "expected": 4},
+    {"name": "cherries on both sides", "args": [[[0, 1, 0], [1, 0, 1], [0, 1, 0]]], "expected": 4}
+  ]
+}

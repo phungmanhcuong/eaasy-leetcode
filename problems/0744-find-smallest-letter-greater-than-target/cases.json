@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["c", "f", "j"], "a"], "expected": "c"},
+    {"name": "example 2: the target is in the list", "args": [["c", "f", "j"], "c"], "expected": "f"},
+    {"name": "example 3: nothing greater, wrap around", "args": [["x", "x", "y", "y"], "z"], "expected": "x"},
+    {"name": "target equal to the last letter", "args": [["c", "f", "j"], "j"], "expected": "c"},
+    {"name": "between two letters", "args": [["c", "f", "j"], "d"], "expected": "f"},
+    {"name": "only the last letter is greater", "args": [["c", "f", "j"], "g"], "expected": "j"},
+    {"name": "two letters, wrap", "args": [["a", "b"], "z"], "expected": "a"},
+    {"name": "duplicates of the target", "args": [["e", "e", "e", "k", "q", "q"], "e"], "expected": "k"},
+    {"name": "duplicates of the answer", "args": [["a", "c", "c", "c"], "b"], "expected": "c"}
+  ]
+}

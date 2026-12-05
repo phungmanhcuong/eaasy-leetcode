@@ -1,0 +1,42 @@
+{
+  "id": 741,
+  "slug": "cherry-pickup",
+  "title": "Cherry Pickup",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "two-walkers-simultaneous-dp",
+    "state-by-step-count",
+    "grid-path-dp"
+  ],
+  "signature": {
+    "name": "cherryPickup",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_walkers_bottom_up",
+      "name": "Two walkers go from the start together; DP over (step, row of walker 1, row of walker 2)",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "two_walkers_memo",
+      "name": "The same recurrence top-down from the start",
+      "time": "O(n^3)",
+      "space": "O(n^3)"
+    }
+  ]
+}

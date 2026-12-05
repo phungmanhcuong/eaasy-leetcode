@@ -1,0 +1,41 @@
+{
+  "id": 746,
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp",
+    "fibonacci-like-recurrence",
+    "rolling-variables"
+  ],
+  "signature": {
+    "name": "minCostClimbingStairs",
+    "params": [
+      {
+        "name": "cost",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_variables",
+      "name": "DP on the cost to stand on each step, keeping the last two values",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Top-down: cheapest way to reach the top from a step",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

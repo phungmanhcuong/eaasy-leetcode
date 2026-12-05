@@ -1,0 +1,42 @@
+{
+  "id": 740,
+  "slug": "delete-and-earn",
+  "title": "Delete and Earn",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "reduce-to-house-robber",
+    "bucket-by-value",
+    "linear-dp-take-or-skip"
+  ],
+  "signature": {
+    "name": "deleteAndEarn",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bucket_house_robber",
+      "name": "Total the points per value, then House Robber over the values 0..max",
+      "time": "O(n + max)",
+      "space": "O(max)"
+    },
+    {
+      "file": "sorted_distinct_values",
+      "name": "House Robber over the sorted distinct values; only values that differ by exactly 1 conflict",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

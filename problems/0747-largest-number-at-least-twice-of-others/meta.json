@@ -1,0 +1,40 @@
+{
+  "id": 747,
+  "slug": "largest-number-at-least-twice-of-others",
+  "title": "Largest Number At Least Twice of Others",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "single-pass-top-two",
+    "max-and-second-max"
+  ],
+  "signature": {
+    "name": "dominantIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_and_second",
+      "name": "One pass tracking the largest and the second largest value",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "max_then_verify",
+      "name": "Find the maximum, then check every other element against it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

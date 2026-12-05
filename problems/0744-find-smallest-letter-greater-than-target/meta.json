@@ -1,0 +1,44 @@
+{
+  "id": 744,
+  "slug": "find-smallest-letter-greater-than-target",
+  "title": "Find Smallest Letter Greater Than Target",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-upper-bound",
+    "wrap-around-result"
+  ],
+  "signature": {
+    "name": "nextGreatestLetter",
+    "params": [
+      {
+        "name": "letters",
+        "type": "character[]"
+      },
+      {
+        "name": "target",
+        "type": "character"
+      }
+    ],
+    "return": {
+      "type": "character"
+    }
+  },
+  "approaches": [
+    {
+      "file": "upper_bound",
+      "name": "Binary search for the first letter greater than the target; wrap to the first letter if there is none",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "linear_scan",
+      "name": "Scan for the first greater letter",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
