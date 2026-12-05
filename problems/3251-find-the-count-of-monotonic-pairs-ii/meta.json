@@ -1,0 +1,36 @@
+{
+  "id": 3251,
+  "slug": "find-the-count-of-monotonic-pairs-ii",
+  "title": "Find the Count of Monotonic Pairs II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "combinatorics",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "countOfPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_dp",
+      "name": "Same DP as 3250 (values up to 1000): ways[v] for arr1[i] = v, built from a prefix sum of the previous row",
+      "time": "O(n * V)",
+      "space": "O(V)"
+    }
+  ]
+}

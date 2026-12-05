@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2444 problems solved.
+2454 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2450,3 +2450,13 @@
 | 3242 | [Design Neighbor Sum Service](../problems/3242-design-neighbor-sum-service/README.md) | Easy | Values are all different, so remember where each value sits; each question then adds up the 4 side neighbours or the 4 diagonal neighbours that are inside the grid | local tests only |
 | 3243 | [Shortest Distance After Road Addition Queries I](../problems/3243-shortest-distance-after-road-addition-queries-i/README.md) | Medium | The graph is small, so after adding each new road run a BFS from city 0 and record the distance to city n - 1 | local tests only |
 | 3244 | [Shortest Distance After Road Addition Queries II](../problems/3244-shortest-distance-after-road-addition-queries-ii/README.md) | Hard | New roads never cross, so the shortest route is a chain of jumps; keep next[i] for the cities still on that chain; a new road u -> v removes every city strictly between u and v from the chain (each city is removed once), unless u is already skipped | local tests only |
+| 3245 | [Alternating Groups III](../problems/3245-alternating-groups-iii/README.md) | Hard | Mark the 'breaks' (two neighbours with the same colour); the circle splits into alternating runs between breaks, and a run of length L holds L - size + 1 groups; keep the breaks in a sorted set and the run lengths in two Fenwick trees (how many runs, and their total length) so each question and each repaint is fast | local tests only |
+| 3248 | [Snake in Matrix](../problems/3248-snake-in-matrix/README.md) | Easy | Track the row and column, move one step per command, and return row * n + column | local tests only |
+| 3249 | [Count the Number of Good Nodes](../problems/3249-count-the-number-of-good-nodes/README.md) | Medium | Compute every subtree's size from the leaves up; a node is good when all its children have the same subtree size (a leaf is always good) | local tests only |
+| 3250 | [Find the Count of Monotonic Pairs I](../problems/3250-find-the-count-of-monotonic-pairs-i/README.md) | Hard | ways[v] = ways to fill up to index i with arr1[i] = v; the previous value u must satisfy u <= v (arr1 grows) and u <= v - (nums[i] - nums[i-1]) (arr2 shrinks); that is a prefix of u, so prefix sums make each step fast | local tests only |
+| 3251 | [Find the Count of Monotonic Pairs II](../problems/3251-find-the-count-of-monotonic-pairs-ii/README.md) | Hard | Same DP as 3250 (values up to 1000): ways[v] for arr1[i] = v, built from a prefix sum of the previous row | local tests only |
+| 3254 | [Find the Power of K-Size Subarrays I](../problems/3254-find-the-power-of-k-size-subarrays-i/README.md) | Medium | A window is consecutive and sorted exactly when every step inside it is +1; keep the length of the current +1 run, and a window ending at i has power nums[i] if that run covers it | local tests only |
+| 3255 | [Find the Power of K-Size Subarrays II](../problems/3255-find-the-power-of-k-size-subarrays-ii/README.md) | Medium | Same as 3254: keep the length of the +1 run ending at each index; a window qualifies when the run covers it | local tests only |
+| 3256 | [Maximum Value Sum by Placing Three Rooks I](../problems/3256-maximum-value-sum-by-placing-three-rooks-i/README.md) | Hard | Only the 3 best cells of each row can be used, and of those only the 3 best of each column (otherwise a better unblocked cell exists); sort what is left; the best triple uses one of the first few cells, so a short search with early stops finds it | local tests only |
+| 3257 | [Maximum Value Sum by Placing Three Rooks II](../problems/3257-maximum-value-sum-by-placing-three-rooks-ii/README.md) | Hard | Same as 3256: keep the 3 best cells of each row, then the 3 best of each column, sort, and search the first few candidates | local tests only |
+| 3258 | [Count Substrings That Satisfy K-Constraint I](../problems/3258-count-substrings-that-satisfy-k-constraint-i/README.md) | Easy | If a substring satisfies the rule, so does every shorter one inside it; for each end, move the start right while both counts are above k, then every start from there works | local tests only |

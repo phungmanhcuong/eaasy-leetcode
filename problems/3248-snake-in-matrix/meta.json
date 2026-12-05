@@ -1,0 +1,38 @@
+{
+  "id": 3248,
+  "slug": "snake-in-matrix",
+  "title": "Snake in Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "finalPositionOfSnake",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "list<string>",
+        "name": "commands"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "follow_commands",
+      "name": "Track the row and column, move one step per command, and return row * n + column",
+      "time": "O(c)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 3255,
+  "slug": "find-the-power-of-k-size-subarrays-ii",
+  "title": "Find the Power of K-Size Subarrays II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "run-of-plus-one-steps"
+  ],
+  "signature": {
+    "name": "resultsArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "step_run",
+      "name": "Same as 3254: keep the length of the +1 run ending at each index; a window qualifies when the run covers it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

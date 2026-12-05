@@ -1,0 +1,35 @@
+{
+  "id": 3257,
+  "slug": "maximum-value-sum-by-placing-three-rooks-ii",
+  "title": "Maximum Value Sum by Placing Three Rooks II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix",
+    "enumeration"
+  ],
+  "patterns": [
+    "keep-top-candidates"
+  ],
+  "signature": {
+    "name": "maximumValueSum",
+    "params": [
+      {
+        "name": "board",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_candidates",
+      "name": "Same as 3256: keep the 3 best cells of each row, then the 3 best of each column, sort, and search the first few candidates",
+      "time": "O(m * n * log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

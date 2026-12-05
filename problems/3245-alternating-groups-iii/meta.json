@@ -1,0 +1,38 @@
+{
+  "id": 3245,
+  "slug": "alternating-groups-iii",
+  "title": "Alternating Groups III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-indexed-tree",
+    "ordered-set"
+  ],
+  "patterns": [
+    "breaks-and-fenwick-over-lengths"
+  ],
+  "signature": {
+    "name": "numberOfAlternatingGroups",
+    "params": [
+      {
+        "name": "colors",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "break_points",
+      "name": "Mark the 'breaks' (two neighbours with the same colour); the circle splits into alternating runs between breaks, and a run of length L holds L - size + 1 groups; keep the breaks in a sorted set and the run lengths in two Fenwick trees (how many runs, and their total length) so each question and each repaint is fast",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

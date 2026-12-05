@@ -1,0 +1,33 @@
+{
+  "id": 3249,
+  "slug": "count-the-number-of-good-nodes",
+  "title": "Count the Number of Good Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "subtree-sizes"
+  ],
+  "signature": {
+    "name": "countGoodNodes",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "equal_children",
+      "name": "Compute every subtree's size from the leaves up; a node is good when all its children have the same subtree size (a leaf is always good)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
