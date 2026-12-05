@@ -1,0 +1,36 @@
+{
+  "id": 2798,
+  "slug": "number-of-employees-who-met-the-target",
+  "title": "Number of Employees Who Met the Target",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "count"
+  ],
+  "signature": {
+    "name": "numberOfEmployeesWhoMetTarget",
+    "params": [
+      {
+        "name": "hours",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_met",
+      "name": "Count the employees whose hours are at least the target",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

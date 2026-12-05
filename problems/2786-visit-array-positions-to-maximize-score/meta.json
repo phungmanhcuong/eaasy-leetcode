@@ -1,0 +1,37 @@
+{
+  "id": 2786,
+  "slug": "visit-array-positions-to-maximize-score",
+  "title": "Visit Array Positions to Maximize Score",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-by-parity"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_by_parity",
+      "name": "Keep the best score of a path that ends on an even number and one that ends on an odd number; each new number extends the same-parity best for free or the other one paying x",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

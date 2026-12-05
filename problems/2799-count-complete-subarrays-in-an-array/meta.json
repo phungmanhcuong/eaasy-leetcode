@@ -1,0 +1,34 @@
+{
+  "id": 2799,
+  "slug": "count-complete-subarrays-in-an-array",
+  "title": "Count Complete Subarrays in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-count-starts"
+  ],
+  "signature": {
+    "name": "countCompleteSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_window",
+      "name": "For each right end, shrink the left end while the window still has every distinct value; then every start before the left end gives a complete subarray",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

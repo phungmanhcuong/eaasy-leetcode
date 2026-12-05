@@ -1,0 +1,36 @@
+{
+  "id": 2790,
+  "slug": "maximum-number-of-groups-with-increasing-length",
+  "title": "Maximum Number of Groups With Increasing Length",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-running-total"
+  ],
+  "signature": {
+    "name": "maxIncreasingGroups",
+    "params": [
+      {
+        "name": "usageLimits",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_total",
+      "name": "Sort the limits; k groups of sizes 1..k need k(k+1)/2 numbers in total and enough distinct numbers; add the limits from small to large and grow k whenever the running total reaches (k + 1)(k + 2) / 2",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

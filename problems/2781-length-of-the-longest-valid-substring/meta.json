@@ -1,0 +1,39 @@
+{
+  "id": 2781,
+  "slug": "length-of-the-longest-valid-substring",
+  "title": "Length of the Longest Valid Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-short-patterns"
+  ],
+  "signature": {
+    "name": "longestValidSubstring",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      },
+      {
+        "type": "list<string>",
+        "name": "forbidden"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_short_endings",
+      "name": "Forbidden words have at most 10 letters; for each right end, check the substrings ending there of length 1 to 10, and move the left end past any forbidden one",
+      "time": "O(n * 10^2)",
+      "space": "O(F)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2780,
+  "slug": "minimum-index-of-a-valid-split",
+  "title": "Minimum Index of a Valid Split",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "prefix-counts"
+  ],
+  "signature": {
+    "name": "minimumIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_right_counts",
+      "name": "Only the overall dominant value can be dominant on both sides; walk the split point, counting it on the left, and return the first split where it is more than half of both parts",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

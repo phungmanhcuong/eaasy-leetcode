@@ -1,0 +1,34 @@
+{
+  "id": 2784,
+  "slug": "check-if-array-is-good",
+  "title": "Check if Array is Good",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "counting"
+  ],
+  "signature": {
+    "name": "isGood",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_values",
+      "name": "With n = length - 1, the array must hold 1 to n - 1 once each and n twice; count the values and check",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

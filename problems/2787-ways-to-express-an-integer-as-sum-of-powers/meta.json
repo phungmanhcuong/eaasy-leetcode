@@ -1,0 +1,36 @@
+{
+  "id": 2787,
+  "slug": "ways-to-express-an-integer-as-sum-of-powers",
+  "title": "Ways to Express an Integer as Sum of Powers",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "0-1-knapsack-count"
+  ],
+  "signature": {
+    "name": "numberOfWays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_knapsack",
+      "name": "The usable pieces are 1^x, 2^x, ... up to n, each at most once; count the ways to reach each sum with a 0/1 knapsack, going from high sums to low",
+      "time": "O(n * n^(1/x))",
+      "space": "O(n)"
+    }
+  ]
+}

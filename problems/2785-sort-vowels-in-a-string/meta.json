@@ -1,0 +1,33 @@
+{
+  "id": 2785,
+  "slug": "sort-vowels-in-a-string",
+  "title": "Sort Vowels in a String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-a-subset-in-place"
+  ],
+  "signature": {
+    "name": "sortVowels",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_vowels",
+      "name": "Take the vowels out, sort them by character code, and put them back into the vowel positions in order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

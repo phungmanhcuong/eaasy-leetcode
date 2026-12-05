@@ -1,0 +1,33 @@
+{
+  "id": 2778,
+  "slug": "sum-of-squares-of-special-elements",
+  "title": "Sum of Squares of Special Elements ",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "divisors"
+  ],
+  "signature": {
+    "name": "sumOfSquares",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "divisor_indexes",
+      "name": "Add the squares of the numbers at the 1-based indexes that divide n",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

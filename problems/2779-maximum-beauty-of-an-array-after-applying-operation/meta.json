@@ -1,0 +1,39 @@
+{
+  "id": 2779,
+  "slug": "maximum-beauty-of-an-array-after-applying-operation",
+  "title": "Maximum Beauty of an Array After Applying Operation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-sliding-window"
+  ],
+  "signature": {
+    "name": "maximumBeauty",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_window",
+      "name": "Two numbers can be made equal when they differ by at most 2k; sort, and find the widest window where the largest minus the smallest is at most 2k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

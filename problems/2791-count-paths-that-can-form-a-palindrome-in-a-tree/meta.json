@@ -1,0 +1,39 @@
+{
+  "id": 2791,
+  "slug": "count-paths-that-can-form-a-palindrome-in-a-tree",
+  "title": "Count Paths That Can Form a Palindrome in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "bit-manipulation",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "xor-masks-from-root"
+  ],
+  "signature": {
+    "name": "countPalindromePaths",
+    "params": [
+      {
+        "name": "parent",
+        "type": "list<integer>"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "root_masks",
+      "name": "Give each node a 26-bit mask: the parity of each letter on its path from the root; a path u-v can be rearranged into a palindrome when mask[u] XOR mask[v] has at most one bit; count earlier nodes with the same mask or one bit off",
+      "time": "O(n * 26)",
+      "space": "O(n)"
+    }
+  ]
+}

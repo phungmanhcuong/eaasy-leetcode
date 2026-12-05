@@ -1,0 +1,33 @@
+{
+  "id": 2789,
+  "slug": "largest-element-in-an-array-after-merge-operations",
+  "title": "Largest Element in an Array after Merge Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-from-the-right"
+  ],
+  "signature": {
+    "name": "maxArrayValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_from_right",
+      "name": "Walk from the right, keeping the current merged value; a number not bigger than it is merged into it; a bigger one starts a new value; return the largest value seen",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

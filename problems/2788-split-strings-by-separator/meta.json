@@ -1,0 +1,37 @@
+{
+  "id": 2788,
+  "slug": "split-strings-by-separator",
+  "title": "Split Strings by Separator",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "string-split"
+  ],
+  "signature": {
+    "name": "splitWordsBySeparator",
+    "params": [
+      {
+        "name": "words",
+        "type": "list<string>"
+      },
+      {
+        "type": "character",
+        "name": "separator"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_each",
+      "name": "Split each word at the separator character and keep the non-empty pieces, in order",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

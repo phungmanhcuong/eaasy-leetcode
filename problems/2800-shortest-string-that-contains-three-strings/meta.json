@@ -1,0 +1,43 @@
+{
+  "id": 2800,
+  "slug": "shortest-string-that-contains-three-strings",
+  "title": "Shortest String That Contains Three Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-all-orders-with-overlap"
+  ],
+  "signature": {
+    "name": "minimumString",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "b"
+      },
+      {
+        "type": "string",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "string"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "six_orders",
+      "name": "Try all 6 orders of the three strings; join them one by one, skipping a string already inside and otherwise overlapping as much as possible; keep the shortest result, then the alphabetically smallest",
+      "time": "O(6 * L^2)",
+      "space": "O(L)"
+    }
+  ]
+}
