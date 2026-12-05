@@ -1,0 +1,34 @@
+{
+  "id": 1436,
+  "slug": "destination-city",
+  "title": "Destination City",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "out-degree-zero"
+  ],
+  "signature": {
+    "name": "destCity",
+    "params": [
+      {
+        "name": "paths",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "city_without_exit",
+      "name": "The destination is the only city that never appears as the start of a path",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

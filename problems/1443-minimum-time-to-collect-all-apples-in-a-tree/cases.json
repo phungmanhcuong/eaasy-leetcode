@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [7, [[0, 1], [0, 2], [1, 4], [1, 5], [2, 3], [2, 6]], [false, false, true, false, true, true, false]], "expected": 8},
+    {"name": "example 2", "args": [7, [[0, 1], [0, 2], [1, 4], [1, 5], [2, 3], [2, 6]], [false, false, true, false, false, true, false]], "expected": 6},
+    {"name": "example 3", "args": [7, [[0, 1], [0, 2], [1, 4], [1, 5], [2, 3], [2, 6]], [false, false, false, false, false, false, false]], "expected": 0},
+    {"name": "edges given child first", "args": [4, [[0, 2], [0, 3], [1, 2]], [false, true, false, false]], "expected": 4},
+    {"name": "apple only at the root", "args": [2, [[0, 1]], [true, false]], "expected": 0}
+  ]
+}

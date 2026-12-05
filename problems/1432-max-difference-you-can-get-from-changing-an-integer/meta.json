@@ -1,0 +1,33 @@
+{
+  "id": 1432,
+  "slug": "max-difference-you-can-get-from-changing-an-integer",
+  "title": "Max Difference You Can Get From Changing an Integer",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-digit-replacement"
+  ],
+  "signature": {
+    "name": "maxDiff",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_and_worst_digit",
+      "name": "Largest: turn the first digit that is not 9 into 9 everywhere. Smallest: if the first digit is not 1 turn it into 1; otherwise turn the first later digit that is not 0 or 1 into 0",
+      "time": "O(digits)",
+      "space": "O(digits)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 1442,
+  "slug": "count-triplets-that-can-form-two-arrays-of-equal-xor",
+  "title": "Count Triplets That Can Form Two Arrays of Equal XOR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-xor-equal-pairs"
+  ],
+  "signature": {
+    "name": "countTriplets",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "equal_prefix_xor",
+      "name": "a == b exactly when the XOR of arr[i..k] is 0, i.e. prefix[i] == prefix[k+1]; every such pair gives k - i choices of j",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "all_pairs",
+      "name": "Try every (i, k) with XOR 0 over arr[i..k]; add k - i",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

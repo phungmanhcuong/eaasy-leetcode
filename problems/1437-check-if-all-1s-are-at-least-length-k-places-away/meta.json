@@ -1,0 +1,36 @@
+{
+  "id": 1437,
+  "slug": "check-if-all-1s-are-at-least-length-k-places-away",
+  "title": "Check If All 1's Are at Least Length K Places Away",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "distance-to-the-previous-one"
+  ],
+  "signature": {
+    "name": "kLengthApart",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_one_position",
+      "name": "Remember where the last 1 was; each new 1 must be more than k positions after it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

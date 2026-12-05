@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [555], "expected": 888},
+    {"name": "example 2", "args": [9], "expected": 8},
+    {"name": "leading 1, change a later digit to 0", "args": [123456], "expected": 820000},
+    {"name": "no leading zero allowed", "args": [10000], "expected": 80000},
+    {"name": "already all nines", "args": [9999], "expected": 8888},
+    {"name": "ones and zeros only", "args": [1101057], "expected": 8808050},
+    {"name": "a repeated digit", "args": [9288], "expected": 8700}
+  ]
+}

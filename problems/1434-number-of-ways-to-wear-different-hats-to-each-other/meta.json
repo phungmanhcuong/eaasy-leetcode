@@ -1,0 +1,38 @@
+{
+  "id": 1434,
+  "slug": "number-of-ways-to-wear-different-hats-to-each-other",
+  "title": "Number of Ways to Wear Different Hats to Each Other",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask",
+    "bipartite-graph",
+    "matching-graph",
+    "perfect-matching"
+  ],
+  "patterns": [
+    "bitmask-dp-over-the-smaller-side"
+  ],
+  "signature": {
+    "name": "numberWays",
+    "params": [
+      {
+        "name": "hats",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hats_then_people_mask",
+      "name": "Go hat by hat (40), keeping a bitmask of which people (at most 10) already have a hat; each hat is skipped or given to one person who likes it",
+      "time": "O(40 * 2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

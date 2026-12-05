@@ -1,0 +1,41 @@
+{
+  "id": 1444,
+  "slug": "number-of-ways-of-cutting-a-pizza",
+  "title": "Number of Ways of Cutting a Pizza",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-over-remaining-piece-and-cuts",
+    "2d-suffix-counts"
+  ],
+  "signature": {
+    "name": "ways",
+    "params": [
+      {
+        "name": "pizza",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_cut_remaining",
+      "name": "The remaining piece is always the bottom-right part from (r, c); ways[k][r][c] tries every cut whose cut-off part has an apple, using 2D suffix counts",
+      "time": "O(k * rows * cols * (rows + cols))",
+      "space": "O(k * rows * cols)"
+    }
+  ]
+}

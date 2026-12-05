@@ -1,0 +1,41 @@
+{
+  "id": 1438,
+  "slug": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+  "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "ordered-set",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "sliding-window-with-min-and-max-deques"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_deques",
+      "name": "Grow a window; a decreasing deque gives its maximum and an increasing deque gives its minimum; shrink from the left while max - min > limit",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

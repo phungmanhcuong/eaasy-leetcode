@@ -1,0 +1,54 @@
+{
+  "id": 1431,
+  "slug": "kids-with-the-greatest-number-of-candies",
+  "title": "Kids With the Greatest Number of Candies",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "compare-with-the-maximum"
+  ],
+  "signature": {
+    "name": "kidsWithCandies",
+    "params": [
+      {
+        "name": "candies",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "extraCandies"
+      }
+    ],
+    "return": {
+      "type": "list<boolean>"
+    },
+    "manual": false,
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "c",
+      "csharp",
+      "javascript",
+      "ruby",
+      "swift",
+      "golang",
+      "python3",
+      "scala",
+      "kotlin",
+      "rust",
+      "php",
+      "typescript"
+    ]
+  },
+  "approaches": [
+    {
+      "file": "compare_to_max",
+      "name": "Find the current maximum; a kid can reach it if their candies plus the extra are at least that maximum",
+      "time": "O(n)",
+      "space": "O(n) for the output"
+    }
+  ]
+}

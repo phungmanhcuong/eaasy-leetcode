@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1099 problems solved.
+1111 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1105,3 +1105,15 @@
 | 1423 | [Maximum Points You Can Obtain from Cards](../problems/1423-maximum-points-you-can-obtain-from-cards/README.md) | Medium | Taking k cards from the two ends = leaving a block of n - k in the middle; slide over how many come from the left | local tests only |
 | 1424 | [Diagonal Traverse II](../problems/1424-diagonal-traverse-ii/README.md) | Medium | Elements on one diagonal share row + col; walk the rows from bottom to top and append each element to its diagonal's bucket | local tests only |
 | 1425 | [Constrained Subsequence Sum](../problems/1425-constrained-subsequence-sum/README.md) | Hard | best[i] = nums[i] + max(0, best of the previous k positions); a decreasing deque gives that maximum in O(1) | local tests only |
+| 1431 | [Kids With the Greatest Number of Candies](../problems/1431-kids-with-the-greatest-number-of-candies/README.md) | Easy | Find the current maximum; a kid can reach it if their candies plus the extra are at least that maximum | local tests only |
+| 1432 | [Max Difference You Can Get From Changing an Integer](../problems/1432-max-difference-you-can-get-from-changing-an-integer/README.md) | Medium | Largest: turn the first digit that is not 9 into 9 everywhere. Smallest: if the first digit is not 1 turn it into 1; otherwise turn the first later digit that is not 0 or 1 into 0 | local tests only |
+| 1433 | [Check If a String Can Break Another String](../problems/1433-check-if-a-string-can-break-another-string/README.md) | Medium | Sort both strings; one can break the other iff it is at least as large at every position | local tests only |
+| 1434 | [Number of Ways to Wear Different Hats to Each Other](../problems/1434-number-of-ways-to-wear-different-hats-to-each-other/README.md) | Hard | Go hat by hat (40), keeping a bitmask of which people (at most 10) already have a hat; each hat is skipped or given to one person who likes it | local tests only |
+| 1436 | [Destination City](../problems/1436-destination-city/README.md) | Easy | The destination is the only city that never appears as the start of a path | local tests only |
+| 1437 | [Check If All 1's Are at Least Length K Places Away](../problems/1437-check-if-all-1s-are-at-least-length-k-places-away/README.md) | Easy | Remember where the last 1 was; each new 1 must be more than k positions after it | local tests only |
+| 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](../problems/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/README.md) | Medium | Grow a window; a decreasing deque gives its maximum and an increasing deque gives its minimum; shrink from the left while max - min > limit | local tests only |
+| 1439 | [Find the Kth Smallest Sum of a Matrix With Sorted Rows](../problems/1439-find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows/README.md) | Hard | Keep the k smallest sums of the rows seen so far; combine them with each new row and keep the k smallest again | local tests only |
+| 1441 | [Build an Array With Stack Operations](../problems/1441-build-an-array-with-stack-operations/README.md) | Medium | Read 1, 2, 3, …: push every number; if it is not in the target, pop it right away; stop after the last target number | local tests only |
+| 1442 | [Count Triplets That Can Form Two Arrays of Equal XOR](../problems/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/README.md) | Medium | a == b exactly when the XOR of arr[i..k] is 0, i.e. prefix[i] == prefix[k+1]; every such pair gives k - i choices of j; Try every (i, k) with XOR 0 over arr[i..k]; add k - i | local tests only |
+| 1443 | [Minimum Time to Collect All Apples in a Tree](../problems/1443-minimum-time-to-collect-all-apples-in-a-tree/README.md) | Medium | An edge must be walked (twice) iff the subtree below it holds an apple; count those edges with a post-order pass | local tests only |
+| 1444 | [Number of Ways of Cutting a Pizza](../problems/1444-number-of-ways-of-cutting-a-pizza/README.md) | Hard | The remaining piece is always the bottom-right part from (r, c); ways[k][r][c] tries every cut whose cut-off part has an apple, using 2D suffix counts | local tests only |

@@ -1,0 +1,44 @@
+{
+  "id": 1443,
+  "slug": "minimum-time-to-collect-all-apples-in-a-tree",
+  "title": "Minimum Time to Collect All Apples in a Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-dp-keep-needed-edges"
+  ],
+  "signature": {
+    "name": "minTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "list<boolean>",
+        "name": "hasApple"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "needed_edges",
+      "name": "An edge must be walked (twice) iff the subtree below it holds an apple; count those edges with a post-order pass",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1433,
+  "slug": "check-if-a-string-can-break-another-string",
+  "title": "Check If a String Can Break Another String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-both-and-compare-positions"
+  ],
+  "signature": {
+    "name": "checkIfCanBreak",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_compare",
+      "name": "Sort both strings; one can break the other iff it is at least as large at every position",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

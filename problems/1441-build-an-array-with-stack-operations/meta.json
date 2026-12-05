@@ -1,0 +1,38 @@
+{
+  "id": 1441,
+  "slug": "build-an-array-with-stack-operations",
+  "title": "Build an Array With Stack Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-push-and-pop"
+  ],
+  "signature": {
+    "name": "buildArray",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "push_pop_extra",
+      "name": "Read 1, 2, 3, …: push every number; if it is not in the target, pop it right away; stop after the last target number",
+      "time": "O(n)",
+      "space": "O(n) for the output"
+    }
+  ]
+}
