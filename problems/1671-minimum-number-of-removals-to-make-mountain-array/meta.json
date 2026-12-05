@@ -1,0 +1,35 @@
+{
+  "id": 1671,
+  "slug": "minimum-number-of-removals-to-make-mountain-array",
+  "title": "Minimum Number of Removals to Make Mountain Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "lis-from-both-sides"
+  ],
+  "signature": {
+    "name": "minimumMountainRemovals",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_and_down_lengths",
+      "name": "For each index compute the longest increasing run ending there (from the left) and the longest decreasing run starting there (to the right); the best peak keeps up + down - 1 numbers",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

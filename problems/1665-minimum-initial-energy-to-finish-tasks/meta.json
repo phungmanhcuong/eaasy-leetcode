@@ -1,0 +1,34 @@
+{
+  "id": 1665,
+  "slug": "minimum-initial-energy-to-finish-tasks",
+  "title": "Minimum Initial Energy to Finish Tasks",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-leftover-energy"
+  ],
+  "signature": {
+    "name": "minimumEffort",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_slack",
+      "name": "Do tasks with the biggest gap (minimum - actual) first; walk through them keeping the energy spent so far and the highest start energy any task demands",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

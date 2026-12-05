@@ -1,0 +1,34 @@
+{
+  "id": 1680,
+  "slug": "concatenation-of-consecutive-binary-numbers",
+  "title": "Concatenation of Consecutive Binary Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "simulation"
+  ],
+  "patterns": [
+    "shift-in-binary-modulo"
+  ],
+  "signature": {
+    "name": "concatenatedBinary",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shift_and_add",
+      "name": "Go from 1 to n: shift the result left by the bit length of i and add i, keeping it modulo 10^9 + 7",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

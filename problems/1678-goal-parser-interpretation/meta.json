@@ -1,0 +1,32 @@
+{
+  "id": 1678,
+  "slug": "goal-parser-interpretation",
+  "title": "Goal Parser Interpretation",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "replace-tokens"
+  ],
+  "signature": {
+    "name": "interpret",
+    "params": [
+      {
+        "name": "command",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "replace_tokens",
+      "name": "Replace '()' with 'o' and '(al)' with 'al'",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

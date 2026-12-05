@@ -1,0 +1,33 @@
+{
+  "id": 1672,
+  "slug": "richest-customer-wealth",
+  "title": "Richest Customer Wealth",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "row-sums"
+  ],
+  "signature": {
+    "name": "maximumWealth",
+    "params": [
+      {
+        "name": "accounts",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_row_sum",
+      "name": "Add up each customer's accounts and return the largest total",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

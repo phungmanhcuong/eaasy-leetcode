@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ababc", "ab"], "expected": 2},
+    {"name": "example 2", "args": ["ababc", "ba"], "expected": 1},
+    {"name": "example 3", "args": ["ababc", "ac"], "expected": 0},
+    {"name": "the longest run is not the first", "args": ["aaabaaaabaaabaaaabaaaabaaaabaaaaba", "aaaba"], "expected": 5}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1668,
+  "slug": "maximum-repeating-substring",
+  "title": "Maximum Repeating Substring",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "string-matching"
+  ],
+  "patterns": [
+    "grow-the-repeat-count"
+  ],
+  "signature": {
+    "name": "maxRepeating",
+    "params": [
+      {
+        "name": "sequence",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_k",
+      "name": "Keep adding one more copy of word while the repeated string still appears in sequence",
+      "time": "O(n^2 / |word|)",
+      "space": "O(n)"
+    }
+  ]
+}

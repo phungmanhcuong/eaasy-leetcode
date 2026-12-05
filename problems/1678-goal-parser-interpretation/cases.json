@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["G()(al)"], "expected": "Goal"},
+    {"name": "example 2", "args": ["G()()()()(al)"], "expected": "Gooooal"},
+    {"name": "example 3", "args": ["(al)G(al)()()G"], "expected": "alGalooG"}
+  ]
+}

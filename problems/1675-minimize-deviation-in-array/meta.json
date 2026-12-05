@@ -1,0 +1,35 @@
+{
+  "id": 1675,
+  "slug": "minimize-deviation-in-array",
+  "title": "Minimize Deviation in Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "normalise-then-shrink-the-max"
+  ],
+  "signature": {
+    "name": "minimumDeviation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_halve_max",
+      "name": "Double every odd number (it can never get bigger than that); then repeatedly halve the current maximum while it is even, tracking the smallest max - min seen",
+      "time": "O(n log n log max)",
+      "space": "O(n)"
+    }
+  ]
+}

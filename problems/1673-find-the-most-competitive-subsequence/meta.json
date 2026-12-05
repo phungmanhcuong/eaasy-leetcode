@@ -1,0 +1,39 @@
+{
+  "id": 1673,
+  "slug": "find-the-most-competitive-subsequence",
+  "title": "Find the Most Competitive Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-with-a-removal-budget"
+  ],
+  "signature": {
+    "name": "mostCompetitive",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_with_budget",
+      "name": "Walk left to right with a stack; pop a bigger top while enough numbers remain to still fill k places; push while the stack has fewer than k",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

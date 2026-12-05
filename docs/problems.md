@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1278 problems solved.
+1290 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1284,3 +1284,15 @@
 | 1662 | [Check If Two String Arrays are Equivalent](../problems/1662-check-if-two-string-arrays-are-equivalent/README.md) | Easy | Join each list of pieces into one string and compare | local tests only |
 | 1663 | [Smallest String With A Given Numeric Value](../problems/1663-smallest-string-with-a-given-numeric-value/README.md) | Medium | Start with all 'a'; then from the right end, raise each letter as much as the remaining value allows (up to 'z') | local tests only |
 | 1664 | [Ways to Make a Fair Array](../problems/1664-ways-to-make-a-fair-array/README.md) | Medium | Removing index i makes every later element change from even to odd index and back; compare even and odd totals using prefix sums before i and suffix sums after i (swapped) | local tests only |
+| 1665 | [Minimum Initial Energy to Finish Tasks](../problems/1665-minimum-initial-energy-to-finish-tasks/README.md) | Hard | Do tasks with the biggest gap (minimum - actual) first; walk through them keeping the energy spent so far and the highest start energy any task demands | local tests only |
+| 1668 | [Maximum Repeating Substring](../problems/1668-maximum-repeating-substring/README.md) | Easy | Keep adding one more copy of word while the repeated string still appears in sequence | local tests only |
+| 1669 | [Merge In Between Linked Lists](../problems/1669-merge-in-between-linked-lists/README.md) | Medium | Find the node before position a and the node after position b in list1, then link list2 in between | local tests only |
+| 1670 | [Design Front Middle Back Queue](../problems/1670-design-front-middle-back-queue/README.md) | Medium | Keep the values in one list; the middle for pushing is index size / 2 and for popping (size - 1) / 2 | local tests only |
+| 1671 | [Minimum Number of Removals to Make Mountain Array](../problems/1671-minimum-number-of-removals-to-make-mountain-array/README.md) | Hard | For each index compute the longest increasing run ending there (from the left) and the longest decreasing run starting there (to the right); the best peak keeps up + down - 1 numbers | local tests only |
+| 1672 | [Richest Customer Wealth](../problems/1672-richest-customer-wealth/README.md) | Easy | Add up each customer's accounts and return the largest total | local tests only |
+| 1673 | [Find the Most Competitive Subsequence](../problems/1673-find-the-most-competitive-subsequence/README.md) | Medium | Walk left to right with a stack; pop a bigger top while enough numbers remain to still fill k places; push while the stack has fewer than k | local tests only |
+| 1674 | [Minimum Moves to Make Array Complementary](../problems/1674-minimum-moves-to-make-array-complementary/README.md) | Medium | For every pair, count the moves needed for each possible target sum (0, 1 or 2) with a difference array over all sums from 2 to 2 * limit; take the smallest total | local tests only |
+| 1675 | [Minimize Deviation in Array](../problems/1675-minimize-deviation-in-array/README.md) | Hard | Double every odd number (it can never get bigger than that); then repeatedly halve the current maximum while it is even, tracking the smallest max - min seen | local tests only |
+| 1678 | [Goal Parser Interpretation](../problems/1678-goal-parser-interpretation/README.md) | Easy | Replace '()' with 'o' and '(al)' with 'al' | local tests only |
+| 1679 | [Max Number of K-Sum Pairs](../problems/1679-max-number-of-k-sum-pairs/README.md) | Medium | Walk the numbers; if a waiting partner k - x exists, pair them; otherwise wait | local tests only |
+| 1680 | [Concatenation of Consecutive Binary Numbers](../problems/1680-concatenation-of-consecutive-binary-numbers/README.md) | Medium | Go from 1 to n: shift the result left by the bit length of i and add i, keeping it modulo 10^9 + 7 | local tests only |

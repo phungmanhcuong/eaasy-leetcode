@@ -1,0 +1,95 @@
+{
+  "id": 1670,
+  "slug": "design-front-middle-back-queue",
+  "title": "Design Front Middle Back Queue",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "linked-list",
+    "design",
+    "queue",
+    "doubly-linked-list",
+    "data-stream"
+  ],
+  "patterns": [
+    "list-with-middle-index",
+    "design"
+  ],
+  "signature": {
+    "classname": "FrontMiddleBackQueue",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "pushFront",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "pushMiddle",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "pushBack",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "popFront",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "popMiddle",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "popBack",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "plain_list",
+      "name": "Keep the values in one list; the middle for pushing is index size / 2 and for popping (size - 1) / 2",
+      "time": "O(n) per middle operation",
+      "space": "O(n)"
+    }
+  ]
+}

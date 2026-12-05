@@ -1,0 +1,38 @@
+{
+  "id": 1674,
+  "slug": "minimum-moves-to-make-array-complementary",
+  "title": "Minimum Moves to Make Array Complementary",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array-over-target-sums"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "moves_per_target",
+      "name": "For every pair, count the moves needed for each possible target sum (0, 1 or 2) with a difference array over all sums from 2 to 2 * limit; take the smallest total",
+      "time": "O(n + limit)",
+      "space": "O(limit)"
+    }
+  ]
+}

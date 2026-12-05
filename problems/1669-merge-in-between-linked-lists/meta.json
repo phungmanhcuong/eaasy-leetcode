@@ -1,0 +1,45 @@
+{
+  "id": 1669,
+  "slug": "merge-in-between-linked-lists",
+  "title": "Merge In Between Linked Lists",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list-splice"
+  ],
+  "signature": {
+    "name": "mergeInBetween",
+    "params": [
+      {
+        "name": "list1",
+        "type": "ListNode"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "ListNode",
+        "name": "list2"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "find_and_splice",
+      "name": "Find the node before position a and the node after position b in list1, then link list2 in between",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}
