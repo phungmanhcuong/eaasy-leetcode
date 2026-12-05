@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["croakcroak"], "expected": 1},
+    {"name": "example 2", "args": ["crcoakroak"], "expected": 2},
+    {"name": "example 3", "args": ["croakcrook"], "expected": -1},
+    {"name": "unfinished croak", "args": ["croakcroa"], "expected": -1},
+    {"name": "letters out of order", "args": ["kcroa"], "expected": -1},
+    {"name": "three at once", "args": ["cccrrroooaaakkk"], "expected": 3}
+  ]
+}

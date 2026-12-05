@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[10, 2, -10, 5, 20], 2], "expected": 37},
+    {"name": "example 2", "args": [[-1, -2, -3], 1], "expected": -1},
+    {"name": "example 3", "args": [[10, -2, -10, -5, 20], 2], "expected": 23},
+    {"name": "one element", "args": [[-7], 1], "expected": -7},
+    {"name": "jump over a bad stretch", "args": [[5, -1, -1, -1, 5], 4], "expected": 10},
+    {"name": "cannot jump far enough", "args": [[5, -1, -1, -1, 5], 1], "expected": 7}
+  ]
+}

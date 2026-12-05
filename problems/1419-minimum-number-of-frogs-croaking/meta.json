@@ -1,0 +1,34 @@
+{
+  "id": 1419,
+  "slug": "minimum-number-of-frogs-croaking",
+  "title": "Minimum Number of Frogs Croaking",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-stages-of-a-word",
+    "max-in-progress"
+  ],
+  "signature": {
+    "name": "minNumberOfFrogs",
+    "params": [
+      {
+        "name": "croakOfFrogs",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_stages",
+      "name": "Count frogs at each stage of 'croak'; each letter moves one frog from the previous stage; the answer is the most frogs croaking at once",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1424,
+  "slug": "diagonal-traverse-ii",
+  "title": "Diagonal Traverse II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "group-by-row-plus-column"
+  ],
+  "signature": {
+    "name": "findDiagonalOrder",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bucket_by_diagonal",
+      "name": "Elements on one diagonal share row + col; walk the rows from bottom to top and append each element to its diagonal's bucket",
+      "time": "O(total)",
+      "space": "O(total)"
+    }
+  ]
+}

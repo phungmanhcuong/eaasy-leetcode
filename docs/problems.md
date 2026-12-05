@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1089 problems solved.
+1099 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1095,3 +1095,13 @@
 | 1411 | [Number of Ways to Paint N × 3 Grid](../problems/1411-number-of-ways-to-paint-n-3-grid/README.md) | Hard | Each row is either 'ABA' (two colours) or 'ABC' (three colours); count how many rows of each type can follow each type | local tests only |
 | 1413 | [Minimum Value to Get Positive Step by Step Sum](../problems/1413-minimum-value-to-get-positive-step-by-step-sum/README.md) | Easy | The start value must keep every running total at least 1: start = 1 - (lowest prefix sum), but at least 1 | local tests only |
 | 1414 | [Find the Minimum Number of Fibonacci Numbers Whose Sum Is K](../problems/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k/README.md) | Medium | Repeatedly subtract the largest Fibonacci number not above k | local tests only |
+| 1415 | [The k-th Lexicographical String of All Happy Strings of Length n](../problems/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/README.md) | Medium | After the first letter there are 2^(n-1) strings per first letter (each later letter has 2 choices); pick each letter by skipping whole blocks | local tests only |
+| 1416 | [Restore The Array](../problems/1416-restore-the-array/README.md) | Hard | ways[i] = number of ways to split s[i:]; try every number starting at i that has no leading zero and is at most k | local tests only |
+| 1417 | [Reformat The String](../problems/1417-reformat-the-string/README.md) | Easy | Split into letters and digits; if their counts differ by more than 1, impossible; otherwise alternate, starting with the larger group | local tests only |
+| 1418 | [Display Table of Food Orders in a Restaurant](../problems/1418-display-table-of-food-orders-in-a-restaurant/README.md) | Medium | Count orders per (table, food) in maps; sort the food names and the table numbers; print the grid | local tests only |
+| 1419 | [Minimum Number of Frogs Croaking](../problems/1419-minimum-number-of-frogs-croaking/README.md) | Medium | Count frogs at each stage of 'croak'; each letter moves one frog from the previous stage; the answer is the most frogs croaking at once | local tests only |
+| 1420 | [Build Array Where You Can Find The Maximum Exactly K Comparisons](../problems/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons/README.md) | Hard | ways[len][max][cost]: the next number either stays at most max (max choices, same cost) or becomes a new max (cost + 1); prefix sums keep it fast | local tests only |
+| 1422 | [Maximum Score After Splitting a String](../problems/1422-maximum-score-after-splitting-a-string/README.md) | Easy | Move the split from left to right, keeping zeros on the left and ones on the right | local tests only |
+| 1423 | [Maximum Points You Can Obtain from Cards](../problems/1423-maximum-points-you-can-obtain-from-cards/README.md) | Medium | Taking k cards from the two ends = leaving a block of n - k in the middle; slide over how many come from the left | local tests only |
+| 1424 | [Diagonal Traverse II](../problems/1424-diagonal-traverse-ii/README.md) | Medium | Elements on one diagonal share row + col; walk the rows from bottom to top and append each element to its diagonal's bucket | local tests only |
+| 1425 | [Constrained Subsequence Sum](../problems/1425-constrained-subsequence-sum/README.md) | Hard | best[i] = nums[i] + max(0, best of the previous k positions); a decreasing deque gives that maximum in O(1) | local tests only |

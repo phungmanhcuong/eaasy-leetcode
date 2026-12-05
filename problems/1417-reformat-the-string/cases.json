@@ -1,0 +1,11 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["a0b1c2"], "expected": "0a1b2c"},
+    {"name": "example 2", "args": ["leetcode"], "expected": ""},
+    {"name": "example 3", "args": ["1229857369"], "expected": ""},
+    {"name": "one character", "args": ["a"], "expected": "a"},
+    {"name": "one more digit", "args": ["ab123"], "expected": "1a2b3"},
+    {"name": "one more letter", "args": ["abc12"], "expected": "a1b2c"}
+  ]
+}

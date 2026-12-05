@@ -1,0 +1,32 @@
+{
+  "id": 1417,
+  "slug": "reformat-the-string",
+  "title": "Reformat The String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "interleave-two-groups"
+  ],
+  "signature": {
+    "name": "reformat",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "alternate_groups",
+      "name": "Split into letters and digits; if their counts differ by more than 1, impossible; otherwise alternate, starting with the larger group",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

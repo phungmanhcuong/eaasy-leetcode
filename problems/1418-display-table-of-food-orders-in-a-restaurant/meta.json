@@ -1,0 +1,36 @@
+{
+  "id": 1418,
+  "slug": "display-table-of-food-orders-in-a-restaurant",
+  "title": "Display Table of Food Orders in a Restaurant",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "pivot-table-with-maps"
+  ],
+  "signature": {
+    "name": "displayTable",
+    "params": [
+      {
+        "name": "orders",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_per_table",
+      "name": "Count orders per (table, food) in maps; sort the food names and the table numbers; print the grid",
+      "time": "O(n + T * F + F log F + T log T)",
+      "space": "O(T * F)"
+    }
+  ]
+}

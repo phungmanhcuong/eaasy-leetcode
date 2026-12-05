@@ -1,0 +1,33 @@
+{
+  "id": 1422,
+  "slug": "maximum-score-after-splitting-a-string",
+  "title": "Maximum Score After Splitting a String",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "split-point-with-running-counts"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_counts",
+      "name": "Move the split from left to right, keeping zeros on the left and ones on the right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

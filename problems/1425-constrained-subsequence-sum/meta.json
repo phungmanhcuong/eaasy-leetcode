@@ -1,0 +1,42 @@
+{
+  "id": 1425,
+  "slug": "constrained-subsequence-sum",
+  "title": "Constrained Subsequence Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "dp-with-sliding-window-maximum",
+    "monotonic-deque"
+  ],
+  "signature": {
+    "name": "constrainedSubsetSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "deque_max_dp",
+      "name": "best[i] = nums[i] + max(0, best of the previous k positions); a decreasing deque gives that maximum in O(1)",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

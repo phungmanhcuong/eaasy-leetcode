@@ -1,0 +1,37 @@
+{
+  "id": 1415,
+  "slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+  "title": "The k-th Lexicographical String of All Happy Strings of Length n",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "count-to-skip-whole-blocks"
+  ],
+  "signature": {
+    "name": "getHappyString",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "skip_blocks",
+      "name": "After the first letter there are 2^(n-1) strings per first letter (each later letter has 2 choices); pick each letter by skipping whole blocks",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

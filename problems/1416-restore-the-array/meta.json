@@ -1,0 +1,38 @@
+{
+  "id": 1416,
+  "slug": "restore-the-array",
+  "title": "Restore The Array",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "split-a-string-into-numbers",
+    "dp-over-prefixes"
+  ],
+  "signature": {
+    "name": "numberOfArrays",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_from_the_end",
+      "name": "ways[i] = number of ways to split s[i:]; try every number starting at i that has no leading zero and is at most k",
+      "time": "O(n * digits of k)",
+      "space": "O(n)"
+    }
+  ]
+}

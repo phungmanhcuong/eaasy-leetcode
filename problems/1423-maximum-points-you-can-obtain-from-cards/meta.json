@@ -1,0 +1,38 @@
+{
+  "id": 1423,
+  "slug": "maximum-points-you-can-obtain-from-cards",
+  "title": "Maximum Points You Can Obtain from Cards",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "take-from-both-ends-equals-leave-a-middle-window"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "cardPoints",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ends_window",
+      "name": "Taking k cards from the two ends = leaving a block of n - k in the middle; slide over how many come from the left",
+      "time": "O(k)",
+      "space": "O(1)"
+    }
+  ]
+}
