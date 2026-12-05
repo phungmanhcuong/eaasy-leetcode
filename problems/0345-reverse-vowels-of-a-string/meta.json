@@ -1,0 +1,40 @@
+{
+  "id": 345,
+  "slug": "reverse-vowels-of-a-string",
+  "title": "Reverse Vowels of a String",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-converging",
+    "skip-then-swap"
+  ],
+  "signature": {
+    "name": "reverseVowels",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Two pointers from both ends: skip consonants, swap vowels",
+      "time": "O(n)",
+      "space": "O(n) for the character array"
+    },
+    {
+      "file": "collect_and_refill",
+      "name": "Collect the vowels, then write them back in reverse order",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

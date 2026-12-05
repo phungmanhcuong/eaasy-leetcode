@@ -2,7 +2,7 @@
 
 # Problems by number
 
-269 problems solved.
+279 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -275,3 +275,13 @@
 | 342 | [Power of Four](../problems/0342-power-of-four/README.md) | Easy | A power of two whose single bit is at an even position; Divide by 4 while the remainder is zero | local tests only |
 | 343 | [Integer Break](../problems/0343-integer-break/README.md) | Medium | Use as many 3s as possible; fix a remainder of 1 by using 2 + 2; DP: best product for every number, trying every first part | local tests only |
 | 344 | [Reverse String](../problems/0344-reverse-string/README.md) | Easy | Swap the two ends and move inwards; Recursion: swap the ends, then reverse the inside | local tests only |
+| 345 | [Reverse Vowels of a String](../problems/0345-reverse-vowels-of-a-string/README.md) | Easy | Two pointers from both ends: skip consonants, swap vowels; Collect the vowels, then write them back in reverse order | local tests only |
+| 347 | [Top K Frequent Elements](../problems/0347-top-k-frequent-elements/README.md) | Medium | Count, then bucket the values by their frequency; Count, then keep a min-heap of the k most frequent | local tests only |
+| 349 | [Intersection of Two Arrays](../problems/0349-intersection-of-two-arrays/README.md) | Easy | Put one array in a set, test the other against it; Sort both, walk them with two pointers, skip duplicates | local tests only |
+| 350 | [Intersection of Two Arrays II](../problems/0350-intersection-of-two-arrays-ii/README.md) | Easy | Count one array; consume the counts while scanning the other; Sort both, merge with two pointers | local tests only |
+| 352 | [Data Stream as Disjoint Intervals](../problems/0352-data-stream-as-disjoint-intervals/README.md) | Hard | Keep disjoint intervals in an ordered structure; merge with the neighbours on insert; Keep the distinct values sorted; build the intervals on demand | local tests only |
+| 354 | [Russian Doll Envelopes](../problems/0354-russian-doll-envelopes/README.md) | Hard | Sort by width ascending and height descending, then LIS on the heights; Sort by width, then the O(n^2) chain DP | local tests only |
+| 355 | [Design Twitter](../problems/0355-design-twitter/README.md) | Medium | Per-user tweet lists with timestamps; the feed is a k-way merge with a max-heap; The feed collects the last 10 tweets of every followee and sorts them | local tests only |
+| 357 | [Count Numbers with Unique Digits](../problems/0357-count-numbers-with-unique-digits/README.md) | Medium | Count by length: 9 * 9 * 8 * ... choices for the digits; Build the numbers digit by digit with a set of used digits, counting them | local tests only |
+| 363 | [Max Sum of Rectangle No Larger Than K](../problems/0363-max-sum-of-rectangle-no-larger-than-k/README.md) | Hard | Fix a pair of rows; on the column sums find the best subarray sum <= k with a sorted set of prefix sums; 2-D prefix sums and all rectangles | local tests only |
+| 365 | [Water and Jug Problem](../problems/0365-water-and-jug-problem/README.md) | Medium | Possible exactly when target <= x + y and gcd(x, y) divides target; Breadth-first search over the reachable (jug1, jug2) states | local tests only |

@@ -1,0 +1,48 @@
+{
+  "id": 350,
+  "slug": "intersection-of-two-arrays-ii",
+  "title": "Intersection of Two Arrays II",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "sort-two-pointers",
+    "multiset-intersection"
+  ],
+  "signature": {
+    "name": "intersect",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_map",
+      "name": "Count one array; consume the counts while scanning the other",
+      "time": "O(m + n)",
+      "space": "O(min(m, n))"
+    },
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort both, merge with two pointers",
+      "time": "O(m log m + n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

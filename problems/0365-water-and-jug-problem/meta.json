@@ -1,0 +1,55 @@
+{
+  "id": 365,
+  "slug": "water-and-jug-problem",
+  "title": "Water and Jug Problem",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "depth-first-search",
+    "breadth-first-search",
+    "bezouts-lemma",
+    "euclidean-algorithm",
+    "greatest-common-divisor",
+    "extended-euclidean-algorithm"
+  ],
+  "patterns": [
+    "math-gcd",
+    "bezout-identity",
+    "bfs-state-space"
+  ],
+  "signature": {
+    "name": "canMeasureWater",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "name": "y",
+        "type": "integer"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd",
+      "name": "Possible exactly when target <= x + y and gcd(x, y) divides target",
+      "time": "O(log min(x, y))",
+      "space": "O(1)"
+    },
+    {
+      "file": "bfs_states",
+      "name": "Breadth-first search over the reachable (jug1, jug2) states",
+      "time": "O(x + y) states",
+      "space": "O(x + y)",
+      "judge": "slow"
+    }
+  ]
+}

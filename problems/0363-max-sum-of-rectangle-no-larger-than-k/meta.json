@@ -1,0 +1,50 @@
+{
+  "id": 363,
+  "slug": "max-sum-of-rectangle-no-larger-than-k",
+  "title": "Max Sum of Rectangle No Larger Than K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "matrix",
+    "prefix-sum",
+    "ordered-set"
+  ],
+  "patterns": [
+    "prefix-sum",
+    "ordered-set-ceiling",
+    "reduce-2d-to-1d",
+    "kadane-shortcut"
+  ],
+  "signature": {
+    "name": "maxSumSubmatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rows_then_sorted_prefix",
+      "name": "Fix a pair of rows; on the column sums find the best subarray sum <= k with a sorted set of prefix sums",
+      "time": "O(m^2 * n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "all_rectangles",
+      "name": "2-D prefix sums and all rectangles",
+      "time": "O(m^2 * n^2)",
+      "space": "O(m * n)",
+      "judge": "slow"
+    }
+  ]
+}

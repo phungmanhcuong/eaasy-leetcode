@@ -1,0 +1,14 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 2, 1], [2, 2]], "expected": [2, 2]},
+    {"name": "example 2", "args": [[4, 9, 5], [9, 4, 9, 8, 4]], "expected": [4, 9]},
+    {"name": "nothing in common", "args": [[1], [2]], "expected": []},
+    {"name": "the smaller count decides", "args": [[1, 1, 1], [1, 1]], "expected": [1, 1]},
+    {"name": "more copies in the second array", "args": [[3, 1, 2], [1, 1]], "expected": [1]},
+    {"name": "several values with multiplicities", "args": [[1, 2, 2, 3], [2, 2, 2, 3, 3]], "expected": [2, 2, 3]},
+    {"name": "identical arrays", "args": [[5, 5, 6], [5, 6, 5]], "expected": [5, 5, 6]},
+    {"name": "single equal elements", "args": [[0], [0]], "expected": [0]},
+    {"name": "one long, one short", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 2], [2, 2, 2]], "expected": [2, 2]}
+  ]
+}

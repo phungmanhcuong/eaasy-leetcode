@@ -1,0 +1,46 @@
+{
+  "id": 354,
+  "slug": "russian-doll-envelopes",
+  "title": "Russian Doll Envelopes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "longest-increasing-subsequence",
+    "sort-then-lis",
+    "two-dimensional-ordering",
+    "patience-sorting"
+  ],
+  "signature": {
+    "name": "maxEnvelopes",
+    "params": [
+      {
+        "name": "envelopes",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_then_lis",
+      "name": "Sort by width ascending and height descending, then LIS on the heights",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_quadratic",
+      "name": "Sort by width, then the O(n^2) chain DP",
+      "time": "O(n^2)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": 355,
+  "slug": "design-twitter",
+  "title": "Design Twitter",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "design",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "design",
+    "heap-k-way-merge",
+    "hash-map-of-lists",
+    "timestamps"
+  ],
+  "signature": {
+    "classname": "Twitter",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "userId"
+          },
+          {
+            "type": "integer",
+            "name": "tweetId"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "postTweet"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "userId"
+          }
+        ],
+        "return": {
+          "type": "list<integer>"
+        },
+        "name": "getNewsFeed"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "followerId"
+          },
+          {
+            "type": "integer",
+            "name": "followeeId"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "follow"
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "followerId"
+          },
+          {
+            "type": "integer",
+            "name": "followeeId"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "unfollow"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "merge_with_heap",
+      "name": "Per-user tweet lists with timestamps; the feed is a k-way merge with a max-heap",
+      "time": "post/follow O(1); feed O(f + 10 log f) for f followees",
+      "space": "O(users + tweets + follows)"
+    },
+    {
+      "file": "collect_and_sort",
+      "name": "The feed collects the last 10 tweets of every followee and sorts them",
+      "time": "feed O(f log f) with 10 tweets per followee",
+      "space": "O(users + tweets + follows)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 349,
+  "slug": "intersection-of-two-arrays",
+  "title": "Intersection of Two Arrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-set",
+    "sort-two-pointers",
+    "set-intersection"
+  ],
+  "signature": {
+    "name": "intersection",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_set",
+      "name": "Put one array in a set, test the other against it",
+      "time": "O(m + n)",
+      "space": "O(m)"
+    },
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort both, walk them with two pointers, skip duplicates",
+      "time": "O(m log m + n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

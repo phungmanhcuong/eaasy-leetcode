@@ -1,0 +1,43 @@
+{
+  "id": 357,
+  "slug": "count-numbers-with-unique-digits",
+  "title": "Count Numbers with Unique Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "backtracking"
+  ],
+  "patterns": [
+    "combinatorics-counting",
+    "permutations-of-digits",
+    "backtracking-count"
+  ],
+  "signature": {
+    "name": "countNumbersWithUniqueDigits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "combinatorics",
+      "name": "Count by length: 9 * 9 * 8 * ... choices for the digits",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "backtracking",
+      "name": "Build the numbers digit by digit with a set of used digits, counting them",
+      "time": "O(number of results)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

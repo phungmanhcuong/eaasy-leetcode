@@ -1,0 +1,64 @@
+{
+  "id": 352,
+  "slug": "data-stream-as-disjoint-intervals",
+  "title": "Data Stream as Disjoint Intervals",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "binary-search",
+    "union-find",
+    "design",
+    "data-stream",
+    "ordered-set"
+  ],
+  "patterns": [
+    "ordered-map",
+    "interval-merge-on-insert",
+    "design"
+  ],
+  "signature": {
+    "classname": "SummaryRanges",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "addNum"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer[][]"
+        },
+        "name": "getIntervals"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "sorted_intervals",
+      "name": "Keep disjoint intervals in an ordered structure; merge with the neighbours on insert",
+      "time": "addNum O(log n) (Java TreeMap) / O(n) list shift (Python), getIntervals O(k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "sorted_values",
+      "name": "Keep the distinct values sorted; build the intervals on demand",
+      "time": "addNum O(log n), getIntervals O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
