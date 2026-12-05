@@ -2,7 +2,7 @@
 
 # Problems by number
 
-651 problems solved.
+661 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -657,3 +657,13 @@
 | 838 | [Push Dominoes](../problems/0838-push-dominoes/README.md) | Medium | Look at each stretch of standing dominoes between two pushed ones; its outcome depends only on the two ends; A force that decays with distance from the nearest R on the left and the nearest L on the right | local tests only |
 | 839 | [Similar String Groups](../problems/0839-similar-string-groups/README.md) | Hard | Compare every pair of strings; union the similar ones and count the sets; Depth-first search over the implicit similarity graph | local tests only |
 | 840 | [Magic Squares In Grid](../problems/0840-magic-squares-in-grid/README.md) | Medium | Test every 3 x 3 window: centre 5, the digits 1..9 once each, all eight sums equal to 15 | local tests only |
+| 841 | [Keys and Rooms](../problems/0841-keys-and-rooms/README.md) | Medium | Depth-first search from room 0 with an explicit stack; all rooms must be reached; Breadth-first search from room 0 | local tests only |
+| 842 | [Split Array into Fibonacci Sequence](../problems/0842-split-array-into-fibonacci-sequence/README.md) | Medium | Choose the first two numbers; every later number is forced and only has to be matched; Generic backtracking: extend the sequence one number at a time | local tests only |
+| 843 | [Guess the Word](../problems/0843-guess-the-word/README.md) | Hard | Guess the candidate whose worst-case answer leaves the fewest candidates; keep only the words consistent with the reply | local tests only |
+| 844 | [Backspace String Compare](../problems/0844-backspace-string-compare/README.md) | Easy | Type each string into a stack, popping on '#', and compare the results; Scan both strings from the end, skipping characters cancelled by backspaces | local tests only |
+| 845 | [Longest Mountain in Array](../problems/0845-longest-mountain-in-array/README.md) | Medium | From each possible start walk up, then down; a mountain needs both parts; Lengths of the rising run ending at each index and of the falling run starting there; combine at peaks | local tests only |
+| 846 | [Hand of Straights](../problems/0846-hand-of-straights/README.md) | Medium | Count the cards; repeatedly take the smallest remaining value and remove a run of groupSize consecutive values; Scan the distinct values in order, tracking how many groups are open and when each batch closes | local tests only |
+| 847 | [Shortest Path Visiting All Nodes](../problems/0847-shortest-path-visiting-all-nodes/README.md) | Hard | Breadth-first search over (current node, set of visited nodes), started from every node at once; All-pairs shortest distances, then the travelling-salesman DP over subsets | local tests only |
+| 848 | [Shifting Letters](../problems/0848-shifting-letters/README.md) | Medium | Letter i is shifted by the sum of shifts[i..]; accumulate that sum from the right, modulo 26 | local tests only |
+| 849 | [Maximize Distance to Closest Person](../problems/0849-maximize-distance-to-closest-person/README.md) | Medium | Measure the runs of empty seats: an inner run of length g offers (g + 1) / 2, a run at an end offers g; Distance to the nearest person on the left and on the right for every seat; take the best empty seat | local tests only |
+| 850 | [Rectangle Area II](../problems/0850-rectangle-area-ii/README.md) | Hard | Sweep a vertical line over the x-events; between two events add (covered y-length) * (x-distance); Compress both coordinates, mark the covered cells of the small grid, add up their true areas | local tests only |

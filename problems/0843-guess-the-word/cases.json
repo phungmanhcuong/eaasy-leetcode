@@ -1,0 +1,183 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "acckzz",
+        [
+          "acckzz",
+          "ccbazz",
+          "eiowzz",
+          "abcczz"
+        ],
+        10
+      ],
+      "expected": "found"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "hamada",
+        [
+          "hamada",
+          "khaled"
+        ],
+        10
+      ],
+      "expected": "found"
+    },
+    {
+      "name": "one word",
+      "args": [
+        "zzzzzz",
+        [
+          "zzzzzz"
+        ],
+        10
+      ],
+      "expected": "found"
+    },
+    {
+      "name": "words differing in one letter",
+      "args": [
+        "aaaaad",
+        [
+          "aaaaaa",
+          "aaaaab",
+          "aaaaac",
+          "aaaaad",
+          "aaaaae",
+          "aaaaaf"
+        ],
+        10
+      ],
+      "expected": "found"
+    },
+    {
+      "name": "nothing in common with most words",
+      "args": [
+        "qwerty",
+        [
+          "abcdef",
+          "ghijkl",
+          "mnopqr",
+          "stuvwx",
+          "qwerty",
+          "yzabcd"
+        ],
+        10
+      ],
+      "expected": "found"
+    },
+    {
+      "name": "one hundred words, ten guesses",
+      "args": [
+        "dbfghh",
+        [
+          "aagica",
+          "aajhdd",
+          "acgbaj",
+          "adgahf",
+          "adgijf",
+          "afidhd",
+          "agceje",
+          "ahgdhb",
+          "ahjjgd",
+          "ajaihd",
+          "ajccig",
+          "baageh",
+          "baahfa",
+          "bbahcd",
+          "bcaaaj",
+          "bccibg",
+          "bcgdab",
+          "bgecid",
+          "biabji",
+          "bihcja",
+          "bihgge",
+          "bjfcdb",
+          "bjgfig",
+          "cabbgb",
+          "cbecae",
+          "cbjgcc",
+          "ccdbhd",
+          "cdbjec",
+          "cdefje",
+          "cdhjei",
+          "cegbce",
+          "cejiea",
+          "cffied",
+          "chbhdb",
+          "chiijd",
+          "cibbfb",
+          "dabihd",
+          "dbfghh",
+          "dccfba",
+          "ddiehd",
+          "deceag",
+          "dgabee",
+          "dgggcc",
+          "dhfeba",
+          "dhjfed",
+          "djaffj",
+          "ebadac",
+          "ebhedj",
+          "ebjiah",
+          "egidhd",
+          "ehahib",
+          "ehjjha",
+          "ejaeci",
+          "ejcdga",
+          "fadddf",
+          "fcheeg",
+          "fdcebc",
+          "fdifee",
+          "fdjfad",
+          "fgafhc",
+          "fgiaha",
+          "fgieic",
+          "fhfbig",
+          "fhfeeb",
+          "fiahfi",
+          "fifieb",
+          "gaceca",
+          "gahidd",
+          "gbdcad",
+          "gbeaai",
+          "gdcfab",
+          "gddfhd",
+          "gddgfd",
+          "gdeiee",
+          "gdgafc",
+          "giafch",
+          "hahfbi",
+          "hbbich",
+          "hbcccg",
+          "hecbac",
+          "hhhhii",
+          "hiafai",
+          "iafjhc",
+          "iajjeb",
+          "icchaf",
+          "icecdj",
+          "idibjj",
+          "ifccjj",
+          "ifdeab",
+          "iiagii",
+          "ijbdfi",
+          "jbjhgj",
+          "jcghbi",
+          "jedeaj",
+          "jeiede",
+          "jejgfi",
+          "jfjgdb",
+          "jggaff",
+          "jjccdc",
+          "jjffii"
+        ],
+        10
+      ],
+      "expected": "found"
+    }
+  ]
+}

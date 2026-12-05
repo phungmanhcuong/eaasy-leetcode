@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 0, 0, 0, 1, 0, 1]], "expected": 2},
+    {"name": "example 2: sit at the far end", "args": [[1, 0, 0, 0]], "expected": 3},
+    {"name": "example 3", "args": [[0, 1]], "expected": 1},
+    {"name": "empty seats at the start", "args": [[0, 0, 1]], "expected": 2},
+    {"name": "one seat between two people", "args": [[1, 0, 1]], "expected": 1},
+    {"name": "two seats between two people", "args": [[1, 0, 0, 1]], "expected": 1},
+    {"name": "a person in the middle of a long row", "args": [[0, 0, 0, 1, 0, 0, 0, 0]], "expected": 4},
+    {"name": "four seats between two people", "args": [[1, 0, 0, 0, 0, 1]], "expected": 2},
+    {"name": "an inner gap beats the end gap", "args": [[0, 1, 0, 0, 0, 0, 0, 1]], "expected": 3}
+  ]
+}

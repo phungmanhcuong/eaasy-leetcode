@@ -1,0 +1,108 @@
+{
+  "check": "custom",
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "1101111"
+      ],
+      "expected": [
+        11,
+        0,
+        11,
+        11
+      ]
+    },
+    {
+      "name": "example 2: impossible",
+      "args": [
+        "112358130"
+      ],
+      "expected": []
+    },
+    {
+      "name": "example 3: leading zero",
+      "args": [
+        "0123"
+      ],
+      "expected": []
+    },
+    {
+      "name": "three long numbers",
+      "args": [
+        "123456579"
+      ],
+      "expected": [
+        123,
+        456,
+        579
+      ]
+    },
+    {
+      "name": "zeros",
+      "args": [
+        "000"
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "the Fibonacci numbers",
+      "args": [
+        "11235813"
+      ],
+      "expected": [
+        1,
+        1,
+        2,
+        3,
+        5,
+        8,
+        13
+      ]
+    },
+    {
+      "name": "a zero in the middle",
+      "args": [
+        "1011"
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "a long string without a split",
+      "args": [
+        "539834657215398346785398346991079669377161950407626991734534318677529701785098211336528511"
+      ],
+      "expected": []
+    },
+    {
+      "name": "the sum would exceed 2^31 - 1",
+      "args": [
+        "214748364721474836422147483641"
+      ],
+      "expected": []
+    },
+    {
+      "name": "too short",
+      "args": [
+        "12"
+      ],
+      "expected": []
+    },
+    {
+      "name": "only two numbers can be formed",
+      "args": [
+        "10737418231073741824"
+      ],
+      "expected": []
+    }
+  ]
+}

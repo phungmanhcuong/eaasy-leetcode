@@ -1,0 +1,40 @@
+{
+  "id": 849,
+  "slug": "maximize-distance-to-closest-person",
+  "title": "Maximize Distance to Closest Person",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "gaps-between-markers",
+    "distance-to-nearest-on-both-sides",
+    "edge-gaps-count-in-full"
+  ],
+  "signature": {
+    "name": "maxDistToClosest",
+    "params": [
+      {
+        "name": "seats",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_gaps",
+      "name": "Measure the runs of empty seats: an inner run of length g offers (g + 1) / 2, a run at an end offers g",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "nearest_left_and_right",
+      "name": "Distance to the nearest person on the left and on the right for every seat; take the best empty seat",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

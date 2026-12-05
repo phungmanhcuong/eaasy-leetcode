@@ -1,0 +1,44 @@
+{
+  "id": 847,
+  "slug": "shortest-path-visiting-all-nodes",
+  "title": "Shortest Path Visiting All Nodes",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "bit-manipulation",
+    "breadth-first-search",
+    "graph",
+    "bitmask"
+  ],
+  "patterns": [
+    "bfs-over-node-and-visited-mask",
+    "bitmask-state",
+    "travelling-salesman-dp"
+  ],
+  "signature": {
+    "name": "shortestPathLength",
+    "params": [
+      {
+        "name": "graph",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_node_and_mask",
+      "name": "Breadth-first search over (current node, set of visited nodes), started from every node at once",
+      "time": "O(2^n * n * degree)",
+      "space": "O(2^n * n)"
+    },
+    {
+      "file": "tsp_dp_over_distances",
+      "name": "All-pairs shortest distances, then the travelling-salesman DP over subsets",
+      "time": "O(n^3 + 2^n * n^2)",
+      "space": "O(2^n * n)"
+    }
+  ]
+}

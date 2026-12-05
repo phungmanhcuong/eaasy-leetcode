@@ -1,0 +1,43 @@
+{
+  "id": 850,
+  "slug": "rectangle-area-ii",
+  "title": "Rectangle Area II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "segment-tree",
+    "sweep-line",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sweep-line-over-x",
+    "union-length-of-intervals",
+    "coordinate-compression"
+  ],
+  "signature": {
+    "name": "rectangleArea",
+    "params": [
+      {
+        "name": "rectangles",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_line_active_intervals",
+      "name": "Sweep a vertical line over the x-events; between two events add (covered y-length) * (x-distance)",
+      "time": "O(n^2 log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "compressed_grid",
+      "name": "Compress both coordinates, mark the covered cells of the small grid, add up their true areas",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

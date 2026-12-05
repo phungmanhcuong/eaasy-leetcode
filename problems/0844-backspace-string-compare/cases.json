@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ab#c", "ad#c"], "expected": true},
+    {"name": "example 2: both become empty", "args": ["ab##", "c#d#"], "expected": true},
+    {"name": "example 3", "args": ["a#c", "b"], "expected": false},
+    {"name": "backspace on empty text", "args": ["a##c", "#a#c"], "expected": true},
+    {"name": "several backspaces in a row", "args": ["bxj##tw", "bxo#j##tw"], "expected": true},
+    {"name": "a cancelled prefix", "args": ["nzp#o#g", "b#nzp#o#g"], "expected": true},
+    {"name": "equal single letters", "args": ["a", "a"], "expected": true},
+    {"name": "only backspaces", "args": ["#", "##"], "expected": true},
+    {"name": "one extra letter", "args": ["bbbextm", "bbb#extm"], "expected": false},
+    {"name": "different lengths after typing", "args": ["ab", "a"], "expected": false},
+    {"name": "a letter survives in one string only", "args": ["a#b", "a#"], "expected": false}
+  ]
+}

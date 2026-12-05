@@ -1,0 +1,40 @@
+{
+  "id": 848,
+  "slug": "shifting-letters",
+  "title": "Shifting Letters",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "suffix-sum",
+    "caesar-shift-modulo-26",
+    "process-from-the-right"
+  ],
+  "signature": {
+    "name": "shiftingLetters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "shifts",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_shift_sum",
+      "name": "Letter i is shifted by the sum of shifts[i..]; accumulate that sum from the right, modulo 26",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

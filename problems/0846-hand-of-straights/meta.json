@@ -1,0 +1,47 @@
+{
+  "id": 846,
+  "slug": "hand-of-straights",
+  "title": "Hand of Straights",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-smallest-card-starts-a-group",
+    "sorted-counts",
+    "open-groups-queue"
+  ],
+  "signature": {
+    "name": "isNStraightHand",
+    "params": [
+      {
+        "name": "hand",
+        "type": "integer[]"
+      },
+      {
+        "name": "groupSize",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_starts_a_group",
+      "name": "Count the cards; repeatedly take the smallest remaining value and remove a run of groupSize consecutive values",
+      "time": "O(n log n + n * W) worst case",
+      "space": "O(n)"
+    },
+    {
+      "file": "open_groups_queue",
+      "name": "Scan the distinct values in order, tracking how many groups are open and when each batch closes",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

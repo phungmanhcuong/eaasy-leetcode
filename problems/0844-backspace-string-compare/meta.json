@@ -1,0 +1,47 @@
+{
+  "id": 844,
+  "slug": "backspace-string-compare",
+  "title": "Backspace String Compare",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-as-text-buffer",
+    "two-pointers-from-the-end",
+    "skip-counter"
+  ],
+  "signature": {
+    "name": "backspaceCompare",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_with_stack",
+      "name": "Type each string into a stack, popping on '#', and compare the results",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    },
+    {
+      "file": "two_pointers_backwards",
+      "name": "Scan both strings from the end, skipping characters cancelled by backspaces",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

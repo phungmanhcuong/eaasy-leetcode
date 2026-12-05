@@ -1,0 +1,43 @@
+{
+  "id": 845,
+  "slug": "longest-mountain-in-array",
+  "title": "Longest Mountain in Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "dynamic-programming",
+    "enumeration"
+  ],
+  "patterns": [
+    "climb-then-descend-scan",
+    "left-and-right-run-lengths",
+    "peak-detection"
+  ],
+  "signature": {
+    "name": "longestMountain",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pass_walk",
+      "name": "From each possible start walk up, then down; a mountain needs both parts",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "up_and_down_arrays",
+      "name": "Lengths of the rising run ending at each index and of the falling run starting there; combine at peaks",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

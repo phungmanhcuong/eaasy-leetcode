@@ -1,0 +1,42 @@
+{
+  "id": 841,
+  "slug": "keys-and-rooms",
+  "title": "Keys and Rooms",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "graph-reachability",
+    "dfs-bfs-from-one-source",
+    "visited-set"
+  ],
+  "signature": {
+    "name": "canVisitAllRooms",
+    "params": [
+      {
+        "name": "rooms",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_stack",
+      "name": "Depth-first search from room 0 with an explicit stack; all rooms must be reached",
+      "time": "O(rooms + keys)",
+      "space": "O(rooms)"
+    },
+    {
+      "file": "bfs_queue",
+      "name": "Breadth-first search from room 0",
+      "time": "O(rooms + keys)",
+      "space": "O(rooms)"
+    }
+  ]
+}

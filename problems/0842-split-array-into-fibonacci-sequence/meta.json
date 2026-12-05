@@ -1,0 +1,41 @@
+{
+  "id": 842,
+  "slug": "split-array-into-fibonacci-sequence",
+  "title": "Split Array into Fibonacci Sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking-on-split-points",
+    "first-two-terms-determine-the-rest",
+    "overflow-and-leading-zero-rules"
+  ],
+  "signature": {
+    "name": "splitIntoFibonacci",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fix_first_two",
+      "name": "Choose the first two numbers; every later number is forced and only has to be matched",
+      "time": "O(L^2 * n) with L <= 10",
+      "space": "O(n)"
+    },
+    {
+      "file": "backtracking",
+      "name": "Generic backtracking: extend the sequence one number at a time",
+      "time": "O(L^2 * n) effective",
+      "space": "O(n)"
+    }
+  ]
+}

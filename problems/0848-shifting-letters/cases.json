@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "abc",
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "expected": "rpl"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "aaa",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": "gfd"
+    },
+    {
+      "name": "wrap from z",
+      "args": [
+        "z",
+        [
+          1
+        ]
+      ],
+      "expected": "a"
+    },
+    {
+      "name": "full turns change nothing",
+      "args": [
+        "ab",
+        [
+          26,
+          26
+        ]
+      ],
+      "expected": "ab"
+    },
+    {
+      "name": "huge shifts",
+      "args": [
+        "abc",
+        [
+          1000000000,
+          1000000000,
+          1000000000
+        ]
+      ],
+      "expected": "kzo"
+    },
+    {
+      "name": "three letters",
+      "args": [
+        "bad",
+        [
+          10,
+          20,
+          30
+        ]
+      ],
+      "expected": "jyh"
+    },
+    {
+      "name": "zero shifts",
+      "args": [
+        "xyz",
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": "xyz"
+    },
+    {
+      "name": "only the last shift is non-zero",
+      "args": [
+        "abc",
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "expected": "bcd"
+    }
+  ]
+}
