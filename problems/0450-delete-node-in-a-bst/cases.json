@@ -1,0 +1,16 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1, a node with two children", "args": [[5, 3, 6, 2, 4, null, 7], 3], "expected": [5, 4, 6, 2, null, null, 7]},
+    {"name": "example 2, key not present", "args": [[5, 3, 6, 2, 4, null, 7], 0], "expected": [5, 3, 6, 2, 4, null, 7]},
+    {"name": "example 3, empty tree", "args": [[], 0], "expected": []},
+    {"name": "the only node", "args": [[5], 5], "expected": []},
+    {"name": "root with a left child only", "args": [[5, 3], 5], "expected": [3]},
+    {"name": "root with a right child only", "args": [[5, null, 7], 5], "expected": [7]},
+    {"name": "root with two children", "args": [[50, 30, 70, null, 40, 60, 80], 50], "expected": [60, 30, 70, null, 40, null, 80]},
+    {"name": "a leaf", "args": [[5, 3, 6, 2, 4, null, 7], 7], "expected": [5, 3, 6, 2, 4]},
+    {"name": "the successor has a right child", "args": [[10, 5, 20, null, null, 15, 30, null, 17], 10], "expected": [15, 5, 20, null, null, 17, 30]},
+    {"name": "negative keys", "args": [[0, -5, 5], -5], "expected": [0, null, 5]},
+    {"name": "a node with one child in the middle of the tree", "args": [[5, 3, 6, 2, 4, null, 7], 6], "expected": [5, 3, 7, 2, 4]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["tree"], "expected": "eert"},
+    {"name": "example 2, equal frequencies", "args": ["cccaaa"], "expected": "aaaccc"},
+    {"name": "example 3, upper and lower case differ", "args": ["Aabb"], "expected": "bbAa"},
+    {"name": "one character", "args": ["a"], "expected": "a"},
+    {"name": "one character repeated", "args": ["aaa"], "expected": "aaa"},
+    {"name": "all different", "args": ["abc"], "expected": "abc"},
+    {"name": "letters and digits", "args": ["2a554442f544asfasssffffasss"], "expected": "sssssssffffff44444aaaa55522"},
+    {"name": "interleaved", "args": ["abababa"], "expected": "aaaabbb"},
+    {"name": "three levels", "args": ["zzzyyx"], "expected": "zzzyyx"},
+    {"name": "digits only", "args": ["112233311"], "expected": "111133322"}
+  ]
+}

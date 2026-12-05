@@ -1,0 +1,43 @@
+{
+  "id": 447,
+  "slug": "number-of-boomerangs",
+  "title": "Number of Boomerangs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "fix-one-element",
+    "count-ordered-pairs"
+  ],
+  "signature": {
+    "name": "numberOfBoomerangs",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distance_counts",
+      "name": "For each point as the middle: count the other points by distance, add k(k-1) per distance",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Check every ordered triple",
+      "time": "O(n^3)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

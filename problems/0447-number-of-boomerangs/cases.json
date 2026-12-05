@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 0], [1, 0], [2, 0]]], "expected": 2},
+    {"name": "example 2", "args": [[[1, 1], [2, 2], [3, 3]]], "expected": 2},
+    {"name": "example 3, one point", "args": [[[1, 1]]], "expected": 0},
+    {"name": "a square", "args": [[[0, 0], [0, 1], [1, 0], [1, 1]]], "expected": 8},
+    {"name": "a centre with four points around it", "args": [[[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]], "expected": 20},
+    {"name": "two points", "args": [[[0, 0], [5, 5]]], "expected": 0},
+    {"name": "no equal distances", "args": [[[0, 0], [1, 0], [3, 0]]], "expected": 0},
+    {"name": "an equilateral-like triangle on the grid", "args": [[[0, 0], [2, 0], [1, 2]]], "expected": 2},
+    {"name": "extreme coordinates", "args": [[[-10000, -10000], [10000, 10000], [0, 0]]], "expected": 2}
+  ]
+}

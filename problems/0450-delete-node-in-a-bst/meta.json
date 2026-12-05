@@ -1,0 +1,47 @@
+{
+  "id": 450,
+  "slug": "delete-node-in-a-bst",
+  "title": "Delete Node in a BST",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-delete",
+    "inorder-successor",
+    "recursive-return-new-subtree"
+  ],
+  "signature": {
+    "name": "deleteNode",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode",
+        "dealloc": false
+      },
+      {
+        "name": "key",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "replace_with_successor",
+      "name": "Recursive delete: a node with two children takes its successor's value, then the successor is deleted",
+      "time": "O(h)",
+      "space": "O(h)"
+    },
+    {
+      "file": "hang_left_under_successor",
+      "name": "Recursive delete: with two children, hang the left subtree under the smallest node of the right subtree",
+      "time": "O(h)",
+      "space": "O(h)"
+    }
+  ]
+}

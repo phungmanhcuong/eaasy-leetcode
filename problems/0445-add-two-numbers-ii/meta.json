@@ -1,0 +1,49 @@
+{
+  "id": 445,
+  "slug": "add-two-numbers-ii",
+  "title": "Add Two Numbers II",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "math",
+    "stack"
+  ],
+  "patterns": [
+    "stack-to-reverse-order",
+    "digit-by-digit-with-carry",
+    "linked-list-build-from-the-front"
+  ],
+  "signature": {
+    "name": "addTwoNumbers",
+    "params": [
+      {
+        "name": "l1",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "l2",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_stacks",
+      "name": "Push both lists on stacks, add from the tops, build the result from the back",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    },
+    {
+      "file": "reverse_add_reverse",
+      "name": "Reverse both lists, add as in problem 2, reverse the result",
+      "time": "O(m + n)",
+      "space": "O(1) besides the output; modifies the inputs"
+    }
+  ]
+}

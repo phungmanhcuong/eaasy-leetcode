@@ -1,0 +1,41 @@
+{
+  "id": 453,
+  "slug": "minimum-moves-to-equal-array-elements",
+  "title": "Minimum Moves to Equal Array Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "math-reframe-the-move",
+    "relative-differences",
+    "sum-minus-min"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_minus_min",
+      "name": "Incrementing n-1 elements equals decrementing one: answer = sum - n * min",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "sorted_differences",
+      "name": "Sort and add up each element's distance to the minimum",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 455,
+  "slug": "assign-cookies",
+  "title": "Assign Cookies",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting",
+    "quicksort"
+  ],
+  "patterns": [
+    "greedy-matching",
+    "sort-two-pointers",
+    "smallest-sufficient"
+  ],
+  "signature": {
+    "name": "findContentChildren",
+    "params": [
+      {
+        "name": "g",
+        "type": "integer[]"
+      },
+      {
+        "name": "s",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_cookie_first",
+      "name": "Sort both; give the least greedy child the smallest cookie that satisfies it",
+      "time": "O(n log n + m log m)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "largest_cookie_first",
+      "name": "Sort both; give the largest cookie to the greediest child it can satisfy",
+      "time": "O(n log n + m log m)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

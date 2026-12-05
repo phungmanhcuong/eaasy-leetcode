@@ -1,0 +1,54 @@
+{
+  "id": 454,
+  "slug": "4sum-ii",
+  "title": "4Sum II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "meet-in-the-middle",
+    "hash-map-of-pair-sums",
+    "complement-lookup"
+  ],
+  "signature": {
+    "name": "fourSumCount",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums3",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums4",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_sums_hash",
+      "name": "Count the sums of the first two arrays; look up the negated sums of the last two",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "three_loops_hash",
+      "name": "Hash the last array, loop over triples",
+      "time": "O(n^3)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

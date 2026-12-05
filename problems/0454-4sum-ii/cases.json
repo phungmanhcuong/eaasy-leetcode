@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2], [-2, -1], [-1, 2], [0, 2]], "expected": 2},
+    {"name": "example 2", "args": [[0], [0], [0], [0]], "expected": 1},
+    {"name": "no tuple", "args": [[1], [1], [1], [1]], "expected": 0},
+    {"name": "duplicates multiply", "args": [[-1, -1], [-1, 1], [-1, 1], [1, -1]], "expected": 6},
+    {"name": "all zeros", "args": [[0, 0], [0, 0], [0, 0], [0, 0]], "expected": 16},
+    {"name": "one way", "args": [[1], [2], [3], [-6]], "expected": 1},
+    {"name": "extreme values", "args": [[268435456], [268435456], [-268435456], [-268435456]], "expected": 1},
+    {"name": "three elements each", "args": [[1, 2, 3], [-1, -2, -3], [0, 1, -1], [0, 1, -1]], "expected": 19}
+  ]
+}

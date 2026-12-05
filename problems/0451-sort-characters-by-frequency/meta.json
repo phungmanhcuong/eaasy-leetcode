@@ -1,0 +1,45 @@
+{
+  "id": 451,
+  "slug": "sort-characters-by-frequency",
+  "title": "Sort Characters By Frequency",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sorting",
+    "heap-priority-queue",
+    "bucket-sort",
+    "counting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "bucket-sort-by-frequency",
+    "sort-by-key"
+  ],
+  "signature": {
+    "name": "frequencySort",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bucket_by_frequency",
+      "name": "Count, bucket the characters by frequency, write from the fullest bucket down",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_by_count",
+      "name": "Count, then sort the distinct characters by count",
+      "time": "O(n + u log u)",
+      "space": "O(n)"
+    }
+  ]
+}

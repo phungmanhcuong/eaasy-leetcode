@@ -2,7 +2,7 @@
 
 # Problems by number
 
-343 problems solved.
+353 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -349,3 +349,13 @@
 | 441 | [Arranging Coins](../problems/0441-arranging-coins/README.md) | Easy | Binary search for the largest k with k(k+1)/2 <= n; Solve k(k+1)/2 <= n with the quadratic formula and correct by integer checks | local tests only |
 | 442 | [Find All Duplicates in an Array](../problems/0442-find-all-duplicates-in-an-array/README.md) | Medium | Mark index value - 1 by negating; a value seen twice finds its mark; Put every value v at index v - 1; misplaced values are the duplicates | local tests only |
 | 443 | [String Compression](../problems/0443-string-compression/README.md) | Medium | Read each run, write the character and the digits of its length | local tests only |
+| 445 | [Add Two Numbers II](../problems/0445-add-two-numbers-ii/README.md) | Medium | Push both lists on stacks, add from the tops, build the result from the back; Reverse both lists, add as in problem 2, reverse the result | local tests only |
+| 446 | [Arithmetic Slices II - Subsequence](../problems/0446-arithmetic-slices-ii-subsequence/README.md) | Hard | For each index, a map from difference to the number of weak sequences ending there | local tests only |
+| 447 | [Number of Boomerangs](../problems/0447-number-of-boomerangs/README.md) | Medium | For each point as the middle: count the other points by distance, add k(k-1) per distance; Check every ordered triple | local tests only |
+| 448 | [Find All Numbers Disappeared in an Array](../problems/0448-find-all-numbers-disappeared-in-an-array/README.md) | Easy | Negate the cell that each value points to; cells left positive name the missing values; Put the values in a set and list what is absent from 1..n | local tests only |
+| 450 | [Delete Node in a BST](../problems/0450-delete-node-in-a-bst/README.md) | Medium | Recursive delete: a node with two children takes its successor's value, then the successor is deleted; Recursive delete: with two children, hang the left subtree under the smallest node of the right subtree | local tests only |
+| 451 | [Sort Characters By Frequency](../problems/0451-sort-characters-by-frequency/README.md) | Medium | Count, bucket the characters by frequency, write from the fullest bucket down; Count, then sort the distinct characters by count | local tests only |
+| 452 | [Minimum Number of Arrows to Burst Balloons](../problems/0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Sort by right end; shoot at the right end of the first balloon not yet burst; Sort by left end; keep the common part of the current group, start a new group when it becomes empty | local tests only |
+| 453 | [Minimum Moves to Equal Array Elements](../problems/0453-minimum-moves-to-equal-array-elements/README.md) | Medium | Incrementing n-1 elements equals decrementing one: answer = sum - n * min; Sort and add up each element's distance to the minimum | local tests only |
+| 454 | [4Sum II](../problems/0454-4sum-ii/README.md) | Medium | Count the sums of the first two arrays; look up the negated sums of the last two; Hash the last array, loop over triples | local tests only |
+| 455 | [Assign Cookies](../problems/0455-assign-cookies/README.md) | Easy | Sort both; give the least greedy child the smallest cookie that satisfies it; Sort both; give the largest cookie to the greediest child it can satisfy | local tests only |

@@ -1,0 +1,41 @@
+{
+  "id": 448,
+  "slug": "find-all-numbers-disappeared-in-an-array",
+  "title": "Find All Numbers Disappeared in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "index-as-hash",
+    "sign-marking",
+    "hash-set"
+  ],
+  "signature": {
+    "name": "findDisappearedNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sign_marking",
+      "name": "Negate the cell that each value points to; cells left positive name the missing values",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "hash_set",
+      "name": "Put the values in a set and list what is absent from 1..n",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

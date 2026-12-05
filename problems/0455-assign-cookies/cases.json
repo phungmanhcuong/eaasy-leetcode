@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3], [1, 1]], "expected": 1},
+    {"name": "example 2", "args": [[1, 2], [1, 2, 3]], "expected": 2},
+    {"name": "no cookies", "args": [[1, 2, 3], []], "expected": 0},
+    {"name": "cookies too small for most", "args": [[10, 9, 8, 7], [5, 6, 7, 8]], "expected": 2},
+    {"name": "one cookie for equal children", "args": [[1, 1, 1], [1]], "expected": 1},
+    {"name": "all cookies too small", "args": [[2, 3], [1, 1]], "expected": 0},
+    {"name": "one big cookie", "args": [[1, 2, 3], [3]], "expected": 1},
+    {"name": "exact fits", "args": [[1, 2, 3], [3, 2, 1]], "expected": 3},
+    {"name": "a big cookie must not be wasted on a small child", "args": [[1, 5], [5, 1]], "expected": 2},
+    {"name": "more cookies than children", "args": [[2], [1, 1, 2, 3]], "expected": 1}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 452,
+  "slug": "minimum-number-of-arrows-to-burst-balloons",
+  "title": "Minimum Number of Arrows to Burst Balloons",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "interval-scheduling",
+    "greedy-earliest-end",
+    "interval-stabbing"
+  ],
+  "signature": {
+    "name": "findMinArrowShots",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_end",
+      "name": "Sort by right end; shoot at the right end of the first balloon not yet burst",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "sort_by_start_shrink",
+      "name": "Sort by left end; keep the common part of the current group, start a new group when it becomes empty",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}
