@@ -1,0 +1,36 @@
+{
+  "id": 2932,
+  "slug": "maximum-strong-pair-xor-i",
+  "title": "Maximum Strong Pair XOR I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "trie",
+    "sliding-window"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "maximumStrongPairXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_pairs",
+      "name": "The array is tiny, so try every pair (also a number with itself); keep the biggest XOR among pairs with |x - y| <= min(x, y)",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

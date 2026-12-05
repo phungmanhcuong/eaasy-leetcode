@@ -1,0 +1,36 @@
+{
+  "id": 2926,
+  "slug": "maximum-balanced-subsequence-sum",
+  "title": "Maximum Balanced Subsequence Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "dp-with-fenwick-max"
+  ],
+  "signature": {
+    "name": "maxBalancedSubsequenceSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fenwick_max",
+      "name": "The rule nums[j] - nums[i] >= j - i means nums[i] - i <= nums[j] - j, so the keys nums[i] - i must not go down; best[j] = nums[j] + the best earlier sum with a key at most nums[j] - j; a Fenwick tree for prefix maximum over the sorted keys gives that fast",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

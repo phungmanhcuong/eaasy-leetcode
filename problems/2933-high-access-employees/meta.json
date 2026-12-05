@@ -1,0 +1,35 @@
+{
+  "id": 2933,
+  "slug": "high-access-employees",
+  "title": "High-Access Employees",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "group-sort-window"
+  ],
+  "signature": {
+    "name": "findHighAccessEmployees",
+    "params": [
+      {
+        "name": "access_times",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_in_an_hour",
+      "name": "Group the times by employee and sort them; an employee is 'high access' if some 3 accesses in a row (after sorting) are less than 60 minutes apart from first to last",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

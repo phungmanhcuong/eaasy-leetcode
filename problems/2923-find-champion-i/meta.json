@@ -1,0 +1,33 @@
+{
+  "id": 2923,
+  "slug": "find-champion-i",
+  "title": "Find Champion I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "read-the-table"
+  ],
+  "signature": {
+    "name": "findChampion",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "beats_everyone",
+      "name": "The champion is the team whose row says it beats every other team",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

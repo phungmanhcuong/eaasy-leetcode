@@ -1,0 +1,38 @@
+{
+  "id": 2929,
+  "slug": "distribute-candies-among-children-ii",
+  "title": "Distribute Candies Among Children II",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "combinatorics",
+    "enumeration"
+  ],
+  "patterns": [
+    "inclusion-exclusion"
+  ],
+  "signature": {
+    "name": "distributeCandies",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inclusion_exclusion",
+      "name": "Without a limit there are C(n + 2, 2) ways; subtract the ways where some child gets more than limit, add back the ways where two do, and subtract those where all three do",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

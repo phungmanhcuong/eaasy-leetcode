@@ -1,0 +1,38 @@
+{
+  "id": 2928,
+  "slug": "distribute-candies-among-children-i",
+  "title": "Distribute Candies Among Children I",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "combinatorics",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-split"
+  ],
+  "signature": {
+    "name": "distributeCandies",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_loops",
+      "name": "Try every amount for the first and second child; the third gets the rest; count the splits where everyone is within the limit",
+      "time": "O(limit^2)",
+      "space": "O(1)"
+    }
+  ]
+}

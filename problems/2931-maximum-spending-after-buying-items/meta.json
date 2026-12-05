@@ -1,0 +1,36 @@
+{
+  "id": 2931,
+  "slug": "maximum-spending-after-buying-items",
+  "title": "Maximum Spending After Buying Items",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "sort-and-pair-by-day"
+  ],
+  "signature": {
+    "name": "maxSpending",
+    "params": [
+      {
+        "name": "values",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cheapest_first",
+      "name": "Each day costs price times day number, so cheap items should be bought early; buying the cheapest remaining item each day is always allowed, so sort all prices and multiply the i-th cheapest by day i",
+      "time": "O(mn log(mn))",
+      "space": "O(mn)"
+    }
+  ]
+}

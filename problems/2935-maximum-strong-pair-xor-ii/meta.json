@@ -1,0 +1,36 @@
+{
+  "id": 2935,
+  "slug": "maximum-strong-pair-xor-ii",
+  "title": "Maximum Strong Pair XOR II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "trie",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sorted-window-with-binary-trie"
+  ],
+  "signature": {
+    "name": "maximumStrongPairXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_trie",
+      "name": "For x <= y the pair is strong when y <= 2x; sort, and for each y keep a window of the x values with 2x >= y in a binary trie (with counts so we can remove); ask the trie for the best XOR with y",
+      "time": "O(n log V)",
+      "space": "O(n log V)"
+    }
+  ]
+}

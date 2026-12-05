@@ -1,0 +1,39 @@
+{
+  "id": 2925,
+  "slug": "maximum-score-after-applying-operations-on-a-tree",
+  "title": "Maximum Score After Applying Operations on a Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-dp-cheapest-to-keep"
+  ],
+  "signature": {
+    "name": "maximumScoreAfterOperations",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "values"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_cheapest",
+      "name": "Take everything except a cheapest set of nodes that leaves at least one node on every root-to-leaf path; for a node, that cost is its own value, or the total cost of its children's subtrees (a leaf must keep itself)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

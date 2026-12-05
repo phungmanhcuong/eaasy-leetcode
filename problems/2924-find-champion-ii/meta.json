@@ -1,0 +1,36 @@
+{
+  "id": 2924,
+  "slug": "find-champion-ii",
+  "title": "Find Champion II",
+  "difficulty": "Medium",
+  "topics": [
+    "graph"
+  ],
+  "patterns": [
+    "no-incoming-edges"
+  ],
+  "signature": {
+    "name": "findChampion",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "unbeaten",
+      "name": "An edge a -> b means a beats b; the champion must have no incoming edge; if exactly one team has none, it is the champion, otherwise there is no single champion",
+      "time": "O(n + m)",
+      "space": "O(n)"
+    }
+  ]
+}

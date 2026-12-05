@@ -1,0 +1,34 @@
+{
+  "id": 2930,
+  "slug": "number-of-strings-which-can-be-rearranged-to-contain-substring",
+  "title": "Number of Strings Which Can Be Rearranged to Contain Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "inclusion-exclusion"
+  ],
+  "signature": {
+    "name": "stringCount",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_bad_strings",
+      "name": "A good string has at least one l, at least two e and at least one t; count all 26^n strings and remove the bad ones with inclusion-exclusion over the three conditions",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}
