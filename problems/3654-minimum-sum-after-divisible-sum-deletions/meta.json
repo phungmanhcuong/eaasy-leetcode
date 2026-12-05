@@ -1,0 +1,39 @@
+{
+  "id": 3654,
+  "slug": "minimum-sum-after-divisible-sum-deletions",
+  "title": "Minimum Sum After Divisible Sum Deletions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-remainder-dp"
+  ],
+  "signature": {
+    "name": "minArraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_or_drop_gap",
+      "name": "Deleted parts between kept numbers must add up to a multiple of k; best[i] = smallest sum for the first i numbers: keep number i, or delete everything back to an earlier point with the same prefix-sum remainder; remember the best value per remainder",
+      "time": "O(n)",
+      "space": "O(n + k)"
+    }
+  ]
+}

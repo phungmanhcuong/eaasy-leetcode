@@ -1,0 +1,38 @@
+{
+  "id": 3655,
+  "slug": "xor-after-range-multiplication-queries-ii",
+  "title": "XOR After Range Multiplication Queries II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sqrt-decomposition"
+  ],
+  "signature": {
+    "name": "xorAfterQueries",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "small_and_large_steps",
+      "name": "Queries with a large step touch few indexes, so apply them directly; for each small step k, record the queries as multiply marks at the start and an inverse mark just past the end of each run, then sweep every k-th position to spread the products",
+      "time": "O((n + q) sqrt(n) + q log mod)",
+      "space": "O(n)"
+    }
+  ]
+}

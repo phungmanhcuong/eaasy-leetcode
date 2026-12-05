@@ -1,0 +1,42 @@
+{
+  "id": 3652,
+  "slug": "best-time-to-buy-and-sell-stock-using-strategy",
+  "title": "Best Time to Buy and Sell Stock using Strategy",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-window"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "strategy"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_window_change",
+      "name": "Start from the profit of the given strategy; changing a window of k days removes that window's old profit and adds the prices of its second half (those days become 'sell'); prefix sums give every window's change in O(1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

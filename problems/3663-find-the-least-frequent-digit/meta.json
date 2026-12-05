@@ -1,0 +1,35 @@
+{
+  "id": 3663,
+  "slug": "find-the-least-frequent-digit",
+  "title": "Find The Least Frequent Digit",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "count-digits"
+  ],
+  "signature": {
+    "name": "getLeastFrequentDigit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rarest_digit",
+      "name": "Count each digit of n; among the digits that appear, return the one with the smallest count (the smaller digit on a tie)",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

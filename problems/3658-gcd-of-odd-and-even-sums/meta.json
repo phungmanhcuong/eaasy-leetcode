@@ -1,0 +1,33 @@
+{
+  "id": 3658,
+  "slug": "gcd-of-odd-and-even-sums",
+  "title": "GCD of Odd and Even Sums",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "gcdOfOddEvenSums",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "answer_is_n",
+      "name": "The first n odd numbers add up to n^2 and the first n even numbers to n(n + 1); their gcd is n, since n and n + 1 share no factor",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

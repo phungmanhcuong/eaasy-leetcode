@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2765 problems solved.
+2774 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2771,3 +2771,12 @@
 | 3649 | [Number of Perfect Pairs](../problems/3649-number-of-perfect-pairs/README.md) | Medium | With x = |a| <= y = |b|, the conditions reduce to y <= 2x; sort the absolute values and, for each one, count the earlier values at least half of it with a moving pointer | local tests only |
 | 3650 | [Minimum Cost Path with Edge Reversals](../problems/3650-minimum-cost-path-with-edge-reversals/README.md) | Medium | A switch lets you walk an incoming edge backwards for twice its weight; a shortest path never visits a node twice, so just add every edge reversed with double weight and run Dijkstra | local tests only |
 | 3651 | [Minimum Cost Path with Teleportations](../problems/3651-minimum-cost-path-with-teleportations/README.md) | Hard | best_t[cell] = least cost to reach a cell using at most t teleports; a teleport layer gives each cell the best cost of any cell with an equal or larger value (a suffix minimum over cells sorted by value); then a right/down pass adds normal moves | local tests only |
+| 3652 | [Best Time to Buy and Sell Stock using Strategy](../problems/3652-best-time-to-buy-and-sell-stock-using-strategy/README.md) | Medium | Start from the profit of the given strategy; changing a window of k days removes that window's old profit and adds the prices of its second half (those days become 'sell'); prefix sums give every window's change in O(1) | local tests only |
+| 3653 | [XOR After Range Multiplication Queries I](../problems/3653-xor-after-range-multiplication-queries-i/README.md) | Medium | The sizes are small: apply every query directly (multiply every k-th number from l to r, modulo 10^9 + 7), then XOR all numbers | local tests only |
+| 3654 | [Minimum Sum After Divisible Sum Deletions](../problems/3654-minimum-sum-after-divisible-sum-deletions/README.md) | Medium | Deleted parts between kept numbers must add up to a multiple of k; best[i] = smallest sum for the first i numbers: keep number i, or delete everything back to an earlier point with the same prefix-sum remainder; remember the best value per remainder | local tests only |
+| 3655 | [XOR After Range Multiplication Queries II](../problems/3655-xor-after-range-multiplication-queries-ii/README.md) | Hard | Queries with a large step touch few indexes, so apply them directly; for each small step k, record the queries as multiply marks at the start and an inverse mark just past the end of each run, then sweep every k-th position to spread the products | local tests only |
+| 3658 | [GCD of Odd and Even Sums](../problems/3658-gcd-of-odd-and-even-sums/README.md) | Easy | The first n odd numbers add up to n^2 and the first n even numbers to n(n + 1); their gcd is n, since n and n + 1 share no factor | local tests only |
+| 3659 | [Partition Array Into K-Distinct Groups](../problems/3659-partition-array-into-k-distinct-groups/README.md) | Medium | There must be n / k groups of k numbers; it works exactly when n is divisible by k and no value appears more than n / k times (each group can hold one copy) | local tests only |
+| 3660 | [Jump Game IX](../problems/3660-jump-game-ix/README.md) | Medium | From i you can reach the largest value before it, and you can cross to the right side exactly when that prefix maximum is bigger than the smallest value after i; so going from the right, ans[i] = ans[i + 1] if prefixMax[i] > suffixMin[i + 1], else prefixMax[i] | local tests only |
+| 3663 | [Find The Least Frequent Digit](../problems/3663-find-the-least-frequent-digit/README.md) | Easy | Count each digit of n; among the digits that appear, return the one with the smallest count (the smaller digit on a tie) | local tests only |
+| 3664 | [Two-Letter Card Game](../problems/3664-two-letter-card-game/README.md) | Medium | Only cards with x matter: 'x?' cards, '?x' cards and 'xx' cards; two 'x?' cards pair if their other letters differ, and an 'xx' card pairs with any 'x?' or '?x'; for each way to share the 'xx' cards between the two sides, each side matches as many of its cards as possible with them (taking from its most common letter) and pairs the rest among themselves | local tests only |

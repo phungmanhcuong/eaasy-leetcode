@@ -1,0 +1,38 @@
+{
+  "id": 3659,
+  "slug": "partition-array-into-k-distinct-groups",
+  "title": "Partition Array Into K-Distinct Groups",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-check"
+  ],
+  "signature": {
+    "name": "partitionArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fits_in_groups",
+      "name": "There must be n / k groups of k numbers; it works exactly when n is divisible by k and no value appears more than n / k times (each group can hold one copy)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 3664,
+  "slug": "two-letter-card-game",
+  "title": "Two-Letter Card Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "matching-with-groups"
+  ],
+  "signature": {
+    "name": "score",
+    "params": [
+      {
+        "name": "cards",
+        "type": "string[]"
+      },
+      {
+        "type": "character",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_the_doubles",
+      "name": "Only cards with x matter: 'x?' cards, '?x' cards and 'xx' cards; two 'x?' cards pair if their other letters differ, and an 'xx' card pairs with any 'x?' or '?x'; for each way to share the 'xx' cards between the two sides, each side matches as many of its cards as possible with them (taking from its most common letter) and pairs the rest among themselves",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

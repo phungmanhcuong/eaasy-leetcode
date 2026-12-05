@@ -1,0 +1,39 @@
+{
+  "id": 3653,
+  "slug": "xor-after-range-multiplication-queries-i",
+  "title": "XOR After Range Multiplication Queries I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "simulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "xorAfterQueries",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "apply_each_query",
+      "name": "The sizes are small: apply every query directly (multiply every k-th number from l to r, modulo 10^9 + 7), then XOR all numbers",
+      "time": "O(q * n)",
+      "space": "O(1)"
+    }
+  ]
+}

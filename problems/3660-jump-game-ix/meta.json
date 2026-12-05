@@ -1,0 +1,33 @@
+{
+  "id": 3660,
+  "slug": "jump-game-ix",
+  "title": "Jump Game IX",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "prefix-max-suffix-min"
+  ],
+  "signature": {
+    "name": "maxValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "blocks_from_the_right",
+      "name": "From i you can reach the largest value before it, and you can cross to the right side exactly when that prefix maximum is bigger than the smallest value after i; so going from the right, ans[i] = ans[i + 1] if prefixMax[i] > suffixMin[i + 1], else prefixMax[i]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
