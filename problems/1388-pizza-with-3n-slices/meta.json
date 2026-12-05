@@ -1,0 +1,37 @@
+{
+  "id": 1388,
+  "slug": "pizza-with-3n-slices",
+  "title": "Pizza With 3n Slices",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "circular-non-adjacent-selection",
+    "house-robber-with-a-count",
+    "two-cases-for-a-circle"
+  ],
+  "signature": {
+    "name": "maxSizeSlices",
+    "params": [
+      {
+        "name": "slices",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_choose_n_non_adjacent",
+      "name": "Choose n slices, no two neighbours, on a circle: solve the straight-line version twice (without the first slice, without the last) with DP over (position, slices chosen)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

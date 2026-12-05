@@ -1,0 +1,35 @@
+{
+  "id": 1390,
+  "slug": "four-divisors",
+  "title": "Four Divisors",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "prime-factorization",
+    "sieve-theory"
+  ],
+  "patterns": [
+    "divisors-up-to-the-square-root"
+  ],
+  "signature": {
+    "name": "sumFourDivisors",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "divisor_pairs",
+      "name": "List divisors in pairs (d, x / d) up to the square root; stop early after more than four",
+      "time": "O(n * sqrt(max))",
+      "space": "O(1)"
+    }
+  ]
+}

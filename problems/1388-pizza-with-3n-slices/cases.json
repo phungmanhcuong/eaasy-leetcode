@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5, 6]], "expected": 10},
+    {"name": "example 2", "args": [[8, 9, 8, 6, 1, 1]], "expected": 16},
+    {"name": "three slices", "args": [[5, 1, 2]], "expected": 5},
+    {"name": "all equal", "args": [[3, 3, 3, 3, 3, 3]], "expected": 6},
+    {"name": "the first and last are neighbours", "args": [[9, 1, 1, 1, 1, 9]], "expected": 10},
+    {"name": "nine slices", "args": [[4, 1, 2, 5, 8, 3, 1, 9, 7]], "expected": 21}
+  ]
+}

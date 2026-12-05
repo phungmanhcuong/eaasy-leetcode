@@ -1,0 +1,40 @@
+{
+  "id": 1386,
+  "slug": "cinema-seat-allocation",
+  "title": "Cinema Seat Allocation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "only-rows-with-reservations",
+    "bitmask-of-taken-seats"
+  ],
+  "signature": {
+    "name": "maxNumberOfFamilies",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "reservedSeats"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rows_with_masks",
+      "name": "Rows without reservations fit 2 families; for the others check the three 4-seat blocks (2-5, 4-7, 6-9) against a bitmask",
+      "time": "O(reservations)",
+      "space": "O(rows with reservations)"
+    }
+  ]
+}

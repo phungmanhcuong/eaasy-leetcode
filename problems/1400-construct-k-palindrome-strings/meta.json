@@ -1,0 +1,39 @@
+{
+  "id": 1400,
+  "slug": "construct-k-palindrome-strings",
+  "title": "Construct K Palindrome Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "odd-counts-bound-palindromes"
+  ],
+  "signature": {
+    "name": "canConstruct",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "odd_count_bounds",
+      "name": "Possible iff k is at most the length and at least the number of letters with an odd count",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

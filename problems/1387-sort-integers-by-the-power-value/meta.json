@@ -1,0 +1,43 @@
+{
+  "id": 1387,
+  "slug": "sort-integers-by-the-power-value",
+  "title": "Sort Integers by The Power Value",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "memoization",
+    "sorting"
+  ],
+  "patterns": [
+    "memoised-collatz-steps",
+    "sort-by-computed-key"
+  ],
+  "signature": {
+    "name": "getKth",
+    "params": [
+      {
+        "name": "lo",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "hi"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_power_then_sort",
+      "name": "Compute each number's step count with a memo (the Collatz rule), sort by (steps, value), take the k-th",
+      "time": "O(n log n) plus the step computations",
+      "space": "O(memo)"
+    }
+  ]
+}

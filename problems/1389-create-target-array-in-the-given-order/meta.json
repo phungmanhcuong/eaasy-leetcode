@@ -1,0 +1,37 @@
+{
+  "id": 1389,
+  "slug": "create-target-array-in-the-given-order",
+  "title": "Create Target Array in the Given Order",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-insertions"
+  ],
+  "signature": {
+    "name": "createTargetArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "index"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "insert_in_order",
+      "name": "Insert each value at its index into a growing list",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

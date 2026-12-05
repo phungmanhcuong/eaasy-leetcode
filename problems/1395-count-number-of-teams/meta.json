@@ -1,0 +1,35 @@
+{
+  "id": 1395,
+  "slug": "count-number-of-teams",
+  "title": "Count Number of Teams",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "count-around-the-middle-soldier"
+  ],
+  "signature": {
+    "name": "numTeams",
+    "params": [
+      {
+        "name": "rating",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "middle_soldier",
+      "name": "For each middle soldier count smaller and larger soldiers on each side; increasing teams = left smaller * right larger, decreasing = left larger * right smaller",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

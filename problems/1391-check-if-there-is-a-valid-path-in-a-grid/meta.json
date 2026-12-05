@@ -1,0 +1,37 @@
+{
+  "id": 1391,
+  "slug": "check-if-there-is-a-valid-path-in-a-grid",
+  "title": "Check if There is a Valid Path in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-of-pipe-pieces",
+    "connections-must-match-both-ways"
+  ],
+  "signature": {
+    "name": "hasValidPath",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "follow_connections",
+      "name": "BFS from the top-left; move to a neighbour only if the current piece opens toward it and the neighbour opens back",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

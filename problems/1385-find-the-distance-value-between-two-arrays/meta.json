@@ -1,0 +1,43 @@
+{
+  "id": 1385,
+  "slug": "find-the-distance-value-between-two-arrays",
+  "title": "Find the Distance Value Between Two Arrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-binary-search-for-nearest"
+  ],
+  "signature": {
+    "name": "findTheDistanceValue",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr2"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_search",
+      "name": "Sort arr2; for each value of arr1 find the nearest arr2 values by binary search and check they are farther than d",
+      "time": "O((m + n) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

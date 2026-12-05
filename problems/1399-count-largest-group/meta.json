@@ -1,0 +1,35 @@
+{
+  "id": 1399,
+  "slug": "count-largest-group",
+  "title": "Count Largest Group",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "group-by-digit-sum",
+    "count-the-largest-groups"
+  ],
+  "signature": {
+    "name": "countLargestGroup",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_sum_groups",
+      "name": "Count how many numbers 1..n have each digit sum; return how many digit sums share the largest count",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

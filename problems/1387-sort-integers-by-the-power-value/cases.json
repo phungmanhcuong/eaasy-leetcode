@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [12, 15, 2], "expected": 13},
+    {"name": "example 2", "args": [7, 11, 4], "expected": 7},
+    {"name": "one number", "args": [1, 1, 1], "expected": 1},
+    {"name": "powers of two are fast", "args": [1, 8, 1], "expected": 1},
+    {"name": "last place", "args": [1, 10, 10], "expected": 9},
+    {"name": "large range", "args": [1, 1000, 777], "expected": 570}
+  ]
+}

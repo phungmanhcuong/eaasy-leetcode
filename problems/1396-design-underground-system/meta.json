@@ -1,0 +1,91 @@
+{
+  "id": 1396,
+  "slug": "design-underground-system",
+  "title": "Design Underground System",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "design"
+  ],
+  "patterns": [
+    "two-hash-maps",
+    "design"
+  ],
+  "signature": {
+    "classname": "UndergroundSystem",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "id"
+          },
+          {
+            "type": "string",
+            "name": "stationName"
+          },
+          {
+            "type": "integer",
+            "name": "t"
+          }
+        ],
+        "name": "checkIn",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "id"
+          },
+          {
+            "type": "string",
+            "name": "stationName"
+          },
+          {
+            "type": "integer",
+            "name": "t"
+          }
+        ],
+        "name": "checkOut",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "startStation"
+          },
+          {
+            "type": "string",
+            "name": "endStation"
+          }
+        ],
+        "name": "getAverageTime",
+        "return": {
+          "type": "double"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "check_ins_and_totals",
+      "name": "One map remembers each traveller's open check-in; another keeps total time and trip count per (start, end) pair",
+      "time": "O(1) per call",
+      "space": "O(travellers + station pairs)"
+    }
+  ]
+}

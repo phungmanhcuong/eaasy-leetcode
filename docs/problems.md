@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1061 problems solved.
+1074 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1067,3 +1067,16 @@
 | 1381 | [Design a Stack With Increment Operation](../problems/1381-design-a-stack-with-increment-operation/README.md) | Medium | Store each increment at the top affected position only; when popping, pass that amount down to the element below | local tests only |
 | 1382 | [Balance a Binary Search Tree](../problems/1382-balance-a-binary-search-tree/README.md) | Medium | Read the values in sorted order (inorder), then build a balanced tree by choosing the middle as the root, recursively | local tests only |
 | 1383 | [Maximum Performance of a Team](../problems/1383-maximum-performance-of-a-team/README.md) | Hard | Go through engineers from most to least efficient; the current one sets the team's efficiency; keep the k largest speeds in a min-heap | local tests only |
+| 1385 | [Find the Distance Value Between Two Arrays](../problems/1385-find-the-distance-value-between-two-arrays/README.md) | Easy | Sort arr2; for each value of arr1 find the nearest arr2 values by binary search and check they are farther than d | local tests only |
+| 1386 | [Cinema Seat Allocation](../problems/1386-cinema-seat-allocation/README.md) | Medium | Rows without reservations fit 2 families; for the others check the three 4-seat blocks (2-5, 4-7, 6-9) against a bitmask | local tests only |
+| 1387 | [Sort Integers by The Power Value](../problems/1387-sort-integers-by-the-power-value/README.md) | Medium | Compute each number's step count with a memo (the Collatz rule), sort by (steps, value), take the k-th | local tests only |
+| 1388 | [Pizza With 3n Slices](../problems/1388-pizza-with-3n-slices/README.md) | Hard | Choose n slices, no two neighbours, on a circle: solve the straight-line version twice (without the first slice, without the last) with DP over (position, slices chosen) | local tests only |
+| 1389 | [Create Target Array in the Given Order](../problems/1389-create-target-array-in-the-given-order/README.md) | Easy | Insert each value at its index into a growing list | local tests only |
+| 1390 | [Four Divisors](../problems/1390-four-divisors/README.md) | Medium | List divisors in pairs (d, x / d) up to the square root; stop early after more than four | local tests only |
+| 1391 | [Check if There is a Valid Path in a Grid](../problems/1391-check-if-there-is-a-valid-path-in-a-grid/README.md) | Medium | BFS from the top-left; move to a neighbour only if the current piece opens toward it and the neighbour opens back | local tests only |
+| 1392 | [Longest Happy Prefix](../problems/1392-longest-happy-prefix/README.md) | Hard | Compute the KMP prefix function; its last value is the length of the longest prefix that is also a suffix | local tests only |
+| 1394 | [Find Lucky Integer in an Array](../problems/1394-find-lucky-integer-in-an-array/README.md) | Easy | Count each value; a lucky number appears exactly as many times as its value; return the largest | local tests only |
+| 1395 | [Count Number of Teams](../problems/1395-count-number-of-teams/README.md) | Medium | For each middle soldier count smaller and larger soldiers on each side; increasing teams = left smaller * right larger, decreasing = left larger * right smaller | local tests only |
+| 1396 | [Design Underground System](../problems/1396-design-underground-system/README.md) | Medium | One map remembers each traveller's open check-in; another keeps total time and trip count per (start, end) pair | local tests only |
+| 1399 | [Count Largest Group](../problems/1399-count-largest-group/README.md) | Easy | Count how many numbers 1..n have each digit sum; return how many digit sums share the largest count | local tests only |
+| 1400 | [Construct K Palindrome Strings](../problems/1400-construct-k-palindrome-strings/README.md) | Medium | Possible iff k is at most the length and at least the number of letters with an odd count | local tests only |
