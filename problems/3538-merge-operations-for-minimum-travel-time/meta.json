@@ -1,0 +1,50 @@
+{
+  "id": 3538,
+  "slug": "merge-operations-for-minimum-travel-time",
+  "title": "Merge Operations for Minimum Travel Time",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-on-kept-signs"
+  ],
+  "signature": {
+    "name": "minTravelTime",
+    "params": [
+      {
+        "name": "l",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[]",
+        "name": "position"
+      },
+      {
+        "type": "integer[]",
+        "name": "time"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kept_sign_dp",
+      "name": "After the merges, the speed at a kept sign is the sum of the times from just after the previous kept sign up to it; so DP over (this kept sign, previous kept sign, merges used), jumping to the next kept sign and paying distance times that speed",
+      "time": "O(n^3 * k)",
+      "space": "O(n^2 * k)"
+    }
+  ]
+}

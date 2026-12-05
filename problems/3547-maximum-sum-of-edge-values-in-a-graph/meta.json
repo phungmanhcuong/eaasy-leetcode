@@ -1,0 +1,38 @@
+{
+  "id": 3547,
+  "slug": "maximum-sum-of-edge-values-in-a-graph",
+  "title": "Maximum Sum of Edge Values in a Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "greedy",
+    "graph"
+  ],
+  "patterns": [
+    "greedy-on-components"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zigzag_values",
+      "name": "Every node has at most 2 edges, so the graph is a set of cycles and paths; hand out the largest values to cycles first, then to paths, bigger parts first; inside a part, place values in a zigzag (largest in the middle, the next ones on alternating sides) so big values sit next to big values",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

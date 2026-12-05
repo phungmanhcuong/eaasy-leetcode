@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        5,
+        5,
+        [
+          1,
+          10,
+          100,
+          10000,
+          1000000
+        ]
+      ],
+      "expected": 991600007
+    },
+    {
+      "name": "example 2",
+      "args": [
+        2,
+        2,
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": 170
+    },
+    {
+      "name": "example 3",
+      "args": [
+        1,
+        1,
+        [
+          28
+        ]
+      ],
+      "expected": 28
+    },
+    {
+      "name": "carry matters",
+      "args": [
+        3,
+        1,
+        [
+          2,
+          3
+        ]
+      ],
+      "expected": 36
+    }
+  ]
+}

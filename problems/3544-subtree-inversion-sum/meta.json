@@ -1,0 +1,43 @@
+{
+  "id": 3544,
+  "slug": "subtree-inversion-sum",
+  "title": "Subtree Inversion Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-dp-with-distance"
+  ],
+  "signature": {
+    "name": "subtreeInversionSum",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distance_and_sign",
+      "name": "Tree DP with two extra values per node: the distance to the nearest flipped ancestor (capped at k) and the current sign; a node may be flipped only if that distance is at least k, which flips the sign below it and resets the distance to 1",
+      "time": "O(n * k)",
+      "space": "O(n * k)"
+    }
+  ]
+}

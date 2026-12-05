@@ -1,0 +1,45 @@
+{
+  "id": 3539,
+  "slug": "find-sum-of-array-product-of-magical-sequences",
+  "title": "Find Sum of Array Product of Magical Sequences",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "bit-manipulation",
+    "combinatorics",
+    "bitmask"
+  ],
+  "patterns": [
+    "dp-with-carry"
+  ],
+  "signature": {
+    "name": "magicalSum",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_with_carry",
+      "name": "A sequence only matters through how many times each index is used; go through the indexes as binary digits, choosing a count c for each (weight nums^c / c!), adding it to the carry and reading off one bit; at the end the leftover carry adds its own bits; multiply by m! for the orders",
+      "time": "O(n * m^3 * k)",
+      "space": "O(m^2 * k)"
+    }
+  ]
+}
