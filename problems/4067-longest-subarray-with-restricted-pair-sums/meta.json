@@ -1,0 +1,34 @@
+{
+  "id": 4067,
+  "slug": "longest-subarray-with-restricted-pair-sums",
+  "title": "Longest Subarray With Restricted Pair Sums",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-counts"
+  ],
+  "signature": {
+    "name": "maxSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_with_value_counts",
+      "name": "A smaller piece of a valid subarray is still valid, so slide a window; a new number can only break the rule together with numbers already inside, so check (with value counts, values are at most 500) whether it is the sum of two numbers inside, or plus one number inside makes another, and shrink from the left until it is fine",
+      "time": "O(n * 500)",
+      "space": "O(500)"
+    }
+  ]
+}

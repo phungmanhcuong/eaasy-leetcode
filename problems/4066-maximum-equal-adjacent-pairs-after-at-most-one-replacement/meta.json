@@ -1,0 +1,34 @@
+{
+  "id": 4066,
+  "slug": "maximum-equal-adjacent-pairs-after-at-most-one-replacement",
+  "title": "Maximum Equal Adjacent Pairs After at Most One Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-pairs-of-values"
+  ],
+  "signature": {
+    "name": "maxEqualAdjacentPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_value_pair",
+      "name": "Replacing x with y makes every neighbouring (x, y) or (y, x) pair equal and breaks nothing; so add the current equal pairs to the largest count of neighbours with one particular pair of different values",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

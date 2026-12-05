@@ -1,0 +1,35 @@
+{
+  "id": 4068,
+  "slug": "maximize-meeting-earnings-with-idle-gaps",
+  "title": "Maximize Meeting Earnings with Idle Gaps",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "weighted-interval-scheduling"
+  ],
+  "signature": {
+    "name": "maxEarnings",
+    "params": [
+      {
+        "name": "meetings",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chain_dp",
+      "name": "Write the gaps differently: the total is (first meeting: revenue - its end) + (each middle meeting: revenue - its length) + (last meeting: revenue + its start); process meetings by end time, keeping the best 'open chain' value and a prefix maximum over end times",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

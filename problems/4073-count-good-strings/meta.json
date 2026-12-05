@@ -1,0 +1,30 @@
+{
+  "id": 4073,
+  "slug": "count-good-strings",
+  "title": "Count Good Strings",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "fibonacci-fast-doubling"
+  ],
+  "signature": {
+    "name": "countGoodStrings",
+    "params": [
+      {
+        "name": "n",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "runs_are_odd",
+      "name": "Good strings are exactly the strings whose runs of equal letters all have odd length; choosing the first letter (2 ways) and splitting n into odd run lengths (Fibonacci F(n) ways) gives 2 * F(n), computed mod 10^9 + 7 with fast doubling",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

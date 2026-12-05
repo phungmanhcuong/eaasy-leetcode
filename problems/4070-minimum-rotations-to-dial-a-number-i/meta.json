@@ -1,0 +1,30 @@
+{
+  "id": 4070,
+  "slug": "minimum-rotations-to-dial-a-number-i",
+  "title": "Minimum Rotations to Dial a Number I",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "minRotations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shorter_way_round",
+      "name": "Move the pointer from digit to digit, each time going the shorter way around the dial: min(d, 10 - d) steps",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

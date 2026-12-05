@@ -1,0 +1,30 @@
+{
+  "id": 4072,
+  "slug": "maximum-alternating-subarray-sum-with-one-deletion",
+  "title": "Maximum Alternating Subarray Sum With One Deletion",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "kadane-with-states"
+  ],
+  "signature": {
+    "name": "maxAlternatingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sign_and_deletion_states",
+      "name": "Keep, for subarrays ending at i, the best alternating sum with nums[i] added or subtracted, with or without a deletion used; a deletion of nums[i - 1] links i straight to i - 2 with the opposite sign",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
