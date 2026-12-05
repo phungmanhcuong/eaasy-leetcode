@@ -1,0 +1,43 @@
+{
+  "id": 3593,
+  "slug": "minimum-increments-to-equalize-leaf-paths",
+  "title": "Minimum Increments to Equalize Leaf Paths",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-dp-bottom-up"
+  ],
+  "signature": {
+    "name": "minIncrease",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "raise_lighter_children",
+      "name": "Work from the leaves up: each node's heaviest path down is its cost plus its heaviest child path; at each node, every child whose heaviest path is lighter than the heaviest child's must be raised once (raising the child itself is enough)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

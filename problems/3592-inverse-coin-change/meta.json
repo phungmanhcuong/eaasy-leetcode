@@ -1,0 +1,33 @@
+{
+  "id": 3592,
+  "slug": "inverse-coin-change",
+  "title": "Inverse Coin Change",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "rebuild-coin-dp"
+  ],
+  "signature": {
+    "name": "findCoins",
+    "params": [
+      {
+        "name": "numWays",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_coins_as_needed",
+      "name": "Go through the amounts from small to large, keeping the coin-change counts for the coins found so far; if the given count is exactly one more than ours, that amount must be a coin (the extra way is the coin alone); if equal, it is not; anything else means no coin set fits",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

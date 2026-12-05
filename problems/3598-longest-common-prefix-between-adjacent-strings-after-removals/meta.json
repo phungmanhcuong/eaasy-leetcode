@@ -1,0 +1,33 @@
+{
+  "id": 3598,
+  "slug": "longest-common-prefix-between-adjacent-strings-after-removals",
+  "title": "Longest Common Prefix Between Adjacent Strings After Removals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "prefix-and-suffix-max"
+  ],
+  "signature": {
+    "name": "longestCommonPrefix",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "neighbour_pairs",
+      "name": "Compute the common prefix of every neighbour pair; removing word i loses its two pairs and adds the pair (i - 1, i + 1); the best of the rest comes from prefix and suffix maximums",
+      "time": "O(S)",
+      "space": "O(n)"
+    }
+  ]
+}

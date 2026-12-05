@@ -1,0 +1,43 @@
+{
+  "id": 3590,
+  "slug": "kth-smallest-path-xor-sum",
+  "title": "Kth Smallest Path XOR Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search",
+    "ordered-set"
+  ],
+  "patterns": [
+    "small-to-large-on-tree"
+  ],
+  "signature": {
+    "name": "kthSmallest",
+    "params": [
+      {
+        "name": "par",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "vals"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sack_with_fenwick",
+      "name": "Keep the root-to-node XOR of every node; for each subtree, the answer is the k-th smallest different value inside it; walk the tree keeping the biggest child's values and adding the smaller children's values again (each node is re-added O(log n) times); a Fenwick tree over values that are present answers 'k-th smallest'",
+      "time": "O(n log n log V)",
+      "space": "O(n + V)"
+    }
+  ]
+}

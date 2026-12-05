@@ -1,0 +1,44 @@
+{
+  "id": 3600,
+  "slug": "maximize-spanning-tree-stability-with-upgrades",
+  "title": "Maximize Spanning Tree Stability with Upgrades",
+  "difficulty": "Hard",
+  "topics": [
+    "binary-search",
+    "greedy",
+    "union-find",
+    "graph",
+    "minimum-spanning-tree"
+  ],
+  "patterns": [
+    "binary-search-with-union-find"
+  ],
+  "signature": {
+    "name": "maxStability",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_with_kruskal",
+      "name": "Binary search the stability X; required edges must all reach X; then join with optional edges already at least X for free, and with optional edges that reach X only when doubled, counting those upgrades; X works if everything is joined with at most k upgrades",
+      "time": "O(E log S * alpha)",
+      "space": "O(n)"
+    }
+  ]
+}

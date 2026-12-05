@@ -1,0 +1,39 @@
+{
+  "id": 3599,
+  "slug": "partition-array-to-minimize-xor",
+  "title": "Partition Array to Minimize XOR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "partition-dp-min-max"
+  ],
+  "signature": {
+    "name": "minXor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_xor_dp",
+      "name": "best[j][i] = smallest possible largest-piece XOR when the first i numbers are cut into j pieces; the last piece's XOR comes from prefix XORs, so try every start for it",
+      "time": "O(k * n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

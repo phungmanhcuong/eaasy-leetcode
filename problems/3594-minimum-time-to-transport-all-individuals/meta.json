@@ -1,0 +1,53 @@
+{
+  "id": 3594,
+  "slug": "minimum-time-to-transport-all-individuals",
+  "title": "Minimum Time to Transport All Individuals",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path",
+    "bitmask"
+  ],
+  "patterns": [
+    "dijkstra-over-states"
+  ],
+  "signature": {
+    "name": "minTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer[]",
+        "name": "time"
+      },
+      {
+        "type": "double[]",
+        "name": "mul"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_groups",
+      "name": "Dijkstra over (who is still at the base, current stage, which side the boat is on); a forward trip takes a group of up to k people from the base, a return trip brings one person back; each trip's time is (slowest time) * mul[stage], and the stage moves on by the whole minutes of the trip",
+      "time": "O(2^n * m * 2^n)",
+      "space": "O(2^n * m)"
+    }
+  ]
+}

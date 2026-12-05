@@ -1,0 +1,36 @@
+{
+  "id": 3591,
+  "slug": "check-if-any-element-has-prime-frequency",
+  "title": "Check if Any Element Has Prime Frequency",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting",
+    "number-theory"
+  ],
+  "patterns": [
+    "count-then-check"
+  ],
+  "signature": {
+    "name": "checkPrimeFrequency",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_count",
+      "name": "Count each value; return true if some count is a prime number",
+      "time": "O(n sqrt n)",
+      "space": "O(n)"
+    }
+  ]
+}

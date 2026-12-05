@@ -1,0 +1,35 @@
+{
+  "id": 3597,
+  "slug": "partition-string",
+  "title": "Partition String ",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "trie",
+    "simulation"
+  ],
+  "patterns": [
+    "greedy-with-set"
+  ],
+  "signature": {
+    "name": "partitionString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_until_new",
+      "name": "Grow the current piece one letter at a time; as soon as it is a piece not seen before, record it and start a new piece; a last piece that is not new is dropped",
+      "time": "O(n * sqrt n)",
+      "space": "O(n)"
+    }
+  ]
+}
