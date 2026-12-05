@@ -1,0 +1,44 @@
+{
+  "id": 3609,
+  "slug": "minimum-moves-to-reach-target-in-grid",
+  "title": "Minimum Moves to Reach Target in Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "work-backwards"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "sx",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "sy"
+      },
+      {
+        "type": "integer",
+        "name": "tx"
+      },
+      {
+        "type": "integer",
+        "name": "ty"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "undo_moves",
+      "name": "Every move adds max(x, y) to one coordinate, which then becomes the larger one; so from the target, the last move can be undone in only one way (two when x = y); undo moves until reaching the start or going below it",
+      "time": "O(log max)",
+      "space": "O(log max)"
+    }
+  ]
+}

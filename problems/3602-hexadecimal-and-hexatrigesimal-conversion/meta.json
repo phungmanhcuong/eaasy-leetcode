@@ -1,0 +1,33 @@
+{
+  "id": 3602,
+  "slug": "hexadecimal-and-hexatrigesimal-conversion",
+  "title": "Hexadecimal and Hexatrigesimal Conversion",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "base-conversion"
+  ],
+  "signature": {
+    "name": "concatHex36",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_bases",
+      "name": "Write n squared in base 16 and n cubed in base 36 (digits 0-9 then A-Z) and join the two strings",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 3603,
+  "slug": "minimum-cost-path-with-alternating-directions-ii",
+  "title": "Minimum Cost Path with Alternating Directions II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-path-dp"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "waitCost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "path_with_waits",
+      "name": "Moves and waits take turns, so the cost of a path is the entry cost (i + 1) * (j + 1) of every cell on it plus the wait cost of every cell except the first and last; a right/down path DP finds the cheapest",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

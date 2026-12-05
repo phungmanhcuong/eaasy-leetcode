@@ -1,0 +1,47 @@
+{
+  "id": 3607,
+  "slug": "power-grid-maintenance",
+  "title": "Power Grid Maintenance",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "union-find-with-heaps"
+  ],
+  "signature": {
+    "name": "processQueries",
+    "params": [
+      {
+        "name": "c",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "connections"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grid_heaps",
+      "name": "Stations in one grid never change, so find the grids with union-find and keep a min-heap of station ids per grid; going offline just marks the station, and a check skips offline stations at the top of the heap",
+      "time": "O((c + q) log c)",
+      "space": "O(c)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 3605,
+  "slug": "minimum-stability-factor-of-array",
+  "title": "Minimum Stability Factor of Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy",
+    "segment-tree",
+    "number-theory"
+  ],
+  "patterns": [
+    "binary-search-with-greedy"
+  ],
+  "signature": {
+    "name": "minStable",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "maxC"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_and_break",
+      "name": "Binary search the answer L; going left to right, whenever the L + 1 numbers ending here still share a factor (gcd >= 2) and none of them was changed, change the current one to 1 (the rightmost change helps the most later windows); a sparse table gives window gcds",
+      "time": "O(n log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}

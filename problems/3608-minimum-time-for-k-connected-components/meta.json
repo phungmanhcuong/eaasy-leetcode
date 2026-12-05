@@ -1,0 +1,43 @@
+{
+  "id": 3608,
+  "slug": "minimum-time-for-k-connected-components",
+  "title": "Minimum Time for K Connected Components",
+  "difficulty": "Medium",
+  "topics": [
+    "binary-search",
+    "union-find",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "union-find-in-reverse"
+  ],
+  "signature": {
+    "name": "minTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_late_edges_first",
+      "name": "Removing every edge with time <= t keeps only the later edges; add edges from the latest time down with union-find, and the first edge that would drop the group count below k gives the answer (its time)",
+      "time": "O(E log E)",
+      "space": "O(n)"
+    }
+  ]
+}

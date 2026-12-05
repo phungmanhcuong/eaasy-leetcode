@@ -1,0 +1,38 @@
+{
+  "id": 3604,
+  "slug": "minimum-time-to-reach-destination-in-directed-graph",
+  "title": "Minimum Time to Reach Destination in Directed Graph",
+  "difficulty": "Medium",
+  "topics": [
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-with-time-windows"
+  ],
+  "signature": {
+    "name": "minTime",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "earliest_arrival",
+      "name": "Dijkstra on arrival time; at a node reached at time t, an edge open during [start, end] can be taken at max(t, start) if that is not after end, arriving one unit later (waiting is allowed)",
+      "time": "O(E log V)",
+      "space": "O(V + E)"
+    }
+  ]
+}

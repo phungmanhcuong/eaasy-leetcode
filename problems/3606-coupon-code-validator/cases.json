@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["SAVE20", "", "PHARMA5", "SAVE@20"], ["restaurant", "grocery", "pharmacy", "restaurant"], [true, true, true, true]], "expected": ["PHARMA5", "SAVE20"]},
+    {"name": "example 2", "args": [["GROCERY15", "ELECTRONICS_50", "DISCOUNT10"], ["grocery", "electronics", "invalid"], [false, true, true]], "expected": ["ELECTRONICS_50"]}
+  ]
+}

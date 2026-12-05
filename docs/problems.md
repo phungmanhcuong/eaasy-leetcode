@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2725 problems solved.
+2733 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2731,3 +2731,11 @@
 | 3598 | [Longest Common Prefix Between Adjacent Strings After Removals](../problems/3598-longest-common-prefix-between-adjacent-strings-after-removals/README.md) | Medium | Compute the common prefix of every neighbour pair; removing word i loses its two pairs and adds the pair (i - 1, i + 1); the best of the rest comes from prefix and suffix maximums | local tests only |
 | 3599 | [Partition Array to Minimize XOR](../problems/3599-partition-array-to-minimize-xor/README.md) | Medium | best[j][i] = smallest possible largest-piece XOR when the first i numbers are cut into j pieces; the last piece's XOR comes from prefix XORs, so try every start for it | local tests only |
 | 3600 | [Maximize Spanning Tree Stability with Upgrades](../problems/3600-maximize-spanning-tree-stability-with-upgrades/README.md) | Hard | Binary search the stability X; required edges must all reach X; then join with optional edges already at least X for free, and with optional edges that reach X only when doubled, counting those upgrades; X works if everything is joined with at most k upgrades | local tests only |
+| 3602 | [Hexadecimal and Hexatrigesimal Conversion](../problems/3602-hexadecimal-and-hexatrigesimal-conversion/README.md) | Easy | Write n squared in base 16 and n cubed in base 36 (digits 0-9 then A-Z) and join the two strings | local tests only |
+| 3603 | [Minimum Cost Path with Alternating Directions II](../problems/3603-minimum-cost-path-with-alternating-directions-ii/README.md) | Medium | Moves and waits take turns, so the cost of a path is the entry cost (i + 1) * (j + 1) of every cell on it plus the wait cost of every cell except the first and last; a right/down path DP finds the cheapest | local tests only |
+| 3604 | [Minimum Time to Reach Destination in Directed Graph](../problems/3604-minimum-time-to-reach-destination-in-directed-graph/README.md) | Medium | Dijkstra on arrival time; at a node reached at time t, an edge open during [start, end] can be taken at max(t, start) if that is not after end, arriving one unit later (waiting is allowed) | local tests only |
+| 3605 | [Minimum Stability Factor of Array](../problems/3605-minimum-stability-factor-of-array/README.md) | Hard | Binary search the answer L; going left to right, whenever the L + 1 numbers ending here still share a factor (gcd >= 2) and none of them was changed, change the current one to 1 (the rightmost change helps the most later windows); a sparse table gives window gcds | local tests only |
+| 3606 | [Coupon Code Validator](../problems/3606-coupon-code-validator/README.md) | Easy | Keep coupons that are active, have a known business line and a non-empty code of letters, digits and underscores; sort by the fixed business order, then by code | local tests only |
+| 3607 | [Power Grid Maintenance](../problems/3607-power-grid-maintenance/README.md) | Medium | Stations in one grid never change, so find the grids with union-find and keep a min-heap of station ids per grid; going offline just marks the station, and a check skips offline stations at the top of the heap | local tests only |
+| 3608 | [Minimum Time for K Connected Components](../problems/3608-minimum-time-for-k-connected-components/README.md) | Medium | Removing every edge with time <= t keeps only the later edges; add edges from the latest time down with union-find, and the first edge that would drop the group count below k gives the answer (its time) | local tests only |
+| 3609 | [Minimum Moves to Reach Target in Grid](../problems/3609-minimum-moves-to-reach-target-in-grid/README.md) | Hard | Every move adds max(x, y) to one coordinate, which then becomes the larger one; so from the target, the last move can be undone in only one way (two when x = y); undo moves until reaching the start or going below it | local tests only |
