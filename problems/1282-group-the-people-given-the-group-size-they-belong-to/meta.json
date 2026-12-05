@@ -1,0 +1,35 @@
+{
+  "id": 1282,
+  "slug": "group-the-people-given-the-group-size-they-belong-to",
+  "title": "Group the People Given the Group Size They Belong To",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy"
+  ],
+  "patterns": [
+    "bucket-by-required-size",
+    "flush-when-full"
+  ],
+  "signature": {
+    "name": "groupThePeople",
+    "params": [
+      {
+        "name": "groupSizes",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "buckets_by_size",
+      "name": "Collect people by the group size they need; whenever a bucket reaches its size, it becomes a finished group",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

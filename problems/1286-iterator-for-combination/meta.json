@@ -1,0 +1,78 @@
+{
+  "id": 1286,
+  "slug": "iterator-for-combination",
+  "title": "Iterator for Combination",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "design",
+    "iterator"
+  ],
+  "patterns": [
+    "next-combination-in-lexicographic-order",
+    "precompute-all-combinations",
+    "design"
+  ],
+  "signature": {
+    "classname": "CombinationIterator",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "type": "string",
+          "name": "characters"
+        },
+        {
+          "type": "integer",
+          "name": "combinationLength"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "next",
+        "params": [],
+        "return": {
+          "type": "string"
+        }
+      },
+      {
+        "name": "hasNext",
+        "params": [],
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "next_combination",
+      "name": "Keep the current combination as indices; to advance, bump the rightmost index that can still grow and reset the ones after it",
+      "time": "O(length) per call",
+      "space": "O(length)"
+    },
+    {
+      "file": "precomputed_list",
+      "name": "Generate every combination in order at construction time and hand them out one by one",
+      "time": "O(C(n, k) * k) build, O(1) per call",
+      "space": "O(C(n, k) * k)"
+    }
+  ]
+}

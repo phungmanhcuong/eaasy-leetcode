@@ -1,0 +1,32 @@
+{
+  "id": 1281,
+  "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+  "title": "Subtract the Product and Sum of Digits of an Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digit-extraction"
+  ],
+  "signature": {
+    "name": "subtractProductAndSum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digits_by_division",
+      "name": "Take digits with n % 10 and n / 10, multiplying and adding as you go",
+      "time": "O(number of digits)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-969 problems solved.
+979 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -975,3 +975,13 @@
 | 1266 | [Minimum Time Visiting All Points](../problems/1266-minimum-time-visiting-all-points/README.md) | Easy | With diagonal moves, going from one point to the next takes max(|dx|, |dy|) seconds | local tests only |
 | 1267 | [Count Servers that Communicate](../problems/1267-count-servers-that-communicate/README.md) | Medium | Count servers per row and per column; a server communicates iff its row or its column has at least two | local tests only |
 | 1268 | [Search Suggestions System](../problems/1268-search-suggestions-system/README.md) | Medium | Sort the products; for each typed prefix, binary-search its first position and take up to three products that start with it; Trie whose nodes store the three smallest products passing through them | local tests only |
+| 1269 | [Number of Ways to Stay in the Same Place After Some Steps](../problems/1269-number-of-ways-to-stay-in-the-same-place-after-some-steps/README.md) | Hard | DP over steps: ways to be at each position; positions beyond steps / 2 can never return, so they are cut off | local tests only |
+| 1275 | [Find Winner on a Tic Tac Toe Game](../problems/1275-find-winner-on-a-tic-tac-toe-game/README.md) | Easy | Add +1 for A and -1 for B to the row, column and diagonal counters of each move; a counter reaching +3 or -3 decides the game | local tests only |
+| 1276 | [Number of Burgers with No Waste of Ingredients](../problems/1276-number-of-burgers-with-no-waste-of-ingredients/README.md) | Medium | Solve 4J + 2S = tomato, J + S = cheese; accept only whole, non-negative answers | local tests only |
+| 1277 | [Count Square Submatrices with All Ones](../problems/1277-count-square-submatrices-with-all-ones/README.md) | Medium | size[r][c] = 1 + min(up, left, up-left) for a 1-cell; it is also the number of squares with (r, c) as bottom-right corner | local tests only |
+| 1278 | [Palindrome Partitioning III](../problems/1278-palindrome-partitioning-iii/README.md) | Hard | Precompute the changes needed to make each substring a palindrome, then split the string into k parts by DP | local tests only |
+| 1281 | [Subtract the Product and Sum of Digits of an Integer](../problems/1281-subtract-the-product-and-sum-of-digits-of-an-integer/README.md) | Easy | Take digits with n % 10 and n / 10, multiplying and adding as you go | local tests only |
+| 1282 | [Group the People Given the Group Size They Belong To](../problems/1282-group-the-people-given-the-group-size-they-belong-to/README.md) | Medium | Collect people by the group size they need; whenever a bucket reaches its size, it becomes a finished group | local tests only |
+| 1283 | [Find the Smallest Divisor Given a Threshold](../problems/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Binary search the smallest divisor whose sum of rounded-up quotients is within the threshold | local tests only |
+| 1284 | [Minimum Number of Flips to Convert Binary Matrix to Zero Matrix](../problems/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/README.md) | Hard | Pressing a cell twice cancels out, so try every set of cells to press (at most 2^9) and keep the smallest one that clears the matrix; BFS over the matrix encoded as a bitmask; one move flips a cell and its neighbours | local tests only |
+| 1286 | [Iterator for Combination](../problems/1286-iterator-for-combination/README.md) | Medium | Keep the current combination as indices; to advance, bump the rightmost index that can still grow and reset the ones after it; Generate every combination in order at construction time and hand them out one by one | local tests only |

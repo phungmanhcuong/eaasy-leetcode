@@ -1,0 +1,37 @@
+{
+  "id": 1277,
+  "slug": "count-square-submatrices-with-all-ones",
+  "title": "Count Square Submatrices with All Ones",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "largest-square-ending-here",
+    "dp-min-of-three-neighbours",
+    "count-squares-by-their-corner"
+  ],
+  "signature": {
+    "name": "countSquares",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "dp_largest_square",
+      "name": "size[r][c] = 1 + min(up, left, up-left) for a 1-cell; it is also the number of squares with (r, c) as bottom-right corner",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

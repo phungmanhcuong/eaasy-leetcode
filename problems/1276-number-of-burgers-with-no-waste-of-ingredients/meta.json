@@ -1,0 +1,37 @@
+{
+  "id": 1276,
+  "slug": "number-of-burgers-with-no-waste-of-ingredients",
+  "title": "Number of Burgers with No Waste of Ingredients",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "two-linear-equations",
+    "integer-and-non-negative-solution"
+  ],
+  "signature": {
+    "name": "numOfBurgers",
+    "params": [
+      {
+        "name": "tomatoSlices",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "cheeseSlices"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "solve_equations",
+      "name": "Solve 4J + 2S = tomato, J + S = cheese; accept only whole, non-negative answers",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

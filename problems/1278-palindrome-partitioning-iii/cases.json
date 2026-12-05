@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abc", 2], "expected": 1},
+    {"name": "example 2", "args": ["aabbc", 3], "expected": 0},
+    {"name": "example 3", "args": ["leetcode", 8], "expected": 0},
+    {"name": "one part", "args": ["abcd", 1], "expected": 2},
+    {"name": "already a palindrome", "args": ["racecar", 1], "expected": 0},
+    {"name": "two parts of a palindrome-friendly string", "args": ["abba", 2], "expected": 1},
+    {"name": "every letter its own part", "args": ["xyz", 3], "expected": 0},
+    {"name": "longer", "args": ["faaglagedtwnejzpuarkgwgoefwra", 4], "expected": 10}
+  ]
+}

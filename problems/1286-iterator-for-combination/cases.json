@@ -1,0 +1,154 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "CombinationIterator",
+        "next",
+        "hasNext",
+        "next",
+        "hasNext",
+        "next",
+        "hasNext"
+      ],
+      "args": [
+        [
+          "abc",
+          2
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        "ab",
+        true,
+        "ac",
+        true,
+        "bc",
+        false
+      ]
+    },
+    {
+      "name": "length equal to the string",
+      "ops": [
+        "CombinationIterator",
+        "hasNext",
+        "next",
+        "hasNext"
+      ],
+      "args": [
+        [
+          "xyz",
+          3
+        ],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        true,
+        "xyz",
+        false
+      ]
+    },
+    {
+      "name": "length one",
+      "ops": [
+        "CombinationIterator",
+        "next",
+        "next",
+        "next",
+        "hasNext"
+      ],
+      "args": [
+        [
+          "abc",
+          1
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        "a",
+        "b",
+        "c",
+        false
+      ]
+    },
+    {
+      "name": "four letters choose two",
+      "ops": [
+        "CombinationIterator",
+        "next",
+        "next",
+        "next",
+        "next",
+        "next",
+        "next",
+        "hasNext"
+      ],
+      "args": [
+        [
+          "abcd",
+          2
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        "ab",
+        "ac",
+        "ad",
+        "bc",
+        "bd",
+        "cd",
+        false
+      ]
+    },
+    {
+      "name": "five letters choose three, partially",
+      "ops": [
+        "CombinationIterator",
+        "next",
+        "next",
+        "next",
+        "next",
+        "hasNext"
+      ],
+      "args": [
+        [
+          "abcde",
+          3
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        "abc",
+        "abd",
+        "abe",
+        "acd",
+        true
+      ]
+    }
+  ]
+}

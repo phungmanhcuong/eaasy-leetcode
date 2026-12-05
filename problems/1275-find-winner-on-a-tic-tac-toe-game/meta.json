@@ -1,0 +1,36 @@
+{
+  "id": 1275,
+  "slug": "find-winner-on-a-tic-tac-toe-game",
+  "title": "Find Winner on a Tic Tac Toe Game",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "line-counters-for-tic-tac-toe",
+    "simulate-then-classify"
+  ],
+  "signature": {
+    "name": "tictactoe",
+    "params": [
+      {
+        "name": "moves",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "line_sums",
+      "name": "Add +1 for A and -1 for B to the row, column and diagonal counters of each move; a counter reaching +3 or -3 decides the game",
+      "time": "O(moves)",
+      "space": "O(1)"
+    }
+  ]
+}

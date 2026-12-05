@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [234], "expected": 15},
+    {"name": "example 2", "args": [4421], "expected": 21},
+    {"name": "one digit", "args": [7], "expected": 0},
+    {"name": "contains a zero", "args": [105], "expected": -6},
+    {"name": "all ones", "args": [111], "expected": -2},
+    {"name": "the maximum", "args": [100000], "expected": -1}
+  ]
+}

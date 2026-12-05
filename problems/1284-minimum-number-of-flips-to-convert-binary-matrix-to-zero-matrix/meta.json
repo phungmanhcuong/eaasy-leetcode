@@ -1,0 +1,44 @@
+{
+  "id": 1284,
+  "slug": "minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix",
+  "title": "Minimum Number of Flips to Convert Binary Matrix to Zero Matrix",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-over-bitmask-states",
+    "brute-force-over-press-sets",
+    "lights-out"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_all_press_sets",
+      "name": "Pressing a cell twice cancels out, so try every set of cells to press (at most 2^9) and keep the smallest one that clears the matrix",
+      "time": "O(2^(m*n) * m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "bfs_on_masks",
+      "name": "BFS over the matrix encoded as a bitmask; one move flips a cell and its neighbours",
+      "time": "O(2^(m*n) * m * n)",
+      "space": "O(2^(m*n))"
+    }
+  ]
+}

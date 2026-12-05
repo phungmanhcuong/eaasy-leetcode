@@ -1,0 +1,38 @@
+{
+  "id": 1278,
+  "slug": "palindrome-partitioning-iii",
+  "title": "Palindrome Partitioning III",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "cost-to-make-a-substring-a-palindrome",
+    "partition-dp-into-k-parts"
+  ],
+  "signature": {
+    "name": "palindromePartition",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cost_table_and_partition_dp",
+      "name": "Precompute the changes needed to make each substring a palindrome, then split the string into k parts by DP",
+      "time": "O(n^2 * k)",
+      "space": "O(n^2 + n * k)"
+    }
+  ]
+}

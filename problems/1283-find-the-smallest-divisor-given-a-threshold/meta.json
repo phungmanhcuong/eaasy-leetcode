@@ -1,0 +1,38 @@
+{
+  "id": 1283,
+  "slug": "find-the-smallest-divisor-given-a-threshold",
+  "title": "Find the Smallest Divisor Given a Threshold",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "monotone-sum-of-ceilings"
+  ],
+  "signature": {
+    "name": "smallestDivisor",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_divisor",
+      "name": "Binary search the smallest divisor whose sum of rounded-up quotients is within the threshold",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

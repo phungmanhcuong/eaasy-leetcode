@@ -1,0 +1,38 @@
+{
+  "id": 1269,
+  "slug": "number-of-ways-to-stay-in-the-same-place-after-some-steps",
+  "title": "Number of Ways to Stay in the Same Place After Some Steps",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-steps-and-position",
+    "cap-the-reachable-range",
+    "counting-walks"
+  ],
+  "signature": {
+    "name": "numWays",
+    "params": [
+      {
+        "name": "steps",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "arrLen"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_capped_positions",
+      "name": "DP over steps: ways to be at each position; positions beyond steps / 2 can never return, so they are cut off",
+      "time": "O(steps * min(steps, arrLen))",
+      "space": "O(min(steps, arrLen))"
+    }
+  ]
+}
