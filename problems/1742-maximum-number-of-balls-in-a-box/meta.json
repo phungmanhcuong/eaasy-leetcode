@@ -1,0 +1,38 @@
+{
+  "id": 1742,
+  "slug": "maximum-number-of-balls-in-a-box",
+  "title": "Maximum Number of Balls in a Box",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "group-by-digit-sum"
+  ],
+  "signature": {
+    "name": "countBalls",
+    "params": [
+      {
+        "name": "lowLimit",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "highLimit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_sum_counts",
+      "name": "Count how many balls fall into each digit-sum box and return the largest count",
+      "time": "O(n log high)",
+      "space": "O(1)"
+    }
+  ]
+}

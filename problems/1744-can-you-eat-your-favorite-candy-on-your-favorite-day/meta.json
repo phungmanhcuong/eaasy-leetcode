@@ -1,0 +1,37 @@
+{
+  "id": 1744,
+  "slug": "can-you-eat-your-favorite-candy-on-your-favorite-day",
+  "title": "Can You Eat Your Favorite Candy on Your Favorite Day?",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "range-overlap-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "canEat",
+    "params": [
+      {
+        "name": "candiesCount",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "eaten_range_overlap",
+      "name": "By the end of the favourite day you have eaten between day + 1 and (day + 1) * cap candies; the favourite type occupies a range of positions in eating order; answer yes when the two ranges overlap",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

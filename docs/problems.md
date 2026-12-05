@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1326 problems solved.
+1338 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1332,3 +1332,15 @@
 | 1725 | [Number Of Rectangles That Can Form The Largest Square](../problems/1725-number-of-rectangles-that-can-form-the-largest-square/README.md) | Easy | Each rectangle gives a square of side min(length, width); count how many reach the largest side | local tests only |
 | 1726 | [Tuple with Same Product](../problems/1726-tuple-with-same-product/README.md) | Medium | Count how many pairs give each product; two different pairs with the same product make 8 ordered tuples | local tests only |
 | 1727 | [Largest Submatrix With Rearrangements](../problems/1727-largest-submatrix-with-rearrangements/README.md) | Medium | For each row, compute how many 1s stack up in each column ending at that row; sort those heights from tallest; the i-th tallest makes a rectangle of height h times width i + 1 | local tests only |
+| 1728 | [Cat and Mouse II](../problems/1728-cat-and-mouse-ii/README.md) | Hard | List every position (mouse cell, cat cell, whose turn); mark the finished ones; work backwards: a position is a win for the player to move if one move reaches a win, and a loss once every move reaches a loss; anything left undecided goes on forever, which the cat wins | local tests only |
+| 1732 | [Find the Highest Altitude](../problems/1732-find-the-highest-altitude/README.md) | Easy | Add the gains one by one and keep the highest height reached (starting at 0) | local tests only |
+| 1733 | [Minimum Number of People to Teach](../problems/1733-minimum-number-of-people-to-teach/README.md) | Medium | Collect the users in friendships that share no language; for each language, the ones to teach are the stuck users who do not know it; take the smallest count | local tests only |
+| 1734 | [Decode XORed Permutation](../problems/1734-decode-xored-permutation/README.md) | Medium | XOR of 1..n gives the XOR of the whole permutation; XOR of every second encoded value gives the XOR of all but the first element; together they give the first element, then decode forward | local tests only |
+| 1735 | [Count Ways to Make Array With Product](../problems/1735-count-ways-to-make-array-with-product/README.md) | Hard | Factor k; each prime's exponent e must be split among n positions: C(e + n - 1, n - 1) ways; multiply over the primes | local tests only |
+| 1736 | [Latest Time by Replacing Hidden Digits](../problems/1736-latest-time-by-replacing-hidden-digits/README.md) | Easy | Fill each '?' with the largest digit allowed by the digits around it (hours up to 23, minutes up to 59) | local tests only |
+| 1737 | [Change Minimum Characters to Satisfy One of Three Conditions](../problems/1737-change-minimum-characters-to-satisfy-one-of-three-conditions/README.md) | Medium | Count letters in both strings; for each cut letter, count changes to make all of a smaller than all of b (and the reverse) with prefix counts; also try making both one letter | local tests only |
+| 1738 | [Find Kth Largest XOR Coordinate Value](../problems/1738-find-kth-largest-xor-coordinate-value/README.md) | Medium | Build the 2-D prefix XOR (each cell = XOR of the rectangle from the top-left corner), collect all values, sort, take the k-th largest | local tests only |
+| 1739 | [Building Boxes](../problems/1739-building-boxes/README.md) | Hard | Build the biggest complete corner pyramid that fits; then add floor boxes one at a time, where the j-th new floor box makes room for j more boxes | local tests only |
+| 1742 | [Maximum Number of Balls in a Box](../problems/1742-maximum-number-of-balls-in-a-box/README.md) | Easy | Count how many balls fall into each digit-sum box and return the largest count | local tests only |
+| 1743 | [Restore the Array From Adjacent Pairs](../problems/1743-restore-the-array-from-adjacent-pairs/README.md) | Medium | Build neighbour lists; an end of the array has only one neighbour; start there and keep stepping to the neighbour you did not come from | local tests only |
+| 1744 | [Can You Eat Your Favorite Candy on Your Favorite Day?](../problems/1744-can-you-eat-your-favorite-candy-on-your-favorite-day/README.md) | Medium | By the end of the favourite day you have eaten between day + 1 and (day + 1) * cap candies; the favourite type occupies a range of positions in eating order; answer yes when the two ranges overlap | local tests only |

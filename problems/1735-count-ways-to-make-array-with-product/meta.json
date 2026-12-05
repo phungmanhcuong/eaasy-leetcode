@@ -1,0 +1,38 @@
+{
+  "id": 1735,
+  "slug": "count-ways-to-make-array-with-product",
+  "title": "Count Ways to Make Array With Product",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "combinatorics",
+    "number-theory",
+    "prime-factorization",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "prime-factors-and-stars-and-bars"
+  ],
+  "signature": {
+    "name": "waysToFillArray",
+    "params": [
+      {
+        "name": "queries",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "factor_and_choose",
+      "name": "Factor k; each prime's exponent e must be split among n positions: C(e + n - 1, n - 1) ways; multiply over the primes",
+      "time": "O(q * sqrt(k) + precompute)",
+      "space": "O(n + max exponent)"
+    }
+  ]
+}

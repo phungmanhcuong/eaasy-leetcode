@@ -1,0 +1,33 @@
+{
+  "id": 1732,
+  "slug": "find-the-highest-altitude",
+  "title": "Find the Highest Altitude",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "running-sum-maximum"
+  ],
+  "signature": {
+    "name": "largestAltitude",
+    "params": [
+      {
+        "name": "gain",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_height",
+      "name": "Add the gains one by one and keep the highest height reached (starting at 0)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

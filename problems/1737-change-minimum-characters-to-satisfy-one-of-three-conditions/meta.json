@@ -1,0 +1,39 @@
+{
+  "id": 1737,
+  "slug": "change-minimum-characters-to-satisfy-one-of-three-conditions",
+  "title": "Change Minimum Characters to Satisfy One of Three Conditions",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-counts-over-the-alphabet"
+  ],
+  "signature": {
+    "name": "minCharacters",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_every_cut",
+      "name": "Count letters in both strings; for each cut letter, count changes to make all of a smaller than all of b (and the reverse) with prefix counts; also try making both one letter",
+      "time": "O(m + n + 26)",
+      "space": "O(26)"
+    }
+  ]
+}

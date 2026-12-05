@@ -1,0 +1,34 @@
+{
+  "id": 1734,
+  "slug": "decode-xored-permutation",
+  "title": "Decode XORed Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "xor-of-a-permutation",
+    "undo-xor"
+  ],
+  "signature": {
+    "name": "decode",
+    "params": [
+      {
+        "name": "encoded",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_from_xor",
+      "name": "XOR of 1..n gives the XOR of the whole permutation; XOR of every second encoded value gives the XOR of all but the first element; together they give the first element, then decode forward",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

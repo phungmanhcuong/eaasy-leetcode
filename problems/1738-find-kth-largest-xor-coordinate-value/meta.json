@@ -1,0 +1,43 @@
+{
+  "id": 1738,
+  "slug": "find-kth-largest-xor-coordinate-value",
+  "title": "Find Kth Largest XOR Coordinate Value",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "bit-manipulation",
+    "sorting",
+    "heap-priority-queue",
+    "matrix",
+    "prefix-sum",
+    "quickselect"
+  ],
+  "patterns": [
+    "2d-prefix-xor"
+  ],
+  "signature": {
+    "name": "kthLargestValue",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_xor_then_sort",
+      "name": "Build the 2-D prefix XOR (each cell = XOR of the rectangle from the top-left corner), collect all values, sort, take the k-th largest",
+      "time": "O(m * n * log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

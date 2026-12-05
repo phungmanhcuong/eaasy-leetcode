@@ -1,0 +1,34 @@
+{
+  "id": 1739,
+  "slug": "building-boxes",
+  "title": "Building Boxes",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "binary-search",
+    "greedy"
+  ],
+  "patterns": [
+    "build-the-largest-full-pyramid-then-extend"
+  ],
+  "signature": {
+    "name": "minimumBoxes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pyramid_then_extra",
+      "name": "Build the biggest complete corner pyramid that fits; then add floor boxes one at a time, where the j-th new floor box makes room for j more boxes",
+      "time": "O(n^(1/3))",
+      "space": "O(1)"
+    }
+  ]
+}

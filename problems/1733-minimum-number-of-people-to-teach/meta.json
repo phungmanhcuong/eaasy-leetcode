@@ -1,0 +1,42 @@
+{
+  "id": 1733,
+  "slug": "minimum-number-of-people-to-teach",
+  "title": "Minimum Number of People to Teach",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy"
+  ],
+  "patterns": [
+    "only-the-stuck-users-matter"
+  ],
+  "signature": {
+    "name": "minimumTeachings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "languages"
+      },
+      {
+        "type": "integer[][]",
+        "name": "friendships"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stuck_users",
+      "name": "Collect the users in friendships that share no language; for each language, the ones to teach are the stuck users who do not know it; take the smallest count",
+      "time": "O(friendships * languages + n * users)",
+      "space": "O(users * languages)"
+    }
+  ]
+}

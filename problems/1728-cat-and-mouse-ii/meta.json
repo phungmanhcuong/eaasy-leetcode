@@ -1,0 +1,50 @@
+{
+  "id": 1728,
+  "slug": "cat-and-mouse-ii",
+  "title": "Cat and Mouse II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "memoization",
+    "minimax-algorithm",
+    "matrix",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-solved-backwards-from-the-end",
+    "retrograde-bfs"
+  ],
+  "signature": {
+    "name": "canMouseWin",
+    "params": [
+      {
+        "name": "grid",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "catJump"
+      },
+      {
+        "type": "integer",
+        "name": "mouseJump"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backwards_from_endings",
+      "name": "List every position (mouse cell, cat cell, whose turn); mark the finished ones; work backwards: a position is a win for the player to move if one move reaches a win, and a loss once every move reaches a loss; anything left undecided goes on forever, which the cat wins",
+      "time": "O(cells^2 * (mouseJump + catJump))",
+      "space": "O(cells^2)"
+    }
+  ]
+}

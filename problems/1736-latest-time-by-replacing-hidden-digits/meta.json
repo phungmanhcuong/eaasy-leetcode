@@ -1,0 +1,33 @@
+{
+  "id": 1736,
+  "slug": "latest-time-by-replacing-hidden-digits",
+  "title": "Latest Time by Replacing Hidden Digits",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "fill-each-blank-with-the-largest-allowed"
+  ],
+  "signature": {
+    "name": "maximumTime",
+    "params": [
+      {
+        "name": "time",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_digits",
+      "name": "Fill each '?' with the largest digit allowed by the digits around it (hours up to 23, minutes up to 59)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
