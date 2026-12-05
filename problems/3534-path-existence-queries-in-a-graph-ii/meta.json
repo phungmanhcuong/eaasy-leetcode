@@ -1,0 +1,51 @@
+{
+  "id": 3534,
+  "slug": "path-existence-queries-in-a-graph-ii",
+  "title": "Path Existence Queries in a Graph II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "dynamic-programming",
+    "greedy",
+    "bit-manipulation",
+    "graph",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-lifting-on-sorted-order"
+  ],
+  "signature": {
+    "name": "pathExistenceQueries",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      },
+      {
+        "type": "integer",
+        "name": "maxDiff"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jump_table",
+      "name": "Sort the nodes by value; from each one the best single step goes to the furthest node within maxDiff; build doubling tables of those steps, then for a query count the fewest steps from the smaller value to reach the bigger one",
+      "time": "O((n + q) log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}

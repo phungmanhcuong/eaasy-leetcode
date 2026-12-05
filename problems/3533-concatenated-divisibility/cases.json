@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          3,
+          12,
+          45
+        ],
+        5
+      ],
+      "expected": [
+        3,
+        12,
+        45
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          10,
+          5
+        ],
+        10
+      ],
+      "expected": [
+        5,
+        10
+      ]
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        5
+      ],
+      "expected": []
+    },
+    {
+      "name": "order matters",
+      "args": [
+        [
+          7,
+          1,
+          2
+        ],
+        3
+      ],
+      "expected": []
+    }
+  ]
+}

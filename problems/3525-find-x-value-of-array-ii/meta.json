@@ -1,0 +1,42 @@
+{
+  "id": 3525,
+  "slug": "find-x-value-of-array-ii",
+  "title": "Find X Value of Array II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "segment-tree"
+  ],
+  "patterns": [
+    "segment-tree-with-remainder-counts"
+  ],
+  "signature": {
+    "name": "resultArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_counts_tree",
+      "name": "A segment tree where each node keeps the product of its range mod k and, for each remainder, how many prefixes of its range have that product; two nodes combine by moving the right node's counts by the left node's product; a query reads the range from start to the end",
+      "time": "O((n + q) * k * log n)",
+      "space": "O(n * k)"
+    }
+  ]
+}

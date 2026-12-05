@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2669 problems solved.
+2673 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2670,8 +2670,12 @@
 | 3522 | [Calculate Score After Performing Instructions](../problems/3522-calculate-score-after-performing-instructions/README.md) | Medium | Follow the instructions from index 0, marking each visited index; stop when the walk leaves the array or comes back to a visited index | local tests only |
 | 3523 | [Make Array Non-decreasing](../problems/3523-make-array-non-decreasing/README.md) | Medium | Walk left to right with the running maximum; every number at least that maximum can stay as its own element, and every smaller one is merged into the block before it | local tests only |
 | 3524 | [Find X Value of Array I](../problems/3524-find-x-value-of-array-i/README.md) | Medium | Keep, for the subarrays ending at the current index, how many have each product remainder mod k; multiplying by the next number moves those counts, and the number alone adds one more | local tests only |
+| 3525 | [Find X Value of Array II](../problems/3525-find-x-value-of-array-ii/README.md) | Hard | A segment tree where each node keeps the product of its range mod k and, for each remainder, how many prefixes of its range have that product; two nodes combine by moving the right node's counts by the left node's product; a query reads the range from start to the end | local tests only |
 | 3527 | [Find the Most Common Response](../problems/3527-find-the-most-common-response/README.md) | Medium | Remove repeats inside each day, count how many days each response appears in, and return the most common one (the smallest in dictionary order on a tie) | local tests only |
 | 3528 | [Unit Conversion I](../problems/3528-unit-conversion-i/README.md) | Medium | The conversions form a tree rooted at unit 0; walk it from the root, and each unit's amount is its parent's amount times the conversion factor, modulo 10^9 + 7 | local tests only |
 | 3529 | [Count Cells in Overlapping Horizontal and Vertical Substrings](../problems/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings/README.md) | Medium | Read the grid row by row into one string and column by column into another; find every match of the pattern in each with KMP and mark the covered cells with a difference array; count the cells covered both ways | local tests only |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](../problems/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Hard | best[mask] = most profit when the nodes in mask take the first places; the next node must have all its parents in mask and gets position popcount(mask) + 1 | local tests only |
 | 3531 | [Count Covered Buildings](../problems/3531-count-covered-buildings/README.md) | Medium | A building is covered when it is strictly between the leftmost and rightmost buildings of its row and strictly between the top and bottom ones of its column; record those four extremes per row and column, then check each building | local tests only |
 | 3532 | [Path Existence Queries in a Graph I](../problems/3532-path-existence-queries-in-a-graph-i/README.md) | Medium | The numbers are sorted, so each connected group is a run of neighbours whose gaps are at most maxDiff; give each index its group number and compare the numbers for each query | local tests only |
+| 3533 | [Concatenated Divisibility](../problems/3533-concatenated-divisibility/README.md) | Hard | can[mask][r] = whether the numbers not in mask can follow a prefix with remainder r and end at 0 mod k; then build the answer from the left, taking the smallest number that keeps it possible | local tests only |
+| 3534 | [Path Existence Queries in a Graph II](../problems/3534-path-existence-queries-in-a-graph-ii/README.md) | Hard | Sort the nodes by value; from each one the best single step goes to the furthest node within maxDiff; build doubling tables of those steps, then for a query count the fewest steps from the smaller value to reach the bigger one | local tests only |

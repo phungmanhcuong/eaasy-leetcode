@@ -1,0 +1,45 @@
+{
+  "id": 3530,
+  "slug": "maximum-profit-from-valid-topological-order-in-dag",
+  "title": "Maximum Profit from Valid Topological Order in DAG",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "graph",
+    "topological-sort",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-order"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "score"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "order_by_mask",
+      "name": "best[mask] = most profit when the nodes in mask take the first places; the next node must have all its parents in mask and gets position popcount(mask) + 1",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

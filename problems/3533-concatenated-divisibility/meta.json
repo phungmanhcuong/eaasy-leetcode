@@ -1,0 +1,39 @@
+{
+  "id": 3533,
+  "slug": "concatenated-divisibility",
+  "title": "Concatenated Divisibility",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-with-remainder"
+  ],
+  "signature": {
+    "name": "concatenatedDivisibility",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_dp_then_greedy",
+      "name": "can[mask][r] = whether the numbers not in mask can follow a prefix with remainder r and end at 0 mod k; then build the answer from the left, taking the smallest number that keeps it possible",
+      "time": "O(2^n * k * n)",
+      "space": "O(2^n * k)"
+    }
+  ]
+}
