@@ -1,0 +1,73 @@
+{
+  "id": 981,
+  "slug": "time-based-key-value-store",
+  "title": "Time Based Key-Value Store",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "binary-search",
+    "design"
+  ],
+  "patterns": [
+    "append-only-timeline-per-key",
+    "binary-search-by-timestamp",
+    "design"
+  ],
+  "signature": {
+    "classname": "TimeMap",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "key"
+          },
+          {
+            "type": "string",
+            "name": "value"
+          },
+          {
+            "type": "integer",
+            "name": "timestamp"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "set"
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "key"
+          },
+          {
+            "type": "integer",
+            "name": "timestamp"
+          }
+        ],
+        "return": {
+          "type": "string"
+        },
+        "name": "get"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "lists_and_binary_search",
+      "name": "Per key an append-only list of (timestamp, value); get binary-searches the last timestamp not after the query",
+      "time": "O(1) set, O(log n) get",
+      "space": "O(n)"
+    }
+  ]
+}

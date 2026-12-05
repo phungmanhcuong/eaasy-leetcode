@@ -1,0 +1,39 @@
+{
+  "id": 984,
+  "slug": "string-without-aaa-or-bbb",
+  "title": "String Without AAA or BBB",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-write-the-majority-letter",
+    "avoid-three-in-a-row",
+    "construction"
+  ],
+  "signature": {
+    "name": "strWithout3a3b",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "name": "b",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_majority",
+      "name": "Write the letter with more copies left, unless the last two letters are already that letter",
+      "time": "O(a + b)",
+      "space": "O(a + b)"
+    }
+  ]
+}

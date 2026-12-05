@@ -1,0 +1,45 @@
+{
+  "id": 983,
+  "slug": "minimum-cost-for-tickets",
+  "title": "Minimum Cost For Tickets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-days",
+    "three-way-choice-with-look-back",
+    "sliding-pointers"
+  ],
+  "signature": {
+    "name": "mincostTickets",
+    "params": [
+      {
+        "name": "days",
+        "type": "integer[]"
+      },
+      {
+        "name": "costs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_calendar_day",
+      "name": "DP over calendar days: on a travel day take the cheapest of a 1-, 7- or 30-day pass ending today",
+      "time": "O(D) for the last day D",
+      "space": "O(D)"
+    },
+    {
+      "file": "dp_by_travel_index",
+      "name": "DP over the travel days with two pointers marking the first day covered by a 7-day and a 30-day pass",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

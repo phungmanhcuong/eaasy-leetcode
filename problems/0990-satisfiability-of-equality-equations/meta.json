@@ -1,0 +1,43 @@
+{
+  "id": 990,
+  "slug": "satisfiability-of-equality-equations",
+  "title": "Satisfiability of Equality Equations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-two-passes",
+    "equalities-first-then-check-inequalities",
+    "constraint-satisfaction"
+  ],
+  "signature": {
+    "name": "equationsPossible",
+    "params": [
+      {
+        "name": "equations",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_then_check",
+      "name": "Union the variables of every equality, then verify that no inequality joins two variables of the same group",
+      "time": "O(n * alpha(26))",
+      "space": "O(1)"
+    },
+    {
+      "file": "colour_components",
+      "name": "Build the equality graph, label its components by DFS, then check the inequalities",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

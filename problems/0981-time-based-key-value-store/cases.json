@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["TimeMap", "set", "get", "get", "set", "get", "get"],
+     "args": [[], ["foo", "bar", 1], ["foo", 1], ["foo", 3], ["foo", "bar2", 4], ["foo", 4], ["foo", 5]],
+     "expected": [null, null, "bar", "bar", null, "bar2", "bar2"]},
+    {"name": "a query before the first timestamp",
+     "ops": ["TimeMap", "set", "get", "get"],
+     "args": [[], ["k", "v", 10], ["k", 9], ["k", 10]],
+     "expected": [null, null, "", "v"]},
+    {"name": "an unknown key",
+     "ops": ["TimeMap", "get", "set", "get"],
+     "args": [[], ["a", 5], ["a", "x", 1], ["b", 5]],
+     "expected": [null, "", null, ""]},
+    {"name": "several keys",
+     "ops": ["TimeMap", "set", "set", "set", "get", "get", "get"],
+     "args": [[], ["a", "a1", 1], ["b", "b2", 2], ["a", "a3", 3], ["a", 2], ["b", 2], ["a", 3]],
+     "expected": [null, null, null, null, "a1", "b2", "a3"]},
+    {"name": "many versions",
+     "ops": ["TimeMap", "set", "set", "set", "set", "get", "get", "get", "get", "get"],
+     "args": [[], ["k", "v10", 10], ["k", "v20", 20], ["k", "v30", 30], ["k", "v40", 40], ["k", 5], ["k", 15], ["k", 30], ["k", 39], ["k", 1000]],
+     "expected": [null, null, null, null, null, "", "v10", "v30", "v30", "v40"]}
+  ]
+}

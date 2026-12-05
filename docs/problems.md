@@ -2,7 +2,7 @@
 
 # Problems by number
 
-791 problems solved.
+801 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -797,3 +797,13 @@
 | 978 | [Longest Turbulent Subarray](../problems/0978-longest-turbulent-subarray/README.md) | Medium | Track the longest turbulent run ending here with a rise, and the one ending with a fall; Sliding window over the signs of consecutive differences: extend while the sign flips, restart otherwise | local tests only |
 | 979 | [Distribute Coins in Binary Tree](../problems/0979-distribute-coins-in-binary-tree/README.md) | Medium | Post-order: every subtree reports its excess (coins minus nodes); the moves over the edge to the parent are its absolute value | local tests only |
 | 980 | [Unique Paths III](../problems/0980-unique-paths-iii/README.md) | Hard | DFS from the start marking cells; count the arrivals at the end that have used every free cell; Memoise on (current cell, set of visited cells) | local tests only |
+| 981 | [Time Based Key-Value Store](../problems/0981-time-based-key-value-store/README.md) | Medium | Per key an append-only list of (timestamp, value); get binary-searches the last timestamp not after the query | local tests only |
+| 982 | [Triples with Bitwise AND Equal To Zero](../problems/0982-triples-with-bitwise-and-equal-to-zero/README.md) | Hard | Count the AND of every ordered pair; for each third number add the counts of pair-ANDs disjoint from it; The same counts, but for each third number enumerate only the submasks of its complement | local tests only |
+| 983 | [Minimum Cost For Tickets](../problems/0983-minimum-cost-for-tickets/README.md) | Medium | DP over calendar days: on a travel day take the cheapest of a 1-, 7- or 30-day pass ending today; DP over the travel days with two pointers marking the first day covered by a 7-day and a 30-day pass | local tests only |
+| 984 | [String Without AAA or BBB](../problems/0984-string-without-aaa-or-bbb/README.md) | Medium | Write the letter with more copies left, unless the last two letters are already that letter | local tests only |
+| 985 | [Sum of Even Numbers After Queries](../problems/0985-sum-of-even-numbers-after-queries/README.md) | Medium | Keep the sum of even values; for each query remove the old value's contribution and add the new value's | local tests only |
+| 986 | [Interval List Intersections](../problems/0986-interval-list-intersections/README.md) | Medium | Intersect the two current intervals, then advance the list whose interval ends first | local tests only |
+| 987 | [Vertical Order Traversal of a Binary Tree](../problems/0987-vertical-order-traversal-of-a-binary-tree/README.md) | Hard | Give every node (column, row), sort the triples (column, row, value) and group by column | local tests only |
+| 988 | [Smallest String Starting From Leaf](../problems/0988-smallest-string-starting-from-leaf/README.md) | Medium | DFS carrying the string from the current node up to the root; compare complete strings at the leaves | local tests only |
+| 989 | [Add to Array-Form of Integer](../problems/0989-add-to-array-form-of-integer/README.md) | Easy | Walk the digits from the right, using k itself as the running carry | local tests only |
+| 990 | [Satisfiability of Equality Equations](../problems/0990-satisfiability-of-equality-equations/README.md) | Medium | Union the variables of every equality, then verify that no inequality joins two variables of the same group; Build the equality graph, label its components by DFS, then check the inequalities | local tests only |

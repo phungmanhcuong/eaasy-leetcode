@@ -1,0 +1,14 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [1, 2], "expected": "abb"},
+    {"name": "example 2", "args": [4, 1], "expected": "aabaa"},
+    {"name": "only a", "args": [2, 0], "expected": "aa"},
+    {"name": "only b", "args": [0, 1], "expected": "b"},
+    {"name": "equal counts", "args": [3, 3], "expected": "ababab"},
+    {"name": "the tightest ratio", "args": [6, 2], "expected": "aabaabaa"},
+    {"name": "b in the majority", "args": [2, 5], "expected": "bbabbab"},
+    {"name": "one apart", "args": [5, 4], "expected": "aababababa"},
+    {"name": "larger", "args": [10, 20], "expected": "bbabbabbabbabbabbabbabbabbabba"}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 987,
+  "slug": "vertical-order-traversal-of-a-binary-tree",
+  "title": "Vertical Order Traversal of a Binary Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "sorting",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-coordinates",
+    "sort-by-column-row-value",
+    "group-by-column"
+  ],
+  "signature": {
+    "name": "verticalTraversal",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "collect_and_sort",
+      "name": "Give every node (column, row), sort the triples (column, row, value) and group by column",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

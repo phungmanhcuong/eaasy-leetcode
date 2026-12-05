@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4], [[1, 0], [-3, 1], [-4, 0], [2, 3]]], "expected": [8, 6, 2, 4]},
+    {"name": "example 2", "args": [[1], [[4, 0]]], "expected": [0]},
+    {"name": "odd becomes even", "args": [[1], [[1, 0]]], "expected": [2]},
+    {"name": "even becomes odd", "args": [[2], [[1, 0]]], "expected": [0]},
+    {"name": "even stays even", "args": [[2, 4], [[2, 0], [-6, 1]]], "expected": [8, 2]},
+    {"name": "negative even values count", "args": [[-2, 3], [[-2, 0], [1, 1]]], "expected": [-4, 0]},
+    {"name": "zero is even", "args": [[1, 1], [[-1, 0], [0, 1]]], "expected": [0, 0]},
+    {"name": "negative odd numbers", "args": [[-3, -1], [[1, 0], [-1, 1]]], "expected": [-2, -4]}
+  ]
+}

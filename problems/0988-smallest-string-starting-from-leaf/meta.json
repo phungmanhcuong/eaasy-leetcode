@@ -1,0 +1,38 @@
+{
+  "id": 988,
+  "slug": "smallest-string-starting-from-leaf",
+  "title": "Smallest String Starting From Leaf",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "root-to-leaf-paths",
+    "compare-complete-strings-only-at-leaves",
+    "dfs-with-path"
+  ],
+  "signature": {
+    "name": "smallestFromLeaf",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_with_suffix",
+      "name": "DFS carrying the string from the current node up to the root; compare complete strings at the leaves",
+      "time": "O(n * h)",
+      "space": "O(n * h) worst case"
+    }
+  ]
+}

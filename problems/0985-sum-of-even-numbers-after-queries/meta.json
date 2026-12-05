@@ -1,0 +1,38 @@
+{
+  "id": 985,
+  "slug": "sum-of-even-numbers-after-queries",
+  "title": "Sum of Even Numbers After Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "maintain-an-aggregate-under-point-updates",
+    "remove-old-contribution-add-new"
+  ],
+  "signature": {
+    "name": "sumEvenAfterQueries",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "queries",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_even_sum",
+      "name": "Keep the sum of even values; for each query remove the old value's contribution and add the new value's",
+      "time": "O(n + q)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

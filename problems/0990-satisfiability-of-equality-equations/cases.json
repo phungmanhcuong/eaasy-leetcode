@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["a==b", "b!=a"]], "expected": false},
+    {"name": "example 2", "args": [["b==a", "a==b"]], "expected": true},
+    {"name": "a transitive contradiction", "args": [["a==b", "b==c", "a!=c"]], "expected": false},
+    {"name": "a variable unequal to itself", "args": [["a!=a"]], "expected": false},
+    {"name": "a variable equal to itself", "args": [["c==c", "b==d", "x!=z"]], "expected": true},
+    {"name": "the inequality comes first", "args": [["a!=b", "b==c", "c==a"]], "expected": false},
+    {"name": "inequalities between different groups", "args": [["a==b", "c==d", "a!=c", "b!=d"]], "expected": true},
+    {"name": "only inequalities", "args": [["a!=b", "b!=c", "c!=a"]], "expected": true},
+    {"name": "a long chain", "args": [["a==b", "b==c", "c==d", "d==e", "e!=a"]], "expected": false}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 982,
+  "slug": "triples-with-bitwise-and-equal-to-zero",
+  "title": "Triples with Bitwise AND Equal To Zero",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-pairwise-results-first",
+    "meet-in-the-middle-on-triples",
+    "submask-enumeration"
+  ],
+  "signature": {
+    "name": "countTriplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_and_counts",
+      "name": "Count the AND of every ordered pair; for each third number add the counts of pair-ANDs disjoint from it",
+      "time": "O(n^2 + n * D) for D distinct pair values",
+      "space": "O(D)"
+    },
+    {
+      "file": "submasks_of_complement",
+      "name": "The same counts, but for each third number enumerate only the submasks of its complement",
+      "time": "O(n^2 + n * 2^(zero bits))",
+      "space": "O(2^16)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 989,
+  "slug": "add-to-array-form-of-integer",
+  "title": "Add to Array-Form of Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digit-by-digit-addition-with-carry",
+    "carry-the-whole-number"
+  ],
+  "signature": {
+    "name": "addToArrayForm",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_k_as_carry",
+      "name": "Walk the digits from the right, using k itself as the running carry",
+      "time": "O(max(n, log k))",
+      "space": "O(max(n, log k))"
+    }
+  ]
+}

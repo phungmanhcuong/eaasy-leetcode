@@ -1,0 +1,40 @@
+{
+  "id": 986,
+  "slug": "interval-list-intersections",
+  "title": "Interval List Intersections",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sweep-line"
+  ],
+  "patterns": [
+    "two-pointers-over-sorted-intervals",
+    "intersection-is-max-start-min-end",
+    "advance-the-one-that-ends-first"
+  ],
+  "signature": {
+    "name": "intervalIntersection",
+    "params": [
+      {
+        "name": "firstList",
+        "type": "integer[][]"
+      },
+      {
+        "name": "secondList",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Intersect the two current intervals, then advance the list whose interval ends first",
+      "time": "O(m + n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

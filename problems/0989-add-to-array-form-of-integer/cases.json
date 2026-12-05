@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 0, 0], 34], "expected": [1, 2, 3, 4]},
+    {"name": "example 2", "args": [[2, 7, 4], 181], "expected": [4, 5, 5]},
+    {"name": "example 3", "args": [[2, 1, 5], 806], "expected": [1, 0, 2, 1]},
+    {"name": "k longer than the array", "args": [[0], 10000], "expected": [1, 0, 0, 0, 0]},
+    {"name": "carry through all nines", "args": [[9, 9, 9, 9, 9, 9, 9, 9, 9, 9], 1], "expected": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+    {"name": "zero plus one", "args": [[0], 1], "expected": [1]},
+    {"name": "no carry", "args": [[5], 4], "expected": [9]},
+    {"name": "k much larger", "args": [[1], 9999], "expected": [1, 0, 0, 0, 0]},
+    {"name": "long array, small k", "args": [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5], 7], "expected": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2]}
+  ]
+}
