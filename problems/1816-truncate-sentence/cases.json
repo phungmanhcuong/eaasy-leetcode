@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["Hello how are you Contestant", 4], "expected": "Hello how are you"},
+    {"name": "example 2", "args": ["What is the solution to this problem", 4], "expected": "What is the solution"},
+    {"name": "example 3", "args": ["chopper is not a tanuki", 5], "expected": "chopper is not a tanuki"}
+  ]
+}

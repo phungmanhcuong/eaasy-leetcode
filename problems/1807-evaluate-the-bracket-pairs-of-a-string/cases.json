@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["(name)is(age)yearsold", [["name", "bob"], ["age", "two"]]], "expected": "bobistwoyearsold"},
+    {"name": "example 2", "args": ["hi(name)", [["a", "b"]]], "expected": "hi?"},
+    {"name": "example 3", "args": ["(a)(a)(a)aaa", [["a", "yes"]]], "expected": "yesyesyesaaa"}
+  ]
+}

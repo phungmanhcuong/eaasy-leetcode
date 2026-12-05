@@ -1,0 +1,33 @@
+{
+  "id": 1812,
+  "slug": "determine-color-of-a-chessboard-square",
+  "title": "Determine Color of a Chessboard Square",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "parity-of-coordinates"
+  ],
+  "signature": {
+    "name": "squareIsWhite",
+    "params": [
+      {
+        "name": "coordinates",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity",
+      "name": "Column letter and row number: the square is white when one is odd and the other even",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

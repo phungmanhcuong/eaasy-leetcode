@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1380 problems solved.
+1392 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1386,3 +1386,15 @@
 | 1798 | [Maximum Number of Consecutive Values You Can Make](../problems/1798-maximum-number-of-consecutive-values-you-can-make/README.md) | Medium | Sort the coins; if every value 0..reach can be made and the next coin is at most reach + 1, everything up to reach + coin can be made; stop at the first gap | local tests only |
 | 1799 | [Maximize Score After N Operations](../problems/1799-maximize-score-after-n-operations/README.md) | Hard | dp[used] = best score after pairing the numbers in `used`; the next operation number is (pairs so far) + 1; try every pair of unused numbers | local tests only |
 | 1800 | [Maximum Ascending Subarray Sum](../problems/1800-maximum-ascending-subarray-sum/README.md) | Easy | Keep the sum of the current increasing run; restart it when a number is not bigger than the one before; track the best | local tests only |
+| 1801 | [Number of Orders in the Backlog](../problems/1801-number-of-orders-in-the-backlog/README.md) | Medium | Keep waiting buy orders in a max-heap by price and sell orders in a min-heap; each new order trades with the best price on the other side while prices allow | local tests only |
+| 1802 | [Maximum Value at a Given Index in a Bounded Array](../problems/1802-maximum-value-at-a-given-index-in-a-bounded-array/README.md) | Medium | Binary search the value at the index; the cheapest array with that peak falls by 1 on each side down to 1; its sum comes from arithmetic series | local tests only |
+| 1803 | [Count Pairs With XOR in a Range](../problems/1803-count-pairs-with-xor-in-a-range/README.md) | Hard | Count pairs with XOR below a limit by walking a bit trie of earlier numbers; answer = count(below high + 1) - count(below low) | local tests only |
+| 1805 | [Number of Different Integers in a String](../problems/1805-number-of-different-integers-in-a-string/README.md) | Easy | Cut the string into runs of digits, drop leading zeros, and count the different results | local tests only |
+| 1806 | [Minimum Number of Operations to Reinitialize a Permutation](../problems/1806-minimum-number-of-operations-to-reinitialize-a-permutation/README.md) | Medium | Every position returns home at the same time as position 1 (they all move in one cycle structure whose longest cycle contains 1); follow index 1 until it comes back | local tests only |
+| 1807 | [Evaluate the Bracket Pairs of a String](../problems/1807-evaluate-the-bracket-pairs-of-a-string/README.md) | Medium | Put the knowledge in a map; scan the string, and for each bracketed key write its value, or '?' if unknown | local tests only |
+| 1808 | [Maximize Number of Nice Divisors](../problems/1808-maximize-number-of-nice-divisors/README.md) | Hard | The number of nice divisors is the product of the prime counts, which add up to primeFactors; that product is largest using parts of 3 (with a 2 or two 2s for the remainder); fast modular power | local tests only |
+| 1812 | [Determine Color of a Chessboard Square](../problems/1812-determine-color-of-a-chessboard-square/README.md) | Easy | Column letter and row number: the square is white when one is odd and the other even | local tests only |
+| 1813 | [Sentence Similarity III](../problems/1813-sentence-similarity-iii/README.md) | Medium | Split into words; match as many words as possible at the start and at the end; the shorter sentence must be fully covered | local tests only |
+| 1814 | [Count Nice Pairs in an Array](../problems/1814-count-nice-pairs-in-an-array/README.md) | Medium | nums[i] + rev(nums[j]) == nums[j] + rev(nums[i]) is the same as nums[i] - rev(nums[i]) == nums[j] - rev(nums[j]); count pairs with equal keys | local tests only |
+| 1815 | [Maximum Number of Groups Getting Fresh Donuts](../problems/1815-maximum-number-of-groups-getting-fresh-donuts/README.md) | Hard | Only each group's size mod batchSize matters; groups with remainder 0 are always happy; memoise over the counts of each remainder, the next group is happy when the leftover so far is 0 | local tests only |
+| 1816 | [Truncate Sentence](../problems/1816-truncate-sentence/README.md) | Easy | Split by spaces and join the first k words | local tests only |

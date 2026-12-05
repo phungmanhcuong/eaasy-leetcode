@@ -1,0 +1,34 @@
+{
+  "id": 1806,
+  "slug": "minimum-number-of-operations-to-reinitialize-a-permutation",
+  "title": "Minimum Number of Operations to Reinitialize a Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "follow-one-position-until-it-returns"
+  ],
+  "signature": {
+    "name": "reinitializePermutation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "track_position_one",
+      "name": "Every position returns home at the same time as position 1 (they all move in one cycle structure whose longest cycle contains 1); follow index 1 until it comes back",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

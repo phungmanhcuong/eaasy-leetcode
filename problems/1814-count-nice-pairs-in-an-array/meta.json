@@ -1,0 +1,35 @@
+{
+  "id": 1814,
+  "slug": "count-nice-pairs-in-an-array",
+  "title": "Count Nice Pairs in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "rewrite-to-equal-keys"
+  ],
+  "signature": {
+    "name": "countNicePairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_counts",
+      "name": "nums[i] + rev(nums[j]) == nums[j] + rev(nums[i]) is the same as nums[i] - rev(nums[i]) == nums[j] - rev(nums[j]); count pairs with equal keys",
+      "time": "O(n * digits)",
+      "space": "O(n)"
+    }
+  ]
+}

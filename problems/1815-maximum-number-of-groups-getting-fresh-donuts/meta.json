@@ -1,0 +1,40 @@
+{
+  "id": 1815,
+  "slug": "maximum-number-of-groups-getting-fresh-donuts",
+  "title": "Maximum Number of Groups Getting Fresh Donuts",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "memoization",
+    "bitmask"
+  ],
+  "patterns": [
+    "memo-over-remainder-counts"
+  ],
+  "signature": {
+    "name": "maxHappyGroups",
+    "params": [
+      {
+        "name": "batchSize",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "groups"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_remainders",
+      "name": "Only each group's size mod batchSize matters; groups with remainder 0 are always happy; memoise over the counts of each remainder, the next group is happy when the leftover so far is 0",
+      "time": "product of (count + 1) over remainders, times batchSize",
+      "space": "same"
+    }
+  ]
+}

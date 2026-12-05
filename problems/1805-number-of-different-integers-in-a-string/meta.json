@@ -1,0 +1,33 @@
+{
+  "id": 1805,
+  "slug": "number-of-different-integers-in-a-string",
+  "title": "Number of Different Integers in a String",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "split-and-normalise"
+  ],
+  "signature": {
+    "name": "numDifferentIntegers",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_runs",
+      "name": "Cut the string into runs of digits, drop leading zeros, and count the different results",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

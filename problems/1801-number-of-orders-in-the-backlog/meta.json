@@ -1,0 +1,34 @@
+{
+  "id": 1801,
+  "slug": "number-of-orders-in-the-backlog",
+  "title": "Number of Orders in the Backlog",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "heap-priority-queue",
+    "simulation"
+  ],
+  "patterns": [
+    "two-heaps-order-book"
+  ],
+  "signature": {
+    "name": "getNumberOfBacklogOrders",
+    "params": [
+      {
+        "name": "orders",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "order_book",
+      "name": "Keep waiting buy orders in a max-heap by price and sell orders in a min-heap; each new order trades with the best price on the other side while prices allow",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

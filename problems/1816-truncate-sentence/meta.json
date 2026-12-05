@@ -1,0 +1,37 @@
+{
+  "id": 1816,
+  "slug": "truncate-sentence",
+  "title": "Truncate Sentence",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "take-the-first-k-words"
+  ],
+  "signature": {
+    "name": "truncateSentence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_words",
+      "name": "Split by spaces and join the first k words",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

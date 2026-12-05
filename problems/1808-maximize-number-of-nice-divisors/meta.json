@@ -1,0 +1,34 @@
+{
+  "id": 1808,
+  "slug": "maximize-number-of-nice-divisors",
+  "title": "Maximize Number of Nice Divisors",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "recursion",
+    "number-theory"
+  ],
+  "patterns": [
+    "split-a-number-into-threes"
+  ],
+  "signature": {
+    "name": "maxNiceDivisors",
+    "params": [
+      {
+        "name": "primeFactors",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "power_of_three",
+      "name": "The number of nice divisors is the product of the prime counts, which add up to primeFactors; that product is largest using parts of 3 (with a 2 or two 2s for the remainder); fast modular power",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

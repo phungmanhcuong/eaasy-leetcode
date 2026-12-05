@@ -1,0 +1,43 @@
+{
+  "id": 1802,
+  "slug": "maximum-value-at-a-given-index-in-a-bounded-array",
+  "title": "Maximum Value at a Given Index in a Bounded Array",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search",
+    "greedy"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "arithmetic-series-sums"
+  ],
+  "signature": {
+    "name": "maxValue",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "index"
+      },
+      {
+        "type": "integer",
+        "name": "maxSum"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_peak",
+      "name": "Binary search the value at the index; the cheapest array with that peak falls by 1 on each side down to 1; its sum comes from arithmetic series",
+      "time": "O(log maxSum)",
+      "space": "O(1)"
+    }
+  ]
+}

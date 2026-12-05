@@ -1,0 +1,38 @@
+{
+  "id": 1813,
+  "slug": "sentence-similarity-iii",
+  "title": "Sentence Similarity III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "match-prefix-and-suffix-words"
+  ],
+  "signature": {
+    "name": "areSentencesSimilar",
+    "params": [
+      {
+        "name": "sentence1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "sentence2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_suffix_words",
+      "name": "Split into words; match as many words as possible at the start and at the end; the shorter sentence must be fully covered",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

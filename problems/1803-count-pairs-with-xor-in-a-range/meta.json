@@ -1,0 +1,42 @@
+{
+  "id": 1803,
+  "slug": "count-pairs-with-xor-in-a-range",
+  "title": "Count Pairs With XOR in a Range",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "trie"
+  ],
+  "patterns": [
+    "binary-trie-count-xor-below"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "low"
+      },
+      {
+        "type": "integer",
+        "name": "high"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trie_count_below",
+      "name": "Count pairs with XOR below a limit by walking a bit trie of earlier numbers; answer = count(below high + 1) - count(below low)",
+      "time": "O(n * 15)",
+      "space": "O(n * 15)"
+    }
+  ]
+}

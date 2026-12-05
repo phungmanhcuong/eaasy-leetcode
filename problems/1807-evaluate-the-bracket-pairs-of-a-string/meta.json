@@ -1,0 +1,38 @@
+{
+  "id": 1807,
+  "slug": "evaluate-the-bracket-pairs-of-a-string",
+  "title": "Evaluate the Bracket Pairs of a String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "scan-and-substitute"
+  ],
+  "signature": {
+    "name": "evaluate",
+    "params": [
+      {
+        "type": "string",
+        "name": "s"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "knowledge"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_brackets",
+      "name": "Put the knowledge in a map; scan the string, and for each bracketed key write its value, or '?' if unknown",
+      "time": "O(n + total knowledge)",
+      "space": "O(total knowledge)"
+    }
+  ]
+}
