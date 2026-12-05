@@ -1,0 +1,43 @@
+{
+  "id": 131,
+  "slug": "palindrome-partitioning",
+  "title": "Palindrome Partitioning",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "string-partition",
+    "palindrome-table"
+  ],
+  "signature": {
+    "name": "partition",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_with_table",
+      "name": "Backtracking over cut positions, palindrome test by a precomputed table",
+      "time": "O(n * 2^n) worst case",
+      "space": "O(n^2) table"
+    },
+    {
+      "file": "backtracking_check",
+      "name": "Backtracking, testing each piece directly",
+      "time": "O(n * 2^n) worst case",
+      "space": "O(n) besides the output"
+    }
+  ]
+}

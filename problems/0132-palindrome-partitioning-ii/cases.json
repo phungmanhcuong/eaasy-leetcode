@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aab"], "expected": 1},
+    {"name": "example 2, one letter", "args": ["a"], "expected": 0},
+    {"name": "example 3", "args": ["ab"], "expected": 1},
+    {"name": "already a palindrome", "args": ["racecar"], "expected": 0},
+    {"name": "all different", "args": ["abcd"], "expected": 3},
+    {"name": "all equal", "args": ["aaaa"], "expected": 0},
+    {"name": "two palindromes", "args": ["abbaxyx"], "expected": 1},
+    {"name": "greedy longest-first prefix is not best", "args": ["aabaa" ], "expected": 0},
+    {"name": "longest palindrome prefix misleads", "args": ["aaabaa"], "expected": 1},
+    {"name": "three pieces", "args": ["abacdc"], "expected": 1},
+    {"name": "mixed", "args": ["banana"], "expected": 1},
+    {"name": "cut inside a long run", "args": ["aaab"], "expected": 1},
+    {"name": "leetcode", "args": ["leet"], "expected": 2},
+    {"name": "longer", "args": ["cabababcbc"], "expected": 3}
+  ]
+}

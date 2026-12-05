@@ -1,0 +1,42 @@
+{
+  "id": 129,
+  "slug": "sum-root-to-leaf-numbers",
+  "title": "Sum Root to Leaf Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-top-down",
+    "root-to-leaf-path",
+    "digit-by-digit-arithmetic"
+  ],
+  "signature": {
+    "name": "sumNumbers",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Carry the number built so far down the tree",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "iterative",
+      "name": "Loop with a stack of (node, number so far)",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

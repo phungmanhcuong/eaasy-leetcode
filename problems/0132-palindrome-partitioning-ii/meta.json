@@ -1,0 +1,41 @@
+{
+  "id": 132,
+  "slug": "palindrome-partitioning-ii",
+  "title": "Palindrome Partitioning II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp",
+    "palindrome-table",
+    "expand-around-center"
+  ],
+  "signature": {
+    "name": "minCut",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "expand_centers",
+      "name": "Expand around each centre and relax the cut count at its right end",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_with_table",
+      "name": "Palindrome table, then fewest cuts per prefix",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

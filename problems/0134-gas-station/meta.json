@@ -1,0 +1,45 @@
+{
+  "id": 134,
+  "slug": "gas-station",
+  "title": "Gas Station",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-reset",
+    "prefix-sum-minimum",
+    "circular-array"
+  ],
+  "signature": {
+    "name": "canCompleteCircuit",
+    "params": [
+      {
+        "name": "gas",
+        "type": "integer[]"
+      },
+      {
+        "name": "cost",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_reset",
+      "name": "One pass: restart after the station where the tank ran dry",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "lowest_prefix",
+      "name": "Start right after the lowest point of the running balance",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

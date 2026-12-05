@@ -1,0 +1,52 @@
+{
+  "id": 127,
+  "slug": "word-ladder",
+  "title": "Word Ladder",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "breadth-first-search",
+    "bidirectional-search"
+  ],
+  "patterns": [
+    "bfs-shortest-path",
+    "implicit-graph",
+    "bidirectional-bfs",
+    "wildcard-buckets"
+  ],
+  "signature": {
+    "name": "ladderLength",
+    "params": [
+      {
+        "name": "beginWord",
+        "type": "string"
+      },
+      {
+        "name": "endWord",
+        "type": "string"
+      },
+      {
+        "name": "wordList",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs",
+      "name": "Breadth-first search, neighbours by changing one letter",
+      "time": "O(N * L * 26) with hashing of words of length L",
+      "space": "O(N * L)"
+    },
+    {
+      "file": "bidirectional_bfs",
+      "name": "Search from both ends, always expand the smaller frontier",
+      "time": "O(N * L * 26) worst case, far less in practice",
+      "space": "O(N * L)"
+    }
+  ]
+}

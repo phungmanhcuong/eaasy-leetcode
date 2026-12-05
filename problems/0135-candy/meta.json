@@ -1,0 +1,41 @@
+{
+  "id": 135,
+  "slug": "candy",
+  "title": "Candy",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "two-pass-greedy",
+    "prefix-suffix-best",
+    "local-constraints"
+  ],
+  "signature": {
+    "name": "candy",
+    "params": [
+      {
+        "name": "ratings",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_passes",
+      "name": "Left-to-right pass, right-to-left pass, take the maximum",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "one_pass_slopes",
+      "name": "One pass counting rising and falling slopes",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

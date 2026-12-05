@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["hit", "cog", ["hot", "dot", "dog", "lot", "log", "cog"]], "expected": [["hit", "hot", "dot", "dog", "cog"], ["hit", "hot", "lot", "log", "cog"]]},
+    {"name": "example 2, end word not in the list", "args": ["hit", "cog", ["hot", "dot", "dog", "lot", "log"]], "expected": []},
+    {"name": "one step", "args": ["a", "c", ["a", "b", "c"]], "expected": [["a", "c"]]},
+    {"name": "unreachable", "args": ["hot", "dog", ["hot", "dog"]], "expected": []},
+    {"name": "two shortest paths that share their ends", "args": ["red", "tax", ["ted", "tex", "red", "tax", "tad", "den", "rex", "pee"]], "expected": [["red", "ted", "tad", "tax"], ["red", "ted", "tex", "tax"], ["red", "rex", "tex", "tax"]]},
+    {"name": "longer paths are not listed", "args": ["aa", "bb", ["ab", "ba", "bb", "ac", "bc"]], "expected": [["aa", "ab", "bb"], ["aa", "ba", "bb"]]},
+    {"name": "single path", "args": ["aaaa", "bbbb", ["baaa", "bbaa", "bbba", "bbbb"]], "expected": [["aaaa", "baaa", "bbaa", "bbba", "bbbb"]]},
+    {"name": "begin word in the list", "args": ["hot", "dot", ["hot", "dot"]], "expected": [["hot", "dot"]]}
+  ]
+}

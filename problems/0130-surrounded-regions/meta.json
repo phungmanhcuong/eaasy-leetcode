@@ -1,0 +1,47 @@
+{
+  "id": 130,
+  "slug": "surrounded-regions",
+  "title": "Surrounded Regions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-flood-fill",
+    "border-first",
+    "union-find"
+  ],
+  "signature": {
+    "name": "solve",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "border_flood_fill",
+      "name": "Flood fill from the border, then flip the rest",
+      "time": "O(m * n)",
+      "space": "O(m * n) worst case for the search"
+    },
+    {
+      "file": "union_find",
+      "name": "Union-find with one node for 'connected to the border'",
+      "time": "O(m * n * alpha)",
+      "space": "O(m * n)"
+    }
+  ]
+}

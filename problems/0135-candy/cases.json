@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 0, 2]], "expected": 5},
+    {"name": "example 2, equal neighbours", "args": [[1, 2, 2]], "expected": 4},
+    {"name": "one child", "args": [[5]], "expected": 1},
+    {"name": "all equal", "args": [[3, 3, 3, 3]], "expected": 4},
+    {"name": "rising", "args": [[1, 2, 3, 4]], "expected": 10},
+    {"name": "falling", "args": [[4, 3, 2, 1]], "expected": 10},
+    {"name": "peak with a longer fall than rise", "args": [[1, 3, 2, 1, 0]], "expected": 11},
+    {"name": "peak with a longer rise than fall", "args": [[1, 2, 3, 4, 1]], "expected": 11},
+    {"name": "valley", "args": [[3, 2, 1, 2, 3]], "expected": 11},
+    {"name": "plateau between slopes", "args": [[1, 2, 2, 1]], "expected": 6},
+    {"name": "zig-zag", "args": [[1, 3, 2, 2, 1]], "expected": 7},
+    {"name": "equal ratings break the chain", "args": [[1, 2, 87, 87, 87, 2, 1]], "expected": 13},
+    {"name": "long fall after a short rise", "args": [[1, 2, 5, 4, 3, 2, 1]], "expected": 18}
+  ]
+}

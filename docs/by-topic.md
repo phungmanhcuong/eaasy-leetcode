@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[algorithm-x](#algorithm-x) (3) · [array](#array) (56) · [backtracking](#backtracking) (17) · [binary-search](#binary-search) (7) · [binary-search-tree](#binary-search-tree) (5) · [binary-tree](#binary-tree) (20) · [bit-manipulation](#bit-manipulation) (5) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (8) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (12) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (7) · [doubly-linked-list](#doubly-linked-list) (1) · [dp-on-trees](#dp-on-trees) (1) · [dynamic-programming](#dynamic-programming) (28) · [greedy](#greedy) (5) · [hash-table](#hash-table) (15) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (14) · [manacher](#manacher) (1) · [math](#math) (18) · [matrix](#matrix) (11) · [memoization](#memoization) (1) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (8) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (8) · [stack](#stack) (8) · [string](#string) (32) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (20) · [trie](#trie) (1) · [two-pointers](#two-pointers) (19) · [z-algorithm](#z-algorithm) (1)
+[algorithm-x](#algorithm-x) (3) · [array](#array) (61) · [backtracking](#backtracking) (19) · [bidirectional-search](#bidirectional-search) (2) · [binary-search](#binary-search) (7) · [binary-search-tree](#binary-search-tree) (5) · [binary-tree](#binary-tree) (21) · [bit-manipulation](#bit-manipulation) (6) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (11) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (14) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (7) · [doubly-linked-list](#doubly-linked-list) (1) · [dp-on-trees](#dp-on-trees) (1) · [dynamic-programming](#dynamic-programming) (30) · [greedy](#greedy) (7) · [hash-table](#hash-table) (18) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (14) · [manacher](#manacher) (1) · [math](#math) (18) · [matrix](#matrix) (12) · [memoization](#memoization) (1) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (8) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (8) · [stack](#stack) (8) · [string](#string) (36) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (21) · [trie](#trie) (1) · [two-pointers](#two-pointers) (19) · [union-find](#union-find) (2) · [z-algorithm](#z-algorithm) (1)
 
 ## algorithm-x
 
@@ -69,6 +69,11 @@ Topics are LeetCode's own tags.
 - 121. [Best Time to Buy and Sell Stock](../problems/0121-best-time-to-buy-and-sell-stock/README.md) (Easy)
 - 122. [Best Time to Buy and Sell Stock II](../problems/0122-best-time-to-buy-and-sell-stock-ii/README.md) (Medium)
 - 123. [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) (Hard)
+- 128. [Longest Consecutive Sequence](../problems/0128-longest-consecutive-sequence/README.md) (Medium)
+- 130. [Surrounded Regions](../problems/0130-surrounded-regions/README.md) (Medium)
+- 134. [Gas Station](../problems/0134-gas-station/README.md) (Medium)
+- 135. [Candy](../problems/0135-candy/README.md) (Hard)
+- 136. [Single Number](../problems/0136-single-number/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## backtracking
@@ -90,6 +95,13 @@ Topics are LeetCode's own tags.
 - 93. [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) (Medium)
 - 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
 - 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
+- 126. [Word Ladder II](../problems/0126-word-ladder-ii/README.md) (Hard)
+- 131. [Palindrome Partitioning](../problems/0131-palindrome-partitioning/README.md) (Medium)
+
+## bidirectional-search
+
+- 126. [Word Ladder II](../problems/0126-word-ladder-ii/README.md) (Hard)
+- 127. [Word Ladder](../problems/0127-word-ladder/README.md) (Hard)
 
 ## binary-search
 
@@ -131,6 +143,7 @@ Topics are LeetCode's own tags.
 - 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
 - 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 - 124. [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) (Hard)
+- 129. [Sum Root to Leaf Numbers](../problems/0129-sum-root-to-leaf-numbers/README.md) (Medium)
 
 ## bit-manipulation
 
@@ -139,6 +152,7 @@ Topics are LeetCode's own tags.
 - 78. [Subsets](../problems/0078-subsets/README.md) (Medium)
 - 89. [Gray Code](../problems/0089-gray-code/README.md) (Medium)
 - 90. [Subsets II](../problems/0090-subsets-ii/README.md) (Medium)
+- 136. [Single Number](../problems/0136-single-number/README.md) (Easy)
 
 ## boyer-moore-string-search-algorithm
 
@@ -160,6 +174,9 @@ Topics are LeetCode's own tags.
 - 107. [Binary Tree Level Order Traversal II](../problems/0107-binary-tree-level-order-traversal-ii/README.md) (Medium)
 - 111. [Minimum Depth of Binary Tree](../problems/0111-minimum-depth-of-binary-tree/README.md) (Easy)
 - 112. [Path Sum](../problems/0112-path-sum/README.md) (Easy)
+- 126. [Word Ladder II](../problems/0126-word-ladder-ii/README.md) (Hard)
+- 127. [Word Ladder](../problems/0127-word-ladder/README.md) (Hard)
+- 130. [Surrounded Regions](../problems/0130-surrounded-regions/README.md) (Medium)
 
 ## bubble-sort
 
@@ -187,6 +204,8 @@ Topics are LeetCode's own tags.
 - 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
 - 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 - 124. [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) (Hard)
+- 129. [Sum Root to Leaf Numbers](../problems/0129-sum-root-to-leaf-numbers/README.md) (Medium)
+- 130. [Surrounded Regions](../problems/0130-surrounded-regions/README.md) (Medium)
 
 ## design
 
@@ -240,6 +259,8 @@ Topics are LeetCode's own tags.
 - 122. [Best Time to Buy and Sell Stock II](../problems/0122-best-time-to-buy-and-sell-stock-ii/README.md) (Medium)
 - 123. [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) (Hard)
 - 124. [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) (Hard)
+- 131. [Palindrome Partitioning](../problems/0131-palindrome-partitioning/README.md) (Medium)
+- 132. [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) (Hard)
 
 ## greedy
 
@@ -248,6 +269,8 @@ Topics are LeetCode's own tags.
 - 45. [Jump Game II](../problems/0045-jump-game-ii/README.md) (Medium)
 - 55. [Jump Game](../problems/0055-jump-game/README.md) (Medium)
 - 122. [Best Time to Buy and Sell Stock II](../problems/0122-best-time-to-buy-and-sell-stock-ii/README.md) (Medium)
+- 134. [Gas Station](../problems/0134-gas-station/README.md) (Medium)
+- 135. [Candy](../problems/0135-candy/README.md) (Hard)
 
 ## hash-table
 
@@ -265,6 +288,9 @@ Topics are LeetCode's own tags.
 - 76. [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) (Hard)
 - 105. [Construct Binary Tree from Preorder and Inorder Traversal](../problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md) (Medium)
 - 106. [Construct Binary Tree from Inorder and Postorder Traversal](../problems/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md) (Medium)
+- 126. [Word Ladder II](../problems/0126-word-ladder-ii/README.md) (Hard)
+- 127. [Word Ladder](../problems/0127-word-ladder/README.md) (Hard)
+- 128. [Longest Consecutive Sequence](../problems/0128-longest-consecutive-sequence/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## heap-priority-queue
@@ -330,6 +356,7 @@ Topics are LeetCode's own tags.
 - 74. [Search a 2D Matrix](../problems/0074-search-a-2d-matrix/README.md) (Medium)
 - 79. [Word Search](../problems/0079-word-search/README.md) (Medium)
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
+- 130. [Surrounded Regions](../problems/0130-surrounded-regions/README.md) (Medium)
 
 ## memoization
 
@@ -439,6 +466,10 @@ Topics are LeetCode's own tags.
 - 97. [Interleaving String](../problems/0097-interleaving-string/README.md) (Medium)
 - 115. [Distinct Subsequences](../problems/0115-distinct-subsequences/README.md) (Hard)
 - 125. [Valid Palindrome](../problems/0125-valid-palindrome/README.md) (Easy)
+- 126. [Word Ladder II](../problems/0126-word-ladder-ii/README.md) (Hard)
+- 127. [Word Ladder](../problems/0127-word-ladder/README.md) (Hard)
+- 131. [Palindrome Partitioning](../problems/0131-palindrome-partitioning/README.md) (Medium)
+- 132. [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) (Hard)
 
 ## string-matching
 
@@ -470,6 +501,7 @@ Topics are LeetCode's own tags.
 - 113. [Path Sum II](../problems/0113-path-sum-ii/README.md) (Medium)
 - 114. [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) (Medium)
 - 124. [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) (Hard)
+- 129. [Sum Root to Leaf Numbers](../problems/0129-sum-root-to-leaf-numbers/README.md) (Medium)
 
 ## trie
 
@@ -496,6 +528,11 @@ Topics are LeetCode's own tags.
 - 88. [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) (Easy)
 - 125. [Valid Palindrome](../problems/0125-valid-palindrome/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
+
+## union-find
+
+- 128. [Longest Consecutive Sequence](../problems/0128-longest-consecutive-sequence/README.md) (Medium)
+- 130. [Surrounded Regions](../problems/0130-surrounded-regions/README.md) (Medium)
 
 ## z-algorithm
 

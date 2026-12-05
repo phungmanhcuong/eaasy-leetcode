@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5], [3, 4, 5, 1, 2]], "expected": 3},
+    {"name": "example 2, not enough gas in total", "args": [[2, 3, 4], [3, 4, 3]], "expected": -1},
+    {"name": "one station, enough", "args": [[5], [4]], "expected": 0},
+    {"name": "one station, exactly enough", "args": [[5], [5]], "expected": 0},
+    {"name": "one station, not enough", "args": [[4], [5]], "expected": -1},
+    {"name": "start at 0", "args": [[3, 1, 1], [1, 2, 2]], "expected": 0},
+    {"name": "start at the last station", "args": [[1, 1, 3], [2, 2, 1]], "expected": 2},
+    {"name": "total exactly zero", "args": [[1, 2, 3], [2, 3, 1]], "expected": 2},
+    {"name": "two resets needed", "args": [[2, 0, 0, 4, 0, 6], [3, 1, 1, 1, 3, 3]], "expected": 3},
+    {"name": "zeros", "args": [[0, 0, 0], [0, 0, 0]], "expected": 0},
+    {"name": "large values", "args": [[10000, 1], [1, 10000]], "expected": 0}
+  ]
+}

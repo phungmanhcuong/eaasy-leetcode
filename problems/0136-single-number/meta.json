@@ -1,0 +1,40 @@
+{
+  "id": 136,
+  "slug": "single-number",
+  "title": "Single Number",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "xor-cancellation"
+  ],
+  "signature": {
+    "name": "singleNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor",
+      "name": "XOR of everything",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_set",
+      "name": "Hash set: add on first sight, remove on second",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

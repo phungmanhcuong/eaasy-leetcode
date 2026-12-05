@@ -2,7 +2,7 @@
 
 # Problems by number
 
-124 problems solved.
+134 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -128,5 +128,15 @@
 | 123 | [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Four running states: buy1, sell1, buy2, sell2; Best single trade before each day + best after it | local tests only |
 | 124 | [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) | Hard | Postorder: best downward arm per node, best bend tracked on the side | local tests only |
 | 125 | [Valid Palindrome](../problems/0125-valid-palindrome/README.md) | Easy | Two pointers, skipping what does not count; Clean the string, compare with its reverse | local tests only |
+| 126 | [Word Ladder II](../problems/0126-word-ladder-ii/README.md) | Hard | BFS records predecessors per layer, then paths are walked back from the end | local tests only |
+| 127 | [Word Ladder](../problems/0127-word-ladder/README.md) | Hard | Breadth-first search, neighbours by changing one letter; Search from both ends, always expand the smaller frontier | local tests only |
+| 128 | [Longest Consecutive Sequence](../problems/0128-longest-consecutive-sequence/README.md) | Medium | Hash set: count only from the start of each run; Sort, then scan; Union-find: join each value with its successor | local tests only |
+| 129 | [Sum Root to Leaf Numbers](../problems/0129-sum-root-to-leaf-numbers/README.md) | Medium | Carry the number built so far down the tree; Loop with a stack of (node, number so far) | local tests only |
+| 130 | [Surrounded Regions](../problems/0130-surrounded-regions/README.md) | Medium | Flood fill from the border, then flip the rest; Union-find with one node for 'connected to the border' | local tests only |
+| 131 | [Palindrome Partitioning](../problems/0131-palindrome-partitioning/README.md) | Medium | Backtracking over cut positions, palindrome test by a precomputed table; Backtracking, testing each piece directly | local tests only |
+| 132 | [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) | Hard | Expand around each centre and relax the cut count at its right end; Palindrome table, then fewest cuts per prefix | local tests only |
+| 134 | [Gas Station](../problems/0134-gas-station/README.md) | Medium | One pass: restart after the station where the tank ran dry; Start right after the lowest point of the running balance | local tests only |
+| 135 | [Candy](../problems/0135-candy/README.md) | Hard | Left-to-right pass, right-to-left pass, take the maximum; One pass counting rising and falling slopes | local tests only |
+| 136 | [Single Number](../problems/0136-single-number/README.md) | Easy | XOR of everything; Hash set: add on first sight, remove on second | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |

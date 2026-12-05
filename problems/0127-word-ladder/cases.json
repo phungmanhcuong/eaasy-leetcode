@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["hit", "cog", ["hot", "dot", "dog", "lot", "log", "cog"]], "expected": 5},
+    {"name": "example 2, end word not in the list", "args": ["hit", "cog", ["hot", "dot", "dog", "lot", "log"]], "expected": 0},
+    {"name": "one step", "args": ["a", "c", ["a", "b", "c"]], "expected": 2},
+    {"name": "direct neighbour", "args": ["hot", "dot", ["dot"]], "expected": 2},
+    {"name": "end word present but unreachable", "args": ["hot", "dog", ["hot", "dog"]], "expected": 0},
+    {"name": "begin word not in the list (that is allowed)", "args": ["hit", "hot", ["hot"]], "expected": 2},
+    {"name": "two routes, the shorter wins", "args": ["aaa", "ccc", ["aab", "abb", "bbb", "bbc", "bcc", "ccc", "aac", "acc"]], "expected": 4},
+    {"name": "words that lead nowhere", "args": ["red", "tax", ["ted", "tex", "red", "tax", "tad", "den", "rex", "pee"]], "expected": 4},
+    {"name": "long chain", "args": ["aaaa", "bbbb", ["baaa", "bbaa", "bbba", "bbbb"]], "expected": 5},
+    {"name": "duplicate-looking neighbours", "args": ["lost", "cost", ["most", "fist", "lost", "cost", "fish"]], "expected": 2}
+  ]
+}

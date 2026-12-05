@@ -1,0 +1,48 @@
+{
+  "id": 128,
+  "slug": "longest-consecutive-sequence",
+  "title": "Longest Consecutive Sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "union-find"
+  ],
+  "patterns": [
+    "hash-set-seen",
+    "sequence-starts",
+    "union-find"
+  ],
+  "signature": {
+    "name": "longestConsecutive",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_set_starts",
+      "name": "Hash set: count only from the start of each run",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_scan",
+      "name": "Sort, then scan",
+      "time": "O(n log n)",
+      "space": "O(1) to O(n) for the sort"
+    },
+    {
+      "file": "union_find",
+      "name": "Union-find: join each value with its successor",
+      "time": "O(n * alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

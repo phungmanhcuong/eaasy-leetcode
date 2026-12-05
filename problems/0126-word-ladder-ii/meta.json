@@ -1,0 +1,47 @@
+{
+  "id": 126,
+  "slug": "word-ladder-ii",
+  "title": "Word Ladder II",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "backtracking",
+    "breadth-first-search",
+    "bidirectional-search"
+  ],
+  "patterns": [
+    "bfs-shortest-path",
+    "backtracking",
+    "shortest-path-dag",
+    "implicit-graph"
+  ],
+  "signature": {
+    "name": "findLadders",
+    "params": [
+      {
+        "name": "beginWord",
+        "type": "string"
+      },
+      {
+        "name": "endWord",
+        "type": "string"
+      },
+      {
+        "name": "wordList",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_layers_then_backtrack",
+      "name": "BFS records predecessors per layer, then paths are walked back from the end",
+      "time": "O(N * L * 26 + size of the output)",
+      "space": "O(N * L + size of the output)"
+    }
+  ]
+}
