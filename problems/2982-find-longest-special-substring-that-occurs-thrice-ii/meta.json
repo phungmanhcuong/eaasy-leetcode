@@ -1,0 +1,36 @@
+{
+  "id": 2982,
+  "slug": "find-longest-special-substring-that-occurs-thrice-ii",
+  "title": "Find Longest Special Substring That Occurs Thrice II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "binary-search",
+    "sliding-window",
+    "counting"
+  ],
+  "patterns": [
+    "top-three-runs"
+  ],
+  "signature": {
+    "name": "maximumLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_three_runs",
+      "name": "For each letter keep its 3 longest runs a >= b >= c; three copies of length L fit as: three inside the longest run (a - 2), two in it and one in the second (min(a - 1, b)), or one in each (c); take the best over all letters",
+      "time": "O(n)",
+      "space": "O(26)"
+    }
+  ]
+}

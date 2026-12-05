@@ -1,0 +1,41 @@
+{
+  "id": 2973,
+  "slug": "find-number-of-coins-to-place-in-tree-nodes",
+  "title": "Find Number of Coins to Place in Tree Nodes",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "sorting",
+    "heap-priority-queue",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-dp-keep-extremes"
+  ],
+  "signature": {
+    "name": "placedCoins",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_and_bottom",
+      "name": "The best product of 3 values uses the 3 largest, or the 2 smallest (most negative) times the largest; so each subtree only needs to pass up its 3 largest and 2 smallest costs, plus its size",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

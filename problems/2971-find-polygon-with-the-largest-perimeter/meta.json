@@ -1,0 +1,36 @@
+{
+  "id": 2971,
+  "slug": "find-polygon-with-the-largest-perimeter",
+  "title": "Find Polygon With the Largest Perimeter",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "prefix-sum",
+    "polygons"
+  ],
+  "patterns": [
+    "sort-and-prefix-sum"
+  ],
+  "signature": {
+    "name": "largestPerimeter",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_side_check",
+      "name": "Sort; sides a[0..i] make a polygon when the longest side a[i] is shorter than the sum of the others; check every i with a running sum and keep the biggest perimeter",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

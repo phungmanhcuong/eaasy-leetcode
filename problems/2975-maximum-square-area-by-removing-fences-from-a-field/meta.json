@@ -1,0 +1,46 @@
+{
+  "id": 2975,
+  "slug": "maximum-square-area-by-removing-fences-from-a-field",
+  "title": "Maximum Square Area by Removing Fences From a Field",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "enumeration"
+  ],
+  "patterns": [
+    "all-gaps-then-intersect"
+  ],
+  "signature": {
+    "name": "maximizeSquareArea",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[]",
+        "name": "hFences"
+      },
+      {
+        "type": "integer[]",
+        "name": "vFences"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "common_gaps",
+      "name": "A square's side must be a distance between two horizontal fences and also between two vertical fences (the borders count); put all horizontal distances in a set and find the biggest vertical distance that is also in it",
+      "time": "O(h^2 + v^2)",
+      "space": "O(h^2)"
+    }
+  ]
+}

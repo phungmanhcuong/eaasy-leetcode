@@ -1,0 +1,51 @@
+{
+  "id": 2976,
+  "slug": "minimum-cost-to-convert-string-i",
+  "title": "Minimum Cost to Convert String I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "graph",
+    "shortest-path"
+  ],
+  "patterns": [
+    "floyd-on-letters"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "source",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      },
+      {
+        "type": "character[]",
+        "name": "original"
+      },
+      {
+        "type": "character[]",
+        "name": "changed"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_floyd",
+      "name": "Treat the 26 letters as a graph with a cost for each allowed change; Floyd-Warshall gives the cheapest way to turn any letter into any other (through other letters); add those costs over the positions",
+      "time": "O(26^3 + n + m)",
+      "space": "O(26^2)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2970,
+  "slug": "count-the-number-of-incremovable-subarrays-i",
+  "title": "Count the Number of Incremovable Subarrays I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "incremovableSubarrayCount",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_removal",
+      "name": "The array is tiny, so try removing every subarray and check whether what is left is strictly increasing",
+      "time": "O(n^3)",
+      "space": "O(n)"
+    }
+  ]
+}

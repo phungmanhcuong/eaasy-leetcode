@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcd", "acbe", ["a", "b", "c", "c", "e", "d"], ["b", "c", "b", "e", "b", "e"], [2, 5, 5, 1, 2, 20]], "expected": 28},
+    {"name": "example 2", "args": ["aaaa", "bbbb", ["a", "c"], ["c", "b"], [1, 2]], "expected": 12},
+    {"name": "example 3", "args": ["abcd", "abce", ["a"], ["e"], [10000]], "expected": -1}
+  ]
+}

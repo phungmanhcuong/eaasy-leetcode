@@ -1,0 +1,33 @@
+{
+  "id": 2980,
+  "slug": "check-if-bitwise-or-has-trailing-zeros",
+  "title": "Check if Bitwise OR Has Trailing Zeros",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "parity-check"
+  ],
+  "signature": {
+    "name": "hasTrailingZeros",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_evens",
+      "name": "An OR has a trailing zero exactly when all chosen numbers are even; choosing two even numbers is enough, so check whether there are at least two",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

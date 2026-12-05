@@ -1,0 +1,34 @@
+{
+  "id": 2972,
+  "slug": "count-the-number-of-incremovable-subarrays-ii",
+  "title": "Count the Number of Incremovable Subarrays II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search"
+  ],
+  "patterns": [
+    "two-pointers-prefix-and-suffix"
+  ],
+  "signature": {
+    "name": "incremovableSubarrayCount",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_suffix_pointers",
+      "name": "What is left is a kept prefix plus a kept suffix; both must be increasing and the prefix's last number must be below the suffix's first; walk the suffix start from the right and move a pointer down the prefix to count the prefixes that fit",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

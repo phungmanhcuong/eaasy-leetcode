@@ -1,0 +1,53 @@
+{
+  "id": 2977,
+  "slug": "minimum-cost-to-convert-string-ii",
+  "title": "Minimum Cost to Convert String II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "graph",
+    "trie",
+    "shortest-path"
+  ],
+  "patterns": [
+    "floyd-plus-string-dp"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "source",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      },
+      {
+        "type": "string[]",
+        "name": "original"
+      },
+      {
+        "type": "string[]",
+        "name": "changed"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "floyd_then_dp",
+      "name": "Give each distinct rule string a number and run Floyd-Warshall on them (only strings of the same length can turn into each other); then best[i] = cheapest cost for the first i letters: either the letters match, or a piece of some rule length ending at i is converted",
+      "time": "O(S^3 + n * L * lengths)",
+      "space": "O(S^2 + n)"
+    }
+  ]
+}
