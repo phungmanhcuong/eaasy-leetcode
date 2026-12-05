@@ -1,0 +1,33 @@
+{
+  "id": 3563,
+  "slug": "lexicographically-smallest-string-after-adjacent-removals",
+  "title": "Lexicographically Smallest String After Adjacent Removals",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp-then-suffix-dp"
+  ],
+  "signature": {
+    "name": "lexicographicallySmallestString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "removable_ranges",
+      "name": "First find every range that can be removed completely (its first letter pairs with some letter inside, with removable parts in between and after); then best[i] is the smallest string you can make from position i: keep s[i], or jump over a removable range that starts at i",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3566,
+  "slug": "partition-array-into-two-equal-product-subsets",
+  "title": "Partition Array into Two Equal Product Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "recursion",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset"
+  ],
+  "signature": {
+    "name": "checkEqualPartitions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "long",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_by_mask",
+      "name": "There are at most 12 numbers, so try every way to split them into two groups; a split works when both groups multiply to the target (stop multiplying as soon as a product passes the target)",
+      "time": "O(2^n * n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2695 problems solved.
+2701 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2701,3 +2701,9 @@
 | 3559 | [Number of Ways to Assign Edge Weights II](../problems/3559-number-of-ways-to-assign-edge-weights-ii/README.md) | Hard | For each query, find the number of edges L between the two nodes with the lowest common ancestor; half of the 2^L weight choices give an odd total, so the answer is 2^(L - 1), or 0 when the nodes are the same | local tests only |
 | 3560 | [Find Minimum Log Transportation Cost](../problems/3560-find-minimum-log-transportation-cost/README.md) | Easy | Each log is at most 2k long, so at most one log is too long for a truck; cut it once into k and the rest, which costs k * (length - k); if both fit, nothing needs cutting | local tests only |
 | 3561 | [Resulting String After Adjacent Removals](../problems/3561-resulting-string-after-adjacent-removals/README.md) | Medium | Push letters onto a stack; when the new letter is next to the top one in the alphabet (with 'a' and 'z' counting as neighbours), remove both instead | local tests only |
+| 3562 | [Maximum Profit from Trading Stocks with Discounts](../problems/3562-maximum-profit-from-trading-stocks-with-discounts/README.md) | Hard | For each employee and each 'did the boss buy' state, compute the best profit for every budget in their team; children's tables are merged like a knapsack; buying gives the children the discount | local tests only |
+| 3563 | [Lexicographically Smallest String After Adjacent Removals](../problems/3563-lexicographically-smallest-string-after-adjacent-removals/README.md) | Hard | First find every range that can be removed completely (its first letter pairs with some letter inside, with removable parts in between and after); then best[i] is the smallest string you can make from position i: keep s[i], or jump over a removable range that starts at i | local tests only |
+| 3566 | [Partition Array into Two Equal Product Subsets](../problems/3566-partition-array-into-two-equal-product-subsets/README.md) | Medium | There are at most 12 numbers, so try every way to split them into two groups; a split works when both groups multiply to the target (stop multiplying as soon as a product passes the target) | local tests only |
+| 3567 | [Minimum Absolute Difference in Sliding Submatrix](../problems/3567-minimum-absolute-difference-in-sliding-submatrix/README.md) | Medium | The grid is small: for each k x k window, collect its values, sort them, and take the smallest gap between two different neighbouring values (0 if all are equal) | local tests only |
+| 3568 | [Minimum Moves to Clean the Classroom](../problems/3568-minimum-moves-to-clean-the-classroom/README.md) | Medium | BFS over (position, which litter is picked up, energy left), one move per level; a state is only worth visiting again with more energy than before, so keep the best energy for each (position, litter set) | local tests only |
+| 3569 | [Maximize Count of Distinct Primes After Split](../problems/3569-maximize-count-of-distinct-primes-after-split/README.md) | Hard | A prime is counted on both sides of a split exactly when the split falls between its first and last position; so answer = number of distinct primes + the largest overlap of such ranges; keep each prime's positions in a sorted set and the overlaps in a segment tree with range add and max | local tests only |

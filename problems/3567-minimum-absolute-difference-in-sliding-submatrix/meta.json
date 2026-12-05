@@ -1,0 +1,38 @@
+{
+  "id": 3567,
+  "slug": "minimum-absolute-difference-in-sliding-submatrix",
+  "title": "Minimum Absolute Difference in Sliding Submatrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "sort-each-window"
+  ],
+  "signature": {
+    "name": "minAbsDiff",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_each_window",
+      "name": "The grid is small: for each k x k window, collect its values, sort them, and take the smallest gap between two different neighbouring values (0 if all are equal)",
+      "time": "O(m * n * k^2 log k)",
+      "space": "O(k^2)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 3568,
+  "slug": "minimum-moves-to-clean-the-classroom",
+  "title": "Minimum Moves to Clean the Classroom",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-over-states"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "classroom",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "energy"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_position_mask_energy",
+      "name": "BFS over (position, which litter is picked up, energy left), one move per level; a state is only worth visiting again with more energy than before, so keep the best energy for each (position, litter set)",
+      "time": "O(m * n * 2^L * E)",
+      "space": "O(m * n * 2^L)"
+    }
+  ]
+}

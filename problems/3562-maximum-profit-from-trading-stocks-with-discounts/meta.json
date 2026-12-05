@@ -1,0 +1,51 @@
+{
+  "id": 3562,
+  "slug": "maximum-profit-from-trading-stocks-with-discounts",
+  "title": "Maximum Profit from Trading Stocks with Discounts",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-knapsack"
+  ],
+  "signature": {
+    "name": "maxProfit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "present"
+      },
+      {
+        "type": "integer[]",
+        "name": "future"
+      },
+      {
+        "type": "integer[][]",
+        "name": "hierarchy"
+      },
+      {
+        "type": "integer",
+        "name": "budget"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "tree_knapsack",
+      "name": "For each employee and each 'did the boss buy' state, compute the best profit for every budget in their team; children's tables are merged like a knapsack; buying gives the children the discount",
+      "time": "O(n * B^2)",
+      "space": "O(n * B)"
+    }
+  ]
+}

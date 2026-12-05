@@ -1,0 +1,41 @@
+{
+  "id": 3569,
+  "slug": "maximize-count-of-distinct-primes-after-split",
+  "title": "Maximize Count of Distinct Primes After Split",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "segment-tree",
+    "number-theory",
+    "ordered-set"
+  ],
+  "patterns": [
+    "segment-tree-range-add-max"
+  ],
+  "signature": {
+    "name": "maximumCount",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cover_between_first_and_last",
+      "name": "A prime is counted on both sides of a split exactly when the split falls between its first and last position; so answer = number of distinct primes + the largest overlap of such ranges; keep each prime's positions in a sorted set and the overlaps in a segment tree with range add and max",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}
