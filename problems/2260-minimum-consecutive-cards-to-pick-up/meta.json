@@ -1,0 +1,34 @@
+{
+  "id": 2260,
+  "slug": "minimum-consecutive-cards-to-pick-up",
+  "title": "Minimum Consecutive Cards to Pick Up",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "last-seen-index"
+  ],
+  "signature": {
+    "name": "minimumCardPickup",
+    "params": [
+      {
+        "name": "cards",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_seen",
+      "name": "Remember where each value was last seen; when it appears again, the cards from there to here contain a pair; keep the shortest",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

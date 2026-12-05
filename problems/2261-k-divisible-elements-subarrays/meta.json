@@ -1,0 +1,45 @@
+{
+  "id": 2261,
+  "slug": "k-divisible-elements-subarrays",
+  "title": "K Divisible Elements Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "trie",
+    "rolling-hash",
+    "hash-function",
+    "enumeration"
+  ],
+  "patterns": [
+    "distinct-subarrays-with-a-trie"
+  ],
+  "signature": {
+    "name": "countDistinct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "p"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trie_of_subarrays",
+      "name": "For each start, extend the subarray while it has at most k numbers divisible by p; walk a trie keyed by the numbers at the same time; each new trie node is a new distinct subarray",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

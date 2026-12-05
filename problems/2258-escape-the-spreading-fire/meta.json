@@ -1,0 +1,36 @@
+{
+  "id": 2258,
+  "slug": "escape-the-spreading-fire",
+  "title": "Escape the Spreading Fire",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-fire-times",
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maximumMinutes",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fire_then_search",
+      "name": "BFS from all fires gives when fire reaches each cell; binary search the waiting time t; check t with a BFS of the person who must reach each cell strictly before the fire (the safehouse may be reached at the same minute)",
+      "time": "O(m * n * log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

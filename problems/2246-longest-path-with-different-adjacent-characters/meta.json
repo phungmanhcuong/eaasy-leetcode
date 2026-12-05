@@ -1,0 +1,41 @@
+{
+  "id": 2246,
+  "slug": "longest-path-with-different-adjacent-characters",
+  "title": "Longest Path With Different Adjacent Characters",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "tree",
+    "depth-first-search",
+    "graph",
+    "topological-sort"
+  ],
+  "patterns": [
+    "tree-longest-path-through-each-node"
+  ],
+  "signature": {
+    "name": "longestPath",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "parent"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_best_chains",
+      "name": "For each node, find the longest downward chain from each child whose letter differs; the best path through the node joins its two longest such chains; process children before parents (no recursion)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

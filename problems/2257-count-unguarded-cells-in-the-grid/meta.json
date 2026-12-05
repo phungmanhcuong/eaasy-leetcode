@@ -1,0 +1,46 @@
+{
+  "id": 2257,
+  "slug": "count-unguarded-cells-in-the-grid",
+  "title": "Count Unguarded Cells in the Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "grid-rays"
+  ],
+  "signature": {
+    "name": "countUnguarded",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "guards"
+      },
+      {
+        "type": "integer[][]",
+        "name": "walls"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mark_rays",
+      "name": "From every guard, walk in each of the 4 directions marking cells as seen until a wall or another guard blocks; count the cells that are not walls, guards or seen",
+      "time": "O(m * n) amortised-ish, O(guards * (m + n)) worst",
+      "space": "O(m * n)"
+    }
+  ]
+}

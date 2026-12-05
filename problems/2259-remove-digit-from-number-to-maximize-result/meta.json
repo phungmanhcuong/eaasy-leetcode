@@ -1,0 +1,38 @@
+{
+  "id": 2259,
+  "slug": "remove-digit-from-number-to-maximize-result",
+  "title": "Remove Digit From Number to Maximize Result",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "greedy",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-each-removal"
+  ],
+  "signature": {
+    "name": "removeDigit",
+    "params": [
+      {
+        "name": "number",
+        "type": "string"
+      },
+      {
+        "type": "character",
+        "name": "digit"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each",
+      "name": "Try removing each copy of the digit and keep the largest result (all results have the same length, so comparing them as strings works)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 2250,
+  "slug": "count-number-of-rectangles-containing-each-point",
+  "title": "Count Number of Rectangles Containing Each Point",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "binary-indexed-tree",
+    "sorting"
+  ],
+  "patterns": [
+    "group-by-small-key-then-binary-search"
+  ],
+  "signature": {
+    "name": "countRectangles",
+    "params": [
+      {
+        "name": "rectangles",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "points"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lengths_per_height",
+      "name": "Heights are at most 100: keep a sorted list of lengths for each height; for a point, go through the heights at or above its y and binary search how many lengths are at least its x",
+      "time": "O(n log n + q * 100 * log n)",
+      "space": "O(n)"
+    }
+  ]
+}

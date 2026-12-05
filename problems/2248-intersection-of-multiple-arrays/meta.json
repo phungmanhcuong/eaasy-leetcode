@@ -1,0 +1,35 @@
+{
+  "id": 2248,
+  "slug": "intersection-of-multiple-arrays",
+  "title": "Intersection of Multiple Arrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-in-how-many-arrays"
+  ],
+  "signature": {
+    "name": "intersection",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_appearances",
+      "name": "Values are distinct inside each array, so count how many arrays each value appears in; keep the values counted in every array, sorted",
+      "time": "O(total + 1000)",
+      "space": "O(1000)"
+    }
+  ]
+}

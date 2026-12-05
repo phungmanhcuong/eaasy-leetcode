@@ -1,0 +1,36 @@
+{
+  "id": 2249,
+  "slug": "count-lattice-points-inside-a-circle",
+  "title": "Count Lattice Points Inside a Circle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "geometry",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-every-point-in-a-box"
+  ],
+  "signature": {
+    "name": "countLatticePoints",
+    "params": [
+      {
+        "name": "circles",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "points_in_box",
+      "name": "Coordinates are small, so check every lattice point in the box around all circles: count it if it is inside (or on) at least one circle",
+      "time": "O(200 * 200 * circles)",
+      "space": "O(1)"
+    }
+  ]
+}

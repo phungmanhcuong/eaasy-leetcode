@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1723 problems solved.
+1735 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1729,3 +1729,15 @@
 | 2243 | [Calculate Digit Sum of a String](../problems/2243-calculate-digit-sum-of-a-string/README.md) | Easy | While the string is longer than k, cut it into groups of k, replace each group by its digit sum, and join | local tests only |
 | 2244 | [Minimum Rounds to Complete All Tasks](../problems/2244-minimum-rounds-to-complete-all-tasks/README.md) | Medium | Count each difficulty; a count of 1 is impossible; any other count c takes ceil(c / 3) rounds of 2 or 3 tasks | local tests only |
 | 2245 | [Maximum Trailing Zeros in a Cornered Path](../problems/2245-maximum-trailing-zeros-in-a-cornered-path/README.md) | Medium | Trailing zeros of a product = min(factors of 2, factors of 5); paths only gain factors when longer, so a best path runs to the grid edges; with row and column prefix sums of 2s and 5s, try every corner cell with each of the 4 turn shapes | local tests only |
+| 2246 | [Longest Path With Different Adjacent Characters](../problems/2246-longest-path-with-different-adjacent-characters/README.md) | Hard | For each node, find the longest downward chain from each child whose letter differs; the best path through the node joins its two longest such chains; process children before parents (no recursion) | local tests only |
+| 2248 | [Intersection of Multiple Arrays](../problems/2248-intersection-of-multiple-arrays/README.md) | Easy | Values are distinct inside each array, so count how many arrays each value appears in; keep the values counted in every array, sorted | local tests only |
+| 2249 | [Count Lattice Points Inside a Circle](../problems/2249-count-lattice-points-inside-a-circle/README.md) | Medium | Coordinates are small, so check every lattice point in the box around all circles: count it if it is inside (or on) at least one circle | local tests only |
+| 2250 | [Count Number of Rectangles Containing Each Point](../problems/2250-count-number-of-rectangles-containing-each-point/README.md) | Medium | Heights are at most 100: keep a sorted list of lengths for each height; for a point, go through the heights at or above its y and binary search how many lengths are at least its x | local tests only |
+| 2251 | [Number of Flowers in Full Bloom](../problems/2251-number-of-flowers-in-full-bloom/README.md) | Hard | Flowers in bloom at time t = flowers that started at or before t minus flowers that ended before t; sort the starts and the ends and binary search both | local tests only |
+| 2255 | [Count Prefixes of a Given String](../problems/2255-count-prefixes-of-a-given-string/README.md) | Easy | Count the words that s starts with | local tests only |
+| 2256 | [Minimum Average Difference](../problems/2256-minimum-average-difference/README.md) | Medium | Keep the sum of the first i + 1 numbers as you go; the rest is total minus that; compare the two rounded-down averages (the right part may be empty) | local tests only |
+| 2257 | [Count Unguarded Cells in the Grid](../problems/2257-count-unguarded-cells-in-the-grid/README.md) | Medium | From every guard, walk in each of the 4 directions marking cells as seen until a wall or another guard blocks; count the cells that are not walls, guards or seen | local tests only |
+| 2258 | [Escape the Spreading Fire](../problems/2258-escape-the-spreading-fire/README.md) | Hard | BFS from all fires gives when fire reaches each cell; binary search the waiting time t; check t with a BFS of the person who must reach each cell strictly before the fire (the safehouse may be reached at the same minute) | local tests only |
+| 2259 | [Remove Digit From Number to Maximize Result](../problems/2259-remove-digit-from-number-to-maximize-result/README.md) | Easy | Try removing each copy of the digit and keep the largest result (all results have the same length, so comparing them as strings works) | local tests only |
+| 2260 | [Minimum Consecutive Cards to Pick Up](../problems/2260-minimum-consecutive-cards-to-pick-up/README.md) | Medium | Remember where each value was last seen; when it appears again, the cards from there to here contain a pair; keep the shortest | local tests only |
+| 2261 | [K Divisible Elements Subarrays](../problems/2261-k-divisible-elements-subarrays/README.md) | Medium | For each start, extend the subarray while it has at most k numbers divisible by p; walk a trie keyed by the numbers at the same time; each new trie node is a new distinct subarray | local tests only |

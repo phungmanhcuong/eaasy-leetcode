@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["a", "b", "c", "ab", "bc", "abc"], "abc"], "expected": 3},
+    {"name": "example 2", "args": [["a", "a"], "aa"], "expected": 2}
+  ]
+}

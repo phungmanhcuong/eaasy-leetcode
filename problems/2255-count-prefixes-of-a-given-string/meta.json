@@ -1,0 +1,37 @@
+{
+  "id": 2255,
+  "slug": "count-prefixes-of-a-given-string",
+  "title": "Count Prefixes of a Given String",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "prefix-check"
+  ],
+  "signature": {
+    "name": "countPrefixes",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "starts_with",
+      "name": "Count the words that s starts with",
+      "time": "O(total length)",
+      "space": "O(1)"
+    }
+  ]
+}

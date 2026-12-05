@@ -1,0 +1,33 @@
+{
+  "id": 2256,
+  "slug": "minimum-average-difference",
+  "title": "Minimum Average Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "minimumAverageDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_sums",
+      "name": "Keep the sum of the first i + 1 numbers as you go; the rest is total minus that; compare the two rounded-down averages (the right part may be empty)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
