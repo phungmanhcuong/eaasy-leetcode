@@ -1,0 +1,45 @@
+{
+  "id": 440,
+  "slug": "k-th-smallest-in-lexicographical-order",
+  "title": "K-th Smallest in Lexicographical Order",
+  "difficulty": "Hard",
+  "topics": [
+    "trie"
+  ],
+  "patterns": [
+    "trie-order-traversal",
+    "count-subtree-and-skip",
+    "kth-by-counting"
+  ],
+  "signature": {
+    "name": "findKthNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_skip",
+      "name": "Walk the digit trie, counting the numbers under each prefix and skipping whole subtrees",
+      "time": "O(log^2 n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "step_by_step",
+      "name": "Move to the next number in dictionary order k - 1 times",
+      "time": "O(k)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

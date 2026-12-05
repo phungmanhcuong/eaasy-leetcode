@@ -2,7 +2,7 @@
 
 # Problems by number
 
-460 problems solved.
+461 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -349,6 +349,7 @@
 | 436 | [Find Right Interval](../problems/0436-find-right-interval/README.md) | Medium | Sort the starts with their indices; lower bound of each end; For each interval scan all others for the smallest qualifying start | local tests only |
 | 437 | [Path Sum III](../problems/0437-path-sum-iii/README.md) | Medium | Prefix sums along the current root path, counted in a hash map; Start a downward search from every node | local tests only |
 | 438 | [Find All Anagrams in a String](../problems/0438-find-all-anagrams-in-a-string/README.md) | Medium | Fixed window with a balance per letter and a count of unbalanced letters; Fixed window, comparing the two count arrays at every position | local tests only |
+| 440 | [K-th Smallest in Lexicographical Order](../problems/0440-k-th-smallest-in-lexicographical-order/README.md) | Hard | Walk the digit trie, counting the numbers under each prefix and skipping whole subtrees; Move to the next number in dictionary order k - 1 times | local tests only |
 | 441 | [Arranging Coins](../problems/0441-arranging-coins/README.md) | Easy | Binary search for the largest k with k(k+1)/2 <= n; Solve k(k+1)/2 <= n with the quadratic formula and correct by integer checks | local tests only |
 | 442 | [Find All Duplicates in an Array](../problems/0442-find-all-duplicates-in-an-array/README.md) | Medium | Mark index value - 1 by negating; a value seen twice finds its mark; Put every value v at index v - 1; misplaced values are the duplicates | local tests only |
 | 443 | [String Compression](../problems/0443-string-compression/README.md) | Medium | Read each run, write the character and the digits of its length | local tests only |
