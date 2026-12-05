@@ -1,0 +1,40 @@
+{
+  "id": 2448,
+  "slug": "minimum-cost-to-make-array-equal",
+  "title": "Minimum Cost to Make Array Equal",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "weighted-median"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weighted_median",
+      "name": "The total cost is a weighted sum of distances, which is smallest at the weighted median: sort by value and walk until the cost weight passed reaches half of the total weight",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

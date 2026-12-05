@@ -1,0 +1,38 @@
+{
+  "id": 2453,
+  "slug": "destroy-sequential-targets",
+  "title": "Destroy Sequential Targets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "group-by-remainder"
+  ],
+  "signature": {
+    "name": "destroyTargets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "space"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_groups",
+      "name": "A machine seeded at x destroys every target with the same remainder mod space that is at least x; so group targets by remainder, pick the biggest group, and seed it at its smallest member (the smallest such value on ties)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

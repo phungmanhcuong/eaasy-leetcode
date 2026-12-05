@@ -1,0 +1,33 @@
+{
+  "id": 2443,
+  "slug": "sum-of-number-and-its-reverse",
+  "title": "Sum of Number and Its Reverse",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-candidate"
+  ],
+  "signature": {
+    "name": "sumOfNumberAndReverse",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_x",
+      "name": "Try every x from 0 to num and check whether x plus its reverse equals num",
+      "time": "O(num log num)",
+      "space": "O(1)"
+    }
+  ]
+}

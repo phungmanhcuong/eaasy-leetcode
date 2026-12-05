@@ -1,0 +1,38 @@
+{
+  "id": 2452,
+  "slug": "words-within-two-edits-of-dictionary",
+  "title": "Words Within Two Edits of Dictionary",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "compare-every-pair"
+  ],
+  "signature": {
+    "name": "twoEditWords",
+    "params": [
+      {
+        "name": "queries",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "dictionary"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_differences",
+      "name": "For each query, check the dictionary words one by one; keep the query if some word differs from it in at most 2 positions",
+      "time": "O(q * d * n)",
+      "space": "O(1)"
+    }
+  ]
+}

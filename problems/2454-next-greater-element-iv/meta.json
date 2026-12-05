@@ -1,0 +1,37 @@
+{
+  "id": 2454,
+  "slug": "next-greater-element-iv",
+  "title": "Next Greater Element IV",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "stack",
+    "sorting",
+    "heap-priority-queue",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "two-monotonic-stacks"
+  ],
+  "signature": {
+    "name": "secondGreaterElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_stacks",
+      "name": "One stack holds indexes still waiting for their first bigger number, a second holds those waiting for their second; a new number answers the second stack, then moves the smaller ones from the first stack (in order) onto the second",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

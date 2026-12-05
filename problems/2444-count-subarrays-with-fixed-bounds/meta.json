@@ -1,0 +1,43 @@
+{
+  "id": 2444,
+  "slug": "count-subarrays-with-fixed-bounds",
+  "title": "Count Subarrays With Fixed Bounds",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "queue",
+    "sliding-window",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "count-subarrays-by-end-with-last-positions"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "minK"
+      },
+      {
+        "type": "integer",
+        "name": "maxK"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_positions",
+      "name": "For each end, remember the last out-of-range number and the last minK and maxK; good subarrays ending here start after the last bad number and no later than the earlier of the last minK and maxK",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

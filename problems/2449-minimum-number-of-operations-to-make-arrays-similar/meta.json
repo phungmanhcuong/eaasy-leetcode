@@ -1,0 +1,38 @@
+{
+  "id": 2449,
+  "slug": "minimum-number-of-operations-to-make-arrays-similar",
+  "title": "Minimum Number of Operations to Make Arrays Similar",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "pair-sorted-by-parity"
+  ],
+  "signature": {
+    "name": "makeSimilar",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_by_parity",
+      "name": "Each step moves 2 up on one number and 2 down on another, so parity never changes; pair odd numbers with odd targets and even with even, both sorted; the total of the gaps divided by 4 is the number of steps",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

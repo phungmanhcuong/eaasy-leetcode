@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1878 problems solved.
+1890 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1884,3 +1884,15 @@
 | 2439 | [Minimize Maximum of Array](../problems/2439-minimize-maximum-of-array/README.md) | Medium | Value can only move left, so the first i + 1 numbers can never total less than their sum: the max is at least ceil(prefix sum / (i + 1)) for every i; that bound can be reached, so take the largest | local tests only |
 | 2440 | [Create Components With Same Value](../problems/2440-create-components-with-same-value/README.md) | Hard | All parts must have value total / k; try k from n down; walk the tree from the leaves up, cutting off a subtree as soon as its sum reaches the target (and failing if it goes over); the first k that works gives k - 1 deleted edges | local tests only |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](../problems/2441-largest-positive-integer-that-exists-with-its-negative/README.md) | Easy | Put the numbers in a set; the answer is the largest positive k whose negative -k is also in the set | local tests only |
+| 2442 | [Count Number of Distinct Integers After Reverse Operations](../problems/2442-count-number-of-distinct-integers-after-reverse-operations/README.md) | Medium | Put every number and its digit-reversed copy into a set; count the set | local tests only |
+| 2443 | [Sum of Number and Its Reverse](../problems/2443-sum-of-number-and-its-reverse/README.md) | Medium | Try every x from 0 to num and check whether x plus its reverse equals num | local tests only |
+| 2444 | [Count Subarrays With Fixed Bounds](../problems/2444-count-subarrays-with-fixed-bounds/README.md) | Hard | For each end, remember the last out-of-range number and the last minK and maxK; good subarrays ending here start after the last bad number and no later than the earlier of the last minK and maxK | local tests only |
+| 2446 | [Determine if Two Events Have Conflict](../problems/2446-determine-if-two-events-have-conflict/README.md) | Easy | Two time ranges overlap when each one starts no later than the other ends; times in HH:MM form compare correctly as text | local tests only |
+| 2447 | [Number of Subarrays With GCD Equal to K](../problems/2447-number-of-subarrays-with-gcd-equal-to-k/README.md) | Medium | For each start, extend the subarray keeping its gcd; count when the gcd equals k, and stop once the gcd is no longer a multiple of k | local tests only |
+| 2448 | [Minimum Cost to Make Array Equal](../problems/2448-minimum-cost-to-make-array-equal/README.md) | Hard | The total cost is a weighted sum of distances, which is smallest at the weighted median: sort by value and walk until the cost weight passed reaches half of the total weight | local tests only |
+| 2449 | [Minimum Number of Operations to Make Arrays Similar](../problems/2449-minimum-number-of-operations-to-make-arrays-similar/README.md) | Hard | Each step moves 2 up on one number and 2 down on another, so parity never changes; pair odd numbers with odd targets and even with even, both sorted; the total of the gaps divided by 4 is the number of steps | local tests only |
+| 2451 | [Odd String Difference](../problems/2451-odd-string-difference/README.md) | Easy | Turn each word into its list of differences between neighbouring letters; all but one word share the same list; return the word whose list appears only once | local tests only |
+| 2452 | [Words Within Two Edits of Dictionary](../problems/2452-words-within-two-edits-of-dictionary/README.md) | Medium | For each query, check the dictionary words one by one; keep the query if some word differs from it in at most 2 positions | local tests only |
+| 2453 | [Destroy Sequential Targets](../problems/2453-destroy-sequential-targets/README.md) | Medium | A machine seeded at x destroys every target with the same remainder mod space that is at least x; so group targets by remainder, pick the biggest group, and seed it at its smallest member (the smallest such value on ties) | local tests only |
+| 2454 | [Next Greater Element IV](../problems/2454-next-greater-element-iv/README.md) | Hard | One stack holds indexes still waiting for their first bigger number, a second holds those waiting for their second; a new number answers the second stack, then moves the smaller ones from the first stack (in order) onto the second | local tests only |
+| 2455 | [Average Value of Even Numbers That Are Divisible by Three](../problems/2455-average-value-of-even-numbers-that-are-divisible-by-three/README.md) | Easy | Even and divisible by 3 means divisible by 6; average those numbers, rounded down (0 if there are none) | local tests only |

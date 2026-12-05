@@ -1,0 +1,37 @@
+{
+  "id": 2446,
+  "slug": "determine-if-two-events-have-conflict",
+  "title": "Determine if Two Events Have Conflict",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "interval-overlap"
+  ],
+  "signature": {
+    "name": "haveConflict",
+    "params": [
+      {
+        "name": "event1",
+        "type": "string[]"
+      },
+      {
+        "type": "string[]",
+        "name": "event2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_times",
+      "name": "Two time ranges overlap when each one starts no later than the other ends; times in HH:MM form compare correctly as text",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

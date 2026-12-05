@@ -1,0 +1,34 @@
+{
+  "id": 2451,
+  "slug": "odd-string-difference",
+  "title": "Odd String Difference",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "find-the-odd-one-out"
+  ],
+  "signature": {
+    "name": "oddString",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "difference_keys",
+      "name": "Turn each word into its list of differences between neighbouring letters; all but one word share the same list; return the word whose list appears only once",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2447,
+  "slug": "number-of-subarrays-with-gcd-equal-to-k",
+  "title": "Number of Subarrays With GCD Equal to K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "extend-from-each-start"
+  ],
+  "signature": {
+    "name": "subarrayGCD",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_from_each_start",
+      "name": "For each start, extend the subarray keeping its gcd; count when the gcd equals k, and stop once the gcd is no longer a multiple of k",
+      "time": "O(n^2 log max)",
+      "space": "O(1)"
+    }
+  ]
+}

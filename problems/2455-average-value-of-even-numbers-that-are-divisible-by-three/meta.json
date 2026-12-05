@@ -1,0 +1,33 @@
+{
+  "id": 2455,
+  "slug": "average-value-of-even-numbers-that-are-divisible-by-three",
+  "title": "Average Value of Even Numbers That Are Divisible by Three",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "filter-and-average"
+  ],
+  "signature": {
+    "name": "averageValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiples_of_six",
+      "name": "Even and divisible by 3 means divisible by 6; average those numbers, rounded down (0 if there are none)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

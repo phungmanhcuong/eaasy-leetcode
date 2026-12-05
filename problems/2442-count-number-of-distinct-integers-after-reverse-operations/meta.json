@@ -1,0 +1,35 @@
+{
+  "id": 2442,
+  "slug": "count-number-of-distinct-integers-after-reverse-operations",
+  "title": "Count Number of Distinct Integers After Reverse Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "set-of-values"
+  ],
+  "signature": {
+    "name": "countDistinctIntegers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "set_with_reverses",
+      "name": "Put every number and its digit-reversed copy into a set; count the set",
+      "time": "O(n log max)",
+      "space": "O(n)"
+    }
+  ]
+}

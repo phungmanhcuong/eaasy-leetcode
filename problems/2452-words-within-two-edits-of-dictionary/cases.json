@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["word", "note", "ants", "wood"], ["wood", "joke", "moat"]], "expected": ["word", "note", "wood"]},
+    {"name": "example 2", "args": [["yes"], ["not"]], "expected": []}
+  ]
+}
