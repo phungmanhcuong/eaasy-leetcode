@@ -1,0 +1,49 @@
+{
+  "id": 532,
+  "slug": "k-diff-pairs-in-an-array",
+  "title": "K-diff Pairs in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "complement-lookup",
+    "sort-two-pointers",
+    "count-distinct-pairs"
+  ],
+  "signature": {
+    "name": "findPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_map",
+      "name": "Count the values; for each distinct value look up value + k (or a second copy when k = 0)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_two_pointers",
+      "name": "Sort, then two pointers that keep a gap of k, skipping duplicates",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

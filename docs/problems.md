@@ -2,7 +2,7 @@
 
 # Problems by number
 
-403 problems solved.
+413 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -409,3 +409,13 @@
 | 518 | [Coin Change II](../problems/0518-coin-change-ii/README.md) | Medium | DP with the coins in the outer loop: each combination is counted once; Recursion on (coin index, remaining amount): use this coin again or move to the next | local tests only |
 | 520 | [Detect Capital](../problems/0520-detect-capital/README.md) | Easy | Count the capitals: none, all, or exactly one at the front; Compare the word with its three allowed forms | local tests only |
 | 521 | [Longest Uncommon Subsequence I](../problems/0521-longest-uncommon-subsequence-i/README.md) | Easy | If the strings differ, the longer one itself is the answer | local tests only |
+| 522 | [Longest Uncommon Subsequence II](../problems/0522-longest-uncommon-subsequence-ii/README.md) | Medium | A string is the answer if it is not a subsequence of any other string; take the longest such | local tests only |
+| 523 | [Continuous Subarray Sum](../problems/0523-continuous-subarray-sum/README.md) | Medium | Remember the first index of every prefix remainder; an equal remainder at least two positions later answers yes; Check every subarray of length at least 2 | local tests only |
+| 524 | [Longest Word in Dictionary through Deleting](../problems/0524-longest-word-in-dictionary-through-deleting/README.md) | Medium | Test every dictionary word with the subsequence scan; keep the best by (length, alphabet); Sort the words by (longest first, alphabetical), return the first that is a subsequence | local tests only |
+| 525 | [Contiguous Array](../problems/0525-contiguous-array/README.md) | Medium | Running balance (+1 for 1, -1 for 0); the same balance twice bounds a balanced subarray; Check every subarray | local tests only |
+| 526 | [Beautiful Arrangement](../problems/0526-beautiful-arrangement/README.md) | Medium | Fill the positions one by one with any unused number that fits; DP over the set of used numbers: the position is the size of the set | local tests only |
+| 529 | [Minesweeper](../problems/0529-minesweeper/README.md) | Medium | Depth-first reveal: a cell with adjacent mines shows the count and stops the spread; The same reveal with a queue | local tests only |
+| 530 | [Minimum Absolute Difference in BST](../problems/0530-minimum-absolute-difference-in-bst/README.md) | Easy | Inorder traversal keeping the previous value: the minimum gap is between neighbours; Collect all values, sort, compare neighbours | local tests only |
+| 532 | [K-diff Pairs in an Array](../problems/0532-k-diff-pairs-in-an-array/README.md) | Medium | Count the values; for each distinct value look up value + k (or a second copy when k = 0); Sort, then two pointers that keep a gap of k, skipping duplicates | local tests only |
+| 537 | [Complex Number Multiplication](../problems/0537-complex-number-multiplication/README.md) | Medium | Parse real and imaginary parts, apply (a + bi)(c + di) = (ac - bd) + (ad + bc)i | local tests only |
+| 538 | [Convert BST to Greater Tree](../problems/0538-convert-bst-to-greater-tree/README.md) | Medium | Reverse inorder (right, node, left) with a running sum; The same traversal with an explicit stack | local tests only |

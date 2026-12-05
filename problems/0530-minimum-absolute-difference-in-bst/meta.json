@@ -1,0 +1,44 @@
+{
+  "id": 530,
+  "slug": "minimum-absolute-difference-in-bst",
+  "title": "Minimum Absolute Difference in BST",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-inorder-is-sorted",
+    "adjacent-difference",
+    "previous-value-in-traversal"
+  ],
+  "signature": {
+    "name": "getMinimumDifference",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_previous",
+      "name": "Inorder traversal keeping the previous value: the minimum gap is between neighbours",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "collect_and_sort",
+      "name": "Collect all values, sort, compare neighbours",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

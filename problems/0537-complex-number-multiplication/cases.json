@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1+1i", "1+1i"], "expected": "0+2i"},
+    {"name": "example 2, negative imaginary parts", "args": ["1+-1i", "1+-1i"], "expected": "0+-2i"},
+    {"name": "zero", "args": ["0+0i", "5+3i"], "expected": "0+0i"},
+    {"name": "negative real part", "args": ["78+-76i", "-86+72i"], "expected": "-1236+12152i"},
+    {"name": "largest magnitudes", "args": ["100+100i", "-100+-100i"], "expected": "0+-20000i"},
+    {"name": "real numbers", "args": ["1+0i", "1+0i"], "expected": "1+0i"},
+    {"name": "i times i", "args": ["0+1i", "0+1i"], "expected": "-1+0i"},
+    {"name": "conjugates", "args": ["3+4i", "3+-4i"], "expected": "25+0i"},
+    {"name": "negative times negative", "args": ["-2+-3i", "-4+-5i"], "expected": "-7+22i"}
+  ]
+}

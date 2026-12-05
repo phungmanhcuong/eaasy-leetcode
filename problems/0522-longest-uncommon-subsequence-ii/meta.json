@@ -1,0 +1,38 @@
+{
+  "id": 522,
+  "slug": "longest-uncommon-subsequence-ii",
+  "title": "Longest Uncommon Subsequence II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "candidates-are-whole-strings",
+    "subsequence-test",
+    "pairwise-check"
+  ],
+  "signature": {
+    "name": "findLUSlength",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "whole_strings",
+      "name": "A string is the answer if it is not a subsequence of any other string; take the longest such",
+      "time": "O(n^2 * L)",
+      "space": "O(1)"
+    }
+  ]
+}

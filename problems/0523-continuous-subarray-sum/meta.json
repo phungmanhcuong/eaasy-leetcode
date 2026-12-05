@@ -1,0 +1,49 @@
+{
+  "id": 523,
+  "slug": "continuous-subarray-sum",
+  "title": "Continuous Subarray Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "prefix-sum",
+    "pigeonhole-principle"
+  ],
+  "patterns": [
+    "prefix-sum-modulo",
+    "hash-map-first-occurrence",
+    "pigeonhole-principle"
+  ],
+  "signature": {
+    "name": "checkSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_mod_first_index",
+      "name": "Remember the first index of every prefix remainder; an equal remainder at least two positions later answers yes",
+      "time": "O(n)",
+      "space": "O(min(n, k))"
+    },
+    {
+      "file": "brute_force",
+      "name": "Check every subarray of length at least 2",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

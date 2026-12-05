@@ -1,0 +1,40 @@
+{
+  "id": 537,
+  "slug": "complex-number-multiplication",
+  "title": "Complex Number Multiplication",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "string-parsing",
+    "simulation",
+    "complex-arithmetic"
+  ],
+  "signature": {
+    "name": "complexNumberMultiply",
+    "params": [
+      {
+        "name": "num1",
+        "type": "string"
+      },
+      {
+        "name": "num2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parse_and_multiply",
+      "name": "Parse real and imaginary parts, apply (a + bi)(c + di) = (ac - bd) + (ad + bc)i",
+      "time": "O(length)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["E", "E", "E", "E", "E"], ["E", "E", "M", "E", "E"], ["E", "E", "E", "E", "E"], ["E", "E", "E", "E", "E"]], [3, 0]], "expected": [["B", "1", "E", "1", "B"], ["B", "1", "M", "1", "B"], ["B", "1", "1", "1", "B"], ["B", "B", "B", "B", "B"]]},
+    {"name": "example 2, clicking the mine", "args": [[["B", "1", "E", "1", "B"], ["B", "1", "M", "1", "B"], ["B", "1", "1", "1", "B"], ["B", "B", "B", "B", "B"]], [1, 2]], "expected": [["B", "1", "E", "1", "B"], ["B", "1", "X", "1", "B"], ["B", "1", "1", "1", "B"], ["B", "B", "B", "B", "B"]]},
+    {"name": "a single mine", "args": [[["M"]], [0, 0]], "expected": [["X"]]},
+    {"name": "a single empty cell", "args": [[["E"]], [0, 0]], "expected": [["B"]]},
+    {"name": "next to a mine: only the number is shown", "args": [[["E", "M"]], [0, 0]], "expected": [["1", "M"]]},
+    {"name": "no mines: everything opens", "args": [[["E", "E"], ["E", "E"]], [0, 0]], "expected": [["B", "B"], ["B", "B"]]},
+    {"name": "diagonal mine counts", "args": [[["E", "E", "E"], ["E", "E", "E"], ["E", "E", "M"]], [0, 0]], "expected": [["B", "B", "B"], ["B", "1", "1"], ["B", "1", "M"]]},
+    {"name": "click on a cell touching two mines", "args": [[["M", "E", "M"], ["E", "E", "E"]], [1, 1]], "expected": [["M", "E", "M"], ["E", "2", "E"]]},
+    {"name": "numbers stop the spread", "args": [[["E", "E", "E", "E"], ["E", "M", "E", "E"], ["E", "E", "E", "E"], ["E", "E", "E", "E"]], [3, 3]], "expected": [["E", "E", "1", "B"], ["E", "M", "1", "B"], ["1", "1", "1", "B"], ["B", "B", "B", "B"]]},
+    {"name": "a wall of mines keeps one side closed", "args": [[["E", "M", "E"], ["E", "M", "E"], ["E", "M", "E"]], [0, 2]], "expected": [["E", "M", "2"], ["E", "M", "E"], ["E", "M", "E"]]}
+  ]
+}

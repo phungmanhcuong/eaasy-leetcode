@@ -1,0 +1,47 @@
+{
+  "id": 524,
+  "slug": "longest-word-in-dictionary-through-deleting",
+  "title": "Longest Word in Dictionary through Deleting",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "subsequence-test",
+    "choose-best-candidate",
+    "two-pointers-two-sequences"
+  ],
+  "signature": {
+    "name": "findLongestWord",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "dictionary",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_and_keep_best",
+      "name": "Test every dictionary word with the subsequence scan; keep the best by (length, alphabet)",
+      "time": "O(d * (n + L))",
+      "space": "O(1)"
+    },
+    {
+      "file": "sort_then_first_match",
+      "name": "Sort the words by (longest first, alphabetical), return the first that is a subsequence",
+      "time": "O(d log d * L + d * n)",
+      "space": "O(d)"
+    }
+  ]
+}

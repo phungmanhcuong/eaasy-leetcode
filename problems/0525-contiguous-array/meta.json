@@ -1,0 +1,43 @@
+{
+  "id": 525,
+  "slug": "contiguous-array",
+  "title": "Contiguous Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-balance",
+    "hash-map-first-occurrence",
+    "transform-zero-to-minus-one"
+  ],
+  "signature": {
+    "name": "findMaxLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_first_index",
+      "name": "Running balance (+1 for 1, -1 for 0); the same balance twice bounds a balanced subarray",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Check every subarray",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

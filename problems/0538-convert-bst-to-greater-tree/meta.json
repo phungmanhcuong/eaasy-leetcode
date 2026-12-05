@@ -1,0 +1,44 @@
+{
+  "id": 538,
+  "slug": "convert-bst-to-greater-tree",
+  "title": "Convert BST to Greater Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "reverse-inorder",
+    "running-suffix-sum",
+    "bst-inorder-is-sorted"
+  ],
+  "signature": {
+    "name": "convertBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "reverse_inorder",
+      "name": "Reverse inorder (right, node, left) with a running sum",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "iterative_stack",
+      "name": "The same traversal with an explicit stack",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

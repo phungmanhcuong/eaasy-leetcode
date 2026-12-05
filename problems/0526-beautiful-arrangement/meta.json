@@ -1,0 +1,44 @@
+{
+  "id": 526,
+  "slug": "beautiful-arrangement",
+  "title": "Beautiful Arrangement",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "backtracking-with-pruning",
+    "bitmask-dp",
+    "count-permutations-with-constraints"
+  ],
+  "signature": {
+    "name": "countArrangement",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Fill the positions one by one with any unused number that fits",
+      "time": "O(number of valid prefixes)",
+      "space": "O(n)"
+    },
+    {
+      "file": "bitmask_dp",
+      "name": "DP over the set of used numbers: the position is the size of the set",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

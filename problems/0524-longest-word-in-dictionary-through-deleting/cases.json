@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abpcplea", ["ale", "apple", "monkey", "plea"]], "expected": "apple"},
+    {"name": "example 2, ties broken alphabetically", "args": ["abpcplea", ["a", "b", "c"]], "expected": "a"},
+    {"name": "nothing fits", "args": ["abc", ["d"]], "expected": ""},
+    {"name": "same length: the smaller word", "args": ["abce", ["abe", "abc"]], "expected": "abc"},
+    {"name": "the whole string is a word", "args": ["aaa", ["aaa", "aa", "a"]], "expected": "aaa"},
+    {"name": "two words of length 2", "args": ["bab", ["ba", "ab", "a", "b"]], "expected": "ab"},
+    {"name": "a longer word that is not a subsequence", "args": ["abpcplea", ["applee", "ale"]], "expected": "ale"},
+    {"name": "word longer than s", "args": ["ab", ["abc", "b"]], "expected": "b"},
+    {"name": "order of the letters matters", "args": ["abc", ["cb", "ca", "ac"]], "expected": "ac"},
+    {"name": "the smaller word comes later in the list", "args": ["wordgoodgoodgoodbestword", ["word", "good", "best", "gooe"]], "expected": "best"}
+  ]
+}

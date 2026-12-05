@@ -1,0 +1,47 @@
+{
+  "id": 529,
+  "slug": "minesweeper",
+  "title": "Minesweeper",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-flood-fill",
+    "dfs-bfs-with-stop-condition",
+    "eight-neighbours"
+  ],
+  "signature": {
+    "name": "updateBoard",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      },
+      {
+        "name": "click",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "character[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_reveal",
+      "name": "Depth-first reveal: a cell with adjacent mines shows the count and stops the spread",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "bfs_reveal",
+      "name": "The same reveal with a queue",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
