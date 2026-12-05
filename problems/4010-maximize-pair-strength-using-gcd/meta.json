@@ -1,0 +1,35 @@
+{
+  "id": 4010,
+  "slug": "maximize-pair-strength-using-gcd",
+  "title": "Maximize Pair Strength Using GCD",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "maxPairStrength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lcm_over_gcd",
+      "name": "The strength a * b / gcd^2 equals (a / g) * (b / g) with g = gcd(a, b); try every pair",
+      "time": "O(n^2 log V)",
+      "space": "O(1)"
+    }
+  ]
+}

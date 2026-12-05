@@ -1,0 +1,38 @@
+{
+  "id": 4002,
+  "slug": "count-valid-sequences",
+  "title": "Count Valid Sequences",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "combinatorics"
+  ],
+  "patterns": [
+    "combinatorics",
+    "complement-counting"
+  ],
+  "signature": {
+    "name": "countValidSequences",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_minus_all_odd",
+      "name": "Count all ways to split n into k positive parts (C(n - 1, k - 1)) and subtract the ways where every part is odd (writing each part as 2a + 1 gives C((n - k)/2 + k - 1, k - 1) when n - k is even); the rest have an even product",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

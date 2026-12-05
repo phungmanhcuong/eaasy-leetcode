@@ -1,0 +1,40 @@
+{
+  "id": 4008,
+  "slug": "minimum-initial-strength-to-defeat-all-monsters",
+  "title": "Minimum Initial Strength to Defeat All Monsters",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "difference-array"
+  ],
+  "signature": {
+    "name": "minInitialStrength",
+    "params": [
+      {
+        "name": "monsters",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "boosts"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_strength",
+      "name": "More starting strength never hurts (the strength after each fight can only be higher), so binary-search the smallest one that wins; each test replays the fights with the bonuses from a difference array",
+      "time": "O((n + b) + n log S)",
+      "space": "O(n)"
+    }
+  ]
+}

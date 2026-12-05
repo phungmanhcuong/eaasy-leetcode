@@ -1,0 +1,38 @@
+{
+  "id": 4009,
+  "slug": "minimum-possible-maximum-waiting-time",
+  "title": "Minimum Possible Maximum Waiting Time",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "memoised-search"
+  ],
+  "signature": {
+    "name": "minMaxWaitingTime",
+    "params": [
+      {
+        "name": "demand",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "fuel"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "small_state_search",
+      "name": "Describe the moment a car becomes allowed by (car index, fuel left in dispenser 0, how long each dispenser is still busy); the other dispenser's fuel follows from the total used; search both choices with memoisation, preferring more served cars, then a smaller worst wait",
+      "time": "O(n * F * 21^2)",
+      "space": "O(n * F * 21^2)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 4006,
+  "slug": "count-valid-prefixes",
+  "title": "Count Valid Prefixes",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "countValidPrefixes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_balance",
+      "name": "Letters can be arranged to alternate exactly when the counts of 0s and 1s differ by at most 1; check every prefix with running counts",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

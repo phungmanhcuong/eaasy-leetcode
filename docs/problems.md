@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3058 problems solved.
+3066 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3064,3 +3064,11 @@
 | 3998 | [Transform Binary String Using Subsequence Sort](../problems/3998-transform-binary-string-using-subsequence-sort/README.md) | Medium | Sorting parts of the string only moves 0s to the left, so s can become t exactly when they have the same number of 1s and every prefix of t has at least as many 0s as the same prefix of s; fill the ? with 0s first and the needed 1s at the end, which gives every prefix the most 0s possible, then check | local tests only |
 | 3999 | [Minimum Number of String Groups Through Transformations](../problems/3999-minimum-number-of-string-groups-through-transformations/README.md) | Hard | Two words are in one group exactly when they have the same length and their even-index letters and odd-index letters are rotations of each other; turn each part into its smallest rotation (a linear two-pointer method) and count the different (length, even part, odd part) keys | local tests only |
 | 4000 | [Largest Integer With Given Digit Sum](../problems/4000-largest-integer-with-given-digit-sum/README.md) | Easy | Use all n digits and put the biggest digit possible in front each time (min(9, what is left)); if 9n is less than s, it cannot be done | local tests only |
+| 4001 | [Aggregate Two Time Series](../problems/4001-aggregate-two-time-series/README.md) | Medium | Walk both series together in time order; at each timestamp, each series contributes the value of its first timestamp at or after it (or 0 once it has ended), and two pointers find that in O(1) | local tests only |
+| 4002 | [Count Valid Sequences](../problems/4002-count-valid-sequences/README.md) | Medium | Count all ways to split n into k positive parts (C(n - 1, k - 1)) and subtract the ways where every part is odd (writing each part as 2a + 1 gives C((n - k)/2 + k - 1, k - 1) when n - k is even); the rest have an even product | local tests only |
+| 4003 | [Minimum Cost Path with Alternating Directions III](../problems/4003-minimum-cost-path-with-alternating-directions-iii/README.md) | Hard | The cost of an action depends on the cell and on whether the next action number is odd or even; run Dijkstra on states (cell, parity) with five actions each: four moves (entrance cost, plus the cell's penalty when the direction breaks the rule) and waiting (the penalty) | local tests only |
+| 4006 | [Count Valid Prefixes](../problems/4006-count-valid-prefixes/README.md) | Easy | Letters can be arranged to alternate exactly when the counts of 0s and 1s differ by at most 1; check every prefix with running counts | local tests only |
+| 4007 | [Widest Possible Fence](../problems/4007-widest-possible-fence/README.md) | Hard | For a target height H, the fence uses every plank of height H plus as many pairs adding up to H as possible: min(count[v], count[H - v]) for v below H/2, and count[H/2] / 2; adding these over all pairs of distinct values gives every H at once | local tests only |
+| 4008 | [Minimum Initial Strength to Defeat All Monsters](../problems/4008-minimum-initial-strength-to-defeat-all-monsters/README.md) | Medium | More starting strength never hurts (the strength after each fight can only be higher), so binary-search the smallest one that wins; each test replays the fights with the bonuses from a difference array | local tests only |
+| 4009 | [Minimum Possible Maximum Waiting Time](../problems/4009-minimum-possible-maximum-waiting-time/README.md) | Hard | Describe the moment a car becomes allowed by (car index, fuel left in dispenser 0, how long each dispenser is still busy); the other dispenser's fuel follows from the total used; search both choices with memoisation, preferring more served cars, then a smaller worst wait | local tests only |
+| 4010 | [Maximize Pair Strength Using GCD](../problems/4010-maximize-pair-strength-using-gcd/README.md) | Easy | The strength a * b / gcd^2 equals (a / g) * (b / g) with g = gcd(a, b); try every pair | local tests only |

@@ -1,0 +1,37 @@
+{
+  "id": 4001,
+  "slug": "aggregate-two-time-series",
+  "title": "Aggregate Two Time Series",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "merge-two-sorted-lists"
+  ],
+  "signature": {
+    "name": "aggregateTimeSeries",
+    "params": [
+      {
+        "name": "series1",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "series2"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_with_next_value",
+      "name": "Walk both series together in time order; at each timestamp, each series contributes the value of its first timestamp at or after it (or 0 once it has ended), and two pointers find that in O(1)",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

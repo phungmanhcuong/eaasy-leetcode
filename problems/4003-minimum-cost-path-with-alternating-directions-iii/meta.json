@@ -1,0 +1,44 @@
+{
+  "id": 4003,
+  "slug": "minimum-cost-path-with-alternating-directions-iii",
+  "title": "Minimum Cost Path with Alternating Directions III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "graph",
+    "heap-priority-queue",
+    "matrix",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-on-expanded-states"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "penalty"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_with_parity",
+      "name": "The cost of an action depends on the cell and on whether the next action number is odd or even; run Dijkstra on states (cell, parity) with five actions each: four moves (entrance cost, plus the cell's penalty when the direction breaks the rule) and waiting (the penalty)",
+      "time": "O(m n log(m n))",
+      "space": "O(m n)"
+    }
+  ]
+}

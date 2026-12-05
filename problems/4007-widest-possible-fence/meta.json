@@ -1,0 +1,35 @@
+{
+  "id": 4007,
+  "slug": "widest-possible-fence",
+  "title": "Widest Possible Fence",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "pair-sums-by-value"
+  ],
+  "signature": {
+    "name": "maximumWidth",
+    "params": [
+      {
+        "name": "planks",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_height",
+      "name": "For a target height H, the fence uses every plank of height H plus as many pairs adding up to H as possible: min(count[v], count[H - v]) for v below H/2, and count[H/2] / 2; adding these over all pairs of distinct values gives every H at once",
+      "time": "O(D^2)",
+      "space": "O(D^2)"
+    }
+  ]
+}
