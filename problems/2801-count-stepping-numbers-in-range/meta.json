@@ -1,0 +1,37 @@
+{
+  "id": 2801,
+  "slug": "count-stepping-numbers-in-range",
+  "title": "Count Stepping Numbers in Range",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "countSteppingNumbers",
+    "params": [
+      {
+        "name": "low",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "high"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp",
+      "name": "Count stepping numbers from 1 up to a bound with a digit DP (position, last digit, still equal to the bound?, started?); answer = count(high) - count(low) + (low itself if it is a stepping number)",
+      "time": "O(d * 10 * 10)",
+      "space": "O(d * 10)"
+    }
+  ]
+}

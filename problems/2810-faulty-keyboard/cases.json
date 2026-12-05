@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["string"], "expected": "rtsng"},
+    {"name": "example 2", "args": ["poiinter"], "expected": "ponter"},
+    {"name": "ends reversed", "args": ["abi"], "expected": "ba"}
+  ]
+}

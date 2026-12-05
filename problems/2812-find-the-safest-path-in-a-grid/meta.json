@@ -1,0 +1,38 @@
+{
+  "id": 2812,
+  "slug": "find-the-safest-path-in-a-grid",
+  "title": "Find the Safest Path in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "breadth-first-search",
+    "union-find",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-bfs",
+    "max-min-path"
+  ],
+  "signature": {
+    "name": "maximumSafenessFactor",
+    "params": [
+      {
+        "name": "grid",
+        "type": "list<list<integer>>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_then_dijkstra",
+      "name": "A BFS from all thieves at once gives each cell's distance to the nearest thief; then find the path whose smallest distance is as large as possible, with a Dijkstra-like search that always grows from the safest cell",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2)"
+    }
+  ]
+}

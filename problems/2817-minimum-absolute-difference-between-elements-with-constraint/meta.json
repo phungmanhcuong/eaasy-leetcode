@@ -1,0 +1,38 @@
+{
+  "id": 2817,
+  "slug": "minimum-absolute-difference-between-elements-with-constraint",
+  "title": "Minimum Absolute Difference Between Elements With Constraint",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-set-nearest"
+  ],
+  "signature": {
+    "name": "minAbsoluteDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_window",
+      "name": "Walk j from x upwards; add nums[j - x] to a sorted set (all indexes far enough left of j), then look up the closest values above and below nums[j]",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

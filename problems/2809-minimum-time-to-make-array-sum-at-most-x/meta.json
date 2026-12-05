@@ -1,0 +1,42 @@
+{
+  "id": 2809,
+  "slug": "minimum-time-to-make-array-sum-at-most-x",
+  "title": "Minimum Time to Make Array Sum At Most x",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-knapsack"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "list<integer>"
+      },
+      {
+        "type": "list<integer>",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_dp",
+      "name": "Each index is reset at most once, and the ones reset later should be the ones that grow faster; sort by growth, then dp[j] = most total saved by resetting j indexes; try t = 0..n and return the first t that brings the sum to x or less",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

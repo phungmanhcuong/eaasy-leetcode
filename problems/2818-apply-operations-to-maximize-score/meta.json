@@ -1,0 +1,43 @@
+{
+  "id": 2818,
+  "slug": "apply-operations-to-maximize-score",
+  "title": "Apply Operations to Maximize Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "stack",
+    "greedy",
+    "sorting",
+    "monotonic-stack",
+    "number-theory"
+  ],
+  "patterns": [
+    "monotonic-stack-count-subarrays",
+    "greedy-by-value"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_counts_then_greedy",
+      "name": "Find for each number how many subarrays pick it (it has the highest prime score, leftmost on ties) with a monotonic stack; then use the k operations on the biggest numbers first, each as often as it is picked",
+      "time": "O(n sqrt(V) + n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

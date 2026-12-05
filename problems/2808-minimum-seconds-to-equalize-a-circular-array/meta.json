@@ -1,0 +1,33 @@
+{
+  "id": 2808,
+  "slug": "minimum-seconds-to-equalize-a-circular-array",
+  "title": "Minimum Seconds to Equalize a Circular Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "largest-gap-per-value"
+  ],
+  "signature": {
+    "name": "minimumSeconds",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_gap",
+      "name": "If everything becomes value v, it spreads from each copy of v one step left and right per second; the time is half the biggest circular gap between copies of v; take the best v",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

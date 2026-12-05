@@ -1,0 +1,34 @@
+{
+  "id": 2807,
+  "slug": "insert-greatest-common-divisors-in-linked-list",
+  "title": "Insert Greatest Common Divisors in Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "math",
+    "number-theory"
+  ],
+  "patterns": [
+    "linked-list-insert"
+  ],
+  "signature": {
+    "name": "insertGreatestCommonDivisors",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "insert_between",
+      "name": "Walk the list; between every two neighbours insert a new node holding their greatest common divisor",
+      "time": "O(n log V)",
+      "space": "O(1) extra"
+    }
+  ]
+}

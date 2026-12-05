@@ -1,0 +1,33 @@
+{
+  "id": 2815,
+  "slug": "max-pair-sum-in-an-array",
+  "title": "Max Pair Sum in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "group-by-key"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_per_digit",
+      "name": "Group numbers by their largest digit; for each group keep the biggest number seen, and try it with each new number of the same group",
+      "time": "O(n log V)",
+      "space": "O(1)"
+    }
+  ]
+}

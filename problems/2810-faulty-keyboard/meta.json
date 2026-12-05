@@ -1,0 +1,33 @@
+{
+  "id": 2810,
+  "slug": "faulty-keyboard",
+  "title": "Faulty Keyboard",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "deque-with-direction"
+  ],
+  "signature": {
+    "name": "finalString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flip_direction",
+      "name": "Instead of really reversing, keep a flag for 'reversed'; add letters to the back, or to the front while reversed; read the deque in the right direction at the end",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
