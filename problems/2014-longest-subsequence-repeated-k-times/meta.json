@@ -1,0 +1,41 @@
+{
+  "id": 2014,
+  "slug": "longest-subsequence-repeated-k-times",
+  "title": "Longest Subsequence Repeated k Times",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "two-pointers",
+    "string",
+    "backtracking",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "bfs-over-candidate-strings"
+  ],
+  "signature": {
+    "name": "longestSubsequenceRepeatedK",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_candidates",
+      "name": "Only letters that appear at least k times can be used, and the answer has at most n / k letters; grow candidate strings letter by letter (BFS), keeping those whose k-fold repeat is a subsequence; the last level holds the longest, take the largest",
+      "time": "small: at most a few thousand candidates, each checked in O(n)",
+      "space": "O(candidates)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 2003,
+  "slug": "smallest-missing-genetic-value-in-each-subtree",
+  "title": "Smallest Missing Genetic Value in Each Subtree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "union-find"
+  ],
+  "patterns": [
+    "only-ancestors-of-value-1-matter"
+  ],
+  "signature": {
+    "name": "smallestMissingValueSubtree",
+    "params": [
+      {
+        "name": "parents",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_up_from_one",
+      "name": "Subtrees without value 1 miss 1; for the node holding 1 and its ancestors, climb upward, adding each newly reached subtree's values to a set and raising the 'smallest missing' pointer",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

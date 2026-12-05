@@ -1,0 +1,35 @@
+{
+  "id": 2007,
+  "slug": "find-original-array-from-doubled-array",
+  "title": "Find Original Array From Doubled Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-smallest-first-with-counts"
+  ],
+  "signature": {
+    "name": "findOriginalArray",
+    "params": [
+      {
+        "name": "changed",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_first",
+      "name": "Sort; the smallest remaining number must be an original, so pair it with its double and remove both; fail if the double is missing",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

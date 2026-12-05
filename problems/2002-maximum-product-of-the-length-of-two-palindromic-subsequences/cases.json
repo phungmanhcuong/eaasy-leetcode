@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["leetcodecom"], "expected": 9},
+    {"name": "example 2", "args": ["bb"], "expected": 1},
+    {"name": "example 3", "args": ["accbcaxxcxx"], "expected": 25}
+  ]
+}

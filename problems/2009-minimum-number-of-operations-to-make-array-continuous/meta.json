@@ -1,0 +1,35 @@
+{
+  "id": 2009,
+  "slug": "minimum-number-of-operations-to-make-array-continuous",
+  "title": "Minimum Number of Operations to Make Array Continuous",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sort-unique-and-window-by-value"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_window",
+      "name": "Keep the distinct values sorted; the final array covers some range [v, v + n - 1]; slide a window over the values and keep as many as fit; the rest must change",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

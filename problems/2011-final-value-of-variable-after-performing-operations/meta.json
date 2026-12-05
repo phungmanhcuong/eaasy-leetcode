@@ -1,0 +1,34 @@
+{
+  "id": 2011,
+  "slug": "final-value-of-variable-after-performing-operations",
+  "title": "Final Value of Variable After Performing Operations",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "finalValueAfterOperations",
+    "params": [
+      {
+        "name": "operations",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "plus_minus",
+      "name": "Every operation contains '+' or '-' in its middle character; add or subtract 1",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

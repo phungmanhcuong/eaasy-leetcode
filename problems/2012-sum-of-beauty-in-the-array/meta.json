@@ -1,0 +1,32 @@
+{
+  "id": 2012,
+  "slug": "sum-of-beauty-in-the-array",
+  "title": "Sum of Beauty in the Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "prefix-max-and-suffix-min"
+  ],
+  "signature": {
+    "name": "sumOfBeauties",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_max_right_min",
+      "name": "Precompute the largest value to the left and the smallest to the right of each index; beauty 2 when it beats them all, otherwise 1 when it beats its two neighbours",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

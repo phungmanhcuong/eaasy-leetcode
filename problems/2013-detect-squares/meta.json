@@ -1,0 +1,61 @@
+{
+  "id": 2013,
+  "slug": "detect-squares",
+  "title": "Detect Squares",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "counting",
+    "data-stream"
+  ],
+  "patterns": [
+    "count-points-diagonal-corner",
+    "design"
+  ],
+  "signature": {
+    "classname": "DetectSquares",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer[]",
+            "name": "point"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer[]",
+            "name": "point"
+          }
+        ],
+        "name": "count",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "diagonal_corner",
+      "name": "Store how many times each point was added; for a query, every stored point on a diagonal (equal x and y distance, not zero) fixes a square, and the other two corners' counts multiply",
+      "time": "O(distinct points) per count",
+      "space": "O(distinct points)"
+    }
+  ]
+}

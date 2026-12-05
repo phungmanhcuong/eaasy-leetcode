@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1531 problems solved.
+1543 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1537,3 +1537,15 @@
 | 1997 | [First Day Where You Have Been in All the Rooms](../problems/1997-first-day-where-you-have-been-in-all-the-rooms/README.md) | Medium | To move past room i you visit it twice; between the visits you go back to nextVisit[i] and walk up again, which takes day[i] - day[nextVisit[i]] days; day[i+1] = 2 * day[i] - day[nextVisit[i]] + 2 | local tests only |
 | 1998 | [GCD Sort of an Array](../problems/1998-gcd-sort-of-an-array/README.md) | Hard | Numbers sharing a prime factor can swap, and swaps chain; join each number with its prime factors (smallest-prime-factor sieve); the array can be sorted when every position's value and its sorted value are in the same group | local tests only |
 | 2000 | [Reverse Prefix of Word](../problems/2000-reverse-prefix-of-word/README.md) | Easy | Find the first ch; reverse everything up to and including it | local tests only |
+| 2001 | [Number of Pairs of Interchangeable Rectangles](../problems/2001-number-of-pairs-of-interchangeable-rectangles/README.md) | Medium | Reduce each width/height ratio by its gcd so equal ratios get the same key; a group of c equal keys gives c(c - 1)/2 pairs | local tests only |
+| 2002 | [Maximum Product of the Length of Two Palindromic Subsequences](../problems/2002-maximum-product-of-the-length-of-two-palindromic-subsequences/README.md) | Medium | Check every subset of positions (at most 2^12) for being a palindrome; then for each palindromic mask, try every palindromic mask inside its complement and keep the best product of sizes | local tests only |
+| 2003 | [Smallest Missing Genetic Value in Each Subtree](../problems/2003-smallest-missing-genetic-value-in-each-subtree/README.md) | Hard | Subtrees without value 1 miss 1; for the node holding 1 and its ancestors, climb upward, adding each newly reached subtree's values to a set and raising the 'smallest missing' pointer | local tests only |
+| 2006 | [Count Number of Pairs With Absolute Difference K](../problems/2006-count-number-of-pairs-with-absolute-difference-k/README.md) | Easy | Walk the numbers; each one pairs with earlier numbers equal to x - k or x + k | local tests only |
+| 2007 | [Find Original Array From Doubled Array](../problems/2007-find-original-array-from-doubled-array/README.md) | Medium | Sort; the smallest remaining number must be an original, so pair it with its double and remove both; fail if the double is missing | local tests only |
+| 2008 | [Maximum Earnings From Taxi](../problems/2008-maximum-earnings-from-taxi/README.md) | Medium | best[p] = most money on arriving at point p; best[p] = best[p - 1], or for each ride ending at p, best[start] + earnings | local tests only |
+| 2009 | [Minimum Number of Operations to Make Array Continuous](../problems/2009-minimum-number-of-operations-to-make-array-continuous/README.md) | Hard | Keep the distinct values sorted; the final array covers some range [v, v + n - 1]; slide a window over the values and keep as many as fit; the rest must change | local tests only |
+| 2011 | [Final Value of Variable After Performing Operations](../problems/2011-final-value-of-variable-after-performing-operations/README.md) | Easy | Every operation contains '+' or '-' in its middle character; add or subtract 1 | local tests only |
+| 2012 | [Sum of Beauty in the Array](../problems/2012-sum-of-beauty-in-the-array/README.md) | Medium | Precompute the largest value to the left and the smallest to the right of each index; beauty 2 when it beats them all, otherwise 1 when it beats its two neighbours | local tests only |
+| 2013 | [Detect Squares](../problems/2013-detect-squares/README.md) | Medium | Store how many times each point was added; for a query, every stored point on a diagonal (equal x and y distance, not zero) fixes a square, and the other two corners' counts multiply | local tests only |
+| 2014 | [Longest Subsequence Repeated k Times](../problems/2014-longest-subsequence-repeated-k-times/README.md) | Hard | Only letters that appear at least k times can be used, and the answer has at most n / k letters; grow candidate strings letter by letter (BFS), keeping those whose k-fold repeat is a subsequence; the last level holds the longest, take the largest | local tests only |
+| 2016 | [Maximum Difference Between Increasing Elements](../problems/2016-maximum-difference-between-increasing-elements/README.md) | Easy | Keep the smallest value so far; each later bigger value gives a candidate difference | local tests only |

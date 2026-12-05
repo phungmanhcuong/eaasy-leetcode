@@ -1,0 +1,38 @@
+{
+  "id": 2006,
+  "slug": "count-number-of-pairs-with-absolute-difference-k",
+  "title": "Count Number of Pairs With Absolute Difference K",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-partners-seen"
+  ],
+  "signature": {
+    "name": "countKDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_partners",
+      "name": "Walk the numbers; each one pairs with earlier numbers equal to x - k or x + k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 2001,
+  "slug": "number-of-pairs-of-interchangeable-rectangles",
+  "title": "Number of Pairs of Interchangeable Rectangles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting",
+    "number-theory"
+  ],
+  "patterns": [
+    "count-equal-keys"
+  ],
+  "signature": {
+    "name": "interchangeableRectangles",
+    "params": [
+      {
+        "name": "rectangles",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reduced_ratio",
+      "name": "Reduce each width/height ratio by its gcd so equal ratios get the same key; a group of c equal keys gives c(c - 1)/2 pairs",
+      "time": "O(n log max)",
+      "space": "O(n)"
+    }
+  ]
+}

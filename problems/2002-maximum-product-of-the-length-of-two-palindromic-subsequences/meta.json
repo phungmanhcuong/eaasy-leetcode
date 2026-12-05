@@ -1,0 +1,38 @@
+{
+  "id": 2002,
+  "slug": "maximum-product-of-the-length-of-two-palindromic-subsequences",
+  "title": "Maximum Product of the Length of Two Palindromic Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-subsets",
+    "submask-enumeration"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "palindrome_masks",
+      "name": "Check every subset of positions (at most 2^12) for being a palindrome; then for each palindromic mask, try every palindromic mask inside its complement and keep the best product of sizes",
+      "time": "O(3^n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

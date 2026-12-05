@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["letsleetcode", 2], "expected": "let"},
+    {"name": "example 2", "args": ["bb", 2], "expected": "b"},
+    {"name": "example 3", "args": ["ab", 2], "expected": ""},
+    {"name": "largest among the longest", "args": ["bbabbabbbbabaababab", 3], "expected": "bbbb"}
+  ]
+}

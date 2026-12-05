@@ -1,0 +1,32 @@
+{
+  "id": 2016,
+  "slug": "maximum-difference-between-increasing-elements",
+  "title": "Maximum Difference Between Increasing Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "running-minimum"
+  ],
+  "signature": {
+    "name": "maximumDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_min",
+      "name": "Keep the smallest value so far; each later bigger value gives a candidate difference",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

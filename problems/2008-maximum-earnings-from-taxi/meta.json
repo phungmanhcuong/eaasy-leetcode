@@ -1,0 +1,40 @@
+{
+  "id": 2008,
+  "slug": "maximum-earnings-from-taxi",
+  "title": "Maximum Earnings From Taxi",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "dynamic-programming",
+    "sorting"
+  ],
+  "patterns": [
+    "dp-over-points-on-a-line"
+  ],
+  "signature": {
+    "name": "maxTaxiEarnings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "rides"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_end_point",
+      "name": "best[p] = most money on arriving at point p; best[p] = best[p - 1], or for each ride ending at p, best[start] + earnings",
+      "time": "O(n + rides)",
+      "space": "O(n + rides)"
+    }
+  ]
+}
