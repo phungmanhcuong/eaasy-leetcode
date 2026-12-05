@@ -1,0 +1,41 @@
+{
+  "id": 516,
+  "slug": "longest-palindromic-subsequence",
+  "title": "Longest Palindromic Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp",
+    "palindrome-dp",
+    "lcs-with-the-reverse"
+  ],
+  "signature": {
+    "name": "longestPalindromeSubseq",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp",
+      "name": "Interval DP: match the two ends or drop one of them",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "lcs_with_reverse",
+      "name": "Longest common subsequence of the string and its reverse",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [2], "expected": 1},
+    {"name": "example 2", "args": [3], "expected": 2},
+    {"name": "example 3", "args": [4], "expected": 3},
+    {"name": "zero", "args": [0], "expected": 0},
+    {"name": "one", "args": [1], "expected": 1},
+    {"name": "ten", "args": [10], "expected": 55},
+    {"name": "largest input", "args": [30], "expected": 832040},
+    {"name": "five", "args": [5], "expected": 5},
+    {"name": "twenty", "args": [20], "expected": 6765}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1, all capitals", "args": ["USA"], "expected": true},
+    {"name": "example 2", "args": ["FlaG"], "expected": false},
+    {"name": "all lower case", "args": ["leetcode"], "expected": true},
+    {"name": "first letter capital", "args": ["Google"], "expected": true},
+    {"name": "one lower-case letter", "args": ["g"], "expected": true},
+    {"name": "one capital letter", "args": ["G"], "expected": true},
+    {"name": "everything but the first is capital", "args": ["gOOGLE"], "expected": false},
+    {"name": "second letter capital", "args": ["mL"], "expected": false},
+    {"name": "two letters, first capital", "args": ["Ab"], "expected": true},
+    {"name": "two capitals", "args": ["AB"], "expected": true},
+    {"name": "capital in the middle", "args": ["helLo"], "expected": false},
+    {"name": "two capitals at the front, then lower case", "args": ["ABc"], "expected": false}
+  ]
+}

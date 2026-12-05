@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5, [1, 2, 5]], "expected": 4},
+    {"name": "example 2, impossible", "args": [3, [2]], "expected": 0},
+    {"name": "example 3", "args": [10, [10]], "expected": 1},
+    {"name": "amount 0: the empty combination", "args": [0, [1]], "expected": 1},
+    {"name": "amount 0 with a large coin", "args": [0, [7]], "expected": 1},
+    {"name": "larger case", "args": [500, [3, 5, 7, 8, 9, 10, 11]], "expected": 35502874},
+    {"name": "coins in another order", "args": [5, [5, 2, 1]], "expected": 4},
+    {"name": "order of coins does not create new combinations", "args": [4, [1, 2, 3]], "expected": 4},
+    {"name": "only one coin, divisible", "args": [9, [3]], "expected": 1},
+    {"name": "all coins too large", "args": [4, [5, 6]], "expected": 0},
+    {"name": "two coins", "args": [10, [2, 5]], "expected": 2}
+  ]
+}

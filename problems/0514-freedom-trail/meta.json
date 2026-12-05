@@ -1,0 +1,47 @@
+{
+  "id": 514,
+  "slug": "freedom-trail",
+  "title": "Freedom Trail",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "dp-over-positions-of-each-letter",
+    "circular-distance",
+    "layered-shortest-path"
+  ],
+  "signature": {
+    "name": "findRotateSteps",
+    "params": [
+      {
+        "name": "ring",
+        "type": "string"
+      },
+      {
+        "name": "key",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_key_letter",
+      "name": "DP layer by layer: cheapest way to have each occurrence of the current key letter at the top",
+      "time": "O(k * r^2) worst case",
+      "space": "O(r)"
+    },
+    {
+      "file": "memo_dfs",
+      "name": "Recursion on (key index, ring position) with a memo",
+      "time": "O(k * r^2) worst case",
+      "space": "O(k * r)"
+    }
+  ]
+}

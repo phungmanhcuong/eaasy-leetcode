@@ -1,0 +1,35 @@
+{
+  "id": 517,
+  "slug": "super-washing-machines",
+  "title": "Super Washing Machines",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "flow-through-boundaries",
+    "prefix-balance",
+    "max-of-local-lower-bounds"
+  ],
+  "signature": {
+    "name": "findMinMoves",
+    "params": [
+      {
+        "name": "machines",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_balance",
+      "name": "Answer = max over machines of max(|flow across the boundary|, surplus of the machine)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

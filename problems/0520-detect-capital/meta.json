@@ -1,0 +1,39 @@
+{
+  "id": 520,
+  "slug": "detect-capital",
+  "title": "Detect Capital",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "string-classification",
+    "count-and-compare"
+  ],
+  "signature": {
+    "name": "detectCapitalUse",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_capitals",
+      "name": "Count the capitals: none, all, or exactly one at the front",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "compare_with_forms",
+      "name": "Compare the word with its three allowed forms",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

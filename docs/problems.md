@@ -2,7 +2,7 @@
 
 # Problems by number
 
-393 problems solved.
+403 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -399,3 +399,13 @@
 | 504 | [Base 7](../problems/0504-base-7/README.md) | Easy | Divide by 7 repeatedly and collect the remainders | local tests only |
 | 506 | [Relative Ranks](../problems/0506-relative-ranks/README.md) | Easy | Sort the athletes' indices by score and write each one's rank at its index; Pop the scores from a max-heap in rank order | local tests only |
 | 507 | [Perfect Number](../problems/0507-perfect-number/README.md) | Easy | Sum the divisors in pairs (d, n / d) for d up to sqrt(n); Even perfect numbers are 2^(p-1) * (2^p - 1) with 2^p - 1 prime: compare with the few that fit | local tests only |
+| 508 | [Most Frequent Subtree Sum](../problems/0508-most-frequent-subtree-sum/README.md) | Medium | Postorder: each call returns its subtree sum and records it in a counter | local tests only |
+| 509 | [Fibonacci Number](../problems/0509-fibonacci-number/README.md) | Easy | Iterate with the last two values; Fast doubling: F(2k) and F(2k+1) from F(k) and F(k+1) | local tests only |
+| 513 | [Find Bottom Left Tree Value](../problems/0513-find-bottom-left-tree-value/README.md) | Medium | Breadth-first search adding the right child first: the last node visited is the answer; Depth-first search, left before right: remember the first node seen at each new maximum depth | local tests only |
+| 514 | [Freedom Trail](../problems/0514-freedom-trail/README.md) | Hard | DP layer by layer: cheapest way to have each occurrence of the current key letter at the top; Recursion on (key index, ring position) with a memo | local tests only |
+| 515 | [Find Largest Value in Each Tree Row](../problems/0515-find-largest-value-in-each-tree-row/README.md) | Medium | Breadth-first search level by level, taking the maximum of each level; Depth-first search that updates the maximum stored for the node's depth | local tests only |
+| 516 | [Longest Palindromic Subsequence](../problems/0516-longest-palindromic-subsequence/README.md) | Medium | Interval DP: match the two ends or drop one of them; Longest common subsequence of the string and its reverse | local tests only |
+| 517 | [Super Washing Machines](../problems/0517-super-washing-machines/README.md) | Hard | Answer = max over machines of max(|flow across the boundary|, surplus of the machine) | local tests only |
+| 518 | [Coin Change II](../problems/0518-coin-change-ii/README.md) | Medium | DP with the coins in the outer loop: each combination is counted once; Recursion on (coin index, remaining amount): use this coin again or move to the next | local tests only |
+| 520 | [Detect Capital](../problems/0520-detect-capital/README.md) | Easy | Count the capitals: none, all, or exactly one at the front; Compare the word with its three allowed forms | local tests only |
+| 521 | [Longest Uncommon Subsequence I](../problems/0521-longest-uncommon-subsequence-i/README.md) | Easy | If the strings differ, the longer one itself is the answer | local tests only |

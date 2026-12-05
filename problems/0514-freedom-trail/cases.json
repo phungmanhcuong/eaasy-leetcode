@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["godding", "gd"], "expected": 4},
+    {"name": "example 2", "args": ["godding", "godding"], "expected": 13},
+    {"name": "one letter", "args": ["a", "a"], "expected": 1},
+    {"name": "one step", "args": ["ab", "b"], "expected": 2},
+    {"name": "go back around the ring", "args": ["abcde", "ade"], "expected": 6},
+    {"name": "the nearest copy is not always best", "args": ["iotfo", "fioot"], "expected": 11},
+    {"name": "all equal: only presses", "args": ["aaaaa", "aaaaa"], "expected": 5},
+    {"name": "the same letter twice in a row", "args": ["abc", "bb"], "expected": 3},
+    {"name": "counter-clockwise is shorter", "args": ["abcdef", "f"], "expected": 2},
+    {"name": "two copies, choose with the next letter in mind", "args": ["caotmcaataijjxi", "oatjiioicitatajtijciocjcaaxaaatmctxamacaamjjx"], "expected": 137}
+  ]
+}

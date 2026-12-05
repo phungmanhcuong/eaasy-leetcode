@@ -1,0 +1,43 @@
+{
+  "id": 513,
+  "slug": "find-bottom-left-tree-value",
+  "title": "Find Bottom Left Tree Value",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-level-order",
+    "dfs-with-depth",
+    "first-node-of-the-last-level"
+  ],
+  "signature": {
+    "name": "findBottomLeftValue",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_right_to_left",
+      "name": "Breadth-first search adding the right child first: the last node visited is the answer",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_first_at_depth",
+      "name": "Depth-first search, left before right: remember the first node seen at each new maximum depth",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

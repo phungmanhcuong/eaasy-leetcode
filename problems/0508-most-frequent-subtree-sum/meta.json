@@ -1,0 +1,38 @@
+{
+  "id": 508,
+  "slug": "most-frequent-subtree-sum",
+  "title": "Most Frequent Subtree Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "postorder-returns-subtree-value",
+    "hash-map-counts",
+    "tree-dfs"
+  ],
+  "signature": {
+    "name": "findFrequentTreeSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "postorder_count",
+      "name": "Postorder: each call returns its subtree sum and records it in a counter",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

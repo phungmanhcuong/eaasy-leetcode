@@ -1,0 +1,47 @@
+{
+  "id": 518,
+  "slug": "coin-change-ii",
+  "title": "Coin Change II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "complete-knapsack"
+  ],
+  "patterns": [
+    "unbounded-knapsack",
+    "count-combinations",
+    "loop-order-matters"
+  ],
+  "signature": {
+    "name": "change",
+    "params": [
+      {
+        "name": "amount",
+        "type": "integer"
+      },
+      {
+        "name": "coins",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_coins_outer",
+      "name": "DP with the coins in the outer loop: each combination is counted once",
+      "time": "O(amount * coins)",
+      "space": "O(amount)"
+    },
+    {
+      "file": "memo_top_down",
+      "name": "Recursion on (coin index, remaining amount): use this coin again or move to the next",
+      "time": "O(amount * coins)",
+      "space": "O(amount * coins)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 515,
+  "slug": "find-largest-value-in-each-tree-row",
+  "title": "Find Largest Value in Each Tree Row",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-level-order",
+    "dfs-with-depth",
+    "aggregate-per-level"
+  ],
+  "signature": {
+    "name": "largestValues",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_levels",
+      "name": "Breadth-first search level by level, taking the maximum of each level",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_with_depth",
+      "name": "Depth-first search that updates the maximum stored for the node's depth",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}
