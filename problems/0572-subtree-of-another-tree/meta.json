@@ -1,0 +1,49 @@
+{
+  "id": 572,
+  "slug": "subtree-of-another-tree",
+  "title": "Subtree of Another Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "string-matching",
+    "binary-tree",
+    "hash-function"
+  ],
+  "patterns": [
+    "tree-matching",
+    "double-recursion",
+    "tree-serialization",
+    "subtree-hash"
+  ],
+  "signature": {
+    "name": "isSubtree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "subRoot",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_at_every_node",
+      "name": "At every node of the big tree, test whether the two trees are identical from there",
+      "time": "O(m * n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "serialize_and_search",
+      "name": "Serialise both trees with null markers and search one string in the other",
+      "time": "O(m + n) with a linear-time search",
+      "space": "O(m + n)"
+    }
+  ]
+}

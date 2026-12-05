@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[0, 0], [1, 1], [1, 0], [0, 1]], "expected": true},
+    {"name": "example 2", "args": [[0, 0], [1, 1], [1, 0], [0, 12]], "expected": false},
+    {"name": "example 3, a rotated square", "args": [[1, 0], [-1, 0], [0, 1], [0, -1]], "expected": true},
+    {"name": "all points equal", "args": [[0, 0], [0, 0], [0, 0], [0, 0]], "expected": false},
+    {"name": "a rectangle", "args": [[0, 0], [2, 0], [2, 1], [0, 1]], "expected": false},
+    {"name": "a rhombus", "args": [[0, 0], [2, 1], [4, 0], [2, -1]], "expected": false},
+    {"name": "two pairs of equal points", "args": [[0, 0], [1, 1], [0, 0], [1, 1]], "expected": false},
+    {"name": "a tilted square", "args": [[0, 0], [2, 1], [1, 3], [-1, 2]], "expected": true},
+    {"name": "points in an unusual order", "args": [[0, 0], [5, 0], [5, 5], [0, 5]], "expected": true},
+    {"name": "three corners of a square and its centre", "args": [[0, 0], [2, 0], [2, 2], [1, 1]], "expected": false},
+    {"name": "large coordinates", "args": [[-10000, -10000], [10000, -10000], [10000, 10000], [-10000, 10000]], "expected": true},
+    {"name": "an equilateral-looking kite", "args": [[0, 0], [1, 2], [0, 4], [-1, 2]], "expected": false}
+  ]
+}

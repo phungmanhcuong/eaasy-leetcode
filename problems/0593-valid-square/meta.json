@@ -1,0 +1,47 @@
+{
+  "id": 593,
+  "slug": "valid-square",
+  "title": "Valid Square",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "geometry-distances",
+    "sort-invariants",
+    "avoid-floating-point"
+  ],
+  "signature": {
+    "name": "validSquare",
+    "params": [
+      {
+        "name": "p1",
+        "type": "integer[]"
+      },
+      {
+        "name": "p2",
+        "type": "integer[]"
+      },
+      {
+        "name": "p3",
+        "type": "integer[]"
+      },
+      {
+        "name": "p4",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "six_distances",
+      "name": "The six pairwise squared distances: four equal sides and two equal, longer diagonals",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-433 problems solved.
+443 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -439,3 +439,13 @@
 | 565 | [Array Nesting](../problems/0565-array-nesting/README.md) | Medium | Follow each cycle of the permutation once, marking visited indices; The same, marking visited cells inside the array | local tests only |
 | 566 | [Reshape the Matrix](../problems/0566-reshape-the-matrix/README.md) | Easy | Map every cell through its row-major index: k -> (k / c, k % c) | local tests only |
 | 567 | [Permutation in String](../problems/0567-permutation-in-string/README.md) | Medium | Fixed window with a balance per letter and a count of unbalanced letters; Fixed window, comparing the two count arrays at every position | local tests only |
+| 572 | [Subtree of Another Tree](../problems/0572-subtree-of-another-tree/README.md) | Easy | At every node of the big tree, test whether the two trees are identical from there; Serialise both trees with null markers and search one string in the other | local tests only |
+| 575 | [Distribute Candies](../problems/0575-distribute-candies/README.md) | Easy | min(number of distinct types, n / 2); Sort and count the changes of value | local tests only |
+| 576 | [Out of Boundary Paths](../problems/0576-out-of-boundary-paths/README.md) | Medium | DP layer by layer: number of ways to be at each cell after k moves; count what leaves the grid; Recursion on (row, column, moves left) with a memo | local tests only |
+| 581 | [Shortest Unsorted Continuous Subarray](../problems/0581-shortest-unsorted-continuous-subarray/README.md) | Medium | Rightmost element smaller than the maximum before it; leftmost element larger than the minimum after it; Compare with the sorted array: first and last position that differ | local tests only |
+| 583 | [Delete Operation for Two Strings](../problems/0583-delete-operation-for-two-strings/README.md) | Medium | Keep a longest common subsequence: answer = m + n - 2 * LCS; Direct DP on the number of deletions | local tests only |
+| 587 | [Erect the Fence](../problems/0587-erect-the-fence/README.md) | Hard | Andrew's monotone chain: sort the points, build the lower and the upper hull with a stack | local tests only |
+| 591 | [Tag Validator](../problems/0591-tag-validator/README.md) | Hard | Scan the text, handling CDATA, closing tags and opening tags, with a stack of open tag names | local tests only |
+| 592 | [Fraction Addition and Subtraction](../problems/0592-fraction-addition-and-subtraction/README.md) | Medium | Parse signed fractions one by one, add with cross-multiplication, reduce by the gcd | local tests only |
+| 593 | [Valid Square](../problems/0593-valid-square/README.md) | Medium | The six pairwise squared distances: four equal sides and two equal, longer diagonals | local tests only |
+| 594 | [Longest Harmonious Subsequence](../problems/0594-longest-harmonious-subsequence/README.md) | Easy | Count the values; for each value x try count(x) + count(x + 1); Sort, then a sliding window whose maximum minus minimum is at most 1 | local tests only |

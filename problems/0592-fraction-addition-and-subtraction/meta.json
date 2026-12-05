@@ -1,0 +1,38 @@
+{
+  "id": 592,
+  "slug": "fraction-addition-and-subtraction",
+  "title": "Fraction Addition and Subtraction",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "simulation",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "string-parsing",
+    "fraction-arithmetic",
+    "gcd-reduction"
+  ],
+  "signature": {
+    "name": "fractionAddition",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parse_and_accumulate",
+      "name": "Parse signed fractions one by one, add with cross-multiplication, reduce by the gcd",
+      "time": "O(n log V)",
+      "space": "O(1)"
+    }
+  ]
+}

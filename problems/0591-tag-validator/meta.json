@@ -1,0 +1,35 @@
+{
+  "id": 591,
+  "slug": "tag-validator",
+  "title": "Tag Validator",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack-for-nesting",
+    "string-parsing",
+    "state-machine-parsing"
+  ],
+  "signature": {
+    "name": "isValid",
+    "params": [
+      {
+        "name": "code",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_parser",
+      "name": "Scan the text, handling CDATA, closing tags and opening tags, with a stack of open tag names",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

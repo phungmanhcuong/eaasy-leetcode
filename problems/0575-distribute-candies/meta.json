@@ -1,0 +1,41 @@
+{
+  "id": 575,
+  "slug": "distribute-candies",
+  "title": "Distribute Candies",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-distinct",
+    "min-of-two-bounds",
+    "hash-set"
+  ],
+  "signature": {
+    "name": "distributeCandies",
+    "params": [
+      {
+        "name": "candyType",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_vs_half",
+      "name": "min(number of distinct types, n / 2)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_and_count",
+      "name": "Sort and count the changes of value",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

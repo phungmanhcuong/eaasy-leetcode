@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["<DIV>This is the first line <![CDATA[<div>]]></DIV>"], "expected": true},
+    {"name": "example 2", "args": ["<DIV>>>  ![cdata[]] <![CDATA[<div>]>]]>]]>>]</DIV>"], "expected": true},
+    {"name": "example 3, unbalanced inner tags", "args": ["<A>  <B> </A>   </B>"], "expected": false},
+    {"name": "smallest valid code", "args": ["<A></A>"], "expected": true},
+    {"name": "text outside the root tag", "args": ["<A></A>x"], "expected": false},
+    {"name": "lower-case tag name", "args": ["<a></a>"], "expected": false},
+    {"name": "tag name too long", "args": ["<ABCDEFGHIJ></ABCDEFGHIJ>"], "expected": false},
+    {"name": "tag name of nine letters", "args": ["<ABCDEFGHI></ABCDEFGHI>"], "expected": true},
+    {"name": "empty tag name", "args": ["<></>"], "expected": false},
+    {"name": "no tags at all", "args": ["hello"], "expected": false},
+    {"name": "two root tags", "args": ["<A></A><B></B>"], "expected": false},
+    {"name": "unclosed tag", "args": ["<A><B></B>"], "expected": false},
+    {"name": "CDATA outside any tag", "args": ["<![CDATA[x]]><A></A>"], "expected": false},
+    {"name": "unterminated CDATA", "args": ["<A><![CDATA[x</A>"], "expected": false},
+    {"name": "a stray '<' in the content", "args": ["<A> < </A>"], "expected": false},
+    {"name": "nested tags", "args": ["<A><B><C>x</C></B>y</A>"], "expected": true},
+    {"name": "closing tag with the wrong name", "args": ["<A></B>"], "expected": false},
+    {"name": "tag-like text inside CDATA is ignored", "args": ["<A><![CDATA[</A><B>]]></A>"], "expected": true},
+    {"name": "tag name with a digit", "args": ["<A1></A1>"], "expected": false},
+    {"name": "closing tag first", "args": ["</A><A>"], "expected": false}
+  ]
+}

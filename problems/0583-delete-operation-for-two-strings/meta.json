@@ -1,0 +1,46 @@
+{
+  "id": 583,
+  "slug": "delete-operation-for-two-strings",
+  "title": "Delete Operation for Two Strings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "longest-common-subsequence"
+  ],
+  "patterns": [
+    "longest-common-subsequence",
+    "edit-distance-variant",
+    "two-string-dp"
+  ],
+  "signature": {
+    "name": "minDistance",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "name": "word2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "via_lcs",
+      "name": "Keep a longest common subsequence: answer = m + n - 2 * LCS",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "delete_distance_dp",
+      "name": "Direct DP on the number of deletions",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

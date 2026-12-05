@@ -1,0 +1,38 @@
+{
+  "id": 587,
+  "slug": "erect-the-fence",
+  "title": "Erect the Fence",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "convex-hull",
+    "polygons"
+  ],
+  "patterns": [
+    "convex-hull",
+    "monotone-chain",
+    "cross-product-orientation"
+  ],
+  "signature": {
+    "name": "outerTrees",
+    "params": [
+      {
+        "name": "trees",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotone_chain",
+      "name": "Andrew's monotone chain: sort the points, build the lower and the upper hull with a stack",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

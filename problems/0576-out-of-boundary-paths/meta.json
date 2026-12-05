@@ -1,0 +1,57 @@
+{
+  "id": 576,
+  "slug": "out-of-boundary-paths",
+  "title": "Out of Boundary Paths",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "grid-dp-over-steps",
+    "count-paths",
+    "memoized-dfs",
+    "modular-counting"
+  ],
+  "signature": {
+    "name": "findPaths",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "maxMove",
+        "type": "integer"
+      },
+      {
+        "name": "startRow",
+        "type": "integer"
+      },
+      {
+        "name": "startColumn",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_by_moves",
+      "name": "DP layer by layer: number of ways to be at each cell after k moves; count what leaves the grid",
+      "time": "O(maxMove * m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "memo_dfs",
+      "name": "Recursion on (row, column, moves left) with a memo",
+      "time": "O(maxMove * m * n)",
+      "space": "O(maxMove * m * n)"
+    }
+  ]
+}

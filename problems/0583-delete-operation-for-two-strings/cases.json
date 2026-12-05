@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["sea", "eat"], "expected": 2},
+    {"name": "example 2", "args": ["leetcode", "etco"], "expected": 4},
+    {"name": "equal words", "args": ["abc", "abc"], "expected": 0},
+    {"name": "nothing in common", "args": ["abc", "def"], "expected": 6},
+    {"name": "single letters, equal", "args": ["a", "a"], "expected": 0},
+    {"name": "single letters, different", "args": ["a", "b"], "expected": 2},
+    {"name": "one is a subsequence of the other", "args": ["abcde", "ace"], "expected": 2},
+    {"name": "reversed", "args": ["ab", "ba"], "expected": 2},
+    {"name": "repeated letters", "args": ["aaa", "aa"], "expected": 1},
+    {"name": "longer words", "args": ["intention", "execution"], "expected": 8},
+    {"name": "one letter against a word that contains it", "args": ["park", "spake"], "expected": 3}
+  ]
+}

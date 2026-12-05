@@ -1,0 +1,44 @@
+{
+  "id": 594,
+  "slug": "longest-harmonious-subsequence",
+  "title": "Longest Harmonious Subsequence",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "sort-two-pointers",
+    "neighbouring-values"
+  ],
+  "signature": {
+    "name": "findLHS",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_neighbours",
+      "name": "Count the values; for each value x try count(x) + count(x + 1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_window",
+      "name": "Sort, then a sliding window whose maximum minus minimum is at most 1",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
