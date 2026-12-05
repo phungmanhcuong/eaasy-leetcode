@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["the sky is blue"], "expected": "blue is sky the"},
+    {"name": "example 2, spaces at both ends", "args": ["  hello world  "], "expected": "world hello"},
+    {"name": "example 3, several spaces between words", "args": ["a good   example"], "expected": "example good a"},
+    {"name": "one word", "args": ["word"], "expected": "word"},
+    {"name": "one word with spaces around", "args": ["   word   "], "expected": "word"},
+    {"name": "single letters", "args": ["a b c"], "expected": "c b a"},
+    {"name": "digits and mixed case", "args": ["Alice 123 bob"], "expected": "bob 123 Alice"},
+    {"name": "two words, many spaces", "args": ["x      y"], "expected": "y x"},
+    {"name": "one letter", "args": ["a"], "expected": "a"}
+  ]
+}

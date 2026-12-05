@@ -1,0 +1,45 @@
+{
+  "id": 167,
+  "slug": "two-sum-ii-input-array-is-sorted",
+  "title": "Two Sum II - Input Array Is Sorted",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search"
+  ],
+  "patterns": [
+    "two-pointers-opposite-ends",
+    "binary-search"
+  ],
+  "signature": {
+    "name": "twoSum",
+    "params": [
+      {
+        "name": "numbers",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Two pointers from both ends",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "binary_search",
+      "name": "For each number, binary search for its partner",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

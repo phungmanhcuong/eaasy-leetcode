@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1.2", "1.10"], "expected": -1},
+    {"name": "example 2, leading zeros", "args": ["1.01", "1.001"], "expected": 0},
+    {"name": "example 3, trailing zero revisions", "args": ["1.0", "1.0.0.0"], "expected": 0},
+    {"name": "longer and greater", "args": ["1.0.1", "1"], "expected": 1},
+    {"name": "longer and smaller first part", "args": ["0.1", "1.1"], "expected": -1},
+    {"name": "single numbers", "args": ["7", "7"], "expected": 0},
+    {"name": "numeric, not text, comparison", "args": ["1.9", "1.10"], "expected": -1},
+    {"name": "many leading zeros", "args": ["1.00000000000002", "1.2"], "expected": 0},
+    {"name": "difference in the last part", "args": ["3.4.5", "3.4.6"], "expected": -1},
+    {"name": "first is greater", "args": ["2.0", "1.999"], "expected": 1},
+    {"name": "missing part against a non-zero part", "args": ["1.0.0", "1.0.0.1"], "expected": -1},
+    {"name": "largest revision value", "args": ["1.2147483647", "1.2147483646"], "expected": 1},
+    {"name": "zero against zeros", "args": ["0", "0.0.0"], "expected": 0}
+  ]
+}

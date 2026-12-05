@@ -1,0 +1,41 @@
+{
+  "id": 153,
+  "slug": "find-minimum-in-rotated-sorted-array",
+  "title": "Find Minimum in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-modified",
+    "rotated-sorted-array",
+    "binary-search-boundaries"
+  ],
+  "signature": {
+    "name": "findMin",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_with_right_end",
+      "name": "Binary search: compare the middle with the right end",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "linear_scan",
+      "name": "Linear scan for the drop",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

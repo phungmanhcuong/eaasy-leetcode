@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[algorithm-x](#algorithm-x) (3) · [array](#array) (66) · [backtracking](#backtracking) (20) · [bidirectional-search](#bidirectional-search) (2) · [binary-search](#binary-search) (7) · [binary-search-tree](#binary-search-tree) (5) · [binary-tree](#binary-tree) (23) · [bit-manipulation](#bit-manipulation) (7) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (11) · [brute-force-search](#brute-force-search) (1) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (16) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (8) · [doubly-linked-list](#doubly-linked-list) (1) · [dp-on-trees](#dp-on-trees) (1) · [dynamic-programming](#dynamic-programming) (32) · [euclidean-algorithm](#euclidean-algorithm) (1) · [geometry](#geometry) (1) · [greatest-common-divisor](#greatest-common-divisor) (1) · [greedy](#greedy) (7) · [hash-table](#hash-table) (21) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (17) · [manacher](#manacher) (1) · [math](#math) (20) · [matrix](#matrix) (12) · [memoization](#memoization) (3) · [merge-sort](#merge-sort) (2) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (9) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (10) · [stack](#stack) (12) · [string](#string) (38) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (23) · [trie](#trie) (3) · [two-pointers](#two-pointers) (21) · [union-find](#union-find) (2) · [z-algorithm](#z-algorithm) (1)
+[algorithm-x](#algorithm-x) (3) · [array](#array) (72) · [backtracking](#backtracking) (20) · [bidirectional-search](#bidirectional-search) (2) · [binary-search](#binary-search) (11) · [binary-search-tree](#binary-search-tree) (5) · [binary-tree](#binary-tree) (23) · [bit-manipulation](#bit-manipulation) (7) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (11) · [brute-force-search](#brute-force-search) (1) · [bubble-sort](#bubble-sort) (1) · [bucket-sort](#bucket-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (16) · [design](#design) (2) · [divide-and-conquer](#divide-and-conquer) (8) · [doubly-linked-list](#doubly-linked-list) (1) · [dp-on-trees](#dp-on-trees) (1) · [dynamic-programming](#dynamic-programming) (33) · [euclidean-algorithm](#euclidean-algorithm) (1) · [geometry](#geometry) (1) · [greatest-common-divisor](#greatest-common-divisor) (1) · [greedy](#greedy) (7) · [hash-table](#hash-table) (22) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (17) · [manacher](#manacher) (1) · [math](#math) (21) · [matrix](#matrix) (12) · [memoization](#memoization) (3) · [merge-sort](#merge-sort) (2) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [pigeonhole-principle](#pigeonhole-principle) (1) · [quicksort](#quicksort) (2) · [radix-sort](#radix-sort) (1) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (9) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (11) · [stack](#stack) (13) · [string](#string) (41) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (23) · [trie](#trie) (3) · [two-pointers](#two-pointers) (24) · [union-find](#union-find) (2) · [z-algorithm](#z-algorithm) (1)
 
 ## algorithm-x
 
@@ -79,6 +79,12 @@ Topics are LeetCode's own tags.
 - 140. [Word Break II](../problems/0140-word-break-ii/README.md) (Hard)
 - 149. [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) (Hard)
 - 150. [Evaluate Reverse Polish Notation](../problems/0150-evaluate-reverse-polish-notation/README.md) (Medium)
+- 152. [Maximum Product Subarray](../problems/0152-maximum-product-subarray/README.md) (Medium)
+- 153. [Find Minimum in Rotated Sorted Array](../problems/0153-find-minimum-in-rotated-sorted-array/README.md) (Medium)
+- 154. [Find Minimum in Rotated Sorted Array II](../problems/0154-find-minimum-in-rotated-sorted-array-ii/README.md) (Hard)
+- 162. [Find Peak Element](../problems/0162-find-peak-element/README.md) (Medium)
+- 164. [Maximum Gap](../problems/0164-maximum-gap/README.md) (Medium)
+- 167. [Two Sum II - Input Array Is Sorted](../problems/0167-two-sum-ii-input-array-is-sorted/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## backtracking
@@ -118,6 +124,10 @@ Topics are LeetCode's own tags.
 - 69. [Sqrt(x)](../problems/0069-sqrtx/README.md) (Easy)
 - 74. [Search a 2D Matrix](../problems/0074-search-a-2d-matrix/README.md) (Medium)
 - 81. [Search in Rotated Sorted Array II](../problems/0081-search-in-rotated-sorted-array-ii/README.md) (Medium)
+- 153. [Find Minimum in Rotated Sorted Array](../problems/0153-find-minimum-in-rotated-sorted-array/README.md) (Medium)
+- 154. [Find Minimum in Rotated Sorted Array II](../problems/0154-find-minimum-in-rotated-sorted-array-ii/README.md) (Hard)
+- 162. [Find Peak Element](../problems/0162-find-peak-element/README.md) (Medium)
+- 167. [Two Sum II - Input Array Is Sorted](../problems/0167-two-sum-ii-input-array-is-sorted/README.md) (Medium)
 
 ## binary-search-tree
 
@@ -195,6 +205,10 @@ Topics are LeetCode's own tags.
 
 - 75. [Sort Colors](../problems/0075-sort-colors/README.md) (Medium)
 
+## bucket-sort
+
+- 164. [Maximum Gap](../problems/0164-maximum-gap/README.md) (Medium)
+
 ## combinatorics
 
 - 62. [Unique Paths](../problems/0062-unique-paths/README.md) (Medium)
@@ -225,6 +239,7 @@ Topics are LeetCode's own tags.
 ## design
 
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
+- 155. [Min Stack](../problems/0155-min-stack/README.md) (Medium)
 
 ## divide-and-conquer
 
@@ -279,6 +294,7 @@ Topics are LeetCode's own tags.
 - 132. [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) (Hard)
 - 139. [Word Break](../problems/0139-word-break/README.md) (Medium)
 - 140. [Word Break II](../problems/0140-word-break-ii/README.md) (Hard)
+- 152. [Maximum Product Subarray](../problems/0152-maximum-product-subarray/README.md) (Medium)
 
 ## euclidean-algorithm
 
@@ -325,6 +341,7 @@ Topics are LeetCode's own tags.
 - 140. [Word Break II](../problems/0140-word-break-ii/README.md) (Hard)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 - 149. [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) (Hard)
+- 166. [Fraction to Recurring Decimal](../problems/0166-fraction-to-recurring-decimal/README.md) (Medium)
 
 ## heap-priority-queue
 
@@ -379,6 +396,7 @@ Topics are LeetCode's own tags.
 - 96. [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) (Medium)
 - 149. [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) (Hard)
 - 150. [Evaluate Reverse Polish Notation](../problems/0150-evaluate-reverse-polish-notation/README.md) (Medium)
+- 166. [Fraction to Recurring Decimal](../problems/0166-fraction-to-recurring-decimal/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## matrix
@@ -417,10 +435,18 @@ Topics are LeetCode's own tags.
 
 - 69. [Sqrt(x)](../problems/0069-sqrtx/README.md) (Easy)
 
+## pigeonhole-principle
+
+- 164. [Maximum Gap](../problems/0164-maximum-gap/README.md) (Medium)
+
 ## quicksort
 
 - 56. [Merge Intervals](../problems/0056-merge-intervals/README.md) (Medium)
 - 75. [Sort Colors](../problems/0075-sort-colors/README.md) (Medium)
+
+## radix-sort
+
+- 164. [Maximum Gap](../problems/0164-maximum-gap/README.md) (Medium)
 
 ## range-minimum-maximum-query
 
@@ -464,6 +490,7 @@ Topics are LeetCode's own tags.
 - 88. [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) (Easy)
 - 147. [Insertion Sort List](../problems/0147-insertion-sort-list/README.md) (Medium)
 - 148. [Sort List](../problems/0148-sort-list/README.md) (Medium)
+- 164. [Maximum Gap](../problems/0164-maximum-gap/README.md) (Medium)
 
 ## stack
 
@@ -479,6 +506,7 @@ Topics are LeetCode's own tags.
 - 144. [Binary Tree Preorder Traversal](../problems/0144-binary-tree-preorder-traversal/README.md) (Easy)
 - 145. [Binary Tree Postorder Traversal](../problems/0145-binary-tree-postorder-traversal/README.md) (Easy)
 - 150. [Evaluate Reverse Polish Notation](../problems/0150-evaluate-reverse-polish-notation/README.md) (Medium)
+- 155. [Min Stack](../problems/0155-min-stack/README.md) (Medium)
 
 ## string
 
@@ -520,6 +548,9 @@ Topics are LeetCode's own tags.
 - 132. [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) (Hard)
 - 139. [Word Break](../problems/0139-word-break/README.md) (Medium)
 - 140. [Word Break II](../problems/0140-word-break-ii/README.md) (Hard)
+- 151. [Reverse Words in a String](../problems/0151-reverse-words-in-a-string/README.md) (Medium)
+- 165. [Compare Version Numbers](../problems/0165-compare-version-numbers/README.md) (Medium)
+- 166. [Fraction to Recurring Decimal](../problems/0166-fraction-to-recurring-decimal/README.md) (Medium)
 
 ## string-matching
 
@@ -583,6 +614,9 @@ Topics are LeetCode's own tags.
 - 125. [Valid Palindrome](../problems/0125-valid-palindrome/README.md) (Easy)
 - 143. [Reorder List](../problems/0143-reorder-list/README.md) (Medium)
 - 148. [Sort List](../problems/0148-sort-list/README.md) (Medium)
+- 151. [Reverse Words in a String](../problems/0151-reverse-words-in-a-string/README.md) (Medium)
+- 165. [Compare Version Numbers](../problems/0165-compare-version-numbers/README.md) (Medium)
+- 167. [Two Sum II - Input Array Is Sorted](../problems/0167-two-sum-ii-input-array-is-sorted/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## union-find

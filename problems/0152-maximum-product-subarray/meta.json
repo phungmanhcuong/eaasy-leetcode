@@ -1,0 +1,41 @@
+{
+  "id": 152,
+  "slug": "maximum-product-subarray",
+  "title": "Maximum Product Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane",
+    "linear-dp",
+    "track-min-and-max"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_max_ending_here",
+      "name": "Largest and smallest product ending at each index",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_suffix_products",
+      "name": "Running products from the left and from the right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

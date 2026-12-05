@@ -1,0 +1,50 @@
+{
+  "id": 164,
+  "slug": "maximum-gap",
+  "title": "Maximum Gap",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "bucket-sort",
+    "radix-sort",
+    "pigeonhole-principle"
+  ],
+  "patterns": [
+    "bucket-sort",
+    "pigeonhole-principle",
+    "radix-sort"
+  ],
+  "signature": {
+    "name": "maximumGap",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "buckets",
+      "name": "Buckets of width (max - min) / (n - 1): only gaps between buckets matter",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "radix_sort",
+      "name": "Radix sort, then scan",
+      "time": "O(n) for 32-bit keys (4 passes)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_scan",
+      "name": "Comparison sort, then scan",
+      "time": "O(n log n)",
+      "space": "O(1) to O(n)"
+    }
+  ]
+}

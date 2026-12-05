@@ -1,0 +1,41 @@
+{
+  "id": 166,
+  "slug": "fraction-to-recurring-decimal",
+  "title": "Fraction to Recurring Decimal",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "long-division",
+    "hash-map-first-seen",
+    "cycle-detection",
+    "overflow-check"
+  ],
+  "signature": {
+    "name": "fractionToDecimal",
+    "params": [
+      {
+        "name": "numerator",
+        "type": "integer"
+      },
+      {
+        "name": "denominator",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "long_division",
+      "name": "Long division, remembering where each remainder first appeared",
+      "time": "O(denominator) digits at most",
+      "space": "O(denominator)"
+    }
+  ]
+}

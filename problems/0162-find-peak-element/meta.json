@@ -1,0 +1,40 @@
+{
+  "id": 162,
+  "slug": "find-peak-element",
+  "title": "Find Peak Element",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-slope",
+    "binary-search-modified"
+  ],
+  "signature": {
+    "name": "findPeakElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_slope",
+      "name": "Binary search: walk uphill",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "linear_scan",
+      "name": "Linear scan for the first descent",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

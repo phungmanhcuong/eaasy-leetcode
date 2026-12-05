@@ -1,0 +1,81 @@
+{
+  "id": 155,
+  "slug": "min-stack",
+  "title": "Min Stack",
+  "difficulty": "Medium",
+  "topics": [
+    "stack",
+    "design"
+  ],
+  "patterns": [
+    "design",
+    "stack",
+    "auxiliary-stack",
+    "running-minimum"
+  ],
+  "signature": {
+    "classname": "MinStack",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "push"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "void"
+        },
+        "name": "pop"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "top"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "getMin"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "pairs",
+      "name": "Each entry stores the value and the minimum so far",
+      "time": "O(1) per call",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_stacks",
+      "name": "A second stack that holds only the minima",
+      "time": "O(1) per call",
+      "space": "O(n), less when minima are rare"
+    },
+    {
+      "file": "difference_encoding",
+      "name": "One stack of differences to the current minimum",
+      "time": "O(1) per call",
+      "space": "O(n), one number per entry"
+    }
+  ]
+}

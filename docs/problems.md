@@ -2,7 +2,7 @@
 
 # Problems by number
 
-144 problems solved.
+154 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -149,4 +149,14 @@
 | 148 | [Sort List](../problems/0148-sort-list/README.md) | Medium | Merge sort, top-down: split at the middle, sort both, merge; Merge sort, bottom-up: merge runs of length 1, 2, 4, ... | local tests only |
 | 149 | [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) | Hard | For each point, group the others by their reduced direction; Every pair defines a line; count the points on it with cross products | local tests only |
 | 150 | [Evaluate Reverse Polish Notation](../problems/0150-evaluate-reverse-polish-notation/README.md) | Medium | Stack of operands; Recursive evaluation from the last token | local tests only |
+| 151 | [Reverse Words in a String](../problems/0151-reverse-words-in-a-string/README.md) | Medium | Split into words, reverse the list, join; Scan from the end, appending word by word; On a character array: clean spaces, reverse all, reverse each word | local tests only |
+| 152 | [Maximum Product Subarray](../problems/0152-maximum-product-subarray/README.md) | Medium | Largest and smallest product ending at each index; Running products from the left and from the right | local tests only |
+| 153 | [Find Minimum in Rotated Sorted Array](../problems/0153-find-minimum-in-rotated-sorted-array/README.md) | Medium | Binary search: compare the middle with the right end; Linear scan for the drop | local tests only |
+| 154 | [Find Minimum in Rotated Sorted Array II](../problems/0154-find-minimum-in-rotated-sorted-array-ii/README.md) | Hard | Binary search; when the middle equals the right end, drop the right end; Linear scan for the drop | local tests only |
+| 155 | [Min Stack](../problems/0155-min-stack/README.md) | Medium | Each entry stores the value and the minimum so far; A second stack that holds only the minima; One stack of differences to the current minimum | local tests only |
+| 162 | [Find Peak Element](../problems/0162-find-peak-element/README.md) | Medium | Binary search: walk uphill; Linear scan for the first descent | local tests only |
+| 164 | [Maximum Gap](../problems/0164-maximum-gap/README.md) | Medium | Buckets of width (max - min) / (n - 1): only gaps between buckets matter; Radix sort, then scan; Comparison sort, then scan | local tests only |
+| 165 | [Compare Version Numbers](../problems/0165-compare-version-numbers/README.md) | Medium | Split on dots, compare part by part (missing parts count as 0); Parse both strings in step, without splitting | local tests only |
+| 166 | [Fraction to Recurring Decimal](../problems/0166-fraction-to-recurring-decimal/README.md) | Medium | Long division, remembering where each remainder first appeared | local tests only |
+| 167 | [Two Sum II - Input Array Is Sorted](../problems/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Two pointers from both ends; For each number, binary search for its partner | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |

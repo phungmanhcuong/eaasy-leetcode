@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[2, 3, -2, 4]], "expected": 6},
+    {"name": "example 2, zero wins over a negative", "args": [[-2, 0, -1]], "expected": 0},
+    {"name": "one positive", "args": [[5]], "expected": 5},
+    {"name": "one negative", "args": [[-5]], "expected": -5},
+    {"name": "two negatives make a positive", "args": [[-2, 3, -4]], "expected": 24},
+    {"name": "odd number of negatives: drop the first or the last", "args": [[2, -5, 3, 1, -4, 0, -10, 2, 8]], "expected": 120},
+    {"name": "all negative, even count", "args": [[-1, -2, -3, -4]], "expected": 24},
+    {"name": "all negative, odd count", "args": [[-1, -2, -3]], "expected": 6},
+    {"name": "zero in the middle", "args": [[3, 0, 4, 5]], "expected": 20},
+    {"name": "only zeros and a negative", "args": [[0, -3, 0]], "expected": 0},
+    {"name": "single zero", "args": [[0]], "expected": 0},
+    {"name": "ones and minus ones", "args": [[-1, 1, -1, 1, -1]], "expected": 1},
+    {"name": "negative then zero then positive", "args": [[-2, 0, 7]], "expected": 7},
+    {"name": "best starts after the first negative", "args": [[-3, 2, 5, -1, 4, -6]], "expected": 240}
+  ]
+}

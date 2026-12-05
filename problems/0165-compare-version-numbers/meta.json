@@ -1,0 +1,45 @@
+{
+  "id": 165,
+  "slug": "compare-version-numbers",
+  "title": "Compare Version Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "string-parsing",
+    "two-pointers-two-sequences",
+    "compare-componentwise"
+  ],
+  "signature": {
+    "name": "compareVersion",
+    "params": [
+      {
+        "name": "version1",
+        "type": "string"
+      },
+      {
+        "name": "version2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_compare",
+      "name": "Split on dots, compare part by part (missing parts count as 0)",
+      "time": "O(m + n)",
+      "space": "O(m + n)"
+    },
+    {
+      "file": "two_pointers",
+      "name": "Parse both strings in step, without splitting",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

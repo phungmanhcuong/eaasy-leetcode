@@ -1,0 +1,47 @@
+{
+  "id": 151,
+  "slug": "reverse-words-in-a-string",
+  "title": "Reverse Words in a String",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "string-parsing",
+    "reverse-then-reverse",
+    "in-place-array"
+  ],
+  "signature": {
+    "name": "reverseWords",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_reverse_join",
+      "name": "Split into words, reverse the list, join",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "scan_from_end",
+      "name": "Scan from the end, appending word by word",
+      "time": "O(n)",
+      "space": "O(n) for the result"
+    },
+    {
+      "file": "in_place_reversals",
+      "name": "On a character array: clean spaces, reverse all, reverse each word",
+      "time": "O(n)",
+      "space": "O(1) beyond the character array"
+    }
+  ]
+}
