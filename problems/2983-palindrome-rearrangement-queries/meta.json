@@ -1,0 +1,39 @@
+{
+  "id": 2983,
+  "slug": "palindrome-rearrangement-queries",
+  "title": "Palindrome Rearrangement Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "mirror-halves-prefix-counts"
+  ],
+  "signature": {
+    "name": "canMakePalindromeQueries",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mirror_counts",
+      "name": "Flip the second half so position i of each half must match; outside the two free ranges every letter must already match; inside, compare letter counts with prefix sums, handling the cases where the ranges are apart, one inside the other, or partly overlapping",
+      "time": "O(26 (n + q))",
+      "space": "O(26 n)"
+    }
+  ]
+}

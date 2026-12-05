@@ -1,0 +1,46 @@
+{
+  "id": 2999,
+  "slug": "count-the-number-of-powerful-integers",
+  "title": "Count the Number of Powerful Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-up-to-a-bound"
+  ],
+  "signature": {
+    "name": "numberOfPowerfulInt",
+    "params": [
+      {
+        "name": "start",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "finish"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_prefixes",
+      "name": "A powerful number is (some prefix) followed by s, with every digit at most limit; count how many prefixes keep the number at most N by walking N's digits from the left; answer = count(finish) - count(start - 1)",
+      "time": "O(log finish)",
+      "space": "O(log finish)"
+    }
+  ]
+}

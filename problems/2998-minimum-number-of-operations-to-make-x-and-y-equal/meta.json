@@ -1,0 +1,38 @@
+{
+  "id": 2998,
+  "slug": "minimum-number-of-operations-to-make-x-and-y-equal",
+  "title": "Minimum Number of Operations to Make X and Y Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "breadth-first-search",
+    "memoization"
+  ],
+  "patterns": [
+    "bfs-on-numbers"
+  ],
+  "signature": {
+    "name": "minimumOperationsToMakeEqual",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_steps",
+      "name": "Each number is a node; the moves are divide by 11, divide by 5, minus 1, plus 1; a BFS from x finds the fewest moves to y (if y >= x, just add 1 each time)",
+      "time": "O(x)",
+      "space": "O(x)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2256 problems solved.
+2262 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2262,3 +2262,9 @@
 | 2980 | [Check if Bitwise OR Has Trailing Zeros](../problems/2980-check-if-bitwise-or-has-trailing-zeros/README.md) | Easy | An OR has a trailing zero exactly when all chosen numbers are even; choosing two even numbers is enough, so check whether there are at least two | local tests only |
 | 2981 | [Find Longest Special Substring That Occurs Thrice I](../problems/2981-find-longest-special-substring-that-occurs-thrice-i/README.md) | Medium | The string is tiny, so count every substring made of one repeated letter; return the longest one that appears at least 3 times | local tests only |
 | 2982 | [Find Longest Special Substring That Occurs Thrice II](../problems/2982-find-longest-special-substring-that-occurs-thrice-ii/README.md) | Medium | For each letter keep its 3 longest runs a >= b >= c; three copies of length L fit as: three inside the longest run (a - 2), two in it and one in the second (min(a - 1, b)), or one in each (c); take the best over all letters | local tests only |
+| 2983 | [Palindrome Rearrangement Queries](../problems/2983-palindrome-rearrangement-queries/README.md) | Hard | Flip the second half so position i of each half must match; outside the two free ranges every letter must already match; inside, compare letter counts with prefix sums, handling the cases where the ranges are apart, one inside the other, or partly overlapping | local tests only |
+| 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](../problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md) | Easy | Add up the longest prefix that goes up by 1 each step; then count up from that sum until reaching a number that is not in the array | local tests only |
+| 2997 | [Minimum Number of Operations to Make Array XOR Equal to K](../problems/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k/README.md) | Medium | Each flip changes one bit of the total XOR; so the answer is the number of bits where the XOR of all numbers differs from k | local tests only |
+| 2998 | [Minimum Number of Operations to Make X and Y Equal](../problems/2998-minimum-number-of-operations-to-make-x-and-y-equal/README.md) | Medium | Each number is a node; the moves are divide by 11, divide by 5, minus 1, plus 1; a BFS from x finds the fewest moves to y (if y >= x, just add 1 each time) | local tests only |
+| 2999 | [Count the Number of Powerful Integers](../problems/2999-count-the-number-of-powerful-integers/README.md) | Hard | A powerful number is (some prefix) followed by s, with every digit at most limit; count how many prefixes keep the number at most N by walking N's digits from the left; answer = count(finish) - count(start - 1) | local tests only |
+| 3000 | [Maximum Area of Longest Diagonal Rectangle](../problems/3000-maximum-area-of-longest-diagonal-rectangle/README.md) | Easy | Compare diagonals by their squared length (no square roots needed); keep the rectangle with the longest diagonal, and on a tie the larger area | local tests only |

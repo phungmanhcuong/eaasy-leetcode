@@ -1,0 +1,34 @@
+{
+  "id": 2996,
+  "slug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+  "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "missingInteger",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_then_search",
+      "name": "Add up the longest prefix that goes up by 1 each step; then count up from that sum until reaching a number that is not in the array",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

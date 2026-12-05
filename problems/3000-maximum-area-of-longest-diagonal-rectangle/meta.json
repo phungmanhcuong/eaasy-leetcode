@@ -1,0 +1,32 @@
+{
+  "id": 3000,
+  "slug": "maximum-area-of-longest-diagonal-rectangle",
+  "title": "Maximum Area of Longest Diagonal Rectangle",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "compare-squared-lengths"
+  ],
+  "signature": {
+    "name": "areaOfMaxDiagonal",
+    "params": [
+      {
+        "name": "dimensions",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_diagonal",
+      "name": "Compare diagonals by their squared length (no square roots needed); keep the rectangle with the longest diagonal, and on a tie the larger area",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
