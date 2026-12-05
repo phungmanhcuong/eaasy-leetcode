@@ -26,6 +26,9 @@ All notable changes to this project are documented here. The format follows
 - Problems 1001 to 1200: all 118 free algorithm problems in that range (304 solution files, 1,042 cases):
   bridges by low-link DFS, a segment tree of majority candidates, rolling-hash search, recursive-descent
   parsers, and bounded search on a grid too large to store.
+- Problems 3601 to 3800: all 163 free algorithm problems in that range (326 solution files, 495 cases):
+  linear recurrences found with Berlekamp-Massey, persistent segment trees for range medians,
+  rerooting on trees, and stock-style DPs for split scores.
 - Problems 3401 to 3600: all 160 free algorithm problems in that range (320 solution files, 519 cases):
   small-to-large on trees, segment trees that count prefixes, binary lifting to find a path's median,
   and bitset DP for exact path weights.
