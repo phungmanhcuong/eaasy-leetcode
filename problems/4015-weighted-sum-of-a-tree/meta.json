@@ -1,0 +1,39 @@
+{
+  "id": 4015,
+  "slug": "weighted-sum-of-a-tree",
+  "title": "Weighted Sum of a Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "bfs-depths"
+  ],
+  "signature": {
+    "name": "weightedSum",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "parent"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "long"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "depth_then_sum",
+      "name": "Find every node's depth with a BFS from the root, take the height as the largest depth, then add nums[i] * (height - depth + 1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

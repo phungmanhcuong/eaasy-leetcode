@@ -1,0 +1,39 @@
+{
+  "id": 4014,
+  "slug": "minimum-total-price-after-applying-discounts",
+  "title": "Minimum Total Price After Applying Discounts",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-sort"
+  ],
+  "signature": {
+    "name": "minPrice",
+    "params": [
+      {
+        "name": "prices",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "discounts"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "big_discounts_on_big_prices",
+      "name": "A discount of d% saves p * d / 100, so pair the largest discounts with the largest prices (sorted both ways) and subtract the savings from the total",
+      "time": "O(n log n + k log k)",
+      "space": "O(n + k)"
+    }
+  ]
+}

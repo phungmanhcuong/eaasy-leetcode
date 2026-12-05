@@ -1,0 +1,45 @@
+{
+  "id": 4011,
+  "slug": "count-subarrays-with-even-odd-ratio-i",
+  "title": "Count Subarrays With Even Odd Ratio I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "weights-and-prefix-sums"
+  ],
+  "signature": {
+    "name": "countRatioSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weighted_prefix_pairs",
+      "name": "Give each even number the weight b and each odd number the weight -a; a subarray is valid exactly when its weight sum is at most 0 (an all-even subarray always has a positive sum), so count pairs of prefix sums P[i] >= P[j] with i < j",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

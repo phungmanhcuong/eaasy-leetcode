@@ -1,0 +1,46 @@
+{
+  "id": 4013,
+  "slug": "count-subarrays-with-even-odd-ratio-ii",
+  "title": "Count Subarrays With Even Odd Ratio II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "weights-and-prefix-sums",
+    "fenwick-counting"
+  ],
+  "signature": {
+    "name": "countRatioSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_with_fenwick",
+      "name": "Give each even number the weight b and each odd number the weight -a; a subarray is valid exactly when its weight sum is at most 0, so count pairs of prefix sums with P[i] >= P[j] for i < j, using a Fenwick tree over the ranks of the prefix sums",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

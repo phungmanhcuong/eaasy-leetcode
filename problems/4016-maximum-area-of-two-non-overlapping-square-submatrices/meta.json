@@ -1,0 +1,36 @@
+{
+  "id": 4016,
+  "slug": "maximum-area-of-two-non-overlapping-square-submatrices",
+  "title": "Maximum Area of Two Non-Overlapping Square Submatrices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "largest-square-dp"
+  ],
+  "signature": {
+    "name": "maxArea",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_side",
+      "name": "best[r][c] = side of the largest all-ones square ending at (r, c); for a side k, the squares are the cells with best >= k as bottom-right corners, and two of them can be apart exactly when those corners span at least k rows or k columns; binary-search the largest k that works",
+      "time": "O(m n log min(m, n))",
+      "space": "O(m n)"
+    }
+  ]
+}

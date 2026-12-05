@@ -1,0 +1,38 @@
+{
+  "id": 4017,
+  "slug": "peaks-in-array-ii",
+  "title": "Peaks in Array II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "segment-tree"
+  ],
+  "patterns": [
+    "segment-tree-with-merge"
+  ],
+  "signature": {
+    "name": "countOfPeaks",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "peak_segment_tree",
+      "name": "A subarray [i, j] counts when it holds a peak strictly inside; giving it to its leftmost inside peak k, i runs from the previous peak to k - 1 and j from k + 1 to r, so the answer is a sum over peaks of (k - prev) * (r - k); a segment tree over peak positions keeps first, last, sum of (k - prev) and sum of (k - prev) * k, and an update only changes three positions",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

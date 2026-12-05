@@ -1,0 +1,37 @@
+{
+  "id": 4020,
+  "slug": "elevator-requests-i",
+  "title": "Elevator Requests I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "elevatorRequests",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "requests"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_distances",
+      "name": "Start at floor 0 and add the distance to each requested floor in order",
+      "time": "O(r)",
+      "space": "O(1)"
+    }
+  ]
+}

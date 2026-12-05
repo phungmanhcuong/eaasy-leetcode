@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3066 problems solved.
+3074 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3072,3 +3072,11 @@
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](../problems/4008-minimum-initial-strength-to-defeat-all-monsters/README.md) | Medium | More starting strength never hurts (the strength after each fight can only be higher), so binary-search the smallest one that wins; each test replays the fights with the bonuses from a difference array | local tests only |
 | 4009 | [Minimum Possible Maximum Waiting Time](../problems/4009-minimum-possible-maximum-waiting-time/README.md) | Hard | Describe the moment a car becomes allowed by (car index, fuel left in dispenser 0, how long each dispenser is still busy); the other dispenser's fuel follows from the total used; search both choices with memoisation, preferring more served cars, then a smaller worst wait | local tests only |
 | 4010 | [Maximize Pair Strength Using GCD](../problems/4010-maximize-pair-strength-using-gcd/README.md) | Easy | The strength a * b / gcd^2 equals (a / g) * (b / g) with g = gcd(a, b); try every pair | local tests only |
+| 4011 | [Count Subarrays With Even Odd Ratio I](../problems/4011-count-subarrays-with-even-odd-ratio-i/README.md) | Medium | Give each even number the weight b and each odd number the weight -a; a subarray is valid exactly when its weight sum is at most 0 (an all-even subarray always has a positive sum), so count pairs of prefix sums P[i] >= P[j] with i < j | local tests only |
+| 4012 | [Count of Unfinished Tasks After Each Shift](../problems/4012-count-of-unfinished-tasks-after-each-shift/README.md) | Medium | Track how much work of the current round is done; a shift either finishes the round (then everything restarts and 0 tasks are unfinished) or adds its time to the progress; the number of finished tasks is how many prefix sums of the tasks fit in the progress (binary search) | local tests only |
+| 4013 | [Count Subarrays With Even Odd Ratio II](../problems/4013-count-subarrays-with-even-odd-ratio-ii/README.md) | Hard | Give each even number the weight b and each odd number the weight -a; a subarray is valid exactly when its weight sum is at most 0, so count pairs of prefix sums with P[i] >= P[j] for i < j, using a Fenwick tree over the ranks of the prefix sums | local tests only |
+| 4014 | [Minimum Total Price After Applying Discounts](../problems/4014-minimum-total-price-after-applying-discounts/README.md) | Medium | A discount of d% saves p * d / 100, so pair the largest discounts with the largest prices (sorted both ways) and subtract the savings from the total | local tests only |
+| 4015 | [Weighted Sum of a Tree](../problems/4015-weighted-sum-of-a-tree/README.md) | Medium | Find every node's depth with a BFS from the root, take the height as the largest depth, then add nums[i] * (height - depth + 1) | local tests only |
+| 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](../problems/4016-maximum-area-of-two-non-overlapping-square-submatrices/README.md) | Medium | best[r][c] = side of the largest all-ones square ending at (r, c); for a side k, the squares are the cells with best >= k as bottom-right corners, and two of them can be apart exactly when those corners span at least k rows or k columns; binary-search the largest k that works | local tests only |
+| 4017 | [Peaks in Array II](../problems/4017-peaks-in-array-ii/README.md) | Hard | A subarray [i, j] counts when it holds a peak strictly inside; giving it to its leftmost inside peak k, i runs from the previous peak to k - 1 and j from k + 1 to r, so the answer is a sum over peaks of (k - prev) * (r - k); a segment tree over peak positions keeps first, last, sum of (k - prev) and sum of (k - prev) * k, and an update only changes three positions | local tests only |
+| 4020 | [Elevator Requests I](../problems/4020-elevator-requests-i/README.md) | Easy | Start at floor 0 and add the distance to each requested floor in order | local tests only |
