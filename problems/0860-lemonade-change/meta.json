@@ -1,0 +1,35 @@
+{
+  "id": 860,
+  "slug": "lemonade-change",
+  "title": "Lemonade Change",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-change-making",
+    "simulation-with-counters",
+    "prefer-the-larger-bill"
+  ],
+  "signature": {
+    "name": "lemonadeChange",
+    "params": [
+      {
+        "name": "bills",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_counters",
+      "name": "Count the 5 and 10 bills; for a 20 give 10 + 5 when possible, otherwise three 5s",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

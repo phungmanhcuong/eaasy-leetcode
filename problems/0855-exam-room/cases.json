@@ -1,0 +1,196 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "ExamRoom",
+        "seat",
+        "seat",
+        "seat",
+        "seat",
+        "leave",
+        "seat"
+      ],
+      "args": [
+        [
+          10
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          4
+        ],
+        []
+      ],
+      "expected": [
+        null,
+        0,
+        9,
+        4,
+        2,
+        null,
+        5
+      ]
+    },
+    {
+      "name": "a single seat",
+      "ops": [
+        "ExamRoom",
+        "seat",
+        "leave",
+        "seat"
+      ],
+      "args": [
+        [
+          1
+        ],
+        [],
+        [
+          0
+        ],
+        []
+      ],
+      "expected": [
+        null,
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "name": "fill a small room, then free the ends",
+      "ops": [
+        "ExamRoom",
+        "seat",
+        "seat",
+        "seat",
+        "seat",
+        "leave",
+        "leave",
+        "seat",
+        "seat"
+      ],
+      "args": [
+        [
+          4
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        0,
+        3,
+        1,
+        2,
+        null,
+        null,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "leaving seat 0 makes the left end free again",
+      "ops": [
+        "ExamRoom",
+        "seat",
+        "seat",
+        "leave",
+        "seat",
+        "seat"
+      ],
+      "args": [
+        [
+          10
+        ],
+        [],
+        [],
+        [
+          0
+        ],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        0,
+        9,
+        null,
+        0,
+        4
+      ]
+    },
+    {
+      "name": "ties go to the lowest seat number",
+      "ops": [
+        "ExamRoom",
+        "seat",
+        "seat",
+        "seat",
+        "seat",
+        "seat"
+      ],
+      "args": [
+        [
+          9
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        0,
+        8,
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "name": "a large room",
+      "ops": [
+        "ExamRoom",
+        "seat",
+        "seat",
+        "seat",
+        "leave",
+        "seat"
+      ],
+      "args": [
+        [
+          1000000000
+        ],
+        [],
+        [],
+        [],
+        [
+          0
+        ],
+        []
+      ],
+      "expected": [
+        null,
+        0,
+        999999999,
+        499999999,
+        null,
+        0
+      ]
+    }
+  ]
+}

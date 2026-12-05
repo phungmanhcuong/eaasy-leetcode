@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [12, [10, 8, 0, 5, 3], [2, 4, 1, 1, 3]], "expected": 3},
+    {"name": "example 2: one car", "args": [10, [3], [3]], "expected": 1},
+    {"name": "example 3: a chain of catch-ups", "args": [100, [0, 2, 4], [4, 2, 1]], "expected": 1},
+    {"name": "the car behind is faster but too far back", "args": [10, [6, 8], [3, 2]], "expected": 2},
+    {"name": "unsorted positions", "args": [10, [0, 4, 2], [2, 1, 3]], "expected": 1},
+    {"name": "equal speeds never meet", "args": [10, [8, 3, 7, 4, 6, 5], [4, 4, 4, 4, 4, 4]], "expected": 6},
+    {"name": "meeting exactly at the target counts as one fleet", "args": [10, [4, 6], [3, 2]], "expected": 1},
+    {"name": "a slow leader collects everyone", "args": [20, [0, 5, 10, 15], [8, 6, 4, 1]], "expected": 1},
+    {"name": "two fleets", "args": [10, [0, 1, 7, 8], [5, 1, 3, 1]], "expected": 2}
+  ]
+}

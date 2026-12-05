@@ -2,7 +2,7 @@
 
 # Problems by number
 
-661 problems solved.
+671 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -667,3 +667,13 @@
 | 848 | [Shifting Letters](../problems/0848-shifting-letters/README.md) | Medium | Letter i is shifted by the sum of shifts[i..]; accumulate that sum from the right, modulo 26 | local tests only |
 | 849 | [Maximize Distance to Closest Person](../problems/0849-maximize-distance-to-closest-person/README.md) | Medium | Measure the runs of empty seats: an inner run of length g offers (g + 1) / 2, a run at an end offers g; Distance to the nearest person on the left and on the right for every seat; take the best empty seat | local tests only |
 | 850 | [Rectangle Area II](../problems/0850-rectangle-area-ii/README.md) | Hard | Sweep a vertical line over the x-events; between two events add (covered y-length) * (x-distance); Compress both coordinates, mark the covered cells of the small grid, add up their true areas | local tests only |
+| 851 | [Loud and Rich](../problems/0851-loud-and-rich/README.md) | Medium | For each person, the quietest among themselves and the answers of everyone directly richer (memoised); Process people from the richest down, pushing each answer to the people directly poorer | local tests only |
+| 852 | [Peak Index in a Mountain Array](../problems/0852-peak-index-in-a-mountain-array/README.md) | Medium | Binary search comparing arr[mid] with arr[mid + 1]: rising means the peak is to the right; Walk up until the next element is smaller | local tests only |
+| 853 | [Car Fleet](../problems/0853-car-fleet/README.md) | Medium | From the car nearest the target backwards: a car forms a new fleet only if it needs more time than the fleet ahead; Left to right over the sorted cars with a stack: a slower car ahead absorbs the faster ones behind it | local tests only |
+| 854 | [K-Similar Strings](../problems/0854-k-similar-strings/README.md) | Hard | BFS over strings: always repair the first position that differs, by swapping in a letter that belongs there; Depth-first search with the same move rule and a best-so-far cut-off | local tests only |
+| 855 | [Exam Room](../problems/0855-exam-room/README.md) | Medium | Keep the occupied seats sorted; to seat someone, scan the gaps (the two ends count in full, inner gaps by half) | local tests only |
+| 856 | [Score of Parentheses](../problems/0856-score-of-parentheses/README.md) | Medium | Stack with one running score per open bracket; a closing bracket folds the inner score into the outer one; Every '()' contributes 2^depth; add these up | local tests only |
+| 857 | [Minimum Cost to Hire K Workers](../problems/0857-minimum-cost-to-hire-k-workers/README.md) | Hard | Sort by wage/quality; for each ratio as the pay rate keep the k smallest qualities seen so far in a max-heap; For every worker as the one who sets the rate, pick the k - 1 cheapest eligible others | local tests only |
+| 858 | [Mirror Reflection](../problems/0858-mirror-reflection/README.md) | Medium | Divide p and q by their gcd; the parities of the reduced values name the receptor; Unfold the room upwards: find the first multiple of q that is a multiple of p | local tests only |
+| 859 | [Buddy Strings](../problems/0859-buddy-strings/README.md) | Easy | Equal strings need a repeated letter; otherwise exactly two mismatches that mirror each other | local tests only |
+| 860 | [Lemonade Change](../problems/0860-lemonade-change/README.md) | Easy | Count the 5 and 10 bills; for a 20 give 10 + 5 when possible, otherwise three 5s | local tests only |

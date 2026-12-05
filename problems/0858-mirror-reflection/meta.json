@@ -1,0 +1,48 @@
+{
+  "id": 858,
+  "slug": "mirror-reflection",
+  "title": "Mirror Reflection",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "geometry",
+    "number-theory",
+    "least-common-multiple",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "unfold-the-reflections",
+    "least-common-multiple",
+    "parity-case-analysis"
+  ],
+  "signature": {
+    "name": "mirrorReflection",
+    "params": [
+      {
+        "name": "p",
+        "type": "integer"
+      },
+      {
+        "name": "q",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reduce_and_check_parity",
+      "name": "Divide p and q by their gcd; the parities of the reduced values name the receptor",
+      "time": "O(log p)",
+      "space": "O(1)"
+    },
+    {
+      "file": "extend_until_a_corner",
+      "name": "Unfold the room upwards: find the first multiple of q that is a multiple of p",
+      "time": "O(p)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": 855,
+  "slug": "exam-room",
+  "title": "Exam Room",
+  "difficulty": "Medium",
+  "topics": [
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-occupied-positions",
+    "largest-gap-with-edge-rules",
+    "design"
+  ],
+  "signature": {
+    "classname": "ExamRoom",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "seat",
+        "params": [],
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "name": "leave",
+        "params": [
+          {
+            "type": "integer",
+            "name": "p"
+          }
+        ],
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_seats_scan",
+      "name": "Keep the occupied seats sorted; to seat someone, scan the gaps (the two ends count in full, inner gaps by half)",
+      "time": "seat O(n), leave O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

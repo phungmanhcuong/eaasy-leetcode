@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["()"], "expected": 1},
+    {"name": "example 2", "args": ["(())"], "expected": 2},
+    {"name": "example 3", "args": ["()()"], "expected": 2},
+    {"name": "mixed nesting", "args": ["(()(()))"], "expected": 6},
+    {"name": "three levels", "args": ["((()))"], "expected": 4},
+    {"name": "two pairs inside one", "args": ["(()())"], "expected": 4},
+    {"name": "side by side with nesting", "args": ["()(())"], "expected": 3},
+    {"name": "deep and wide", "args": ["((()())())"], "expected": 10}
+  ]
+}

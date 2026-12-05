@@ -1,0 +1,42 @@
+{
+  "id": 856,
+  "slug": "score-of-parentheses",
+  "title": "Score of Parentheses",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "stack-of-partial-scores",
+    "depth-counting",
+    "nested-structure-evaluation"
+  ],
+  "signature": {
+    "name": "scoreOfParentheses",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_scores",
+      "name": "Stack with one running score per open bracket; a closing bracket folds the inner score into the outer one",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "count_cores_by_depth",
+      "name": "Every '()' contributes 2^depth; add these up",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

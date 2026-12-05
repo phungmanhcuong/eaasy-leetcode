@@ -1,0 +1,39 @@
+{
+  "id": 859,
+  "slug": "buddy-strings",
+  "title": "Buddy Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "mismatch-positions",
+    "exactly-one-swap",
+    "duplicate-letter-check"
+  ],
+  "signature": {
+    "name": "buddyStrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "goal",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_mismatches",
+      "name": "Equal strings need a repeated letter; otherwise exactly two mismatches that mirror each other",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

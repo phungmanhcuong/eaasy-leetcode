@@ -1,0 +1,42 @@
+{
+  "id": 852,
+  "slug": "peak-index-in-a-mountain-array",
+  "title": "Peak Index in a Mountain Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "ternary-search"
+  ],
+  "patterns": [
+    "binary-search-on-slope",
+    "peak-finding",
+    "bitonic-array"
+  ],
+  "signature": {
+    "name": "peakIndexInMountainArray",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_slope",
+      "name": "Binary search comparing arr[mid] with arr[mid + 1]: rising means the peak is to the right",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "linear_scan",
+      "name": "Walk up until the next element is smaller",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

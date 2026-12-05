@@ -1,0 +1,13 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [[10, 20, 5], [70, 50, 30], 2], "expected": 105.0},
+    {"name": "example 2", "args": [[3, 1, 10, 10, 1], [4, 8, 2, 2, 7], 3], "expected": 30.666666666666668},
+    {"name": "one worker", "args": [[1], [1], 1], "expected": 1.0},
+    {"name": "hire one of two", "args": [[2, 2], [4, 6], 1], "expected": 4.0},
+    {"name": "hire both", "args": [[4, 5], [8, 14], 2], "expected": 25.2},
+    {"name": "a low ratio with a huge quality is not always wanted", "args": [[100, 1, 1], [100, 2, 2], 2], "expected": 4.0},
+    {"name": "everyone hired", "args": [[1, 2, 3], [3, 4, 9], 3], "expected": 18.0},
+    {"name": "equal ratios", "args": [[2, 4, 6], [4, 8, 12], 2], "expected": 12.0}
+  ]
+}

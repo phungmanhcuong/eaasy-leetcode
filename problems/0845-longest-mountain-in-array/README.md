@@ -30,9 +30,8 @@ mirror image from the right. The left-pass / right-pass combination again (135 c
 
 **One pass, O(1) memory.** Walk the array: from a start index climb while the values strictly increase (reach
 the peak), then descend while they strictly decrease (reach the foot). If both phases moved, a mountain from
-start to foot was found. Continue **from the foot**: it can be the start of the next mountain. If nothing moved
-(a flat step or the start of a descent with no climb… the descent loop moves in that case), advance by one to
-guarantee progress.
+start to foot was found. Continue **from the foot**: it can be the start of the next mountain. If the pointer did not move at all (a flat
+step), advance by one to guarantee progress.
 
 Each index is passed by the pointer a bounded number of times: O(n).
 

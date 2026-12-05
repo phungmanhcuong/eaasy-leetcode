@@ -1,0 +1,51 @@
+{
+  "id": 853,
+  "slug": "car-fleet",
+  "title": "Car Fleet",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "sorting",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "sort-by-position",
+    "arrival-time-comparison",
+    "monotonic-stack-of-times"
+  ],
+  "signature": {
+    "name": "carFleet",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer"
+      },
+      {
+        "name": "position",
+        "type": "integer[]"
+      },
+      {
+        "name": "speed",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_count_leaders",
+      "name": "From the car nearest the target backwards: a car forms a new fleet only if it needs more time than the fleet ahead",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "stack_of_arrival_times",
+      "name": "Left to right over the sorted cars with a stack: a slower car ahead absorbs the faster ones behind it",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

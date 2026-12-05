@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ab", "ba"], "expected": 1},
+    {"name": "example 2", "args": ["abc", "bca"], "expected": 2},
+    {"name": "repeated letters", "args": ["abac", "baca"], "expected": 2},
+    {"name": "another with repeats", "args": ["aabc", "abca"], "expected": 2},
+    {"name": "one letter", "args": ["a", "a"], "expected": 0},
+    {"name": "already equal", "args": ["abcdef", "abcdef"], "expected": 0},
+    {"name": "fifteen letters", "args": ["abccaacceecdeea", "bcaacceeccdeaae"], "expected": 9},
+    {"name": "ten letters", "args": ["aabbccddee", "cdacbeebad"], "expected": 6},
+    {"name": "two disjoint swaps", "args": ["abcd", "badc"], "expected": 2},
+    {"name": "a cycle of four", "args": ["abcd", "bcda"], "expected": 3}
+  ]
+}

@@ -1,0 +1,27 @@
+class Solution {
+    public boolean lemonadeChange(int[] bills) {
+        int fives = 0;
+        int tens = 0;
+        for (int bill : bills) {
+            if (bill == 5) {
+                fives++;
+            } else if (bill == 10) {
+                if (fives == 0) {
+                    return false;
+                }
+                fives--;
+                tens++;
+            } else { // 20: change of 15
+                if (tens > 0 && fives > 0) {
+                    tens--; // prefer the 10: fives are the more useful bills
+                    fives--;
+                } else if (fives >= 3) {
+                    fives -= 3;
+                } else {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+}

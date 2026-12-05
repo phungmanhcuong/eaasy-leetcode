@@ -1,0 +1,52 @@
+{
+  "id": 857,
+  "slug": "minimum-cost-to-hire-k-workers",
+  "title": "Minimum Cost to Hire K Workers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-by-ratio",
+    "max-heap-keeps-k-smallest",
+    "fix-the-limiting-element"
+  ],
+  "signature": {
+    "name": "mincostToHireWorkers",
+    "params": [
+      {
+        "name": "quality",
+        "type": "integer[]"
+      },
+      {
+        "name": "wage",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ratio_sort_quality_heap",
+      "name": "Sort by wage/quality; for each ratio as the pay rate keep the k smallest qualities seen so far in a max-heap",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "try_each_captain",
+      "name": "For every worker as the one who sets the rate, pick the k - 1 cheapest eligible others",
+      "time": "O(n^2 log n)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

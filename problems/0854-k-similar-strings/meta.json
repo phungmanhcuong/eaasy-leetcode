@@ -1,0 +1,46 @@
+{
+  "id": 854,
+  "slug": "k-similar-strings",
+  "title": "K-Similar Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-over-strings-with-forced-moves",
+    "fix-the-first-mismatch",
+    "minimum-swaps-with-duplicates"
+  ],
+  "signature": {
+    "name": "kSimilarity",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_fix_first_mismatch",
+      "name": "BFS over strings: always repair the first position that differs, by swapping in a letter that belongs there",
+      "time": "exponential in the worst case, strongly pruned",
+      "space": "O(states)"
+    },
+    {
+      "file": "dfs_with_bound",
+      "name": "Depth-first search with the same move rule and a best-so-far cut-off",
+      "time": "exponential, pruned",
+      "space": "O(n)"
+    }
+  ]
+}

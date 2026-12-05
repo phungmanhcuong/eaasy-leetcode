@@ -1,0 +1,48 @@
+{
+  "id": 851,
+  "slug": "loud-and-rich",
+  "title": "Loud and Rich",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "graph",
+    "topological-sort",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "dag-dp-with-memoised-dfs",
+    "topological-propagation",
+    "best-over-all-ancestors"
+  ],
+  "signature": {
+    "name": "loudAndRich",
+    "params": [
+      {
+        "name": "richer",
+        "type": "integer[][]"
+      },
+      {
+        "name": "quiet",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_dfs",
+      "name": "For each person, the quietest among themselves and the answers of everyone directly richer (memoised)",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    },
+    {
+      "file": "topological_propagation",
+      "name": "Process people from the richest down, pushing each answer to the people directly poorer",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    }
+  ]
+}
