@@ -1,0 +1,41 @@
+{
+  "id": 1499,
+  "slug": "max-value-of-equation",
+  "title": "Max Value of Equation",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "rewrite-the-formula",
+    "monotonic-deque-window-max"
+  ],
+  "signature": {
+    "name": "findMaxValueOfEquation",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "deque_of_y_minus_x",
+      "name": "For i < j the value is (y_i - x_i) + (y_j + x_j); keep a deque of earlier points within distance k ordered by y - x, so the best partner is at its front",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

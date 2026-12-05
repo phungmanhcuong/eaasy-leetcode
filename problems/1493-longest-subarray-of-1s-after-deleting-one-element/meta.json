@@ -1,0 +1,34 @@
+{
+  "id": 1493,
+  "slug": "longest-subarray-of-1s-after-deleting-one-element",
+  "title": "Longest Subarray of 1's After Deleting One Element",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-at-most-one-zero"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_one_zero",
+      "name": "Keep the longest window with at most one zero; the answer is its length minus 1 (one element must be deleted)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

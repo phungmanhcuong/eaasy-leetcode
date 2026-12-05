@@ -1,0 +1,33 @@
+{
+  "id": 1491,
+  "slug": "average-salary-excluding-the-minimum-and-maximum-salary",
+  "title": "Average Salary Excluding the Minimum and Maximum Salary",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sum-minus-extremes"
+  ],
+  "signature": {
+    "name": "average",
+    "params": [
+      {
+        "name": "salary",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "drop_min_max",
+      "name": "Add up all salaries, subtract the smallest and the largest, divide by n - 2",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

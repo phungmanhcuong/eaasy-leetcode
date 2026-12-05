@@ -1,0 +1,45 @@
+{
+  "id": 1494,
+  "slug": "parallel-courses-ii",
+  "title": "Parallel Courses II",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "bit-manipulation",
+    "graph",
+    "bitmask",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "bitmask-dp-over-taken-courses",
+    "choose-subsets-of-available"
+  ],
+  "signature": {
+    "name": "minNumberOfSemesters",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "relations"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_dp_subsets",
+      "name": "State = set of courses already taken; each semester take any subset (at most k) of the courses whose prerequisites are done; BFS by semesters",
+      "time": "O(3^n) in the worst case",
+      "space": "O(2^n)"
+    }
+  ]
+}

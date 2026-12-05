@@ -1,0 +1,40 @@
+{
+  "id": 1498,
+  "slug": "number-of-subsequences-that-satisfy-the-given-sum-condition",
+  "title": "Number of Subsequences That Satisfy the Given Sum Condition",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-two-pointers-count-subsets",
+    "powers-of-two-table"
+  ],
+  "signature": {
+    "name": "numSubseq",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_powers",
+      "name": "Sort; for the smallest chosen value nums[i], the largest can be any nums[j] with nums[i] + nums[j] <= target; the values in between are free: 2^(j - i) subsets",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

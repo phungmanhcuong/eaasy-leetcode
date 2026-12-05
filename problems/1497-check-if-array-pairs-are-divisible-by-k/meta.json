@@ -1,0 +1,38 @@
+{
+  "id": 1497,
+  "slug": "check-if-array-pairs-are-divisible-by-k",
+  "title": "Check If Array Pairs Are Divisible by k",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-remainders-and-pair-them"
+  ],
+  "signature": {
+    "name": "canArrange",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_counts",
+      "name": "Count remainders mod k; remainder r must pair with k - r, so their counts must match; remainder 0 needs an even count",
+      "time": "O(n + k)",
+      "space": "O(k)"
+    }
+  ]
+}

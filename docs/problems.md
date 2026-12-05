@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1147 problems solved.
+1155 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1153,3 +1153,11 @@
 | 1487 | [Making File Names Unique](../problems/1487-making-file-names-unique/README.md) | Medium | Map each name to the next suffix number to try; for a taken name, count up from there until name(k) is free, and remember where you stopped | local tests only |
 | 1488 | [Avoid Flood in The City](../problems/1488-avoid-flood-in-the-city/README.md) | Medium | Keep the dry days in a sorted set; when a full lake gets rain again, dry it on the first dry day after its last rain | local tests only |
 | 1489 | [Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](../problems/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/README.md) | Hard | Find the MST weight; an edge is critical if leaving it out makes the MST heavier (or impossible); otherwise it is pseudo-critical if forcing it in keeps the MST weight | local tests only |
+| 1491 | [Average Salary Excluding the Minimum and Maximum Salary](../problems/1491-average-salary-excluding-the-minimum-and-maximum-salary/README.md) | Easy | Add up all salaries, subtract the smallest and the largest, divide by n - 2 | local tests only |
+| 1492 | [The kth Factor of n](../problems/1492-the-kth-factor-of-n/README.md) | Medium | Count small divisors up to the square root; if k is beyond them, count back through the matching large divisors n / d | local tests only |
+| 1493 | [Longest Subarray of 1's After Deleting One Element](../problems/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) | Medium | Keep the longest window with at most one zero; the answer is its length minus 1 (one element must be deleted) | local tests only |
+| 1494 | [Parallel Courses II](../problems/1494-parallel-courses-ii/README.md) | Hard | State = set of courses already taken; each semester take any subset (at most k) of the courses whose prerequisites are done; BFS by semesters | local tests only |
+| 1496 | [Path Crossing](../problems/1496-path-crossing/README.md) | Easy | Walk step by step, storing every visited point in a set; a point seen twice means the path crosses itself | local tests only |
+| 1497 | [Check If Array Pairs Are Divisible by k](../problems/1497-check-if-array-pairs-are-divisible-by-k/README.md) | Medium | Count remainders mod k; remainder r must pair with k - r, so their counts must match; remainder 0 needs an even count | local tests only |
+| 1498 | [Number of Subsequences That Satisfy the Given Sum Condition](../problems/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/README.md) | Medium | Sort; for the smallest chosen value nums[i], the largest can be any nums[j] with nums[i] + nums[j] <= target; the values in between are free: 2^(j - i) subsets | local tests only |
+| 1499 | [Max Value of Equation](../problems/1499-max-value-of-equation/README.md) | Hard | For i < j the value is (y_i - x_i) + (y_j + x_j); keep a deque of earlier points within distance k ordered by y - x, so the best partner is at its front | local tests only |

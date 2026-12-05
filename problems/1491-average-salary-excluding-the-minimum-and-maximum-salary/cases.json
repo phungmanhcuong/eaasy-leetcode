@@ -1,0 +1,9 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [[4000, 3000, 1000, 2000]], "expected": 2500.0},
+    {"name": "example 2", "args": [[1000, 2000, 3000]], "expected": 2000.0},
+    {"name": "not a whole number", "args": [[1000, 2000, 2500, 5000]], "expected": 2250.0},
+    {"name": "uneven average", "args": [[1000, 1001, 1003, 9000]], "expected": 1002.0}
+  ]
+}

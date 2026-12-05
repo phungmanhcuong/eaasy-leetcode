@@ -1,0 +1,38 @@
+{
+  "id": 1492,
+  "slug": "the-kth-factor-of-n",
+  "title": "The kth Factor of n",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "number-theory",
+    "prime-factorization"
+  ],
+  "patterns": [
+    "divisors-up-to-the-square-root"
+  ],
+  "signature": {
+    "name": "kthFactor",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "small_then_large",
+      "name": "Count small divisors up to the square root; if k is beyond them, count back through the matching large divisors n / d",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1496,
+  "slug": "path-crossing",
+  "title": "Path Crossing",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "set-of-visited-points"
+  ],
+  "signature": {
+    "name": "isPathCrossing",
+    "params": [
+      {
+        "name": "path",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "visited_set",
+      "name": "Walk step by step, storing every visited point in a set; a point seen twice means the path crosses itself",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
