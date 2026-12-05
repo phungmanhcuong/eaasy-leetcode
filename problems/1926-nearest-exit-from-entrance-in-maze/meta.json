@@ -1,0 +1,38 @@
+{
+  "id": 1926,
+  "slug": "nearest-exit-from-entrance-in-maze",
+  "title": "Nearest Exit from Entrance in Maze",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-shortest-path-in-a-grid"
+  ],
+  "signature": {
+    "name": "nearestExit",
+    "params": [
+      {
+        "name": "maze",
+        "type": "character[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "entrance"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_to_border",
+      "name": "BFS from the entrance; the first border cell reached (other than the entrance) is the nearest exit",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

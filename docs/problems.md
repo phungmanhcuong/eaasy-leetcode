@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1464 problems solved.
+1476 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1470,3 +1470,15 @@
 | 1909 | [Remove One Element to Make the Array Strictly Increasing](../problems/1909-remove-one-element-to-make-the-array-strictly-increasing/README.md) | Easy | Find the first place where the array stops increasing; removing either of the two numbers there is the only chance; check both | local tests only |
 | 1910 | [Remove All Occurrences of a Substring](../problems/1910-remove-all-occurrences-of-a-substring/README.md) | Medium | Build the result one letter at a time; whenever it ends with `part`, cut that ending off | local tests only |
 | 1911 | [Maximum Alternating Subsequence Sum](../problems/1911-maximum-alternating-subsequence-sum/README.md) | Medium | Keep the best sum of a chosen subsequence whose next number would be added (even) and one whose next would be subtracted (odd); update both for each number | local tests only |
+| 1912 | [Design Movie Rental System](../problems/1912-design-movie-rental-system/README.md) | Hard | Keep, for every movie, the unrented copies sorted by (price, shop), and one sorted set of rented copies by (price, shop, movie); each call moves a copy between them or reads the first five | local tests only |
+| 1913 | [Maximum Product Difference Between Two Pairs](../problems/1913-maximum-product-difference-between-two-pairs/README.md) | Easy | All numbers are positive, so use the two largest for the first product and the two smallest for the second | local tests only |
+| 1914 | [Cyclically Rotating a Grid](../problems/1914-cyclically-rotating-a-grid/README.md) | Medium | Read each layer as a list going around its edge, rotate the list by k mod its length, and write it back | local tests only |
+| 1915 | [Number of Wonderful Substrings](../problems/1915-number-of-wonderful-substrings/README.md) | Medium | A 10-bit mask of letter parities; a substring is wonderful when its two end masks are equal or differ in one bit; count earlier masks of each kind | local tests only |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](../problems/1916-count-ways-to-build-rooms-in-an-ant-colony/README.md) | Hard | Valid orders are the orders of n rooms where every room comes after its parent: n! divided by the size of every subtree | local tests only |
+| 1920 | [Build Array from Permutation](../problems/1920-build-array-from-permutation/README.md) | Easy | Each answer is nums[nums[i]] | local tests only |
+| 1921 | [Eliminate Maximum Number of Monsters](../problems/1921-eliminate-maximum-number-of-monsters/README.md) | Medium | Work out the minute each monster arrives (round up); sort; the weapon fires at minutes 0, 1, 2, ... so the i-th monster is safe only if it arrives after minute i | local tests only |
+| 1922 | [Count Good Numbers](../problems/1922-count-good-numbers/README.md) | Medium | Even positions have 5 choices (even digits) and odd positions 4 (prime digits); the answer is 5^(even positions) * 4^(odd positions) with fast modular power | local tests only |
+| 1923 | [Longest Common Subpath](../problems/1923-longest-common-subpath/README.md) | Hard | If a common subpath of length L exists, one of length L - 1 does too; binary search L, and check a length with rolling hashes of every window in every path | local tests only |
+| 1925 | [Count Square Sum Triples](../problems/1925-count-square-sum-triples/README.md) | Easy | For every pair a, b check whether a^2 + b^2 is a perfect square c^2 with c <= n | local tests only |
+| 1926 | [Nearest Exit from Entrance in Maze](../problems/1926-nearest-exit-from-entrance-in-maze/README.md) | Medium | BFS from the entrance; the first border cell reached (other than the entrance) is the nearest exit | local tests only |
+| 1927 | [Sum Game](../problems/1927-sum-game/README.md) | Medium | If the number of '?' is odd, Alice moves last and wins; otherwise Bob wins exactly when (left sum - right sum) equals 9/2 times (right '?' - left '?') | local tests only |

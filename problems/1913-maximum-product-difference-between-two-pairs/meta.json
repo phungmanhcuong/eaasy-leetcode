@@ -1,0 +1,34 @@
+{
+  "id": 1913,
+  "slug": "maximum-product-difference-between-two-pairs",
+  "title": "Maximum Product Difference Between Two Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "quicksort"
+  ],
+  "patterns": [
+    "two-largest-and-two-smallest"
+  ],
+  "signature": {
+    "name": "maxProductDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_ends",
+      "name": "All numbers are positive, so use the two largest for the first product and the two smallest for the second",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

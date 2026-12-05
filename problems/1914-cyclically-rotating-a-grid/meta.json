@@ -1,0 +1,38 @@
+{
+  "id": 1914,
+  "slug": "cyclically-rotating-a-grid",
+  "title": "Cyclically Rotating a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "peel-layers-rotate-each"
+  ],
+  "signature": {
+    "name": "rotateGrid",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rotate_layers",
+      "name": "Read each layer as a list going around its edge, rotate the list by k mod its length, and write it back",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

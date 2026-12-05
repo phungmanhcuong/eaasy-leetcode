@@ -1,0 +1,98 @@
+{
+  "id": 1912,
+  "slug": "design-movie-rental-system",
+  "title": "Design Movie Rental System",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sorted-sets-per-key",
+    "design"
+  ],
+  "signature": {
+    "classname": "MovieRentingSystem",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        },
+        {
+          "name": "entries",
+          "type": "integer[][]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "movie"
+          }
+        ],
+        "name": "search",
+        "return": {
+          "type": "list<integer>"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "shop"
+          },
+          {
+            "type": "integer",
+            "name": "movie"
+          }
+        ],
+        "name": "rent",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "shop"
+          },
+          {
+            "type": "integer",
+            "name": "movie"
+          }
+        ],
+        "name": "drop",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "report",
+        "return": {
+          "type": "list<list<integer>>"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "sorted_sets",
+      "name": "Keep, for every movie, the unrented copies sorted by (price, shop), and one sorted set of rented copies by (price, shop, movie); each call moves a copy between them or reads the first five",
+      "time": "O(log n) per rent or drop, O(5) per query read",
+      "space": "O(n)"
+    }
+  ]
+}

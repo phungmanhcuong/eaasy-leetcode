@@ -1,0 +1,35 @@
+{
+  "id": 1927,
+  "slug": "sum-game",
+  "title": "Sum Game",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "greedy",
+    "game-theory"
+  ],
+  "patterns": [
+    "game-balance-argument"
+  ],
+  "signature": {
+    "name": "sumGame",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_rule",
+      "name": "If the number of '?' is odd, Alice moves last and wins; otherwise Bob wins exactly when (left sum - right sum) equals 9/2 times (right '?' - left '?')",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

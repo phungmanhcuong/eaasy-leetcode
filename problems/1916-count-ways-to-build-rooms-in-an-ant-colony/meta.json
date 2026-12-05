@@ -1,0 +1,41 @@
+{
+  "id": 1916,
+  "slug": "count-ways-to-build-rooms-in-an-ant-colony",
+  "title": "Count Ways to Build Rooms in an Ant Colony",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "graph",
+    "topological-sort",
+    "combinatorics",
+    "dp-on-trees",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "count-interleavings-on-a-tree"
+  ],
+  "signature": {
+    "name": "waysToBuildRooms",
+    "params": [
+      {
+        "name": "prevRoom",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "factorial_over_sizes",
+      "name": "Valid orders are the orders of n rooms where every room comes after its parent: n! divided by the size of every subtree",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

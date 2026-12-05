@@ -1,0 +1,38 @@
+{
+  "id": 1921,
+  "slug": "eliminate-maximum-number-of-monsters",
+  "title": "Eliminate Maximum Number of Monsters",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-deadline"
+  ],
+  "signature": {
+    "name": "eliminateMaximum",
+    "params": [
+      {
+        "name": "dist",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "speed"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "arrival_order",
+      "name": "Work out the minute each monster arrives (round up); sort; the weapon fires at minutes 0, 1, 2, ... so the i-th monster is safe only if it arrives after minute i",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

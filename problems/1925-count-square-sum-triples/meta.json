@@ -1,0 +1,33 @@
+{
+  "id": 1925,
+  "slug": "count-square-sum-triples",
+  "title": "Count Square Sum Triples",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "check-every-pair"
+  ],
+  "signature": {
+    "name": "countTriples",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_pairs",
+      "name": "For every pair a, b check whether a^2 + b^2 is a perfect square c^2 with c <= n",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

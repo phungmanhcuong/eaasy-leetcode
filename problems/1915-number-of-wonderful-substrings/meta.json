@@ -1,0 +1,36 @@
+{
+  "id": 1915,
+  "slug": "number-of-wonderful-substrings",
+  "title": "Number of Wonderful Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-parity-bitmask",
+    "allow-one-odd-bit"
+  ],
+  "signature": {
+    "name": "wonderfulSubstrings",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_mask_counts",
+      "name": "A 10-bit mask of letter parities; a substring is wonderful when its two end masks are equal or differ in one bit; count earlier masks of each kind",
+      "time": "O(10 * n)",
+      "space": "O(1024)"
+    }
+  ]
+}

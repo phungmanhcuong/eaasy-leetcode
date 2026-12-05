@@ -1,0 +1,33 @@
+{
+  "id": 1920,
+  "slug": "build-array-from-permutation",
+  "title": "Build Array from Permutation",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "index-into-itself"
+  ],
+  "signature": {
+    "name": "buildArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lookup_twice",
+      "name": "Each answer is nums[nums[i]]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

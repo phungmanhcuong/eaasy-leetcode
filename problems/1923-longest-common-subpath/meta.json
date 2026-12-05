@@ -1,0 +1,43 @@
+{
+  "id": 1923,
+  "slug": "longest-common-subpath",
+  "title": "Longest Common Subpath",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "rolling-hash",
+    "suffix-array",
+    "hash-function",
+    "suffix-automaton",
+    "suffix-tree"
+  ],
+  "patterns": [
+    "binary-search-on-length",
+    "rolling-hash"
+  ],
+  "signature": {
+    "name": "longestCommonSubpath",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "paths"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_with_hashes",
+      "name": "If a common subpath of length L exists, one of length L - 1 does too; binary search L, and check a length with rolling hashes of every window in every path",
+      "time": "O(total length * log(min length))",
+      "space": "O(total length)"
+    }
+  ]
+}
