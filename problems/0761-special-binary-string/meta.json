@@ -1,0 +1,36 @@
+{
+  "id": 761,
+  "slug": "special-binary-string",
+  "title": "Special Binary String",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "divide-and-conquer",
+    "sorting"
+  ],
+  "patterns": [
+    "recursive-decomposition",
+    "balanced-parentheses-view",
+    "sort-substructures-descending"
+  ],
+  "signature": {
+    "name": "makeLargestSpecial",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_recurse_sort",
+      "name": "Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

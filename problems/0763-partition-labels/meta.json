@@ -1,0 +1,43 @@
+{
+  "id": 763,
+  "slug": "partition-labels",
+  "title": "Partition Labels",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-extend-to-last-occurrence",
+    "interval-merging-per-letter",
+    "partition-into-independent-parts"
+  ],
+  "signature": {
+    "name": "partitionLabels",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_occurrence_greedy",
+      "name": "Scan while extending the current part to the last occurrence of every letter seen; cut when the scan reaches that end",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "merge_letter_intervals",
+      "name": "One interval [first, last] per letter; merge overlapping intervals",
+      "time": "O(n + 26 log 26)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ababcbacadefegdehijhklij"], "expected": [9, 7, 8]},
+    {"name": "example 2", "args": ["eccbbbbdec"], "expected": [10]},
+    {"name": "one letter", "args": ["a"], "expected": [1]},
+    {"name": "all different", "args": ["abc"], "expected": [1, 1, 1]},
+    {"name": "all equal", "args": ["aaa"], "expected": [3]},
+    {"name": "a single letter at the end", "args": ["abac"], "expected": [3, 1]},
+    {"name": "a single letter at the start", "args": ["caedbdedda"], "expected": [1, 9]},
+    {"name": "chained overlaps", "args": ["abcabdcd"], "expected": [8]},
+    {"name": "two equal blocks", "args": ["abab" ], "expected": [4]},
+    {"name": "separate blocks", "args": ["aabbcc"], "expected": [2, 2, 2]}
+  ]
+}

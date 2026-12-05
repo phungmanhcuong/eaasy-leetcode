@@ -1,0 +1,41 @@
+{
+  "id": 754,
+  "slug": "reach-a-number",
+  "title": "Reach a Number",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "math-parity-argument",
+    "triangular-numbers",
+    "flip-one-step"
+  ],
+  "signature": {
+    "name": "reachNumber",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_until_parity_matches",
+      "name": "Add steps until the sum reaches the target and the excess is even",
+      "time": "O(sqrt(target))",
+      "space": "O(1)"
+    },
+    {
+      "file": "closed_form_start",
+      "name": "Jump to the first k with k(k+1)/2 >= target by a square root, then fix the parity in at most two more steps",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

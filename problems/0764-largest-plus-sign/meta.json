@@ -1,0 +1,46 @@
+{
+  "id": 764,
+  "slug": "largest-plus-sign",
+  "title": "Largest Plus Sign",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "grid-dp-four-directions",
+    "run-lengths-of-ones",
+    "minimum-of-arms"
+  ],
+  "signature": {
+    "name": "orderOfLargestPlusSign",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "mines",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_direction_runs",
+      "name": "For every cell compute the run of ones in each of the four directions; the plus order is the minimum",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "expand_from_each_cell",
+      "name": "From every cell grow the plus one layer at a time",
+      "time": "O(n^3)",
+      "space": "O(n^2)",
+      "judge": "slow"
+    }
+  ]
+}

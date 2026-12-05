@@ -1,0 +1,41 @@
+{
+  "id": 766,
+  "slug": "toeplitz-matrix",
+  "title": "Toeplitz Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "matrix-diagonals",
+    "compare-with-upper-left-neighbour",
+    "group-by-row-minus-column"
+  ],
+  "signature": {
+    "name": "isToeplitzMatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_upper_left",
+      "name": "Every cell must equal its upper-left neighbour",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "group_by_diagonal",
+      "name": "Remember one value per diagonal, keyed by row - column",
+      "time": "O(m * n)",
+      "space": "O(m + n)"
+    }
+  ]
+}

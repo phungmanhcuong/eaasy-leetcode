@@ -2,7 +2,7 @@
 
 # Problems by number
 
-571 problems solved.
+581 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -577,3 +577,13 @@
 | 748 | [Shortest Completing Word](../problems/0748-shortest-completing-word/README.md) | Easy | Count the plate's letters; keep the first shortest word whose counts cover them; Stable sort of the words by length; return the first one that covers the plate | local tests only |
 | 749 | [Contain Virus](../problems/0749-contain-virus/README.md) | Hard | Each round: find the regions, wall off the one that threatens the most cells, let the others spread | local tests only |
 | 752 | [Open the Lock](../problems/0752-open-the-lock/README.md) | Medium | Breadth-first search over the 10,000 lock states, never entering a deadend; Search from both ends, always expanding the smaller frontier | local tests only |
+| 753 | [Cracking the Safe](../problems/0753-cracking-the-safe/README.md) | Hard | Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords; Greedy: append the largest digit that produces an unseen password | local tests only |
+| 754 | [Reach a Number](../problems/0754-reach-a-number/README.md) | Medium | Add steps until the sum reaches the target and the excess is even; Jump to the first k with k(k+1)/2 >= target by a square root, then fix the parity in at most two more steps | local tests only |
+| 756 | [Pyramid Transition Matrix](../problems/0756-pyramid-transition-matrix/README.md) | Medium | Build the next row letter by letter and recurse; remember rows already solved; Level by level, compute the set of all rows that can stand on any row of the level below | local tests only |
+| 757 | [Set Intersection Size At Least Two](../problems/0757-set-intersection-size-at-least-two/README.md) | Hard | Sort by right end (ties: larger left first); add the largest points of an interval only when it lacks them | local tests only |
+| 761 | [Special Binary String](../problems/0761-special-binary-string/README.md) | Hard | Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order | local tests only |
+| 762 | [Prime Number of Set Bits in Binary Representation](../problems/0762-prime-number-of-set-bits-in-binary-representation/README.md) | Easy | Count the set bits of each number and test membership in the small set of primes; The same with the primes packed into one integer used as a lookup table | local tests only |
+| 763 | [Partition Labels](../problems/0763-partition-labels/README.md) | Medium | Scan while extending the current part to the last occurrence of every letter seen; cut when the scan reaches that end; One interval [first, last] per letter; merge overlapping intervals | local tests only |
+| 764 | [Largest Plus Sign](../problems/0764-largest-plus-sign/README.md) | Medium | For every cell compute the run of ones in each of the four directions; the plus order is the minimum; From every cell grow the plus one layer at a time | local tests only |
+| 765 | [Couples Holding Hands](../problems/0765-couples-holding-hands/README.md) | Hard | For each pair of seats, swap the partner of the first person into the second seat if needed; Union the two couples found on each sofa; the answer is couples minus components | local tests only |
+| 766 | [Toeplitz Matrix](../problems/0766-toeplitz-matrix/README.md) | Easy | Every cell must equal its upper-left neighbour; Remember one value per diagonal, keyed by row - column | local tests only |

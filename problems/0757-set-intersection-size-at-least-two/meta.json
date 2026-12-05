@@ -1,0 +1,36 @@
+{
+  "id": 757,
+  "slug": "set-intersection-size-at-least-two",
+  "title": "Set Intersection Size At Least Two",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "interval-greedy-by-right-end",
+    "keep-the-two-largest-chosen-points",
+    "hitting-set-for-intervals"
+  ],
+  "signature": {
+    "name": "intersectionSizeTwo",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_two_largest",
+      "name": "Sort by right end (ties: larger left first); add the largest points of an interval only when it lacks them",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

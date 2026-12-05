@@ -1,0 +1,44 @@
+{
+  "id": 765,
+  "slug": "couples-holding-hands",
+  "title": "Couples Holding Hands",
+  "difficulty": "Hard",
+  "topics": [
+    "greedy",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "greedy-fix-each-seat-pair",
+    "union-find-cycle-count",
+    "permutation-cycles"
+  ],
+  "signature": {
+    "name": "minSwapsCouples",
+    "params": [
+      {
+        "name": "row",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_fix_left_to_right",
+      "name": "For each pair of seats, swap the partner of the first person into the second seat if needed",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "union_find_couples",
+      "name": "Union the two couples found on each sofa; the answer is couples minus components",
+      "time": "O(n * alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 756,
+  "slug": "pyramid-transition-matrix",
+  "title": "Pyramid Transition Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "backtracking-row-by-row",
+    "memoize-failed-states",
+    "enumerate-next-level"
+  ],
+  "signature": {
+    "name": "pyramidTransition",
+    "params": [
+      {
+        "name": "bottom",
+        "type": "string"
+      },
+      {
+        "name": "allowed",
+        "type": "list<string>"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_with_row_memo",
+      "name": "Build the next row letter by letter and recurse; remember rows already solved",
+      "time": "exponential in the row length, small alphabet",
+      "space": "O(states)"
+    },
+    {
+      "file": "all_rows_level_by_level",
+      "name": "Level by level, compute the set of all rows that can stand on any row of the level below",
+      "time": "O(levels * rows * branching)",
+      "space": "O(6^length)"
+    }
+  ]
+}

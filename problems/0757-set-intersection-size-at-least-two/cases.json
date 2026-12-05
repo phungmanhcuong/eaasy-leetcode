@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 3], [3, 7], [8, 9]]], "expected": 5},
+    {"name": "example 2", "args": [[[1, 3], [1, 4], [2, 5], [3, 5]]], "expected": 3},
+    {"name": "example 3", "args": [[[1, 2], [2, 3], [2, 4], [4, 5]]], "expected": 5},
+    {"name": "one interval", "args": [[[1, 2]]], "expected": 2},
+    {"name": "chain sharing end points", "args": [[[1, 3], [3, 7], [5, 7], [7, 8]]], "expected": 5},
+    {"name": "ten intervals", "args": [[[2, 10], [3, 7], [3, 15], [4, 11], [6, 12], [6, 16], [7, 8], [7, 11], [7, 15], [11, 12]]], "expected": 5},
+    {"name": "nested", "args": [[[1, 10], [2, 3]]], "expected": 2},
+    {"name": "equal right ends", "args": [[[1, 5], [4, 5], [3, 5]]], "expected": 2},
+    {"name": "identical intervals", "args": [[[2, 6], [2, 6], [2, 6]]], "expected": 2},
+    {"name": "one shared point is not enough", "args": [[[1, 4], [4, 7]]], "expected": 3}
+  ]
+}

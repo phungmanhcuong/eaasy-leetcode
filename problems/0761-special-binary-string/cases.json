@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "11011000"
+      ],
+      "expected": "11100100"
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "10"
+      ],
+      "expected": "10"
+    },
+    {
+      "name": "one nested block",
+      "args": [
+        "1100"
+      ],
+      "expected": "1100"
+    },
+    {
+      "name": "equal blocks",
+      "args": [
+        "1010"
+      ],
+      "expected": "1010"
+    },
+    {
+      "name": "swap two top-level blocks",
+      "args": [
+        "101100"
+      ],
+      "expected": "110010"
+    },
+    {
+      "name": "reorder inside, then outside",
+      "args": [
+        "101101011000"
+      ],
+      "expected": "111001010010"
+    },
+    {
+      "name": "already the largest",
+      "args": [
+        "111000"
+      ],
+      "expected": "111000"
+    },
+    {
+      "name": "three blocks",
+      "args": [
+        "101101001100"
+      ],
+      "expected": "110100110010"
+    },
+    {
+      "name": "nested reordering",
+      "args": [
+        "11010110011000"
+      ],
+      "expected": "11100110010100"
+    }
+  ]
+}

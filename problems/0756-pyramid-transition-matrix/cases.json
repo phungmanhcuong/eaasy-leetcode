@@ -1,0 +1,141 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        "BCD",
+        [
+          "BCC",
+          "CDE",
+          "CEA",
+          "FFF"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "AAAA",
+        [
+          "AAB",
+          "AAC",
+          "BCD",
+          "BBE",
+          "DEF"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "two blocks, allowed",
+      "args": [
+        "AB",
+        [
+          "ABC"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "order of the base pair matters",
+      "args": [
+        "AB",
+        [
+          "BAC"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "three blocks",
+      "args": [
+        "ABC",
+        [
+          "ABD",
+          "BCE",
+          "DEF"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "the second level cannot be topped",
+      "args": [
+        "ABC",
+        [
+          "ABD",
+          "BCE"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "one letter only",
+      "args": [
+        "AAA",
+        [
+          "AAA"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "the first choice fails, another one works",
+      "args": [
+        "ABC",
+        [
+          "ABD",
+          "ABE",
+          "BCF",
+          "EFA"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "neighbouring choices must fit together",
+      "args": [
+        "ABCD",
+        [
+          "ABE",
+          "BCF",
+          "CDG",
+          "EFA",
+          "FGB",
+          "ABC"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "a four-block base that works",
+      "args": [
+        "ABCD",
+        [
+          "ABE",
+          "BCF",
+          "CDG",
+          "EFA",
+          "FGB"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "two sub-pyramids exist but disagree on the shared block",
+      "args": [
+        "ABCD",
+        [
+          "ABE",
+          "BCA",
+          "BCF",
+          "CDD",
+          "EAB",
+          "FDC"
+        ]
+      ],
+      "expected": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [6, 10], "expected": 4},
+    {"name": "example 2", "args": [10, 15], "expected": 5},
+    {"name": "one has one set bit: not prime", "args": [1, 1], "expected": 0},
+    {"name": "one and two", "args": [1, 2], "expected": 0},
+    {"name": "three has two set bits", "args": [3, 3], "expected": 1},
+    {"name": "a wider range", "args": [842, 888], "expected": 23},
+    {"name": "near the upper limit", "args": [990000, 1000000], "expected": 3754},
+    {"name": "powers of two have one set bit", "args": [1024, 1024], "expected": 0},
+    {"name": "1 to 100", "args": [1, 100], "expected": 65}
+  ]
+}

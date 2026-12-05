@@ -1,0 +1,46 @@
+{
+  "id": 762,
+  "slug": "prime-number-of-set-bits-in-binary-representation",
+  "title": "Prime Number of Set Bits in Binary Representation",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "primality-test"
+  ],
+  "patterns": [
+    "popcount",
+    "small-prime-table",
+    "bitmask-as-a-set"
+  ],
+  "signature": {
+    "name": "countPrimeSetBits",
+    "params": [
+      {
+        "name": "left",
+        "type": "integer"
+      },
+      {
+        "name": "right",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "popcount_in_prime_set",
+      "name": "Count the set bits of each number and test membership in the small set of primes",
+      "time": "O(right - left)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prime_bitmask",
+      "name": "The same with the primes packed into one integer used as a lookup table",
+      "time": "O(right - left)",
+      "space": "O(1)"
+    }
+  ]
+}

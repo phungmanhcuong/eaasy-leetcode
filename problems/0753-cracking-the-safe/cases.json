@@ -1,0 +1,16 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [1, 2], "expected": "10"},
+    {"name": "example 2", "args": [2, 2], "expected": "01100"},
+    {"name": "one digit, one symbol", "args": [1, 1], "expected": "0"},
+    {"name": "two digits, three symbols", "args": [2, 3], "expected": "0221120100"},
+    {"name": "three digits, two symbols", "args": [3, 2], "expected": "0011101000"},
+    {"name": "three digits, three symbols", "args": [3, 3], "expected": ""},
+    {"name": "one digit, ten symbols", "args": [1, 10], "expected": "0123456789"},
+    {"name": "several digits, one symbol", "args": [4, 1], "expected": "0000"},
+    {"name": "three digits, ten symbols", "args": [3, 10], "expected": ""},
+    {"name": "twelve binary digits (4096 passwords)", "args": [12, 2], "expected": ""},
+    {"name": "four digits, eight symbols (4096 passwords)", "args": [4, 8], "expected": ""}
+  ]
+}
