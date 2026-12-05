@@ -1,0 +1,38 @@
+{
+  "id": 1792,
+  "slug": "maximum-average-pass-ratio",
+  "title": "Maximum Average Pass Ratio",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-biggest-gain-with-a-heap"
+  ],
+  "signature": {
+    "name": "maxAverageRatio",
+    "params": [
+      {
+        "name": "classes",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "extraStudents"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heap_by_gain",
+      "name": "Each extra student goes to the class whose pass ratio would rise the most, (p + 1) / (t + 1) - p / t; a max-heap keeps that class on top",
+      "time": "O((n + extra) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

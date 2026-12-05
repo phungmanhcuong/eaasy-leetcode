@@ -1,0 +1,41 @@
+{
+  "id": 1786,
+  "slug": "number-of-restricted-paths-from-first-to-last-node",
+  "title": "Number of Restricted Paths From First to Last Node",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "heap-priority-queue",
+    "shortest-path",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dijkstra-then-dp-in-distance-order"
+  ],
+  "signature": {
+    "name": "countRestrictedPaths",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_then_count",
+      "name": "Dijkstra from node n gives every node's distance to n; count paths that always move to a node strictly closer to n, processing nodes from closest to farthest",
+      "time": "O(E log n)",
+      "space": "O(n + E)"
+    }
+  ]
+}

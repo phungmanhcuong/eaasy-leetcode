@@ -1,0 +1,38 @@
+{
+  "id": 1790,
+  "slug": "check-if-one-string-swap-can-make-strings-equal",
+  "title": "Check if One String Swap Can Make Strings Equal",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "find-the-differing-positions"
+  ],
+  "signature": {
+    "name": "areAlmostEqual",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "s2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_differences",
+      "name": "List the positions where the strings differ; the answer is yes for 0 differences, or for exactly 2 that are each other's letters swapped",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

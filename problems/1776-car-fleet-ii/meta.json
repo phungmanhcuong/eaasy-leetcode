@@ -1,0 +1,36 @@
+{
+  "id": 1776,
+  "slug": "car-fleet-ii",
+  "title": "Car Fleet II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "stack",
+    "heap-priority-queue",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-of-cars-ahead"
+  ],
+  "signature": {
+    "name": "getCollisionTimes",
+    "params": [
+      {
+        "name": "cars",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_from_the_right",
+      "name": "Go from the last car backwards with a stack of cars ahead; drop a car ahead if we are not faster, or if it merges with another car before we could reach it; the top left is the car we hit",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

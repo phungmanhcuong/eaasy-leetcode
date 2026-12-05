@@ -1,0 +1,40 @@
+{
+  "id": 1779,
+  "slug": "find-nearest-point-that-has-the-same-x-or-y-coordinate",
+  "title": "Find Nearest Point That Has the Same X or Y Coordinate",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-for-the-best-valid-item"
+  ],
+  "signature": {
+    "name": "nearestValidPoint",
+    "params": [
+      {
+        "name": "x",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      },
+      {
+        "type": "integer[][]",
+        "name": "points"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_points",
+      "name": "Keep points that share x or y; track the smallest Manhattan distance, the lowest index on ties",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

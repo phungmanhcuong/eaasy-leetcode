@@ -1,0 +1,47 @@
+{
+  "id": 1782,
+  "slug": "count-pairs-of-nodes",
+  "title": "Count Pairs Of Nodes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "binary-search",
+    "graph",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "sorted-degrees-two-pointers",
+    "fix-shared-edges"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "degrees_then_fix",
+      "name": "Count pairs with deg(a) + deg(b) > q using sorted degrees and two pointers; then fix pairs joined by several edges, whose real count is deg(a) + deg(b) - shared",
+      "time": "O(q * (n + E) + n log n)",
+      "space": "O(n + E)"
+    }
+  ]
+}

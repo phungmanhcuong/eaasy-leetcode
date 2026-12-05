@@ -1,0 +1,32 @@
+{
+  "id": 1780,
+  "slug": "check-if-number-is-a-sum-of-powers-of-three",
+  "title": "Check if Number is a Sum of Powers of Three",
+  "difficulty": "Medium",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "base-3-digits"
+  ],
+  "signature": {
+    "name": "checkPowersOfThree",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "base_three",
+      "name": "Write n in base 3; it is a sum of distinct powers of three exactly when every digit is 0 or 1",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

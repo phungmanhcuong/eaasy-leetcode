@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1362 problems solved.
+1374 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1368,3 +1368,15 @@
 | 1773 | [Count Items Matching a Rule](../problems/1773-count-items-matching-a-rule/README.md) | Easy | Turn the rule key into a column index (type, color, name) and count items with that value | local tests only |
 | 1774 | [Closest Dessert Cost](../problems/1774-closest-dessert-cost/README.md) | Medium | For each base, try 0, 1 or 2 of every topping (3^m combinations); keep the cost closest to the target, the lower one on ties | local tests only |
 | 1775 | [Equal Sum Arrays With Minimum Number of Operations](../problems/1775-equal-sum-arrays-with-minimum-number-of-operations/README.md) | Medium | Let the array with the bigger sum come down and the other go up; each number can close the gap by at most (its value - 1) or (6 - its value); use the biggest possible changes first | local tests only |
+| 1776 | [Car Fleet II](../problems/1776-car-fleet-ii/README.md) | Hard | Go from the last car backwards with a stack of cars ahead; drop a car ahead if we are not faster, or if it merges with another car before we could reach it; the top left is the car we hit | local tests only |
+| 1779 | [Find Nearest Point That Has the Same X or Y Coordinate](../problems/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate/README.md) | Easy | Keep points that share x or y; track the smallest Manhattan distance, the lowest index on ties | local tests only |
+| 1780 | [Check if Number is a Sum of Powers of Three](../problems/1780-check-if-number-is-a-sum-of-powers-of-three/README.md) | Medium | Write n in base 3; it is a sum of distinct powers of three exactly when every digit is 0 or 1 | local tests only |
+| 1781 | [Sum of Beauty of All Substrings](../problems/1781-sum-of-beauty-of-all-substrings/README.md) | Medium | For each start, extend the substring one letter at a time keeping letter counts; add (most common count - least common count) each time | local tests only |
+| 1782 | [Count Pairs Of Nodes](../problems/1782-count-pairs-of-nodes/README.md) | Hard | Count pairs with deg(a) + deg(b) > q using sorted degrees and two pointers; then fix pairs joined by several edges, whose real count is deg(a) + deg(b) - shared | local tests only |
+| 1784 | [Check if Binary String Has at Most One Segment of Ones](../problems/1784-check-if-binary-string-has-at-most-one-segment-of-ones/README.md) | Easy | The string starts with '1'; there is a second block of ones exactly when '01' appears somewhere | local tests only |
+| 1785 | [Minimum Elements to Add to Form a Given Sum](../problems/1785-minimum-elements-to-add-to-form-a-given-sum/README.md) | Medium | The gap is |goal - sum|; each added number closes at most `limit` of it, so the answer is the gap divided by limit, rounded up | local tests only |
+| 1786 | [Number of Restricted Paths From First to Last Node](../problems/1786-number-of-restricted-paths-from-first-to-last-node/README.md) | Medium | Dijkstra from node n gives every node's distance to n; count paths that always move to a node strictly closer to n, processing nodes from closest to farthest | local tests only |
+| 1787 | [Make the XOR of All Segments Equal to Zero](../problems/1787-make-the-xor-of-all-segments-equal-to-zero/README.md) | Hard | All windows of size k have XOR 0 exactly when positions i and i + k always hold equal values; so choose one value per group (index mod k) with total XOR 0; DP over groups and XOR so far | local tests only |
+| 1790 | [Check if One String Swap Can Make Strings Equal](../problems/1790-check-if-one-string-swap-can-make-strings-equal/README.md) | Easy | List the positions where the strings differ; the answer is yes for 0 differences, or for exactly 2 that are each other's letters swapped | local tests only |
+| 1791 | [Find Center of Star Graph](../problems/1791-find-center-of-star-graph/README.md) | Easy | The centre is on every edge, so it is the node the first two edges share | local tests only |
+| 1792 | [Maximum Average Pass Ratio](../problems/1792-maximum-average-pass-ratio/README.md) | Medium | Each extra student goes to the class whose pass ratio would rise the most, (p + 1) / (t + 1) - p / t; a max-heap keeps that class on top | local tests only |

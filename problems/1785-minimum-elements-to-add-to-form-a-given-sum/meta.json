@@ -1,0 +1,41 @@
+{
+  "id": 1785,
+  "slug": "minimum-elements-to-add-to-form-a-given-sum",
+  "title": "Minimum Elements to Add to Form a Given Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "ceiling-division"
+  ],
+  "signature": {
+    "name": "minElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      },
+      {
+        "type": "integer",
+        "name": "goal"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ceil_gap",
+      "name": "The gap is |goal - sum|; each added number closes at most `limit` of it, so the answer is the gap divided by limit, rounded up",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

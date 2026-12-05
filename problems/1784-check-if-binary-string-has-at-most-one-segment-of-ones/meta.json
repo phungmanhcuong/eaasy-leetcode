@@ -1,0 +1,32 @@
+{
+  "id": 1784,
+  "slug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+  "title": "Check if Binary String Has at Most One Segment of Ones",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "look-for-a-pattern"
+  ],
+  "signature": {
+    "name": "checkOnesSegment",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "no_zero_then_one",
+      "name": "The string starts with '1'; there is a second block of ones exactly when '01' appears somewhere",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

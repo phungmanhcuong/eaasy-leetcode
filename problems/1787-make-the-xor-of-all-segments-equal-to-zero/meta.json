@@ -1,0 +1,41 @@
+{
+  "id": 1787,
+  "slug": "make-the-xor-of-all-segments-equal-to-zero",
+  "title": "Make the XOR of All Segments Equal to Zero",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming",
+    "bit-manipulation",
+    "counting"
+  ],
+  "patterns": [
+    "positions-with-the-same-index-mod-k",
+    "dp-over-xor-values"
+  ],
+  "signature": {
+    "name": "minChanges",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_by_mod",
+      "name": "All windows of size k have XOR 0 exactly when positions i and i + k always hold equal values; so choose one value per group (index mod k) with total XOR 0; DP over groups and XOR so far",
+      "time": "O(k * 1024 * group size)",
+      "space": "O(1024)"
+    }
+  ]
+}

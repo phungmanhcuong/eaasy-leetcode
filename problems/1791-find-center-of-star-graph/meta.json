@@ -1,0 +1,32 @@
+{
+  "id": 1791,
+  "slug": "find-center-of-star-graph",
+  "title": "Find Center of Star Graph",
+  "difficulty": "Easy",
+  "topics": [
+    "graph"
+  ],
+  "patterns": [
+    "shared-endpoint"
+  ],
+  "signature": {
+    "name": "findCenter",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shared_node",
+      "name": "The centre is on every edge, so it is the node the first two edges share",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
