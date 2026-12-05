@@ -1,0 +1,41 @@
+{
+  "id": 1192,
+  "slug": "critical-connections-in-a-network",
+  "title": "Critical Connections in a Network",
+  "difficulty": "Hard",
+  "topics": [
+    "depth-first-search",
+    "graph",
+    "biconnected-component",
+    "bridge-graph"
+  ],
+  "patterns": [
+    "bridges-by-low-link",
+    "dfs-discovery-times",
+    "tarjan"
+  ],
+  "signature": {
+    "name": "criticalConnections",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "list<list<integer>>",
+        "name": "connections"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "low_link_iterative",
+      "name": "DFS with discovery times and low-links (explicit stack): a tree edge (p, u) is a bridge iff low[u] > disc[p]",
+      "time": "O(n + e)",
+      "space": "O(n + e)"
+    }
+  ]
+}

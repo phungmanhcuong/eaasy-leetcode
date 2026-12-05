@@ -1,0 +1,42 @@
+{
+  "id": 1190,
+  "slug": "reverse-substrings-between-each-pair-of-parentheses",
+  "title": "Reverse Substrings Between Each Pair of Parentheses",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "stack-of-partial-strings",
+    "matching-bracket-jumps",
+    "reverse-direction-walk"
+  ],
+  "signature": {
+    "name": "reverseParentheses",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_buffers",
+      "name": "Stack of string buffers: on ')' reverse the current buffer and append it to the one below",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "bracket_wormholes",
+      "name": "Pair up the brackets; walk the string, and at every bracket jump to its partner and reverse direction",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 1187,
+  "slug": "make-array-strictly-increasing",
+  "title": "Make Array Strictly Increasing",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "sorting",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "dp-over-last-value",
+    "keep-or-replace-with-the-smallest-larger",
+    "binary-search-in-sorted-candidates"
+  ],
+  "signature": {
+    "name": "makeArrayIncreasing",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_last_value_to_operations",
+      "name": "DP mapping each possible last value to the fewest operations; for the next element either keep it or replace it by the smallest candidate above the last value",
+      "time": "O(n * m * log m) worst case",
+      "space": "O(m)"
+    }
+  ]
+}

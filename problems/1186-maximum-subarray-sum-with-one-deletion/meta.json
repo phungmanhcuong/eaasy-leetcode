@@ -1,0 +1,41 @@
+{
+  "id": 1186,
+  "slug": "maximum-subarray-sum-with-one-deletion",
+  "title": "Maximum Subarray Sum with One Deletion",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane-with-two-states",
+    "one-deletion-allowed",
+    "prefix-and-suffix-best"
+  ],
+  "signature": {
+    "name": "maximumSum",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_state_kadane",
+      "name": "Kadane with two states: best subarray ending here with no deletion, and with exactly one deletion",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "best_ending_and_starting",
+      "name": "Best subarray ending at i and best starting at i; deleting position i joins the two neighbours",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4], 0, 1], "expected": 1},
+    {"name": "example 2", "args": [[1, 2, 3, 4], 0, 2], "expected": 3},
+    {"name": "example 3: counter-clockwise is shorter", "args": [[1, 2, 3, 4], 0, 3], "expected": 4},
+    {"name": "same stop", "args": [[5, 6, 7], 1, 1], "expected": 0},
+    {"name": "start after destination", "args": [[1, 2, 3, 4], 3, 0], "expected": 4},
+    {"name": "one stop", "args": [[9], 0, 0], "expected": 0},
+    {"name": "two stops", "args": [[3, 8], 0, 1], "expected": 3},
+    {"name": "start after destination, clockwise shorter", "args": [[7, 10, 1, 12, 11, 14, 5, 0], 7, 2], "expected": 17},
+    {"name": "zero-length segments", "args": [[0, 0, 5], 0, 2], "expected": 0}
+  ]
+}

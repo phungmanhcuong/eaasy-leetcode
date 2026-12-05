@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          -2,
+          0,
+          3
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          -2,
+          -2,
+          3
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 3: all negative",
+      "args": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "name": "one element",
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "one negative element cannot be deleted",
+      "args": [
+        [
+          -7
+        ]
+      ],
+      "expected": -7
+    },
+    {
+      "name": "all positive: no deletion",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "name": "delete the dip",
+      "args": [
+        [
+          8,
+          -1,
+          6,
+          -7,
+          -4,
+          5,
+          -4,
+          7,
+          -6
+        ]
+      ],
+      "expected": 17
+    },
+    {
+      "name": "two negatives in a row",
+      "args": [
+        [
+          5,
+          -3,
+          -4,
+          5
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "name": "delete at the start of the best part",
+      "args": [
+        [
+          -50,
+          4,
+          5
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "delete a small positive never helps",
+      "args": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "bridge over a large negative",
+      "args": [
+        [
+          10,
+          -100,
+          10
+        ]
+      ],
+      "expected": 20
+    }
+  ]
+}

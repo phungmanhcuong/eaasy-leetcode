@@ -2,7 +2,7 @@
 
 # Problems by number
 
-920 problems solved.
+929 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -926,3 +926,12 @@
 | 1175 | [Prime Arrangements](../problems/1175-prime-arrangements/README.md) | Easy | Count the primes up to n; the primes can be arranged among the prime indices and the others among the rest: p! * (n - p)! | local tests only |
 | 1177 | [Can Make Palindrome from Substring](../problems/1177-can-make-palindrome-from-substring/README.md) | Medium | Prefix XOR masks of letter parities; a substring needs (number of letters with odd count) / 2 replacements | local tests only |
 | 1178 | [Number of Valid Words for Each Puzzle](../problems/1178-number-of-valid-words-for-each-puzzle/README.md) | Hard | Count the words by their letter set; for each puzzle enumerate the subsets of its letters that contain the first letter | local tests only |
+| 1184 | [Distance Between Bus Stops](../problems/1184-distance-between-bus-stops/README.md) | Easy | Sum the clockwise stretch between the two stops; the other direction is the total minus that | local tests only |
+| 1185 | [Day of the Week](../problems/1185-day-of-the-week/README.md) | Easy | Count the days since 1 January 1971 (a Friday) and take the remainder modulo 7; Zeller's congruence: a closed formula for the weekday | local tests only |
+| 1186 | [Maximum Subarray Sum with One Deletion](../problems/1186-maximum-subarray-sum-with-one-deletion/README.md) | Medium | Kadane with two states: best subarray ending here with no deletion, and with exactly one deletion; Best subarray ending at i and best starting at i; deleting position i joins the two neighbours | local tests only |
+| 1187 | [Make Array Strictly Increasing](../problems/1187-make-array-strictly-increasing/README.md) | Hard | DP mapping each possible last value to the fewest operations; for the next element either keep it or replace it by the smallest candidate above the last value | local tests only |
+| 1189 | [Maximum Number of Balloons](../problems/1189-maximum-number-of-balloons/README.md) | Easy | Count the letters; the number of words is limited by the scarcest letter relative to its need | local tests only |
+| 1190 | [Reverse Substrings Between Each Pair of Parentheses](../problems/1190-reverse-substrings-between-each-pair-of-parentheses/README.md) | Medium | Stack of string buffers: on ')' reverse the current buffer and append it to the one below; Pair up the brackets; walk the string, and at every bracket jump to its partner and reverse direction | local tests only |
+| 1191 | [K-Concatenation Maximum Sum](../problems/1191-k-concatenation-maximum-sum/README.md) | Medium | Best subarray of two copies; if the array sum is positive, add it for each of the remaining k - 2 copies; max(best inside one copy, best suffix + best prefix + (k - 2) * max(total, 0)) | local tests only |
+| 1192 | [Critical Connections in a Network](../problems/1192-critical-connections-in-a-network/README.md) | Hard | DFS with discovery times and low-links (explicit stack): a tree edge (p, u) is a bridge iff low[u] > disc[p] | local tests only |
+| 1200 | [Minimum Absolute Difference](../problems/1200-minimum-absolute-difference/README.md) | Easy | Sort; the minimum difference is between neighbours; collect every neighbouring pair that attains it | local tests only |

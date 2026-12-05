@@ -1,0 +1,14 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [4, [[0, 1], [1, 2], [2, 0], [1, 3]]], "expected": [[1, 3]]},
+    {"name": "example 2", "args": [2, [[0, 1]]], "expected": [[0, 1]]},
+    {"name": "a cycle has no bridge", "args": [3, [[0, 1], [1, 2], [2, 0]]], "expected": []},
+    {"name": "a path: every edge is a bridge", "args": [4, [[0, 1], [1, 2], [2, 3]]], "expected": [[0, 1], [1, 2], [2, 3]]},
+    {"name": "two cycles joined by a bridge", "args": [6, [[0, 1], [1, 2], [2, 0], [2, 3], [3, 4], [4, 5], [5, 3]]], "expected": [[2, 3]]},
+    {"name": "a star", "args": [4, [[0, 1], [0, 2], [0, 3]]], "expected": [[0, 1], [0, 2], [0, 3]]},
+    {"name": "two cycles sharing a vertex", "args": [5, [[0, 1], [1, 2], [2, 0], [2, 3], [3, 4], [4, 2]]], "expected": []},
+    {"name": "a tail on a cycle", "args": [5, [[1, 2], [2, 3], [3, 1], [3, 4], [4, 0]]], "expected": [[3, 4], [4, 0]]},
+    {"name": "a chord protects the edges inside", "args": [5, [[0, 1], [1, 2], [2, 3], [3, 4], [1, 3]]], "expected": [[0, 1], [3, 4]]}
+  ]
+}

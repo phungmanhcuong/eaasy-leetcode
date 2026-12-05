@@ -1,0 +1,41 @@
+{
+  "id": 1184,
+  "slug": "distance-between-bus-stops",
+  "title": "Distance Between Bus Stops",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "circular-distance",
+    "one-direction-or-the-other"
+  ],
+  "signature": {
+    "name": "distanceBetweenBusStops",
+    "params": [
+      {
+        "name": "distance",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      },
+      {
+        "type": "integer",
+        "name": "destination"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "clockwise_or_total_minus",
+      "name": "Sum the clockwise stretch between the two stops; the other direction is the total minus that",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 1185,
+  "slug": "day-of-the-week",
+  "title": "Day of the Week",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "days-since-a-reference-date",
+    "leap-year-rule",
+    "zeller-congruence"
+  ],
+  "signature": {
+    "name": "dayOfTheWeek",
+    "params": [
+      {
+        "name": "day",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "month"
+      },
+      {
+        "type": "integer",
+        "name": "year"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_days_from_reference",
+      "name": "Count the days since 1 January 1971 (a Friday) and take the remainder modulo 7",
+      "time": "O(years)",
+      "space": "O(1)"
+    },
+    {
+      "file": "zeller_congruence",
+      "name": "Zeller's congruence: a closed formula for the weekday",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

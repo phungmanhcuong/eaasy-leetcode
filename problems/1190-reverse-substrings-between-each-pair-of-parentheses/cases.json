@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["(abcd)"], "expected": "dcba"},
+    {"name": "example 2", "args": ["(u(love)i)"], "expected": "iloveu"},
+    {"name": "example 3", "args": ["(ed(et(oc))el)"], "expected": "leetcode"},
+    {"name": "no brackets", "args": ["abc"], "expected": "abc"},
+    {"name": "empty brackets", "args": ["a()b"], "expected": "ab"},
+    {"name": "double reversal restores", "args": ["((ab))"], "expected": "ab"},
+    {"name": "two groups side by side", "args": ["(ab)(cd)"], "expected": "badc"},
+    {"name": "letters around a group", "args": ["a(bcdefghijkl(mno)p)q"], "expected": "apmnolkjihgfedcbq"},
+    {"name": "empty string", "args": [""], "expected": ""},
+    {"name": "nested three deep", "args": ["(a(b(c)d)e)"], "expected": "ebcda"}
+  ]
+}

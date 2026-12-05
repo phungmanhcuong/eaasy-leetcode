@@ -1,0 +1,35 @@
+{
+  "id": 1189,
+  "slug": "maximum-number-of-balloons",
+  "title": "Maximum Number of Balloons",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "letter-counts-divided-by-requirement",
+    "bottleneck-resource"
+  ],
+  "signature": {
+    "name": "maxNumberOfBalloons",
+    "params": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_divide",
+      "name": "Count the letters; the number of words is limited by the scarcest letter relative to its need",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1191,
+  "slug": "k-concatenation-maximum-sum",
+  "title": "K-Concatenation Maximum Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane-on-two-copies",
+    "whole-array-sum-times-middle-copies",
+    "periodic-array"
+  ],
+  "signature": {
+    "name": "kConcatenationMaxSum",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_copies_plus_middle",
+      "name": "Best subarray of two copies; if the array sum is positive, add it for each of the remaining k - 2 copies",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_suffix_decomposition",
+      "name": "max(best inside one copy, best suffix + best prefix + (k - 2) * max(total, 0))",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
