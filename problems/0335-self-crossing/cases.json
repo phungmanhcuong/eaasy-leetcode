@@ -1,0 +1,214 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "example 2, spiralling outwards",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "a square closes on its start",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "spiralling inwards",
+      "args": [
+        [
+          3,
+          3,
+          4,
+          2,
+          2
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "the fifth segment meets the first",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "the sixth segment crosses the first",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "inwards without touching",
+      "args": [
+        [
+          3,
+          3,
+          3,
+          2,
+          1,
+          1
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "three moves cannot cross",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "one move",
+      "args": [
+        [
+          1
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "out, then in, no crossing",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          10,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "name": "out, then in, crossing at the end",
+      "args": [
+        [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          10,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "fourth segment ends on the first",
+      "args": [
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "large rectangle then a touch",
+      "args": [
+        [
+          2,
+          2,
+          3,
+          2,
+          2
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "name": "fourth segment stops short",
+      "args": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "expected": false
+    }
+  ]
+}

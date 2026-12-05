@@ -1,0 +1,43 @@
+{
+  "id": 331,
+  "slug": "verify-preorder-serialization-of-a-binary-tree",
+  "title": "Verify Preorder Serialization of a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-serialization",
+    "slot-counting",
+    "stack-reduction"
+  ],
+  "signature": {
+    "name": "isValidSerialization",
+    "params": [
+      {
+        "name": "preorder",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_slots",
+      "name": "Count open slots: a node fills one and a non-null node opens two",
+      "time": "O(n)",
+      "space": "O(1) besides the split"
+    },
+    {
+      "file": "stack_reduce",
+      "name": "Stack: replace 'node, #, #' by '#' until one '#' is left",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

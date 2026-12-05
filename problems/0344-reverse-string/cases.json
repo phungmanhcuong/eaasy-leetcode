@@ -1,0 +1,13 @@
+{
+  "result": "arg:0",
+  "cases": [
+    {"name": "example 1", "args": [["h", "e", "l", "l", "o"]], "expected": ["o", "l", "l", "e", "h"]},
+    {"name": "example 2", "args": [["H", "a", "n", "n", "a", "h"]], "expected": ["h", "a", "n", "n", "a", "H"]},
+    {"name": "one character", "args": [["a"]], "expected": ["a"]},
+    {"name": "two characters", "args": [["a", "b"]], "expected": ["b", "a"]},
+    {"name": "three characters: the middle stays", "args": [["a", "b", "c"]], "expected": ["c", "b", "a"]},
+    {"name": "all equal", "args": [["z", "z", "z"]], "expected": ["z", "z", "z"]},
+    {"name": "digits and punctuation", "args": [["1", "2", "!", " "]], "expected": [" ", "!", "2", "1"]},
+    {"name": "even length", "args": [["a", "b", "c", "d"]], "expected": ["d", "c", "b", "a"]}
+  ]
+}

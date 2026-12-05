@@ -1,0 +1,44 @@
+{
+  "id": 337,
+  "slug": "house-robber-iii",
+  "title": "House Robber III",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "tree-dp",
+    "postorder-two-states",
+    "take-or-skip"
+  ],
+  "signature": {
+    "name": "rob",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rob_skip_pair",
+      "name": "Postorder returning two values per node: best with the node robbed, best with it skipped",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "memo_grandchildren",
+      "name": "Recursion over 'rob this node and its grandchildren, or its children', with a memo",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

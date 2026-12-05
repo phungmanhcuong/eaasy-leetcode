@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["9,3,4,#,#,1,#,#,2,#,6,#,#"], "expected": true},
+    {"name": "example 2, a child is missing", "args": ["1,#"], "expected": false},
+    {"name": "example 3, a node after the tree is complete", "args": ["9,#,#,1"], "expected": false},
+    {"name": "the empty tree", "args": ["#"], "expected": true},
+    {"name": "a single node", "args": ["1,#,#"], "expected": true},
+    {"name": "null first, then a node", "args": ["#,1"], "expected": false},
+    {"name": "a node without its nulls", "args": ["1"], "expected": false},
+    {"name": "one null too many", "args": ["1,#,#,#"], "expected": false},
+    {"name": "complete in the middle, more follows", "args": ["9,3,4,#,#,1,#,#,#,2,#,6,#,#"], "expected": false},
+    {"name": "values with several digits", "args": ["10,#,#"], "expected": true},
+    {"name": "left chain", "args": ["1,2,#,#,#"], "expected": true},
+    {"name": "two nulls", "args": ["#,#"], "expected": false},
+    {"name": "right chain", "args": ["1,#,2,#,3,#,#"], "expected": true},
+    {"name": "three nulls", "args": ["#,#,#"], "expected": false}
+  ]
+}

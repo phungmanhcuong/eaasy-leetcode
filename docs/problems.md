@@ -2,7 +2,7 @@
 
 # Problems by number
 
-259 problems solved.
+269 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -265,3 +265,13 @@
 | 328 | [Odd Even Linked List](../problems/0328-odd-even-linked-list/README.md) | Medium | Thread the odd-position nodes and the even-position nodes into two chains, then join them | local tests only |
 | 329 | [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) | Hard | Depth-first search with a memo: longest path starting at each cell; Peel the cells in layers (Kahn): the number of layers is the answer | local tests only |
 | 330 | [Patching Array](../problems/0330-patching-array/README.md) | Hard | Keep the smallest sum that cannot be formed; extend it with the next number or patch with it | local tests only |
+| 331 | [Verify Preorder Serialization of a Binary Tree](../problems/0331-verify-preorder-serialization-of-a-binary-tree/README.md) | Medium | Count open slots: a node fills one and a non-null node opens two; Stack: replace 'node, #, #' by '#' until one '#' is left | local tests only |
+| 332 | [Reconstruct Itinerary](../problems/0332-reconstruct-itinerary/README.md) | Hard | Hierholzer: follow the smallest unused ticket; add an airport when it has no tickets left; reverse; The same with an explicit stack | local tests only |
+| 334 | [Increasing Triplet Subsequence](../problems/0334-increasing-triplet-subsequence/README.md) | Medium | Keep the smallest first value and the smallest second value seen so far; For each middle element: a smaller value before and a larger value after | local tests only |
+| 335 | [Self Crossing](../problems/0335-self-crossing/README.md) | Hard | A new segment can only cross the 3rd, 4th or 5th segment before it: check three patterns | local tests only |
+| 336 | [Palindrome Pairs](../problems/0336-palindrome-pairs/README.md) | Hard | For each word and each cut: one side is a palindrome and the reverse of the other side is a word; Check every ordered pair | local tests only |
+| 337 | [House Robber III](../problems/0337-house-robber-iii/README.md) | Medium | Postorder returning two values per node: best with the node robbed, best with it skipped; Recursion over 'rob this node and its grandchildren, or its children', with a memo | local tests only |
+| 338 | [Counting Bits](../problems/0338-counting-bits/README.md) | Easy | bits(i) = bits(i >> 1) + (i & 1); bits(i) = bits(i & (i - 1)) + 1 | local tests only |
+| 342 | [Power of Four](../problems/0342-power-of-four/README.md) | Easy | A power of two whose single bit is at an even position; Divide by 4 while the remainder is zero | local tests only |
+| 343 | [Integer Break](../problems/0343-integer-break/README.md) | Medium | Use as many 3s as possible; fix a remainder of 1 by using 2 + 2; DP: best product for every number, trying every first part | local tests only |
+| 344 | [Reverse String](../problems/0344-reverse-string/README.md) | Easy | Swap the two ends and move inwards; Recursion: swap the ends, then reverse the inside | local tests only |

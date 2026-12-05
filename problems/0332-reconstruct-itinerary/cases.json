@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["MUC", "LHR"], ["JFK", "MUC"], ["SFO", "SJC"], ["LHR", "SFO"]]], "expected": ["JFK", "MUC", "LHR", "SFO", "SJC"]},
+    {"name": "example 2", "args": [[["JFK", "SFO"], ["JFK", "ATL"], ["SFO", "ATL"], ["ATL", "JFK"], ["ATL", "SFO"]]], "expected": ["JFK", "ATL", "JFK", "SFO", "ATL", "SFO"]},
+    {"name": "the smallest next airport is a dead end", "args": [[["JFK", "KUL"], ["JFK", "NRT"], ["NRT", "JFK"]]], "expected": ["JFK", "NRT", "JFK", "KUL"]},
+    {"name": "one ticket", "args": [[["JFK", "AAA"]]], "expected": ["JFK", "AAA"]},
+    {"name": "the same ticket twice", "args": [[["JFK", "AAA"], ["AAA", "JFK"], ["JFK", "AAA"]]], "expected": ["JFK", "AAA", "JFK", "AAA"]},
+    {"name": "longer, with repeated tickets", "args": [[["EZE", "AXA"], ["TIA", "ANU"], ["ANU", "JFK"], ["JFK", "ANU"], ["ANU", "EZE"], ["TIA", "ANU"], ["AXA", "TIA"], ["TIA", "JFK"], ["ANU", "TIA"], ["JFK", "TIA"]]], "expected": ["JFK", "ANU", "EZE", "AXA", "TIA", "ANU", "JFK", "TIA", "ANU", "TIA", "JFK"]},
+    {"name": "a round trip", "args": [[["JFK", "BBB"], ["BBB", "JFK"]]], "expected": ["JFK", "BBB", "JFK"]},
+    {"name": "two loops from the start", "args": [[["JFK", "AAA"], ["AAA", "JFK"], ["JFK", "BBB"], ["BBB", "JFK"]]], "expected": ["JFK", "AAA", "JFK", "BBB", "JFK"]},
+    {"name": "a chain", "args": [[["JFK", "A"], ["A", "B"], ["B", "C"]]], "expected": ["JFK", "A", "B", "C"]},
+    {"name": "loop that must be taken before the exit", "args": [[["JFK", "AAA"], ["AAA", "BBB"], ["BBB", "AAA"], ["AAA", "ZZZ"]]], "expected": ["JFK", "AAA", "BBB", "AAA", "ZZZ"]}
+  ]
+}

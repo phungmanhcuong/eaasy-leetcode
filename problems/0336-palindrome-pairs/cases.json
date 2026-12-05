@@ -1,0 +1,17 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["abcd", "dcba", "lls", "s", "sssll"]], "expected": [[0, 1], [1, 0], [3, 2], [2, 4]]},
+    {"name": "example 2", "args": [["bat", "tab", "cat"]], "expected": [[0, 1], [1, 0]]},
+    {"name": "example 3, the empty word", "args": [["a", ""]], "expected": [[0, 1], [1, 0]]},
+    {"name": "one word", "args": [["a"]], "expected": []},
+    {"name": "no pair", "args": [["a", "b"]], "expected": []},
+    {"name": "one word is a prefix of the other", "args": [["a", "aa"]], "expected": [[0, 1], [1, 0]]},
+    {"name": "empty word with a palindrome and a non-palindrome", "args": [["", "aba", "abc"]], "expected": [[0, 1], [1, 0]]},
+    {"name": "shorter partner on either side", "args": [["ab", "ba", "a"]], "expected": [[0, 1], [1, 0], [0, 2], [2, 1]]},
+    {"name": "a palindrome does not pair with itself", "args": [["aba", "xyz"]], "expected": []},
+    {"name": "palindromic remainder in the middle", "args": [["abcc", "ba"]], "expected": [[0, 1]]},
+    {"name": "remainder at the front", "args": [["ccab", "ba"]], "expected": [[1, 0]]},
+    {"name": "three words that all combine", "args": [["a", "aa", "aaa"]], "expected": [[0, 1], [1, 0], [0, 2], [2, 0], [1, 2], [2, 1]]}
+  ]
+}

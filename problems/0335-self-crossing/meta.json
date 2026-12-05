@@ -1,0 +1,36 @@
+{
+  "id": 335,
+  "slug": "self-crossing",
+  "title": "Self Crossing",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "geometry-case-analysis",
+    "spiral-invariant",
+    "fixed-window-of-recent-segments"
+  ],
+  "signature": {
+    "name": "isSelfCrossing",
+    "params": [
+      {
+        "name": "distance",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_cases",
+      "name": "A new segment can only cross the 3rd, 4th or 5th segment before it: check three patterns",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

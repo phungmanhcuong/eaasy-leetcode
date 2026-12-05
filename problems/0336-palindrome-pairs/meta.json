@@ -1,0 +1,46 @@
+{
+  "id": 336,
+  "slug": "palindrome-pairs",
+  "title": "Palindrome Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "trie",
+    "hash-function"
+  ],
+  "patterns": [
+    "hash-map-lookup",
+    "split-into-prefix-suffix",
+    "palindrome-check",
+    "reverse-lookup"
+  ],
+  "signature": {
+    "name": "palindromePairs",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_split",
+      "name": "For each word and each cut: one side is a palindrome and the reverse of the other side is a word",
+      "time": "O(n * k^2)",
+      "space": "O(n * k)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Check every ordered pair",
+      "time": "O(n^2 * k)",
+      "space": "O(k)",
+      "judge": "slow"
+    }
+  ]
+}

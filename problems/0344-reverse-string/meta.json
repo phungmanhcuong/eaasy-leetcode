@@ -1,0 +1,43 @@
+{
+  "id": 344,
+  "slug": "reverse-string",
+  "title": "Reverse String",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-converging",
+    "in-place-swap"
+  ],
+  "signature": {
+    "name": "reverseString",
+    "params": [
+      {
+        "name": "s",
+        "type": "character[]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Swap the two ends and move inwards",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursion",
+      "name": "Recursion: swap the ends, then reverse the inside",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    }
+  ]
+}

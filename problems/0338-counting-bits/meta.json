@@ -1,0 +1,41 @@
+{
+  "id": 338,
+  "slug": "counting-bits",
+  "title": "Counting Bits",
+  "difficulty": "Easy",
+  "topics": [
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-dp",
+    "reuse-smaller-answer",
+    "lowest-set-bit"
+  ],
+  "signature": {
+    "name": "countBits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_shift",
+      "name": "bits(i) = bits(i >> 1) + (i & 1)",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "dp_clear_lowest",
+      "name": "bits(i) = bits(i & (i - 1)) + 1",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

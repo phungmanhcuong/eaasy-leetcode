@@ -1,0 +1,49 @@
+{
+  "id": 332,
+  "slug": "reconstruct-itinerary",
+  "title": "Reconstruct Itinerary",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "depth-first-search",
+    "graph",
+    "sorting",
+    "heap-priority-queue",
+    "eulerian-circuit",
+    "eulerian-path",
+    "semi-eulerian-graph"
+  ],
+  "patterns": [
+    "eulerian-path",
+    "hierholzer",
+    "dfs-postorder",
+    "lexicographic-greedy"
+  ],
+  "signature": {
+    "name": "findItinerary",
+    "params": [
+      {
+        "name": "tickets",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hierholzer_recursive",
+      "name": "Hierholzer: follow the smallest unused ticket; add an airport when it has no tickets left; reverse",
+      "time": "O(E log E)",
+      "space": "O(E)"
+    },
+    {
+      "file": "hierholzer_iterative",
+      "name": "The same with an explicit stack",
+      "time": "O(E log E)",
+      "space": "O(E)"
+    }
+  ]
+}

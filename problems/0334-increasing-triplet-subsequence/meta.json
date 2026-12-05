@@ -1,0 +1,42 @@
+{
+  "id": 334,
+  "slug": "increasing-triplet-subsequence",
+  "title": "Increasing Triplet Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "longest-increasing-subsequence"
+  ],
+  "patterns": [
+    "greedy-smallest-tails",
+    "longest-increasing-subsequence",
+    "prefix-min-suffix-max"
+  ],
+  "signature": {
+    "name": "increasingTriplet",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_smallest",
+      "name": "Keep the smallest first value and the smallest second value seen so far",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_min_suffix_max",
+      "name": "For each middle element: a smaller value before and a larger value after",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

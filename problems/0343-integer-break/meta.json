@@ -1,0 +1,41 @@
+{
+  "id": 343,
+  "slug": "integer-break",
+  "title": "Integer Break",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "math-optimization",
+    "linear-dp",
+    "break-into-threes"
+  ],
+  "signature": {
+    "name": "integerBreak",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "threes",
+      "name": "Use as many 3s as possible; fix a remainder of 1 by using 2 + 2",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp",
+      "name": "DP: best product for every number, trying every first part",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}
