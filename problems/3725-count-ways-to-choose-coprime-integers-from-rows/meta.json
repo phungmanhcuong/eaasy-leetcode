@@ -1,0 +1,37 @@
+{
+  "id": 3725,
+  "slug": "count-ways-to-choose-coprime-integers-from-rows",
+  "title": "Count Ways to Choose Coprime Integers from Rows",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "matrix",
+    "combinatorics",
+    "number-theory"
+  ],
+  "patterns": [
+    "dp-over-gcd"
+  ],
+  "signature": {
+    "name": "countCoprime",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_counts",
+      "name": "Go row by row keeping, for each possible gcd so far, how many ways reach it; picking a number from the next row moves that count to gcd(old, number); the answer is the count for gcd 1",
+      "time": "O(m * n * V)",
+      "space": "O(V)"
+    }
+  ]
+}

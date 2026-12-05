@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2817 problems solved.
+2825 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2823,3 +2823,11 @@
 | 3713 | [Longest Balanced Substring I](../problems/3713-longest-balanced-substring-i/README.md) | Medium | From each start, grow the substring keeping letter counts, the number of different letters and the largest count; it is balanced when largest count * different letters equals its length | local tests only |
 | 3714 | [Longest Balanced Substring II](../problems/3714-longest-balanced-substring-ii/README.md) | Medium | With only a, b and c, a balanced substring uses one, two or three letters: one letter is the longest run; for two letters, inside stretches without the third letter, equal counts mean the same prefix difference; for all three, the same pair of prefix differences; the first index of each difference gives the longest stretch | local tests only |
 | 3715 | [Sum of Perfect Square Ancestors](../problems/3715-sum-of-perfect-square-ancestors/README.md) | Hard | Two numbers multiply to a perfect square exactly when they have the same square-free part (the product of primes appearing an odd number of times); walk the tree keeping counts of square-free parts on the root path, and add the count matching each node's part | local tests only |
+| 3718 | [Smallest Missing Multiple of K](../problems/3718-smallest-missing-multiple-of-k/README.md) | Easy | Put the numbers in a set and try k, 2k, 3k, ... until one is missing (at most n + 1 tries) | local tests only |
+| 3719 | [Longest Balanced Subarray I](../problems/3719-longest-balanced-subarray-i/README.md) | Medium | From each start, grow the subarray keeping the sets of different even and different odd values; it is balanced when both sets have the same size | local tests only |
+| 3720 | [Lexicographically Smallest Permutation Greater Than Target](../problems/3720-lexicographically-smallest-permutation-greater-than-target/README.md) | Medium | The answer copies target as long as possible, then puts the smallest available letter bigger than target's letter, then the remaining letters in sorted order; try the longest copied prefix first and move left until one works | local tests only |
+| 3721 | [Longest Balanced Subarray II](../problems/3721-longest-balanced-subarray-ii/README.md) | Hard | For a fixed right end r, let f(l) = (different odd values) - (different even values) in [l, r]; adding nums[r] changes f by 1 on the starts after its previous copy; neighbouring starts differ by at most 1, so a segment tree with range add and min/max can find the leftmost start with f = 0 | local tests only |
+| 3722 | [Lexicographically Smallest String After Reverse](../problems/3722-lexicographically-smallest-string-after-reverse/README.md) | Medium | Try reversing every prefix and every suffix (2n choices) and keep the smallest resulting string | local tests only |
+| 3723 | [Maximize Sum of Squares of Digits](../problems/3723-maximize-sum-of-squares-of-digits/README.md) | Medium | Squares grow faster than the digits, so packing the sum into as many 9s as possible gives the biggest sum of squares; write the 9s first, then the leftover digit, then zeros (the biggest number among the best); impossible if the sum is more than 9 per digit | local tests only |
+| 3724 | [Minimum Operations to Transform Array](../problems/3724-minimum-operations-to-transform-array/README.md) | Medium | Each number moves to its target at cost |a - b|; one extra operation copies some number to the end, and the copy can be taken at any moment of that number's walk, so the extra cost is 0 if the last target lies between a_i and b_i, else the distance to the nearer end; take the best i | local tests only |
+| 3725 | [Count Ways to Choose Coprime Integers from Rows](../problems/3725-count-ways-to-choose-coprime-integers-from-rows/README.md) | Hard | Go row by row keeping, for each possible gcd so far, how many ways reach it; picking a number from the next row moves that count to gcd(old, number); the answer is the count for gcd 1 | local tests only |

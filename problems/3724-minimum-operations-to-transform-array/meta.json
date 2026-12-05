@@ -1,0 +1,37 @@
+{
+  "id": 3724,
+  "slug": "minimum-operations-to-transform-array",
+  "title": "Minimum Operations to Transform Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-plus-one-choice"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "copy_on_the_way",
+      "name": "Each number moves to its target at cost |a - b|; one extra operation copies some number to the end, and the copy can be taken at any moment of that number's walk, so the extra cost is 0 if the last target lies between a_i and b_i, else the distance to the nearer end; take the best i",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

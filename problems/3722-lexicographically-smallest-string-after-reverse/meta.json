@@ -1,0 +1,34 @@
+{
+  "id": 3722,
+  "slug": "lexicographically-smallest-string-after-reverse",
+  "title": "Lexicographically Smallest String After Reverse",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "binary-search",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-choice"
+  ],
+  "signature": {
+    "name": "lexSmallest",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_all_reversals",
+      "name": "Try reversing every prefix and every suffix (2n choices) and keep the smallest resulting string",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

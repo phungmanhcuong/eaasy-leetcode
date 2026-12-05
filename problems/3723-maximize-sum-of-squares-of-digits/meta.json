@@ -1,0 +1,37 @@
+{
+  "id": 3723,
+  "slug": "maximize-sum-of-squares-of-digits",
+  "title": "Maximize Sum of Squares of Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-digits"
+  ],
+  "signature": {
+    "name": "maxSumOfSquares",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "sum"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nines_first",
+      "name": "Squares grow faster than the digits, so packing the sum into as many 9s as possible gives the biggest sum of squares; write the 9s first, then the leftover digit, then zeros (the biggest number among the best); impossible if the sum is more than 9 per digit",
+      "time": "O(num)",
+      "space": "O(num)"
+    }
+  ]
+}

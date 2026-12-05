@@ -1,0 +1,40 @@
+{
+  "id": 3720,
+  "slug": "lexicographically-smallest-permutation-greater-than-target",
+  "title": "Lexicographically Smallest Permutation Greater Than Target",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "next-greater-arrangement"
+  ],
+  "signature": {
+    "name": "lexGreaterPermutation",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_shared_prefix",
+      "name": "The answer copies target as long as possible, then puts the smallest available letter bigger than target's letter, then the remaining letters in sorted order; try the longest copied prefix first and move left until one works",
+      "time": "O(26 * n)",
+      "space": "O(26 * n)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 3721,
+  "slug": "longest-balanced-subarray-ii",
+  "title": "Longest Balanced Subarray II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "segment-tree",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "segment-tree-leftmost-zero"
+  ],
+  "signature": {
+    "name": "longestBalanced",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "leftmost_zero",
+      "name": "For a fixed right end r, let f(l) = (different odd values) - (different even values) in [l, r]; adding nums[r] changes f by 1 on the starts after its previous copy; neighbouring starts differ by at most 1, so a segment tree with range add and min/max can find the leftmost start with f = 0",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
