@@ -1,0 +1,49 @@
+{
+  "id": 233,
+  "slug": "number-of-digit-one",
+  "title": "Number of Digit One",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "recursion"
+  ],
+  "patterns": [
+    "digit-dp",
+    "counting-by-position",
+    "math"
+  ],
+  "signature": {
+    "name": "countDigitOne",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "by_position",
+      "name": "Count, for each decimal place, how often it shows a 1",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "digit_dp",
+      "name": "Digit DP: walk the digits with a 'still tight' flag",
+      "time": "O(log^2 n)",
+      "space": "O(log^2 n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Count the ones of every number",
+      "time": "O(n log n)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

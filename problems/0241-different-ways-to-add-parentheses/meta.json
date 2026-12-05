@@ -1,0 +1,46 @@
+{
+  "id": 241,
+  "slug": "different-ways-to-add-parentheses",
+  "title": "Different Ways to Add Parentheses",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "recursion",
+    "memoization",
+    "bracket-sequences"
+  ],
+  "patterns": [
+    "divide-and-conquer",
+    "interval-dp",
+    "memoized-recursion",
+    "catalan-numbers"
+  ],
+  "signature": {
+    "name": "diffWaysToCompute",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_at_operator",
+      "name": "Recursion: every operator as the last one applied, with memo",
+      "time": "O(Catalan(k) * k) for k operators",
+      "space": "O(Catalan(k))"
+    },
+    {
+      "file": "interval_dp",
+      "name": "Bottom-up over ranges of numbers",
+      "time": "O(Catalan(k) * k)",
+      "space": "O(Catalan(k))"
+    }
+  ]
+}

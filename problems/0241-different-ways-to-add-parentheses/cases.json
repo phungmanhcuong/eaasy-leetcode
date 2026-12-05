@@ -1,0 +1,16 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["2-1-1"], "expected": [0, 2]},
+    {"name": "example 2", "args": ["2*3-4*5"], "expected": [-34, -14, -10, -10, 10]},
+    {"name": "single number", "args": ["7"], "expected": [7]},
+    {"name": "two-digit number alone", "args": ["42"], "expected": [42]},
+    {"name": "one operator", "args": ["3+4"], "expected": [7]},
+    {"name": "multi-digit operands", "args": ["10+5"], "expected": [15]},
+    {"name": "addition is associative: equal results are all listed", "args": ["1+2+3"], "expected": [6, 6]},
+    {"name": "multiplication only", "args": ["2*3*4"], "expected": [24, 24]},
+    {"name": "three operators, five groupings", "args": ["1-2-3-4"], "expected": [-8, -2, 0, 6, -2]},
+    {"name": "mixed with a two-digit number", "args": ["11-2*3"], "expected": [5, 27]},
+    {"name": "zero operand", "args": ["0*5-1"], "expected": [-1, 0]}
+  ]
+}

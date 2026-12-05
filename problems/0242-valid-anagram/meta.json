@@ -1,0 +1,47 @@
+{
+  "id": 242,
+  "slug": "valid-anagram",
+  "title": "Valid Anagram",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-map-counts",
+    "counting-array",
+    "sorting",
+    "canonical-key"
+  ],
+  "signature": {
+    "name": "isAnagram",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_letters",
+      "name": "Count the letters of one string, subtract the other",
+      "time": "O(n)",
+      "space": "O(alphabet)"
+    },
+    {
+      "file": "sort_compare",
+      "name": "Sort both strings and compare",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

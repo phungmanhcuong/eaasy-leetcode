@@ -2,7 +2,7 @@
 
 # Problems by number
 
-206 problems solved.
+218 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -212,3 +212,15 @@
 | 228 | [Summary Ranges](../problems/0228-summary-ranges/README.md) | Easy | Two-index scan over runs of consecutive numbers | local tests only |
 | 229 | [Majority Element II](../problems/0229-majority-element-ii/README.md) | Medium | Boyer-Moore voting with two candidates, then a verifying pass; Count with a hash map | local tests only |
 | 230 | [Kth Smallest Element in a BST](../problems/0230-kth-smallest-element-in-a-bst/README.md) | Medium | Inorder walk with a stack, stopping at the k-th node; Count the nodes of the left subtree to decide which way to go | local tests only |
+| 231 | [Power of Two](../problems/0231-power-of-two/README.md) | Easy | n > 0 and n & (n - 1) == 0; Divide by 2 while even | local tests only |
+| 232 | [Implement Queue using Stacks](../problems/0232-implement-queue-using-stacks/README.md) | Easy | An in-stack and an out-stack; transfer only when the out-stack is empty; Keep one stack in queue order by reversing on every push | local tests only |
+| 233 | [Number of Digit One](../problems/0233-number-of-digit-one/README.md) | Hard | Count, for each decimal place, how often it shows a 1; Digit DP: walk the digits with a 'still tight' flag; Count the ones of every number | local tests only |
+| 234 | [Palindrome Linked List](../problems/0234-palindrome-linked-list/README.md) | Easy | Find the middle, reverse the second half, compare, restore; Copy the values to an array, compare from both ends | local tests only |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](../problems/0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium | Walk down from the root until the two targets split; The same descent, written recursively | local tests only |
+| 236 | [Lowest Common Ancestor of a Binary Tree](../problems/0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | Postorder: return what was found below each node; Record each node's parent, then intersect the two ancestor chains | local tests only |
+| 237 | [Delete Node in a Linked List](../problems/0237-delete-node-in-a-linked-list/README.md) | Medium | Copy the next node's value, then unlink the next node; Shift every later value one node forward, drop the last node | local tests only |
+| 238 | [Product of Array Except Self](../problems/0238-product-of-array-except-self/README.md) | Medium | Prefix products in the output, then a suffix product on the way back; Separate prefix and suffix arrays | local tests only |
+| 239 | [Sliding Window Maximum](../problems/0239-sliding-window-maximum/README.md) | Hard | Deque of indices with falling values; Max-heap with lazy removal of indices that left the window; Blocks of size k: prefix maxima and suffix maxima inside each block | local tests only |
+| 240 | [Search a 2D Matrix II](../problems/0240-search-a-2d-matrix-ii/README.md) | Medium | Staircase walk from the top-right corner; Binary search in every row that can contain the target | local tests only |
+| 241 | [Different Ways to Add Parentheses](../problems/0241-different-ways-to-add-parentheses/README.md) | Medium | Recursion: every operator as the last one applied, with memo; Bottom-up over ranges of numbers | local tests only |
+| 242 | [Valid Anagram](../problems/0242-valid-anagram/README.md) | Easy | Count the letters of one string, subtract the other; Sort both strings and compare | local tests only |

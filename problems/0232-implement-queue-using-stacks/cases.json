@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["MyQueue", "push", "push", "peek", "pop", "empty"],
+     "args": [[], [1], [2], [], [], []],
+     "expected": [null, null, null, 1, 1, false]},
+    {"name": "new queue is empty",
+     "ops": ["MyQueue", "empty"],
+     "args": [[], []],
+     "expected": [null, true]},
+    {"name": "first in, first out",
+     "ops": ["MyQueue", "push", "push", "push", "pop", "pop", "pop", "empty"],
+     "args": [[], [1], [2], [3], [], [], [], []],
+     "expected": [null, null, null, null, 1, 2, 3, true]},
+    {"name": "pushes after a transfer keep their place behind the old elements",
+     "ops": ["MyQueue", "push", "push", "pop", "push", "push", "pop", "pop", "pop", "empty"],
+     "args": [[], [1], [2], [], [3], [4], [], [], [], []],
+     "expected": [null, null, null, 1, null, null, 2, 3, 4, true]},
+    {"name": "peek does not remove",
+     "ops": ["MyQueue", "push", "peek", "peek", "pop", "empty"],
+     "args": [[], [9], [], [], [], []],
+     "expected": [null, null, 9, 9, 9, true]},
+    {"name": "peek after pushes behind a non-empty out-stack",
+     "ops": ["MyQueue", "push", "push", "peek", "push", "peek", "pop", "peek"],
+     "args": [[], [1], [2], [], [3], [], [], []],
+     "expected": [null, null, null, 1, null, 1, 1, 2]},
+    {"name": "emptied and refilled",
+     "ops": ["MyQueue", "push", "pop", "empty", "push", "peek", "pop", "empty"],
+     "args": [[], [5], [], [], [6], [], [], []],
+     "expected": [null, null, 5, true, null, 6, 6, true]}
+  ]
+}

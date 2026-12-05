@@ -1,0 +1,53 @@
+{
+  "id": 236,
+  "slug": "lowest-common-ancestor-of-a-binary-tree",
+  "title": "Lowest Common Ancestor of a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree",
+    "binary-lifting",
+    "lowest-common-ancestor"
+  ],
+  "patterns": [
+    "lowest-common-ancestor",
+    "tree-recursion-bottom-up",
+    "parent-pointers"
+  ],
+  "signature": {
+    "name": "lowestCommonAncestor",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "p",
+        "type": "integer"
+      },
+      {
+        "name": "q",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "postorder",
+      "name": "Postorder: return what was found below each node",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "parent_map",
+      "name": "Record each node's parent, then intersect the two ancestor chains",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

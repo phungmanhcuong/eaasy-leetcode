@@ -171,7 +171,10 @@ def judge(job: dict, out: dict) -> list[str]:
         if "error" in res:
             fails.append(f"{label}: {res['error'][:300]}")
             continue
-        actual = pick_result(cases, meta["signature"], res)
+        if "adapter" in job or "adapter_py" in job:
+            actual = res["value"]  # an adapter returns the answer itself, whatever the method's signature
+        else:
+            actual = pick_result(cases, meta["signature"], res)
         if custom:
             ok = bool(custom(c.get("args"), c.get("expected"), actual))
         elif "accept" in c:

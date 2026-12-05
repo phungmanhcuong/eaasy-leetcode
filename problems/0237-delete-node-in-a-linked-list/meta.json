@@ -1,0 +1,64 @@
+{
+  "id": 237,
+  "slug": "delete-node-in-a-linked-list",
+  "title": "Delete Node in a Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list",
+    "copy-successor",
+    "node-removal"
+  ],
+  "signature": {
+    "name": "deleteNode",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "node",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    },
+    "manual": true,
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "c",
+      "csharp",
+      "javascript",
+      "ruby",
+      "swift",
+      "golang",
+      "python3",
+      "scala",
+      "kotlin",
+      "php",
+      "typescript"
+    ]
+  },
+  "approaches": [
+    {
+      "file": "copy_next",
+      "name": "Copy the next node's value, then unlink the next node",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "shift_all",
+      "name": "Shift every later value one node forward, drop the last node",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

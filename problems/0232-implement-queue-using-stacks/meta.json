@@ -1,0 +1,76 @@
+{
+  "id": 232,
+  "slug": "implement-queue-using-stacks",
+  "title": "Implement Queue using Stacks",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "design",
+    "queue"
+  ],
+  "patterns": [
+    "design",
+    "queue-from-stacks",
+    "amortised-analysis",
+    "lazy-transfer"
+  ],
+  "signature": {
+    "classname": "MyQueue",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "x"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "push"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "pop"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "peek"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "boolean"
+        },
+        "name": "empty"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "two_stacks_lazy",
+      "name": "An in-stack and an out-stack; transfer only when the out-stack is empty",
+      "time": "O(1) amortised per operation",
+      "space": "O(n)"
+    },
+    {
+      "file": "reverse_on_push",
+      "name": "Keep one stack in queue order by reversing on every push",
+      "time": "push O(n), others O(1)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 239,
+  "slug": "sliding-window-maximum",
+  "title": "Sliding Window Maximum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "monotonic-queue",
+    "range-minimum-maximum-query"
+  ],
+  "patterns": [
+    "monotonic-deque",
+    "sliding-window-fixed",
+    "heap-lazy-deletion"
+  ],
+  "signature": {
+    "name": "maxSlidingWindow",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_deque",
+      "name": "Deque of indices with falling values",
+      "time": "O(n)",
+      "space": "O(k)"
+    },
+    {
+      "file": "heap_lazy",
+      "name": "Max-heap with lazy removal of indices that left the window",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "blocks",
+      "name": "Blocks of size k: prefix maxima and suffix maxima inside each block",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

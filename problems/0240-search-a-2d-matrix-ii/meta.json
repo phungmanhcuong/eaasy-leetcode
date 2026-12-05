@@ -1,0 +1,48 @@
+{
+  "id": 240,
+  "slug": "search-a-2d-matrix-ii",
+  "title": "Search a 2D Matrix II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "matrix"
+  ],
+  "patterns": [
+    "staircase-search",
+    "binary-search",
+    "divide-and-conquer"
+  ],
+  "signature": {
+    "name": "searchMatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "staircase",
+      "name": "Staircase walk from the top-right corner",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "binary_search_rows",
+      "name": "Binary search in every row that can contain the target",
+      "time": "O(m log n)",
+      "space": "O(1)"
+    }
+  ]
+}

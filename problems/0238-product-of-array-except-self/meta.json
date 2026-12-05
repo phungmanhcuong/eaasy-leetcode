@@ -1,0 +1,41 @@
+{
+  "id": 238,
+  "slug": "product-of-array-except-self",
+  "title": "Product of Array Except Self",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-suffix-products",
+    "two-pass",
+    "no-division"
+  ],
+  "signature": {
+    "name": "productExceptSelf",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_suffix",
+      "name": "Prefix products in the output, then a suffix product on the way back",
+      "time": "O(n)",
+      "space": "O(1) extra"
+    },
+    {
+      "file": "two_arrays",
+      "name": "Separate prefix and suffix arrays",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

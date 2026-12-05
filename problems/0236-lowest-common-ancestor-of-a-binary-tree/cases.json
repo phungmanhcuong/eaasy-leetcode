@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1, targets in different subtrees of the root", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 5, 1], "expected": 3},
+    {"name": "example 2, one target is the ancestor of the other", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 5, 4], "expected": 5},
+    {"name": "example 3, two nodes", "args": [[1, 2], 1, 2], "expected": 1},
+    {"name": "two leaves under one parent", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 7, 4], "expected": 2},
+    {"name": "leaves in the same subtree at different depths", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 6, 4], "expected": 5},
+    {"name": "leaves on opposite sides", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 7, 8], "expected": 3},
+    {"name": "both in the right subtree", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 0, 8], "expected": 1},
+    {"name": "target is the root", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 3, 7], "expected": 3},
+    {"name": "deep descendant of a target", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 2, 7], "expected": 2},
+    {"name": "left chain", "args": [[1, 2, null, 3, null, 4], 4, 3], "expected": 3},
+    {"name": "arguments in reverse order", "args": [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 4, 6], "expected": 5},
+    {"name": "values do not follow search-tree order", "args": [[10, 30, 20, 5, 40], 5, 40], "expected": 30}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 234,
+  "slug": "palindrome-linked-list",
+  "title": "Palindrome Linked List",
+  "difficulty": "Easy",
+  "topics": [
+    "linked-list",
+    "two-pointers",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "linked-list",
+    "fast-slow-pointers",
+    "reverse-sublist",
+    "palindrome"
+  ],
+  "signature": {
+    "name": "isPalindrome",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_second_half",
+      "name": "Find the middle, reverse the second half, compare, restore",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "copy_to_array",
+      "name": "Copy the values to an array, compare from both ends",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

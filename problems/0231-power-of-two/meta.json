@@ -1,0 +1,42 @@
+{
+  "id": 231,
+  "slug": "power-of-two",
+  "title": "Power of Two",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "bit-manipulation",
+    "recursion"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "clear-lowest-set-bit",
+    "power-of-two"
+  ],
+  "signature": {
+    "name": "isPowerOfTwo",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_trick",
+      "name": "n > 0 and n & (n - 1) == 0",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "divide",
+      "name": "Divide by 2 while even",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

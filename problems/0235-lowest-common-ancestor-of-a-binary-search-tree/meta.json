@@ -1,0 +1,54 @@
+{
+  "id": 235,
+  "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+  "title": "Lowest Common Ancestor of a Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree",
+    "binary-lifting",
+    "lowest-common-ancestor"
+  ],
+  "patterns": [
+    "bst-invariant",
+    "lowest-common-ancestor",
+    "tree-descent"
+  ],
+  "signature": {
+    "name": "lowestCommonAncestor",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "p",
+        "type": "integer"
+      },
+      {
+        "name": "q",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "iterative_descent",
+      "name": "Walk down from the root until the two targets split",
+      "time": "O(h)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive_descent",
+      "name": "The same descent, written recursively",
+      "time": "O(h)",
+      "space": "O(h) stack"
+    }
+  ]
+}
