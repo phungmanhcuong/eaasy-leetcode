@@ -1,0 +1,35 @@
+{
+  "id": 867,
+  "slug": "transpose-matrix",
+  "title": "Transpose Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "matrix-index-mapping",
+    "transpose"
+  ],
+  "signature": {
+    "name": "transpose",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "swap_indices",
+      "name": "Build an n x m matrix with result[c][r] = matrix[r][c]",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

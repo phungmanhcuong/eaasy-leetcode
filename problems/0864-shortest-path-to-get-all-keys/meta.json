@@ -1,0 +1,37 @@
+{
+  "id": 864,
+  "slug": "shortest-path-to-get-all-keys",
+  "title": "Shortest Path to Get All Keys",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-over-position-and-key-mask",
+    "state-space-search",
+    "grid-shortest-path-with-inventory"
+  ],
+  "signature": {
+    "name": "shortestPathAllKeys",
+    "params": [
+      {
+        "name": "grid",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_position_and_keys",
+      "name": "Breadth-first search over (row, column, set of keys held)",
+      "time": "O(m * n * 2^k)",
+      "space": "O(m * n * 2^k)"
+    }
+  ]
+}

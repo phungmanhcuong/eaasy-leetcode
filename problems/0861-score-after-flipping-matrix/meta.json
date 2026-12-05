@@ -1,0 +1,44 @@
+{
+  "id": 861,
+  "slug": "score-after-flipping-matrix",
+  "title": "Score After Flipping Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation",
+    "matrix"
+  ],
+  "patterns": [
+    "greedy-most-significant-bit-first",
+    "row-and-column-toggles",
+    "count-ones-per-column"
+  ],
+  "signature": {
+    "name": "matrixScore",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_first_column_then_columns",
+      "name": "Flip rows so that the first column is all ones; then flip every column that has more zeros than ones",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "try_all_row_flips",
+      "name": "Try every subset of row flips; for each, choose the column flips greedily",
+      "time": "O(2^m * m * n)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

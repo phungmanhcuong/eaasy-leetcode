@@ -1,0 +1,45 @@
+{
+  "id": 869,
+  "slug": "reordered-power-of-2",
+  "title": "Reordered Power of 2",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math",
+    "sorting",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "digit-multiset-signature",
+    "compare-with-a-small-candidate-set",
+    "anagram-of-a-number"
+  ],
+  "signature": {
+    "name": "reorderedPowerOf2",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_signature",
+      "name": "Compare the sorted digits of n with the sorted digits of every power of two",
+      "time": "O(log^2 n)",
+      "space": "O(log n)"
+    },
+    {
+      "file": "try_permutations",
+      "name": "Try every arrangement of the digits and test for a power of two",
+      "time": "O(d! * d)",
+      "space": "O(d)",
+      "judge": "slow"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 866,
+  "slug": "prime-palindrome",
+  "title": "Prime Palindrome",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "number-theory",
+    "primality-test"
+  ],
+  "patterns": [
+    "generate-palindromes-from-halves",
+    "primality-test-by-trial-division",
+    "skip-even-length-palindromes"
+  ],
+  "signature": {
+    "name": "primePalindrome",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_odd_palindromes",
+      "name": "Generate odd-length palindromes in increasing order from their left halves and test each for primality",
+      "time": "O(sqrt(N) * sqrt(P)) roughly: about 10^5 palindromes below 2 * 10^8",
+      "space": "O(1)"
+    },
+    {
+      "file": "scan_and_skip",
+      "name": "Scan upwards testing palindrome and prime, jumping over the eight-digit range",
+      "time": "O(distance to the answer * digits)",
+      "space": "O(1)"
+    }
+  ]
+}

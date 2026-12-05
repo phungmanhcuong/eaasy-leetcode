@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [1], "expected": true},
+    {"name": "example 2", "args": [10], "expected": false},
+    {"name": "sixteen", "args": [16], "expected": true},
+    {"name": "twenty-four", "args": [24], "expected": false},
+    {"name": "46 can become 64", "args": [46], "expected": true},
+    {"name": "61 can become 16", "args": [61], "expected": true},
+    {"name": "218 can become 128", "args": [218], "expected": true},
+    {"name": "largest input", "args": [1000000000], "expected": false},
+    {"name": "821 can become 128", "args": [821], "expected": true},
+    {"name": "125 can become 512", "args": [125], "expected": true},
+    {"name": "a leading zero would be needed", "args": [20], "expected": false},
+    {"name": "4210 can become 1024", "args": [4210], "expected": true}
+  ]
+}

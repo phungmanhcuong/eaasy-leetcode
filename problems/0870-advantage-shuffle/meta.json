@@ -1,0 +1,47 @@
+{
+  "id": 870,
+  "slug": "advantage-shuffle",
+  "title": "Advantage Shuffle",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-matching-of-sorted-arrays",
+    "tian-ji-horse-racing",
+    "sacrifice-the-weakest"
+  ],
+  "signature": {
+    "name": "advantageCount",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_sacrifice_smallest",
+      "name": "Go through nums2 from its largest value: answer with the largest remaining number if it wins, otherwise sacrifice the smallest",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "smallest_winner_for_each",
+      "name": "Go through nums1 in increasing order: each number beats the smallest target still unbeaten, or is set aside as a filler",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

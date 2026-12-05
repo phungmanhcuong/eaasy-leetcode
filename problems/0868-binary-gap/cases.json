@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1: 10110", "args": [22], "expected": 2},
+    {"name": "example 2: only one 1", "args": [8], "expected": 0},
+    {"name": "example 3: 101", "args": [5], "expected": 2},
+    {"name": "one", "args": [1], "expected": 0},
+    {"name": "adjacent ones", "args": [6], "expected": 1},
+    {"name": "1001", "args": [9], "expected": 3},
+    {"name": "largest input", "args": [1000000000], "expected": 3},
+    {"name": "all ones", "args": [15], "expected": 1},
+    {"name": "a long gap", "args": [1025], "expected": 10}
+  ]
+}

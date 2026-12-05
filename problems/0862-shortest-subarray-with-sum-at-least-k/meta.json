@@ -1,0 +1,50 @@
+{
+  "id": 862,
+  "slug": "shortest-subarray-with-sum-at-least-k",
+  "title": "Shortest Subarray with Sum at Least K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "prefix-sums-with-monotonic-deque",
+    "shortest-subarray-with-negative-numbers",
+    "min-heap-of-prefix-sums"
+  ],
+  "signature": {
+    "name": "shortestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_deque",
+      "name": "Prefix sums with an increasing deque of candidate start indices",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "min_heap_of_prefixes",
+      "name": "Min-heap of (prefix sum, index): pop every start that already satisfies the current end",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

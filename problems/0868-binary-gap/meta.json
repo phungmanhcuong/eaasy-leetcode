@@ -1,0 +1,39 @@
+{
+  "id": 868,
+  "slug": "binary-gap",
+  "title": "Binary Gap",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-scan",
+    "distance-between-consecutive-markers"
+  ],
+  "signature": {
+    "name": "binaryGap",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "scan_bits",
+      "name": "Walk through the bits remembering the position of the previous 1",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "binary_string",
+      "name": "The same on the binary string",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    }
+  ]
+}

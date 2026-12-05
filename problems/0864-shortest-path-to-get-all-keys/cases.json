@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["@.a..", "###.#", "b.A.B"]], "expected": 8},
+    {"name": "example 2: a lock that need not be opened", "args": [["@..aA", "..B#.", "....b"]], "expected": 6},
+    {"name": "example 3: the key is behind its own lock", "args": [["@Aa"]], "expected": -1},
+    {"name": "one step", "args": [["@a"]], "expected": 1},
+    {"name": "walls force a detour", "args": [["@...a", ".###A", "b.BCc"]], "expected": 10},
+    {"name": "walking back through the start", "args": [["a.@.b"]], "expected": 6},
+    {"name": "a key behind a wall", "args": [["@#a"]], "expected": -1},
+    {"name": "the second key needs the first", "args": [["@aAb"]], "expected": 3}
+  ]
+}

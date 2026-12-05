@@ -2,7 +2,7 @@
 
 # Problems by number
 
-671 problems solved.
+681 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -677,3 +677,13 @@
 | 858 | [Mirror Reflection](../problems/0858-mirror-reflection/README.md) | Medium | Divide p and q by their gcd; the parities of the reduced values name the receptor; Unfold the room upwards: find the first multiple of q that is a multiple of p | local tests only |
 | 859 | [Buddy Strings](../problems/0859-buddy-strings/README.md) | Easy | Equal strings need a repeated letter; otherwise exactly two mismatches that mirror each other | local tests only |
 | 860 | [Lemonade Change](../problems/0860-lemonade-change/README.md) | Easy | Count the 5 and 10 bills; for a 20 give 10 + 5 when possible, otherwise three 5s | local tests only |
+| 861 | [Score After Flipping Matrix](../problems/0861-score-after-flipping-matrix/README.md) | Medium | Flip rows so that the first column is all ones; then flip every column that has more zeros than ones; Try every subset of row flips; for each, choose the column flips greedily | local tests only |
+| 862 | [Shortest Subarray with Sum at Least K](../problems/0862-shortest-subarray-with-sum-at-least-k/README.md) | Hard | Prefix sums with an increasing deque of candidate start indices; Min-heap of (prefix sum, index): pop every start that already satisfies the current end | local tests only |
+| 863 | [All Nodes Distance K in Binary Tree](../problems/0863-all-nodes-distance-k-in-binary-tree/README.md) | Medium | Record every node's parent, then run a BFS from the target over children and parent; One DFS that returns the distance to the target and collects nodes on the way back up | local tests only |
+| 864 | [Shortest Path to Get All Keys](../problems/0864-shortest-path-to-get-all-keys/README.md) | Hard | Breadth-first search over (row, column, set of keys held) | local tests only |
+| 865 | [Smallest Subtree with all the Deepest Nodes](../problems/0865-smallest-subtree-with-all-the-deepest-nodes/README.md) | Medium | Postorder returning (height, answer for this subtree): equal heights make the node itself the answer; Find the maximum depth, then the lowest node whose subtree contains every deepest node | local tests only |
+| 866 | [Prime Palindrome](../problems/0866-prime-palindrome/README.md) | Medium | Generate odd-length palindromes in increasing order from their left halves and test each for primality; Scan upwards testing palindrome and prime, jumping over the eight-digit range | local tests only |
+| 867 | [Transpose Matrix](../problems/0867-transpose-matrix/README.md) | Easy | Build an n x m matrix with result[c][r] = matrix[r][c] | local tests only |
+| 868 | [Binary Gap](../problems/0868-binary-gap/README.md) | Easy | Walk through the bits remembering the position of the previous 1; The same on the binary string | local tests only |
+| 869 | [Reordered Power of 2](../problems/0869-reordered-power-of-2/README.md) | Medium | Compare the sorted digits of n with the sorted digits of every power of two; Try every arrangement of the digits and test for a power of two | local tests only |
+| 870 | [Advantage Shuffle](../problems/0870-advantage-shuffle/README.md) | Medium | Go through nums2 from its largest value: answer with the largest remaining number if it wins, otherwise sacrifice the smallest; Go through nums1 in increasing order: each number beats the smallest target still unbeaten, or is set aside as a filler | local tests only |

@@ -1,0 +1,47 @@
+{
+  "id": 865,
+  "slug": "smallest-subtree-with-all-the-deepest-nodes",
+  "title": "Smallest Subtree with all the Deepest Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree",
+    "binary-lifting",
+    "lowest-common-ancestor",
+    "dp-on-trees"
+  ],
+  "patterns": [
+    "postorder-returns-depth-and-node",
+    "lowest-common-ancestor-of-deepest-leaves",
+    "tree-dp"
+  ],
+  "signature": {
+    "name": "subtreeWithAllDeepest",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "postorder_depth_and_node",
+      "name": "Postorder returning (height, answer for this subtree): equal heights make the node itself the answer",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "depths_then_lca",
+      "name": "Find the maximum depth, then the lowest node whose subtree contains every deepest node",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
