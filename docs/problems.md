@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1814 problems solved.
+1826 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1820,3 +1820,15 @@
 | 2360 | [Longest Cycle in a Graph](../problems/2360-longest-cycle-in-a-graph/README.md) | Hard | Walk from every unvisited node, stamping each node with the step at which it was reached in this walk; reaching a node stamped in the same walk closes a cycle whose length is the difference of the stamps | local tests only |
 | 2363 | [Merge Similar Items](../problems/2363-merge-similar-items/README.md) | Easy | Add up the weights per value from both lists in a sorted map; return the entries in increasing value order | local tests only |
 | 2364 | [Count Number of Bad Pairs](../problems/2364-count-number-of-bad-pairs/README.md) | Medium | A pair is good when j - i = nums[j] - nums[i], i.e. nums[i] - i = nums[j] - j; count good pairs by that key and subtract them from all pairs | local tests only |
+| 2365 | [Task Scheduler II](../problems/2365-task-scheduler-ii/README.md) | Medium | Walk the tasks in order; each task runs on the next day, or later if the same type ran less than `space` days ago (remember the last day of each type) | local tests only |
+| 2366 | [Minimum Replacements to Sort the Array](../problems/2366-minimum-replacements-to-sort-the-array/README.md) | Hard | Go from right to left keeping the limit (the value to the right); a bigger number must be split into ceil(x / limit) parts, and splitting it as evenly as possible keeps the smallest part, x / parts, as large as it can be for the next limit | local tests only |
+| 2367 | [Number of Arithmetic Triplets](../problems/2367-number-of-arithmetic-triplets/README.md) | Easy | The numbers are increasing and distinct; for each x, check whether x + diff and x + 2 * diff are also in the set | local tests only |
+| 2368 | [Reachable Nodes With Restrictions](../problems/2368-reachable-nodes-with-restrictions/README.md) | Medium | BFS from node 0, never stepping onto a restricted node; count the nodes reached | local tests only |
+| 2369 | [Check if There is a Valid Partition For The Array](../problems/2369-check-if-there-is-a-valid-partition-for-the-array/README.md) | Medium | ok[i] = the first i numbers can be split into valid pieces; the last piece is two equal numbers, three equal numbers, or three numbers going up by 1 | local tests only |
+| 2370 | [Longest Ideal Subsequence](../problems/2370-longest-ideal-subsequence/README.md) | Medium | best[c] = the longest ideal subsequence so far ending with letter c; a new letter extends the best one ending within k letters of it | local tests only |
+| 2373 | [Largest Local Values in a Matrix](../problems/2373-largest-local-values-in-a-matrix/README.md) | Easy | For each 3 x 3 block, write its largest value into the smaller output grid | local tests only |
+| 2374 | [Node With Highest Edge Score](../problems/2374-node-with-highest-edge-score/README.md) | Medium | Each node i adds its own index to the score of the node it points to (64-bit sums); return the node with the highest score, the smallest index on ties | local tests only |
+| 2375 | [Construct Smallest Number From DI String](../problems/2375-construct-smallest-number-from-di-string/README.md) | Medium | Start from 1, 2, ..., n + 1 (the smallest order); every run of D's needs its numbers in reverse, so reverse each stretch covering a run of D's and the number after it | local tests only |
+| 2376 | [Count Special Integers](../problems/2376-count-special-integers/README.md) | Hard | Count the numbers with fewer digits than n directly (9 * 9 * 8 * ...); then go through n's digits: at each place, count the smaller unused digits that could go there, times the ways to fill the rest; stop if a digit repeats | local tests only |
+| 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](../problems/2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md) | Easy | Slide a window of k blocks and count the white ones inside; the fewest whites is the number of recolors | local tests only |
+| 2380 | [Time Needed to Rearrange a Binary String](../problems/2380-time-needed-to-rearrange-a-binary-string/README.md) | Medium | Each 1 must move past every 0 before it, one step per second, and can't overtake the 1 ahead; so its finish time is max(zeros before it, previous 1's time + 1) | local tests only |

@@ -1,0 +1,38 @@
+{
+  "id": 2370,
+  "slug": "longest-ideal-subsequence",
+  "title": "Longest Ideal Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-by-last-letter"
+  ],
+  "signature": {
+    "name": "longestIdealString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_per_letter",
+      "name": "best[c] = the longest ideal subsequence so far ending with letter c; a new letter extends the best one ending within k letters of it",
+      "time": "O(26 * n)",
+      "space": "O(26)"
+    }
+  ]
+}

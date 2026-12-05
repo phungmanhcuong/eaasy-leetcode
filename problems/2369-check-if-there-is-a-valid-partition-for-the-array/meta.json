@@ -1,0 +1,33 @@
+{
+  "id": 2369,
+  "slug": "check-if-there-is-a-valid-partition-for-the-array",
+  "title": "Check if There is a Valid Partition For The Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-prefixes"
+  ],
+  "signature": {
+    "name": "validPartition",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_dp",
+      "name": "ok[i] = the first i numbers can be split into valid pieces; the last piece is two equal numbers, three equal numbers, or three numbers going up by 1",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

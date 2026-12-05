@@ -1,0 +1,33 @@
+{
+  "id": 2373,
+  "slug": "largest-local-values-in-a-matrix",
+  "title": "Largest Local Values in a Matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "sliding-3x3-window"
+  ],
+  "signature": {
+    "name": "largestLocal",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_of_blocks",
+      "name": "For each 3 x 3 block, write its largest value into the smaller output grid",
+      "time": "O(n^2 * 9)",
+      "space": "O(n^2)"
+    }
+  ]
+}

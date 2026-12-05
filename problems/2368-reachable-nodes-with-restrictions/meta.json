@@ -1,0 +1,46 @@
+{
+  "id": 2368,
+  "slug": "reachable-nodes-with-restrictions",
+  "title": "Reachable Nodes With Restrictions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "bfs-with-blocked-nodes"
+  ],
+  "signature": {
+    "name": "reachableNodes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "restricted"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_skip_restricted",
+      "name": "BFS from node 0, never stepping onto a restricted node; count the nodes reached",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

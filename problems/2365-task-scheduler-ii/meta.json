@@ -1,0 +1,38 @@
+{
+  "id": 2365,
+  "slug": "task-scheduler-ii",
+  "title": "Task Scheduler II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "last-seen-day"
+  ],
+  "signature": {
+    "name": "taskSchedulerII",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "space"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_day",
+      "name": "Walk the tasks in order; each task runs on the next day, or later if the same type ran less than `space` days ago (remember the last day of each type)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

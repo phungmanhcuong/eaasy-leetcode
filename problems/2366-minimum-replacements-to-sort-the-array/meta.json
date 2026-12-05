@@ -1,0 +1,34 @@
+{
+  "id": 2366,
+  "slug": "minimum-replacements-to-sort-the-array",
+  "title": "Minimum Replacements to Sort the Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-from-the-right"
+  ],
+  "signature": {
+    "name": "minimumReplacement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_evenly_from_right",
+      "name": "Go from right to left keeping the limit (the value to the right); a bigger number must be split into ceil(x / limit) parts, and splitting it as evenly as possible keeps the smallest part, x / parts, as large as it can be for the next limit",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

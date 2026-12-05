@@ -1,0 +1,35 @@
+{
+  "id": 2375,
+  "slug": "construct-smallest-number-from-di-string",
+  "title": "Construct Smallest Number From DI String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "stack",
+    "greedy"
+  ],
+  "patterns": [
+    "reverse-the-d-runs"
+  ],
+  "signature": {
+    "name": "smallestNumber",
+    "params": [
+      {
+        "name": "pattern",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_runs",
+      "name": "Start from 1, 2, ..., n + 1 (the smallest order); every run of D's needs its numbers in reverse, so reverse each stretch covering a run of D's and the number after it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

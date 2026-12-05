@@ -1,0 +1,33 @@
+{
+  "id": 2376,
+  "slug": "count-special-integers",
+  "title": "Count Special Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-numbers-with-distinct-digits"
+  ],
+  "signature": {
+    "name": "countSpecialNumbers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_length_and_prefix",
+      "name": "Count the numbers with fewer digits than n directly (9 * 9 * 8 * ...); then go through n's digits: at each place, count the smaller unused digits that could go there, times the ways to fill the rest; stop if a digit repeats",
+      "time": "O(d^2)",
+      "space": "O(1)"
+    }
+  ]
+}

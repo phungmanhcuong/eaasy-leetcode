@@ -1,0 +1,33 @@
+{
+  "id": 2374,
+  "slug": "node-with-highest-edge-score",
+  "title": "Node With Highest Edge Score",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "graph"
+  ],
+  "patterns": [
+    "sum-per-target"
+  ],
+  "signature": {
+    "name": "edgeScore",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add_to_target",
+      "name": "Each node i adds its own index to the score of the node it points to (64-bit sums); return the node with the highest score, the smallest index on ties",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2367,
+  "slug": "number-of-arithmetic-triplets",
+  "title": "Number of Arithmetic Triplets",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "two-pointers",
+    "enumeration"
+  ],
+  "patterns": [
+    "set-lookup"
+  ],
+  "signature": {
+    "name": "arithmeticTriplets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "diff"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "set_lookup",
+      "name": "The numbers are increasing and distinct; for each x, check whether x + diff and x + 2 * diff are also in the set",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

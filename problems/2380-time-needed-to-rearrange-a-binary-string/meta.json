@@ -1,0 +1,34 @@
+{
+  "id": 2380,
+  "slug": "time-needed-to-rearrange-a-binary-string",
+  "title": "Time Needed to Rearrange a Binary String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "simulation"
+  ],
+  "patterns": [
+    "dp-on-waiting-time"
+  ],
+  "signature": {
+    "name": "secondsToRemoveOccurrences",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ones_wait",
+      "name": "Each 1 must move past every 0 before it, one step per second, and can't overtake the 1 ahead; so its finish time is max(zeros before it, previous 1's time + 1)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

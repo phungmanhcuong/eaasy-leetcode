@@ -1,0 +1,37 @@
+{
+  "id": 2379,
+  "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+  "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window"
+  ],
+  "signature": {
+    "name": "minimumRecolors",
+    "params": [
+      {
+        "name": "blocks",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_whites",
+      "name": "Slide a window of k blocks and count the white ones inside; the fewest whites is the number of recolors",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
