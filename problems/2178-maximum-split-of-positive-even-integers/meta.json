@@ -1,0 +1,34 @@
+{
+  "id": 2178,
+  "slug": "maximum-split-of-positive-even-integers",
+  "title": "Maximum Split of Positive Even Integers",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "backtracking",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-smallest-first"
+  ],
+  "signature": {
+    "name": "maximumEvenSplit",
+    "params": [
+      {
+        "name": "finalSum",
+        "type": "long"
+      }
+    ],
+    "return": {
+      "type": "list<long>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_evens",
+      "name": "Odd sums are impossible; take 2, 4, 6, ... while the rest is still bigger than the next even number; add whatever is left to the last number",
+      "time": "O(sqrt(finalSum))",
+      "space": "O(sqrt(finalSum))"
+    }
+  ]
+}

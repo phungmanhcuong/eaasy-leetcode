@@ -1,0 +1,37 @@
+{
+  "id": 2191,
+  "slug": "sort-the-jumbled-numbers",
+  "title": "Sort the Jumbled Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-a-computed-key"
+  ],
+  "signature": {
+    "name": "sortJumbled",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "mapping"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_mapped",
+      "name": "Compute each number's mapped value by replacing every digit; sort by that value, keeping equal ones in their original order",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

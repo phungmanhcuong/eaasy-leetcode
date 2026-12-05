@@ -1,0 +1,38 @@
+{
+  "id": 2186,
+  "slug": "minimum-number-of-steps-to-make-two-strings-anagram-ii",
+  "title": "Minimum Number of Steps to Make Two Strings Anagram II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "letter-count-difference"
+  ],
+  "signature": {
+    "name": "minSteps",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_difference",
+      "name": "Each letter must end with the same count in both strings; adding to the shorter side costs one step per missing copy, so add up the count differences",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 2188,
+  "slug": "minimum-time-to-finish-the-race",
+  "title": "Minimum Time to Finish the Race",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-laps-with-precomputed-stints"
+  ],
+  "signature": {
+    "name": "minimumFinishTime",
+    "params": [
+      {
+        "name": "tires",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "changeTime"
+      },
+      {
+        "type": "integer",
+        "name": "numLaps"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stints_then_dp",
+      "name": "A tire is never worth keeping once one lap costs more than changing plus a fresh lap, so stints are short (about 20 laps at most); compute the cheapest stint of each length over all tires; then best[i] = min over the last stint length k of best[i - k] + changeTime + stint[k]",
+      "time": "O(tires * 20 + numLaps * 20)",
+      "space": "O(numLaps)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": [12], "expected": [2, 4, 6]},
+    {"name": "example 2", "args": [7], "expected": []},
+    {"name": "example 3", "args": [28], "expected": [2, 4, 6, 16]},
+    {"name": "smallest even", "args": [2], "expected": [2]}
+  ]
+}

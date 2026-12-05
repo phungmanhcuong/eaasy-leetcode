@@ -1,0 +1,38 @@
+{
+  "id": 2190,
+  "slug": "most-frequent-number-following-key-in-an-array",
+  "title": "Most Frequent Number Following Key In an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-what-follows"
+  ],
+  "signature": {
+    "name": "mostFrequent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "key"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_followers",
+      "name": "For every place where key appears, count the number right after it; return the most counted",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

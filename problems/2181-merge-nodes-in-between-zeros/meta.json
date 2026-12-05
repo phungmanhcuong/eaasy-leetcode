@@ -1,0 +1,33 @@
+{
+  "id": 2181,
+  "slug": "merge-nodes-in-between-zeros",
+  "title": "Merge Nodes in Between Zeros",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "simulation"
+  ],
+  "patterns": [
+    "linked-list-build-new"
+  ],
+  "signature": {
+    "name": "mergeNodes",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sum_between_zeros",
+      "name": "Walk the list adding values; at each 0 after the first, write the sum into a new node and start again",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

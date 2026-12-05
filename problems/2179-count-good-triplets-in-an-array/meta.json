@@ -1,0 +1,42 @@
+{
+  "id": 2179,
+  "slug": "count-good-triplets-in-an-array",
+  "title": "Count Good Triplets in an Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "ordered-set"
+  ],
+  "patterns": [
+    "fenwick-tree-count-smaller-before"
+  ],
+  "signature": {
+    "name": "goodTriplets",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "middle_element_bit",
+      "name": "Write each value's position in nums2, in nums1 order; good triplets are increasing triplets of that list; for each middle element, (smaller ones before it) x (bigger ones after it), counted with a Fenwick tree",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

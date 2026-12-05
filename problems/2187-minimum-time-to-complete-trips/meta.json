@@ -1,0 +1,37 @@
+{
+  "id": 2187,
+  "slug": "minimum-time-to-complete-trips",
+  "title": "Minimum Time to Complete Trips",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minimumTime",
+    "params": [
+      {
+        "name": "time",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "totalTrips"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_time",
+      "name": "Binary search the time T; in T time a bus with trip length t makes T / t trips; T works when all buses together make at least totalTrips",
+      "time": "O(n log(min(time) * totalTrips))",
+      "space": "O(1)"
+    }
+  ]
+}

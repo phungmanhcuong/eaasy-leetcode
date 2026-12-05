@@ -1,0 +1,38 @@
+{
+  "id": 2185,
+  "slug": "counting-words-with-a-given-prefix",
+  "title": "Counting Words With a Given Prefix",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string",
+    "string-matching"
+  ],
+  "patterns": [
+    "prefix-check"
+  ],
+  "signature": {
+    "name": "prefixCount",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "string",
+        "name": "pref"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "starts_with",
+      "name": "Count the words that start with pref",
+      "time": "O(n * |pref|)",
+      "space": "O(1)"
+    }
+  ]
+}

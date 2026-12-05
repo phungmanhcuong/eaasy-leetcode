@@ -1,0 +1,42 @@
+{
+  "id": 2183,
+  "slug": "count-array-pairs-divisible-by-k",
+  "title": "Count Array Pairs Divisible by K",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "count-by-gcd-with-k"
+  ],
+  "signature": {
+    "name": "countPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_groups",
+      "name": "Only gcd(x, k) matters for whether x * y is divisible by k; group the numbers by that gcd (a divisor of k, so few groups) and check every pair of groups",
+      "time": "O(n log k + d^2), d = number of divisors of k",
+      "space": "O(d)"
+    }
+  ]
+}

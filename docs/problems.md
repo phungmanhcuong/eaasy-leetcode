@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1668 problems solved.
+1680 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1674,3 +1674,15 @@
 | 2172 | [Maximum AND Sum of Array](../problems/2172-maximum-and-sum-of-array/README.md) | Hard | Treat each slot as two places (2 * numSlots places, at most 18); dp over the mask of used places: the next number goes into any free place, earning number AND slot | local tests only |
 | 2176 | [Count Equal and Divisible Pairs in an Array](../problems/2176-count-equal-and-divisible-pairs-in-an-array/README.md) | Easy | Check every pair i < j: equal values and i * j divisible by k | local tests only |
 | 2177 | [Find Three Consecutive Integers That Sum to a Given Number](../problems/2177-find-three-consecutive-integers-that-sum-to-a-given-number/README.md) | Medium | (x - 1) + x + (x + 1) = 3x, so num must be divisible by 3 and x = num / 3 | local tests only |
+| 2178 | [Maximum Split of Positive Even Integers](../problems/2178-maximum-split-of-positive-even-integers/README.md) | Medium | Odd sums are impossible; take 2, 4, 6, ... while the rest is still bigger than the next even number; add whatever is left to the last number | local tests only |
+| 2179 | [Count Good Triplets in an Array](../problems/2179-count-good-triplets-in-an-array/README.md) | Hard | Write each value's position in nums2, in nums1 order; good triplets are increasing triplets of that list; for each middle element, (smaller ones before it) x (bigger ones after it), counted with a Fenwick tree | local tests only |
+| 2180 | [Count Integers With Even Digit Sum](../problems/2180-count-integers-with-even-digit-sum/README.md) | Easy | Check the digit sum of every number from 1 to num | local tests only |
+| 2181 | [Merge Nodes in Between Zeros](../problems/2181-merge-nodes-in-between-zeros/README.md) | Medium | Walk the list adding values; at each 0 after the first, write the sum into a new node and start again | local tests only |
+| 2182 | [Construct String With Repeat Limit](../problems/2182-construct-string-with-repeat-limit/README.md) | Medium | Count letters; always write the largest letter left, at most repeatLimit times in a row; when the limit is hit, write one copy of the next largest letter as a break, then go back | local tests only |
+| 2183 | [Count Array Pairs Divisible by K](../problems/2183-count-array-pairs-divisible-by-k/README.md) | Hard | Only gcd(x, k) matters for whether x * y is divisible by k; group the numbers by that gcd (a divisor of k, so few groups) and check every pair of groups | local tests only |
+| 2185 | [Counting Words With a Given Prefix](../problems/2185-counting-words-with-a-given-prefix/README.md) | Easy | Count the words that start with pref | local tests only |
+| 2186 | [Minimum Number of Steps to Make Two Strings Anagram II](../problems/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/README.md) | Medium | Each letter must end with the same count in both strings; adding to the shorter side costs one step per missing copy, so add up the count differences | local tests only |
+| 2187 | [Minimum Time to Complete Trips](../problems/2187-minimum-time-to-complete-trips/README.md) | Medium | Binary search the time T; in T time a bus with trip length t makes T / t trips; T works when all buses together make at least totalTrips | local tests only |
+| 2188 | [Minimum Time to Finish the Race](../problems/2188-minimum-time-to-finish-the-race/README.md) | Hard | A tire is never worth keeping once one lap costs more than changing plus a fresh lap, so stints are short (about 20 laps at most); compute the cheapest stint of each length over all tires; then best[i] = min over the last stint length k of best[i - k] + changeTime + stint[k] | local tests only |
+| 2190 | [Most Frequent Number Following Key In an Array](../problems/2190-most-frequent-number-following-key-in-an-array/README.md) | Easy | For every place where key appears, count the number right after it; return the most counted | local tests only |
+| 2191 | [Sort the Jumbled Numbers](../problems/2191-sort-the-jumbled-numbers/README.md) | Medium | Compute each number's mapped value by replacing every digit; sort by that value, keeping equal ones in their original order | local tests only |

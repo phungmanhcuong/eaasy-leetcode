@@ -1,0 +1,33 @@
+{
+  "id": 2180,
+  "slug": "count-integers-with-even-digit-sum",
+  "title": "Count Integers With Even Digit Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "check-every-number"
+  ],
+  "signature": {
+    "name": "countEven",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_sums",
+      "name": "Check the digit sum of every number from 1 to num",
+      "time": "O(num log num)",
+      "space": "O(1)"
+    }
+  ]
+}

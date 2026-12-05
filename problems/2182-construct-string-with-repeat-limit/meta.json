@@ -1,0 +1,40 @@
+{
+  "id": 2182,
+  "slug": "construct-string-with-repeat-limit",
+  "title": "Construct String With Repeat Limit",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "heap-priority-queue",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-largest-letter-with-a-limit"
+  ],
+  "signature": {
+    "name": "repeatLimitedString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "repeatLimit"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_with_breaks",
+      "name": "Count letters; always write the largest letter left, at most repeatLimit times in a row; when the limit is hit, write one copy of the next largest letter as a break, then go back",
+      "time": "O(n * 26)",
+      "space": "O(1)"
+    }
+  ]
+}
