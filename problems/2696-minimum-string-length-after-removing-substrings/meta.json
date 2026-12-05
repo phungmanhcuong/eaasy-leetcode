@@ -1,0 +1,34 @@
+{
+  "id": 2696,
+  "slug": "minimum-string-length-after-removing-substrings",
+  "title": "Minimum String Length After Removing Substrings",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack"
+  ],
+  "signature": {
+    "name": "minLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_pairs",
+      "name": "Push letters onto a stack; when the top and the new letter form 'AB' or 'CD', remove the top instead of pushing",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

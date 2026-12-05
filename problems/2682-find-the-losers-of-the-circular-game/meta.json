@@ -1,0 +1,38 @@
+{
+  "id": 2682,
+  "slug": "find-the-losers-of-the-circular-game",
+  "title": "Find the Losers of the Circular Game",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "circularGameLosers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pass_the_ball",
+      "name": "Simulate: on turn i the ball moves i * k places around the circle; stop when someone gets it twice; everyone who never got it loses",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

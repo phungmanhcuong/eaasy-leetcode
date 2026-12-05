@@ -1,0 +1,36 @@
+{
+  "id": 2681,
+  "slug": "power-of-heroes",
+  "title": "Power of Heroes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sort-and-count-by-max-and-min"
+  ],
+  "signature": {
+    "name": "sumOfPower",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_contributions",
+      "name": "Sort; for each number as the maximum, every earlier number can be the minimum of 2^(gap - 1) groups; keep that weighted sum of possible minimums as you go, and add max^2 * (max + sum)",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

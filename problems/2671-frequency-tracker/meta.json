@@ -1,0 +1,70 @@
+{
+  "id": 2671,
+  "slug": "frequency-tracker",
+  "title": "Frequency Tracker",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design"
+  ],
+  "patterns": [
+    "count-of-counts",
+    "design"
+  ],
+  "signature": {
+    "classname": "FrequencyTracker",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "number"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "number"
+          }
+        ],
+        "name": "deleteOne",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "frequency"
+          }
+        ],
+        "name": "hasFrequency",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "two_maps",
+      "name": "Keep how often each number appears, and how many numbers have each frequency; adding or deleting a number moves it from one frequency to the next",
+      "time": "O(1) per call",
+      "space": "O(n)"
+    }
+  ]
+}

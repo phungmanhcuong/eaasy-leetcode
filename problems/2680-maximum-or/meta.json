@@ -1,0 +1,39 @@
+{
+  "id": 2680,
+  "slug": "maximum-or",
+  "title": "Maximum OR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-and-suffix-or"
+  ],
+  "signature": {
+    "name": "maximumOr",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shift_one_number",
+      "name": "All k doublings should go to one number (the highest bit matters most); try each number: OR of everything before it, that number shifted left by k, and OR of everything after it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

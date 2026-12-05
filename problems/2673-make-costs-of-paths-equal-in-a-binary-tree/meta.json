@@ -1,0 +1,40 @@
+{
+  "id": 2673,
+  "slug": "make-costs-of-paths-equal-in-a-binary-tree",
+  "title": "Make Costs of Paths Equal in a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bottom-up-balance"
+  ],
+  "signature": {
+    "name": "minIncrements",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "cost"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "balance_children",
+      "name": "Work from the bottom of the tree up: the two children's path costs must match, so raise the cheaper one to the dearer one; then pass the larger cost up to the parent",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

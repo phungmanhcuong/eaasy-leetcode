@@ -1,0 +1,34 @@
+{
+  "id": 2684,
+  "slug": "maximum-number-of-moves-in-a-grid",
+  "title": "Maximum Number of Moves in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-column-by-column"
+  ],
+  "signature": {
+    "name": "maxMoves",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reach_columns",
+      "name": "Start with every cell of the first column reachable; go column by column, marking a cell reachable if a neighbour in the previous column (up-left, left, down-left) is reachable and smaller; the answer is the last column reached",
+      "time": "O(m * n)",
+      "space": "O(m)"
+    }
+  ]
+}

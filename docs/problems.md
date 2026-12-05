@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2050 problems solved.
+2062 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2056,3 +2056,15 @@
 | 2662 | [Minimum Cost of a Path With Special Roads](../problems/2662-minimum-cost-of-a-path-with-special-roads/README.md) | Medium | Only the start and the ends of special roads matter as stops; from any stop you can walk to the target, or walk to a road's start and take the road; run Dijkstra over these stops | local tests only |
 | 2663 | [Lexicographically Smallest Beautiful String](../problems/2663-lexicographically-smallest-beautiful-string/README.md) | Hard | Find the rightmost position that can be raised to a letter (among the first k) differing from the two letters before it; then fill everything after it with the smallest letters that differ from their two predecessors | local tests only |
 | 2670 | [Find the Distinct Difference Array](../problems/2670-find-the-distinct-difference-array/README.md) | Easy | Count the distinct values of every suffix from the right; then walk from the left counting distinct values of the prefix; the answer at i is prefix count minus the count of the suffix after i | local tests only |
+| 2671 | [Frequency Tracker](../problems/2671-frequency-tracker/README.md) | Medium | Keep how often each number appears, and how many numbers have each frequency; adding or deleting a number moves it from one frequency to the next | local tests only |
+| 2672 | [Number of Adjacent Elements With the Same Color](../problems/2672-number-of-adjacent-elements-with-the-same-color/README.md) | Medium | Keep the number of equal coloured neighbour pairs; recolouring one cell only affects its two neighbours, so remove their pairs before the change and add them back after | local tests only |
+| 2673 | [Make Costs of Paths Equal in a Binary Tree](../problems/2673-make-costs-of-paths-equal-in-a-binary-tree/README.md) | Medium | Work from the bottom of the tree up: the two children's path costs must match, so raise the cheaper one to the dearer one; then pass the larger cost up to the parent | local tests only |
+| 2678 | [Number of Senior Citizens](../problems/2678-number-of-senior-citizens/README.md) | Easy | The age is the two characters after the 11-character phone number and gender; count the people older than 60 | local tests only |
+| 2679 | [Sum in a Matrix](../problems/2679-sum-in-a-matrix/README.md) | Medium | Each round removes the largest number of every row; sorting each row lines those up in columns, so add up the largest value of each column | local tests only |
+| 2680 | [Maximum OR](../problems/2680-maximum-or/README.md) | Medium | All k doublings should go to one number (the highest bit matters most); try each number: OR of everything before it, that number shifted left by k, and OR of everything after it | local tests only |
+| 2681 | [Power of Heroes](../problems/2681-power-of-heroes/README.md) | Hard | Sort; for each number as the maximum, every earlier number can be the minimum of 2^(gap - 1) groups; keep that weighted sum of possible minimums as you go, and add max^2 * (max + sum) | local tests only |
+| 2682 | [Find the Losers of the Circular Game](../problems/2682-find-the-losers-of-the-circular-game/README.md) | Easy | Simulate: on turn i the ball moves i * k places around the circle; stop when someone gets it twice; everyone who never got it loses | local tests only |
+| 2683 | [Neighboring Bitwise XOR](../problems/2683-neighboring-bitwise-xor/README.md) | Medium | Each original value appears in exactly two derived values, so XOR-ing all derived values gives 0 for any real original; and if it is 0, starting from original[0] = 0 always works | local tests only |
+| 2684 | [Maximum Number of Moves in a Grid](../problems/2684-maximum-number-of-moves-in-a-grid/README.md) | Medium | Start with every cell of the first column reachable; go column by column, marking a cell reachable if a neighbour in the previous column (up-left, left, down-left) is reachable and smaller; the answer is the last column reached | local tests only |
+| 2685 | [Count the Number of Complete Components](../problems/2685-count-the-number-of-complete-components/README.md) | Medium | Find each connected group; it is complete when it has every possible edge: with v nodes, exactly v(v - 1) / 2 edges | local tests only |
+| 2696 | [Minimum String Length After Removing Substrings](../problems/2696-minimum-string-length-after-removing-substrings/README.md) | Easy | Push letters onto a stack; when the top and the new letter form 'AB' or 'CD', remove the top instead of pushing | local tests only |

@@ -1,0 +1,33 @@
+{
+  "id": 2678,
+  "slug": "number-of-senior-citizens",
+  "title": "Number of Senior Citizens",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "read-fixed-positions"
+  ],
+  "signature": {
+    "name": "countSeniors",
+    "params": [
+      {
+        "name": "details",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "read_age",
+      "name": "The age is the two characters after the 11-character phone number and gender; count the people older than 60",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

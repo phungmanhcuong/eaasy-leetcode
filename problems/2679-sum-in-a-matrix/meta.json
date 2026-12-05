@@ -1,0 +1,36 @@
+{
+  "id": 2679,
+  "slug": "sum-in-a-matrix",
+  "title": "Sum in a Matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "sort-rows-then-columns"
+  ],
+  "signature": {
+    "name": "matrixSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_rows",
+      "name": "Each round removes the largest number of every row; sorting each row lines those up in columns, so add up the largest value of each column",
+      "time": "O(m * n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

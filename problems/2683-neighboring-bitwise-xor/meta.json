@@ -1,0 +1,33 @@
+{
+  "id": 2683,
+  "slug": "neighboring-bitwise-xor",
+  "title": "Neighboring Bitwise XOR",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "xor-chain"
+  ],
+  "signature": {
+    "name": "doesValidArrayExist",
+    "params": [
+      {
+        "name": "derived",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_of_all",
+      "name": "Each original value appears in exactly two derived values, so XOR-ing all derived values gives 0 for any real original; and if it is 0, starting from original[0] = 0 always works",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

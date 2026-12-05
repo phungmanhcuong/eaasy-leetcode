@@ -1,0 +1,39 @@
+{
+  "id": 2685,
+  "slug": "count-the-number-of-complete-components",
+  "title": "Count the Number of Complete Components",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "component-node-and-edge-counts"
+  ],
+  "signature": {
+    "name": "countCompleteComponents",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_per_component",
+      "name": "Find each connected group; it is complete when it has every possible edge: with v nodes, exactly v(v - 1) / 2 edges",
+      "time": "O(n + E)",
+      "space": "O(n + E)"
+    }
+  ]
+}
