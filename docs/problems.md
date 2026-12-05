@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1759 problems solved.
+1766 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1765,3 +1765,10 @@
 | 2287 | [Rearrange Characters to Make Target String](../problems/2287-rearrange-characters-to-make-target-string/README.md) | Easy | Count letters in both strings; each letter of target allows count_in_s / count_in_target copies; the answer is the smallest of those | local tests only |
 | 2288 | [Apply Discount to Prices](../problems/2288-apply-discount-to-prices/README.md) | Medium | A word is a price if it is '$' followed by digits only; work in whole cents (price * (100 - discount)) so there is no rounding error, then print with two decimals | local tests only |
 | 2289 | [Steps to Make Array Non-decreasing](../problems/2289-steps-to-make-array-non-decreasing/README.md) | Medium | Each number is removed by the nearest bigger number on its left; keep a decreasing stack of (number, step when it is removed); a new number is removed one step after the slowest smaller number it clears from the stack | local tests only |
+| 2290 | [Minimum Obstacle Removal to Reach Corner](../problems/2290-minimum-obstacle-removal-to-reach-corner/README.md) | Hard | Moving into an empty cell costs 0 and into an obstacle costs 1; a BFS with a double-ended queue (cost-0 moves to the front, cost-1 moves to the back) finds the cheapest path | local tests only |
+| 2293 | [Min Max Game](../problems/2293-min-max-game/README.md) | Easy | Build each new array from pairs: even positions take the min of their pair, odd positions the max; repeat until one number is left | local tests only |
+| 2294 | [Partition Array Such That Maximum Difference Is K](../problems/2294-partition-array-such-that-maximum-difference-is-k/README.md) | Medium | Sort; start a group at the smallest number not yet grouped and put in everything up to that number + k | local tests only |
+| 2295 | [Replace Elements in an Array](../problems/2295-replace-elements-in-an-array/README.md) | Medium | Keep a map from each value to its index; each operation looks up the old value's index, writes the new value there, and moves the map entry | local tests only |
+| 2296 | [Design a Text Editor](../problems/2296-design-a-text-editor/README.md) | Hard | Keep the text left of the cursor and the text right of it (stored backwards) as two stacks; typing and deleting touch only the left stack, and moving the cursor moves letters between the stacks | local tests only |
+| 2299 | [Strong Password Checker II](../problems/2299-strong-password-checker-ii/README.md) | Easy | Check each rule in turn: length at least 8, a lowercase letter, an uppercase letter, a digit, a special character, and no two equal characters next to each other | local tests only |
+| 2300 | [Successful Pairs of Spells and Potions](../problems/2300-successful-pairs-of-spells-and-potions/README.md) | Medium | Sort the potions; for each spell, the strong enough potions are those at least ceil(success / spell): binary search where they start | local tests only |

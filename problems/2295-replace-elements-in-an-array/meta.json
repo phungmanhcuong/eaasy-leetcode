@@ -1,0 +1,38 @@
+{
+  "id": 2295,
+  "slug": "replace-elements-in-an-array",
+  "title": "Replace Elements in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "value-to-index-map"
+  ],
+  "signature": {
+    "name": "arrayChange",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "operations"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "index_map",
+      "name": "Keep a map from each value to its index; each operation looks up the old value's index, writes the new value there, and moves the map entry",
+      "time": "O(n + m)",
+      "space": "O(n)"
+    }
+  ]
+}

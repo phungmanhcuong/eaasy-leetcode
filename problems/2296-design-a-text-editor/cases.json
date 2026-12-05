@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "TextEditor",
+        "addText",
+        "deleteText",
+        "addText",
+        "cursorRight",
+        "cursorLeft",
+        "deleteText",
+        "cursorLeft",
+        "cursorRight"
+      ],
+      "args": [
+        [],
+        [
+          "leetcode"
+        ],
+        [
+          4
+        ],
+        [
+          "practice"
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ],
+        [
+          10
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      "expected": [
+        null,
+        null,
+        4,
+        null,
+        "etpractice",
+        "leet",
+        4,
+        "",
+        "practi"
+      ]
+    }
+  ]
+}

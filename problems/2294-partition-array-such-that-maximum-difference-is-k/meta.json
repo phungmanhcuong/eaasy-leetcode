@@ -1,0 +1,38 @@
+{
+  "id": 2294,
+  "slug": "partition-array-such-that-maximum-difference-is-k",
+  "title": "Partition Array Such That Maximum Difference Is K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-greedy-groups"
+  ],
+  "signature": {
+    "name": "partitionArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_cut",
+      "name": "Sort; start a group at the smallest number not yet grouped and put in everything up to that number + k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

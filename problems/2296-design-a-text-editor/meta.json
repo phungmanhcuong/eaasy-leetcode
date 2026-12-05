@@ -1,0 +1,86 @@
+{
+  "id": 2296,
+  "slug": "design-a-text-editor",
+  "title": "Design a Text Editor",
+  "difficulty": "Hard",
+  "topics": [
+    "linked-list",
+    "string",
+    "stack",
+    "design",
+    "simulation",
+    "doubly-linked-list"
+  ],
+  "patterns": [
+    "two-stacks-around-a-cursor",
+    "design"
+  ],
+  "signature": {
+    "classname": "TextEditor",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "text"
+          }
+        ],
+        "name": "addText",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "k"
+          }
+        ],
+        "name": "deleteText",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "k"
+          }
+        ],
+        "name": "cursorLeft",
+        "return": {
+          "type": "string"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "k"
+          }
+        ],
+        "name": "cursorRight",
+        "return": {
+          "type": "string"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "two_stacks",
+      "name": "Keep the text left of the cursor and the text right of it (stored backwards) as two stacks; typing and deleting touch only the left stack, and moving the cursor moves letters between the stacks",
+      "time": "O(k) per call",
+      "space": "O(total text)"
+    }
+  ]
+}

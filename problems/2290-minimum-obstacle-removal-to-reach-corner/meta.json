@@ -1,0 +1,39 @@
+{
+  "id": 2290,
+  "slug": "minimum-obstacle-removal-to-reach-corner",
+  "title": "Minimum Obstacle Removal to Reach Corner",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "matrix",
+    "shortest-path",
+    "0-1-bfs",
+    "dijkstra"
+  ],
+  "patterns": [
+    "zero-one-bfs"
+  ],
+  "signature": {
+    "name": "minimumObstacles",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_one_bfs",
+      "name": "Moving into an empty cell costs 0 and into an obstacle costs 1; a BFS with a double-ended queue (cost-0 moves to the front, cost-1 moves to the back) finds the cheapest path",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

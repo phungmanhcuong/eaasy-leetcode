@@ -1,0 +1,33 @@
+{
+  "id": 2293,
+  "slug": "min-max-game",
+  "title": "Min Max Game",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "minMaxGame",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "halve_rounds",
+      "name": "Build each new array from pairs: even positions take the min of their pair, odd positions the max; repeat until one number is left",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

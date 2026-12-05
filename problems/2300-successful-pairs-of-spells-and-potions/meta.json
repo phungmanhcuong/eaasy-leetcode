@@ -1,0 +1,43 @@
+{
+  "id": 2300,
+  "slug": "successful-pairs-of-spells-and-potions",
+  "title": "Successful Pairs of Spells and Potions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-binary-search"
+  ],
+  "signature": {
+    "name": "successfulPairs",
+    "params": [
+      {
+        "name": "spells",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "potions"
+      },
+      {
+        "type": "long",
+        "name": "success"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_potions",
+      "name": "Sort the potions; for each spell, the strong enough potions are those at least ceil(success / spell): binary search where they start",
+      "time": "O((n + m) log m)",
+      "space": "O(m)"
+    }
+  ]
+}

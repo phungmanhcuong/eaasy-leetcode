@@ -1,0 +1,32 @@
+{
+  "id": 2299,
+  "slug": "strong-password-checker-ii",
+  "title": "Strong Password Checker II",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "check-rules"
+  ],
+  "signature": {
+    "name": "strongPasswordCheckerII",
+    "params": [
+      {
+        "name": "password",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_rule",
+      "name": "Check each rule in turn: length at least 8, a lowercase letter, an uppercase letter, a digit, a special character, and no two equal characters next to each other",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
