@@ -1,0 +1,35 @@
+{
+  "id": 2193,
+  "slug": "minimum-number-of-moves-to-make-palindrome",
+  "title": "Minimum Number of Moves to Make Palindrome",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy",
+    "binary-indexed-tree"
+  ],
+  "patterns": [
+    "greedy-match-the-outer-letters"
+  ],
+  "signature": {
+    "name": "minMovesToMakePalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fix_the_ends",
+      "name": "Look at the first letter; find its last copy and swap that copy to the end; both ends are now done, so drop them and repeat; a letter with no partner belongs in the middle, which costs half the length",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

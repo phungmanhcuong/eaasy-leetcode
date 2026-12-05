@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1680 problems solved.
+1687 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1686,3 +1686,10 @@
 | 2188 | [Minimum Time to Finish the Race](../problems/2188-minimum-time-to-finish-the-race/README.md) | Hard | A tire is never worth keeping once one lap costs more than changing plus a fresh lap, so stints are short (about 20 laps at most); compute the cheapest stint of each length over all tires; then best[i] = min over the last stint length k of best[i - k] + changeTime + stint[k] | local tests only |
 | 2190 | [Most Frequent Number Following Key In an Array](../problems/2190-most-frequent-number-following-key-in-an-array/README.md) | Easy | For every place where key appears, count the number right after it; return the most counted | local tests only |
 | 2191 | [Sort the Jumbled Numbers](../problems/2191-sort-the-jumbled-numbers/README.md) | Medium | Compute each number's mapped value by replacing every digit; sort by that value, keeping equal ones in their original order | local tests only |
+| 2192 | [All Ancestors of a Node in a Directed Acyclic Graph](../problems/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/README.md) | Medium | For each node in increasing order, walk everything it can reach and add it as an ancestor there; going in order keeps every list sorted | local tests only |
+| 2193 | [Minimum Number of Moves to Make Palindrome](../problems/2193-minimum-number-of-moves-to-make-palindrome/README.md) | Hard | Look at the first letter; find its last copy and swap that copy to the end; both ends are now done, so drop them and repeat; a letter with no partner belongs in the middle, which costs half the length | local tests only |
+| 2194 | [Cells in a Range on an Excel Sheet](../problems/2194-cells-in-a-range-on-an-excel-sheet/README.md) | Easy | Loop over the columns from the first letter to the second, and inside over the rows; write each cell name | local tests only |
+| 2195 | [Append K Integers With Minimal Sum](../problems/2195-append-k-integers-with-minimal-sum/README.md) | Medium | Use the smallest numbers not in the array: go through the sorted distinct numbers and fill the gap before each one (a run of consecutive numbers, summed with a formula) until k numbers are used | local tests only |
+| 2196 | [Create Binary Tree From Descriptions](../problems/2196-create-binary-tree-from-descriptions/README.md) | Medium | Create each value's node once in a map; link children as described; the root is the only value that is never a child | local tests only |
+| 2197 | [Replace Non-Coprime Numbers in Array](../problems/2197-replace-non-coprime-numbers-in-array/README.md) | Hard | Push numbers onto a stack; after each push, while the top two share a factor (gcd > 1), replace them with their LCM | local tests only |
+| 2200 | [Find All K-Distant Indices in an Array](../problems/2200-find-all-k-distant-indices-in-an-array/README.md) | Easy | Every key at j marks the indexes j - k .. j + k; walk the keys in order and add the marked indexes not added yet | local tests only |

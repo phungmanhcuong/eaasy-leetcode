@@ -1,0 +1,41 @@
+{
+  "id": 2200,
+  "slug": "find-all-k-distant-indices-in-an-array",
+  "title": "Find All K-Distant Indices in an Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "mark-ranges-around-keys"
+  ],
+  "signature": {
+    "name": "findKDistantIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "key"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_ranges",
+      "name": "Every key at j marks the indexes j - k .. j + k; walk the keys in order and add the marked indexes not added yet",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

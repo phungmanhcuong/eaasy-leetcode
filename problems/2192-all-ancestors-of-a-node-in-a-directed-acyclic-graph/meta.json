@@ -1,0 +1,40 @@
+{
+  "id": 2192,
+  "slug": "all-ancestors-of-a-node-in-a-directed-acyclic-graph",
+  "title": "All Ancestors of a Node in a Directed Acyclic Graph",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "dfs-from-each-node"
+  ],
+  "signature": {
+    "name": "getAncestors",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "push_down_from_each",
+      "name": "For each node in increasing order, walk everything it can reach and add it as an ancestor there; going in order keeps every list sorted",
+      "time": "O(n * (n + E))",
+      "space": "O(n^2)"
+    }
+  ]
+}

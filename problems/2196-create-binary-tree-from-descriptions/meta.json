@@ -1,0 +1,35 @@
+{
+  "id": 2196,
+  "slug": "create-binary-tree-from-descriptions",
+  "title": "Create Binary Tree From Descriptions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "build-tree-from-edges"
+  ],
+  "signature": {
+    "name": "createBinaryTree",
+    "params": [
+      {
+        "name": "descriptions",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "map_of_nodes",
+      "name": "Create each value's node once in a map; link children as described; the root is the only value that is never a child",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

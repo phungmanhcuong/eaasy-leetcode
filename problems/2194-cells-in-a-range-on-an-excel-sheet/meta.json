@@ -1,0 +1,32 @@
+{
+  "id": 2194,
+  "slug": "cells-in-a-range-on-an-excel-sheet",
+  "title": "Cells in a Range on an Excel Sheet",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "two-nested-loops"
+  ],
+  "signature": {
+    "name": "cellsInRange",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "columns_then_rows",
+      "name": "Loop over the columns from the first letter to the second, and inside over the rows; write each cell name",
+      "time": "O(cells)",
+      "space": "O(cells)"
+    }
+  ]
+}

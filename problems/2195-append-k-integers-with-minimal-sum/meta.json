@@ -1,0 +1,39 @@
+{
+  "id": 2195,
+  "slug": "append-k-integers-with-minimal-sum",
+  "title": "Append K Integers With Minimal Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "fill-gaps-with-arithmetic-sums"
+  ],
+  "signature": {
+    "name": "minimalKSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fill_gaps",
+      "name": "Use the smallest numbers not in the array: go through the sorted distinct numbers and fill the gap before each one (a run of consecutive numbers, summed with a formula) until k numbers are used",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

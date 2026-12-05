@@ -1,0 +1,37 @@
+{
+  "id": 2197,
+  "slug": "replace-non-coprime-numbers-in-array",
+  "title": "Replace Non-Coprime Numbers in Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "stack",
+    "number-theory",
+    "least-common-multiple",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "stack-merge-with-the-top"
+  ],
+  "signature": {
+    "name": "replaceNonCoprimes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_on_stack",
+      "name": "Push numbers onto a stack; after each push, while the top two share a factor (gcd > 1), replace them with their LCM",
+      "time": "O(n log max)",
+      "space": "O(n)"
+    }
+  ]
+}
