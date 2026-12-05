@@ -1,0 +1,36 @@
+{
+  "id": 2221,
+  "slug": "find-triangular-sum-of-an-array",
+  "title": "Find Triangular Sum of an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation",
+    "combinatorics",
+    "number-theory"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "triangularSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_rows",
+      "name": "Replace the array by the sums of neighbouring pairs (mod 10) until one number is left",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

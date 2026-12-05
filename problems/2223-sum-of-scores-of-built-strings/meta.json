@@ -1,0 +1,39 @@
+{
+  "id": 2223,
+  "slug": "sum-of-scores-of-built-strings",
+  "title": "Sum of Scores of Built Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "binary-search",
+    "rolling-hash",
+    "suffix-array",
+    "string-matching",
+    "hash-function",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm"
+  ],
+  "patterns": [
+    "z-function"
+  ],
+  "signature": {
+    "name": "sumScores",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "z_function",
+      "name": "Each score is the longest common prefix of a suffix and the whole string, which is exactly the Z-function; sum it (the full string adds n)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

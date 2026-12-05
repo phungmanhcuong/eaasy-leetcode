@@ -1,0 +1,38 @@
+{
+  "id": 2218,
+  "slug": "maximum-value-of-k-coins-from-piles",
+  "title": "Maximum Value of K Coins From Piles",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "group-knapsack"
+  ],
+  "signature": {
+    "name": "maxValueOfCoins",
+    "params": [
+      {
+        "name": "piles",
+        "type": "list<list<integer>>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pile_knapsack",
+      "name": "From each pile you take some number of coins from the top; dp[j] = best value using j coins over the piles seen so far; for each new pile try taking 0, 1, 2, ... coins (prefix sums)",
+      "time": "O(k * total coins)",
+      "space": "O(k)"
+    }
+  ]
+}

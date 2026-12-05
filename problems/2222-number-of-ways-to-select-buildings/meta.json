@@ -1,0 +1,34 @@
+{
+  "id": 2222,
+  "slug": "number-of-ways-to-select-buildings",
+  "title": "Number of Ways to Select Buildings",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "count-by-the-middle"
+  ],
+  "signature": {
+    "name": "numberOfWays",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_middle",
+      "name": "Valid picks are 010 or 101; for each building as the middle, multiply the opposite-type buildings before it by those after it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

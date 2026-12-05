@@ -1,0 +1,35 @@
+{
+  "id": 2225,
+  "slug": "find-players-with-zero-or-one-losses",
+  "title": "Find Players With Zero or One Losses",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "count-losses"
+  ],
+  "signature": {
+    "name": "findWinners",
+    "params": [
+      {
+        "type": "integer[][]",
+        "name": "matches"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "loss_counts",
+      "name": "Count each player's losses (players who only won get 0); list the players with 0 losses and with exactly 1, sorted",
+      "time": "O(m log m)",
+      "space": "O(m)"
+    }
+  ]
+}

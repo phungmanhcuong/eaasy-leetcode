@@ -1,0 +1,75 @@
+{
+  "id": 2227,
+  "slug": "encrypt-and-decrypt-strings",
+  "title": "Encrypt and Decrypt Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "design",
+    "trie"
+  ],
+  "patterns": [
+    "precompute-answers",
+    "design"
+  ],
+  "signature": {
+    "classname": "Encrypter",
+    "constructor": {
+      "params": [
+        {
+          "name": "keys",
+          "type": "character[]"
+        },
+        {
+          "type": "string[]",
+          "name": "values"
+        },
+        {
+          "name": "dictionary",
+          "type": "string[]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "word1"
+          }
+        ],
+        "name": "encrypt",
+        "return": {
+          "type": "string"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "word2"
+          }
+        ],
+        "name": "decrypt",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "count_encrypted_dictionary",
+      "name": "Encrypt by mapping each letter; for decrypt, do not search backwards: encrypt every dictionary word once and count the results, so a decrypt query is one lookup",
+      "time": "O(dictionary length) to build, O(word length) per call",
+      "space": "O(dictionary length)"
+    }
+  ]
+}

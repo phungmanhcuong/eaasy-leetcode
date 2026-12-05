@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1699 problems solved.
+1711 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1705,3 +1705,15 @@
 | 2212 | [Maximum Points in an Archery Competition](../problems/2212-maximum-points-in-an-archery-competition/README.md) | Medium | Bob wins a section by shooting one more arrow than Alice there; try every set of sections to win (2^12); keep the best affordable one and put the leftover arrows in section 0 | local tests only |
 | 2213 | [Longest Substring of One Repeating Character](../problems/2213-longest-substring-of-one-repeating-character/README.md) | Hard | A segment tree where each node stores the longest run inside it, the run at its left end and the run at its right end; two halves merge in O(1) (joining the middle runs if the letters match); each update changes one letter and fixes O(log n) nodes | local tests only |
 | 2215 | [Find the Difference of Two Arrays](../problems/2215-find-the-difference-of-two-arrays/README.md) | Easy | Turn both arrays into sets; return the values only in the first, and the values only in the second | local tests only |
+| 2216 | [Minimum Deletions to Make Array Beautiful](../problems/2216-minimum-deletions-to-make-array-beautiful/README.md) | Medium | Walk left to right, tracking how many numbers were deleted so far; a number at an even place in the new array must differ from the next one, so delete it if it does not; finally delete one more if the length is odd | local tests only |
+| 2217 | [Find Palindrome With Fixed Length](../problems/2217-find-palindrome-with-fixed-length/README.md) | Medium | A palindrome of fixed length is decided by its first half, and halves come in increasing order: the k-th one is 10^(half - 1) + k - 1; mirror it (skip the middle digit for odd lengths); -1 if k is too big | local tests only |
+| 2218 | [Maximum Value of K Coins From Piles](../problems/2218-maximum-value-of-k-coins-from-piles/README.md) | Hard | From each pile you take some number of coins from the top; dp[j] = best value using j coins over the piles seen so far; for each new pile try taking 0, 1, 2, ... coins (prefix sums) | local tests only |
+| 2220 | [Minimum Bit Flips to Convert Number](../problems/2220-minimum-bit-flips-to-convert-number/README.md) | Easy | The bits that must flip are the ones where start and goal differ: count the 1s in start XOR goal | local tests only |
+| 2221 | [Find Triangular Sum of an Array](../problems/2221-find-triangular-sum-of-an-array/README.md) | Medium | Replace the array by the sums of neighbouring pairs (mod 10) until one number is left | local tests only |
+| 2222 | [Number of Ways to Select Buildings](../problems/2222-number-of-ways-to-select-buildings/README.md) | Medium | Valid picks are 010 or 101; for each building as the middle, multiply the opposite-type buildings before it by those after it | local tests only |
+| 2223 | [Sum of Scores of Built Strings](../problems/2223-sum-of-scores-of-built-strings/README.md) | Hard | Each score is the longest common prefix of a suffix and the whole string, which is exactly the Z-function; sum it (the full string adds n) | local tests only |
+| 2224 | [Minimum Number of Operations to Convert Time](../problems/2224-minimum-number-of-operations-to-convert-time/README.md) | Easy | Work out the difference in minutes and pay it with as many 60s as possible, then 15s, 5s and 1s (each step divides the one before, so greedy is best) | local tests only |
+| 2225 | [Find Players With Zero or One Losses](../problems/2225-find-players-with-zero-or-one-losses/README.md) | Medium | Count each player's losses (players who only won get 0); list the players with 0 losses and with exactly 1, sorted | local tests only |
+| 2226 | [Maximum Candies Allocated to K Children](../problems/2226-maximum-candies-allocated-to-k-children/README.md) | Medium | Binary search the pile size x; a pile of c candies gives c / x children their share; x works when that adds up to at least k | local tests only |
+| 2227 | [Encrypt and Decrypt Strings](../problems/2227-encrypt-and-decrypt-strings/README.md) | Hard | Encrypt by mapping each letter; for decrypt, do not search backwards: encrypt every dictionary word once and count the results, so a decrypt query is one lookup | local tests only |
+| 2231 | [Largest Number After Digit Swaps by Parity](../problems/2231-largest-number-after-digit-swaps-by-parity/README.md) | Easy | Digits can only swap with digits of the same parity, so the odd digits keep the odd places and the even digits the even places; put the largest of each group first | local tests only |

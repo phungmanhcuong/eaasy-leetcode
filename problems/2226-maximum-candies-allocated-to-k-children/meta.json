@@ -1,0 +1,37 @@
+{
+  "id": 2226,
+  "slug": "maximum-candies-allocated-to-k-children",
+  "title": "Maximum Candies Allocated to K Children",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "maximumCandies",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "candies"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_pile_size",
+      "name": "Binary search the pile size x; a pile of c candies gives c / x children their share; x works when that adds up to at least k",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

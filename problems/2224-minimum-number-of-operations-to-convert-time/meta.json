@@ -1,0 +1,38 @@
+{
+  "id": 2224,
+  "slug": "minimum-number-of-operations-to-convert-time",
+  "title": "Minimum Number of Operations to Convert Time",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-largest-step-first"
+  ],
+  "signature": {
+    "name": "convertTime",
+    "params": [
+      {
+        "name": "current",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "correct"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "largest_steps",
+      "name": "Work out the difference in minutes and pay it with as many 60s as possible, then 15s, 5s and 1s (each step divides the one before, so greedy is best)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

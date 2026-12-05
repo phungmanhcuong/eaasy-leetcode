@@ -1,0 +1,33 @@
+{
+  "id": 2231,
+  "slug": "largest-number-after-digit-swaps-by-parity",
+  "title": "Largest Number After Digit Swaps by Parity",
+  "difficulty": "Easy",
+  "topics": [
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sort-within-groups"
+  ],
+  "signature": {
+    "name": "largestInteger",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_parity",
+      "name": "Digits can only swap with digits of the same parity, so the odd digits keep the odd places and the even digits the even places; put the largest of each group first",
+      "time": "O(d log d)",
+      "space": "O(d)"
+    }
+  ]
+}

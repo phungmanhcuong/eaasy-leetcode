@@ -1,0 +1,34 @@
+{
+  "id": 2216,
+  "slug": "minimum-deletions-to-make-array-beautiful",
+  "title": "Minimum Deletions to Make Array Beautiful",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-scan-with-shift"
+  ],
+  "signature": {
+    "name": "minDeletion",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_deletions",
+      "name": "Walk left to right, tracking how many numbers were deleted so far; a number at an even place in the new array must differ from the next one, so delete it if it does not; finally delete one more if the length is odd",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

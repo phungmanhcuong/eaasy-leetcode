@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["Encrypter", "encrypt", "decrypt"],
+     "args": [[["a", "b", "c", "d"], ["ei", "zf", "ei", "am"], ["abcd", "acbd", "adbc", "badc", "dacb", "cadb", "cbda", "abad"]], ["abcd"], ["eizfeiam"]],
+     "expected": [null, "eizfeiam", 2]},
+    {"name": "unknown letter",
+     "ops": ["Encrypter", "encrypt", "decrypt"],
+     "args": [[["a"], ["xy"], ["a", "aa"]], ["ab"], ["xyxy"]],
+     "expected": [null, "", 1]}
+  ]
+}

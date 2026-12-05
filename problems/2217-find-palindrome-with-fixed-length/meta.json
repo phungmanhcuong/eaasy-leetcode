@@ -1,0 +1,37 @@
+{
+  "id": 2217,
+  "slug": "find-palindrome-with-fixed-length",
+  "title": "Find Palindrome With Fixed Length",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "build-palindrome-from-half"
+  ],
+  "signature": {
+    "name": "kthPalindrome",
+    "params": [
+      {
+        "name": "queries",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "intLength"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kth_half",
+      "name": "A palindrome of fixed length is decided by its first half, and halves come in increasing order: the k-th one is 10^(half - 1) + k - 1; mirror it (skip the middle digit for odd lengths); -1 if k is too big",
+      "time": "O(q * L)",
+      "space": "O(q)"
+    }
+  ]
+}

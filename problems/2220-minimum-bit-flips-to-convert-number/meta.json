@@ -1,0 +1,36 @@
+{
+  "id": 2220,
+  "slug": "minimum-bit-flips-to-convert-number",
+  "title": "Minimum Bit Flips to Convert Number",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "xor-then-count-bits"
+  ],
+  "signature": {
+    "name": "minBitFlips",
+    "params": [
+      {
+        "name": "start",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "goal"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_popcount",
+      "name": "The bits that must flip are the ones where start and goal differ: count the 1s in start XOR goal",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
