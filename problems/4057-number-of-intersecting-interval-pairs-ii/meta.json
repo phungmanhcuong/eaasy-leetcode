@@ -1,0 +1,35 @@
+{
+  "id": 4057,
+  "slug": "number-of-intersecting-interval-pairs-ii",
+  "title": "Number of Intersecting Interval Pairs II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "complement-counting",
+    "binary-search"
+  ],
+  "signature": {
+    "name": "countIntersectingIntervals",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_minus_apart",
+      "name": "Two intervals miss each other exactly when one ends before the other starts; for each interval, count the starts after its end with binary search on the sorted starts, and subtract all such pairs from n(n - 1)/2",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

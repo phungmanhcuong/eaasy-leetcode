@@ -1,0 +1,34 @@
+{
+  "id": 4059,
+  "slug": "lexicographically-largest-power-array",
+  "title": "Lexicographically Largest Power Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "greedy-refinement"
+  ],
+  "signature": {
+    "name": "largestPower",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_groups",
+      "name": "Decide the order bit by bit from the top: keep groups whose inner order is still free; for each bit, the run passes every leading group whose numbers all have the bit, and in the first group that does not, the numbers with the bit move to the front (the group splits in two)",
+      "time": "O(15 n)",
+      "space": "O(n)"
+    }
+  ]
+}

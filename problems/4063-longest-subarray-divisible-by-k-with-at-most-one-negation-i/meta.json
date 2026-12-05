@@ -1,0 +1,38 @@
+{
+  "id": 4063,
+  "slug": "longest-subarray-divisible-by-k-with-at-most-one-negation-i",
+  "title": "Longest Subarray Divisible by K with At Most One Negation I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "grow-every-subarray"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_with_residues",
+      "name": "Negating x changes the sum by -2x; so a subarray works when its sum is 0 mod k, or equals 2x mod k for one of its elements; grow every subarray from its start, keeping its sum and the set of 2x mod k values inside it",
+      "time": "O(n^2)",
+      "space": "O(k)"
+    }
+  ]
+}

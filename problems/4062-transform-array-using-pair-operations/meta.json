@@ -1,0 +1,37 @@
+{
+  "id": 4062,
+  "slug": "transform-array-using-pair-operations",
+  "title": "Transform Array Using Pair Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "brainteaser"
+  ],
+  "patterns": [
+    "invariant"
+  ],
+  "signature": {
+    "name": "canTransform",
+    "params": [
+      {
+        "name": "source",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "same_total",
+      "name": "An operation keeps the total sum and can set any one element to any value (the partner absorbs the difference); so the target is reachable exactly when its sum equals the source's sum",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

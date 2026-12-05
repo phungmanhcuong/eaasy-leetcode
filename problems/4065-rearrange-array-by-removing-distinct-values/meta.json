@@ -1,0 +1,38 @@
+{
+  "id": 4065,
+  "slug": "rearrange-array-by-removing-distinct-values",
+  "title": "Rearrange Array by Removing Distinct Values",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "heap-priority-queue",
+    "simulation",
+    "counting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "counting"
+  ],
+  "signature": {
+    "name": "rearrangeArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rounds_by_count",
+      "name": "Round t takes one copy of every value that still has more than t copies, in ascending order; count each value, then list the rounds",
+      "time": "O(n + V * rounds)",
+      "space": "O(V)"
+    }
+  ]
+}

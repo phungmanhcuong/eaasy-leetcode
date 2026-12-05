@@ -1,0 +1,40 @@
+{
+  "id": 4064,
+  "slug": "longest-subarray-divisible-by-k-with-at-most-one-negation-ii",
+  "title": "Longest Subarray Divisible by K with At Most One Negation II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-residues",
+    "sweep-with-next-position"
+  ],
+  "signature": {
+    "name": "longestSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "residue_pairs_sweep",
+      "name": "A subarray between prefix sums with residues a (start) and b (end) works when a = b, or when some element inside has 2x = b - a (mod k); for each pair of residues only the first a and the last b matter, so sweep starts from right to left, keeping for each value of 2x mod k its nearest position, and test every end residue b",
+      "time": "O(n + R^2)",
+      "space": "O(n + k)"
+    }
+  ]
+}

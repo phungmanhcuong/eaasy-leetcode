@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3], [0, 2, 4]], "expected": true},
+    {"name": "example 2", "args": [[-5, -5], [-15, 5]], "expected": true},
+    {"name": "example 3", "args": [[1, 2, 1], [0, 2, 5]], "expected": false},
+    {"name": "big sums", "args": [[1000000000, 1000000000], [-1000000000, -1000000000]], "expected": false}
+  ]
+}

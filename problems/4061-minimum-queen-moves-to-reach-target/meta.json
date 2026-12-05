@@ -1,0 +1,37 @@
+{
+  "id": 4061,
+  "slug": "minimum-queen-moves-to-reach-target",
+  "title": "Minimum Queen Moves to Reach Target",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "chess-geometry"
+  ],
+  "signature": {
+    "name": "minQueenMoves",
+    "params": [
+      {
+        "name": "source",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_one_two",
+      "name": "0 moves if already there; 1 if they share a row, column or diagonal; otherwise 2 (a queen can always reach any square in two moves on an empty board)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
