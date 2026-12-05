@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1203 problems solved.
+1215 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1209,3 +1209,15 @@
 | 1561 | [Maximum Number of Coins You Can Get](../problems/1561-maximum-number-of-coins-you-can-get/README.md) | Medium | Sort; each round Alice takes the largest, you the next largest, Bob the smallest; so you get every second pile from the top, n/3 times | local tests only |
 | 1562 | [Find Latest Group of Size M](../problems/1562-find-latest-group-of-size-m/README.md) | Medium | When a bit turns on, join it with the runs on either side; store each run's length at its two ends and keep a count of runs with length m | local tests only |
 | 1563 | [Stone Game V](../problems/1563-stone-game-v/README.md) | Hard | best[i][j] = Alice's best score on stones i..j: try every split; Bob throws away the heavier part, Alice keeps the lighter part's sum and continues on it | local tests only |
+| 1566 | [Detect Pattern of Length M Repeated K or More Times](../problems/1566-detect-pattern-of-length-m-repeated-k-or-more-times/README.md) | Easy | A block of length m repeats k times exactly when (k - 1) * m positions in a row each equal the value m positions earlier | local tests only |
+| 1567 | [Maximum Length of Subarray With Positive Product](../problems/1567-maximum-length-of-subarray-with-positive-product/README.md) | Medium | For subarrays ending here, keep the longest with a positive product and the longest with a negative product; a negative number swaps them, a zero resets both | local tests only |
+| 1568 | [Minimum Number of Days to Disconnect Island](../problems/1568-minimum-number-of-days-to-disconnect-island/README.md) | Hard | The answer is 0, 1 or 2: 0 if the land is not exactly one island; 1 if removing some single land cell breaks it; otherwise 2 (a corner can always be cut off with two cells) | local tests only |
+| 1569 | [Number of Ways to Reorder Array to Get Same BST](../problems/1569-number-of-ways-to-reorder-array-to-get-same-bst/README.md) | Hard | The first number is the root; the smaller numbers build the left subtree and the larger the right; their orders can be interleaved in C(n - 1, left size) ways; multiply recursively and subtract the original order | local tests only |
+| 1572 | [Matrix Diagonal Sum](../problems/1572-matrix-diagonal-sum/README.md) | Easy | Add mat[i][i] and mat[i][n-1-i] for every row; for odd n the centre was added twice, so subtract it once | local tests only |
+| 1573 | [Number of Ways to Split a String](../problems/1573-number-of-ways-to-split-a-string/README.md) | Medium | Each part needs a third of the ones; a cut can go anywhere in the run of zeros after the last one of the first (and second) third; multiply the choices | local tests only |
+| 1574 | [Shortest Subarray to be Removed to Make Array Sorted](../problems/1574-shortest-subarray-to-be-removed-to-make-array-sorted/README.md) | Medium | Keep a sorted prefix and a sorted suffix; for each prefix end, move a pointer in the suffix to the first value that is not smaller, and remove what lies between | local tests only |
+| 1575 | [Count All Possible Routes](../problems/1575-count-all-possible-routes/README.md) | Hard | ways[fuel][city] = routes from city to finish using at most this much fuel; fill it for fuel from 0 up, trying every next city | local tests only |
+| 1576 | [Replace All ?'s to Avoid Consecutive Repeating Characters](../problems/1576-replace-all-s-to-avoid-consecutive-repeating-characters/README.md) | Easy | Fill each '?' from left to right with one of 'a', 'b', 'c' that differs from both neighbours | local tests only |
+| 1577 | [Number of Ways Where Square of Number Is Equal to Product of Two Numbers](../problems/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/README.md) | Medium | For each number x in one array, count pairs in the other array whose product is x * x using a count of values seen so far; do it both ways | local tests only |
+| 1578 | [Minimum Time to Make Rope Colorful](../problems/1578-minimum-time-to-make-rope-colorful/README.md) | Medium | In each run of the same colour, keep the balloon that takes longest to remove and remove the others: add (run total - run maximum) | local tests only |
+| 1579 | [Remove Max Number of Edges to Keep Graph Fully Traversable](../problems/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable/README.md) | Hard | Add the edges both people can use first (one union-find for each person), then each person's own edges; every edge that joins nothing new can be removed | local tests only |

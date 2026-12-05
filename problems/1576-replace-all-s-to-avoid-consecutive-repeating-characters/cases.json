@@ -1,0 +1,10 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["?zs"], "expected": "azs"},
+    {"name": "example 2", "args": ["ubv?w"], "expected": "ubvaw"},
+    {"name": "all question marks", "args": ["???"], "expected": "aba"},
+    {"name": "between equal letters", "args": ["a?a"], "expected": "aba"},
+    {"name": "no question marks", "args": ["abc"], "expected": "abc"}
+  ]
+}

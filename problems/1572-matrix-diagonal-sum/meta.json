@@ -1,0 +1,33 @@
+{
+  "id": 1572,
+  "slug": "matrix-diagonal-sum",
+  "title": "Matrix Diagonal Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "both-diagonals-centre-once"
+  ],
+  "signature": {
+    "name": "diagonalSum",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_diagonals",
+      "name": "Add mat[i][i] and mat[i][n-1-i] for every row; for odd n the centre was added twice, so subtract it once",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

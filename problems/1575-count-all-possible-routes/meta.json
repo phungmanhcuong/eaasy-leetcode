@@ -1,0 +1,46 @@
+{
+  "id": 1575,
+  "slug": "count-all-possible-routes",
+  "title": "Count All Possible Routes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "dp-over-city-and-fuel"
+  ],
+  "signature": {
+    "name": "countRoutes",
+    "params": [
+      {
+        "name": "locations",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      },
+      {
+        "type": "integer",
+        "name": "finish"
+      },
+      {
+        "type": "integer",
+        "name": "fuel"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_fuel_city",
+      "name": "ways[fuel][city] = routes from city to finish using at most this much fuel; fill it for fuel from 0 up, trying every next city",
+      "time": "O(fuel * n^2)",
+      "space": "O(fuel * n)"
+    }
+  ]
+}

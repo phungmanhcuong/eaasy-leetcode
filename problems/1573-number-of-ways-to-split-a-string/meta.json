@@ -1,0 +1,33 @@
+{
+  "id": 1573,
+  "slug": "number-of-ways-to-split-a-string",
+  "title": "Number of Ways to Split a String",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "count-cut-positions-between-ones"
+  ],
+  "signature": {
+    "name": "numWays",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gaps_after_thirds",
+      "name": "Each part needs a third of the ones; a cut can go anywhere in the run of zeros after the last one of the first (and second) third; multiply the choices",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

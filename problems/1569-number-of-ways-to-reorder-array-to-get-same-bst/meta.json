@@ -1,0 +1,43 @@
+{
+  "id": 1569,
+  "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+  "title": "Number of Ways to Reorder Array to Get Same BST",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "divide-and-conquer",
+    "dynamic-programming",
+    "tree",
+    "union-find",
+    "binary-search-tree",
+    "memoization",
+    "combinatorics",
+    "binary-tree",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "count-interleavings-with-binomials",
+    "split-by-root"
+  ],
+  "signature": {
+    "name": "numOfWays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interleave_subtrees",
+      "name": "The first number is the root; the smaller numbers build the left subtree and the larger the right; their orders can be interleaved in C(n - 1, left size) ways; multiply recursively and subtract the original order",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1578,
+  "slug": "minimum-time-to-make-rope-colorful",
+  "title": "Minimum Time to Make Rope Colorful",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "keep-the-most-expensive-in-each-run"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "colors",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "neededTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_sum_minus_max",
+      "name": "In each run of the same colour, keep the balloon that takes longest to remove and remove the others: add (run total - run maximum)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

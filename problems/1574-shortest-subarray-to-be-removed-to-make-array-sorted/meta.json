@@ -1,0 +1,36 @@
+{
+  "id": 1574,
+  "slug": "shortest-subarray-to-be-removed-to-make-array-sorted",
+  "title": "Shortest Subarray to be Removed to Make Array Sorted",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "sorted-prefix-and-suffix-two-pointers"
+  ],
+  "signature": {
+    "name": "findLengthOfShortestSubarray",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_prefix_suffix",
+      "name": "Keep a sorted prefix and a sorted suffix; for each prefix end, move a pointer in the suffix to the first value that is not smaller, and remove what lies between",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

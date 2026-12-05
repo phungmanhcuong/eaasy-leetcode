@@ -1,0 +1,39 @@
+{
+  "id": 1577,
+  "slug": "number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers",
+  "title": "Number of Ways Where Square of Number Is Equal to Product of Two Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "two-pointers"
+  ],
+  "patterns": [
+    "count-pairs-with-a-product-map"
+  ],
+  "signature": {
+    "name": "numTriplets",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "square_vs_pairs",
+      "name": "For each number x in one array, count pairs in the other array whose product is x * x using a count of values seen so far; do it both ways",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 1566,
+  "slug": "detect-pattern-of-length-m-repeated-k-or-more-times",
+  "title": "Detect Pattern of Length M Repeated K or More Times",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "compare-with-the-value-m-steps-back"
+  ],
+  "signature": {
+    "name": "containsPattern",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "match_m_back",
+      "name": "A block of length m repeats k times exactly when (k - 1) * m positions in a row each equal the value m positions earlier",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

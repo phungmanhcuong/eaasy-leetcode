@@ -1,0 +1,38 @@
+{
+  "id": 1568,
+  "slug": "minimum-number-of-days-to-disconnect-island",
+  "title": "Minimum Number of Days to Disconnect Island",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix",
+    "strongly-connected-component",
+    "articulation-point"
+  ],
+  "patterns": [
+    "answer-is-at-most-two",
+    "count-islands"
+  ],
+  "signature": {
+    "name": "minDays",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_cell",
+      "name": "The answer is 0, 1 or 2: 0 if the land is not exactly one island; 1 if removing some single land cell breaks it; otherwise 2 (a corner can always be cut off with two cells)",
+      "time": "O((m * n)^2)",
+      "space": "O(m * n)"
+    }
+  ]
+}

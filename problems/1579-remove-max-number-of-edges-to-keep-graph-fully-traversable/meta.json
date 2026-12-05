@@ -1,0 +1,37 @@
+{
+  "id": 1579,
+  "slug": "remove-max-number-of-edges-to-keep-graph-fully-traversable",
+  "title": "Remove Max Number of Edges to Keep Graph Fully Traversable",
+  "difficulty": "Hard",
+  "topics": [
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "two-union-finds-shared-edges-first"
+  ],
+  "signature": {
+    "name": "maxNumEdgesToRemove",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shared_first",
+      "name": "Add the edges both people can use first (one union-find for each person), then each person's own edges; every edge that joins nothing new can be removed",
+      "time": "O(E * α(n))",
+      "space": "O(n)"
+    }
+  ]
+}
