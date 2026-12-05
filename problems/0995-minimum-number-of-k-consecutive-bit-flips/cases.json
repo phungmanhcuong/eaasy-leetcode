@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          0,
+          1,
+          0
+        ],
+        1
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2: impossible",
+      "args": [
+        [
+          1,
+          1,
+          0
+        ],
+        2
+      ],
+      "expected": -1
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        3
+      ],
+      "expected": 3
+    },
+    {
+      "name": "already all ones",
+      "args": [
+        [
+          1,
+          1,
+          1
+        ],
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "one flip of the whole array",
+      "args": [
+        [
+          0,
+          0,
+          0
+        ],
+        3
+      ],
+      "expected": 1
+    },
+    {
+      "name": "k = n and mixed",
+      "args": [
+        [
+          0,
+          1,
+          0
+        ],
+        3
+      ],
+      "expected": -1
+    },
+    {
+      "name": "overlapping flips",
+      "args": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        2
+      ],
+      "expected": 3
+    },
+    {
+      "name": "a zero too close to the end",
+      "args": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        2
+      ],
+      "expected": -1
+    },
+    {
+      "name": "single element zero",
+      "args": [
+        [
+          0
+        ],
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "alternating",
+      "args": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        2
+      ],
+      "expected": -1
+    }
+  ]
+}

@@ -9,9 +9,8 @@ You travel on the given days of a year. Passes for 1, 7 and 30 consecutive days 
 travel days up to day `d`.
 
 - If `d` is **not** a travel day: `cost[d] = cost[d − 1]`.
-- If it is: the pass covering day `d` may be assumed to **end on day `d`** (shifting a pass later never
-  uncovers earlier travel days that could not be handled otherwise... more precisely, an optimal solution
-  exists in which the pass covering `d` ends at `d`), so
+- If it is: some pass covers day `d`, and an optimal solution exists in which that pass **ends on day
+  `d`** (moving it earlier so that it ends at `d` loses nothing: there is nothing to cover after `d` yet), so
 
 ```text
 cost[d] = min( cost[d − 1] + costs[0],  cost[d − 7] + costs[1],  cost[d − 30] + costs[2] )

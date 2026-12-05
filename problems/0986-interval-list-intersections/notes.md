@@ -14,9 +14,9 @@ the two lists (as a sorted list of closed intervals).
 Closed intervals: a single common point (`[1, 3]` and `[3, 5]`) is the interval `[3, 3]`.
 
 **Merge-style scan.** Keep one pointer per list. Intersect the two current intervals; then **advance the
-pointer whose interval ends first**: everything remaining in the other list starts after... at or after the
-other current interval's start, and intervals within a list are disjoint, so the earlier-ending interval
-cannot intersect anything further. The later-ending one may still meet the next interval of the other list.
+pointer whose interval ends first**: the intervals of a list are disjoint and sorted, so every later
+interval of the other list starts after the other list's current interval ends, hence after this one ends.
+The interval that ends later may still meet the next interval of the other list.
 
 On equal ends either pointer may advance (the next step moves the other one).
 

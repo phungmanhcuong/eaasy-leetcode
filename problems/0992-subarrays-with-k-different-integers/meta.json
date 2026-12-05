@@ -1,0 +1,47 @@
+{
+  "id": 992,
+  "slug": "subarrays-with-k-different-integers",
+  "title": "Subarrays with K Different Integers",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "counting"
+  ],
+  "patterns": [
+    "exactly-k-as-at-most-k-minus-at-most-k-1",
+    "sliding-window-with-counts",
+    "counting-subarrays"
+  ],
+  "signature": {
+    "name": "subarraysWithKDistinct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "at_most_difference",
+      "name": "Subarrays with at most k distinct values minus those with at most k - 1",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_left_pointers",
+      "name": "One pass with two left boundaries: the window with at most k distinct values and the window with fewer than k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

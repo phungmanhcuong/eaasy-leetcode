@@ -1,0 +1,40 @@
+{
+  "id": 997,
+  "slug": "find-the-town-judge",
+  "title": "Find the Town Judge",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "graph"
+  ],
+  "patterns": [
+    "in-degree-minus-out-degree",
+    "celebrity-problem",
+    "degree-counting"
+  ],
+  "signature": {
+    "name": "findJudge",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "trust",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "degree_score",
+      "name": "Score = (people who trust you) - (people you trust); the judge is the only one with score n - 1",
+      "time": "O(n + e)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-801 problems solved.
+811 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -807,3 +807,13 @@
 | 988 | [Smallest String Starting From Leaf](../problems/0988-smallest-string-starting-from-leaf/README.md) | Medium | DFS carrying the string from the current node up to the root; compare complete strings at the leaves | local tests only |
 | 989 | [Add to Array-Form of Integer](../problems/0989-add-to-array-form-of-integer/README.md) | Easy | Walk the digits from the right, using k itself as the running carry | local tests only |
 | 990 | [Satisfiability of Equality Equations](../problems/0990-satisfiability-of-equality-equations/README.md) | Medium | Union the variables of every equality, then verify that no inequality joins two variables of the same group; Build the equality graph, label its components by DFS, then check the inequalities | local tests only |
+| 991 | [Broken Calculator](../problems/0991-broken-calculator/README.md) | Medium | Go from target down to start: halve when even, add one when odd; finish with additions | local tests only |
+| 992 | [Subarrays with K Different Integers](../problems/0992-subarrays-with-k-different-integers/README.md) | Hard | Subarrays with at most k distinct values minus those with at most k - 1; One pass with two left boundaries: the window with at most k distinct values and the window with fewer than k | local tests only |
+| 993 | [Cousins in Binary Tree](../problems/0993-cousins-in-binary-tree/README.md) | Easy | Traverse the tree recording depth and parent of the two values; cousins have equal depth and different parents | local tests only |
+| 994 | [Rotting Oranges](../problems/0994-rotting-oranges/README.md) | Medium | BFS from all rotten oranges at once; each level is one minute; count the fresh oranges still left | local tests only |
+| 995 | [Minimum Number of K Consecutive Bit Flips](../problems/0995-minimum-number-of-k-consecutive-bit-flips/README.md) | Hard | Scan left to right; a 0 (after the flips still covering it) forces a flip starting here; track the active flips with start marks; The same greedy with a queue holding the start positions of the flips that still cover the current index | local tests only |
+| 996 | [Number of Squareful Arrays](../problems/0996-number-of-squareful-arrays/README.md) | Hard | Build permutations of the sorted array position by position, skipping equal values at the same position and non-square sums; Count Hamiltonian paths with DP over (used set, last index), then divide by the factorials of the multiplicities | local tests only |
+| 997 | [Find the Town Judge](../problems/0997-find-the-town-judge/README.md) | Easy | Score = (people who trust you) - (people you trust); the judge is the only one with score n - 1 | local tests only |
+| 998 | [Maximum Binary Tree II](../problems/0998-maximum-binary-tree-ii/README.md) | Medium | Walk down the right spine to the first node smaller than val; the new node takes its place with that subtree as left child | local tests only |
+| 999 | [Available Captures for Rook](../problems/0999-available-captures-for-rook/README.md) | Easy | Find the rook, then walk in each of the four directions until a piece or the border is met | local tests only |
+| 1000 | [Minimum Cost to Merge Stones](../problems/1000-minimum-cost-to-merge-stones/README.md) | Hard | Interval DP: cost to reduce stones[i..j] to as few piles as possible, splitting only where the left part collapses to one pile; Interval DP with an explicit third dimension: cost to make exactly p piles out of stones[i..j] | local tests only |

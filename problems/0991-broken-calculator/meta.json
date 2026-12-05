@@ -1,0 +1,39 @@
+{
+  "id": 991,
+  "slug": "broken-calculator",
+  "title": "Broken Calculator",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "work-backwards-from-the-target",
+    "greedy-halve-when-even",
+    "reverse-operations"
+  ],
+  "signature": {
+    "name": "brokenCalc",
+    "params": [
+      {
+        "name": "startValue",
+        "type": "integer"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backwards_greedy",
+      "name": "Go from target down to start: halve when even, add one when odd; finish with additions",
+      "time": "O(log target)",
+      "space": "O(1)"
+    }
+  ]
+}

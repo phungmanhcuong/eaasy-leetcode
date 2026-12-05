@@ -1,0 +1,35 @@
+{
+  "id": 999,
+  "slug": "available-captures-for-rook",
+  "title": "Available Captures for Rook",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "ray-casting-in-four-directions",
+    "grid-scan"
+  ],
+  "signature": {
+    "name": "numRookCaptures",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_rays",
+      "name": "Find the rook, then walk in each of the four directions until a piece or the border is met",
+      "time": "O(n) per direction on an n x n board",
+      "space": "O(1)"
+    }
+  ]
+}

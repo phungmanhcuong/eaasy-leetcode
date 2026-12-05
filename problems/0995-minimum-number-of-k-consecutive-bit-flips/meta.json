@@ -1,0 +1,49 @@
+{
+  "id": 995,
+  "slug": "minimum-number-of-k-consecutive-bit-flips",
+  "title": "Minimum Number of K Consecutive Bit Flips",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "queue",
+    "sliding-window",
+    "prefix-sum",
+    "brute-force-search"
+  ],
+  "patterns": [
+    "greedy-left-to-right-forced-flip",
+    "difference-array-of-flips",
+    "sliding-window-parity"
+  ],
+  "signature": {
+    "name": "minKBitFlips",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flip_marks",
+      "name": "Scan left to right; a 0 (after the flips still covering it) forces a flip starting here; track the active flips with start marks",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "queue_of_flips",
+      "name": "The same greedy with a queue holding the start positions of the flips that still cover the current index",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}

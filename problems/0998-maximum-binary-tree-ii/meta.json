@@ -1,0 +1,39 @@
+{
+  "id": 998,
+  "slug": "maximum-binary-tree-ii",
+  "title": "Maximum Binary Tree II",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "insert-along-the-right-spine",
+    "cartesian-tree-append",
+    "max-tree"
+  ],
+  "signature": {
+    "name": "insertIntoMaxTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "val",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_right_spine",
+      "name": "Walk down the right spine to the first node smaller than val; the new node takes its place with that subtree as left child",
+      "time": "O(h)",
+      "space": "O(1)"
+    }
+  ]
+}

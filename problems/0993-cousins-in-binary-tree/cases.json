@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1: different depths", "args": [[1, 2, 3, 4], 4, 3], "expected": false},
+    {"name": "example 2", "args": [[1, 2, 3, null, 4, null, 5], 5, 4], "expected": true},
+    {"name": "example 3", "args": [[1, 2, 3, null, 4], 2, 3], "expected": false},
+    {"name": "siblings are not cousins", "args": [[1, 2, 3, 4, 5], 4, 5], "expected": false},
+    {"name": "cousins in a full tree", "args": [[1, 2, 3, 4, 5, 6, 7], 5, 6], "expected": true},
+    {"name": "the root is nobody's cousin", "args": [[1, 2, 3], 1, 2], "expected": false},
+    {"name": "second cousins at depth three", "args": [[1, 2, 3, 4, null, null, 5, 6, null, null, 7], 6, 7], "expected": true},
+    {"name": "same parent deep down", "args": [[1, 2, null, 3, 4], 3, 4], "expected": false}
+  ]
+}

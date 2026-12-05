@@ -1,0 +1,47 @@
+{
+  "id": 1000,
+  "slug": "minimum-cost-to-merge-stones",
+  "title": "Minimum Cost to Merge Stones",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "interval-dp",
+    "merge-k-piles",
+    "feasibility-by-counting-piles",
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "mergeStones",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp_compact",
+      "name": "Interval DP: cost to reduce stones[i..j] to as few piles as possible, splitting only where the left part collapses to one pile",
+      "time": "O(n^3 / k)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "interval_dp_with_pile_count",
+      "name": "Interval DP with an explicit third dimension: cost to make exactly p piles out of stones[i..j]",
+      "time": "O(n^3 * k)",
+      "space": "O(n^2 * k)"
+    }
+  ]
+}

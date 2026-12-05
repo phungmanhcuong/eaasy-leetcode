@@ -1,0 +1,36 @@
+{
+  "id": 994,
+  "slug": "rotting-oranges",
+  "title": "Rotting Oranges",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "multi-source-bfs",
+    "time-as-bfs-level",
+    "count-remaining-targets"
+  ],
+  "signature": {
+    "name": "orangesRotting",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multi_source_bfs",
+      "name": "BFS from all rotten oranges at once; each level is one minute; count the fresh oranges still left",
+      "time": "O(rows * cols)",
+      "space": "O(rows * cols)"
+    }
+  ]
+}

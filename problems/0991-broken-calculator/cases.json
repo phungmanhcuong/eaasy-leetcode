@@ -1,0 +1,84 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        2,
+        3
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        5,
+        8
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 3",
+      "args": [
+        3,
+        10
+      ],
+      "expected": 3
+    },
+    {
+      "name": "start above target: only decrements",
+      "args": [
+        1024,
+        1
+      ],
+      "expected": 1023
+    },
+    {
+      "name": "equal",
+      "args": [
+        7,
+        7
+      ],
+      "expected": 0
+    },
+    {
+      "name": "one doubling",
+      "args": [
+        1,
+        2
+      ],
+      "expected": 1
+    },
+    {
+      "name": "large target",
+      "args": [
+        1,
+        1000000000
+      ],
+      "expected": 39
+    },
+    {
+      "name": "decrement before doubling",
+      "args": [
+        3,
+        4
+      ],
+      "expected": 2
+    },
+    {
+      "name": "odd target",
+      "args": [
+        2,
+        9
+      ],
+      "expected": 6
+    },
+    {
+      "name": "start just above target",
+      "args": [
+        10,
+        9
+      ],
+      "expected": 1
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 996,
+  "slug": "number-of-squareful-arrays",
+  "title": "Number of Squareful Arrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "backtracking-over-permutations-with-duplicates",
+    "hamiltonian-paths-in-a-small-graph",
+    "pruning-by-adjacency"
+  ],
+  "signature": {
+    "name": "numSquarefulPerms",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_skip_duplicates",
+      "name": "Build permutations of the sorted array position by position, skipping equal values at the same position and non-square sums",
+      "time": "O(n!) worst case, heavily pruned",
+      "space": "O(n)"
+    },
+    {
+      "file": "bitmask_dp",
+      "name": "Count Hamiltonian paths with DP over (used set, last index), then divide by the factorials of the multiplicities",
+      "time": "O(n^2 * 2^n)",
+      "space": "O(n * 2^n)"
+    }
+  ]
+}
