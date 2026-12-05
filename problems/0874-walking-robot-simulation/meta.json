@@ -1,0 +1,40 @@
+{
+  "id": 874,
+  "slug": "walking-robot-simulation",
+  "title": "Walking Robot Simulation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "simulation"
+  ],
+  "patterns": [
+    "grid-walk-simulation",
+    "obstacle-hash-set",
+    "direction-array"
+  ],
+  "signature": {
+    "name": "robotSim",
+    "params": [
+      {
+        "name": "commands",
+        "type": "integer[]"
+      },
+      {
+        "name": "obstacles",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_step_by_step",
+      "name": "Keep position and heading; advance one unit at a time, stopping at obstacles stored in a hash set",
+      "time": "O(commands * 9 + obstacles)",
+      "space": "O(obstacles)"
+    }
+  ]
+}

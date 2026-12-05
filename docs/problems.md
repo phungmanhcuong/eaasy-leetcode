@@ -2,7 +2,7 @@
 
 # Problems by number
 
-681 problems solved.
+691 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -687,3 +687,13 @@
 | 868 | [Binary Gap](../problems/0868-binary-gap/README.md) | Easy | Walk through the bits remembering the position of the previous 1; The same on the binary string | local tests only |
 | 869 | [Reordered Power of 2](../problems/0869-reordered-power-of-2/README.md) | Medium | Compare the sorted digits of n with the sorted digits of every power of two; Try every arrangement of the digits and test for a power of two | local tests only |
 | 870 | [Advantage Shuffle](../problems/0870-advantage-shuffle/README.md) | Medium | Go through nums2 from its largest value: answer with the largest remaining number if it wins, otherwise sacrifice the smallest; Go through nums1 in increasing order: each number beats the smallest target still unbeaten, or is set aside as a filler | local tests only |
+| 871 | [Minimum Number of Refueling Stops](../problems/0871-minimum-number-of-refueling-stops/README.md) | Hard | Drive on; whenever the tank cannot reach the next point, refuel retroactively at the largest station passed; DP: the farthest position reachable with exactly j refuelling stops | local tests only |
+| 872 | [Leaf-Similar Trees](../problems/0872-leaf-similar-trees/README.md) | Easy | Collect the leaf values of each tree left to right and compare the lists; Two explicit DFS stacks advanced one leaf at a time; stop at the first difference | local tests only |
+| 873 | [Length of Longest Fibonacci Subsequence](../problems/0873-length-of-longest-fibonacci-subsequence/README.md) | Medium | DP over the last two elements (j, k): the element before them must be arr[k] - arr[j]; For every starting pair, keep adding the two last values while the sum is in the set | local tests only |
+| 874 | [Walking Robot Simulation](../problems/0874-walking-robot-simulation/README.md) | Medium | Keep position and heading; advance one unit at a time, stopping at obstacles stored in a hash set | local tests only |
+| 875 | [Koko Eating Bananas](../problems/0875-koko-eating-bananas/README.md) | Medium | Binary search the smallest speed for which the total hours fit; Try speeds 1, 2, 3, ... until one works | local tests only |
+| 876 | [Middle of the Linked List](../problems/0876-middle-of-the-linked-list/README.md) | Easy | One pointer moves one step, the other two; when the fast one runs out, the slow one is in the middle; Count the nodes, then walk n / 2 steps | local tests only |
+| 877 | [Stone Game](../problems/0877-stone-game/README.md) | Medium | Interval DP on the best score difference the player to move can secure; With an even number of piles and an odd total, the first player always wins | local tests only |
+| 878 | [Nth Magical Number](../problems/0878-nth-magical-number/README.md) | Hard | Binary search the smallest x with x/a + x/b - x/lcm >= n; The pattern repeats every lcm(a, b): skip whole periods, then step through the remainder | local tests only |
+| 879 | [Profitable Schemes](../problems/0879-profitable-schemes/README.md) | Hard | 0/1 knapsack counting subsets by (members used, profit capped at minProfit); Top-down over (crime index, members left, profit still needed) | local tests only |
+| 880 | [Decoded String at Index](../problems/0880-decoded-string-at-index/README.md) | Medium | Compute the decoded length, then walk the encoded string backwards reducing k modulo the block lengths | local tests only |

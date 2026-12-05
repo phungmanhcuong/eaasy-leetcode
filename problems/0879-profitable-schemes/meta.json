@@ -1,0 +1,55 @@
+{
+  "id": 879,
+  "slug": "profitable-schemes",
+  "title": "Profitable Schemes",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "knapsack-problem",
+    "0-1-knapsack"
+  ],
+  "patterns": [
+    "knapsack-with-two-constraints",
+    "cap-the-profit-dimension",
+    "counting-dp"
+  ],
+  "signature": {
+    "name": "profitableSchemes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "minProfit",
+        "type": "integer"
+      },
+      {
+        "name": "group",
+        "type": "integer[]"
+      },
+      {
+        "name": "profit",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "knapsack_capped_profit",
+      "name": "0/1 knapsack counting subsets by (members used, profit capped at minProfit)",
+      "time": "O(G * n * minProfit)",
+      "space": "O(n * minProfit)"
+    },
+    {
+      "file": "memo_over_crimes",
+      "name": "Top-down over (crime index, members left, profit still needed)",
+      "time": "O(G * n * minProfit)",
+      "space": "O(G * n * minProfit)"
+    }
+  ]
+}

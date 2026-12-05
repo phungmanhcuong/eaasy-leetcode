@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        1,
+        2,
+        3
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 2",
+      "args": [
+        4,
+        2,
+        3
+      ],
+      "expected": 6
+    },
+    {
+      "name": "one divides the other",
+      "args": [
+        5,
+        2,
+        4
+      ],
+      "expected": 10
+    },
+    {
+      "name": "a common multiple counted once",
+      "args": [
+        3,
+        6,
+        4
+      ],
+      "expected": 8
+    },
+    {
+      "name": "equal numbers",
+      "args": [
+        1,
+        1,
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "coprime",
+      "args": [
+        10,
+        7,
+        3
+      ],
+      "expected": 24
+    },
+    {
+      "name": "largest inputs, equal divisors",
+      "args": [
+        1000000000,
+        40000,
+        40000
+      ],
+      "expected": 999720007
+    },
+    {
+      "name": "largest n, small divisors",
+      "args": [
+        1000000000,
+        2,
+        3
+      ],
+      "expected": 499999993
+    },
+    {
+      "name": "exactly at a common multiple",
+      "args": [
+        4,
+        2,
+        6
+      ],
+      "expected": 8
+    }
+  ]
+}

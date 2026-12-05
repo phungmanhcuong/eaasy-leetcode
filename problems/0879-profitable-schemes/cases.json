@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5, 3, [2, 2], [2, 3]], "expected": 2},
+    {"name": "example 2", "args": [10, 5, [2, 3, 5], [6, 7, 8]], "expected": 7},
+    {"name": "no profit required: the empty scheme counts", "args": [1, 0, [1], [0]], "expected": 2},
+    {"name": "not enough members", "args": [1, 1, [2], [5]], "expected": 0},
+    {"name": "one crime too large for the gang", "args": [64, 0, [80, 40], [88, 88]], "expected": 2},
+    {"name": "profit required, three crimes", "args": [5, 1, [1, 1, 1], [1, 1, 1]], "expected": 7},
+    {"name": "members are the limit", "args": [2, 2, [1, 1, 1], [1, 1, 1]], "expected": 3},
+    {"name": "crimes with zero profit", "args": [3, 0, [1, 1, 1], [0, 0, 0]], "expected": 8},
+    {"name": "profit far above the requirement", "args": [4, 1, [2, 2], [100, 100]], "expected": 3}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["leet2code3", 10], "expected": "o"},
+    {"name": "example 2", "args": ["ha22", 5], "expected": "h"},
+    {"name": "example 3: an enormous decoded string", "args": ["a2345678999999999999999", 1], "expected": "a"},
+    {"name": "no digits", "args": ["abc", 2], "expected": "b"},
+    {"name": "the last letter of a repeated block", "args": ["ab2", 4], "expected": "b"},
+    {"name": "the first letter of a repetition", "args": ["ab2", 3], "expected": "a"},
+    {"name": "a large k", "args": ["y959q969u3hb22odq595", 222280369], "expected": "y"},
+    {"name": "nested repetitions", "args": ["a2b3c4d5e6f7g8h9", 10], "expected": "c"},
+    {"name": "k equal to the full length", "args": ["abc3", 9], "expected": "c"},
+    {"name": "a letter after a repetition", "args": ["a23b", 7], "expected": "b"}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 880,
+  "slug": "decoded-string-at-index",
+  "title": "Decoded String at Index",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "work-backwards-with-lengths",
+    "modulo-on-repeated-blocks",
+    "avoid-materialising-the-string"
+  ],
+  "signature": {
+    "name": "decodeAtIndex",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "length_then_unwind",
+      "name": "Compute the decoded length, then walk the encoded string backwards reducing k modulo the block lengths",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

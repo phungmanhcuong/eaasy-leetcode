@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[3, 6, 7, 11], 8], "expected": 4},
+    {"name": "example 2: one hour per pile", "args": [[30, 11, 23, 4, 20], 5], "expected": 30},
+    {"name": "example 3", "args": [[30, 11, 23, 4, 20], 6], "expected": 23},
+    {"name": "one banana", "args": [[1], 1], "expected": 1},
+    {"name": "a huge pile, two hours", "args": [[1000000000], 2], "expected": 500000000, "skip": ["try_speeds_upwards"]},
+    {"name": "almost one banana per hour", "args": [[312884470], 312884469], "expected": 2},
+    {"name": "plenty of time", "args": [[5, 5, 5], 100], "expected": 1},
+    {"name": "exactly enough hours at speed 2", "args": [[4, 4, 4], 6], "expected": 2},
+    {"name": "large piles, tight time", "args": [[805306368, 805306368, 805306368], 1000000000], "expected": 3}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 872,
+  "slug": "leaf-similar-trees",
+  "title": "Leaf-Similar Trees",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "leaf-sequence-by-dfs",
+    "lazy-traversal-in-lockstep",
+    "tree-comparison"
+  ],
+  "signature": {
+    "name": "leafSimilar",
+    "params": [
+      {
+        "name": "root1",
+        "type": "TreeNode"
+      },
+      {
+        "name": "root2",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "collect_leaves",
+      "name": "Collect the leaf values of each tree left to right and compare the lists",
+      "time": "O(n1 + n2)",
+      "space": "O(leaves)"
+    },
+    {
+      "file": "lockstep_stacks",
+      "name": "Two explicit DFS stacks advanced one leaf at a time; stop at the first difference",
+      "time": "O(n1 + n2)",
+      "space": "O(h1 + h2)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 873,
+  "slug": "length-of-longest-fibonacci-subsequence",
+  "title": "Length of Longest Fibonacci Subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-pairs-of-indices",
+    "value-to-index-map",
+    "sequence-determined-by-two-terms"
+  ],
+  "signature": {
+    "name": "lenLongestFibSubseq",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_on_last_two",
+      "name": "DP over the last two elements (j, k): the element before them must be arr[k] - arr[j]",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    },
+    {
+      "file": "extend_every_pair",
+      "name": "For every starting pair, keep adding the two last values while the sum is in the set",
+      "time": "O(n^2 log M)",
+      "space": "O(n)"
+    }
+  ]
+}

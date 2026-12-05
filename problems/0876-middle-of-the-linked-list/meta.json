@@ -1,0 +1,40 @@
+{
+  "id": 876,
+  "slug": "middle-of-the-linked-list",
+  "title": "Middle of the Linked List",
+  "difficulty": "Easy",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "slow-and-fast-pointers",
+    "linked-list-midpoint"
+  ],
+  "signature": {
+    "name": "middleNode",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "slow_fast_pointers",
+      "name": "One pointer moves one step, the other two; when the fast one runs out, the slow one is in the middle",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_then_walk",
+      "name": "Count the nodes, then walk n / 2 steps",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 875,
+  "slug": "koko-eating-bananas",
+  "title": "Koko Eating Bananas",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "monotone-feasibility-check",
+    "ceiling-division"
+  ],
+  "signature": {
+    "name": "minEatingSpeed",
+    "params": [
+      {
+        "name": "piles",
+        "type": "integer[]"
+      },
+      {
+        "name": "h",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_speed",
+      "name": "Binary search the smallest speed for which the total hours fit",
+      "time": "O(n log M)",
+      "space": "O(1)"
+    },
+    {
+      "file": "try_speeds_upwards",
+      "name": "Try speeds 1, 2, 3, ... until one works",
+      "time": "O(n * M)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

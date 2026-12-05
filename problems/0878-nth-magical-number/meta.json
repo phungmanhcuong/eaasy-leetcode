@@ -1,0 +1,51 @@
+{
+  "id": 878,
+  "slug": "nth-magical-number",
+  "title": "Nth Magical Number",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "binary-search",
+    "least-common-multiple",
+    "inclusion-exclusion-principle"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "inclusion-exclusion-with-lcm",
+    "periodic-counting"
+  ],
+  "signature": {
+    "name": "nthMagicalNumber",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "name": "b",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_count",
+      "name": "Binary search the smallest x with x/a + x/b - x/lcm >= n",
+      "time": "O(log(n * min(a, b)))",
+      "space": "O(1)"
+    },
+    {
+      "file": "period_then_step",
+      "name": "The pattern repeats every lcm(a, b): skip whole periods, then step through the remainder",
+      "time": "O(a + b)",
+      "space": "O(1)"
+    }
+  ]
+}

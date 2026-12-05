@@ -1,0 +1,51 @@
+{
+  "id": 871,
+  "slug": "minimum-number-of-refueling-stops",
+  "title": "Minimum Number of Refueling Stops",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-regret",
+    "max-heap-of-passed-options",
+    "dp-on-number-of-stops"
+  ],
+  "signature": {
+    "name": "minRefuelStops",
+    "params": [
+      {
+        "name": "target",
+        "type": "integer"
+      },
+      {
+        "name": "startFuel",
+        "type": "integer"
+      },
+      {
+        "name": "stations",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_heap_of_passed_stations",
+      "name": "Drive on; whenever the tank cannot reach the next point, refuel retroactively at the largest station passed",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_farthest_with_stops",
+      "name": "DP: the farthest position reachable with exactly j refuelling stops",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

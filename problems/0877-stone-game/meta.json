@@ -1,0 +1,45 @@
+{
+  "id": 877,
+  "slug": "stone-game",
+  "title": "Stone Game",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "minimax-algorithm",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-theory-parity-strategy",
+    "interval-dp-score-difference",
+    "minimax"
+  ],
+  "signature": {
+    "name": "stoneGame",
+    "params": [
+      {
+        "name": "piles",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "interval_dp_difference",
+      "name": "Interval DP on the best score difference the player to move can secure",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "first_player_always_wins",
+      "name": "With an even number of piles and an odd total, the first player always wins",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
