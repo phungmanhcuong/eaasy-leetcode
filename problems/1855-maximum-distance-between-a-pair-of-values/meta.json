@@ -1,0 +1,38 @@
+{
+  "id": 1855,
+  "slug": "maximum-distance-between-a-pair-of-values",
+  "title": "Maximum Distance Between a Pair of Values",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search"
+  ],
+  "patterns": [
+    "two-pointers-on-sorted-arrays"
+  ],
+  "signature": {
+    "name": "maxDistance",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Both arrays are non-increasing; move j forward while nums2[j] is still at least nums1[i], otherwise move i; track the largest j - i",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

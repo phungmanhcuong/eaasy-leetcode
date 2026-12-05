@@ -1,0 +1,34 @@
+{
+  "id": 1859,
+  "slug": "sorting-the-sentence",
+  "title": "Sorting the Sentence",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "sorting",
+    "bubble-sort"
+  ],
+  "patterns": [
+    "place-by-index"
+  ],
+  "signature": {
+    "name": "sortSentence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "place_words",
+      "name": "Each word ends with its position; put each word (without the digit) in that slot",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

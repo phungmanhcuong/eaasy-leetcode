@@ -1,0 +1,39 @@
+{
+  "id": 1850,
+  "slug": "minimum-adjacent-swaps-to-reach-the-kth-smallest-number",
+  "title": "Minimum Adjacent Swaps to Reach the Kth Smallest Number",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "next-permutation-k-times",
+    "count-adjacent-swaps"
+  ],
+  "signature": {
+    "name": "getMinSwaps",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "next_perm_then_bubble",
+      "name": "Apply next-permutation k times to get the target; then build it from the original by bringing each needed digit forward with neighbour swaps, counting them",
+      "time": "O(k * n + n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

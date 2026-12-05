@@ -1,0 +1,34 @@
+{
+  "id": 1861,
+  "slug": "rotating-the-box",
+  "title": "Rotating the Box",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "matrix"
+  ],
+  "patterns": [
+    "gravity-per-row-then-rotate"
+  ],
+  "signature": {
+    "name": "rotateTheBox",
+    "params": [
+      {
+        "name": "boxGrid",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "character[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "slide_then_rotate",
+      "name": "In each row, slide stones right until an obstacle or another stone (track the lowest free spot from the right); then rotate the grid clockwise",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1856,
+  "slug": "maximum-subarray-min-product",
+  "title": "Maximum Subarray Min-Product",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack",
+    "prefix-sum",
+    "cartesian-tree"
+  ],
+  "patterns": [
+    "each-element-as-the-minimum",
+    "monotonic-stack",
+    "prefix-sums"
+  ],
+  "signature": {
+    "name": "maxSumMinProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_with_stack",
+      "name": "For each element, find how far left and right it stays the minimum (monotonic stack); the best subarray with that minimum is the whole stretch; prefix sums give its sum",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

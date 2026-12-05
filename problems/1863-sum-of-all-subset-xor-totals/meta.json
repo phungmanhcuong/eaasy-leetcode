@@ -1,0 +1,37 @@
+{
+  "id": 1863,
+  "slug": "sum-of-all-subset-xor-totals",
+  "title": "Sum of All Subset XOR Totals",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "backtracking",
+    "bit-manipulation",
+    "combinatorics",
+    "enumeration"
+  ],
+  "patterns": [
+    "each-bit-appears-in-half-the-subsets"
+  ],
+  "signature": {
+    "name": "subsetXORSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "or_times_half",
+      "name": "A bit that appears in some number is set in exactly half of all subset XORs, so the total is (OR of all numbers) * 2^(n - 1)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

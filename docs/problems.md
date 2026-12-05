@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1416 problems solved.
+1428 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1422,3 +1422,15 @@
 | 1846 | [Maximum Element After Decreasing and Rearranging](../problems/1846-maximum-element-after-decreasing-and-rearranging/README.md) | Medium | Sort; the first value becomes 1 and every next value becomes min(itself, previous + 1); the last value is the answer | local tests only |
 | 1847 | [Closest Room](../problems/1847-closest-room/README.md) | Hard | Sort rooms by size and queries by minimum size, both from largest; add room ids that are big enough to a sorted set; the answer is the closest id in the set | local tests only |
 | 1848 | [Minimum Distance to the Target Element](../problems/1848-minimum-distance-to-the-target-element/README.md) | Easy | Check every index holding the target and keep the smallest distance to start | local tests only |
+| 1849 | [Splitting a String Into Descending Consecutive Values](../problems/1849-splitting-a-string-into-descending-consecutive-values/README.md) | Medium | Try every length for the first number; after that each next number is forced (one less), so just check the rest of the string matches it | local tests only |
+| 1850 | [Minimum Adjacent Swaps to Reach the Kth Smallest Number](../problems/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number/README.md) | Medium | Apply next-permutation k times to get the target; then build it from the original by bringing each needed digit forward with neighbour swaps, counting them | local tests only |
+| 1851 | [Minimum Interval to Include Each Query](../problems/1851-minimum-interval-to-include-each-query/README.md) | Hard | Sort intervals by start and queries by value; for each query add every interval that has started into a heap by size, drop intervals that already ended, and the top is the answer | local tests only |
+| 1854 | [Maximum Population Year](../problems/1854-maximum-population-year/README.md) | Easy | +1 at each birth year and -1 at each death year; a running sum gives the population of each year; take the earliest maximum | local tests only |
+| 1855 | [Maximum Distance Between a Pair of Values](../problems/1855-maximum-distance-between-a-pair-of-values/README.md) | Medium | Both arrays are non-increasing; move j forward while nums2[j] is still at least nums1[i], otherwise move i; track the largest j - i | local tests only |
+| 1856 | [Maximum Subarray Min-Product](../problems/1856-maximum-subarray-min-product/README.md) | Medium | For each element, find how far left and right it stays the minimum (monotonic stack); the best subarray with that minimum is the whole stretch; prefix sums give its sum | local tests only |
+| 1857 | [Largest Color Value in a Directed Graph](../problems/1857-largest-color-value-in-a-directed-graph/README.md) | Hard | Process nodes in topological order (Kahn's algorithm); for each node keep, per colour, the most nodes of that colour on any path ending there; a cycle means not all nodes get processed | local tests only |
+| 1859 | [Sorting the Sentence](../problems/1859-sorting-the-sentence/README.md) | Easy | Each word ends with its position; put each word (without the digit) in that slot | local tests only |
+| 1860 | [Incremental Memory Leak](../problems/1860-incremental-memory-leak/README.md) | Medium | Simulate second by second: take i bits from the stick with more free memory; stop when neither can give i | local tests only |
+| 1861 | [Rotating the Box](../problems/1861-rotating-the-box/README.md) | Medium | In each row, slide stones right until an obstacle or another stone (track the lowest free spot from the right); then rotate the grid clockwise | local tests only |
+| 1862 | [Sum of Floored Pairs](../problems/1862-sum-of-floored-pairs/README.md) | Hard | Count each value; for each present divisor x and each k, the numbers in [k*x, (k+1)*x - 1] each add k; prefix counts give how many there are | local tests only |
+| 1863 | [Sum of All Subset XOR Totals](../problems/1863-sum-of-all-subset-xor-totals/README.md) | Easy | A bit that appears in some number is set in exactly half of all subset XORs, so the total is (OR of all numbers) * 2^(n - 1) | local tests only |

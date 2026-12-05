@@ -1,0 +1,37 @@
+{
+  "id": 1860,
+  "slug": "incremental-memory-leak",
+  "title": "Incremental Memory Leak",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate-growing-steps"
+  ],
+  "signature": {
+    "name": "memLeak",
+    "params": [
+      {
+        "name": "memory1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "memory2"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_leak",
+      "name": "Simulate second by second: take i bits from the stick with more free memory; stop when neither can give i",
+      "time": "O(sqrt(m1 + m2))",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 1857,
+  "slug": "largest-color-value-in-a-directed-graph",
+  "title": "Largest Color Value in a Directed Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "memoization",
+    "counting",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "topological-order-dp-with-26-counts"
+  ],
+  "signature": {
+    "name": "largestPathValue",
+    "params": [
+      {
+        "name": "colors",
+        "type": "string"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kahn_counts",
+      "name": "Process nodes in topological order (Kahn's algorithm); for each node keep, per colour, the most nodes of that colour on any path ending there; a cycle means not all nodes get processed",
+      "time": "O(26 * (n + E))",
+      "space": "O(26 * n)"
+    }
+  ]
+}

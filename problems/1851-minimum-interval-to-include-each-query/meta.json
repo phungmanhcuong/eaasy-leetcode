@@ -1,0 +1,40 @@
+{
+  "id": 1851,
+  "slug": "minimum-interval-to-include-each-query",
+  "title": "Minimum Interval to Include Each Query",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sweep-line",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "offline-queries-with-a-heap"
+  ],
+  "signature": {
+    "name": "minInterval",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_sweep_heap",
+      "name": "Sort intervals by start and queries by value; for each query add every interval that has started into a heap by size, drop intervals that already ended, and the top is the answer",
+      "time": "O((n + q) log n)",
+      "space": "O(n + q)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1862,
+  "slug": "sum-of-floored-pairs",
+  "title": "Sum of Floored Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "counting",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "count-by-multiples-with-prefix-counts"
+  ],
+  "signature": {
+    "name": "sumOfFlooredPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiples_ranges",
+      "name": "Count each value; for each present divisor x and each k, the numbers in [k*x, (k+1)*x - 1] each add k; prefix counts give how many there are",
+      "time": "O(max log max)",
+      "space": "O(max)"
+    }
+  ]
+}

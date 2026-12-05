@@ -1,0 +1,34 @@
+{
+  "id": 1854,
+  "slug": "maximum-population-year",
+  "title": "Maximum Population Year",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "counting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array-over-years"
+  ],
+  "signature": {
+    "name": "maximumPopulation",
+    "params": [
+      {
+        "name": "logs",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "year_deltas",
+      "name": "+1 at each birth year and -1 at each death year; a running sum gives the population of each year; take the earliest maximum",
+      "time": "O(n + years)",
+      "space": "O(years)"
+    }
+  ]
+}

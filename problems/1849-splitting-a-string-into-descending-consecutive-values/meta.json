@@ -1,0 +1,34 @@
+{
+  "id": 1849,
+  "slug": "splitting-a-string-into-descending-consecutive-values",
+  "title": "Splitting a String Into Descending Consecutive Values",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "enumeration"
+  ],
+  "patterns": [
+    "backtracking-on-the-first-number"
+  ],
+  "signature": {
+    "name": "splitString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_first_piece",
+      "name": "Try every length for the first number; after that each next number is forced (one less), so just check the rest of the string matches it",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}
