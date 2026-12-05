@@ -1,0 +1,34 @@
+{
+  "id": 3997,
+  "slug": "count-dominant-nodes-in-a-binary-tree",
+  "title": "Count Dominant Nodes in a Binary Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-post-order"
+  ],
+  "signature": {
+    "name": "countDominantNodes",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subtree_max",
+      "name": "Compute each subtree's largest value from its children's; a node counts when its own value is that largest value",
+      "time": "O(n)",
+      "space": "O(log n)"
+    }
+  ]
+}

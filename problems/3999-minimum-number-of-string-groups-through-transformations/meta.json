@@ -1,0 +1,35 @@
+{
+  "id": 3999,
+  "slug": "minimum-number-of-string-groups-through-transformations",
+  "title": "Minimum Number of String Groups Through Transformations",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "canonical-form",
+    "least-rotation"
+  ],
+  "signature": {
+    "name": "minimumGroups",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_rotations",
+      "name": "Two words are in one group exactly when they have the same length and their even-index letters and odd-index letters are rotations of each other; turn each part into its smallest rotation (a linear two-pointer method) and count the different (length, even part, odd part) keys",
+      "time": "O(total length)",
+      "space": "O(total length)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3998,
+  "slug": "transform-binary-string-using-subsequence-sort",
+  "title": "Transform Binary String Using Subsequence Sort",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "prefix-dominance"
+  ],
+  "signature": {
+    "name": "transformStr",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string[]",
+        "name": "strs"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zeros_move_left",
+      "name": "Sorting parts of the string only moves 0s to the left, so s can become t exactly when they have the same number of 1s and every prefix of t has at least as many 0s as the same prefix of s; fill the ? with 0s first and the needed 1s at the end, which gives every prefix the most 0s possible, then check",
+      "time": "O(n * q)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 3993,
+  "slug": "maximum-value-of-an-alternating-sequence",
+  "title": "Maximum Value of an Alternating Sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "maximumValue",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "s"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_big_down_small",
+      "name": "Go up by m and down by just 1 in turn; try starting with a step up and starting with a step down, stop each on its last step up, and take the larger peak",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

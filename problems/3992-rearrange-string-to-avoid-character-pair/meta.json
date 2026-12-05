@@ -1,0 +1,42 @@
+{
+  "id": 3992,
+  "slug": "rearrange-string-to-avoid-character-pair",
+  "title": "Rearrange String to Avoid Character Pair",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string",
+    "sorting"
+  ],
+  "patterns": [
+    "construction"
+  ],
+  "signature": {
+    "name": "rearrangeString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "character",
+        "name": "x"
+      },
+      {
+        "type": "character",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "y_first_x_last",
+      "name": "Write every y first, then the other letters, then every x; any order of the other letters is fine",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

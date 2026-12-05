@@ -1,0 +1,9 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["aabc", "a", "c"], "expected": "cbaa"},
+    {"name": "example 2", "args": ["dcab", "d", "b"], "expected": "cabd"},
+    {"name": "example 3", "args": ["axe", "o", "x"], "expected": "axe"},
+    {"name": "many of both", "args": ["xyxyxzy", "x", "y"], "expected": "yyyzxxx"}
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 4000,
+  "slug": "largest-integer-with-given-digit-sum",
+  "title": "Largest Integer With Given Digit Sum",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-digits"
+  ],
+  "signature": {
+    "name": "largestInteger",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nines_first",
+      "name": "Use all n digits and put the biggest digit possible in front each time (min(9, what is left)); if 9n is less than s, it cannot be done",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3989,
+  "slug": "maximum-consistent-columns-in-a-grid",
+  "title": "Maximum Consistent Columns in a Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "longest-chain-dp"
+  ],
+  "signature": {
+    "name": "maxConsistentColumns",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "limit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_chain",
+      "name": "Two columns can sit next to each other when every row differs by at most limit between them; best[b] = 1 + the best best[a] over earlier columns a that fit with b, and the answer is the largest best[b]",
+      "time": "O(n^2 * m)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 3995,
+  "slug": "minimum-cost-to-convert-string-iii",
+  "title": "Minimum Cost to Convert String III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "string-dp"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "source",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "rules"
+      },
+      {
+        "type": "integer[]",
+        "name": "costs"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "segment_dp",
+      "name": "Rules work on positions that were never touched, so each rule acts on the original letters and the pieces do not overlap; best[i] = cheapest way to fix the first i letters: keep letter i if it already matches, or apply a rule that starts at i, whose pattern fits source there and whose replacement equals target there",
+      "time": "O(n * R * L)",
+      "space": "O(n)"
+    }
+  ]
+}

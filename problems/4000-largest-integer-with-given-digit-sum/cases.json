@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [2, 9], "expected": 90},
+    {"name": "example 2", "args": [2, 19], "expected": -1},
+    {"name": "example 3", "args": [5, 0], "expected": 0},
+    {"name": "all nines", "args": [5, 45], "expected": 99999},
+    {"name": "small sum, many digits", "args": [4, 3], "expected": 3000}
+  ]
+}

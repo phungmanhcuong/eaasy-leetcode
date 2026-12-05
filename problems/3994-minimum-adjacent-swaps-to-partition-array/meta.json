@@ -1,0 +1,41 @@
+{
+  "id": 3994,
+  "slug": "minimum-adjacent-swaps-to-partition-array",
+  "title": "Minimum Adjacent Swaps to Partition Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "count-inversions-of-labels"
+  ],
+  "signature": {
+    "name": "minAdjacentSwaps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "a"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_label_inversions",
+      "name": "Label each number low (< a), middle (a..b) or high (> b); the fewest neighbour swaps that sort the labels equals the number of pairs that are in the wrong order, which one pass counts with running totals",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
