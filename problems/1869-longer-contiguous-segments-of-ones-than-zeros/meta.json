@@ -1,0 +1,32 @@
+{
+  "id": 1869,
+  "slug": "longer-contiguous-segments-of-ones-than-zeros",
+  "title": "Longer Contiguous Segments of Ones than Zeros",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "longest-run-of-each"
+  ],
+  "signature": {
+    "name": "checkZeroOnes",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_runs",
+      "name": "Track the longest run of 1s and of 0s in one pass and compare",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

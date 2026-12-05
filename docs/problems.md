@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1428 problems solved.
+1440 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1434,3 +1434,15 @@
 | 1861 | [Rotating the Box](../problems/1861-rotating-the-box/README.md) | Medium | In each row, slide stones right until an obstacle or another stone (track the lowest free spot from the right); then rotate the grid clockwise | local tests only |
 | 1862 | [Sum of Floored Pairs](../problems/1862-sum-of-floored-pairs/README.md) | Hard | Count each value; for each present divisor x and each k, the numbers in [k*x, (k+1)*x - 1] each add k; prefix counts give how many there are | local tests only |
 | 1863 | [Sum of All Subset XOR Totals](../problems/1863-sum-of-all-subset-xor-totals/README.md) | Easy | A bit that appears in some number is set in exactly half of all subset XORs, so the total is (OR of all numbers) * 2^(n - 1) | local tests only |
+| 1864 | [Minimum Number of Swaps to Make the Binary String Alternating](../problems/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating/README.md) | Medium | Check the counts allow an alternating string; for each possible pattern (starting with 0 or 1) the swaps needed are half the wrong positions; take the smaller valid one | local tests only |
+| 1865 | [Finding Pairs With a Certain Sum](../problems/1865-finding-pairs-with-a-certain-sum/README.md) | Medium | Keep a count of the values in nums2 (the one that changes); for a query, look up tot - x for each x in the small nums1 | local tests only |
+| 1866 | [Number of Ways to Rearrange Sticks With K Sticks Visible](../problems/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/README.md) | Hard | Think about where the shortest stick goes: at the front it is visible (one fewer to find among the rest), anywhere else (n - 1 places) it is hidden; ways[n][k] = ways[n-1][k-1] + (n-1) * ways[n-1][k] | local tests only |
+| 1869 | [Longer Contiguous Segments of Ones than Zeros](../problems/1869-longer-contiguous-segments-of-ones-than-zeros/README.md) | Easy | Track the longest run of 1s and of 0s in one pass and compare | local tests only |
+| 1870 | [Minimum Speed to Arrive on Time](../problems/1870-minimum-speed-to-arrive-on-time/README.md) | Medium | Binary search the speed; every train but the last leaves on a whole hour, so round its time up; check the total fits in `hour` | local tests only |
+| 1871 | [Jump Game VII](../problems/1871-jump-game-vii/README.md) | Medium | Index i (a '0') is reachable if some reachable index lies in [i - maxJump, i - minJump]; keep a running count of reachable indexes inside that window | local tests only |
+| 1872 | [Stone Game VIII](../problems/1872-stone-game-viii/README.md) | Hard | Every move scores a prefix sum of the original stones; going from the right, best = max(best, prefix[i] - best) gives the best score difference for the player to move | local tests only |
+| 1876 | [Substrings of Size Three with Distinct Characters](../problems/1876-substrings-of-size-three-with-distinct-characters/README.md) | Easy | Check every window of 3 characters for three different letters | local tests only |
+| 1877 | [Minimize Maximum Pair Sum in Array](../problems/1877-minimize-maximum-pair-sum-in-array/README.md) | Medium | Sort; pair the smallest with the largest, the second smallest with the second largest, and so on; the answer is the largest pair sum | local tests only |
+| 1878 | [Get Biggest Three Rhombus Sums in a Grid](../problems/1878-get-biggest-three-rhombus-sums-in-a-grid/README.md) | Medium | For every centre and every size that fits, walk the rhombus border and add it up; keep the three largest different sums | local tests only |
+| 1879 | [Minimum XOR Sum of Two Arrays](../problems/1879-minimum-xor-sum-of-two-arrays/README.md) | Hard | Match nums1 in order to unused elements of nums2; dp[used] = smallest XOR sum after matching the first popcount(used) elements of nums1 | local tests only |
+| 1880 | [Check if Word Equals Summation of Two Words](../problems/1880-check-if-word-equals-summation-of-two-words/README.md) | Easy | Turn each word into a number (a = 0, b = 1, ...) and check first + second == target | local tests only |

@@ -1,0 +1,37 @@
+{
+  "id": 1870,
+  "slug": "minimum-speed-to-arrive-on-time",
+  "title": "Minimum Speed to Arrive on Time",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minSpeedOnTime",
+    "params": [
+      {
+        "name": "dist",
+        "type": "integer[]"
+      },
+      {
+        "type": "double",
+        "name": "hour"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_speed",
+      "name": "Binary search the speed; every train but the last leaves on a whole hour, so round its time up; check the total fits in `hour`",
+      "time": "O(n log 10^7)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 1872,
+  "slug": "stone-game-viii",
+  "title": "Stone Game VIII",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming",
+    "minimax-algorithm",
+    "prefix-sum",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "game-dp-on-prefix-sums"
+  ],
+  "signature": {
+    "name": "stoneGameVIII",
+    "params": [
+      {
+        "name": "stones",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "suffix_best",
+      "name": "Every move scores a prefix sum of the original stones; going from the right, best = max(best, prefix[i] - best) gives the best score difference for the player to move",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

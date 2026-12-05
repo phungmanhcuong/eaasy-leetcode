@@ -1,0 +1,35 @@
+{
+  "id": 1877,
+  "slug": "minimize-maximum-pair-sum-in-array",
+  "title": "Minimize Maximum Pair Sum in Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-pair-ends"
+  ],
+  "signature": {
+    "name": "minPairSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_smallest_with_largest",
+      "name": "Sort; pair the smallest with the largest, the second smallest with the second largest, and so on; the answer is the largest pair sum",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

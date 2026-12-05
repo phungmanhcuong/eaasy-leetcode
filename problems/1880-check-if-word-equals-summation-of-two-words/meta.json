@@ -1,0 +1,40 @@
+{
+  "id": 1880,
+  "slug": "check-if-word-equals-summation-of-two-words",
+  "title": "Check if Word Equals Summation of Two Words",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "letters-as-digits"
+  ],
+  "signature": {
+    "name": "isSumEqual",
+    "params": [
+      {
+        "name": "firstWord",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "secondWord"
+      },
+      {
+        "type": "string",
+        "name": "targetWord"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "word_value",
+      "name": "Turn each word into a number (a = 0, b = 1, ...) and check first + second == target",
+      "time": "O(total length)",
+      "space": "O(1)"
+    }
+  ]
+}

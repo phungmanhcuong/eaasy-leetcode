@@ -1,0 +1,37 @@
+{
+  "id": 1878,
+  "slug": "get-biggest-three-rhombus-sums-in-a-grid",
+  "title": "Get Biggest Three Rhombus Sums in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "sorting",
+    "heap-priority-queue",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "try-every-rhombus"
+  ],
+  "signature": {
+    "name": "getBiggestThree",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_each_border",
+      "name": "For every centre and every size that fits, walk the rhombus border and add it up; keep the three largest different sums",
+      "time": "O(m * n * min(m, n)^2)",
+      "space": "O(1)"
+    }
+  ]
+}

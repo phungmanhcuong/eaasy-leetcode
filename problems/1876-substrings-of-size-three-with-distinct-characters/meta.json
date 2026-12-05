@@ -1,0 +1,35 @@
+{
+  "id": 1876,
+  "slug": "substrings-of-size-three-with-distinct-characters",
+  "title": "Substrings of Size Three with Distinct Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window",
+    "counting"
+  ],
+  "patterns": [
+    "fixed-window-check"
+  ],
+  "signature": {
+    "name": "countGoodSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "windows_of_three",
+      "name": "Check every window of 3 characters for three different letters",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

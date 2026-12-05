@@ -1,0 +1,72 @@
+{
+  "id": 1865,
+  "slug": "finding-pairs-with-a-certain-sum",
+  "title": "Finding Pairs With a Certain Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "design"
+  ],
+  "patterns": [
+    "count-map-for-the-changing-side",
+    "design"
+  ],
+  "signature": {
+    "classname": "FindSumPairs",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "nums1"
+        },
+        {
+          "name": "nums2",
+          "type": "integer[]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "index"
+          },
+          {
+            "type": "integer",
+            "name": "val"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "tot"
+          }
+        ],
+        "name": "count",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "count_second_array",
+      "name": "Keep a count of the values in nums2 (the one that changes); for a query, look up tot - x for each x in the small nums1",
+      "time": "O(1) per add, O(len(nums1)) per count",
+      "space": "O(n)"
+    }
+  ]
+}

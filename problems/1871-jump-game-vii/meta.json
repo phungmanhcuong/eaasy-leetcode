@@ -1,0 +1,43 @@
+{
+  "id": 1871,
+  "slug": "jump-game-vii",
+  "title": "Jump Game VII",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "reachability-with-a-sliding-window-count"
+  ],
+  "signature": {
+    "name": "canReach",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "minJump"
+      },
+      {
+        "type": "integer",
+        "name": "maxJump"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_count",
+      "name": "Index i (a '0') is reachable if some reachable index lies in [i - maxJump, i - minJump]; keep a running count of reachable indexes inside that window",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

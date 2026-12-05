@@ -1,0 +1,42 @@
+{
+  "id": 1879,
+  "slug": "minimum-xor-sum-of-two-arrays",
+  "title": "Minimum XOR Sum of Two Arrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask",
+    "hungarian-algorithm",
+    "bipartite-graph",
+    "successive-shortest-path-algorithm"
+  ],
+  "patterns": [
+    "bitmask-dp-assignment"
+  ],
+  "signature": {
+    "name": "minimumXORSum",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_assign",
+      "name": "Match nums1 in order to unused elements of nums2; dp[used] = smallest XOR sum after matching the first popcount(used) elements of nums1",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

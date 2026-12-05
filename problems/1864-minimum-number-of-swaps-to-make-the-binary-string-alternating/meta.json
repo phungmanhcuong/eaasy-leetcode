@@ -1,0 +1,33 @@
+{
+  "id": 1864,
+  "slug": "minimum-number-of-swaps-to-make-the-binary-string-alternating",
+  "title": "Minimum Number of Swaps to Make the Binary String Alternating",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "compare-with-the-two-patterns"
+  ],
+  "signature": {
+    "name": "minSwaps",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_wrong_spots",
+      "name": "Check the counts allow an alternating string; for each possible pattern (starting with 0 or 1) the swaps needed are half the wrong positions; take the smaller valid one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

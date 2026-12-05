@@ -1,0 +1,38 @@
+{
+  "id": 1866,
+  "slug": "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+  "title": "Number of Ways to Rearrange Sticks With K Sticks Visible",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "dp-place-the-smallest-stick-last"
+  ],
+  "signature": {
+    "name": "rearrangeSticks",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_shortest_last",
+      "name": "Think about where the shortest stick goes: at the front it is visible (one fewer to find among the rest), anywhere else (n - 1 places) it is hidden; ways[n][k] = ways[n-1][k-1] + (n-1) * ways[n-1][k]",
+      "time": "O(n * k)",
+      "space": "O(k)"
+    }
+  ]
+}
