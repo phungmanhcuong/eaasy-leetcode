@@ -2,7 +2,7 @@
 
 # Problems by number
 
-591 problems solved.
+601 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -597,3 +597,13 @@
 | 777 | [Swap Adjacent in LR String](../problems/0777-swap-adjacent-in-lr-string/README.md) | Medium | Match the non-X characters of both strings in order; L may only move left, R only right | local tests only |
 | 778 | [Swim in Rising Water](../problems/0778-swim-in-rising-water/README.md) | Hard | Dijkstra where the cost of a path is its highest cell: always expand the lowest reachable cell; Binary search on the time t; test whether the corner is reachable through cells of height <= t | local tests only |
 | 779 | [K-th Symbol in Grammar](../problems/0779-k-th-symbol-in-grammar/README.md) | Medium | Symbol k of row n comes from symbol ceil(k/2) of row n-1: copied for a left child, flipped for a right child; The answer is the parity of the number of 1 bits in k - 1 | local tests only |
+| 780 | [Reaching Points](../problems/0780-reaching-points/README.md) | Hard | Go back from the target: the larger coordinate was produced by adding the smaller one; undo many steps at once with %; The same idea undoing one step at a time | local tests only |
+| 781 | [Rabbits in Forest](../problems/0781-rabbits-in-forest/README.md) | Medium | Count equal answers; c rabbits answering x fill ceil(c / (x + 1)) groups of x + 1; One pass: keep the number of free places left in the open group for each answer | local tests only |
+| 782 | [Transform to Chessboard](../problems/0782-transform-to-chessboard/README.md) | Hard | Check the structural invariants, then count misplaced rows and columns; half of each is the number of swaps | local tests only |
+| 783 | [Minimum Distance Between BST Nodes](../problems/0783-minimum-distance-between-bst-nodes/README.md) | Easy | Inorder traversal comparing each node with the previous one; The same with an explicit stack | local tests only |
+| 784 | [Letter Case Permutation](../problems/0784-letter-case-permutation/README.md) | Medium | At each letter branch into lower and upper case; digits offer no choice; Number the letters; each bitmask 0 .. 2^L - 1 says which of them are upper case | local tests only |
+| 785 | [Is Graph Bipartite?](../problems/0785-is-graph-bipartite/README.md) | Medium | Colour each component by BFS with alternating colours; an edge joining equal colours refutes bipartiteness; Union all neighbours of each node (they must share a side); a node in the same set as a neighbour is a contradiction | local tests only |
+| 786 | [K-th Smallest Prime Fraction](../problems/0786-k-th-smallest-prime-fraction/README.md) | Medium | Binary search a threshold x in (0, 1); count the fractions below it with two pointers and remember the largest one; Each numerator starts a sorted list of fractions; merge the lists with a heap and pop k times | local tests only |
+| 787 | [Cheapest Flights Within K Stops](../problems/0787-cheapest-flights-within-k-stops/README.md) | Medium | k + 1 rounds of Bellman-Ford, each round relaxing from a copy of the previous round; Dijkstra over (cost, city, flights used), revisiting a city only with fewer flights | local tests only |
+| 788 | [Rotated Digits](../problems/0788-rotated-digits/README.md) | Medium | Test the digits of every number: none of 3, 4, 7 and at least one of 2, 5, 6, 9; The state of x follows from the state of x / 10 and the last digit | local tests only |
+| 789 | [Escape The Ghosts](../problems/0789-escape-the-ghosts/README.md) | Medium | You escape exactly when you are strictly closer to the target than every ghost | local tests only |

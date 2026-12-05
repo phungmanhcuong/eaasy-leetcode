@@ -1,0 +1,48 @@
+{
+  "id": 786,
+  "slug": "k-th-smallest-prime-fraction",
+  "title": "K-th Smallest Prime Fraction",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "binary-search-on-a-real-value",
+    "two-pointer-count-of-fractions",
+    "k-way-merge-with-heap"
+  ],
+  "signature": {
+    "name": "kthSmallestPrimeFraction",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_on_value",
+      "name": "Binary search a threshold x in (0, 1); count the fractions below it with two pointers and remember the largest one",
+      "time": "O(n log(1 / eps))",
+      "space": "O(1)"
+    },
+    {
+      "file": "heap_merge",
+      "name": "Each numerator starts a sorted list of fractions; merge the lists with a heap and pop k times",
+      "time": "O((n + k) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

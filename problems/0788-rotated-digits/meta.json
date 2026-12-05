@@ -1,0 +1,41 @@
+{
+  "id": 788,
+  "slug": "rotated-digits",
+  "title": "Rotated Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-classification",
+    "dp-on-number-prefix",
+    "counting-in-a-range"
+  ],
+  "signature": {
+    "name": "rotatedDigits",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_number",
+      "name": "Test the digits of every number: none of 3, 4, 7 and at least one of 2, 5, 6, 9",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_from_shorter_number",
+      "name": "The state of x follows from the state of x / 10 and the last digit",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

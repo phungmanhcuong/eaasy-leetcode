@@ -1,0 +1,42 @@
+{
+  "id": 784,
+  "slug": "letter-case-permutation",
+  "title": "Letter Case Permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "backtracking-binary-choice",
+    "bitmask-enumeration",
+    "toggle-case-bit"
+  ],
+  "signature": {
+    "name": "letterCasePermutation",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "At each letter branch into lower and upper case; digits offer no choice",
+      "time": "O(2^L * n)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "bitmask_over_letters",
+      "name": "Number the letters; each bitmask 0 .. 2^L - 1 says which of them are upper case",
+      "time": "O(2^L * n)",
+      "space": "O(n) besides the output"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 782,
+  "slug": "transform-to-chessboard",
+  "title": "Transform to Chessboard",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation",
+    "matrix"
+  ],
+  "patterns": [
+    "matrix-invariants",
+    "row-and-column-swaps-are-independent",
+    "count-misplaced-positions"
+  ],
+  "signature": {
+    "name": "movesToChessboard",
+    "params": [
+      {
+        "name": "board",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "validate_then_count_swaps",
+      "name": "Check the structural invariants, then count misplaced rows and columns; half of each is the number of swaps",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

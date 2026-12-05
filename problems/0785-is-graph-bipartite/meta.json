@@ -1,0 +1,46 @@
+{
+  "id": 785,
+  "slug": "is-graph-bipartite",
+  "title": "Is Graph Bipartite?",
+  "difficulty": "Medium",
+  "topics": [
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "graph-coloring",
+    "bipartite-graph"
+  ],
+  "patterns": [
+    "two-colouring",
+    "bfs-dfs-on-components",
+    "union-find-opposite-sides",
+    "odd-cycle-detection"
+  ],
+  "signature": {
+    "name": "isBipartite",
+    "params": [
+      {
+        "name": "graph",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_two_colouring",
+      "name": "Colour each component by BFS with alternating colours; an edge joining equal colours refutes bipartiteness",
+      "time": "O(V + E)",
+      "space": "O(V)"
+    },
+    {
+      "file": "union_find_neighbours",
+      "name": "Union all neighbours of each node (they must share a side); a node in the same set as a neighbour is a contradiction",
+      "time": "O((V + E) * alpha)",
+      "space": "O(V)"
+    }
+  ]
+}

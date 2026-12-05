@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 1, 1, 0], [0, 1, 1, 0], [1, 0, 0, 1], [1, 0, 0, 1]]], "expected": 2},
+    {"name": "example 2: already a chessboard", "args": [[[0, 1], [1, 0]]], "expected": 0},
+    {"name": "example 3: impossible", "args": [[[1, 0], [1, 0]]], "expected": -1},
+    {"name": "odd size", "args": [[[1, 1, 0], [0, 0, 1], [0, 0, 1]]], "expected": 2},
+    {"name": "columns only", "args": [[[0, 0, 1, 1], [1, 1, 0, 0], [0, 0, 1, 1], [1, 1, 0, 0]]], "expected": 1},
+    {"name": "all ones", "args": [[[1, 1, 1], [1, 1, 1], [1, 1, 1]]], "expected": -1},
+    {"name": "one cell, zero", "args": [[[0]]], "expected": 0},
+    {"name": "one cell, one", "args": [[[1]]], "expected": 0},
+    {"name": "odd size, already a chessboard", "args": [[[1, 0, 1], [0, 1, 0], [1, 0, 1]]], "expected": 0},
+    {"name": "right counts, wrong structure", "args": [[[0, 1, 1, 0], [1, 0, 0, 1], [0, 1, 0, 1], [1, 0, 1, 0]]], "expected": -1},
+    {"name": "rows only", "args": [[[0, 1, 0, 1], [0, 1, 0, 1], [1, 0, 1, 0], [1, 0, 1, 0]]], "expected": 1}
+  ]
+}

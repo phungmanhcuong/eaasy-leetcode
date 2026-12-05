@@ -1,0 +1,39 @@
+{
+  "id": 789,
+  "slug": "escape-the-ghosts",
+  "title": "Escape The Ghosts",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "manhattan-distance",
+    "race-to-the-target",
+    "geometric-observation"
+  ],
+  "signature": {
+    "name": "escapeGhosts",
+    "params": [
+      {
+        "name": "ghosts",
+        "type": "integer[][]"
+      },
+      {
+        "name": "target",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_distances_to_target",
+      "name": "You escape exactly when you are strictly closer to the target than every ghost",
+      "time": "O(g)",
+      "space": "O(1)"
+    }
+  ]
+}

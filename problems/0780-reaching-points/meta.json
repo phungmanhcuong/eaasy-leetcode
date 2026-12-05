@@ -1,0 +1,55 @@
+{
+  "id": 780,
+  "slug": "reaching-points",
+  "title": "Reaching Points",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "work-backwards",
+    "euclid-like-modulo-steps",
+    "unique-predecessor"
+  ],
+  "signature": {
+    "name": "reachingPoints",
+    "params": [
+      {
+        "name": "sx",
+        "type": "integer"
+      },
+      {
+        "name": "sy",
+        "type": "integer"
+      },
+      {
+        "name": "tx",
+        "type": "integer"
+      },
+      {
+        "name": "ty",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backwards_with_modulo",
+      "name": "Go back from the target: the larger coordinate was produced by adding the smaller one; undo many steps at once with %",
+      "time": "O(log(max(tx, ty)))",
+      "space": "O(1)"
+    },
+    {
+      "file": "backwards_by_subtraction",
+      "name": "The same idea undoing one step at a time",
+      "time": "O(max(tx, ty)) worst case",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

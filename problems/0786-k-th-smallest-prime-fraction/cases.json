@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        3
+      ],
+      "expected": [
+        2,
+        5
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          7
+        ],
+        1
+      ],
+      "expected": [
+        1,
+        7
+      ]
+    },
+    {
+      "name": "the smallest fraction",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        1
+      ],
+      "expected": [
+        1,
+        5
+      ]
+    },
+    {
+      "name": "the largest fraction",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        6
+      ],
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "larger primes",
+      "args": [
+        [
+          1,
+          13,
+          17,
+          59
+        ],
+        6
+      ],
+      "expected": [
+        13,
+        17
+      ]
+    },
+    {
+      "name": "three numbers",
+      "args": [
+        [
+          1,
+          29,
+          47
+        ],
+        1
+      ],
+      "expected": [
+        1,
+        47
+      ]
+    },
+    {
+      "name": "six numbers",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        8
+      ],
+      "expected": [
+        2,
+        5
+      ]
+    },
+    {
+      "name": "fractions close to each other",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        12
+      ],
+      "expected": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "the second smallest",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        2
+      ],
+      "expected": [
+        1,
+        3
+      ]
+    }
+  ]
+}

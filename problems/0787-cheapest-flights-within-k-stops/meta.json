@@ -1,0 +1,61 @@
+{
+  "id": 787,
+  "slug": "cheapest-flights-within-k-stops",
+  "title": "Cheapest Flights Within K Stops",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "bellman-ford-with-edge-limit",
+    "shortest-path-with-a-budget-dimension",
+    "dijkstra-on-expanded-state"
+  ],
+  "signature": {
+    "name": "findCheapestPrice",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "flights",
+        "type": "integer[][]"
+      },
+      {
+        "name": "src",
+        "type": "integer"
+      },
+      {
+        "name": "dst",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bellman_ford_rounds",
+      "name": "k + 1 rounds of Bellman-Ford, each round relaxing from a copy of the previous round",
+      "time": "O(k * E)",
+      "space": "O(V)"
+    },
+    {
+      "file": "dijkstra_with_stops",
+      "name": "Dijkstra over (cost, city, flights used), revisiting a city only with fewer flights",
+      "time": "O(E * k * log(E * k))",
+      "space": "O(V + E * k)"
+    }
+  ]
+}

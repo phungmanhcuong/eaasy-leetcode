@@ -1,0 +1,44 @@
+{
+  "id": 783,
+  "slug": "minimum-distance-between-bst-nodes",
+  "title": "Minimum Distance Between BST Nodes",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bst-inorder-is-sorted",
+    "adjacent-difference-in-sorted-order",
+    "previous-node-tracking"
+  ],
+  "signature": {
+    "name": "minDiffInBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_recursive",
+      "name": "Inorder traversal comparing each node with the previous one",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "inorder_iterative",
+      "name": "The same with an explicit stack",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

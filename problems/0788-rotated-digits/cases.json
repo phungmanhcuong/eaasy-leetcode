@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [10], "expected": 4},
+    {"name": "example 2", "args": [1], "expected": 0},
+    {"name": "example 3", "args": [2], "expected": 1},
+    {"name": "three digits", "args": [857], "expected": 247},
+    {"name": "largest input", "args": [10000], "expected": 2320},
+    {"name": "twenty", "args": [20], "expected": 9},
+    {"name": "one hundred", "args": [100], "expected": 40},
+    {"name": "just before the first good number", "args": [1], "expected": 0},
+    {"name": "nine", "args": [9], "expected": 4}
+  ]
+}

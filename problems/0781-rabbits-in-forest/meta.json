@@ -1,0 +1,43 @@
+{
+  "id": 781,
+  "slug": "rabbits-in-forest",
+  "title": "Rabbits in Forest",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "group-by-answer",
+    "ceiling-division",
+    "pigeonhole-counting"
+  ],
+  "signature": {
+    "name": "numRabbits",
+    "params": [
+      {
+        "name": "answers",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_then_group",
+      "name": "Count equal answers; c rabbits answering x fill ceil(c / (x + 1)) groups of x + 1",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "open_groups_one_pass",
+      "name": "One pass: keep the number of free places left in the open group for each answer",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["a1b2"], "expected": ["a1b2", "a1B2", "A1b2", "A1B2"]},
+    {"name": "example 2", "args": ["3z4"], "expected": ["3z4", "3Z4"]},
+    {"name": "digits only", "args": ["12345"], "expected": ["12345"]},
+    {"name": "one letter", "args": ["a"], "expected": ["a", "A"]},
+    {"name": "two letters", "args": ["ab"], "expected": ["ab", "aB", "Ab", "AB"]},
+    {"name": "an upper-case letter in the input", "args": ["C"], "expected": ["c", "C"]},
+    {"name": "one digit", "args": ["0"], "expected": ["0"]},
+    {"name": "mixed case input", "args": ["aB1"], "expected": ["ab1", "aB1", "Ab1", "AB1"]}
+  ]
+}
