@@ -1,0 +1,34 @@
+{
+  "id": 1290,
+  "slug": "convert-binary-number-in-a-linked-list-to-integer",
+  "title": "Convert Binary Number in a Linked List to Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "linked-list",
+    "math"
+  ],
+  "patterns": [
+    "build-a-number-bit-by-bit"
+  ],
+  "signature": {
+    "name": "getDecimalValue",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "shift_and_add",
+      "name": "Walk the list; each node doubles the value so far and adds its bit",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

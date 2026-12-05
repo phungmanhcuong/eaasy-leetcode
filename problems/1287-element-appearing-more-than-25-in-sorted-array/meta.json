@@ -1,0 +1,33 @@
+{
+  "id": 1287,
+  "slug": "element-appearing-more-than-25-in-sorted-array",
+  "title": "Element Appearing More Than 25% In Sorted Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "check-positions-a-quarter-apart",
+    "sorted-array-runs"
+  ],
+  "signature": {
+    "name": "findSpecialInteger",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_quarter_apart",
+      "name": "A value that fills more than a quarter of a sorted array equals the value n / 4 places further on",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

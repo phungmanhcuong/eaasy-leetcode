@@ -2,7 +2,7 @@
 
 # Problems by number
 
-979 problems solved.
+989 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -985,3 +985,13 @@
 | 1283 | [Find the Smallest Divisor Given a Threshold](../problems/1283-find-the-smallest-divisor-given-a-threshold/README.md) | Medium | Binary search the smallest divisor whose sum of rounded-up quotients is within the threshold | local tests only |
 | 1284 | [Minimum Number of Flips to Convert Binary Matrix to Zero Matrix](../problems/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/README.md) | Hard | Pressing a cell twice cancels out, so try every set of cells to press (at most 2^9) and keep the smallest one that clears the matrix; BFS over the matrix encoded as a bitmask; one move flips a cell and its neighbours | local tests only |
 | 1286 | [Iterator for Combination](../problems/1286-iterator-for-combination/README.md) | Medium | Keep the current combination as indices; to advance, bump the rightmost index that can still grow and reset the ones after it; Generate every combination in order at construction time and hand them out one by one | local tests only |
+| 1287 | [Element Appearing More Than 25% In Sorted Array](../problems/1287-element-appearing-more-than-25-in-sorted-array/README.md) | Easy | A value that fills more than a quarter of a sorted array equals the value n / 4 places further on | local tests only |
+| 1288 | [Remove Covered Intervals](../problems/1288-remove-covered-intervals/README.md) | Medium | Sort by start ascending and end descending; an interval is covered iff its end does not pass the farthest end seen so far | local tests only |
+| 1289 | [Minimum Falling Path Sum II](../problems/1289-minimum-falling-path-sum-ii/README.md) | Hard | For each row, remember the smallest and second smallest path sums and which column gave the smallest | local tests only |
+| 1290 | [Convert Binary Number in a Linked List to Integer](../problems/1290-convert-binary-number-in-a-linked-list-to-integer/README.md) | Easy | Walk the list; each node doubles the value so far and adds its bit | local tests only |
+| 1291 | [Sequential Digits](../problems/1291-sequential-digits/README.md) | Medium | Every such number is a window of the string 123456789; generate them by length and keep those in range | local tests only |
+| 1292 | [Maximum Side Length of a Square with Sum Less than or Equal to Threshold](../problems/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/README.md) | Medium | 2D prefix sums give any square's sum in O(1); for each bottom-right corner only test a square one larger than the best so far | local tests only |
+| 1293 | [Shortest Path in a Grid with Obstacles Elimination](../problems/1293-shortest-path-in-a-grid-with-obstacles-elimination/README.md) | Hard | BFS over (cell, eliminations left); keep for each cell the most eliminations left on arrival, and skip worse arrivals | local tests only |
+| 1295 | [Find Numbers with Even Number of Digits](../problems/1295-find-numbers-with-even-number-of-digits/README.md) | Easy | Count the digits of each number (by division or as text) and count those with an even number of digits | local tests only |
+| 1296 | [Divide Array in Sets of K Consecutive Numbers](../problems/1296-divide-array-in-sets-of-k-consecutive-numbers/README.md) | Medium | Sort the distinct values; the smallest remaining value must start a run of k consecutive values | local tests only |
+| 1297 | [Maximum Number of Occurrences of a Substring](../problems/1297-maximum-number-of-occurrences-of-a-substring/README.md) | Medium | Only substrings of length minSize need to be counted; slide a window of that length, keep the distinct-letter count, and tally the valid ones | local tests only |

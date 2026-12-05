@@ -1,0 +1,41 @@
+{
+  "id": 1292,
+  "slug": "maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold",
+  "title": "Maximum Side Length of a Square with Sum Less than or Equal to Threshold",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "2d-prefix-sums",
+    "binary-search-on-side-length",
+    "grow-the-best-by-one"
+  ],
+  "signature": {
+    "name": "maxSideLength",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_sums_grow_best",
+      "name": "2D prefix sums give any square's sum in O(1); for each bottom-right corner only test a square one larger than the best so far",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

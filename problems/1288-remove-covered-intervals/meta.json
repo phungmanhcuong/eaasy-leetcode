@@ -1,0 +1,34 @@
+{
+  "id": 1288,
+  "slug": "remove-covered-intervals",
+  "title": "Remove Covered Intervals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-by-start-then-longest-first",
+    "track-the-farthest-end"
+  ],
+  "signature": {
+    "name": "removeCoveredIntervals",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_track_end",
+      "name": "Sort by start ascending and end descending; an interval is covered iff its end does not pass the farthest end seen so far",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -181,7 +181,7 @@
       "expected": "B"
     },
     {
-      "name": "A wins with the last move of a full board",
+      "name": "full board without a winner",
       "args": [
         [
           [

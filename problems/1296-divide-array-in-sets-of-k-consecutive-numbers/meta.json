@@ -1,0 +1,40 @@
+{
+  "id": 1296,
+  "slug": "divide-array-in-sets-of-k-consecutive-numbers",
+  "title": "Divide Array in Sets of K Consecutive Numbers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "smallest-element-must-start-a-group",
+    "count-map-greedy"
+  ],
+  "signature": {
+    "name": "isPossibleDivide",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "start_from_smallest",
+      "name": "Sort the distinct values; the smallest remaining value must start a run of k consecutive values",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

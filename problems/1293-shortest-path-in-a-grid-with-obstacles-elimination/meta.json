@@ -1,0 +1,39 @@
+{
+  "id": 1293,
+  "slug": "shortest-path-in-a-grid-with-obstacles-elimination",
+  "title": "Shortest Path in a Grid with Obstacles Elimination",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-with-remaining-budget",
+    "state-includes-resources"
+  ],
+  "signature": {
+    "name": "shortestPath",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_with_eliminations_left",
+      "name": "BFS over (cell, eliminations left); keep for each cell the most eliminations left on arrival, and skip worse arrivals",
+      "time": "O(m * n * k)",
+      "space": "O(m * n)"
+    }
+  ]
+}

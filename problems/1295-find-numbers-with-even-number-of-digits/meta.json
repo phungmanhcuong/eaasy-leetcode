@@ -1,0 +1,33 @@
+{
+  "id": 1295,
+  "slug": "find-numbers-with-even-number-of-digits",
+  "title": "Find Numbers with Even Number of Digits",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "count-digits"
+  ],
+  "signature": {
+    "name": "findNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_digits",
+      "name": "Count the digits of each number (by division or as text) and count those with an even number of digits",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

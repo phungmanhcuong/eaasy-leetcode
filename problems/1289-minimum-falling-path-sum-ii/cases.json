@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 2, 3], [4, 5, 6], [7, 8, 9]]], "expected": 13},
+    {"name": "example 2: one cell", "args": [[[7]]], "expected": 7},
+    {"name": "two by two", "args": [[[1, 2], [3, 4]]], "expected": 5},
+    {"name": "the smallest column repeats", "args": [[[1, 9, 9], [1, 9, 9], [1, 9, 9]]], "expected": 11},
+    {"name": "negative values", "args": [[[-1, -2], [-3, -4]]], "expected": -5},
+    {"name": "equal minimums in two columns", "args": [[[2, 2, 5], [1, 7, 7], [4, 1, 3]]], "expected": 4},
+    {"name": "greedy is wrong", "args": [[[1, 2, 9], [1, 9, 9], [9, 1, 9]]], "expected": 4}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 1297,
+  "slug": "maximum-number-of-occurrences-of-a-substring",
+  "title": "Maximum Number of Occurrences of a Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "only-the-shortest-length-matters",
+    "sliding-window-with-distinct-count",
+    "count-substrings"
+  ],
+  "signature": {
+    "name": "maxFreq",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "maxLetters"
+      },
+      {
+        "type": "integer",
+        "name": "minSize"
+      },
+      {
+        "type": "integer",
+        "name": "maxSize"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_min_size_windows",
+      "name": "Only substrings of length minSize need to be counted; slide a window of that length, keep the distinct-letter count, and tally the valid ones",
+      "time": "O(n * minSize)",
+      "space": "O(n * minSize)"
+    }
+  ]
+}

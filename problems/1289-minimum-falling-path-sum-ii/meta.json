@@ -1,0 +1,35 @@
+{
+  "id": 1289,
+  "slug": "minimum-falling-path-sum-ii",
+  "title": "Minimum Falling Path Sum II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "keep-the-two-smallest-of-the-previous-row",
+    "falling-path-dp"
+  ],
+  "signature": {
+    "name": "minFallingPathSum",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_smallest",
+      "name": "For each row, remember the smallest and second smallest path sums and which column gave the smallest",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

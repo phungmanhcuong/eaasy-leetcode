@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[0, 0, 0], [1, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0]], 1], "expected": 6},
+    {"name": "example 2", "args": [[[0, 1, 1], [1, 1, 1], [1, 0, 0]], 1], "expected": -1},
+    {"name": "one cell", "args": [[[0]], 0], "expected": 0},
+    {"name": "no obstacles", "args": [[[0, 0], [0, 0]], 0], "expected": 2},
+    {"name": "a wall that must be broken", "args": [[[0, 1, 0]], 1], "expected": 2},
+    {"name": "a wall without budget", "args": [[[0, 1, 0]], 0], "expected": -1},
+    {"name": "plenty of budget: the straight path", "args": [[[0, 1, 1], [1, 1, 1], [1, 1, 0]], 5], "expected": 4},
+    {"name": "a detour is cheaper than breaking", "args": [[[0, 1, 0], [0, 1, 0], [0, 0, 0]], 0], "expected": 4}
+  ]
+}
