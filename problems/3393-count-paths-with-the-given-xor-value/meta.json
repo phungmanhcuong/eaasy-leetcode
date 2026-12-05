@@ -1,0 +1,39 @@
+{
+  "id": 3393,
+  "slug": "count-paths-with-the-given-xor-value",
+  "title": "Count Paths With the Given XOR Value",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-with-extra-state"
+  ],
+  "signature": {
+    "name": "countPathsWithXorValue",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_dp",
+      "name": "Every cell is below 16, so every XOR along a path is below 16; ways[i][j][x] = number of paths to (i, j) whose XOR is x, built from the cell above and the cell to the left",
+      "time": "O(m * n * 16)",
+      "space": "O(m * n * 16)"
+    }
+  ]
+}

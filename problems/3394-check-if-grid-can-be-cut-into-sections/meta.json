@@ -1,0 +1,37 @@
+{
+  "id": 3394,
+  "slug": "check-if-grid-can-be-cut-into-sections",
+  "title": "Check if Grid can be Cut into Sections",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "merge-intervals"
+  ],
+  "signature": {
+    "name": "checkValidCuts",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "rectangles"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_groups",
+      "name": "Look at one axis at a time: project every rectangle onto it as an interval and merge overlapping ones; a cut is allowed exactly between two merged groups, so two cuts work when there are at least 3 groups",
+      "time": "O(r log r)",
+      "space": "O(r)"
+    }
+  ]
+}

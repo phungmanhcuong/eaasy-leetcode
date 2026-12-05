@@ -1,0 +1,37 @@
+{
+  "id": 3399,
+  "slug": "smallest-substring-with-identical-characters-ii",
+  "title": "Smallest Substring With Identical Characters II",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "numOps"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_run_length",
+      "name": "Binary search the longest allowed run L; for L = 1 the string must alternate (count flips against both patterns); for L >= 2 a run of length m needs m / (L + 1) flips",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

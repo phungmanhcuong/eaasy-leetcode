@@ -1,0 +1,35 @@
+{
+  "id": 3395,
+  "slug": "subsequences-with-a-unique-middle-mode-i",
+  "title": "Subsequences with a Unique Middle Mode I",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "combinatorics"
+  ],
+  "patterns": [
+    "fix-the-middle-and-count"
+  ],
+  "signature": {
+    "name": "subsequencesWithMiddleMode",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_middle",
+      "name": "Fix the middle index; if its value x appears at least 3 times among the 5, it is always the unique mode; if exactly twice, the other 3 values must all be different; count both cases with the left and right value counts",
+      "time": "O(n * d)",
+      "space": "O(d)"
+    }
+  ]
+}

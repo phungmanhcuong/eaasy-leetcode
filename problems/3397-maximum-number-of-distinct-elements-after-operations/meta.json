@@ -1,0 +1,38 @@
+{
+  "id": 3397,
+  "slug": "maximum-number-of-distinct-elements-after-operations",
+  "title": "Maximum Number of Distinct Elements After Operations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-after-sorting"
+  ],
+  "signature": {
+    "name": "maxDistinctElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "smallest_free",
+      "name": "Sort; give each number the smallest value in its range [x - k, x + k] that is above the last value used; if none is left, it duplicates something and does not add a new value",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

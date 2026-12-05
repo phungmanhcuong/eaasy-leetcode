@@ -1,0 +1,33 @@
+{
+  "id": 3396,
+  "slug": "minimum-number-of-operations-to-make-elements-in-array-distinct",
+  "title": "Minimum Number of Operations to Make Elements in Array Distinct",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "scan-from-the-right"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_repeat",
+      "name": "Scan from the right and find the last index whose value appears again later; everything up to and including it must be removed, which takes (index / 3) + 1 operations",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

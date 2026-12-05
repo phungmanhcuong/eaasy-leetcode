@@ -1,0 +1,32 @@
+{
+  "id": 3392,
+  "slug": "count-subarrays-of-length-three-with-a-condition",
+  "title": "Count Subarrays of Length Three With a Condition",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "sliding-window"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_triple",
+      "name": "Check every window of 3: the condition 'first + third = middle / 2' is the same as 2 * (first + third) = middle, which avoids fractions",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
