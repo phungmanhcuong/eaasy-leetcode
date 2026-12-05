@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1579 problems solved.
+1591 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1585,3 +1585,15 @@
 | 2062 | [Count Vowel Substrings of a String](../problems/2062-count-vowel-substrings-of-a-string/README.md) | Easy | For each start, extend the substring while the letters are vowels; count it once all five vowels have appeared | local tests only |
 | 2063 | [Vowels of All Substrings](../problems/2063-vowels-of-all-substrings/README.md) | Medium | A vowel at index i is inside (i + 1) * (n - i) substrings; add that for every vowel | local tests only |
 | 2064 | [Minimized Maximum of Products Distributed to Any Store](../problems/2064-minimized-maximum-of-products-distributed-to-any-store/README.md) | Medium | Binary search the largest load x; with load x a product of quantity q needs ceil(q / x) stores; x works when the total is at most n | local tests only |
+| 2065 | [Maximum Path Quality of a Graph](../problems/2065-maximum-path-quality-of-a-graph/README.md) | Hard | Each edge takes at least 10 time units and maxTime is at most 100, so a walk has at most 10 edges; try every walk from node 0 with DFS, count each node's value once, and record the quality whenever the walk is back at node 0 | local tests only |
+| 2068 | [Check Whether Two Strings are Almost Equivalent](../problems/2068-check-whether-two-strings-are-almost-equivalent/README.md) | Easy | Count each letter in both words; they are almost equal if no letter's counts differ by more than 3 | local tests only |
+| 2069 | [Walking Robot Simulation II](../problems/2069-walking-robot-simulation-ii/README.md) | Medium | The robot only ever walks around the edge of the grid; list the edge cells in walking order with the direction used to arrive there; a step of num just moves num places around that loop (mod its length) | local tests only |
+| 2070 | [Most Beautiful Item for Each Query](../problems/2070-most-beautiful-item-for-each-query/README.md) | Medium | Sort items by price and keep the best beauty seen so far; for each query, binary search the last item with price at most the query | local tests only |
+| 2071 | [Maximum Number of Tasks You Can Assign](../problems/2071-maximum-number-of-tasks-you-can-assign/README.md) | Hard | Binary search how many tasks k can be done; check k by pairing the k easiest tasks with the k strongest workers: go from the weakest of those workers up; give a worker the easiest open task without a pill if possible, otherwise give a pill and the hardest task they can then do | local tests only |
+| 2073 | [Time Needed to Buy Tickets](../problems/2073-time-needed-to-buy-tickets/README.md) | Easy | Person k buys their last ticket in round tickets[k]; everyone before them (or at k) buys min(t, tickets[k]) tickets by then, everyone after buys min(t, tickets[k] - 1); each ticket is one second | local tests only |
+| 2074 | [Reverse Nodes in Even Length Groups](../problems/2074-reverse-nodes-in-even-length-groups/README.md) | Medium | Cut the list into groups of sizes 1, 2, 3, ... (the last one may be shorter); count each group's real length and reverse the links of groups with an even length | local tests only |
+| 2075 | [Decode the Slanted Ciphertext](../problems/2075-decode-the-slanted-ciphertext/README.md) | Medium | The text fills a grid with rows rows, row by row; the original was written down the diagonals starting at each column of the top row; read them in that order and drop trailing spaces | local tests only |
+| 2076 | [Process Restricted Friend Requests](../problems/2076-process-restricted-friend-requests/README.md) | Hard | Union-find over friend groups; for a request, find both groups; if merging them would put any restricted pair in one group, refuse; otherwise merge | local tests only |
+| 2078 | [Two Furthest Houses With Different Colors](../problems/2078-two-furthest-houses-with-different-colors/README.md) | Easy | The farthest pair always uses the first or the last house: take the farthest house with a different color from the first, and from the last | local tests only |
+| 2079 | [Watering Plants](../problems/2079-watering-plants/README.md) | Medium | Walk plant by plant; if the can holds too little for the next plant, walk back to the river (i steps) and return (i + 1 steps), then water it | local tests only |
+| 2080 | [Range Frequency Queries](../problems/2080-range-frequency-queries/README.md) | Medium | Store the sorted list of positions for each value; a query counts that value's positions inside [left, right] with two binary searches | local tests only |

@@ -1,0 +1,42 @@
+{
+  "id": 2065,
+  "slug": "maximum-path-quality-of-a-graph",
+  "title": "Maximum Path Quality of a Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "backtracking",
+    "graph"
+  ],
+  "patterns": [
+    "backtracking-on-a-small-graph"
+  ],
+  "signature": {
+    "name": "maximalPathQuality",
+    "params": [
+      {
+        "name": "values",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer",
+        "name": "maxTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_all_walks",
+      "name": "Each edge takes at least 10 time units and maxTime is at most 100, so a walk has at most 10 edges; try every walk from node 0 with DFS, count each node's value once, and record the quality whenever the walk is back at node 0",
+      "time": "O(4^10) walks at most",
+      "space": "O(n + E)"
+    }
+  ]
+}

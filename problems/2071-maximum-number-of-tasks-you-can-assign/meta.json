@@ -1,0 +1,51 @@
+{
+  "id": 2071,
+  "slug": "maximum-number-of-tasks-you-can-assign",
+  "title": "Maximum Number of Tasks You Can Assign",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "queue",
+    "sorting",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "greedy-check-with-a-deque"
+  ],
+  "signature": {
+    "name": "maxTaskAssign",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "workers"
+      },
+      {
+        "type": "integer",
+        "name": "pills"
+      },
+      {
+        "type": "integer",
+        "name": "strength"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_and_greedy",
+      "name": "Binary search how many tasks k can be done; check k by pairing the k easiest tasks with the k strongest workers: go from the weakest of those workers up; give a worker the easiest open task without a pill if possible, otherwise give a pill and the hardest task they can then do",
+      "time": "O(n log n + m log m + (n + m) log n)",
+      "space": "O(n + m)"
+    }
+  ]
+}

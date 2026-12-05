@@ -1,0 +1,37 @@
+{
+  "id": 2075,
+  "slug": "decode-the-slanted-ciphertext",
+  "title": "Decode the Slanted Ciphertext",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "grid-index-math"
+  ],
+  "signature": {
+    "name": "decodeCiphertext",
+    "params": [
+      {
+        "name": "encodedText",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "rows"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "read_diagonals",
+      "name": "The text fills a grid with rows rows, row by row; the original was written down the diagonals starting at each column of the top row; read them in that order and drop trailing spaces",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

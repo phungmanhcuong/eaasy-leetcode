@@ -1,0 +1,62 @@
+{
+  "id": 2080,
+  "slug": "range-frequency-queries",
+  "title": "Range Frequency Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "design",
+    "segment-tree"
+  ],
+  "patterns": [
+    "positions-per-value-binary-search",
+    "design"
+  ],
+  "signature": {
+    "classname": "RangeFreqQuery",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "arr"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "left"
+          },
+          {
+            "type": "integer",
+            "name": "right"
+          },
+          {
+            "type": "integer",
+            "name": "value"
+          }
+        ],
+        "name": "query",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "positions_per_value",
+      "name": "Store the sorted list of positions for each value; a query counts that value's positions inside [left, right] with two binary searches",
+      "time": "O(n) to build, O(log n) per query",
+      "space": "O(n)"
+    }
+  ]
+}

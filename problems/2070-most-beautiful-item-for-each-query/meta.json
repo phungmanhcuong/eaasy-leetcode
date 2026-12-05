@@ -1,0 +1,38 @@
+{
+  "id": 2070,
+  "slug": "most-beautiful-item-for-each-query",
+  "title": "Most Beautiful Item for Each Query",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-prefix-max-binary-search"
+  ],
+  "signature": {
+    "name": "maximumBeauty",
+    "params": [
+      {
+        "name": "items",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_best",
+      "name": "Sort items by price and keep the best beauty seen so far; for each query, binary search the last item with price at most the query",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

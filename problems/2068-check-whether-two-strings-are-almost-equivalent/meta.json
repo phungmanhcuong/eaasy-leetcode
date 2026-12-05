@@ -1,0 +1,38 @@
+{
+  "id": 2068,
+  "slug": "check-whether-two-strings-are-almost-equivalent",
+  "title": "Check Whether Two Strings are Almost Equivalent",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-letters"
+  ],
+  "signature": {
+    "name": "checkAlmostEquivalent",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "word2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_counts",
+      "name": "Count each letter in both words; they are almost equal if no letter's counts differ by more than 3",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

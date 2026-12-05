@@ -1,0 +1,41 @@
+{
+  "id": 2076,
+  "slug": "process-restricted-friend-requests",
+  "title": "Process Restricted Friend Requests",
+  "difficulty": "Hard",
+  "topics": [
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-with-forbidden-pairs"
+  ],
+  "signature": {
+    "name": "friendRequests",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "restrictions"
+      },
+      {
+        "type": "integer[][]",
+        "name": "requests"
+      }
+    ],
+    "return": {
+      "type": "boolean[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_restrictions",
+      "name": "Union-find over friend groups; for a request, find both groups; if merging them would put any restricted pair in one group, refuse; otherwise merge",
+      "time": "O(requests * restrictions * alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

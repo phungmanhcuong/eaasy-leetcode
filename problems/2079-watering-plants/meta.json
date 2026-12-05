@@ -1,0 +1,37 @@
+{
+  "id": 2079,
+  "slug": "watering-plants",
+  "title": "Watering Plants",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "wateringPlants",
+    "params": [
+      {
+        "name": "plants",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "capacity"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "walk_and_refill",
+      "name": "Walk plant by plant; if the can holds too little for the next plant, walk back to the river (i steps) and return (i + 1 steps), then water it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2073,
+  "slug": "time-needed-to-buy-tickets",
+  "title": "Time Needed to Buy Tickets",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "queue",
+    "simulation"
+  ],
+  "patterns": [
+    "count-without-simulating"
+  ],
+  "signature": {
+    "name": "timeRequiredToBuy",
+    "params": [
+      {
+        "name": "tickets",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_per_person",
+      "name": "Person k buys their last ticket in round tickets[k]; everyone before them (or at k) buys min(t, tickets[k]) tickets by then, everyone after buys min(t, tickets[k] - 1); each ticket is one second",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

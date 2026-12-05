@@ -1,0 +1,32 @@
+{
+  "id": 2074,
+  "slug": "reverse-nodes-in-even-length-groups",
+  "title": "Reverse Nodes in Even Length Groups",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list-groups"
+  ],
+  "signature": {
+    "name": "reverseEvenLengthGroups",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "return": {
+      "type": "ListNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_even_groups",
+      "name": "Cut the list into groups of sizes 1, 2, 3, ... (the last one may be shorter); count each group's real length and reverse the links of groups with an even length",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

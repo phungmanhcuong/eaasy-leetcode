@@ -1,0 +1,69 @@
+{
+  "id": 2069,
+  "slug": "walking-robot-simulation-ii",
+  "title": "Walking Robot Simulation II",
+  "difficulty": "Medium",
+  "topics": [
+    "design",
+    "simulation"
+  ],
+  "patterns": [
+    "walk-around-a-loop-with-modulo",
+    "design"
+  ],
+  "signature": {
+    "classname": "Robot",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "width"
+        },
+        {
+          "name": "height",
+          "type": "integer"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "step",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "getPos",
+        "return": {
+          "type": "integer[]"
+        }
+      },
+      {
+        "params": [],
+        "name": "getDir",
+        "return": {
+          "type": "string"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "perimeter_loop",
+      "name": "The robot only ever walks around the edge of the grid; list the edge cells in walking order with the direction used to arrive there; a step of num just moves num places around that loop (mod its length)",
+      "time": "O(w + h) to build, O(1) per call",
+      "space": "O(w + h)"
+    }
+  ]
+}
