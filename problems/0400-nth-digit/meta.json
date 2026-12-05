@@ -1,0 +1,42 @@
+{
+  "id": 400,
+  "slug": "nth-digit",
+  "title": "Nth Digit",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "math-digit-blocks",
+    "count-by-length",
+    "index-arithmetic"
+  ],
+  "signature": {
+    "name": "findNthDigit",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_blocks",
+      "name": "Skip whole blocks of 1-digit, 2-digit, ... numbers, then locate the number and the digit",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "concatenate",
+      "name": "Write the numbers out until the n-th digit is reached",
+      "time": "O(n)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

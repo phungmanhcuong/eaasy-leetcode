@@ -1,0 +1,43 @@
+{
+  "id": 396,
+  "slug": "rotate-function",
+  "title": "Rotate Function",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "recurrence-between-rotations",
+    "prefix-sum",
+    "incremental-update"
+  ],
+  "signature": {
+    "name": "maxRotateFunction",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recurrence",
+      "name": "F(k) = F(k-1) + sum - n * (the element that moves to the front)",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Compute every F(k) from its definition",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

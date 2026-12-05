@@ -1,0 +1,43 @@
+{
+  "id": 397,
+  "slug": "integer-replacement",
+  "title": "Integer Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "greedy",
+    "bit-manipulation",
+    "memoization"
+  ],
+  "patterns": [
+    "greedy-on-bits",
+    "memoized-recursion",
+    "integer-overflow"
+  ],
+  "signature": {
+    "name": "integerReplacement",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_greedy",
+      "name": "Greedy on the last two bits: remove as many trailing ones as possible",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion on the definition with a memo",
+      "time": "O(log^2 n) states",
+      "space": "O(log^2 n)"
+    }
+  ]
+}

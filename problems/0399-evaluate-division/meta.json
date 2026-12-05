@@ -1,0 +1,56 @@
+{
+  "id": 399,
+  "slug": "evaluate-division",
+  "title": "Evaluate Division",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "graph",
+    "shortest-path",
+    "bellman-ford-algorithm",
+    "floyd-warshall-algorithm"
+  ],
+  "patterns": [
+    "weighted-union-find",
+    "graph-dfs-bfs",
+    "ratios-as-edge-weights"
+  ],
+  "signature": {
+    "name": "calcEquation",
+    "params": [
+      {
+        "name": "equations",
+        "type": "list<list<string>>"
+      },
+      {
+        "name": "values",
+        "type": "double[]"
+      },
+      {
+        "name": "queries",
+        "type": "list<list<string>>"
+      }
+    ],
+    "return": {
+      "type": "double[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "weighted_union_find",
+      "name": "Union-find where every node stores its ratio to the root",
+      "time": "O((E + Q) * alpha(n))",
+      "space": "O(n)"
+    },
+    {
+      "file": "graph_bfs",
+      "name": "Graph with edge weights a/b; each query is a search multiplying along the path",
+      "time": "O(Q * (V + E))",
+      "space": "O(V + E)"
+    }
+  ]
+}

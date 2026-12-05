@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          4,
+          3,
+          2,
+          6
+        ]
+      ],
+      "expected": 26
+    },
+    {
+      "name": "example 2, one element",
+      "args": [
+        [
+          100
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "two elements",
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "zeros",
+      "args": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "negative values",
+      "args": [
+        [
+          -1,
+          -2
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "name": "increasing: no rotation is best",
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": 40
+    },
+    {
+      "name": "decreasing",
+      "args": [
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": 35
+    },
+    {
+      "name": "all equal",
+      "args": [
+        [
+          7,
+          7,
+          7
+        ]
+      ],
+      "expected": 21
+    },
+    {
+      "name": "mixed signs",
+      "args": [
+        [
+          -3,
+          10,
+          -5,
+          2
+        ]
+      ],
+      "expected": 26
+    },
+    {
+      "name": "large value in front",
+      "args": [
+        [
+          100,
+          1,
+          1
+        ]
+      ],
+      "expected": 201
+    }
+  ]
+}

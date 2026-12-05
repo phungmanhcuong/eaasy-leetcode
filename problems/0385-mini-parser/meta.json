@@ -1,0 +1,43 @@
+{
+  "id": 385,
+  "slug": "mini-parser",
+  "title": "Mini Parser",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "stack-for-nesting",
+    "recursive-descent",
+    "string-parsing"
+  ],
+  "signature": {
+    "name": "deserialize",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "NestedInteger"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "stack",
+      "name": "One pass with a stack of the lists that are still open",
+      "time": "O(n)",
+      "space": "O(depth)"
+    },
+    {
+      "file": "recursive_descent",
+      "name": "Recursive descent: parse one value, calling itself for inner lists",
+      "time": "O(n)",
+      "space": "O(depth)"
+    }
+  ]
+}

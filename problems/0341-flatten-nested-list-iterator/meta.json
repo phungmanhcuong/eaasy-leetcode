@@ -1,0 +1,47 @@
+{
+  "id": 341,
+  "slug": "flatten-nested-list-iterator",
+  "title": "Flatten Nested List Iterator",
+  "difficulty": "Medium",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search",
+    "design",
+    "queue",
+    "iterator"
+  ],
+  "patterns": [
+    "stack-of-iterators",
+    "lazy-flattening",
+    "design",
+    "dfs-preorder"
+  ],
+  "signature": {
+    "name": "",
+    "params": [
+      {
+        "name": "nestedList",
+        "type": "list<NestedInteger>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "stack_lazy",
+      "name": "A stack of positions inside the nested lists; work is done in hasNext",
+      "time": "O(1) amortised per element",
+      "space": "O(depth)"
+    },
+    {
+      "file": "flatten_eagerly",
+      "name": "Flatten everything in the constructor",
+      "time": "O(n) up front, O(1) per call",
+      "space": "O(n)"
+    }
+  ]
+}

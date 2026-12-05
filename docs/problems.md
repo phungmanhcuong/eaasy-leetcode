@@ -2,7 +2,7 @@
 
 # Problems by number
 
-299 problems solved.
+308 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -237,11 +237,13 @@
 | 279 | [Perfect Squares](../problems/0279-perfect-squares/README.md) | Medium | Fewest squares for every amount up to n (coin change with square coins); Breadth-first search over remainders; Lagrange and Legendre: the answer is 1, 2, 3 or 4, decided by tests | local tests only |
 | 282 | [Expression Add Operators](../problems/0282-expression-add-operators/README.md) | Hard | Backtracking over cut points and operators, carrying the value and the last term | local tests only |
 | 283 | [Move Zeroes](../problems/0283-move-zeroes/README.md) | Easy | Copy the non-zeros forward, fill the rest with zeros; Swap each non-zero with the first zero position | local tests only |
+| 284 | [Peeking Iterator](../problems/0284-peeking-iterator/README.md) | Medium | Always hold the next element in a one-slot buffer; Fetch the next element only when peek is called | local tests only |
 | 287 | [Find the Duplicate Number](../problems/0287-find-the-duplicate-number/README.md) | Medium | Floyd's cycle detection on i -> nums[i]; Binary search on the value, counting how many numbers are <= mid; Compare bit counts with the counts of 1..n | local tests only |
 | 289 | [Game of Life](../problems/0289-game-of-life/README.md) | Medium | In place: keep the old state in bit 0, write the new state into bit 1; Compute the next generation from a copy | local tests only |
 | 290 | [Word Pattern](../problems/0290-word-pattern/README.md) | Easy | Two maps: letter to word and word to letter; Compare the first-occurrence patterns | local tests only |
 | 292 | [Nim Game](../problems/0292-nim-game/README.md) | Easy | The first player loses exactly when n is a multiple of 4; Win/lose table, three states kept | local tests only |
 | 295 | [Find Median from Data Stream](../problems/0295-find-median-from-data-stream/README.md) | Hard | A max-heap for the lower half and a min-heap for the upper half; Keep a sorted list, insert by binary search | local tests only |
+| 297 | [Serialize and Deserialize Binary Tree](../problems/0297-serialize-and-deserialize-binary-tree/README.md) | Hard | Preorder with a marker for every null child; Level order (breadth-first) with null markers | local tests only |
 | 299 | [Bulls and Cows](../problems/0299-bulls-and-cows/README.md) | Medium | Count unmatched digits on both sides; cows = sum of the minima; One pass with a balance per digit | local tests only |
 | 300 | [Longest Increasing Subsequence](../problems/0300-longest-increasing-subsequence/README.md) | Medium | Smallest possible tail for each length, updated by binary search; Longest increasing subsequence ending at each index | local tests only |
 | 301 | [Remove Invalid Parentheses](../problems/0301-remove-invalid-parentheses/README.md) | Hard | Count the surplus brackets first, then backtrack removing exactly those; Breadth-first search by number of removals; stop at the first level with valid strings | local tests only |
@@ -272,6 +274,7 @@
 | 336 | [Palindrome Pairs](../problems/0336-palindrome-pairs/README.md) | Hard | For each word and each cut: one side is a palindrome and the reverse of the other side is a word; Check every ordered pair | local tests only |
 | 337 | [House Robber III](../problems/0337-house-robber-iii/README.md) | Medium | Postorder returning two values per node: best with the node robbed, best with it skipped; Recursion over 'rob this node and its grandchildren, or its children', with a memo | local tests only |
 | 338 | [Counting Bits](../problems/0338-counting-bits/README.md) | Easy | bits(i) = bits(i >> 1) + (i & 1); bits(i) = bits(i & (i - 1)) + 1 | local tests only |
+| 341 | [Flatten Nested List Iterator](../problems/0341-flatten-nested-list-iterator/README.md) | Medium | A stack of positions inside the nested lists; work is done in hasNext; Flatten everything in the constructor | local tests only |
 | 342 | [Power of Four](../problems/0342-power-of-four/README.md) | Easy | A power of two whose single bit is at an even position; Divide by 4 while the remainder is zero | local tests only |
 | 343 | [Integer Break](../problems/0343-integer-break/README.md) | Medium | Use as many 3s as possible; fix a remainder of 1 by using 2 + 2; DP: best product for every number, trying every first part | local tests only |
 | 344 | [Reverse String](../problems/0344-reverse-string/README.md) | Easy | Swap the two ends and move inwards; Recursion: swap the ends, then reverse the inside | local tests only |
@@ -290,11 +293,13 @@
 | 371 | [Sum of Two Integers](../problems/0371-sum-of-two-integers/README.md) | Medium | XOR adds without carrying; AND shifted left is the carry; repeat until no carry | local tests only |
 | 372 | [Super Pow](../problems/0372-super-pow/README.md) | Medium | Process the exponent digit by digit: result = result^10 * a^digit (mod 1337); Reduce the exponent modulo 1140 (Euler / Carmichael), then one fast power | local tests only |
 | 373 | [Find K Pairs with Smallest Sums](../problems/0373-find-k-pairs-with-smallest-sums/README.md) | Medium | One heap entry per row (i, 0); after popping (i, j) push (i, j + 1); Start from (0, 0); after popping (i, j) push its right and lower neighbours once | local tests only |
+| 374 | [Guess Number Higher or Lower](../problems/0374-guess-number-higher-or-lower/README.md) | Easy | Binary search driven by the guess API; Two probes per round, cutting the range into thirds | local tests only |
 | 375 | [Guess Number Higher or Lower II](../problems/0375-guess-number-higher-or-lower-ii/README.md) | Medium | Interval DP: cost(lo, hi) = min over the first guess of guess + the worse side; The same recurrence, top-down with memo | local tests only |
 | 376 | [Wiggle Subsequence](../problems/0376-wiggle-subsequence/README.md) | Medium | Two counters: longest wiggle ending with a rise and ending with a fall; DP over pairs of indices | local tests only |
 | 377 | [Combination Sum IV](../problems/0377-combination-sum-iv/README.md) | Medium | DP over totals: ways(t) = sum of ways(t - x) over the numbers; The same recurrence with a memo, visiting only reachable totals | local tests only |
 | 378 | [Kth Smallest Element in a Sorted Matrix](../problems/0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Binary search on the value, counting entries <= mid along a staircase; Merge the sorted rows with a min-heap, k pops | local tests only |
 | 383 | [Ransom Note](../problems/0383-ransom-note/README.md) | Easy | Count the magazine's letters, then spend them on the note; Compare the two letter counts as multisets | local tests only |
+| 385 | [Mini Parser](../problems/0385-mini-parser/README.md) | Medium | One pass with a stack of the lists that are still open; Recursive descent: parse one value, calling itself for inner lists | local tests only |
 | 386 | [Lexicographical Numbers](../problems/0386-lexicographical-numbers/README.md) | Medium | Compute each next number from the current one: go deeper, else move to the next sibling; Preorder traversal of the digit tree | local tests only |
 | 387 | [First Unique Character in a String](../problems/0387-first-unique-character-in-a-string/README.md) | Easy | Count every letter, then find the first index whose letter has count 1; One pass over the string recording positions, then a pass over the 26 letters | local tests only |
 | 388 | [Longest Absolute File Path](../problems/0388-longest-absolute-file-path/README.md) | Medium | Keep the path length at each depth; a line at depth d extends the length at depth d - 1 | local tests only |
@@ -305,3 +310,7 @@
 | 393 | [UTF-8 Validation](../problems/0393-utf-8-validation/README.md) | Medium | Read the lead byte's length from its high bits, then expect that many continuation bytes | local tests only |
 | 394 | [Decode String](../problems/0394-decode-string/README.md) | Medium | One stack of (text before the bracket, repeat count); Recursive descent: a function that decodes until the matching ']' | local tests only |
 | 395 | [Longest Substring with At Least K Repeating Characters](../problems/0395-longest-substring-with-at-least-k-repeating-characters/README.md) | Medium | Split at the letters that occur fewer than k times and recurse on the pieces; For each target number of distinct letters, a sliding window | local tests only |
+| 396 | [Rotate Function](../problems/0396-rotate-function/README.md) | Medium | F(k) = F(k-1) + sum - n * (the element that moves to the front); Compute every F(k) from its definition | local tests only |
+| 397 | [Integer Replacement](../problems/0397-integer-replacement/README.md) | Medium | Greedy on the last two bits: remove as many trailing ones as possible; Recursion on the definition with a memo | local tests only |
+| 399 | [Evaluate Division](../problems/0399-evaluate-division/README.md) | Medium | Union-find where every node stores its ratio to the root; Graph with edge weights a/b; each query is a search multiplying along the path | local tests only |
+| 400 | [Nth Digit](../problems/0400-nth-digit/README.md) | Medium | Skip whole blocks of 1-digit, 2-digit, ... numbers, then locate the number and the digit; Write the numbers out until the n-th digit is reached | local tests only |

@@ -1,0 +1,47 @@
+{
+  "id": 297,
+  "slug": "serialize-and-deserialize-binary-tree",
+  "title": "Serialize and Deserialize Binary Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "design",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-serialization",
+    "preorder-with-null-markers",
+    "bfs-level-order",
+    "design"
+  ],
+  "signature": {
+    "name": "Codec",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "string"
+    },
+    "manual": true
+  },
+  "approaches": [
+    {
+      "file": "preorder_null_markers",
+      "name": "Preorder with a marker for every null child",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "level_order",
+      "name": "Level order (breadth-first) with null markers",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3], ["next", "peek", "next", "next", "hasNext"]], "expected": [1, 2, 2, 3, false]},
+    {"name": "peek does not advance", "args": [[5, 6], ["peek", "peek", "peek", "next", "peek", "next", "hasNext"]], "expected": [5, 5, 5, 5, 6, 6, false]},
+    {"name": "one element", "args": [[7], ["hasNext", "peek", "hasNext", "next", "hasNext"]], "expected": [true, 7, true, 7, false]},
+    {"name": "only next", "args": [[1, 2, 3, 4], ["next", "next", "next", "next", "hasNext"]], "expected": [1, 2, 3, 4, false]},
+    {"name": "hasNext between peeks", "args": [[9, 8, 7], ["hasNext", "peek", "next", "hasNext", "peek", "next", "hasNext", "next", "hasNext"]], "expected": [true, 9, 9, true, 8, 8, true, 7, false]},
+    {"name": "equal values", "args": [[4, 4, 4], ["peek", "next", "peek", "next", "peek", "next", "hasNext"]], "expected": [4, 4, 4, 4, 4, 4, false]},
+    {"name": "zero and negative values", "args": [[0, -1], ["peek", "next", "hasNext", "peek", "next", "hasNext"]], "expected": [0, 0, true, -1, -1, false]},
+    {"name": "empty iterator", "args": [[], ["hasNext"]], "expected": [false]}
+  ]
+}

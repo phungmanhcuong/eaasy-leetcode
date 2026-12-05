@@ -1,0 +1,65 @@
+{
+  "id": 284,
+  "slug": "peeking-iterator",
+  "title": "Peeking Iterator",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "design",
+    "iterator"
+  ],
+  "patterns": [
+    "iterator-with-lookahead",
+    "design",
+    "caching-one-element"
+  ],
+  "signature": {
+    "name": "PeekingIterator",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "name": "commands",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "list<string>",
+      "dealloc": true
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "python3",
+      "csharp",
+      "golang",
+      "ruby",
+      "kotlin",
+      "scala",
+      "swift",
+      "php",
+      "c",
+      "javascript",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class Iterator {\n    data: number[];\n    index: number;\n    constructor(data: number[]) {\n        this.data = data;\n        this.index = 0;\n    }\n\n    hasNext(): boolean {\n        return this.index != this.data.length;\n    }\n\n    next(): number {\n        var ret = -100000000;\n        if (this.hasNext()) {\n            ret = this.data[this.index];\n            this.index++;\n        }\n        return ret;\n    }\n};\n"
+  },
+  "approaches": [
+    {
+      "file": "eager_lookahead",
+      "name": "Always hold the next element in a one-slot buffer",
+      "time": "O(1) per call",
+      "space": "O(1)"
+    },
+    {
+      "file": "lazy_lookahead",
+      "name": "Fetch the next element only when peek is called",
+      "time": "O(1) per call",
+      "space": "O(1)"
+    }
+  ]
+}

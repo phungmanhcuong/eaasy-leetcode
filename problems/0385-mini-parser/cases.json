@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1, a single integer", "args": ["324"], "expected": 324},
+    {"name": "example 2", "args": ["[123,[456,[789]]]"], "expected": [123, [456, [789]]]},
+    {"name": "empty list", "args": ["[]"], "expected": []},
+    {"name": "an empty list inside a list", "args": ["[[]]"], "expected": [[]]},
+    {"name": "a negative integer", "args": ["-3"], "expected": -3},
+    {"name": "negative numbers in a list", "args": ["[-1,-22]"], "expected": [-1, -22]},
+    {"name": "zero in a list", "args": ["[0]"], "expected": [0]},
+    {"name": "empty lists and a number", "args": ["[[],[[]],1]"], "expected": [[], [[]], 1]},
+    {"name": "a number after a nested list", "args": ["[[1,2],3]"], "expected": [[1, 2], 3]},
+    {"name": "deep nesting", "args": ["[[[[7]]]]"], "expected": [[[[7]]]]},
+    {"name": "zero alone", "args": ["0"], "expected": 0},
+    {"name": "several levels closing at once", "args": ["[1,[2,[3,[4]]],5]"], "expected": [1, [2, [3, [4]]], 5]}
+  ]
+}

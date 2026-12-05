@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[1, 1], 2, [1, 1]]], "expected": [1, 1, 2, 1, 1]},
+    {"name": "example 2", "args": [[1, [4, [6]]]], "expected": [1, 4, 6]},
+    {"name": "empty list", "args": [[]], "expected": []},
+    {"name": "one empty list inside", "args": [[[]]], "expected": []},
+    {"name": "only empty lists, nested", "args": [[[], [[]], []]], "expected": []},
+    {"name": "deeply nested single value", "args": [[[[[5]]]]], "expected": [5]},
+    {"name": "empty list between values", "args": [[1, [], 2]], "expected": [1, 2]},
+    {"name": "zero and negative values", "args": [[0, -1, [[-2]]]], "expected": [0, -1, -2]},
+    {"name": "flat list", "args": [[1, 2, 3]], "expected": [1, 2, 3]},
+    {"name": "empty lists at the end", "args": [[1, [2, []], [[], []]]], "expected": [1, 2]},
+    {"name": "mixed depths", "args": [[[1, [2, [3, [4]]]], 5, [[6], 7]]], "expected": [1, 2, 3, 4, 5, 6, 7]}
+  ]
+}
