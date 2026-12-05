@@ -1,0 +1,38 @@
+{
+  "id": 2961,
+  "slug": "double-modular-exponentiation",
+  "title": "Double Modular Exponentiation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "fast-power-mod"
+  ],
+  "signature": {
+    "name": "getGoodIndices",
+    "params": [
+      {
+        "name": "variables",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_formula",
+      "name": "For each row compute ((a^b mod 10)^c) mod m with fast modular power and keep the rows that give target",
+      "time": "O(n log(b + c))",
+      "space": "O(1)"
+    }
+  ]
+}

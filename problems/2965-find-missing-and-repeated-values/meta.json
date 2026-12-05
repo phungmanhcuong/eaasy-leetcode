@@ -1,0 +1,35 @@
+{
+  "id": 2965,
+  "slug": "find-missing-and-repeated-values",
+  "title": "Find Missing and Repeated Values",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "matrix"
+  ],
+  "patterns": [
+    "count-values"
+  ],
+  "signature": {
+    "name": "findMissingAndRepeatedValues",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_each",
+      "name": "Count how often each value 1..n^2 appears; the one seen twice is repeated and the one never seen is missing",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

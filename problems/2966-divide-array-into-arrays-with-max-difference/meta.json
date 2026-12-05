@@ -1,0 +1,38 @@
+{
+  "id": 2966,
+  "slug": "divide-array-into-arrays-with-max-difference",
+  "title": "Divide Array Into Arrays With Max Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-group"
+  ],
+  "signature": {
+    "name": "divideArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_triples",
+      "name": "Sort and cut into groups of 3 in order; this keeps each group as tight as possible, so if any group spans more than k, no split works",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

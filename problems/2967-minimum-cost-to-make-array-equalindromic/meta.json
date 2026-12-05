@@ -1,0 +1,36 @@
+{
+  "id": 2967,
+  "slug": "minimum-cost-to-make-array-equalindromic",
+  "title": "Minimum Cost to Make Array Equalindromic",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "median-then-nearest-palindrome"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "near_median",
+      "name": "The total distance is smallest at the median; the cost goes up the further we move from it, so the best palindrome is the closest one below or above the median; find both by stepping outwards",
+      "time": "O(n log n + gap)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2233 problems solved.
+2245 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2239,3 +2239,15 @@
 | 2952 | [Minimum Number of Coins to be Added](../problems/2952-minimum-number-of-coins-to-be-added/README.md) | Medium | Sort the coins; if every sum 1..reach can be made, a coin up to reach + 1 extends that to reach + coin; when the next coin is too big, add the coin reach + 1 (the biggest useful one) | local tests only |
 | 2953 | [Count Complete Substrings](../problems/2953-count-complete-substrings/README.md) | Hard | Cut the word wherever neighbours differ by more than 2; inside a piece, a complete substring with d different letters has length exactly d * k; for each d from 1 to 26 slide a window of that length and check that every letter in it appears exactly k times | local tests only |
 | 2954 | [Count the Number of Infection Sequences](../problems/2954-count-the-number-of-infection-sequences/README.md) | Hard | The healthy children form gaps between sick ones; mix the gaps' infection orders together (a multinomial coefficient); a gap between two sick children can also grow from both ends, giving 2^(length - 1) orders inside it | local tests only |
+| 2956 | [Find Common Elements Between Two Arrays](../problems/2956-find-common-elements-between-two-arrays/README.md) | Easy | Put each array's values in a set; count the numbers of nums1 found in nums2's set, and the other way round | local tests only |
+| 2957 | [Remove Adjacent Almost-Equal Characters](../problems/2957-remove-adjacent-almost-equal-characters/README.md) | Medium | Walk left to right; when two neighbours are almost equal, change the second one (to a letter far from both sides) and skip past it, since that change also fixes the next pair | local tests only |
+| 2958 | [Length of Longest Subarray With at Most K Frequency](../problems/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md) | Medium | Grow the window to the right; when the new number appears more than k times, move the left end until it is back to k; keep the longest window | local tests only |
+| 2959 | [Number of Possible Sets of Closing Branches](../problems/2959-number-of-possible-sets-of-closing-branches/README.md) | Hard | There are at most 10 branches, so try every set of branches to keep; run Floyd-Warshall on the roads between kept branches and check that every pair is close enough | local tests only |
+| 2960 | [Count Tested Devices After Test Operations](../problems/2960-count-tested-devices-after-test-operations/README.md) | Easy | After t tests, every later battery has dropped by t; so device i is tested when its battery is still above t | local tests only |
+| 2961 | [Double Modular Exponentiation](../problems/2961-double-modular-exponentiation/README.md) | Medium | For each row compute ((a^b mod 10)^c) mod m with fast modular power and keep the rows that give target | local tests only |
+| 2962 | [Count Subarrays Where Max Element Appears at Least K Times](../problems/2962-count-subarrays-where-max-element-appears-at-least-k-times/README.md) | Medium | Only the largest value matters; for each right end, move the left end while the window still has at least k copies of it; every start before the left end works | local tests only |
+| 2963 | [Count the Number of Good Partitions](../problems/2963-count-the-number-of-good-partitions/README.md) | Hard | All copies of a value must be in the same piece, so a cut is only allowed where no value's first and last copies are on both sides; count those places c; each can be cut or not, giving 2^c | local tests only |
+| 2965 | [Find Missing and Repeated Values](../problems/2965-find-missing-and-repeated-values/README.md) | Easy | Count how often each value 1..n^2 appears; the one seen twice is repeated and the one never seen is missing | local tests only |
+| 2966 | [Divide Array Into Arrays With Max Difference](../problems/2966-divide-array-into-arrays-with-max-difference/README.md) | Medium | Sort and cut into groups of 3 in order; this keeps each group as tight as possible, so if any group spans more than k, no split works | local tests only |
+| 2967 | [Minimum Cost to Make Array Equalindromic](../problems/2967-minimum-cost-to-make-array-equalindromic/README.md) | Medium | The total distance is smallest at the median; the cost goes up the further we move from it, so the best palindrome is the closest one below or above the median; find both by stepping outwards | local tests only |
+| 2968 | [Apply Operations to Maximize Frequency Score](../problems/2968-apply-operations-to-maximize-frequency-score/README.md) | Hard | Sort; the cheapest way to make a window equal is to move everything to its median, and prefix sums give that cost in O(1); slide the window, shrinking it while the cost is above k | local tests only |

@@ -1,0 +1,35 @@
+{
+  "id": 2963,
+  "slug": "count-the-number-of-good-partitions",
+  "title": "Count the Number of Good Partitions",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "combinatorics"
+  ],
+  "patterns": [
+    "merge-ranges-then-count-cuts"
+  ],
+  "signature": {
+    "name": "numberOfGoodPartitions",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_cuts",
+      "name": "All copies of a value must be in the same piece, so a cut is only allowed where no value's first and last copies are on both sides; count those places c; each can be cut or not, giving 2^c",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

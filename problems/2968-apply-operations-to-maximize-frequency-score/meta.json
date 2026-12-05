@@ -1,0 +1,40 @@
+{
+  "id": 2968,
+  "slug": "apply-operations-to-maximize-frequency-score",
+  "title": "Apply Operations to Maximize Frequency Score",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sorted-window-with-median-cost"
+  ],
+  "signature": {
+    "name": "maxFrequencyScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "median_window",
+      "name": "Sort; the cheapest way to make a window equal is to move everything to its median, and prefix sums give that cost in O(1); slide the window, shrinking it while the cost is above k",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

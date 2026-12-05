@@ -1,0 +1,34 @@
+{
+  "id": 2960,
+  "slug": "count-tested-devices-after-test-operations",
+  "title": "Count Tested Devices After Test Operations",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation",
+    "counting"
+  ],
+  "patterns": [
+    "running-count"
+  ],
+  "signature": {
+    "name": "countTestedDevices",
+    "params": [
+      {
+        "name": "batteryPercentages",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_tests",
+      "name": "After t tests, every later battery has dropped by t; so device i is tested when its battery is still above t",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

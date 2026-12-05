@@ -1,0 +1,34 @@
+{
+  "id": 2957,
+  "slug": "remove-adjacent-almost-equal-characters",
+  "title": "Remove Adjacent Almost-Equal Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-pairs"
+  ],
+  "signature": {
+    "name": "removeAlmostEqualCharacters",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "change_second",
+      "name": "Walk left to right; when two neighbours are almost equal, change the second one (to a letter far from both sides) and skip past it, since that change also fixes the next pair",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

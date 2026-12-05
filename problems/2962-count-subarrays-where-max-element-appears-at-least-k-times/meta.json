@@ -1,0 +1,37 @@
+{
+  "id": 2962,
+  "slug": "count-subarrays-where-max-element-appears-at-least-k-times",
+  "title": "Count Subarrays Where Max Element Appears at Least K Times",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-count-starts"
+  ],
+  "signature": {
+    "name": "countSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_starts",
+      "name": "Only the largest value matters; for each right end, move the left end while the window still has at least k copies of it; every start before the left end works",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2958,
+  "slug": "length-of-longest-subarray-with-at-most-k-frequency",
+  "title": "Length of Longest Subarray With at Most K Frequency",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-counts"
+  ],
+  "signature": {
+    "name": "maxSubarrayLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_window",
+      "name": "Grow the window to the right; when the new number appears more than k times, move the left end until it is back to k; keep the longest window",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

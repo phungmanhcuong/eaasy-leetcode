@@ -1,0 +1,44 @@
+{
+  "id": 2959,
+  "slug": "number-of-possible-sets-of-closing-branches",
+  "title": "Number of Possible Sets of Closing Branches",
+  "difficulty": "Hard",
+  "topics": [
+    "bit-manipulation",
+    "graph",
+    "heap-priority-queue",
+    "enumeration",
+    "shortest-path"
+  ],
+  "patterns": [
+    "subsets-with-floyd"
+  ],
+  "signature": {
+    "name": "numberOfSets",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "maxDistance"
+      },
+      {
+        "type": "integer[][]",
+        "name": "roads"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "subset_floyd",
+      "name": "There are at most 10 branches, so try every set of branches to keep; run Floyd-Warshall on the roads between kept branches and check that every pair is close enough",
+      "time": "O(2^n * (n^3 + E))",
+      "space": "O(n^2)"
+    }
+  ]
+}
