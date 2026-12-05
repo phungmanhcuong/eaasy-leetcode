@@ -1,0 +1,47 @@
+{
+  "id": 321,
+  "slug": "create-maximum-number",
+  "title": "Create Maximum Number",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "greedy-lexicographic",
+    "merge-two-sequences",
+    "enumerate-the-split"
+  ],
+  "signature": {
+    "name": "maxNumber",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_pick_merge",
+      "name": "For every split of k: best subsequence of each array (monotonic stack), then the largest merge",
+      "time": "O(k * (m + n + k^2))",
+      "space": "O(m + n + k)"
+    }
+  ]
+}

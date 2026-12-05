@@ -1,0 +1,36 @@
+{
+  "id": 328,
+  "slug": "odd-even-linked-list",
+  "title": "Odd Even Linked List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list-partition",
+    "two-chains",
+    "in-place-relinking"
+  ],
+  "signature": {
+    "name": "oddEvenList",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_chains",
+      "name": "Thread the odd-position nodes and the even-position nodes into two chains, then join them",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

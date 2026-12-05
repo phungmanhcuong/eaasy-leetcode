@@ -1,0 +1,56 @@
+{
+  "id": 327,
+  "slug": "count-of-range-sum",
+  "title": "Count of Range Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "merge-sort",
+    "ordered-set",
+    "treap"
+  ],
+  "patterns": [
+    "merge-sort-counting",
+    "prefix-sum",
+    "fenwick-tree",
+    "coordinate-compression"
+  ],
+  "signature": {
+    "name": "countRangeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "lower",
+        "type": "integer"
+      },
+      {
+        "name": "upper",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_sort_prefix",
+      "name": "Merge sort on the prefix sums, counting pairs with a two-pointer window during the merge",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "fenwick_tree",
+      "name": "Fenwick tree over the compressed prefix sums",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 318,
+  "slug": "maximum-product-of-word-lengths",
+  "title": "Maximum Product of Word Lengths",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bitmask-as-set",
+    "pairwise-comparison",
+    "precomputation"
+  ],
+  "signature": {
+    "name": "maxProduct",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bitmasks",
+      "name": "One 26-bit mask per word; two words share no letter when the masks AND to zero",
+      "time": "O(L + n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "best_per_mask",
+      "name": "Keep only the longest word of each letter set, then compare the sets",
+      "time": "O(L + d^2), d = distinct letter sets",
+      "space": "O(d)"
+    }
+  ]
+}

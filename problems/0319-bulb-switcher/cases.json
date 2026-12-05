@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3], "expected": 1},
+    {"name": "example 2, no bulbs", "args": [0], "expected": 0},
+    {"name": "example 3", "args": [1], "expected": 1},
+    {"name": "two", "args": [2], "expected": 1},
+    {"name": "a square", "args": [4], "expected": 2},
+    {"name": "just below a square", "args": [15], "expected": 3},
+    {"name": "sixteen", "args": [16], "expected": 4},
+    {"name": "ninety-nine", "args": [99], "expected": 9},
+    {"name": "one hundred", "args": [100], "expected": 10},
+    {"name": "largest input", "args": [1000000000], "expected": 31622},
+    {"name": "a large square", "args": [999950884], "expected": 31622},
+    {"name": "one below a large square", "args": [999950883], "expected": 31621}
+  ]
+}

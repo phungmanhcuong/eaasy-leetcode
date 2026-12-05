@@ -1,0 +1,48 @@
+{
+  "id": 322,
+  "slug": "coin-change",
+  "title": "Coin Change",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "breadth-first-search",
+    "knapsack-problem",
+    "complete-knapsack"
+  ],
+  "patterns": [
+    "unbounded-knapsack",
+    "linear-dp",
+    "bfs-shortest-path"
+  ],
+  "signature": {
+    "name": "coinChange",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[]"
+      },
+      {
+        "name": "amount",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_bottom_up",
+      "name": "DP over amounts: fewest coins for every amount up to the target",
+      "time": "O(amount * coins)",
+      "space": "O(amount)"
+    },
+    {
+      "file": "bfs",
+      "name": "Breadth-first search over amounts: each level is one more coin",
+      "time": "O(amount * coins)",
+      "space": "O(amount)"
+    }
+  ]
+}

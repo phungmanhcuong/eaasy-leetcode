@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[[9, 9, 4], [6, 6, 8], [2, 1, 1]]], "expected": 4},
+    {"name": "example 2", "args": [[[3, 4, 5], [3, 2, 6], [2, 2, 1]]], "expected": 4},
+    {"name": "example 3, one cell", "args": [[[1]]], "expected": 1},
+    {"name": "two cells", "args": [[[1, 2]]], "expected": 2},
+    {"name": "all equal: no step is possible", "args": [[[7, 7], [7, 7]]], "expected": 1},
+    {"name": "a snake through every cell", "args": [[[1, 2, 3], [6, 5, 4], [7, 8, 9]]], "expected": 9},
+    {"name": "small square", "args": [[[3, 1], [2, 4]]], "expected": 2},
+    {"name": "one decreasing row", "args": [[[5, 4, 3, 2, 1]]], "expected": 5},
+    {"name": "one column", "args": [[[1], [2], [3]]], "expected": 3},
+    {"name": "a longer snake", "args": [[[0, 1, 2, 3], [7, 6, 5, 4], [8, 9, 10, 11]]], "expected": 12},
+    {"name": "no diagonal moves", "args": [[[1, 9], [9, 2]]], "expected": 2},
+    {"name": "plateau in the middle", "args": [[[1, 2, 2, 3]]], "expected": 2}
+  ]
+}

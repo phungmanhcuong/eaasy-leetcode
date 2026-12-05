@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[algorithm-x](#algorithm-x) (3) · [array](#array) (109) · [backtracking](#backtracking) (26) · [bidirectional-search](#bidirectional-search) (2) · [binary-indexed-tree](#binary-indexed-tree) (3) · [binary-lifting](#binary-lifting) (2) · [binary-search](#binary-search) (20) · [binary-search-tree](#binary-search-tree) (9) · [binary-tree](#binary-tree) (34) · [bit-manipulation](#bit-manipulation) (16) · [boyer-moore-majority-vote-algorithm](#boyer-moore-majority-vote-algorithm) (2) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (2) · [bracket-sequences](#bracket-sequences) (4) · [brainteaser](#brainteaser) (1) · [breadth-first-search](#breadth-first-search) (22) · [brute-force-search](#brute-force-search) (1) · [bubble-sort](#bubble-sort) (1) · [bucket-sort](#bucket-sort) (2) · [combinatorics](#combinatorics) (1) · [complete-knapsack](#complete-knapsack) (1) · [counting](#counting) (3) · [counting-sort](#counting-sort) (1) · [dancing-links](#dancing-links) (1) · [data-stream](#data-stream) (1) · [depth-first-search](#depth-first-search) (31) · [design](#design) (11) · [directed-acyclic-graph](#directed-acyclic-graph) (1) · [divide-and-conquer](#divide-and-conquer) (16) · [doubly-linked-list](#doubly-linked-list) (1) · [dp-on-trees](#dp-on-trees) (1) · [dynamic-programming](#dynamic-programming) (46) · [enumeration](#enumeration) (1) · [euclidean-algorithm](#euclidean-algorithm) (1) · [floyds-cycle-finding-algorithm](#floyds-cycle-finding-algorithm) (4) · [game-theory](#game-theory) (1) · [geometry](#geometry) (2) · [graph](#graph) (4) · [greatest-common-divisor](#greatest-common-divisor) (1) · [greedy](#greedy) (9) · [hash-function](#hash-function) (2) · [hash-table](#hash-table) (40) · [heap-priority-queue](#heap-priority-queue) (6) · [impartial-game](#impartial-game) (1) · [interactive](#interactive) (1) · [iterator](#iterator) (1) · [knapsack-problem](#knapsack-problem) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (2) · [linked-list](#linked-list) (27) · [longest-increasing-subsequence](#longest-increasing-subsequence) (1) · [lowest-common-ancestor](#lowest-common-ancestor) (2) · [manacher](#manacher) (2) · [math](#math) (41) · [matrix](#matrix) (19) · [memoization](#memoization) (4) · [merge-sort](#merge-sort) (3) · [minimax-algorithm](#minimax-algorithm) (1) · [monotonic-queue](#monotonic-queue) (1) · [monotonic-stack](#monotonic-stack) (4) · [newtons-method](#newtons-method) (1) · [nim-game](#nim-game) (1) · [number-theory](#number-theory) (2) · [ordered-set](#ordered-set) (3) · [pigeonhole-principle](#pigeonhole-principle) (2) · [prefix-sum](#prefix-sum) (4) · [primality-test](#primality-test) (1) · [prime-number-sieve](#prime-number-sieve) (1) · [queue](#queue) (3) · [quickselect](#quickselect) (1) · [quicksort](#quicksort) (2) · [radix-sort](#radix-sort) (1) · [range-minimum-maximum-query](#range-minimum-maximum-query) (2) · [recursion](#recursion) (17) · [rolling-hash](#rolling-hash) (2) · [segment-tree](#segment-tree) (3) · [sieve-theory](#sieve-theory) (1) · [simulation](#simulation) (7) · [sliding-window](#sliding-window) (8) · [sorting](#sorting) (22) · [sqrt-decomposition](#sqrt-decomposition) (1) · [stack](#stack) (20) · [string](#string) (62) · [string-matching](#string-matching) (2) · [sweep-line](#sweep-line) (1) · [topological-sort](#topological-sort) (3) · [tournament-sort](#tournament-sort) (1) · [treap](#treap) (1) · [tree](#tree) (34) · [trie](#trie) (6) · [two-pointers](#two-pointers) (32) · [union-find](#union-find) (3) · [z-algorithm](#z-algorithm) (3)
+[algorithm-x](#algorithm-x) (3) · [array](#array) (116) · [backtracking](#backtracking) (26) · [bidirectional-search](#bidirectional-search) (2) · [binary-indexed-tree](#binary-indexed-tree) (4) · [binary-lifting](#binary-lifting) (2) · [binary-search](#binary-search) (21) · [binary-search-tree](#binary-search-tree) (9) · [binary-tree](#binary-tree) (34) · [bit-manipulation](#bit-manipulation) (17) · [boyer-moore-majority-vote-algorithm](#boyer-moore-majority-vote-algorithm) (2) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (2) · [bracket-sequences](#bracket-sequences) (4) · [brainteaser](#brainteaser) (2) · [breadth-first-search](#breadth-first-search) (24) · [brute-force-search](#brute-force-search) (1) · [bubble-sort](#bubble-sort) (1) · [bucket-sort](#bucket-sort) (2) · [combinatorics](#combinatorics) (1) · [complete-knapsack](#complete-knapsack) (2) · [counting](#counting) (3) · [counting-sort](#counting-sort) (1) · [dancing-links](#dancing-links) (1) · [data-stream](#data-stream) (1) · [depth-first-search](#depth-first-search) (32) · [design](#design) (11) · [directed-acyclic-graph](#directed-acyclic-graph) (2) · [divide-and-conquer](#divide-and-conquer) (18) · [doubly-linked-list](#doubly-linked-list) (1) · [dp-on-trees](#dp-on-trees) (1) · [dynamic-programming](#dynamic-programming) (48) · [enumeration](#enumeration) (1) · [euclidean-algorithm](#euclidean-algorithm) (1) · [floyds-cycle-finding-algorithm](#floyds-cycle-finding-algorithm) (4) · [game-theory](#game-theory) (1) · [geometry](#geometry) (2) · [graph](#graph) (5) · [greatest-common-divisor](#greatest-common-divisor) (1) · [greedy](#greedy) (12) · [hash-function](#hash-function) (2) · [hash-table](#hash-table) (40) · [heap-priority-queue](#heap-priority-queue) (6) · [impartial-game](#impartial-game) (1) · [interactive](#interactive) (1) · [iterator](#iterator) (1) · [knapsack-problem](#knapsack-problem) (2) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (2) · [linked-list](#linked-list) (28) · [longest-increasing-subsequence](#longest-increasing-subsequence) (1) · [lowest-common-ancestor](#lowest-common-ancestor) (2) · [manacher](#manacher) (2) · [math](#math) (43) · [matrix](#matrix) (20) · [memoization](#memoization) (5) · [merge-sort](#merge-sort) (4) · [minimax-algorithm](#minimax-algorithm) (1) · [monotonic-queue](#monotonic-queue) (1) · [monotonic-stack](#monotonic-stack) (5) · [newtons-method](#newtons-method) (1) · [nim-game](#nim-game) (1) · [number-theory](#number-theory) (2) · [ordered-set](#ordered-set) (4) · [pigeonhole-principle](#pigeonhole-principle) (2) · [prefix-sum](#prefix-sum) (4) · [primality-test](#primality-test) (1) · [prime-number-sieve](#prime-number-sieve) (1) · [queue](#queue) (3) · [quickselect](#quickselect) (2) · [quicksort](#quicksort) (2) · [radix-sort](#radix-sort) (1) · [range-minimum-maximum-query](#range-minimum-maximum-query) (2) · [recursion](#recursion) (18) · [rolling-hash](#rolling-hash) (2) · [segment-tree](#segment-tree) (4) · [sieve-theory](#sieve-theory) (1) · [simulation](#simulation) (7) · [sliding-window](#sliding-window) (8) · [sorting](#sorting) (23) · [sqrt-decomposition](#sqrt-decomposition) (1) · [stack](#stack) (21) · [string](#string) (63) · [string-matching](#string-matching) (2) · [sweep-line](#sweep-line) (1) · [topological-sort](#topological-sort) (4) · [tournament-sort](#tournament-sort) (1) · [treap](#treap) (2) · [tree](#tree) (34) · [trie](#trie) (6) · [two-pointers](#two-pointers) (33) · [union-find](#union-find) (3) · [z-algorithm](#z-algorithm) (3)
 
 ## algorithm-x
 
@@ -123,6 +123,13 @@ Topics are LeetCode's own tags.
 - 312. [Burst Balloons](../problems/0312-burst-balloons/README.md) (Hard)
 - 313. [Super Ugly Number](../problems/0313-super-ugly-number/README.md) (Medium)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 318. [Maximum Product of Word Lengths](../problems/0318-maximum-product-of-word-lengths/README.md) (Medium)
+- 321. [Create Maximum Number](../problems/0321-create-maximum-number/README.md) (Hard)
+- 322. [Coin Change](../problems/0322-coin-change/README.md) (Medium)
+- 324. [Wiggle Sort II](../problems/0324-wiggle-sort-ii/README.md) (Medium)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
+- 330. [Patching Array](../problems/0330-patching-array/README.md) (Hard)
 
 ## backtracking
 
@@ -163,6 +170,7 @@ Topics are LeetCode's own tags.
 - 218. [The Skyline Problem](../problems/0218-the-skyline-problem/README.md) (Hard)
 - 307. [Range Sum Query - Mutable](../problems/0307-range-sum-query-mutable/README.md) (Medium)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## binary-lifting
 
@@ -191,6 +199,7 @@ Topics are LeetCode's own tags.
 - 287. [Find the Duplicate Number](../problems/0287-find-the-duplicate-number/README.md) (Medium)
 - 300. [Longest Increasing Subsequence](../problems/0300-longest-increasing-subsequence/README.md) (Medium)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## binary-search-tree
 
@@ -259,6 +268,7 @@ Topics are LeetCode's own tags.
 - 260. [Single Number III](../problems/0260-single-number-iii/README.md) (Medium)
 - 268. [Missing Number](../problems/0268-missing-number/README.md) (Easy)
 - 287. [Find the Duplicate Number](../problems/0287-find-the-duplicate-number/README.md) (Medium)
+- 318. [Maximum Product of Word Lengths](../problems/0318-maximum-product-of-word-lengths/README.md) (Medium)
 
 ## boyer-moore-majority-vote-algorithm
 
@@ -280,6 +290,7 @@ Topics are LeetCode's own tags.
 ## brainteaser
 
 - 292. [Nim Game](../problems/0292-nim-game/README.md) (Easy)
+- 319. [Bulb Switcher](../problems/0319-bulb-switcher/README.md) (Medium)
 
 ## breadth-first-search
 
@@ -305,6 +316,8 @@ Topics are LeetCode's own tags.
 - 279. [Perfect Squares](../problems/0279-perfect-squares/README.md) (Medium)
 - 301. [Remove Invalid Parentheses](../problems/0301-remove-invalid-parentheses/README.md) (Hard)
 - 310. [Minimum Height Trees](../problems/0310-minimum-height-trees/README.md) (Medium)
+- 322. [Coin Change](../problems/0322-coin-change/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## brute-force-search
 
@@ -326,6 +339,7 @@ Topics are LeetCode's own tags.
 ## complete-knapsack
 
 - 279. [Perfect Squares](../problems/0279-perfect-squares/README.md) (Medium)
+- 322. [Coin Change](../problems/0322-coin-change/README.md) (Medium)
 
 ## counting
 
@@ -378,6 +392,7 @@ Topics are LeetCode's own tags.
 - 236. [Lowest Common Ancestor of a Binary Tree](../problems/0236-lowest-common-ancestor-of-a-binary-tree/README.md) (Medium)
 - 257. [Binary Tree Paths](../problems/0257-binary-tree-paths/README.md) (Easy)
 - 310. [Minimum Height Trees](../problems/0310-minimum-height-trees/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## design
 
@@ -396,6 +411,7 @@ Topics are LeetCode's own tags.
 ## directed-acyclic-graph
 
 - 207. [Course Schedule](../problems/0207-course-schedule/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## divide-and-conquer
 
@@ -415,6 +431,8 @@ Topics are LeetCode's own tags.
 - 240. [Search a 2D Matrix II](../problems/0240-search-a-2d-matrix-ii/README.md) (Medium)
 - 307. [Range Sum Query - Mutable](../problems/0307-range-sum-query-mutable/README.md) (Medium)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 324. [Wiggle Sort II](../problems/0324-wiggle-sort-ii/README.md) (Medium)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## doubly-linked-list
 
@@ -472,6 +490,8 @@ Topics are LeetCode's own tags.
 - 309. [Best Time to Buy and Sell Stock with Cooldown](../problems/0309-best-time-to-buy-and-sell-stock-with-cooldown/README.md) (Medium)
 - 312. [Burst Balloons](../problems/0312-burst-balloons/README.md) (Hard)
 - 313. [Super Ugly Number](../problems/0313-super-ugly-number/README.md) (Medium)
+- 322. [Coin Change](../problems/0322-coin-change/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## enumeration
 
@@ -503,6 +523,7 @@ Topics are LeetCode's own tags.
 - 207. [Course Schedule](../problems/0207-course-schedule/README.md) (Medium)
 - 210. [Course Schedule II](../problems/0210-course-schedule-ii/README.md) (Medium)
 - 310. [Minimum Height Trees](../problems/0310-minimum-height-trees/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## greatest-common-divisor
 
@@ -519,6 +540,9 @@ Topics are LeetCode's own tags.
 - 135. [Candy](../problems/0135-candy/README.md) (Hard)
 - 179. [Largest Number](../problems/0179-largest-number/README.md) (Medium)
 - 316. [Remove Duplicate Letters](../problems/0316-remove-duplicate-letters/README.md) (Medium)
+- 321. [Create Maximum Number](../problems/0321-create-maximum-number/README.md) (Hard)
+- 324. [Wiggle Sort II](../problems/0324-wiggle-sort-ii/README.md) (Medium)
+- 330. [Patching Array](../problems/0330-patching-array/README.md) (Hard)
 
 ## hash-function
 
@@ -592,6 +616,7 @@ Topics are LeetCode's own tags.
 ## knapsack-problem
 
 - 279. [Perfect Squares](../problems/0279-perfect-squares/README.md) (Medium)
+- 322. [Coin Change](../problems/0322-coin-change/README.md) (Medium)
 
 ## knuth-morris-pratt-algorithm
 
@@ -627,6 +652,7 @@ Topics are LeetCode's own tags.
 - 206. [Reverse Linked List](../problems/0206-reverse-linked-list/README.md) (Easy)
 - 234. [Palindrome Linked List](../problems/0234-palindrome-linked-list/README.md) (Easy)
 - 237. [Delete Node in a Linked List](../problems/0237-delete-node-in-a-linked-list/README.md) (Medium)
+- 328. [Odd Even Linked List](../problems/0328-odd-even-linked-list/README.md) (Medium)
 
 ## longest-increasing-subsequence
 
@@ -685,6 +711,8 @@ Topics are LeetCode's own tags.
 - 282. [Expression Add Operators](../problems/0282-expression-add-operators/README.md) (Hard)
 - 292. [Nim Game](../problems/0292-nim-game/README.md) (Easy)
 - 313. [Super Ugly Number](../problems/0313-super-ugly-number/README.md) (Medium)
+- 319. [Bulb Switcher](../problems/0319-bulb-switcher/README.md) (Medium)
+- 326. [Power of Three](../problems/0326-power-of-three/README.md) (Easy)
 
 ## matrix
 
@@ -707,6 +735,7 @@ Topics are LeetCode's own tags.
 - 240. [Search a 2D Matrix II](../problems/0240-search-a-2d-matrix-ii/README.md) (Medium)
 - 289. [Game of Life](../problems/0289-game-of-life/README.md) (Medium)
 - 304. [Range Sum Query 2D - Immutable](../problems/0304-range-sum-query-2d-immutable/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## memoization
 
@@ -714,12 +743,14 @@ Topics are LeetCode's own tags.
 - 139. [Word Break](../problems/0139-word-break/README.md) (Medium)
 - 140. [Word Break II](../problems/0140-word-break-ii/README.md) (Hard)
 - 241. [Different Ways to Add Parentheses](../problems/0241-different-ways-to-add-parentheses/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## merge-sort
 
 - 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 - 148. [Sort List](../problems/0148-sort-list/README.md) (Medium)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## minimax-algorithm
 
@@ -735,6 +766,7 @@ Topics are LeetCode's own tags.
 - 84. [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) (Hard)
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
 - 316. [Remove Duplicate Letters](../problems/0316-remove-duplicate-letters/README.md) (Medium)
+- 321. [Create Maximum Number](../problems/0321-create-maximum-number/README.md) (Hard)
 
 ## newtons-method
 
@@ -754,6 +786,7 @@ Topics are LeetCode's own tags.
 - 218. [The Skyline Problem](../problems/0218-the-skyline-problem/README.md) (Hard)
 - 220. [Contains Duplicate III](../problems/0220-contains-duplicate-iii/README.md) (Hard)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## pigeonhole-principle
 
@@ -784,6 +817,7 @@ Topics are LeetCode's own tags.
 ## quickselect
 
 - 215. [Kth Largest Element in an Array](../problems/0215-kth-largest-element-in-an-array/README.md) (Medium)
+- 324. [Wiggle Sort II](../problems/0324-wiggle-sort-ii/README.md) (Medium)
 
 ## quicksort
 
@@ -818,6 +852,7 @@ Topics are LeetCode's own tags.
 - 234. [Palindrome Linked List](../problems/0234-palindrome-linked-list/README.md) (Easy)
 - 241. [Different Ways to Add Parentheses](../problems/0241-different-ways-to-add-parentheses/README.md) (Medium)
 - 273. [Integer to English Words](../problems/0273-integer-to-english-words/README.md) (Hard)
+- 326. [Power of Three](../problems/0326-power-of-three/README.md) (Easy)
 
 ## rolling-hash
 
@@ -829,6 +864,7 @@ Topics are LeetCode's own tags.
 - 218. [The Skyline Problem](../problems/0218-the-skyline-problem/README.md) (Hard)
 - 307. [Range Sum Query - Mutable](../problems/0307-range-sum-query-mutable/README.md) (Medium)
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## sieve-theory
 
@@ -879,6 +915,7 @@ Topics are LeetCode's own tags.
 - 268. [Missing Number](../problems/0268-missing-number/README.md) (Easy)
 - 274. [H-Index](../problems/0274-h-index/README.md) (Medium)
 - 295. [Find Median from Data Stream](../problems/0295-find-median-from-data-stream/README.md) (Hard)
+- 324. [Wiggle Sort II](../problems/0324-wiggle-sort-ii/README.md) (Medium)
 
 ## sqrt-decomposition
 
@@ -906,6 +943,7 @@ Topics are LeetCode's own tags.
 - 232. [Implement Queue using Stacks](../problems/0232-implement-queue-using-stacks/README.md) (Easy)
 - 234. [Palindrome Linked List](../problems/0234-palindrome-linked-list/README.md) (Easy)
 - 316. [Remove Duplicate Letters](../problems/0316-remove-duplicate-letters/README.md) (Medium)
+- 321. [Create Maximum Number](../problems/0321-create-maximum-number/README.md) (Hard)
 
 ## string
 
@@ -971,6 +1009,7 @@ Topics are LeetCode's own tags.
 - 301. [Remove Invalid Parentheses](../problems/0301-remove-invalid-parentheses/README.md) (Hard)
 - 306. [Additive Number](../problems/0306-additive-number/README.md) (Medium)
 - 316. [Remove Duplicate Letters](../problems/0316-remove-duplicate-letters/README.md) (Medium)
+- 318. [Maximum Product of Word Lengths](../problems/0318-maximum-product-of-word-lengths/README.md) (Medium)
 
 ## string-matching
 
@@ -986,6 +1025,7 @@ Topics are LeetCode's own tags.
 - 207. [Course Schedule](../problems/0207-course-schedule/README.md) (Medium)
 - 210. [Course Schedule II](../problems/0210-course-schedule-ii/README.md) (Medium)
 - 310. [Minimum Height Trees](../problems/0310-minimum-height-trees/README.md) (Medium)
+- 329. [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) (Hard)
 
 ## tournament-sort
 
@@ -994,6 +1034,7 @@ Topics are LeetCode's own tags.
 ## treap
 
 - 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) (Hard)
+- 327. [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) (Hard)
 
 ## tree
 
@@ -1075,6 +1116,7 @@ Topics are LeetCode's own tags.
 - 283. [Move Zeroes](../problems/0283-move-zeroes/README.md) (Easy)
 - 287. [Find the Duplicate Number](../problems/0287-find-the-duplicate-number/README.md) (Medium)
 - 295. [Find Median from Data Stream](../problems/0295-find-median-from-data-stream/README.md) (Hard)
+- 321. [Create Maximum Number](../problems/0321-create-maximum-number/README.md) (Hard)
 
 ## union-find
 

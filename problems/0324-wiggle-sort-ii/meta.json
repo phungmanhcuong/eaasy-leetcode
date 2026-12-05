@@ -1,0 +1,48 @@
+{
+  "id": 324,
+  "slug": "wiggle-sort-ii",
+  "title": "Wiggle Sort II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "greedy",
+    "sorting",
+    "quickselect"
+  ],
+  "patterns": [
+    "sort-and-interleave",
+    "counting-sort",
+    "median-partition"
+  ],
+  "signature": {
+    "name": "wiggleSort",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "sort_interleave",
+      "name": "Sort, then write the smaller half and the larger half interleaved, each from its top down",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "counting",
+      "name": "Count the values, then deal them out from the largest: odd positions first, then even",
+      "time": "O(n + V)",
+      "space": "O(V)"
+    }
+  ]
+}

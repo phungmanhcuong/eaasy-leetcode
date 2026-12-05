@@ -1,0 +1,39 @@
+{
+  "id": 330,
+  "slug": "patching-array",
+  "title": "Patching Array",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-reachable-range",
+    "invariant-prefix-coverage",
+    "doubling"
+  ],
+  "signature": {
+    "name": "minPatches",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_reach",
+      "name": "Keep the smallest sum that cannot be formed; extend it with the next number or patch with it",
+      "time": "O(m + log n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 329,
+  "slug": "longest-increasing-path-in-a-matrix",
+  "title": "Longest Increasing Path in a Matrix",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph",
+    "topological-sort",
+    "memoization",
+    "matrix",
+    "directed-acyclic-graph"
+  ],
+  "patterns": [
+    "dfs-memo-on-grid",
+    "dag-longest-path",
+    "topological-sort"
+  ],
+  "signature": {
+    "name": "longestIncreasingPath",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_memo",
+      "name": "Depth-first search with a memo: longest path starting at each cell",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    },
+    {
+      "file": "topological_layers",
+      "name": "Peel the cells in layers (Kahn): the number of layers is the answer",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

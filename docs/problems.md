@@ -2,7 +2,7 @@
 
 # Problems by number
 
-249 problems solved.
+259 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -255,3 +255,13 @@
 | 313 | [Super Ugly Number](../problems/0313-super-ugly-number/README.md) | Medium | One pointer per prime (the k-way version of Ugly Number II); Min-heap of (candidate, prime, index): each candidate is produced once | local tests only |
 | 315 | [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md) | Hard | Merge sort on indices, counting during the merge; Scan from the right with a Fenwick tree over the values; Scan from the right, inserting into a sorted list | local tests only |
 | 316 | [Remove Duplicate Letters](../problems/0316-remove-duplicate-letters/README.md) | Medium | Monotonic stack: pop a larger letter if it occurs again later; Pick the smallest letter that still leaves every letter available | local tests only |
+| 318 | [Maximum Product of Word Lengths](../problems/0318-maximum-product-of-word-lengths/README.md) | Medium | One 26-bit mask per word; two words share no letter when the masks AND to zero; Keep only the longest word of each letter set, then compare the sets | local tests only |
+| 319 | [Bulb Switcher](../problems/0319-bulb-switcher/README.md) | Medium | Count the perfect squares up to n: floor(sqrt(n)); Count i with i * i <= n | local tests only |
+| 321 | [Create Maximum Number](../problems/0321-create-maximum-number/README.md) | Hard | For every split of k: best subsequence of each array (monotonic stack), then the largest merge | local tests only |
+| 322 | [Coin Change](../problems/0322-coin-change/README.md) | Medium | DP over amounts: fewest coins for every amount up to the target; Breadth-first search over amounts: each level is one more coin | local tests only |
+| 324 | [Wiggle Sort II](../problems/0324-wiggle-sort-ii/README.md) | Medium | Sort, then write the smaller half and the larger half interleaved, each from its top down; Count the values, then deal them out from the largest: odd positions first, then even | local tests only |
+| 326 | [Power of Three](../problems/0326-power-of-three/README.md) | Easy | Divide by 3 while the remainder is zero; n divides the largest power of 3 that fits in 32 bits | local tests only |
+| 327 | [Count of Range Sum](../problems/0327-count-of-range-sum/README.md) | Hard | Merge sort on the prefix sums, counting pairs with a two-pointer window during the merge; Fenwick tree over the compressed prefix sums | local tests only |
+| 328 | [Odd Even Linked List](../problems/0328-odd-even-linked-list/README.md) | Medium | Thread the odd-position nodes and the even-position nodes into two chains, then join them | local tests only |
+| 329 | [Longest Increasing Path in a Matrix](../problems/0329-longest-increasing-path-in-a-matrix/README.md) | Hard | Depth-first search with a memo: longest path starting at each cell; Peel the cells in layers (Kahn): the number of layers is the answer | local tests only |
+| 330 | [Patching Array](../problems/0330-patching-array/README.md) | Hard | Keep the smallest sum that cannot be formed; extend it with the next number or patch with it | local tests only |

@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [27], "expected": true},
+    {"name": "example 2, zero", "args": [0], "expected": false},
+    {"name": "example 3, negative", "args": [-1], "expected": false},
+    {"name": "three to the zero", "args": [1], "expected": true},
+    {"name": "three", "args": [3], "expected": true},
+    {"name": "nine", "args": [9], "expected": true},
+    {"name": "multiple of 3 but not a power", "args": [45], "expected": false},
+    {"name": "two", "args": [2], "expected": false},
+    {"name": "six", "args": [6], "expected": false},
+    {"name": "largest power of 3 in an int", "args": [1162261467], "expected": true},
+    {"name": "largest int", "args": [2147483647], "expected": false},
+    {"name": "negative power of three in absolute value", "args": [-27], "expected": false},
+    {"name": "smallest int", "args": [-2147483648], "expected": false},
+    {"name": "243", "args": [243], "expected": true},
+    {"name": "power of 3 times 2", "args": [54], "expected": false}
+  ]
+}

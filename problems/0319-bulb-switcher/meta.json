@@ -1,0 +1,41 @@
+{
+  "id": 319,
+  "slug": "bulb-switcher",
+  "title": "Bulb Switcher",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "brainteaser"
+  ],
+  "patterns": [
+    "math-divisors",
+    "perfect-squares",
+    "parity-of-toggles"
+  ],
+  "signature": {
+    "name": "bulbSwitch",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "integer_sqrt",
+      "name": "Count the perfect squares up to n: floor(sqrt(n))",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_squares",
+      "name": "Count i with i * i <= n",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}

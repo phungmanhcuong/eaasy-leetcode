@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["abcw", "baz", "foo", "bar", "xtfn", "abcdef"]], "expected": 16},
+    {"name": "example 2", "args": [["a", "ab", "abc", "d", "cd", "bcd", "abcd"]], "expected": 4},
+    {"name": "example 3, every pair shares a letter", "args": [["a", "aa", "aaa", "aaaa"]], "expected": 0},
+    {"name": "two single letters", "args": [["a", "b"]], "expected": 1},
+    {"name": "two disjoint words", "args": [["ab", "cd"]], "expected": 4},
+    {"name": "the same word twice", "args": [["abc", "abc"]], "expected": 0},
+    {"name": "repeated letters count in the length", "args": [["aab", "cc"]], "expected": 6},
+    {"name": "same letter set, different lengths", "args": [["ab", "aabb", "c", "cccc"]], "expected": 16},
+    {"name": "the longest word is not in the best pair", "args": [["abcdefg", "ab", "cd", "gh", "xyz"]], "expected": 21},
+    {"name": "letters a and z", "args": [["az", "za", "b"]], "expected": 2},
+    {"name": "overlap in one letter only", "args": [["abcx", "defx"]], "expected": 0}
+  ]
+}
