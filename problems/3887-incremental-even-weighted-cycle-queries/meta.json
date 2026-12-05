@@ -1,0 +1,37 @@
+{
+  "id": 3887,
+  "slug": "incremental-even-weighted-cycle-queries",
+  "title": "Incremental Even-Weighted Cycle Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "union-find",
+    "graph"
+  ],
+  "patterns": [
+    "union-find-with-parity"
+  ],
+  "signature": {
+    "name": "numberOfEdgesAdded",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_union_find",
+      "name": "Every cycle is even exactly when each node can get a label 0 or 1 so that an edge's weight equals the XOR of its ends' labels; union-find that stores each node's label relative to its root accepts an edge when it agrees with those labels (or joins two groups)",
+      "time": "O(m alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

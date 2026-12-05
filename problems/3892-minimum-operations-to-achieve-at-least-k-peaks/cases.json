@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          2,
+          1,
+          2
+        ],
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          4,
+          5,
+          3,
+          6
+        ],
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          3,
+          7,
+          3
+        ],
+        2
+      ],
+      "expected": -1
+    },
+    {
+      "name": "no peaks needed",
+      "args": [
+        [
+          1,
+          1
+        ],
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "name": "already three peaks",
+      "args": [
+        [
+          5,
+          1,
+          5,
+          9,
+          0,
+          9,
+          4,
+          4
+        ],
+        3
+      ],
+      "expected": 0
+    }
+  ]
+}

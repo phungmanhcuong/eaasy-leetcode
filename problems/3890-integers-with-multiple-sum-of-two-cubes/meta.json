@@ -1,0 +1,35 @@
+{
+  "id": 3890,
+  "slug": "integers-with-multiple-sum-of-two-cubes",
+  "title": "Integers With Multiple Sum of Two Cubes",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "sorting",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "enumerate-pairs"
+  ],
+  "signature": {
+    "name": "findGoodIntegers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_cube_sums",
+      "name": "b^3 <= n means b <= 1000, so try every pair a <= b with a^3 + b^3 <= n, count how often each sum appears, and return the sums seen at least twice, sorted",
+      "time": "O(n^(2/3))",
+      "space": "O(n^(2/3))"
+    }
+  ]
+}

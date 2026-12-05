@@ -1,0 +1,37 @@
+{
+  "id": 3895,
+  "slug": "count-digit-appearances",
+  "title": "Count Digit Appearances",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "digit-counting"
+  ],
+  "signature": {
+    "name": "countDigitOccurrences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "digit"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_digits",
+      "name": "Peel off each number's digits with % 10 and count the ones equal to digit",
+      "time": "O(n * 7)",
+      "space": "O(1)"
+    }
+  ]
+}

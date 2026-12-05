@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [60], "expected": "Red"},
+    {"name": "example 2", "args": [5], "expected": "Invalid"},
+    {"name": "zero", "args": [0], "expected": "Green"},
+    {"name": "thirty", "args": [30], "expected": "Orange"},
+    {"name": "ninety", "args": [90], "expected": "Red"},
+    {"name": "ninety-one", "args": [91], "expected": "Invalid"}
+  ]
+}

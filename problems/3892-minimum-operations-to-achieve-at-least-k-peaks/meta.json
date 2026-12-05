@@ -1,0 +1,37 @@
+{
+  "id": 3892,
+  "slug": "minimum-operations-to-achieve-at-least-k-peaks",
+  "title": "Minimum Operations to Achieve At Least K Peaks",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "choose-k-non-adjacent-with-regret"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "regret_heap",
+      "name": "Each index has its own cost to become a peak, and peaks cannot touch, so pick k non-adjacent indices on a circle with the smallest total cost; repeatedly take the cheapest index and replace it with an 'undo' item worth left + right - itself, which lets a later pick swap it for its two neighbours",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

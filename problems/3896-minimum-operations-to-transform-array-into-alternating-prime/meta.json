@@ -1,0 +1,37 @@
+{
+  "id": 3896,
+  "slug": "minimum-operations-to-transform-array-into-alternating-prime",
+  "title": "Minimum Operations to Transform Array into Alternating Prime",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "two-pointers",
+    "binary-search",
+    "sorting",
+    "number-theory"
+  ],
+  "patterns": [
+    "sieve"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sieve_and_step",
+      "name": "Mark primes up to a bit above 10^5 with a sieve; an even index moves up to the next prime; an odd index that holds a prime moves up to the next non-prime (one step, except 2 which needs two)",
+      "time": "O(M log log M + n * gap)",
+      "space": "O(M)"
+    }
+  ]
+}

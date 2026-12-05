@@ -1,0 +1,35 @@
+{
+  "id": 3891,
+  "slug": "minimum-increase-to-maximize-special-indices",
+  "title": "Minimum Increase to Maximize Special Indices",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "fixed-count-with-one-gap"
+  ],
+  "signature": {
+    "name": "minIncrease",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "odd_then_even",
+      "name": "Special indices cannot touch, so the most possible is every other index; with an odd number of candidates the choice is forced (1, 3, 5, ...); with an even number, the chosen ones are odd indices up to some point and even indices after it, so try every switch point with prefix and suffix sums of the costs",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

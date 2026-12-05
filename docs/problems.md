@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2960 problems solved.
+2968 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2966,3 +2966,11 @@
 | 3884 | [First Matching Character From Both Ends](../problems/3884-first-matching-character-from-both-ends/README.md) | Easy | Compare s[i] with its mirror s[n - 1 - i] for i from 0 and return the first match (the middle of an odd string always matches itself) | local tests only |
 | 3885 | [Design Event Manager](../problems/3885-design-event-manager/README.md) | Medium | Keep each active event's current priority in a map and push (priority, id) into one max-heap on every change; a poll pops entries until one matches the map, then removes that event | local tests only |
 | 3886 | [Sum of Sortable Integers](../problems/3886-sum-of-sortable-integers/README.md) | Hard | For each divisor k of n, each block of length k must become the matching block of the sorted array by rotation alone: the block may have at most one 'drop' when read in a circle, and starting right after the drop it must equal the sorted block | local tests only |
+| 3887 | [Incremental Even-Weighted Cycle Queries](../problems/3887-incremental-even-weighted-cycle-queries/README.md) | Hard | Every cycle is even exactly when each node can get a label 0 or 1 so that an edge's weight equals the XOR of its ends' labels; union-find that stores each node's label relative to its root accepts an edge when it agrees with those labels (or joins two groups) | local tests only |
+| 3889 | [Mirror Frequency Distance](../problems/3889-mirror-frequency-distance/README.md) | Medium | Count every character, then add |count(c) - count(mirror c)| once for each of the 13 letter pairs and 5 digit pairs (pairs with neither character add 0) | local tests only |
+| 3890 | [Integers With Multiple Sum of Two Cubes](../problems/3890-integers-with-multiple-sum-of-two-cubes/README.md) | Medium | b^3 <= n means b <= 1000, so try every pair a <= b with a^3 + b^3 <= n, count how often each sum appears, and return the sums seen at least twice, sorted | local tests only |
+| 3891 | [Minimum Increase to Maximize Special Indices](../problems/3891-minimum-increase-to-maximize-special-indices/README.md) | Medium | Special indices cannot touch, so the most possible is every other index; with an odd number of candidates the choice is forced (1, 3, 5, ...); with an even number, the chosen ones are odd indices up to some point and even indices after it, so try every switch point with prefix and suffix sums of the costs | local tests only |
+| 3892 | [Minimum Operations to Achieve At Least K Peaks](../problems/3892-minimum-operations-to-achieve-at-least-k-peaks/README.md) | Hard | Each index has its own cost to become a peak, and peaks cannot touch, so pick k non-adjacent indices on a circle with the smallest total cost; repeatedly take the cheapest index and replace it with an 'undo' item worth left + right - itself, which lets a later pick swap it for its two neighbours | local tests only |
+| 3894 | [Traffic Signal Color](../problems/3894-traffic-signal-color/README.md) | Easy | Check the three rules in order and fall back to Invalid | local tests only |
+| 3895 | [Count Digit Appearances](../problems/3895-count-digit-appearances/README.md) | Medium | Peel off each number's digits with % 10 and count the ones equal to digit | local tests only |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](../problems/3896-minimum-operations-to-transform-array-into-alternating-prime/README.md) | Medium | Mark primes up to a bit above 10^5 with a sieve; an even index moves up to the next prime; an odd index that holds a prime moves up to the next non-prime (one step, except 2 which needs two) | local tests only |

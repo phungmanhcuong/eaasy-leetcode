@@ -1,0 +1,34 @@
+{
+  "id": 3889,
+  "slug": "mirror-frequency-distance",
+  "title": "Mirror Frequency Distance",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count-letters"
+  ],
+  "signature": {
+    "name": "mirrorFrequency",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_counts",
+      "name": "Count every character, then add |count(c) - count(mirror c)| once for each of the 13 letter pairs and 5 digit pairs (pairs with neither character add 0)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3894,
+  "slug": "traffic-signal-color",
+  "title": "Traffic Signal Color",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "conditions"
+  ],
+  "signature": {
+    "name": "trafficSignal",
+    "params": [
+      {
+        "name": "timer",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_ranges",
+      "name": "Check the three rules in order and fall back to Invalid",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}
