@@ -1,0 +1,50 @@
+{
+  "id": 920,
+  "slug": "number-of-music-playlists",
+  "title": "Number of Music Playlists",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics"
+  ],
+  "patterns": [
+    "counting-dp-over-length-and-distinct-count",
+    "new-or-replayed-choice",
+    "combinatorics-with-constraints"
+  ],
+  "signature": {
+    "name": "numMusicPlaylists",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "goal",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_length_and_distinct",
+      "name": "DP over (songs placed, distinct songs used): the next song is new, or an old one outside the last k",
+      "time": "O(goal * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "memo_top_down",
+      "name": "The same recurrence top-down",
+      "time": "O(goal * n)",
+      "space": "O(goal * n)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 916,
+  "slug": "word-subsets",
+  "title": "Word Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "merge-requirements-by-per-letter-maximum",
+    "letter-count-containment",
+    "frequency-vector"
+  ],
+  "signature": {
+    "name": "wordSubsets",
+    "params": [
+      {
+        "name": "words1",
+        "type": "string[]"
+      },
+      {
+        "name": "words2",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_requirement_then_filter",
+      "name": "Combine words2 into one requirement (the maximum count per letter); keep the words of words1 that cover it",
+      "time": "O(total letters)",
+      "space": "O(1)"
+    }
+  ]
+}

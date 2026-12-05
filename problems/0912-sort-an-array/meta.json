@@ -1,0 +1,47 @@
+{
+  "id": 912,
+  "slug": "sort-an-array",
+  "title": "Sort an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "sorting",
+    "heap-priority-queue",
+    "merge-sort",
+    "bucket-sort",
+    "radix-sort",
+    "counting-sort"
+  ],
+  "patterns": [
+    "merge-sort",
+    "heap-sort",
+    "comparison-sorting-n-log-n"
+  ],
+  "signature": {
+    "name": "sortArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_sort",
+      "name": "Top-down merge sort with one auxiliary array",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "heap_sort",
+      "name": "Heap sort: build a max-heap in place, then repeatedly move the maximum to the end",
+      "time": "O(n log n)",
+      "space": "O(1)"
+    }
+  ]
+}

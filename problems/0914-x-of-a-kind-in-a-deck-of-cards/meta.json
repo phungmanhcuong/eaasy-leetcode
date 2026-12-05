@@ -1,0 +1,46 @@
+{
+  "id": 914,
+  "slug": "x-of-a-kind-in-a-deck-of-cards",
+  "title": "X of a Kind in a Deck of Cards",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd-of-counts",
+    "frequency-count",
+    "common-divisor"
+  ],
+  "signature": {
+    "name": "hasGroupsSizeX",
+    "params": [
+      {
+        "name": "deck",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_of_counts",
+      "name": "A group size x >= 2 works iff it divides every count: test whether the gcd of the counts is at least 2",
+      "time": "O(n + m log n)",
+      "space": "O(m)"
+    },
+    {
+      "file": "try_every_group_size",
+      "name": "Try every group size from 2 up to the smallest count",
+      "time": "O(n + m * min count)",
+      "space": "O(m)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 917,
+  "slug": "reverse-only-letters",
+  "title": "Reverse Only Letters",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-with-skips",
+    "reverse-a-filtered-subsequence",
+    "stack-of-letters"
+  ],
+  "signature": {
+    "name": "reverseOnlyLetters",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Pointers from both ends that skip non-letters and swap letters",
+      "time": "O(n)",
+      "space": "O(n) for the character array"
+    },
+    {
+      "file": "stack_of_letters",
+      "name": "Collect the letters; rebuild the string taking letters from the end of that list",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

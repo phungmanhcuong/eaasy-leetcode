@@ -1,0 +1,80 @@
+{
+  "id": 919,
+  "slug": "complete-binary-tree-inserter",
+  "title": "Complete Binary Tree Inserter",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "design",
+    "binary-tree"
+  ],
+  "patterns": [
+    "queue-of-incomplete-parents",
+    "level-order-construction",
+    "heap-indexing",
+    "design"
+  ],
+  "signature": {
+    "classname": "CBTInserter",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "name": "root",
+          "type": "TreeNode"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "insert",
+        "params": [
+          {
+            "name": "val",
+            "type": "integer"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "name": "get_root",
+        "params": [],
+        "return": {
+          "type": "TreeNode"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "queue_of_open_parents",
+      "name": "Keep, in level order, the nodes that still lack a child; the front of the queue is the next parent",
+      "time": "O(n) build, O(1) per insert",
+      "space": "O(n)"
+    },
+    {
+      "file": "array_heap_indexing",
+      "name": "Store the nodes in a list in level order; the parent of the node at index i is at (i - 1) / 2",
+      "time": "O(n) build, O(1) per insert",
+      "space": "O(n)"
+    }
+  ]
+}

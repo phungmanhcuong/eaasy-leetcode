@@ -1,0 +1,44 @@
+{
+  "id": 918,
+  "slug": "maximum-sum-circular-subarray",
+  "title": "Maximum Sum Circular Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "dynamic-programming",
+    "queue",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "kadane-max-and-min",
+    "circular-array-as-total-minus-middle",
+    "prefix-sums-with-monotonic-deque"
+  ],
+  "signature": {
+    "name": "maxSubarraySumCircular",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kadane_max_and_min",
+      "name": "The best circular subarray is either an ordinary one or the total minus the smallest ordinary one",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "prefix_sums_deque",
+      "name": "Prefix sums of the doubled array with a monotonic deque of the smallest prefixes in the last n positions",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

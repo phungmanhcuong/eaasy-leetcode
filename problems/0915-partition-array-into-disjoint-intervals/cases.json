@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[5, 0, 3, 8, 6]], "expected": 3},
+    {"name": "example 2", "args": [[1, 1, 1, 0, 6, 12]], "expected": 4},
+    {"name": "two elements", "args": [[1, 2]], "expected": 1},
+    {"name": "equal elements", "args": [[1, 1]], "expected": 1},
+    {"name": "a small element pulls the split right", "args": [[3, 1, 2, 4]], "expected": 3},
+    {"name": "fifteen elements", "args": [[6, 0, 8, 30, 37, 6, 75, 98, 39, 90, 63, 74, 52, 92, 64]], "expected": 2},
+    {"name": "sorted", "args": [[1, 2, 3, 4]], "expected": 1},
+    {"name": "the left part is almost everything", "args": [[9, 1, 8, 2, 7, 10]], "expected": 5},
+    {"name": "equal values across the split", "args": [[2, 2, 1, 2, 2]], "expected": 3}
+  ]
+}

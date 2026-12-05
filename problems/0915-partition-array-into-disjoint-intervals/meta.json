@@ -1,0 +1,40 @@
+{
+  "id": 915,
+  "slug": "partition-array-into-disjoint-intervals",
+  "title": "Partition Array into Disjoint Intervals",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "prefix-max-vs-suffix-min",
+    "first-valid-split",
+    "one-pass-with-pending-maximum"
+  ],
+  "signature": {
+    "name": "partitionDisjoint",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_max_suffix_min",
+      "name": "The first index where the maximum of the left part is at most the minimum of the right part",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "one_pass",
+      "name": "One pass: extend the left part whenever an element smaller than its maximum appears",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

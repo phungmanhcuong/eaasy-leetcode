@@ -1,0 +1,41 @@
+{
+  "id": 913,
+  "slug": "cat-and-mouse",
+  "title": "Cat and Mouse",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "memoization",
+    "minimax-algorithm",
+    "game-theory",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "retrograde-analysis",
+    "game-states-coloured-from-terminal-positions",
+    "bfs-with-out-degree-counters"
+  ],
+  "signature": {
+    "name": "catMouseGame",
+    "params": [
+      {
+        "name": "graph",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "retrograde_bfs",
+      "name": "Colour the terminal states and propagate backwards: a state wins if some move reaches a win, loses if all moves reach losses; the rest are draws",
+      "time": "O(n^3)",
+      "space": "O(n^2)"
+    }
+  ]
+}

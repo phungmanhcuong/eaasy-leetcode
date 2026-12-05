@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ab-cd"], "expected": "dc-ba"},
+    {"name": "example 2", "args": ["a-bC-dEf-ghIj"], "expected": "j-Ih-gfE-dCba"},
+    {"name": "example 3", "args": ["Test1ng-Leet=code-Q!"], "expected": "Qedo1ct-eeLg=ntse-T!"},
+    {"name": "no letters", "args": ["7_28]"], "expected": "7_28]"},
+    {"name": "one letter", "args": ["a"], "expected": "a"},
+    {"name": "one symbol", "args": ["-"], "expected": "-"},
+    {"name": "symbols at both ends", "args": ["-ab-"], "expected": "-ba-"},
+    {"name": "letters only", "args": ["abcD"], "expected": "Dcba"},
+    {"name": "characters next to the letter ranges", "args": ["a@[`{b"], "expected": "b@[`{a"}
+  ]
+}

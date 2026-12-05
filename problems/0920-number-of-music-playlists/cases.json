@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, 3, 1], "expected": 6},
+    {"name": "example 2", "args": [2, 3, 0], "expected": 6},
+    {"name": "example 3", "args": [2, 3, 1], "expected": 2},
+    {"name": "one song once", "args": [1, 1, 0], "expected": 1},
+    {"name": "one song twice", "args": [1, 2, 0], "expected": 1},
+    {"name": "every song exactly once", "args": [3, 3, 0], "expected": 6},
+    {"name": "a permutation with a gap rule", "args": [4, 4, 2], "expected": 24},
+    {"name": "sixteen songs, each once", "args": [16, 16, 4], "expected": 789741546},
+    {"name": "longer than the catalogue", "args": [25, 28, 5], "expected": 906368459},
+    {"name": "repeats impossible", "args": [1, 3, 1], "expected": 0}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": 911,
+  "slug": "online-election",
+  "title": "Online Election",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "design"
+  ],
+  "patterns": [
+    "precompute-running-leader",
+    "binary-search-on-time",
+    "design"
+  ],
+  "signature": {
+    "classname": "TopVotedCandidate",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": [
+        {
+          "type": "integer[]",
+          "name": "persons"
+        },
+        {
+          "type": "integer[]",
+          "name": "times"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "name": "q",
+        "params": [
+          {
+            "type": "integer",
+            "name": "t"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "leaders_and_binary_search",
+      "name": "Record the leader after every vote; a query binary-searches the last vote at or before t",
+      "time": "O(n) build, O(log n) per query",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-721 problems solved.
+731 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -727,3 +727,13 @@
 | 908 | [Smallest Range I](../problems/0908-smallest-range-i/README.md) | Easy | Raise the minimum by k and lower the maximum by k: the gap shrinks by 2k, but not below 0 | local tests only |
 | 909 | [Snakes and Ladders](../problems/0909-snakes-and-ladders/README.md) | Medium | BFS over the squares 1..n^2; a die roll leads to the square or, if it holds one, to the end of its snake or ladder | local tests only |
 | 910 | [Smallest Range II](../problems/0910-smallest-range-ii/README.md) | Medium | Sort; add k to a prefix and subtract k from the rest, trying every split point; Try every assignment of +k / -k | local tests only |
+| 911 | [Online Election](../problems/0911-online-election/README.md) | Medium | Record the leader after every vote; a query binary-searches the last vote at or before t | local tests only |
+| 912 | [Sort an Array](../problems/0912-sort-an-array/README.md) | Medium | Top-down merge sort with one auxiliary array; Heap sort: build a max-heap in place, then repeatedly move the maximum to the end | local tests only |
+| 913 | [Cat and Mouse](../problems/0913-cat-and-mouse/README.md) | Hard | Colour the terminal states and propagate backwards: a state wins if some move reaches a win, loses if all moves reach losses; the rest are draws | local tests only |
+| 914 | [X of a Kind in a Deck of Cards](../problems/0914-x-of-a-kind-in-a-deck-of-cards/README.md) | Easy | A group size x >= 2 works iff it divides every count: test whether the gcd of the counts is at least 2; Try every group size from 2 up to the smallest count | local tests only |
+| 915 | [Partition Array into Disjoint Intervals](../problems/0915-partition-array-into-disjoint-intervals/README.md) | Medium | The first index where the maximum of the left part is at most the minimum of the right part; One pass: extend the left part whenever an element smaller than its maximum appears | local tests only |
+| 916 | [Word Subsets](../problems/0916-word-subsets/README.md) | Medium | Combine words2 into one requirement (the maximum count per letter); keep the words of words1 that cover it | local tests only |
+| 917 | [Reverse Only Letters](../problems/0917-reverse-only-letters/README.md) | Easy | Pointers from both ends that skip non-letters and swap letters; Collect the letters; rebuild the string taking letters from the end of that list | local tests only |
+| 918 | [Maximum Sum Circular Subarray](../problems/0918-maximum-sum-circular-subarray/README.md) | Medium | The best circular subarray is either an ordinary one or the total minus the smallest ordinary one; Prefix sums of the doubled array with a monotonic deque of the smallest prefixes in the last n positions | local tests only |
+| 919 | [Complete Binary Tree Inserter](../problems/0919-complete-binary-tree-inserter/README.md) | Medium | Keep, in level order, the nodes that still lack a child; the front of the queue is the next parent; Store the nodes in a list in level order; the parent of the node at index i is at (i - 1) / 2 | local tests only |
+| 920 | [Number of Music Playlists](../problems/0920-number-of-music-playlists/README.md) | Hard | DP over (songs placed, distinct songs used): the next song is new, or an old one outside the last k; The same recurrence top-down | local tests only |

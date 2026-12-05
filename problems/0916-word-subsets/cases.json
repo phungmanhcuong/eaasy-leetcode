@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["amazon", "apple", "facebook", "google", "leetcode"], ["e", "o"]], "expected": ["facebook", "google", "leetcode"]},
+    {"name": "example 2", "args": [["amazon", "apple", "facebook", "google", "leetcode"], ["l", "e"]], "expected": ["apple", "google", "leetcode"]},
+    {"name": "a letter needed twice", "args": [["amazon", "apple", "facebook", "google", "leetcode"], ["e", "oo"]], "expected": ["facebook", "google"]},
+    {"name": "overlapping requirements are not added up", "args": [["amazon", "apple", "facebook", "google", "leetcode"], ["lo", "eo"]], "expected": ["google", "leetcode"]},
+    {"name": "three subsets", "args": [["amazon", "apple", "facebook", "google", "leetcode"], ["ec", "oc", "ceo"]], "expected": ["facebook", "leetcode"]},
+    {"name": "exact match", "args": [["a"], ["a"]], "expected": ["a"]},
+    {"name": "more copies needed than present", "args": [["a"], ["aa"]], "expected": []},
+    {"name": "repeated letters in several subsets", "args": [["aabb", "ab", "abb"], ["aa", "bb", "ab"]], "expected": ["aabb"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, -2, 3, -2]], "expected": 3},
+    {"name": "example 2: wrap around", "args": [[5, -3, 5]], "expected": 10},
+    {"name": "example 3: all negative", "args": [[-3, -2, -3]], "expected": -2},
+    {"name": "wrap with a dip in the middle", "args": [[3, -1, 2, -1]], "expected": 4},
+    {"name": "the best subarray does not wrap", "args": [[3, -2, 2, -3]], "expected": 3},
+    {"name": "one negative element", "args": [[-2]], "expected": -2},
+    {"name": "all positive: the whole array", "args": [[1, 2, 3]], "expected": 6},
+    {"name": "a large dip in the middle", "args": [[8, -1, -20, -1, 9]], "expected": 17},
+    {"name": "zeros and negatives", "args": [[0, -1, 0]], "expected": 0}
+  ]
+}
