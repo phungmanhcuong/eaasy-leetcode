@@ -1,0 +1,35 @@
+{
+  "id": 3412,
+  "slug": "find-mirror-score-of-a-string",
+  "title": "Find Mirror Score of a String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-per-letter"
+  ],
+  "signature": {
+    "name": "calculateScore",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "letter_stacks",
+      "name": "Keep a stack of unmarked indexes for each letter; for each new letter, the closest unmarked mirror letter to its left is the top of the mirror letter's stack",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

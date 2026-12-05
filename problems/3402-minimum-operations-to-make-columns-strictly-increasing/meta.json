@@ -1,0 +1,34 @@
+{
+  "id": 3402,
+  "slug": "minimum-operations-to-make-columns-strictly-increasing",
+  "title": "Minimum Operations to Make Columns Strictly Increasing",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "matrix"
+  ],
+  "patterns": [
+    "greedy"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "raise_as_needed",
+      "name": "Go down each column; each cell must be at least one more than the cell above, so raise it to that value if it is lower and count the steps",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

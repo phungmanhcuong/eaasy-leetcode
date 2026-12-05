@@ -1,0 +1,37 @@
+{
+  "id": 3407,
+  "slug": "substring-matching-pattern",
+  "title": "Substring Matching Pattern",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "string-matching"
+  ],
+  "patterns": [
+    "string-search"
+  ],
+  "signature": {
+    "name": "hasMatch",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "p"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "earliest_then_after",
+      "name": "Split the pattern at the star; find the earliest place the left part appears, then check that the right part appears somewhere after it",
+      "time": "O(n * m)",
+      "space": "O(m)"
+    }
+  ]
+}

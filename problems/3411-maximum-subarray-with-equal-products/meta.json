@@ -1,0 +1,36 @@
+{
+  "id": 3411,
+  "slug": "maximum-subarray-with-equal-products",
+  "title": "Maximum Subarray With Equal Products",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "sliding-window",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "try-every-subarray"
+  ],
+  "signature": {
+    "name": "maxLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_and_stop",
+      "name": "Try every start and grow the subarray, keeping product, gcd and lcm; numbers are at most 10, so lcm * gcd stays at most 25200, and once the product passes that it can never match again",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

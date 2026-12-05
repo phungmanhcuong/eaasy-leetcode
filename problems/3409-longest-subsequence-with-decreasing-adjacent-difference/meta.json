@@ -1,0 +1,33 @@
+{
+  "id": 3409,
+  "slug": "longest-subsequence-with-decreasing-adjacent-difference",
+  "title": "Longest Subsequence With Decreasing Adjacent Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-values"
+  ],
+  "signature": {
+    "name": "longestSubsequence",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_and_gap",
+      "name": "Values are at most 300; best[v][d] = longest subsequence ending in value v whose last gap is at least d; for a new number x, extend from every earlier value v with gap |x - v|, then store the results as a suffix maximum over d",
+      "time": "O(n * V)",
+      "space": "O(V^2)"
+    }
+  ]
+}

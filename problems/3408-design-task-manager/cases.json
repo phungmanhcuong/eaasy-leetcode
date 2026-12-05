@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "ops": ["TaskManager", "add", "edit", "execTop", "rmv", "add", "execTop"], "args": [[[[1, 101, 10], [2, 102, 20], [3, 103, 15]]], [4, 104, 5], [102, 8], [], [101], [5, 105, 15], []], "expected": [null, null, null, 3, null, null, 5]},
+    {"name": "empty", "ops": ["TaskManager", "execTop", "add", "execTop", "execTop"], "args": [[[[1, 1, 1]]], [], [2, 2, 1], [], []], "expected": [null, 1, null, 2, -1]},
+    {"name": "edit back and forth", "ops": ["TaskManager", "edit", "edit", "execTop", "execTop"], "args": [[[[1, 1, 5], [2, 2, 3]]], [1, 1], [1, 5], [], []], "expected": [null, null, null, 1, 2]}
+  ]
+}

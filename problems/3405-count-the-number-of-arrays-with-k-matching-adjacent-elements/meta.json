@@ -1,0 +1,42 @@
+{
+  "id": 3405,
+  "slug": "count-the-number-of-arrays-with-k-matching-adjacent-elements",
+  "title": "Count the Number of Arrays with K Matching Adjacent Elements",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "combinatorics",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "combinatorics"
+  ],
+  "signature": {
+    "name": "countGoodArrays",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "choose_equal_spots",
+      "name": "Choose which k of the n - 1 neighbour pairs are equal: C(n - 1, k); the first value has m choices, each of the other n - 1 - k 'change' spots has m - 1 choices",
+      "time": "O(n + log n)",
+      "space": "O(n)"
+    }
+  ]
+}

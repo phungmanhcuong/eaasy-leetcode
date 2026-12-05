@@ -1,0 +1,37 @@
+{
+  "id": 3410,
+  "slug": "maximize-subarray-sum-after-removing-all-occurrences-of-one-element",
+  "title": "Maximize Subarray Sum After Removing All Occurrences of One Element",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "divide-and-conquer",
+    "dynamic-programming",
+    "segment-tree",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "segment-tree-max-subarray"
+  ],
+  "signature": {
+    "name": "maxSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_out_each_value",
+      "name": "Removing a value works like setting it to 0 in the max-subarray sum (only negative values are worth removing); a segment tree that keeps sum, best prefix, best suffix and best inside lets us zero out all copies of one value, read the answer, and restore them",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

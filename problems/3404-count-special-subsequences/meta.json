@@ -1,0 +1,35 @@
+{
+  "id": 3404,
+  "slug": "count-special-subsequences",
+  "title": "Count Special Subsequences",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "count-pairs-by-ratio"
+  ],
+  "signature": {
+    "name": "numberOfSubsequences",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ratio_counts",
+      "name": "Rewrite the rule as nums[p] / nums[q] = nums[s] / nums[r]; walk r from left to right, add every (p, q) pair that is now far enough to the left into a map keyed by the reduced fraction, then count each s to the right with the same fraction",
+      "time": "O(n^2 log V)",
+      "space": "O(n^2)"
+    }
+  ]
+}

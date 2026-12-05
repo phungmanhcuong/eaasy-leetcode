@@ -1,0 +1,38 @@
+{
+  "id": 3403,
+  "slug": "find-the-lexicographically-largest-string-from-the-box-i",
+  "title": "Find the Lexicographically Largest String From the Box I",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-start"
+  ],
+  "signature": {
+    "name": "answerString",
+    "params": [
+      {
+        "type": "string",
+        "name": "word"
+      },
+      {
+        "type": "integer",
+        "name": "numFriends"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_from_each_start",
+      "name": "With more than one friend, any part can be as long as n - numFriends + 1 (the others need one letter each); for each start, take the longest allowed piece and keep the largest",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": 3408,
+  "slug": "design-task-manager",
+  "title": "Design Task Manager",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "heap-with-lazy-removal"
+  ],
+  "signature": {
+    "classname": "TaskManager",
+    "constructor": {
+      "params": [
+        {
+          "type": "list<list<integer>>",
+          "name": "tasks"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "userId"
+          },
+          {
+            "type": "integer",
+            "name": "taskId"
+          },
+          {
+            "type": "integer",
+            "name": "priority"
+          }
+        ],
+        "name": "add",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "taskId"
+          },
+          {
+            "type": "integer",
+            "name": "newPriority"
+          }
+        ],
+        "name": "edit",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "taskId"
+          }
+        ],
+        "name": "rmv",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "name": "execTop",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "lazy_heap",
+      "name": "Keep each task's current priority and owner in maps, and push (priority, taskId) into a max-heap on every add or edit; when taking the top, skip heap entries that no longer match the maps",
+      "time": "O(log n) per call (amortised)",
+      "space": "O(n + calls)"
+    }
+  ]
+}
