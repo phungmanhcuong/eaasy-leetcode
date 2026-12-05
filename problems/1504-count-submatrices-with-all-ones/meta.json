@@ -1,0 +1,37 @@
+{
+  "id": 1504,
+  "slug": "count-submatrices-with-all-ones",
+  "title": "Count Submatrices With All Ones",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "matrix",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "histogram-heights-per-row",
+    "count-rectangles-ending-here"
+  ],
+  "signature": {
+    "name": "numSubmat",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "heights_then_extend_left",
+      "name": "For each row, keep column heights of ones; for each cell, extend to the left keeping the smallest height: each step adds that many rectangles ending at this cell",
+      "time": "O(m * n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1509,
+  "slug": "minimum-difference-between-largest-and-smallest-value-in-three-moves",
+  "title": "Minimum Difference Between Largest and Smallest Value in Three Moves",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-try-removing-from-both-ends"
+  ],
+  "signature": {
+    "name": "minDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_options",
+      "name": "Sort; changing 3 numbers is the same as removing 3 from the ends; try the 4 ways to split them between the low end and the high end",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

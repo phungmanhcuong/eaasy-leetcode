@@ -1,0 +1,35 @@
+{
+  "id": 1512,
+  "slug": "number-of-good-pairs",
+  "title": "Number of Good Pairs",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "counting"
+  ],
+  "patterns": [
+    "count-pairs-from-counts"
+  ],
+  "signature": {
+    "name": "numIdenticalPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_seen",
+      "name": "Go left to right; each number forms a good pair with every equal number seen before it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

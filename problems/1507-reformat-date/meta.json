@@ -1,0 +1,33 @@
+{
+  "id": 1507,
+  "slug": "reformat-date",
+  "title": "Reformat Date",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "parse-fixed-format"
+  ],
+  "signature": {
+    "name": "reformatDate",
+    "params": [
+      {
+        "name": "date",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "split_and_map",
+      "name": "Split into day, month and year; drop the day's two-letter ending; look up the month number; pad with zeros",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

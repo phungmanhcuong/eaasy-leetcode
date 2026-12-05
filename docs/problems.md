@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1155 problems solved.
+1167 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1161,3 +1161,15 @@
 | 1497 | [Check If Array Pairs Are Divisible by k](../problems/1497-check-if-array-pairs-are-divisible-by-k/README.md) | Medium | Count remainders mod k; remainder r must pair with k - r, so their counts must match; remainder 0 needs an even count | local tests only |
 | 1498 | [Number of Subsequences That Satisfy the Given Sum Condition](../problems/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/README.md) | Medium | Sort; for the smallest chosen value nums[i], the largest can be any nums[j] with nums[i] + nums[j] <= target; the values in between are free: 2^(j - i) subsets | local tests only |
 | 1499 | [Max Value of Equation](../problems/1499-max-value-of-equation/README.md) | Hard | For i < j the value is (y_i - x_i) + (y_j + x_j); keep a deque of earlier points within distance k ordered by y - x, so the best partner is at its front | local tests only |
+| 1502 | [Can Make Arithmetic Progression From Sequence](../problems/1502-can-make-arithmetic-progression-from-sequence/README.md) | Easy | Sort the numbers; they form an arithmetic sequence exactly when every gap between neighbours is the same | local tests only |
+| 1503 | [Last Moment Before All Ants Fall Out of a Plank](../problems/1503-last-moment-before-all-ants-fall-out-of-a-plank/README.md) | Medium | Two ants bouncing off each other look the same as two ants walking through each other, so each ant simply walks straight off its end | local tests only |
+| 1504 | [Count Submatrices With All Ones](../problems/1504-count-submatrices-with-all-ones/README.md) | Medium | For each row, keep column heights of ones; for each cell, extend to the left keeping the smallest height: each step adds that many rectangles ending at this cell | local tests only |
+| 1505 | [Minimum Possible Integer After at Most K Adjacent Swaps On Digits](../problems/1505-minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/README.md) | Hard | For each output position, take the smallest digit whose next copy can be moved to the front within k swaps; a Fenwick tree counts how many earlier digits were already moved out | local tests only |
+| 1507 | [Reformat Date](../problems/1507-reformat-date/README.md) | Easy | Split into day, month and year; drop the day's two-letter ending; look up the month number; pad with zeros | local tests only |
+| 1508 | [Range Sum of Sorted Subarray Sums](../problems/1508-range-sum-of-sorted-subarray-sums/README.md) | Medium | List all n(n+1)/2 subarray sums, sort them, add up positions left..right | local tests only |
+| 1509 | [Minimum Difference Between Largest and Smallest Value in Three Moves](../problems/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/README.md) | Medium | Sort; changing 3 numbers is the same as removing 3 from the ends; try the 4 ways to split them between the low end and the high end | local tests only |
+| 1510 | [Stone Game IV](../problems/1510-stone-game-iv/README.md) | Hard | win[i] is true if some square j*j <= i leaves the opponent in a losing position win[i - j*j] = false | local tests only |
+| 1512 | [Number of Good Pairs](../problems/1512-number-of-good-pairs/README.md) | Easy | Go left to right; each number forms a good pair with every equal number seen before it | local tests only |
+| 1513 | [Number of Substrings With Only 1s](../problems/1513-number-of-substrings-with-only-1s/README.md) | Medium | Each 1 ends as many all-ones substrings as the length of the current run of 1s | local tests only |
+| 1514 | [Path with Maximum Probability](../problems/1514-path-with-maximum-probability/README.md) | Medium | Dijkstra's algorithm with a max-heap: multiplying by a probability never increases it, so the first time a node is taken from the heap its probability is final | local tests only |
+| 1515 | [Best Position for a Service Centre](../problems/1515-best-position-for-a-service-centre/README.md) | Hard | The total distance is a convex function of the centre; ternary-search x, and for each x ternary-search the best y | local tests only |

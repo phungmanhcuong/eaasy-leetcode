@@ -1,0 +1,38 @@
+{
+  "id": 1510,
+  "slug": "stone-game-iv",
+  "title": "Stone Game IV",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "minimax-algorithm",
+    "game-theory",
+    "nim-game",
+    "sprague-grundy-theorem",
+    "zero-sum-game"
+  ],
+  "patterns": [
+    "win-lose-game-dp"
+  ],
+  "signature": {
+    "name": "winnerSquareGame",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "win_table",
+      "name": "win[i] is true if some square j*j <= i leaves the opponent in a losing position win[i - j*j] = false",
+      "time": "O(n * sqrt(n))",
+      "space": "O(n)"
+    }
+  ]
+}

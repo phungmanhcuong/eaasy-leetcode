@@ -29,7 +29,7 @@ chosen or not, freely: that is `2^(hi − lo)` subsets (including `a[lo]` alone)
 
 **Powers of two get huge**: compute them modulo 10⁹ + 7 (a table, or fast modular power).
 
-**Related:** 881 (boats: the same two-pointer shape), 1. two-sum, 2824.
+**Related:** 881 (boats: the same two-pointer shape), 2824 (count pairs below a target).
 
 ## Approaches
 

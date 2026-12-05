@@ -1,0 +1,48 @@
+{
+  "id": 1508,
+  "slug": "range-sum-of-sorted-subarray-sums",
+  "title": "Range Sum of Sorted Subarray Sums",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "list-all-subarray-sums"
+  ],
+  "signature": {
+    "name": "rangeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer",
+        "name": "left"
+      },
+      {
+        "type": "integer",
+        "name": "right"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "all_sums_sorted",
+      "name": "List all n(n+1)/2 subarray sums, sort them, add up positions left..right",
+      "time": "O(n^2 log n)",
+      "space": "O(n^2)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 1515,
+  "slug": "best-position-for-a-service-centre",
+  "title": "Best Position for a Service Centre",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "geometry",
+    "randomized"
+  ],
+  "patterns": [
+    "convex-function-nested-ternary-search",
+    "geometric-median"
+  ],
+  "signature": {
+    "name": "getMinDistSum",
+    "params": [
+      {
+        "name": "positions",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nested_ternary",
+      "name": "The total distance is a convex function of the centre; ternary-search x, and for each x ternary-search the best y",
+      "time": "O(n * iterations^2)",
+      "space": "O(1)"
+    }
+  ]
+}

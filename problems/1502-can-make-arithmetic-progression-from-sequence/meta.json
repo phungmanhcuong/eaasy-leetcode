@@ -1,0 +1,33 @@
+{
+  "id": 1502,
+  "slug": "can-make-arithmetic-progression-from-sequence",
+  "title": "Can Make Arithmetic Progression From Sequence",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-check-gaps"
+  ],
+  "signature": {
+    "name": "canMakeArithmeticProgression",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_check",
+      "name": "Sort the numbers; they form an arithmetic sequence exactly when every gap between neighbours is the same",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

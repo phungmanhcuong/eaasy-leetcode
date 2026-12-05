@@ -1,0 +1,40 @@
+{
+  "id": 1505,
+  "slug": "minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits",
+  "title": "Minimum Possible Integer After at Most K Adjacent Swaps On Digits",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "greedy",
+    "binary-indexed-tree",
+    "segment-tree"
+  ],
+  "patterns": [
+    "greedy-smallest-reachable-digit",
+    "fenwick-tree-for-shifted-positions"
+  ],
+  "signature": {
+    "name": "minInteger",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_with_fenwick",
+      "name": "For each output position, take the smallest digit whose next copy can be moved to the front within k swaps; a Fenwick tree counts how many earlier digits were already moved out",
+      "time": "O(n * 10 * log n)",
+      "space": "O(n)"
+    }
+  ]
+}

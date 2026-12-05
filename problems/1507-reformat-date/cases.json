@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["20th Oct 2052"], "expected": "2052-10-20"},
+    {"name": "example 2", "args": ["6th Jun 1933"], "expected": "1933-06-06"},
+    {"name": "example 3", "args": ["26th May 1960"], "expected": "1960-05-26"},
+    {"name": "1st", "args": ["1st Jan 1900"], "expected": "1900-01-01"},
+    {"name": "22nd", "args": ["22nd Dec 2100"], "expected": "2100-12-22"}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1513,
+  "slug": "number-of-substrings-with-only-1s",
+  "title": "Number of Substrings With Only 1s",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "count-substrings-inside-runs"
+  ],
+  "signature": {
+    "name": "numSub",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_lengths",
+      "name": "Each 1 ends as many all-ones substrings as the length of the current run of 1s",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

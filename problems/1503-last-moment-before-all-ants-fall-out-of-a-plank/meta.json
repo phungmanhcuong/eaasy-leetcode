@@ -1,0 +1,42 @@
+{
+  "id": 1503,
+  "slug": "last-moment-before-all-ants-fall-out-of-a-plank",
+  "title": "Last Moment Before All Ants Fall Out of a Plank",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "brainteaser",
+    "simulation"
+  ],
+  "patterns": [
+    "collisions-change-nothing"
+  ],
+  "signature": {
+    "name": "getLastMoment",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "left"
+      },
+      {
+        "type": "integer[]",
+        "name": "right"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ignore_collisions",
+      "name": "Two ants bouncing off each other look the same as two ants walking through each other, so each ant simply walks straight off its end",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1514,
+  "slug": "path-with-maximum-probability",
+  "title": "Path with Maximum Probability",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dijkstra-maximising-a-product"
+  ],
+  "signature": {
+    "name": "maxProbability",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "double[]",
+        "name": "succProb"
+      },
+      {
+        "type": "integer",
+        "name": "start_node"
+      },
+      {
+        "type": "integer",
+        "name": "end_node"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_max_product",
+      "name": "Dijkstra's algorithm with a max-heap: multiplying by a probability never increases it, so the first time a node is taken from the heap its probability is final",
+      "time": "O(E log V)",
+      "space": "O(V + E)"
+    }
+  ]
+}

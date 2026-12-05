@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["4321", 4], "expected": "1342"},
+    {"name": "example 2", "args": ["100", 1], "expected": "010"},
+    {"name": "example 3", "args": ["36789", 1000], "expected": "36789"},
+    {"name": "no swaps", "args": ["987", 0], "expected": "987"},
+    {"name": "enough swaps to sort", "args": ["321", 3], "expected": "123"},
+    {"name": "longer", "args": ["9438957234785635408", 23], "expected": "0345989723478563548"}
+  ]
+}
