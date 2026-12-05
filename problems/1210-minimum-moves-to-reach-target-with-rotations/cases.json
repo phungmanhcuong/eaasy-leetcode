@@ -168,7 +168,7 @@
       "expected": 3
     },
     {
-      "name": "a rotation is required",
+      "name": "an obstacle beside the path",
       "args": [
         [
           [

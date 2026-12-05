@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[[0, 1], [1, 0], [4, 0], [0, 4], [3, 3], [2, 4]], [0, 0]], "expected": [[0, 1], [1, 0], [3, 3]]},
+    {"name": "example 2", "args": [[[0, 0], [1, 1], [2, 2], [3, 4], [3, 5], [4, 4], [4, 5]], [3, 3]], "expected": [[2, 2], [3, 4], [4, 4]]},
+    {"name": "no queen in line", "args": [[[1, 2], [2, 1]], [0, 0]], "expected": []},
+    {"name": "a queen blocks another", "args": [[[0, 3], [0, 5]], [0, 0]], "expected": [[0, 3]]},
+    {"name": "all eight directions", "args": [[[2, 2], [2, 4], [2, 6], [4, 2], [4, 6], [6, 2], [6, 4], [6, 6]], [4, 4]], "expected": [[2, 2], [2, 4], [2, 6], [4, 2], [4, 6], [6, 2], [6, 4], [6, 6]]},
+    {"name": "king in a corner", "args": [[[7, 0], [0, 7], [0, 0]], [7, 7]], "expected": [[7, 0], [0, 7], [0, 0]]},
+    {"name": "knight distance does not attack", "args": [[[5, 6], [6, 5]], [4, 4]], "expected": []},
+    {"name": "one queen far away on a diagonal", "args": [[[0, 0]], [7, 7]], "expected": [[0, 0]]}
+  ]
+}

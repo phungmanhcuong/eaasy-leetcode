@@ -1,0 +1,39 @@
+{
+  "id": 1222,
+  "slug": "queens-that-can-attack-the-king",
+  "title": "Queens That Can Attack the King",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "simulation"
+  ],
+  "patterns": [
+    "ray-casting-in-eight-directions",
+    "search-from-the-target-outward"
+  ],
+  "signature": {
+    "name": "queensAttacktheKing",
+    "params": [
+      {
+        "name": "queens",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "king"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rays_from_the_king",
+      "name": "Walk outward from the king in each of the eight directions; the first queen met on a ray attacks",
+      "time": "O(8 * board size)",
+      "space": "O(queens)"
+    }
+  ]
+}

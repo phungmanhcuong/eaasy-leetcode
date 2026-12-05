@@ -1,0 +1,36 @@
+{
+  "id": 1232,
+  "slug": "check-if-it-is-a-straight-line",
+  "title": "Check If It Is a Straight Line",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "cross-product-collinearity",
+    "integer-geometry",
+    "compare-with-the-first-segment"
+  ],
+  "signature": {
+    "name": "checkStraightLine",
+    "params": [
+      {
+        "name": "coordinates",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cross_product_with_first_two",
+      "name": "Every point must be collinear with the first two: the cross product of the two difference vectors is zero",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1224,
+  "slug": "maximum-equal-frequency",
+  "title": "Maximum Equal Frequency",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-of-counts",
+    "online-frequency-tracking",
+    "case-analysis-on-frequencies"
+  ],
+  "signature": {
+    "name": "maxEqualFreq",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_and_count_of_counts",
+      "name": "Maintain count per value and the number of values per count; a prefix is good in three recognisable situations",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

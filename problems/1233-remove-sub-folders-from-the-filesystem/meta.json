@@ -1,0 +1,43 @@
+{
+  "id": 1233,
+  "slug": "remove-sub-folders-from-the-filesystem",
+  "title": "Remove Sub-Folders from the Filesystem",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "depth-first-search",
+    "trie"
+  ],
+  "patterns": [
+    "sort-then-prefix-check",
+    "path-prefix-with-separator",
+    "trie-of-path-components"
+  ],
+  "signature": {
+    "name": "removeSubfolders",
+    "params": [
+      {
+        "name": "folder",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_compare_with_last_kept",
+      "name": "Sort the paths; a folder is a sub-folder iff it starts with the last kept folder followed by a slash",
+      "time": "O(n log n * L)",
+      "space": "O(n * L)"
+    },
+    {
+      "file": "check_every_parent",
+      "name": "Put all folders in a set; a folder is removed if one of its proper parent paths is in the set",
+      "time": "O(n * L^2)",
+      "space": "O(n * L)"
+    }
+  ]
+}

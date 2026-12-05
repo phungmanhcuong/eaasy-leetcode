@@ -1,0 +1,34 @@
+{
+  "id": 1220,
+  "slug": "count-vowels-permutation",
+  "title": "Count Vowels Permutation",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-last-character",
+    "transition-rules-as-a-graph",
+    "counting-walks"
+  ],
+  "signature": {
+    "name": "countVowelPermutation",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "five_counters",
+      "name": "Keep, for each vowel, the number of valid strings ending with it; one step applies the follow rules",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-939 problems solved.
+949 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -945,3 +945,13 @@
 | 1210 | [Minimum Moves to Reach Target with Rotations](../problems/1210-minimum-moves-to-reach-target-with-rotations/README.md) | Hard | BFS over (row, column of the tail, orientation) with four kinds of moves | local tests only |
 | 1217 | [Minimum Cost to Move Chips to The Same Position](../problems/1217-minimum-cost-to-move-chips-to-the-same-position/README.md) | Easy | Moving by 2 is free, so all chips of one parity can be gathered at no cost; pay 1 for each chip of the smaller parity class | local tests only |
 | 1218 | [Longest Arithmetic Subsequence of Given Difference](../problems/1218-longest-arithmetic-subsequence-of-given-difference/README.md) | Medium | One pass with a map: the best chain ending with value x is one longer than the best chain ending with x - difference | local tests only |
+| 1219 | [Path with Maximum Gold](../problems/1219-path-with-maximum-gold/README.md) | Medium | From every gold cell, DFS that marks the cell while it is on the path and unmarks it on the way back | local tests only |
+| 1220 | [Count Vowels Permutation](../problems/1220-count-vowels-permutation/README.md) | Hard | Keep, for each vowel, the number of valid strings ending with it; one step applies the follow rules | local tests only |
+| 1221 | [Split a String in Balanced Strings](../problems/1221-split-a-string-in-balanced-strings/README.md) | Easy | Running balance (+1 for R, -1 for L); cut every time it returns to zero | local tests only |
+| 1222 | [Queens That Can Attack the King](../problems/1222-queens-that-can-attack-the-king/README.md) | Medium | Walk outward from the king in each of the eight directions; the first queen met on a ray attacks | local tests only |
+| 1223 | [Dice Roll Simulation](../problems/1223-dice-roll-simulation/README.md) | Hard | ways[i][f] = sum over run lengths k of (all sequences of length i - k that do not end with f); Explicit state (length, last face, current run length) | local tests only |
+| 1224 | [Maximum Equal Frequency](../problems/1224-maximum-equal-frequency/README.md) | Hard | Maintain count per value and the number of values per count; a prefix is good in three recognisable situations | local tests only |
+| 1227 | [Airplane Seat Assignment Probability](../problems/1227-airplane-seat-assignment-probability/README.md) | Medium | The answer is 1 for a single passenger and 1/2 otherwise; Evaluate the recurrence f(n) = (1 + f(2) + ... + f(n - 1)) / n with a running sum | local tests only |
+| 1232 | [Check If It Is a Straight Line](../problems/1232-check-if-it-is-a-straight-line/README.md) | Easy | Every point must be collinear with the first two: the cross product of the two difference vectors is zero | local tests only |
+| 1233 | [Remove Sub-Folders from the Filesystem](../problems/1233-remove-sub-folders-from-the-filesystem/README.md) | Medium | Sort the paths; a folder is a sub-folder iff it starts with the last kept folder followed by a slash; Put all folders in a set; a folder is removed if one of its proper parent paths is in the set | local tests only |
+| 1234 | [Replace the Substring for Balanced String](../problems/1234-replace-the-substring-for-balanced-string/README.md) | Medium | Find the shortest window such that, outside it, no letter occurs more than n / 4 times | local tests only |

@@ -1,0 +1,11 @@
+{
+  "check": "float",
+  "cases": [
+    {"name": "example 1", "args": [1], "expected": 1.0},
+    {"name": "example 2", "args": [2], "expected": 0.5},
+    {"name": "three passengers", "args": [3], "expected": 0.5},
+    {"name": "four passengers", "args": [4], "expected": 0.5},
+    {"name": "ten passengers", "args": [10], "expected": 0.5},
+    {"name": "the maximum", "args": [100000], "expected": 0.5}
+  ]
+}

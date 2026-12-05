@@ -1,0 +1,35 @@
+{
+  "id": 1221,
+  "slug": "split-a-string-in-balanced-strings",
+  "title": "Split a String in Balanced Strings",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "greedy",
+    "counting"
+  ],
+  "patterns": [
+    "balance-counter",
+    "greedy-cut-at-zero-balance"
+  ],
+  "signature": {
+    "name": "balancedStringSplit",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_at_zero_balance",
+      "name": "Running balance (+1 for R, -1 for L); cut every time it returns to zero",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1223,
+  "slug": "dice-roll-simulation",
+  "title": "Dice Roll Simulation",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "counting-dp-with-run-length-limits",
+    "subtract-sequences-ending-with-the-same-face",
+    "dice-sequences"
+  ],
+  "signature": {
+    "name": "dieSimulator",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "rollMax"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_runs_by_subtraction",
+      "name": "ways[i][f] = sum over run lengths k of (all sequences of length i - k that do not end with f)",
+      "time": "O(n * 6 * 15)",
+      "space": "O(n * 6)"
+    },
+    {
+      "file": "dp_face_and_run",
+      "name": "Explicit state (length, last face, current run length)",
+      "time": "O(n * 6 * 15 * 6)",
+      "space": "O(6 * 15)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["RLRRLLRLRL"], "expected": 4},
+    {"name": "example 2", "args": ["RLRRRLLRLL"], "expected": 2},
+    {"name": "example 3", "args": ["LLLLRRRR"], "expected": 1},
+    {"name": "one pair", "args": ["RL"], "expected": 1},
+    {"name": "alternating", "args": ["LRLRLR"], "expected": 3},
+    {"name": "nested", "args": ["RRLL"], "expected": 1},
+    {"name": "mixed", "args": ["RLLLLRRRLR"], "expected": 3},
+    {"name": "starts with L", "args": ["LR"], "expected": 1}
+  ]
+}

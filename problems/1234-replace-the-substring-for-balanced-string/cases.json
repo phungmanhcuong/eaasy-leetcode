@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "name": "example 1: already balanced",
+      "args": [
+        "QWER"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "example 2",
+      "args": [
+        "QQWE"
+      ],
+      "expected": 1
+    },
+    {
+      "name": "example 3",
+      "args": [
+        "QQQW"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "example 4",
+      "args": [
+        "QQQQ"
+      ],
+      "expected": 3
+    },
+    {
+      "name": "surplus letters far apart",
+      "args": [
+        "QWQEQRQQ"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "two surplus letters",
+      "args": [
+        "QQWWQQWW"
+      ],
+      "expected": 4
+    },
+    {
+      "name": "balanced longer string",
+      "args": [
+        "QWERQWER"
+      ],
+      "expected": 0
+    },
+    {
+      "name": "surplus at both ends",
+      "args": [
+        "QQEERWQQ"
+      ],
+      "expected": 2
+    },
+    {
+      "name": "one extra in the middle",
+      "args": [
+        "WQWRQQQW"
+      ],
+      "expected": 3
+    }
+  ]
+}

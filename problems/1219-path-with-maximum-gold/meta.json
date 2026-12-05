@@ -1,0 +1,36 @@
+{
+  "id": 1219,
+  "slug": "path-with-maximum-gold",
+  "title": "Path with Maximum Gold",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "matrix"
+  ],
+  "patterns": [
+    "backtracking-on-a-grid",
+    "longest-weighted-simple-path",
+    "mark-and-unmark"
+  ],
+  "signature": {
+    "name": "getMaximumGold",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_backtracking",
+      "name": "From every gold cell, DFS that marks the cell while it is on the path and unmarks it on the way back",
+      "time": "O(cells * 3^gold cells) worst case",
+      "space": "O(gold cells)"
+    }
+  ]
+}

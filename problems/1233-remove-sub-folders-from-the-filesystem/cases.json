@@ -1,0 +1,13 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["/a", "/a/b", "/c/d", "/c/d/e", "/c/f"]], "expected": ["/a", "/c/d", "/c/f"]},
+    {"name": "example 2", "args": [["/a", "/a/b/c", "/a/b/d"]], "expected": ["/a"]},
+    {"name": "example 3: a shared prefix of the name is not a parent", "args": [["/a/b/c", "/a/b/ca", "/a/b/d"]], "expected": ["/a/b/c", "/a/b/ca", "/a/b/d"]},
+    {"name": "one folder", "args": [["/x"]], "expected": ["/x"]},
+    {"name": "names that extend another name", "args": [["/ab", "/abc", "/ab/c"]], "expected": ["/ab", "/abc"]},
+    {"name": "deep chain", "args": [["/a/b/c/d", "/a/b", "/a/b/c"]], "expected": ["/a/b"]},
+    {"name": "the parent comes later in the input", "args": [["/a/b", "/a"]], "expected": ["/a"]},
+    {"name": "siblings only", "args": [["/a/x", "/a/y", "/b/x"]], "expected": ["/a/x", "/a/y", "/b/x"]}
+  ]
+}

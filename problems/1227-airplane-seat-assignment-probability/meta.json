@@ -1,0 +1,42 @@
+{
+  "id": 1227,
+  "slug": "airplane-seat-assignment-probability",
+  "title": "Airplane Seat Assignment Probability",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "brainteaser",
+    "probability-and-statistics"
+  ],
+  "patterns": [
+    "probability-by-symmetry",
+    "recurrence-that-collapses-to-a-constant"
+  ],
+  "signature": {
+    "name": "nthPersonGetsNthSeat",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_half",
+      "name": "The answer is 1 for a single passenger and 1/2 otherwise",
+      "time": "O(1)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recurrence",
+      "name": "Evaluate the recurrence f(n) = (1 + f(2) + ... + f(n - 1)) / n with a running sum",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          [
+            0,
+            6,
+            0
+          ],
+          [
+            5,
+            8,
+            7
+          ],
+          [
+            0,
+            9,
+            0
+          ]
+        ]
+      ],
+      "expected": 24
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          [
+            1,
+            0,
+            7
+          ],
+          [
+            2,
+            0,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            9,
+            0,
+            20
+          ]
+        ]
+      ],
+      "expected": 28
+    },
+    {
+      "name": "no gold",
+      "args": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "name": "one cell",
+      "args": [
+        [
+          [
+            7
+          ]
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "name": "isolated cells",
+      "args": [
+        [
+          [
+            5,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "name": "a full row",
+      "args": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "a two by two block can be walked completely",
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "name": "a T shape: one arm must be left out",
+      "args": [
+        [
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            9,
+            1,
+            8
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 18
+    },
+    {
+      "name": "the best path does not start at the largest cell",
+      "args": [
+        [
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "expected": 16
+    }
+  ]
+}
