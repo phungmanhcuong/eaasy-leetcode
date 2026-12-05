@@ -1,0 +1,34 @@
+{
+  "id": 2763,
+  "slug": "sum-of-imbalance-numbers-of-all-subarrays",
+  "title": "Sum of Imbalance Numbers of All Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "enumeration"
+  ],
+  "patterns": [
+    "grow-subarrays-with-a-set"
+  ],
+  "signature": {
+    "name": "sumImbalanceNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "extend_right",
+      "name": "For each start, extend the subarray to the right one number at a time; a new value adds one gap, minus one for each neighbour value (x - 1, x + 1) already there; a repeated value changes nothing",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

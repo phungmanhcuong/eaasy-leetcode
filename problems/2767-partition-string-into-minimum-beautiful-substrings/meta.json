@@ -1,0 +1,35 @@
+{
+  "id": 2767,
+  "slug": "partition-string-into-minimum-beautiful-substrings",
+  "title": "Partition String Into Minimum Beautiful Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "backtracking"
+  ],
+  "patterns": [
+    "dp-over-prefixes"
+  ],
+  "signature": {
+    "name": "minimumBeautifulSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_dp",
+      "name": "best[i] = fewest pieces for the first i characters; a piece is good if it has no leading zero and its value is a power of 5; try every last piece",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

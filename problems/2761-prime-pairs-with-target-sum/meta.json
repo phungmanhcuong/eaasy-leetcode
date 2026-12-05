@@ -1,0 +1,35 @@
+{
+  "id": 2761,
+  "slug": "prime-pairs-with-target-sum",
+  "title": "Prime Pairs With Target Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "sieve"
+  ],
+  "signature": {
+    "name": "findPrimePairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sieve_pairs",
+      "name": "Mark primes up to n with a sieve; for every prime x up to n / 2, keep the pair if n - x is also prime",
+      "time": "O(n log log n)",
+      "space": "O(n)"
+    }
+  ]
+}

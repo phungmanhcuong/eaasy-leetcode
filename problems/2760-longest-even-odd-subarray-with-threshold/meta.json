@@ -1,0 +1,37 @@
+{
+  "id": 2760,
+  "slug": "longest-even-odd-subarray-with-threshold",
+  "title": "Longest Even Odd Subarray With Threshold",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sliding-window"
+  ],
+  "patterns": [
+    "one-pass-run-length"
+  ],
+  "signature": {
+    "name": "longestAlternatingSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_run",
+      "name": "Walk once, keeping the length of the current good run: it can start at an even number within the threshold, and continues while parity alternates and numbers stay within the threshold",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

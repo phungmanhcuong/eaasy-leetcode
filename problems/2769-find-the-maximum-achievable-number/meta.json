@@ -1,0 +1,36 @@
+{
+  "id": 2769,
+  "slug": "find-the-maximum-achievable-number",
+  "title": "Find the Maximum Achievable Number",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "formula"
+  ],
+  "signature": {
+    "name": "theMaximumAchievableX",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "t"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_per_step",
+      "name": "Each step can move x down by 1 and num up by 1, closing the gap by 2; so the largest x is num + 2t",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

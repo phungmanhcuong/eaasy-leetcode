@@ -1,0 +1,37 @@
+{
+  "id": 2762,
+  "slug": "continuous-subarrays",
+  "title": "Continuous Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "queue",
+    "sliding-window",
+    "heap-priority-queue",
+    "ordered-set",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "sliding-window-min-max"
+  ],
+  "signature": {
+    "name": "continuousSubarrays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_deques",
+      "name": "Slide a window where max - min <= 2, keeping the max and min with two monotonic queues; every window ending at right adds right - left + 1 subarrays",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

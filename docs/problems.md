@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2097 problems solved.
+2109 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2103,3 +2103,15 @@
 | 2749 | [Minimum Operations to Make the Integer Zero](../problems/2749-minimum-operations-to-make-the-integer-zero/README.md) | Medium | With k operations, num1 - k * num2 must be a sum of exactly k powers of two; that works when its number of 1 bits is at most k and it is at least k; try k = 1..60 | local tests only |
 | 2750 | [Ways to Split Array Into Good Subarrays](../problems/2750-ways-to-split-array-into-good-subarrays/README.md) | Medium | Each piece needs exactly one 1; the cut between two neighbouring 1s can go in any of (distance between them) places; multiply those counts | local tests only |
 | 2751 | [Robot Collisions](../problems/2751-robot-collisions/README.md) | Hard | Sort robots by position; keep a stack of robots moving right; a left-moving robot fights the stack top: the weaker one is removed and the stronger loses 1 health, equal ones both go; report survivors in input order | local tests only |
+| 2760 | [Longest Even Odd Subarray With Threshold](../problems/2760-longest-even-odd-subarray-with-threshold/README.md) | Easy | Walk once, keeping the length of the current good run: it can start at an even number within the threshold, and continues while parity alternates and numbers stay within the threshold | local tests only |
+| 2761 | [Prime Pairs With Target Sum](../problems/2761-prime-pairs-with-target-sum/README.md) | Medium | Mark primes up to n with a sieve; for every prime x up to n / 2, keep the pair if n - x is also prime | local tests only |
+| 2762 | [Continuous Subarrays](../problems/2762-continuous-subarrays/README.md) | Medium | Slide a window where max - min <= 2, keeping the max and min with two monotonic queues; every window ending at right adds right - left + 1 subarrays | local tests only |
+| 2763 | [Sum of Imbalance Numbers of All Subarrays](../problems/2763-sum-of-imbalance-numbers-of-all-subarrays/README.md) | Hard | For each start, extend the subarray to the right one number at a time; a new value adds one gap, minus one for each neighbour value (x - 1, x + 1) already there; a repeated value changes nothing | local tests only |
+| 2765 | [Longest Alternating Subarray](../problems/2765-longest-alternating-subarray/README.md) | Easy | Try each start; extend while the steps go +1, -1, +1, ...; keep the longest run of length at least 2 | local tests only |
+| 2766 | [Relocate Marbles](../problems/2766-relocate-marbles/README.md) | Medium | Keep the set of occupied positions; each move removes the old position and adds the new one; return the set sorted | local tests only |
+| 2767 | [Partition String Into Minimum Beautiful Substrings](../problems/2767-partition-string-into-minimum-beautiful-substrings/README.md) | Medium | best[i] = fewest pieces for the first i characters; a piece is good if it has no leading zero and its value is a power of 5; try every last piece | local tests only |
+| 2768 | [Number of Black Blocks](../problems/2768-number-of-black-blocks/README.md) | Medium | Each black cell lies in up to four 2x2 blocks; count black cells per block in a map; the blocks never touched have 0 black cells | local tests only |
+| 2769 | [Find the Maximum Achievable Number](../problems/2769-find-the-maximum-achievable-number/README.md) | Easy | Each step can move x down by 1 and num up by 1, closing the gap by 2; so the largest x is num + 2t | local tests only |
+| 2770 | [Maximum Number of Jumps to Reach the Last Index](../problems/2770-maximum-number-of-jumps-to-reach-the-last-index/README.md) | Medium | most[j] = most jumps to reach j; for every earlier reachable i with |nums[j] - nums[i]| <= target, most[j] = max(most[j], most[i] + 1) | local tests only |
+| 2771 | [Longest Non-decreasing Subarray From Two Arrays](../problems/2771-longest-non-decreasing-subarray-from-two-arrays/README.md) | Medium | Keep the longest non-decreasing run ending here if we take nums1[i] and if we take nums2[i]; each extends from either choice at i - 1 when it is not bigger | local tests only |
+| 2772 | [Apply Operations to Make All Array Elements Equal to Zero](../problems/2772-apply-operations-to-make-all-array-elements-equal-to-zero/README.md) | Medium | Go left to right; the first element still above 0 must be lowered by windows starting there; track how much earlier windows already lower each position with a difference array; fail if a value goes below 0 or a window would pass the end | local tests only |

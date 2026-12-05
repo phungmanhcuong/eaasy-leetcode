@@ -1,0 +1,42 @@
+{
+  "id": 2768,
+  "slug": "number-of-black-blocks",
+  "title": "Number of Black Blocks",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "enumeration"
+  ],
+  "patterns": [
+    "count-only-touched-blocks"
+  ],
+  "signature": {
+    "name": "countBlackBlocks",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "coordinates"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "touched_blocks",
+      "name": "Each black cell lies in up to four 2x2 blocks; count black cells per block in a map; the blocks never touched have 0 black cells",
+      "time": "O(k)",
+      "space": "O(k)"
+    }
+  ]
+}

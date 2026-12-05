@@ -1,0 +1,37 @@
+{
+  "id": 2772,
+  "slug": "apply-operations-to-make-all-array-elements-equal-to-zero",
+  "title": "Apply Operations to Make All Array Elements Equal to Zero",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "difference-array-greedy"
+  ],
+  "signature": {
+    "name": "checkArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_decrease",
+      "name": "Go left to right; the first element still above 0 must be lowered by windows starting there; track how much earlier windows already lower each position with a difference array; fail if a value goes below 0 or a window would pass the end",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

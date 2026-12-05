@@ -1,0 +1,33 @@
+{
+  "id": 2765,
+  "slug": "longest-alternating-subarray",
+  "title": "Longest Alternating Subarray",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "one-pass-run-length"
+  ],
+  "signature": {
+    "name": "alternatingSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_each_start",
+      "name": "Try each start; extend while the steps go +1, -1, +1, ...; keep the longest run of length at least 2",
+      "time": "O(n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

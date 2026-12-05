@@ -1,0 +1,43 @@
+{
+  "id": 2766,
+  "slug": "relocate-marbles",
+  "title": "Relocate Marbles",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "simulation"
+  ],
+  "patterns": [
+    "hash-set"
+  ],
+  "signature": {
+    "name": "relocateMarbles",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "moveFrom"
+      },
+      {
+        "type": "integer[]",
+        "name": "moveTo"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "position_set",
+      "name": "Keep the set of occupied positions; each move removes the old position and adds the new one; return the set sorted",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

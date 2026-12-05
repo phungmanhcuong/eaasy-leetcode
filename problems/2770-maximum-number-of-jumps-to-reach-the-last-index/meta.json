@@ -1,0 +1,37 @@
+{
+  "id": 2770,
+  "slug": "maximum-number-of-jumps-to-reach-the-last-index",
+  "title": "Maximum Number of Jumps to Reach the Last Index",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-on-indexes"
+  ],
+  "signature": {
+    "name": "maximumJumps",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jump_dp",
+      "name": "most[j] = most jumps to reach j; for every earlier reachable i with |nums[j] - nums[i]| <= target, most[j] = max(most[j], most[i] + 1)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}
