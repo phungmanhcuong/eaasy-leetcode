@@ -1,0 +1,45 @@
+{
+  "id": 77,
+  "slug": "combinations",
+  "title": "Combinations",
+  "difficulty": "Medium",
+  "topics": [
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "combinations",
+    "pruning"
+  ],
+  "signature": {
+    "name": "combine",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Backtracking with a start value and a 'enough left' bound",
+      "time": "O(k * C(n, k))",
+      "space": "O(k) besides the output"
+    },
+    {
+      "file": "lexicographic_next",
+      "name": "Step from one combination to the next",
+      "time": "O(k * C(n, k))",
+      "space": "O(k) besides the output"
+    }
+  ]
+}

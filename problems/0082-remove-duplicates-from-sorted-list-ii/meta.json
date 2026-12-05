@@ -1,0 +1,43 @@
+{
+  "id": 82,
+  "slug": "remove-duplicates-from-sorted-list-ii",
+  "title": "Remove Duplicates from Sorted List II",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "linked-list",
+    "dummy-head",
+    "skip-runs"
+  ],
+  "signature": {
+    "name": "deleteDuplicates",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Loop with a dummy head, cut out whole runs",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion on the head run",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    }
+  ]
+}

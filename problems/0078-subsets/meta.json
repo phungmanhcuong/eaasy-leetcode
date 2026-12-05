@@ -1,0 +1,50 @@
+{
+  "id": 78,
+  "slug": "subsets",
+  "title": "Subsets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "backtracking",
+    "subsets",
+    "bitmask-enumeration",
+    "cascading"
+  ],
+  "signature": {
+    "name": "subsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Backtracking: record every node of the search tree",
+      "time": "O(n * 2^n)",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "bitmask",
+      "name": "One subset per number from 0 to 2^n - 1",
+      "time": "O(n * 2^n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "cascading",
+      "name": "Double the list for each element",
+      "time": "O(n * 2^n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

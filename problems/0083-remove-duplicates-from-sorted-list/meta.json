@@ -1,0 +1,41 @@
+{
+  "id": 83,
+  "slug": "remove-duplicates-from-sorted-list",
+  "title": "Remove Duplicates from Sorted List",
+  "difficulty": "Easy",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list",
+    "skip-runs"
+  ],
+  "signature": {
+    "name": "deleteDuplicates",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "iterative",
+      "name": "Loop: bypass a successor with the same value",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "recursive",
+      "name": "Recursion: clean the rest, then decide about the head",
+      "time": "O(n)",
+      "space": "O(n) stack"
+    }
+  ]
+}

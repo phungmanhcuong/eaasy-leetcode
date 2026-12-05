@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["This", "is", "an", "example", "of", "text", "justification."], 16],
+     "expected": ["This    is    an", "example  of text", "justification.  "]},
+    {"name": "example 2", "args": [["What", "must", "be", "acknowledgment", "shall", "be"], 16],
+     "expected": ["What   must   be", "acknowledgment  ", "shall be        "]},
+    {"name": "example 3", "args": [["Science", "is", "what", "we", "understand", "well", "enough", "to", "explain", "to", "a", "computer.", "Art", "is", "everything", "else", "we", "do"], 20],
+     "expected": ["Science  is  what we", "understand      well", "enough to explain to", "a  computer.  Art is", "everything  else  we", "do                  "]},
+    {"name": "one word, exact width", "args": [["hello"], 5], "expected": ["hello"]},
+    {"name": "one word, padded", "args": [["hi"], 6], "expected": ["hi    "]},
+    {"name": "every word alone on its line", "args": [["aaaa", "bbbb", "cccc"], 5], "expected": ["aaaa ", "bbbb ", "cccc "]},
+    {"name": "uneven spaces go to the left gaps", "args": [["a", "b", "c", "d", "e"], 8], "expected": ["a  b c d", "e       "]},
+    {"name": "last line is left-justified even with several words", "args": [["ab", "cd", "ef"], 10], "expected": ["ab cd ef  "]},
+    {"name": "line that fits exactly with single spaces", "args": [["ab", "cd", "x"], 5], "expected": ["ab cd", "x    "]},
+    {"name": "two words stretched", "args": [["a", "b", "longword"], 8], "expected": ["a      b", "longword"]}
+  ]
+}

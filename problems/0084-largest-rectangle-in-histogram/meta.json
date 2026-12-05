@@ -1,0 +1,50 @@
+{
+  "id": 84,
+  "slug": "largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "monotonic-stack",
+    "range-minimum-maximum-query"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "nearest-smaller-element",
+    "histogram"
+  ],
+  "signature": {
+    "name": "largestRectangleArea",
+    "params": [
+      {
+        "name": "heights",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "monotonic_stack",
+      "name": "One pass with a stack of rising bars",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "nearest_smaller",
+      "name": "Nearest smaller bar on each side, then the areas",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "divide_conquer",
+      "name": "Divide at the lowest bar",
+      "time": "O(n log n) average, O(n^2) worst",
+      "space": "O(n) stack worst",
+      "judge": "slow"
+    }
+  ]
+}

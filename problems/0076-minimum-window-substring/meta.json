@@ -1,0 +1,46 @@
+{
+  "id": 76,
+  "slug": "minimum-window-substring",
+  "title": "Minimum Window Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window",
+    "hash-map-counts",
+    "minimum-window"
+  ],
+  "signature": {
+    "name": "minWindow",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_counts",
+      "name": "Sliding window with a count of letters still missing",
+      "time": "O(m + n)",
+      "space": "O(alphabet)"
+    },
+    {
+      "file": "filtered_window",
+      "name": "The same window over the relevant positions only",
+      "time": "O(m + n)",
+      "space": "O(m)"
+    }
+  ]
+}

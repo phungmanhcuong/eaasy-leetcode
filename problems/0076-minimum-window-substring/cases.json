@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["ADOBECODEBANC", "ABC"], "expected": "BANC"},
+    {"name": "example 2, whole string", "args": ["a", "a"], "expected": "a"},
+    {"name": "example 3, not enough copies", "args": ["a", "aa"], "expected": ""},
+    {"name": "target longer than the text", "args": ["ab", "abc"], "expected": ""},
+    {"name": "letter absent", "args": ["abc", "d"], "expected": ""},
+    {"name": "repeated letters in the target", "args": ["aaflslflsldkalskaaa", "aaa"], "expected": "aaa"},
+    {"name": "case matters", "args": ["aA", "A"], "expected": "A"},
+    {"name": "window at the start", "args": ["abcxyz", "cab"], "expected": "abc"},
+    {"name": "window at the end", "args": ["xyzabc", "cb"], "expected": "bc"},
+    {"name": "surplus letters inside the best window", "args": ["bba", "ab"], "expected": "ba"},
+    {"name": "target equals the text", "args": ["abc", "bca"], "expected": "abc"},
+    {"name": "duplicates needed, spread out", "args": ["abbcab", "abb"], "expected": "abb"},
+    {"name": "shorter window appears later", "args": ["aaaaaaaaab", "ab"], "expected": "ab"},
+    {"name": "single needed letter many times", "args": ["cabwefgewcwaefgcf", "cae"], "expected": "cwae"}
+  ]
+}

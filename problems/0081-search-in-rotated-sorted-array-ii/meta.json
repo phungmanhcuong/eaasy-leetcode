@@ -1,0 +1,45 @@
+{
+  "id": 81,
+  "slug": "search-in-rotated-sorted-array-ii",
+  "title": "Search in Rotated Sorted Array II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-modified",
+    "rotated-sorted-array",
+    "duplicates-break-the-invariant"
+  ],
+  "signature": {
+    "name": "search",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "target",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search_shrink",
+      "name": "Binary search; shrink both ends when they equal the middle",
+      "time": "O(log n) typical, O(n) worst case",
+      "space": "O(1)"
+    },
+    {
+      "file": "linear_scan",
+      "name": "Linear scan",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

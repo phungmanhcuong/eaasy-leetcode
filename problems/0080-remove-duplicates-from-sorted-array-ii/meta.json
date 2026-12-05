@@ -1,0 +1,44 @@
+{
+  "id": 80,
+  "slug": "remove-duplicates-from-sorted-array-ii",
+  "title": "Remove Duplicates from Sorted Array II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers"
+  ],
+  "patterns": [
+    "two-pointers-read-write",
+    "in-place-compaction"
+  ],
+  "signature": {
+    "name": "removeDuplicates",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "output": {
+      "paramindex": 0,
+      "size": "ret"
+    }
+  },
+  "approaches": [
+    {
+      "file": "read_write_k",
+      "name": "Compare with the value two places back in the result",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_runs",
+      "name": "Count the length of each run",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

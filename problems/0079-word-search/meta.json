@@ -1,0 +1,49 @@
+{
+  "id": 79,
+  "slug": "word-search",
+  "title": "Word Search",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "backtracking",
+    "depth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "backtracking",
+    "grid-dfs",
+    "visited-marking",
+    "pruning"
+  ],
+  "signature": {
+    "name": "exist",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      },
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dfs_backtracking",
+      "name": "Depth-first search from every cell, marking the path in the grid",
+      "time": "O(m * n * 3^L)",
+      "space": "O(L) stack"
+    },
+    {
+      "file": "dfs_with_pruning",
+      "name": "The same search with two cheap pre-checks",
+      "time": "O(m * n * 3^L) worst case",
+      "space": "O(L) stack"
+    }
+  ]
+}

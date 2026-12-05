@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]], "ABCCED"], "expected": true},
+    {"name": "example 2", "args": [[["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]], "SEE"], "expected": true},
+    {"name": "example 3, a cell may not be reused", "args": [[["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]], "ABCB"], "expected": false},
+    {"name": "one cell, match", "args": [[["a"]], "a"], "expected": true},
+    {"name": "one cell, no match", "args": [[["a"]], "b"], "expected": false},
+    {"name": "word longer than the board", "args": [[["a","b"]], "abab"], "expected": false},
+    {"name": "needs to turn back on a wrong first branch", "args": [[["C","A","A"],["A","A","A"],["B","C","D"]], "AAB"], "expected": true},
+    {"name": "snake through all cells", "args": [[["a","b"],["d","c"]], "abcd"], "expected": true},
+    {"name": "diagonal moves are not allowed", "args": [[["a","x"],["x","b"]], "ab"], "expected": false},
+    {"name": "case matters", "args": [[["a","B"]], "ab"], "expected": false},
+    {"name": "many equal letters, absent ending", "args": [[["a","a","a","a"],["a","a","a","a"],["a","a","a","a"]], "aaaaaaaaaaaab"], "expected": false},
+    {"name": "many equal letters, exactly the board", "args": [[["a","a","a"],["a","a","a"]], "aaaaaa"], "expected": true},
+    {"name": "one too many", "args": [[["a","a","a"],["a","a","a"]], "aaaaaaa"], "expected": false},
+    {"name": "second start cell is the right one", "args": [[["A","B"],["A","C"]], "ABC"], "expected": true}
+  ]
+}

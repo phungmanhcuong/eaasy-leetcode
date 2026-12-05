@@ -2,7 +2,7 @@
 
 # Problems by number
 
-78 problems solved.
+89 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@
 | 65 | [Valid Number](../problems/0065-valid-number/README.md) | Hard | One scan with three flags; Explicit state machine with a transition table | local tests only |
 | 66 | [Plus One](../problems/0066-plus-one/README.md) | Easy | From the right: stop at the first digit below 9; General add-a-number with a carry | local tests only |
 | 67 | [Add Binary](../problems/0067-add-binary/README.md) | Medium | Column by column from the right with a carry; Bitwise: XOR adds, AND finds the carries | local tests only |
+| 68 | [Text Justification](../problems/0068-text-justification/README.md) | Hard | Pack words greedily, then distribute the spaces | local tests only |
 | 69 | [Sqrt(x)](../problems/0069-sqrtx/README.md) | Easy | Binary search for the last r with r * r <= x; Newton's iteration on integers | local tests only |
 | 70 | [Climbing Stairs](../problems/0070-climbing-stairs/README.md) | Easy | Bottom-up with two variables; Recursion with memo; Power of a 2 x 2 matrix | local tests only |
 | 71 | [Simplify Path](../problems/0071-simplify-path/README.md) | Medium | Split on slashes, keep the directory names on a stack; Scan by hand and edit the output in place | local tests only |
@@ -80,6 +81,16 @@
 | 73 | [Set Matrix Zeroes](../problems/0073-set-matrix-zeroes/README.md) | Medium | Use the first row and column as marker storage; A flag per row and per column | local tests only |
 | 74 | [Search a 2D Matrix](../problems/0074-search-a-2d-matrix/README.md) | Medium | Binary search on the matrix read as one sorted array; Staircase walk from the top-right corner | local tests only |
 | 75 | [Sort Colors](../problems/0075-sort-colors/README.md) | Medium | One pass, three regions (Dutch national flag); Count, then overwrite | local tests only |
+| 76 | [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) | Hard | Sliding window with a count of letters still missing; The same window over the relevant positions only | local tests only |
+| 77 | [Combinations](../problems/0077-combinations/README.md) | Medium | Backtracking with a start value and a 'enough left' bound; Step from one combination to the next | local tests only |
+| 78 | [Subsets](../problems/0078-subsets/README.md) | Medium | Backtracking: record every node of the search tree; One subset per number from 0 to 2^n - 1; Double the list for each element | local tests only |
+| 79 | [Word Search](../problems/0079-word-search/README.md) | Medium | Depth-first search from every cell, marking the path in the grid; The same search with two cheap pre-checks | local tests only |
+| 80 | [Remove Duplicates from Sorted Array II](../problems/0080-remove-duplicates-from-sorted-array-ii/README.md) | Medium | Compare with the value two places back in the result; Count the length of each run | local tests only |
+| 81 | [Search in Rotated Sorted Array II](../problems/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Binary search; shrink both ends when they equal the middle; Linear scan | local tests only |
+| 82 | [Remove Duplicates from Sorted List II](../problems/0082-remove-duplicates-from-sorted-list-ii/README.md) | Medium | Loop with a dummy head, cut out whole runs; Recursion on the head run | local tests only |
+| 83 | [Remove Duplicates from Sorted List](../problems/0083-remove-duplicates-from-sorted-list/README.md) | Easy | Loop: bypass a successor with the same value; Recursion: clean the rest, then decide about the head | local tests only |
+| 84 | [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) | Hard | One pass with a stack of rising bars; Nearest smaller bar on each side, then the areas; Divide at the lowest bar | local tests only |
+| 85 | [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) | Hard | A histogram per row, solved with a monotonic stack; Run lengths to the left, then look upwards | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |

@@ -1,0 +1,45 @@
+{
+  "id": 85,
+  "slug": "maximal-rectangle",
+  "title": "Maximal Rectangle",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "matrix",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack",
+    "histogram",
+    "grid-dp",
+    "reduce-2d-to-1d"
+  ],
+  "signature": {
+    "name": "maximalRectangle",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "histogram_per_row",
+      "name": "A histogram per row, solved with a monotonic stack",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_widths",
+      "name": "Run lengths to the left, then look upwards",
+      "time": "O(m^2 * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}
