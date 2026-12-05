@@ -1,0 +1,33 @@
+{
+  "id": 2833,
+  "slug": "furthest-point-from-origin",
+  "title": "Furthest Point From Origin",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "count"
+  ],
+  "signature": {
+    "name": "furthestDistanceFromOrigin",
+    "params": [
+      {
+        "name": "moves",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_moves",
+      "name": "Send every '_' the same way as the side that already has more moves: the distance is |L - R| + (number of '_')",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

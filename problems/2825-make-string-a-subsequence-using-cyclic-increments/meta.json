@@ -1,0 +1,37 @@
+{
+  "id": 2825,
+  "slug": "make-string-a-subsequence-using-cyclic-increments",
+  "title": "Make String a Subsequence Using Cyclic Increments",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "greedy-subsequence-match"
+  ],
+  "signature": {
+    "name": "canMakeSubsequence",
+    "params": [
+      {
+        "name": "str1",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "str2"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_match",
+      "name": "Walk through str1; match the next letter of str2 whenever the current letter equals it or is one step before it (z before a); taking the first chance is never worse",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

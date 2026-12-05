@@ -1,0 +1,37 @@
+{
+  "id": 2828,
+  "slug": "check-if-a-string-is-an-acronym-of-words",
+  "title": "Check if a String Is an Acronym of Words",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "string"
+  ],
+  "patterns": [
+    "compare-strings"
+  ],
+  "signature": {
+    "name": "isAcronym",
+    "params": [
+      {
+        "name": "words",
+        "type": "list<string>"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_letters",
+      "name": "Join the first letters of the words and compare the result with s",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

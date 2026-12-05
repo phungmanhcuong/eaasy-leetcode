@@ -1,0 +1,37 @@
+{
+  "id": 2829,
+  "slug": "determine-the-minimum-sum-of-a-k-avoiding-array",
+  "title": "Determine the Minimum Sum of a k-avoiding Array",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-small-numbers"
+  ],
+  "signature": {
+    "name": "minimumSum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "take_small",
+      "name": "Pairs (a, k - a) cannot both be used; take 1 up to k / 2 (the smaller of each pair), then continue from k upwards",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

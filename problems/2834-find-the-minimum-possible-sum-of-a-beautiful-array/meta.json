@@ -1,0 +1,37 @@
+{
+  "id": 2834,
+  "slug": "find-the-minimum-possible-sum-of-a-beautiful-array",
+  "title": "Find the Minimum Possible Sum of a Beautiful Array",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-small-numbers"
+  ],
+  "signature": {
+    "name": "minimumPossibleSum",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_ranges",
+      "name": "Same idea as 2829: take 1 up to target / 2, then continue from target upwards; add both parts with the formula for a range sum, modulo 10^9 + 7",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

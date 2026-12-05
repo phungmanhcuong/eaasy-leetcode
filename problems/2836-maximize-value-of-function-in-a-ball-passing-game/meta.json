@@ -1,0 +1,38 @@
+{
+  "id": 2836,
+  "slug": "maximize-value-of-function-in-a-ball-passing-game",
+  "title": "Maximize Value of Function in a Ball Passing Game",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "binary-lifting"
+  ],
+  "signature": {
+    "name": "getMaxFunctionValue",
+    "params": [
+      {
+        "name": "receiver",
+        "type": "list<integer>"
+      },
+      {
+        "type": "long",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_lifting",
+      "name": "Precompute, for every player and every power of two 2^j, where the ball is after 2^j passes and the sum of the ids it passes through; then each start's k passes are put together from the bits of k",
+      "time": "O(n log k)",
+      "space": "O(n log k)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2835,
+  "slug": "minimum-operations-to-form-subsequence-with-target-sum",
+  "title": "Minimum Operations to Form Subsequence With Target Sum",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "greedy",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-counting-greedy"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bit_greedy",
+      "name": "Count how many of each power of two we have; go from the lowest bit up: if target needs this bit, use a piece of this size, or else split the nearest bigger piece down (one operation per halving); leftover pieces pair up into the next bit",
+      "time": "O(n + 31^2)",
+      "space": "O(31)"
+    }
+  ]
+}

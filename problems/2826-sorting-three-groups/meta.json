@@ -1,0 +1,34 @@
+{
+  "id": 2826,
+  "slug": "sorting-three-groups",
+  "title": "Sorting Three Groups",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "longest-non-decreasing-with-few-values"
+  ],
+  "signature": {
+    "name": "minimumOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_states",
+      "name": "Keep the numbers that already form the longest non-decreasing subsequence and change the rest; with values only 1, 2, 3, keep for each value the longest such subsequence ending with it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

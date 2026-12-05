@@ -1,0 +1,41 @@
+{
+  "id": 2827,
+  "slug": "number-of-beautiful-integers-in-the-range",
+  "title": "Number of Beautiful Integers in the Range",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "numberOfBeautifulIntegers",
+    "params": [
+      {
+        "name": "low",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "high"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp",
+      "name": "Count up to a bound with a digit DP that remembers (even digits minus odd digits, remainder mod k, still equal to the bound?, started?); answer = count(high) - count(low - 1)",
+      "time": "O(d * d * k * 10)",
+      "space": "O(d * d * k)"
+    }
+  ]
+}

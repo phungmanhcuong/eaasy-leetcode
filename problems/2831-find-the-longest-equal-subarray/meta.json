@@ -1,0 +1,39 @@
+{
+  "id": 2831,
+  "slug": "find-the-longest-equal-subarray",
+  "title": "Find the Longest Equal Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-per-value"
+  ],
+  "signature": {
+    "name": "longestEqualSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_per_value",
+      "name": "For each value, list where it appears; slide a window over that list: the numbers to delete between copies l..r are (distance) - (copies); keep the window with at most k deletions and the most copies",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
