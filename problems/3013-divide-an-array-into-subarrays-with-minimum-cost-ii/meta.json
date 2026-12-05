@@ -1,0 +1,43 @@
+{
+  "id": 3013,
+  "slug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+  "title": "Divide an Array Into Subarrays With Minimum Cost II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "sliding-window-k-smallest-sum"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "dist"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "fenwick_window",
+      "name": "The other k - 1 pieces start at indexes that fit in a window of length dist + 1; slide that window and keep the sum of its k - 1 smallest numbers with a Fenwick tree over the sorted values (counts and sums)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

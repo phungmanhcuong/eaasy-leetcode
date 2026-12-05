@@ -1,0 +1,14 @@
+class Solution {
+    public int[] countOfPairs(int n, int x, int y) {
+        int[] res = new int[n];
+        for (int i = 1; i <= n; i++) {
+            for (int j = i + 1; j <= n; j++) {
+                int direct = j - i; // along the street
+                int viaShortcut = Math.min(Math.abs(i - x) + 1 + Math.abs(j - y), Math.abs(i - y) + 1 + Math.abs(j - x));
+                int d = Math.min(direct, viaShortcut);
+                res[d - 1] += 2; // (i, j) and (j, i)
+            }
+        }
+        return res;
+    }
+}

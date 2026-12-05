@@ -1,0 +1,34 @@
+{
+  "id": 3010,
+  "slug": "divide-an-array-into-subarrays-with-minimum-cost-i",
+  "title": "Divide an Array Into Subarrays With Minimum Cost I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "two-smallest"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_smallest_rest",
+      "name": "The first piece always costs nums[0]; the other two pieces can start anywhere, so pick the two smallest numbers after it",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

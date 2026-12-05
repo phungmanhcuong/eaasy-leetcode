@@ -1,0 +1,38 @@
+{
+  "id": 3002,
+  "slug": "maximum-size-of-a-set-after-removals",
+  "title": "Maximum Size of a Set After Removals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy"
+  ],
+  "patterns": [
+    "count-unique-and-shared"
+  ],
+  "signature": {
+    "name": "maximumSetSize",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "unique_then_shared",
+      "name": "Each array keeps n/2 numbers; first keep values that only that array has (up to n/2), then fill the free spots with values both arrays have; the answer can never exceed n",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": 3008,
+  "slug": "find-beautiful-indices-in-the-given-array-ii",
+  "title": "Find Beautiful Indices in the Given Array II",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "binary-search",
+    "rolling-hash",
+    "string-matching",
+    "hash-function",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm",
+    "boyer-moore-string-search-algorithm"
+  ],
+  "patterns": [
+    "kmp-then-two-pointers"
+  ],
+  "signature": {
+    "name": "beautifulIndices",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "a"
+      },
+      {
+        "type": "string",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kmp_pointers",
+      "name": "Same as 3006, but find the starts of a and b with KMP so long strings stay fast; then walk both sorted lists with two pointers",
+      "time": "O(n + |a| + |b|)",
+      "space": "O(n)"
+    }
+  ]
+}

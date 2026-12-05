@@ -1,0 +1,36 @@
+{
+  "id": 3016,
+  "slug": "minimum-number-of-pushes-to-type-word-ii",
+  "title": "Minimum Number of Pushes to Type Word II",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "greedy-by-frequency"
+  ],
+  "signature": {
+    "name": "minimumPushes",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "frequent_first",
+      "name": "Sort the letters by how often they appear; the 8 most frequent get 1 press, the next 8 get 2 presses, and so on",
+      "time": "O(n + 26 log 26)",
+      "space": "O(26)"
+    }
+  ]
+}

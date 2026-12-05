@@ -1,0 +1,34 @@
+{
+  "id": 3011,
+  "slug": "find-if-array-can-be-sorted",
+  "title": "Find if Array Can Be Sorted",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "bit-manipulation",
+    "sorting"
+  ],
+  "patterns": [
+    "groups-must-line-up"
+  ],
+  "signature": {
+    "name": "canSortArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_bounds",
+      "name": "Only neighbours with the same number of 1 bits can swap, so each run of such neighbours can be sorted on its own but never mixes with others; the array can be sorted when every run's smallest number is above the previous run's largest",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

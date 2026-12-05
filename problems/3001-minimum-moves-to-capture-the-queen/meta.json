@@ -1,0 +1,53 @@
+{
+  "id": 3001,
+  "slug": "minimum-moves-to-capture-the-queen",
+  "title": "Minimum Moves to Capture The Queen",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "case-analysis"
+  ],
+  "signature": {
+    "name": "minMovesToCaptureTheQueen",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      },
+      {
+        "type": "integer",
+        "name": "e"
+      },
+      {
+        "type": "integer",
+        "name": "f"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_lines",
+      "name": "The answer is 1 or 2 (the rook can always do it in 2); it is 1 if the rook shares a row or column with the queen and the bishop is not in between, or the bishop shares a diagonal and the rook is not in between",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

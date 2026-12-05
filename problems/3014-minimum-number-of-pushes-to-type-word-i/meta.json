@@ -1,0 +1,34 @@
+{
+  "id": 3014,
+  "slug": "minimum-number-of-pushes-to-type-word-i",
+  "title": "Minimum Number of Pushes to Type Word I",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-by-frequency"
+  ],
+  "signature": {
+    "name": "minimumPushes",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "eight_per_round",
+      "name": "All letters are different, so put 8 of them on the first press of the 8 keys, the next 8 on the second press, and so on; letter i costs i / 8 + 1 presses",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

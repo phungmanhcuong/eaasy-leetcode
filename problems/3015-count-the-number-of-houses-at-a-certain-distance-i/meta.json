@@ -1,0 +1,42 @@
+{
+  "id": 3015,
+  "slug": "count-the-number-of-houses-at-a-certain-distance-i",
+  "title": "Count the Number of Houses at a Certain Distance I",
+  "difficulty": "Medium",
+  "topics": [
+    "breadth-first-search",
+    "graph",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "all-pairs-shortest-paths"
+  ],
+  "signature": {
+    "name": "countOfPairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      },
+      {
+        "type": "integer",
+        "name": "y"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_distances",
+      "name": "The houses are at most 100, so for every pair take the shorter of walking along the street and using the extra road from x to y; count ordered pairs by distance",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

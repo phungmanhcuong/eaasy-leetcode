@@ -1,0 +1,52 @@
+{
+  "id": 3006,
+  "slug": "find-beautiful-indices-in-the-given-array-i",
+  "title": "Find Beautiful Indices in the Given Array I",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "binary-search",
+    "rolling-hash",
+    "string-matching",
+    "hash-function",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm",
+    "boyer-moore-string-search-algorithm"
+  ],
+  "patterns": [
+    "match-positions-then-two-pointers"
+  ],
+  "signature": {
+    "name": "beautifulIndices",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "a"
+      },
+      {
+        "type": "string",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "positions_pointers",
+      "name": "List where a starts and where b starts; walk both sorted lists together and keep each start of a that has a start of b within k",
+      "time": "O(n * (|a| + |b|))",
+      "space": "O(n)"
+    }
+  ]
+}

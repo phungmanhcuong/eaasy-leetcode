@@ -1,0 +1,39 @@
+{
+  "id": 3003,
+  "slug": "maximize-the-number-of-partitions-after-operations",
+  "title": "Maximize the Number of Partitions After Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "prefix-and-suffix-greedy"
+  ],
+  "signature": {
+    "name": "maxPartitionsAfterOperations",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_right_greedy",
+      "name": "Cut greedily from the left and from the right, remembering at each position the number of finished pieces and the letters of the open piece; changing s[i] then joins the two sides in one of three ways (+1, +2 or +3 pieces), decided by how many letters each open piece has",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
