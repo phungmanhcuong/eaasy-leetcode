@@ -1,0 +1,43 @@
+{
+  "id": 102,
+  "slug": "binary-tree-level-order-traversal",
+  "title": "Binary Tree Level Order Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-by-level",
+    "tree-traversal",
+    "dfs-with-depth"
+  ],
+  "signature": {
+    "name": "levelOrder",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_queue",
+      "name": "Breadth-first with a queue, one level per loop pass",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_depth",
+      "name": "Depth-first, carrying the depth",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

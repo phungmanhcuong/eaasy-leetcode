@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3], [1, 2, 3]], "expected": true},
+    {"name": "example 2, same values, different shape", "args": [[1, 2], [1, null, 2]], "expected": false},
+    {"name": "example 3, same shape, different values", "args": [[1, 2, 1], [1, 1, 2]], "expected": false},
+    {"name": "both empty", "args": [[], []], "expected": true},
+    {"name": "one empty", "args": [[1], []], "expected": false},
+    {"name": "other empty", "args": [[], [1]], "expected": false},
+    {"name": "single nodes, equal", "args": [[5], [5]], "expected": true},
+    {"name": "single nodes, different", "args": [[5], [6]], "expected": false},
+    {"name": "difference deep down", "args": [[1, 2, 3, 4, 5, 6, 7], [1, 2, 3, 4, 5, 6, 8]], "expected": false},
+    {"name": "one has an extra leaf", "args": [[1, 2, 3, 4], [1, 2, 3]], "expected": false},
+    {"name": "mirror images are not the same", "args": [[1, 2, 3], [1, 3, 2]], "expected": false},
+    {"name": "negative values", "args": [[-1, -2], [-1, -2]], "expected": true}
+  ]
+}

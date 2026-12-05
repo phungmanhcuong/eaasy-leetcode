@@ -1,0 +1,45 @@
+{
+  "id": 95,
+  "slug": "unique-binary-search-trees-ii",
+  "title": "Unique Binary Search Trees II",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "backtracking",
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-build",
+    "interval-dp",
+    "catalan-numbers",
+    "divide-and-conquer"
+  ],
+  "signature": {
+    "name": "generateTrees",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<TreeNode>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive_ranges",
+      "name": "Recursion over a range of keys: every key as the root",
+      "time": "O(n * Catalan(n))",
+      "space": "O(n * Catalan(n))"
+    },
+    {
+      "file": "memo_ranges",
+      "name": "The same with a memo per range (subtrees shared)",
+      "time": "O(n * Catalan(n))",
+      "space": "O(Catalan(n)) nodes of new trees, subtrees shared"
+    }
+  ]
+}

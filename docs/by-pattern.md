@@ -4,7 +4,11 @@
 
 A pattern is the reusable idea behind a solution. Each problem page explains it under *Background* and *The general form*.
 
-[backtracking](#backtracking) (14) · [bfs-build-up](#bfs-build-up) (1) · [bfs-by-level](#bfs-by-level) (2) · [big-number](#big-number) (1) · [binary-search-boundaries](#binary-search-boundaries) (3) · [binary-search-flattened-index](#binary-search-flattened-index) (1) · [binary-search-modified](#binary-search-modified) (2) · [binary-search-on-answer](#binary-search-on-answer) (1) · [binary-search-on-partition](#binary-search-on-partition) (1) · [bit-manipulation](#bit-manipulation) (3) · [bitmask](#bitmask) (4) · [bitmask-enumeration](#bitmask-enumeration) (1) · [boundary-shrinking](#boundary-shrinking) (2) · [canonical-key](#canonical-key) (1) · [carry](#carry) (2) · [cartesian-product](#cartesian-product) (1) · [cascading](#cascading) (2) · [catalan-numbers](#catalan-numbers) (1) · [combinations](#combinations) (1) · [combinations-with-reuse](#combinations-with-reuse) (1) · [combinations-without-reuse](#combinations-without-reuse) (1) · [combinatorics](#combinatorics) (1) · [compare-with-neighbour](#compare-with-neighbour) (1) · [constraint-propagation](#constraint-propagation) (2) · [counting](#counting) (1) · [counting-sort](#counting-sort) (1) · [cyclic-replacement](#cyclic-replacement) (1) · [cyclic-sort](#cyclic-sort) (1) · [design](#design) (1) · [diagonal-indexing](#diagonal-indexing) (1) · [digit-by-digit-arithmetic](#digit-by-digit-arithmetic) (6) · [direction-vectors](#direction-vectors) (2) · [divide-and-conquer](#divide-and-conquer) (3) · [doubling](#doubling) (2) · [dummy-head](#dummy-head) (8) · [duplicates-break-the-invariant](#duplicates-break-the-invariant) (1) · [dutch-national-flag](#dutch-national-flag) (1) · [edit-distance](#edit-distance) (1) · [expand-around-center](#expand-around-center) (1) · [explicit-stack](#explicit-stack) (1) · [factorial-number-system](#factorial-number-system) (1) · [fast-exponentiation](#fast-exponentiation) (1) · [fast-slow-gap](#fast-slow-gap) (2) · [fibonacci](#fibonacci) (2) · [fixed-size-tokens](#fixed-size-tokens) (1) · [four-way-cycle](#four-way-cycle) (1) · [gray-code](#gray-code) (1) · [greedy-backtrack-last-star](#greedy-backtrack-last-star) (1) · [greedy-discard](#greedy-discard) (1) · [greedy-largest-first](#greedy-largest-first) (1) · [greedy-line-packing](#greedy-line-packing) (1) · [greedy-reach](#greedy-reach) (2) · [grid-dfs](#grid-dfs) (1) · [grid-dp](#grid-dp) (4) · [grid-index-mapping](#grid-index-mapping) (1) · [grid-of-products](#grid-of-products) (1) · [group-consecutive](#group-consecutive) (1) · [hash-map-counts](#hash-map-counts) (2) · [hash-map-grouping](#hash-map-grouping) (1) · [hash-map-last-seen](#hash-map-last-seen) (1) · [hash-map-lookup](#hash-map-lookup) (1) · [hash-map-plus-linked-list](#hash-map-plus-linked-list) (1) · [hash-set-seen](#hash-set-seen) (1) · [heap-k-way-merge](#heap-k-way-merge) (1) · [histogram](#histogram) (2) · [in-place-array](#in-place-array) (6) · [in-place-compaction](#in-place-compaction) (3) · [index-arithmetic](#index-arithmetic) (1) · [index-as-hash](#index-as-hash) (1) · [interval-dp](#interval-dp) (2) · [intervals](#intervals) (2) · [k-sum](#k-sum) (3) · [k-th-of-two-sorted](#k-th-of-two-sorted) (1) · [kadane](#kadane) (1) · [kmp](#kmp) (1) · [line-sweep](#line-sweep) (1) · [linear-dp](#linear-dp) (6) · [linked-list](#linked-list) (11) · [lookup-table](#lookup-table) (2) · [lower-bound](#lower-bound) (2) · [make-a-ring](#make-a-ring) (1) · [manacher](#manacher) (1) · [matching-pairs](#matching-pairs) (1) · [math](#math) (1) · [matrix-exponentiation](#matrix-exponentiation) (1) · [matrix-in-place-markers](#matrix-in-place-markers) (1) · [matrix-transform](#matrix-transform) (1) · [matrix-traversal](#matrix-traversal) (2) · [memoized-recursion](#memoized-recursion) (2) · [merge](#merge) (4) · [minimum-window](#minimum-window) (1) · [monotonic-stack](#monotonic-stack) (3) · [morris-traversal](#morris-traversal) (1) · [most-constrained-first](#most-constrained-first) (1) · [nearest-smaller-element](#nearest-smaller-element) (1) · [newton-iteration](#newton-iteration) (1) · [ordered-map](#ordered-map) (1) · [overflow-check](#overflow-check) (5) · [parsing-state-machine](#parsing-state-machine) (2) · [permutation-order](#permutation-order) (2) · [permutations](#permutations) (2) · [pointer-rewiring](#pointer-rewiring) (3) · [prefix-suffix-max](#prefix-suffix-max) (1) · [prefix-sum](#prefix-sum) (1) · [pruning](#pruning) (6) · [reduce-2d-to-1d](#reduce-2d-to-1d) (1) · [reflect-and-prefix](#reflect-and-prefix) (1) · [regex](#regex) (1) · [reverse-half](#reverse-half) (1) · [reverse-sublist](#reverse-sublist) (2) · [rolling-array](#rolling-array) (4) · [rolling-hash](#rolling-hash) (1) · [rotated-sorted-array](#rotated-sorted-array) (2) · [run-length-encoding](#run-length-encoding) (1) · [scan-from-right](#scan-from-right) (3) · [shortest-path-dag](#shortest-path-dag) (1) · [simulation](#simulation) (3) · [skip-duplicates](#skip-duplicates) (5) · [skip-runs](#skip-runs) (2) · [sliding-window](#sliding-window) (3) · [sort-then-sweep](#sort-then-sweep) (1) · [sort-then-two-pointers](#sort-then-two-pointers) (3) · [sorting-extremes](#sorting-extremes) (1) · [stable-partition](#stable-partition) (1) · [stack](#stack) (2) · [stack-of-indices](#stack-of-indices) (1) · [staircase-search](#staircase-search) (1) · [string-dp](#string-dp) (1) · [string-formatting](#string-formatting) (1) · [string-matching](#string-matching) (1) · [string-parsing](#string-parsing) (3) · [string-partition](#string-partition) (2) · [subsets](#subsets) (2) · [swap-in-place](#swap-in-place) (1) · [three-phase-scan](#three-phase-scan) (1) · [three-reversals](#three-reversals) (1) · [three-way-partition](#three-way-partition) (1) · [tokenise-by-separator](#tokenise-by-separator) (1) · [transpose-and-reflect](#transpose-and-reflect) (1) · [tree-recursion-bottom-up](#tree-recursion-bottom-up) (1) · [tree-traversal](#tree-traversal) (1) · [trie](#trie) (1) · [two-pass-counters](#two-pass-counters) (1) · [two-pointers](#two-pointers) (1) · [two-pointers-from-the-end](#two-pointers-from-the-end) (1) · [two-pointers-opposite-ends](#two-pointers-opposite-ends) (2) · [two-pointers-read-write](#two-pointers-read-write) (3) · [two-sequence-dp](#two-sequence-dp) (3) · [unbounded-knapsack](#unbounded-knapsack) (1) · [use-input-as-storage](#use-input-as-storage) (1) · [vertical-scan](#vertical-scan) (1) · [visited-marking](#visited-marking) (1)
+[alternate-direction](#alternate-direction) (1) · [backtracking](#backtracking) (14) · [bfs-build-up](#bfs-build-up) (1) · [bfs-by-level](#bfs-by-level) (6) · [big-number](#big-number) (1) · [binary-search-boundaries](#binary-search-boundaries) (3) · [binary-search-flattened-index](#binary-search-flattened-index) (1) · [binary-search-modified](#binary-search-modified) (2) · [binary-search-on-answer](#binary-search-on-answer) (1) · [binary-search-on-partition](#binary-search-on-partition) (1) · [bit-manipulation](#bit-manipulation) (3) · [bitmask](#bitmask) (4) · [bitmask-enumeration](#bitmask-enumeration) (1) · [boundary-shrinking](#boundary-shrinking) (2) · [bst-invariant](#bst-invariant) (1) · [canonical-key](#canonical-key) (1) · [carry](#carry) (2) · [cartesian-product](#cartesian-product) (1) · [cascading](#cascading) (2) · [catalan-numbers](#catalan-numbers) (3) · [combinations](#combinations) (1) · [combinations-with-reuse](#combinations-with-reuse) (1) · [combinations-without-reuse](#combinations-without-reuse) (1) · [combinatorics](#combinatorics) (2) · [compare-with-neighbour](#compare-with-neighbour) (1) · [constraint-propagation](#constraint-propagation) (2) · [counting](#counting) (1) · [counting-sort](#counting-sort) (1) · [cyclic-replacement](#cyclic-replacement) (1) · [cyclic-sort](#cyclic-sort) (1) · [design](#design) (1) · [dfs-with-depth](#dfs-with-depth) (1) · [diagonal-indexing](#diagonal-indexing) (1) · [digit-by-digit-arithmetic](#digit-by-digit-arithmetic) (6) · [direction-vectors](#direction-vectors) (2) · [divide-and-conquer](#divide-and-conquer) (4) · [doubling](#doubling) (2) · [dummy-head](#dummy-head) (8) · [duplicates-break-the-invariant](#duplicates-break-the-invariant) (1) · [dutch-national-flag](#dutch-national-flag) (1) · [edit-distance](#edit-distance) (1) · [expand-around-center](#expand-around-center) (1) · [explicit-stack](#explicit-stack) (1) · [factorial-number-system](#factorial-number-system) (1) · [fast-exponentiation](#fast-exponentiation) (1) · [fast-slow-gap](#fast-slow-gap) (2) · [fibonacci](#fibonacci) (2) · [fixed-size-tokens](#fixed-size-tokens) (1) · [four-way-cycle](#four-way-cycle) (1) · [gray-code](#gray-code) (1) · [greedy-backtrack-last-star](#greedy-backtrack-last-star) (1) · [greedy-discard](#greedy-discard) (1) · [greedy-largest-first](#greedy-largest-first) (1) · [greedy-line-packing](#greedy-line-packing) (1) · [greedy-reach](#greedy-reach) (2) · [grid-dfs](#grid-dfs) (1) · [grid-dp](#grid-dp) (5) · [grid-index-mapping](#grid-index-mapping) (1) · [grid-of-products](#grid-of-products) (1) · [group-consecutive](#group-consecutive) (1) · [hash-map-counts](#hash-map-counts) (2) · [hash-map-grouping](#hash-map-grouping) (1) · [hash-map-last-seen](#hash-map-last-seen) (1) · [hash-map-lookup](#hash-map-lookup) (1) · [hash-map-plus-linked-list](#hash-map-plus-linked-list) (1) · [hash-set-seen](#hash-set-seen) (1) · [heap-k-way-merge](#heap-k-way-merge) (1) · [histogram](#histogram) (2) · [in-place-array](#in-place-array) (6) · [in-place-compaction](#in-place-compaction) (3) · [index-arithmetic](#index-arithmetic) (1) · [index-as-hash](#index-as-hash) (1) · [interval-dp](#interval-dp) (4) · [intervals](#intervals) (2) · [k-sum](#k-sum) (3) · [k-th-of-two-sorted](#k-th-of-two-sorted) (1) · [kadane](#kadane) (1) · [kmp](#kmp) (1) · [line-sweep](#line-sweep) (1) · [linear-dp](#linear-dp) (6) · [linked-list](#linked-list) (11) · [lookup-table](#lookup-table) (2) · [lower-bound](#lower-bound) (2) · [make-a-ring](#make-a-ring) (1) · [manacher](#manacher) (1) · [matching-pairs](#matching-pairs) (1) · [math](#math) (1) · [matrix-exponentiation](#matrix-exponentiation) (1) · [matrix-in-place-markers](#matrix-in-place-markers) (1) · [matrix-transform](#matrix-transform) (1) · [matrix-traversal](#matrix-traversal) (2) · [memoized-recursion](#memoized-recursion) (2) · [merge](#merge) (4) · [minimum-window](#minimum-window) (1) · [mirror](#mirror) (1) · [monotonic-stack](#monotonic-stack) (3) · [morris-traversal](#morris-traversal) (1) · [most-constrained-first](#most-constrained-first) (1) · [nearest-smaller-element](#nearest-smaller-element) (1) · [newton-iteration](#newton-iteration) (1) · [ordered-map](#ordered-map) (1) · [overflow-check](#overflow-check) (5) · [parsing-state-machine](#parsing-state-machine) (2) · [permutation-order](#permutation-order) (2) · [permutations](#permutations) (2) · [pointer-rewiring](#pointer-rewiring) (3) · [prefix-suffix-max](#prefix-suffix-max) (1) · [prefix-sum](#prefix-sum) (1) · [pruning](#pruning) (6) · [range-propagation](#range-propagation) (1) · [reduce-2d-to-1d](#reduce-2d-to-1d) (1) · [reflect-and-prefix](#reflect-and-prefix) (1) · [regex](#regex) (1) · [reverse-half](#reverse-half) (1) · [reverse-sublist](#reverse-sublist) (2) · [rolling-array](#rolling-array) (5) · [rolling-hash](#rolling-hash) (1) · [rotated-sorted-array](#rotated-sorted-array) (2) · [run-length-encoding](#run-length-encoding) (1) · [scan-from-right](#scan-from-right) (3) · [shortest-path-dag](#shortest-path-dag) (1) · [simulation](#simulation) (3) · [skip-duplicates](#skip-duplicates) (5) · [skip-runs](#skip-runs) (2) · [sliding-window](#sliding-window) (3) · [sort-then-sweep](#sort-then-sweep) (1) · [sort-then-two-pointers](#sort-then-two-pointers) (3) · [sorting-extremes](#sorting-extremes) (1) · [stable-partition](#stable-partition) (1) · [stack](#stack) (2) · [stack-of-indices](#stack-of-indices) (1) · [staircase-search](#staircase-search) (1) · [string-dp](#string-dp) (1) · [string-formatting](#string-formatting) (1) · [string-matching](#string-matching) (1) · [string-parsing](#string-parsing) (3) · [string-partition](#string-partition) (2) · [subsets](#subsets) (2) · [swap-in-place](#swap-in-place) (1) · [three-phase-scan](#three-phase-scan) (1) · [three-reversals](#three-reversals) (1) · [three-way-partition](#three-way-partition) (1) · [tokenise-by-separator](#tokenise-by-separator) (1) · [transpose-and-reflect](#transpose-and-reflect) (1) · [tree-recursion-bottom-up](#tree-recursion-bottom-up) (1) · [tree-recursion-build](#tree-recursion-build) (1) · [tree-recursion-two-trees](#tree-recursion-two-trees) (2) · [tree-traversal](#tree-traversal) (4) · [trie](#trie) (1) · [two-pass-counters](#two-pass-counters) (1) · [two-pointers](#two-pointers) (1) · [two-pointers-from-the-end](#two-pointers-from-the-end) (1) · [two-pointers-opposite-ends](#two-pointers-opposite-ends) (2) · [two-pointers-read-write](#two-pointers-read-write) (3) · [two-sequence-dp](#two-sequence-dp) (4) · [unbounded-knapsack](#unbounded-knapsack) (1) · [use-input-as-storage](#use-input-as-storage) (1) · [vertical-scan](#vertical-scan) (1) · [visited-marking](#visited-marking) (1)
+
+## alternate-direction
+
+- 103. [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) (Medium)
 
 ## backtracking
 
@@ -30,6 +34,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## bfs-by-level
 
 - 45. [Jump Game II](../problems/0045-jump-game-ii/README.md) (Medium)
+- 100. [Same Tree](../problems/0100-same-tree/README.md) (Easy)
+- 101. [Symmetric Tree](../problems/0101-symmetric-tree/README.md) (Easy)
+- 102. [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) (Medium)
+- 103. [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) (Medium)
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
 
 ## big-number
@@ -81,6 +89,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 54. [Spiral Matrix](../problems/0054-spiral-matrix/README.md) (Medium)
 - 59. [Spiral Matrix II](../problems/0059-spiral-matrix-ii/README.md) (Medium)
 
+## bst-invariant
+
+- 98. [Validate Binary Search Tree](../problems/0098-validate-binary-search-tree/README.md) (Medium)
+
 ## canonical-key
 
 - 49. [Group Anagrams](../problems/0049-group-anagrams/README.md) (Medium)
@@ -102,6 +114,8 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## catalan-numbers
 
 - 22. [Generate Parentheses](../problems/0022-generate-parentheses/README.md) (Medium)
+- 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
+- 96. [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) (Medium)
 
 ## combinations
 
@@ -118,6 +132,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 ## combinatorics
 
 - 62. [Unique Paths](../problems/0062-unique-paths/README.md) (Medium)
+- 96. [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) (Medium)
 
 ## compare-with-neighbour
 
@@ -148,6 +163,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
+## dfs-with-depth
+
+- 102. [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) (Medium)
+
 ## diagonal-indexing
 
 - 51. [N-Queens](../problems/0051-n-queens/README.md) (Hard)
@@ -171,6 +190,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 23. [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) (Hard)
 - 50. [Pow(x, n)](../problems/0050-powx-n/README.md) (Medium)
 - 53. [Maximum Subarray](../problems/0053-maximum-subarray/README.md) (Medium)
+- 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
 
 ## doubling
 
@@ -269,6 +289,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 63. [Unique Paths II](../problems/0063-unique-paths-ii/README.md) (Medium)
 - 64. [Minimum Path Sum](../problems/0064-minimum-path-sum/README.md) (Medium)
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
+- 97. [Interleaving String](../problems/0097-interleaving-string/README.md) (Medium)
 
 ## grid-index-mapping
 
@@ -343,6 +364,8 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 5. [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) (Medium)
 - 87. [Scramble String](../problems/0087-scramble-string/README.md) (Hard)
+- 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
+- 96. [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) (Medium)
 
 ## intervals
 
@@ -453,6 +476,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 76. [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) (Hard)
 
+## mirror
+
+- 101. [Symmetric Tree](../problems/0101-symmetric-tree/README.md) (Easy)
+
 ## monotonic-stack
 
 - 42. [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) (Hard)
@@ -525,6 +552,10 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 79. [Word Search](../problems/0079-word-search/README.md) (Medium)
 - 93. [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) (Medium)
 
+## range-propagation
+
+- 98. [Validate Binary Search Tree](../problems/0098-validate-binary-search-tree/README.md) (Medium)
+
 ## reduce-2d-to-1d
 
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
@@ -552,6 +583,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 63. [Unique Paths II](../problems/0063-unique-paths-ii/README.md) (Medium)
 - 64. [Minimum Path Sum](../problems/0064-minimum-path-sum/README.md) (Medium)
 - 72. [Edit Distance](../problems/0072-edit-distance/README.md) (Medium)
+- 97. [Interleaving String](../problems/0097-interleaving-string/README.md) (Medium)
 
 ## rolling-hash
 
@@ -688,9 +720,21 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 
 - 104. [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) (Easy)
 
+## tree-recursion-build
+
+- 95. [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) (Medium)
+
+## tree-recursion-two-trees
+
+- 100. [Same Tree](../problems/0100-same-tree/README.md) (Easy)
+- 101. [Symmetric Tree](../problems/0101-symmetric-tree/README.md) (Easy)
+
 ## tree-traversal
 
 - 94. [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) (Easy)
+- 98. [Validate Binary Search Tree](../problems/0098-validate-binary-search-tree/README.md) (Medium)
+- 102. [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) (Medium)
+- 103. [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) (Medium)
 
 ## trie
 
@@ -724,6 +768,7 @@ A pattern is the reusable idea behind a solution. Each problem page explains it 
 - 10. [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) (Hard)
 - 44. [Wildcard Matching](../problems/0044-wildcard-matching/README.md) (Hard)
 - 72. [Edit Distance](../problems/0072-edit-distance/README.md) (Medium)
+- 97. [Interleaving String](../problems/0097-interleaving-string/README.md) (Medium)
 
 ## unbounded-knapsack
 

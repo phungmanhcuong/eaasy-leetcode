@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 2, 3, 4, 4, 3]], "expected": true},
+    {"name": "example 2, same values, wrong side", "args": [[1, 2, 2, null, 3, null, 3]], "expected": false},
+    {"name": "one node", "args": [[1]], "expected": true},
+    {"name": "two levels, equal", "args": [[1, 2, 2]], "expected": true},
+    {"name": "two levels, different", "args": [[1, 2, 3]], "expected": false},
+    {"name": "only a left child", "args": [[1, 2]], "expected": false},
+    {"name": "mirrored single children", "args": [[1, 2, 2, 3, null, null, 3]], "expected": true},
+    {"name": "level values are palindromes but the shape is not mirrored", "args": [[1, 2, 2, 3, null, 3, null]], "expected": false},
+    {"name": "difference at the third level", "args": [[1, 2, 2, 3, 4, 4, 5]], "expected": false},
+    {"name": "inner pair differs", "args": [[1, 2, 2, 3, 4, 5, 3]], "expected": false},
+    {"name": "deep symmetric", "args": [[5, 4, 4, 3, null, null, 3, 2, null, null, 2]], "expected": true}
+  ]
+}

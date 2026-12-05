@@ -1,0 +1,44 @@
+{
+  "id": 96,
+  "slug": "unique-binary-search-trees",
+  "title": "Unique Binary Search Trees",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "tree",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "catalan-numbers",
+    "interval-dp",
+    "combinatorics"
+  ],
+  "signature": {
+    "name": "numTrees",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp",
+      "name": "Count by root: the Catalan recurrence",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "formula",
+      "name": "Closed form with a running product",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

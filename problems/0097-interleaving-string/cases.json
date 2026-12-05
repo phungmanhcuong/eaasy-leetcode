@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aabcc", "dbbca", "aadbbcbcac"], "expected": true},
+    {"name": "example 2", "args": ["aabcc", "dbbca", "aadbbbaccc"], "expected": false},
+    {"name": "example 3, all empty", "args": ["", "", ""], "expected": true},
+    {"name": "first empty", "args": ["", "abc", "abc"], "expected": true},
+    {"name": "second empty", "args": ["abc", "", "abc"], "expected": true},
+    {"name": "empty against different text", "args": ["", "abc", "abd"], "expected": false},
+    {"name": "lengths do not add up", "args": ["a", "b", "abc"], "expected": false},
+    {"name": "too short", "args": ["ab", "cd", "abc"], "expected": false},
+    {"name": "simple alternation", "args": ["ab", "cd", "acbd"], "expected": true},
+    {"name": "order inside s1 broken", "args": ["ab", "cd", "bacd"], "expected": false},
+    {"name": "equal letters: the greedy choice can be wrong", "args": ["aa", "ab", "abaa"], "expected": true},
+    {"name": "equal letters, false", "args": ["aa", "ab", "baaa"], "expected": false},
+    {"name": "same letters, wrong counts", "args": ["aab", "abb", "aabbab"], "expected": true},
+    {"name": "one block after the other", "args": ["abc", "def", "abcdef"], "expected": true},
+    {"name": "second block first", "args": ["abc", "def", "defabc"], "expected": true}
+  ]
+}

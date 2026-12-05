@@ -1,0 +1,43 @@
+{
+  "id": 98,
+  "slug": "validate-binary-search-tree",
+  "title": "Validate Binary Search Tree",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-traversal",
+    "bst-invariant",
+    "range-propagation"
+  ],
+  "signature": {
+    "name": "isValidBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bounds",
+      "name": "Pass the allowed value range down the tree",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "inorder",
+      "name": "Inorder walk must be strictly increasing",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

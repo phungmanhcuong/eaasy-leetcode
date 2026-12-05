@@ -1,0 +1,43 @@
+{
+  "id": 103,
+  "slug": "binary-tree-zigzag-level-order-traversal",
+  "title": "Binary Tree Zigzag Level Order Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "bfs-by-level",
+    "tree-traversal",
+    "alternate-direction"
+  ],
+  "signature": {
+    "name": "zigzagLevelOrder",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_reverse",
+      "name": "Level order, write every other level from the back",
+      "time": "O(n)",
+      "space": "O(w)"
+    },
+    {
+      "file": "dfs_depth",
+      "name": "Depth-first, append or prepend by depth parity",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    }
+  ]
+}

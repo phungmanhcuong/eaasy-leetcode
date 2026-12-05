@@ -1,0 +1,49 @@
+{
+  "id": 97,
+  "slug": "interleaving-string",
+  "title": "Interleaving String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "two-sequence-dp",
+    "grid-dp",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "isInterleave",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      },
+      {
+        "name": "s3",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_row",
+      "name": "Table over (letters used from s1, letters used from s2), one row kept",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion with memo",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-97 problems solved.
+105 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -100,6 +100,14 @@
 | 92 | [Reverse Linked List II](../problems/0092-reverse-linked-list-ii/README.md) | Medium | One pass: move each node to the front of the stretch; Reverse the stretch, then reconnect both ends | local tests only |
 | 93 | [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) | Medium | Backtracking: choose the length of each of the four parts; Three nested loops for the three cut positions | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
+| 95 | [Unique Binary Search Trees II](../problems/0095-unique-binary-search-trees-ii/README.md) | Medium | Recursion over a range of keys: every key as the root; The same with a memo per range (subtrees shared) | local tests only |
+| 96 | [Unique Binary Search Trees](../problems/0096-unique-binary-search-trees/README.md) | Medium | Count by root: the Catalan recurrence; Closed form with a running product | local tests only |
+| 97 | [Interleaving String](../problems/0097-interleaving-string/README.md) | Medium | Table over (letters used from s1, letters used from s2), one row kept; Recursion with memo | local tests only |
+| 98 | [Validate Binary Search Tree](../problems/0098-validate-binary-search-tree/README.md) | Medium | Pass the allowed value range down the tree; Inorder walk must be strictly increasing | local tests only |
+| 100 | [Same Tree](../problems/0100-same-tree/README.md) | Easy | Recursion on both trees together; Loop with a stack of node pairs | local tests only |
+| 101 | [Symmetric Tree](../problems/0101-symmetric-tree/README.md) | Easy | Recursion on mirrored pairs; Loop with a queue of mirrored pairs | local tests only |
+| 102 | [Binary Tree Level Order Traversal](../problems/0102-binary-tree-level-order-traversal/README.md) | Medium | Breadth-first with a queue, one level per loop pass; Depth-first, carrying the depth | local tests only |
+| 103 | [Binary Tree Zigzag Level Order Traversal](../problems/0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Level order, write every other level from the back; Depth-first, append or prepend by depth parity | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
 | 189 | [Rotate Array](../problems/0189-rotate-array/README.md) | Medium | Three reversals; Follow the cycles; Copy through a second array | local tests only |

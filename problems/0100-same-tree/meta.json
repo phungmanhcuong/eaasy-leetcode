@@ -1,0 +1,46 @@
+{
+  "id": 100,
+  "slug": "same-tree",
+  "title": "Same Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-two-trees",
+    "bfs-by-level"
+  ],
+  "signature": {
+    "name": "isSameTree",
+    "params": [
+      {
+        "name": "p",
+        "type": "TreeNode"
+      },
+      {
+        "name": "q",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion on both trees together",
+      "time": "O(min(m, n))",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "iterative",
+      "name": "Loop with a stack of node pairs",
+      "time": "O(min(m, n))",
+      "space": "O(h)"
+    }
+  ]
+}

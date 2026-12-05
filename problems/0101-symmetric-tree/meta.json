@@ -1,0 +1,43 @@
+{
+  "id": 101,
+  "slug": "symmetric-tree",
+  "title": "Symmetric Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "tree-recursion-two-trees",
+    "mirror",
+    "bfs-by-level"
+  ],
+  "signature": {
+    "name": "isSymmetric",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion on mirrored pairs",
+      "time": "O(n)",
+      "space": "O(h) stack"
+    },
+    {
+      "file": "iterative",
+      "name": "Loop with a queue of mirrored pairs",
+      "time": "O(n)",
+      "space": "O(w)"
+    }
+  ]
+}
