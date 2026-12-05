@@ -1,0 +1,38 @@
+{
+  "id": 3488,
+  "slug": "closest-equal-element-queries",
+  "title": "Closest Equal Element Queries",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search"
+  ],
+  "patterns": [
+    "group-positions-by-value"
+  ],
+  "signature": {
+    "name": "solveQueries",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "neighbours_in_group",
+      "name": "Group the positions of each value in order; for a position, the closest equal value is its neighbour in that list (the first and last wrap around); the distance on the circle is min(d, n - d)",
+      "time": "O(n + q)",
+      "space": "O(n)"
+    }
+  ]
+}

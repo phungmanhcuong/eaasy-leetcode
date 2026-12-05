@@ -1,0 +1,40 @@
+{
+  "id": 3486,
+  "slug": "longest-special-path-ii",
+  "title": "Longest Special Path II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "tree",
+    "depth-first-search",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "window-on-the-root-path"
+  ],
+  "signature": {
+    "name": "longestSpecialPath",
+    "params": [
+      {
+        "name": "edges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_with_one_repeat",
+      "name": "DFS with a sliding window on the root path, as in Longest Special Path, but the window may hold one value twice: remember where that repeat starts; a second repeat moves the window start past the earlier of the two; a binary search on the distances gives the fewest nodes",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

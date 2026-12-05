@@ -1,0 +1,34 @@
+{
+  "id": 3487,
+  "slug": "maximum-unique-subarray-sum-after-deletion",
+  "title": "Maximum Unique Subarray Sum After Deletion",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy"
+  ],
+  "signature": {
+    "name": "maxSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_positives",
+      "name": "Deleting lets us keep any set of distinct values in a row, so take every distinct positive value once; if there is none, the best is the largest single number",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

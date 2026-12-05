@@ -1,0 +1,38 @@
+{
+  "id": 3485,
+  "slug": "longest-common-prefix-of-k-strings-after-removal",
+  "title": "Longest Common Prefix of K Strings After Removal",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "trie"
+  ],
+  "patterns": [
+    "sorted-windows"
+  ],
+  "signature": {
+    "name": "longestCommonPrefix",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_windows",
+      "name": "After sorting, the longest prefix shared by some k words is the best common prefix of the first and last word of a window of k neighbours; when a word is removed, windows that skip it stay, and windows across it become k + 1 neighbours without it; prefix and suffix maximums plus a range maximum answer each removal",
+      "time": "O(S + n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

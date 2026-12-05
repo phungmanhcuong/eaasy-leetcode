@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2631 problems solved.
+2637 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2637,3 +2637,9 @@
 | 3480 | [Maximize Subarrays After Removing One Conflicting Pair](../problems/3480-maximize-subarrays-after-removing-one-conflicting-pair/README.md) | Hard | For a start l, a subarray may reach up to just before the smallest b among pairs (a, b) with a >= l; sweep l from right to left keeping the smallest and second smallest b; dropping the pair with the smallest b gains (second - smallest) at that start; add the gains per pair and take the best | local tests only |
 | 3483 | [Unique 3-Digit Even Numbers](../problems/3483-unique-3-digit-even-numbers/README.md) | Easy | Try every ordered pick of 3 different positions; keep the numbers with no leading zero and an even last digit in a set, and return its size | local tests only |
 | 3484 | [Design Spreadsheet](../problems/3484-design-spreadsheet/README.md) | Medium | Keep only the cells that were set, in a hash map from cell name to value (a missing cell is 0); a formula is two parts joined by '+', each a number or a cell name | local tests only |
+| 3485 | [Longest Common Prefix of K Strings After Removal](../problems/3485-longest-common-prefix-of-k-strings-after-removal/README.md) | Hard | After sorting, the longest prefix shared by some k words is the best common prefix of the first and last word of a window of k neighbours; when a word is removed, windows that skip it stay, and windows across it become k + 1 neighbours without it; prefix and suffix maximums plus a range maximum answer each removal | local tests only |
+| 3486 | [Longest Special Path II](../problems/3486-longest-special-path-ii/README.md) | Hard | DFS with a sliding window on the root path, as in Longest Special Path, but the window may hold one value twice: remember where that repeat starts; a second repeat moves the window start past the earlier of the two; a binary search on the distances gives the fewest nodes | local tests only |
+| 3487 | [Maximum Unique Subarray Sum After Deletion](../problems/3487-maximum-unique-subarray-sum-after-deletion/README.md) | Easy | Deleting lets us keep any set of distinct values in a row, so take every distinct positive value once; if there is none, the best is the largest single number | local tests only |
+| 3488 | [Closest Equal Element Queries](../problems/3488-closest-equal-element-queries/README.md) | Medium | Group the positions of each value in order; for a position, the closest equal value is its neighbour in that list (the first and last wrap around); the distance on the circle is min(d, n - d) | local tests only |
+| 3489 | [Zero Array Transformation IV](../problems/3489-zero-array-transformation-iv/README.md) | Medium | Each index is on its own: it reaches 0 when some of the queries covering it add up to exactly its value; add queries one at a time, updating each index's set of reachable sums, and stop when every index can reach its value | local tests only |
+| 3490 | [Count Beautiful Numbers](../problems/3490-count-beautiful-numbers/README.md) | Hard | Count beautiful numbers up to x with a digit DP whose state is (position, digit sum, digit product, started); there are few different products, so memoising works; the answer is count(r) - count(l - 1) | local tests only |

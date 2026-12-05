@@ -1,0 +1,36 @@
+{
+  "id": 3490,
+  "slug": "count-beautiful-numbers",
+  "title": "Count Beautiful Numbers",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "beautifulNumbers",
+    "params": [
+      {
+        "name": "l",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "digit_dp",
+      "name": "Count beautiful numbers up to x with a digit DP whose state is (position, digit sum, digit product, started); there are few different products, so memoising works; the answer is count(r) - count(l - 1)",
+      "time": "O(digits * sums * products * 10)",
+      "space": "same"
+    }
+  ]
+}

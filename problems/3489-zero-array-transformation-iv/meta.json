@@ -1,0 +1,37 @@
+{
+  "id": 3489,
+  "slug": "zero-array-transformation-iv",
+  "title": "Zero Array Transformation IV",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "subset-sum-per-index"
+  ],
+  "signature": {
+    "name": "minZeroArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reachable_sums",
+      "name": "Each index is on its own: it reaches 0 when some of the queries covering it add up to exactly its value; add queries one at a time, updating each index's set of reachable sums, and stop when every index can reach its value",
+      "time": "O(q * n * V)",
+      "space": "O(n * V)"
+    }
+  ]
+}
