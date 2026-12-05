@@ -1,0 +1,6 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [["able", "area", "echo", "also"]], "expected": [["able", "area", "echo", "also"], ["area", "able", "also", "echo"]]},
+    {"name": "example 2", "args": [["code", "cafe", "eden", "edge"]], "expected": []}
+  ]
+}

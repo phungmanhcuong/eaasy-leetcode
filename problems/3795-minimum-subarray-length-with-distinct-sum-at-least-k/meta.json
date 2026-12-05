@@ -1,0 +1,38 @@
+{
+  "id": 3795,
+  "slug": "minimum-subarray-length-with-distinct-sum-at-least-k",
+  "title": "Minimum Subarray Length With Distinct Sum At Least K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-counts"
+  ],
+  "signature": {
+    "name": "minLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_while_enough",
+      "name": "The sum of distinct values never drops when a window grows; slide the right end, keep value counts and the distinct sum, and shrink from the left while the sum is still at least k, recording the shortest window",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 3797,
+  "slug": "count-routes-to-climb-a-rectangular-grid",
+  "title": "Count Routes to Climb a Rectangular Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "row-by-row-dp-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "numberOfRoutes",
+    "params": [
+      {
+        "name": "grid",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rows_with_window_sums",
+      "name": "Count routes row by row from the bottom: 'arrive' counts routes that just reached a cell from below; one sideways move inside the row adds the arrivals within distance d; moving up reaches cells within the column distance allowed by d; prefix sums turn each 'within distance' sum into O(1)",
+      "time": "O(n * m)",
+      "space": "O(m)"
+    }
+  ]
+}

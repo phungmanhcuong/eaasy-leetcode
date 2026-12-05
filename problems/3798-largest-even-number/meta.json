@@ -1,0 +1,32 @@
+{
+  "id": 3798,
+  "slug": "largest-even-number",
+  "title": "Largest Even Number",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "largestEven",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_after_last_two",
+      "name": "An even number made of 1s and 2s must end in 2, and a longer string of these digits is always bigger; so keep everything up to the last 2",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

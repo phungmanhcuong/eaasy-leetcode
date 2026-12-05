@@ -1,0 +1,41 @@
+{
+  "id": 3796,
+  "slug": "find-maximum-value-in-a-constrained-sequence",
+  "title": "Find Maximum Value in a Constrained Sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "two-pass-limits"
+  ],
+  "signature": {
+    "name": "findMaxVal",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "restrictions"
+      },
+      {
+        "type": "integer[]",
+        "name": "diff"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "forward_and_backward",
+      "name": "Each spot has an upper limit: its restriction, and also what its neighbours allow (a neighbour's limit plus the step between them); a pass left to right and a pass right to left push these limits through, and the largest limit is reachable",
+      "time": "O(n + r)",
+      "space": "O(n)"
+    }
+  ]
+}

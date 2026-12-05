@@ -1,0 +1,49 @@
+{
+  "id": 3800,
+  "slug": "minimum-cost-to-make-two-binary-strings-equal",
+  "title": "Minimum Cost to Make Two Binary Strings Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "pair-mismatches"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "t"
+      },
+      {
+        "type": "integer",
+        "name": "flipCost"
+      },
+      {
+        "type": "integer",
+        "name": "swapCost"
+      },
+      {
+        "type": "integer",
+        "name": "crossCost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_up_mismatches",
+      "name": "Only positions where s and t differ matter: type A (s has 0) and type B (s has 1); an A and a B can be fixed together by one swap inside s (or two flips); two of the same type need a cross swap to turn one into the other type first, then a swap (or two flips); one leftover costs a flip; pair As with Bs first",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

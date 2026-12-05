@@ -1,0 +1,36 @@
+{
+  "id": 3799,
+  "slug": "word-squares-ii",
+  "title": "Word Squares II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "backtracking",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-choice"
+  ],
+  "signature": {
+    "name": "wordSquares",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<string>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_all_orders",
+      "name": "There are at most 15 words, so try every ordered choice of 4 different words as top, left, right and bottom, keep those whose four corners match, and sort them",
+      "time": "O(n^4)",
+      "space": "O(n^4)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3790,
+  "slug": "smallest-all-ones-multiple",
+  "title": "Smallest All-Ones Multiple",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "math"
+  ],
+  "patterns": [
+    "remainders"
+  ],
+  "signature": {
+    "name": "minAllOneMultiple",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_remainder",
+      "name": "Build 1, 11, 111, ... only as remainders mod k; if a remainder repeats before reaching 0, it never will (and multiples of 2 or 5 never work)",
+      "time": "O(k)",
+      "space": "O(1)"
+    }
+  ]
+}

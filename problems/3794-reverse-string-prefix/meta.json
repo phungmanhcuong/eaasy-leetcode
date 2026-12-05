@@ -1,0 +1,37 @@
+{
+  "id": 3794,
+  "slug": "reverse-string-prefix",
+  "title": "Reverse String Prefix",
+  "difficulty": "Easy",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "string-building"
+  ],
+  "signature": {
+    "name": "reversePrefix",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_first_k",
+      "name": "Reverse the first k characters and keep the rest",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

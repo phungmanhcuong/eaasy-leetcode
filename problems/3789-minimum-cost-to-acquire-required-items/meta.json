@@ -1,0 +1,49 @@
+{
+  "id": 3789,
+  "slug": "minimum-cost-to-acquire-required-items",
+  "title": "Minimum Cost to Acquire Required Items",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "greedy"
+  ],
+  "patterns": [
+    "try-the-corners"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "name": "cost1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "cost2"
+      },
+      {
+        "type": "integer",
+        "name": "costBoth"
+      },
+      {
+        "type": "integer",
+        "name": "need1"
+      },
+      {
+        "type": "integer",
+        "name": "need2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_breakpoints",
+      "name": "Let x be the number of 'both' items; the total cost is a straight-line piece between the points x = 0, min(need1, need2) and max(need1, need2), so the cheapest choice is at one of those points",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

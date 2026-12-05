@@ -1,0 +1,36 @@
+{
+  "id": 3791,
+  "slug": "number-of-balanced-integers-in-a-range",
+  "title": "Number of Balanced Integers in a Range",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp"
+  ],
+  "signature": {
+    "name": "countBalanced",
+    "params": [
+      {
+        "name": "low",
+        "type": "long"
+      },
+      {
+        "type": "long",
+        "name": "high"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "alternating_sum_dp",
+      "name": "A number is balanced when (digits at odd positions) - (digits at even positions) is 0; count such numbers up to x with a digit DP that tracks that difference, the position parity and whether the number has started; answer = count(high) - count(low - 1)",
+      "time": "O(digits * 300 * 10)",
+      "space": "O(digits * 300)"
+    }
+  ]
+}

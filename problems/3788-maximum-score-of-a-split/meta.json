@@ -1,0 +1,33 @@
+{
+  "id": 3788,
+  "slug": "maximum-score-of-a-split",
+  "title": "Maximum Score of a Split",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-and-suffix-min"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_and_suffix_min",
+      "name": "Compute the smallest number of every suffix from the right; then walk left to right with a running sum and try every split",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
