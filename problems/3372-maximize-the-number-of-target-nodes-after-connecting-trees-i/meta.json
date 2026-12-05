@@ -1,0 +1,42 @@
+{
+  "id": 3372,
+  "slug": "maximize-the-number-of-target-nodes-after-connecting-trees-i",
+  "title": "Maximize the Number of Target Nodes After Connecting Trees I",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "bfs-from-every-node"
+  ],
+  "signature": {
+    "name": "maxTargetNodes",
+    "params": [
+      {
+        "name": "edges1",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_within",
+      "name": "Count, for each node of tree 1, the nodes within distance k; the new edge costs 1, so from tree 2 the best is the node with the most neighbours within distance k - 1; BFS from every node (the trees are small)",
+      "time": "O(n^2 + m^2)",
+      "space": "O(n + m)"
+    }
+  ]
+}

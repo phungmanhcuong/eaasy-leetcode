@@ -1,0 +1,40 @@
+{
+  "id": 3377,
+  "slug": "digit-operations-to-make-two-integers-equal",
+  "title": "Digit Operations to Make Two Integers Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "graph",
+    "heap-priority-queue",
+    "number-theory",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-on-numbers"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "number_dijkstra",
+      "name": "Every number with the same digit count is a node; changing one digit by 1 is an edge; the cost of a path is the sum of all numbers visited, so run Dijkstra with the node's value as the cost of entering it, never stepping onto a prime",
+      "time": "O(V log V * d)",
+      "space": "O(V)"
+    }
+  ]
+}

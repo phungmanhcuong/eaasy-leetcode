@@ -1,0 +1,41 @@
+{
+  "id": 3382,
+  "slug": "maximum-area-rectangle-with-point-constraints-ii",
+  "title": "Maximum Area Rectangle With Point Constraints II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-indexed-tree",
+    "segment-tree",
+    "geometry",
+    "sorting"
+  ],
+  "patterns": [
+    "sweep-with-fenwick"
+  ],
+  "signature": {
+    "name": "maxRectangleArea",
+    "params": [
+      {
+        "name": "xCoord",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "yCoord"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "column_sweep",
+      "name": "A valid rectangle's left and right sides are pairs of points that are next to each other in their own column, with the same two y values; sweep the columns from left to right, remember for each y-pair the last column it appeared in and how many points were in that y-range then, and accept it if no point arrived in between",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

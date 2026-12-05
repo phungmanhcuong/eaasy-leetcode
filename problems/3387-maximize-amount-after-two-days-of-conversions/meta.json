@@ -1,0 +1,52 @@
+{
+  "id": 3387,
+  "slug": "maximize-amount-after-two-days-of-conversions",
+  "title": "Maximize Amount After Two Days of Conversions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "graph-walk-with-rates"
+  ],
+  "signature": {
+    "name": "maxAmount",
+    "params": [
+      {
+        "name": "initialCurrency",
+        "type": "string"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "pairs1"
+      },
+      {
+        "type": "double[]",
+        "name": "rates1"
+      },
+      {
+        "type": "list<list<string>>",
+        "name": "pairs2"
+      },
+      {
+        "type": "double[]",
+        "name": "rates2"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_days",
+      "name": "On each day the rates form a graph with no contradictions, so one walk from the start currency gives the rate to every reachable currency; the best plan converts to some currency c on day 1 and back on day 2: rate1[c] / rate2[c]",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

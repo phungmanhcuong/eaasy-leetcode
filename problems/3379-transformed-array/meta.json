@@ -1,0 +1,33 @@
+{
+  "id": 3379,
+  "slug": "transformed-array",
+  "title": "Transformed Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "circular-index"
+  ],
+  "signature": {
+    "name": "constructTransformedArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "jump_and_read",
+      "name": "Each result is the number found nums[i] steps away from i around the circle: nums[((i + nums[i]) mod n + n) mod n]",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

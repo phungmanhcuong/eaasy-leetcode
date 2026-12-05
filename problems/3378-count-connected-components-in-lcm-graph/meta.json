@@ -1,0 +1,43 @@
+{
+  "id": 3378,
+  "slug": "count-connected-components-in-lcm-graph",
+  "title": "Count Connected Components in LCM Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "union-find",
+    "number-theory",
+    "least-common-multiple",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "union-through-multiples"
+  ],
+  "signature": {
+    "name": "countComponents",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_multiples",
+      "name": "lcm(a, b) <= threshold means a and b divide a common number v <= threshold; so join every number with all its multiples up to the threshold in a union-find; numbers above the threshold stay alone",
+      "time": "O(T log T)",
+      "space": "O(T)"
+    }
+  ]
+}

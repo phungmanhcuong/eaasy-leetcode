@@ -1,0 +1,41 @@
+{
+  "id": 3376,
+  "slug": "minimum-time-to-break-locks-i",
+  "title": "Minimum Time to Break Locks I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "breadth-first-search",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-order"
+  ],
+  "signature": {
+    "name": "findMinimumTime",
+    "params": [
+      {
+        "name": "strength",
+        "type": "list<integer>"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lock_order",
+      "name": "At most 8 locks, so try orders with a bitmask DP: the energy gain X only depends on how many locks are already broken (X = 1 + k * count), and breaking a lock of strength s takes ceil(s / X) minutes",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3388,
+  "slug": "count-beautiful-splits-in-an-array",
+  "title": "Count Beautiful Splits in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "lcp-table"
+  ],
+  "signature": {
+    "name": "beautifulSplits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lcp_rows",
+      "name": "Try every two cut points; 'nums1 is a prefix of nums2' needs the common prefix of the array and position i to be at least i, and 'nums2 is a prefix of nums3' needs the common prefix of positions i and j to be at least j - i; common prefixes come from a Z-function and an LCP table built row by row",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

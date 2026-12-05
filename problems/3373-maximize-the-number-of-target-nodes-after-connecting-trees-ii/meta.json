@@ -1,0 +1,38 @@
+{
+  "id": 3373,
+  "slug": "maximize-the-number-of-target-nodes-after-connecting-trees-ii",
+  "title": "Maximize the Number of Target Nodes After Connecting Trees II",
+  "difficulty": "Hard",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "two-colouring"
+  ],
+  "signature": {
+    "name": "maxTargetNodes",
+    "params": [
+      {
+        "name": "edges1",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges2"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "parity_colours",
+      "name": "In a tree, two nodes are an even distance apart exactly when they have the same colour in a two-colouring; for node i, count its colour in tree 1, and from tree 2 take the bigger colour group (the new edge flips the parity)",
+      "time": "O(n + m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

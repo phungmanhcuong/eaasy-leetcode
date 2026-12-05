@@ -1,0 +1,37 @@
+{
+  "id": 3375,
+  "slug": "minimum-operations-to-make-array-values-equal-to-k",
+  "title": "Minimum Operations to Make Array Values Equal to K",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-distinct"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_above",
+      "name": "Each operation can bring all copies of the largest value down to the next value; so if nothing is below k, the answer is the number of different values above k",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

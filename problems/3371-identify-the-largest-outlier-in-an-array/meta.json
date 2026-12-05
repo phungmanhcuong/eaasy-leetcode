@@ -1,0 +1,35 @@
+{
+  "id": 3371,
+  "slug": "identify-the-largest-outlier-in-an-array",
+  "title": "Identify the Largest Outlier in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "total-minus-candidate"
+  ],
+  "signature": {
+    "name": "getLargestOutlier",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_outlier",
+      "name": "If x is the outlier, the rest adds up to twice the 'sum' number, so (total - x) / 2 must be another number in the array; count the values and try every x, keeping the largest that works",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

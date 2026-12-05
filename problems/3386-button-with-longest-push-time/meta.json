@@ -1,0 +1,32 @@
+{
+  "id": 3386,
+  "slug": "button-with-longest-push-time",
+  "title": "Button with Longest Push Time",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "buttonWithLongestTime",
+    "params": [
+      {
+        "name": "events",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_gap",
+      "name": "Each press lasts from the previous event's time to its own time (the first press from time 0); keep the longest, breaking ties by the smaller button index",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 3389,
+  "slug": "minimum-operations-to-make-character-frequencies-equal",
+  "title": "Minimum Operations to Make Character Frequencies Equal",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "counting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-each-target-with-dp"
+  ],
+  "signature": {
+    "name": "makeStringGood",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "target_and_carry",
+      "name": "Try every final count t; each letter must end with 0 or t copies; extra copies cost 1 each whether deleted or shifted to the next letter, and shifted ones can fill the next letter's shortage for free; a DP over the 26 letters remembers whether the previous letter kept t or 0 (which decides how many it can pass on)",
+      "time": "O(max * 26)",
+      "space": "O(1)"
+    }
+  ]
+}

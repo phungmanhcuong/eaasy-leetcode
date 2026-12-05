@@ -1,0 +1,38 @@
+{
+  "id": 3380,
+  "slug": "maximum-area-rectangle-with-point-constraints-i",
+  "title": "Maximum Area Rectangle With Point Constraints I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-indexed-tree",
+    "segment-tree",
+    "geometry",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "maxRectangleArea",
+    "params": [
+      {
+        "name": "points",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_corners",
+      "name": "At most 10 points, so try every pair as opposite corners; the other two corners must exist, and no other point may lie inside or on the rectangle",
+      "time": "O(n^3)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 3381,
+  "slug": "maximum-subarray-sum-with-length-divisible-by-k",
+  "title": "Maximum Subarray Sum With Length Divisible by K",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-by-remainder"
+  ],
+  "signature": {
+    "name": "maxSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_prefix_by_remainder",
+      "name": "A subarray from i to j has a length divisible by k exactly when the prefix indexes i and j + 1 have the same remainder mod k; keep the smallest prefix sum seen for each remainder and subtract it",
+      "time": "O(n)",
+      "space": "O(k)"
+    }
+  ]
+}
