@@ -1,0 +1,41 @@
+{
+  "id": 1985,
+  "slug": "find-the-kth-largest-integer-in-the-array",
+  "title": "Find the Kth Largest Integer in the Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "divide-and-conquer",
+    "sorting",
+    "heap-priority-queue",
+    "quickselect"
+  ],
+  "patterns": [
+    "compare-number-strings"
+  ],
+  "signature": {
+    "name": "kthLargestNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "string[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_by_length_then_text",
+      "name": "Numbers without leading zeros compare by length first, then digit by digit; sort that way and take the k-th from the end",
+      "time": "O(n log n * L)",
+      "space": "O(n)"
+    }
+  ]
+}

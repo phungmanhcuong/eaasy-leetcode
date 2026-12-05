@@ -1,0 +1,36 @@
+{
+  "id": 1992,
+  "slug": "find-all-groups-of-farmland",
+  "title": "Find All Groups of Farmland",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "find-top-left-corners"
+  ],
+  "signature": {
+    "name": "findFarmland",
+    "params": [
+      {
+        "name": "land",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[][]"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "corners",
+      "name": "Farmland blocks are rectangles that never touch; a cell starts a block when there is no farmland above or to its left; walk right and down to find the opposite corner",
+      "time": "O(m * n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

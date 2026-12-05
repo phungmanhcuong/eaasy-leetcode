@@ -1,0 +1,38 @@
+{
+  "id": 1981,
+  "slug": "minimize-the-difference-between-target-and-chosen-elements",
+  "title": "Minimize the Difference Between Target and Chosen Elements",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "reachable-sums-row-by-row"
+  ],
+  "signature": {
+    "name": "minimizeTheDifference",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reachable_sums",
+      "name": "Keep the set of sums reachable by picking one number per row; sums far above the target are never useful, so only the smallest sum above it is kept",
+      "time": "O(m * n * S)",
+      "space": "O(S)"
+    }
+  ]
+}

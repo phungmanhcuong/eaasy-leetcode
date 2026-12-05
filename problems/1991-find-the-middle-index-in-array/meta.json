@@ -1,0 +1,33 @@
+{
+  "id": 1991,
+  "slug": "find-the-middle-index-in-array",
+  "title": "Find the Middle Index in Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sum-pivot"
+  ],
+  "signature": {
+    "name": "findMiddleIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "left_vs_right",
+      "name": "Walk left to right keeping the left sum; index i works when left sum equals total - left sum - nums[i]",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

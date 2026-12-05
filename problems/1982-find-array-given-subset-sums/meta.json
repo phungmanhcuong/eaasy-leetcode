@@ -1,0 +1,40 @@
+{
+  "id": 1982,
+  "slug": "find-array-given-subset-sums",
+  "title": "Find Array Given Subset Sums",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "peel-off-one-element-at-a-time"
+  ],
+  "signature": {
+    "name": "recoverArray",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[]",
+        "name": "sums"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "peel_smallest_gap",
+      "name": "Sort the sums; the gap between the two smallest is the absolute value of some element d; split the sums into pairs (s, s + d); keep the half containing 0 and record +d or -d accordingly; repeat",
+      "time": "O(n * 2^n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

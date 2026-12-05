@@ -1,0 +1,33 @@
+{
+  "id": 1987,
+  "slug": "number-of-unique-good-subsequences",
+  "title": "Number of Unique Good Subsequences",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "count-distinct-subsequences-by-last-digit"
+  ],
+  "signature": {
+    "name": "numberOfUniqueGoodSubsequences",
+    "params": [
+      {
+        "name": "binary",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ends_with_counts",
+      "name": "Count distinct subsequences starting with 1, split by their last digit; each new digit extends all of them (and a 1 can start a new one); add 1 if a lone 0 exists",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[[1, 0, 0], [0, 1, 1], [0, 1, 1]]], "expected": [[0, 0, 0, 0], [1, 1, 2, 2]]},
+    {"name": "example 2", "args": [[[1, 1], [1, 1]]], "expected": [[0, 0, 1, 1]]},
+    {"name": "example 3", "args": [[[0]]], "expected": []}
+  ]
+}

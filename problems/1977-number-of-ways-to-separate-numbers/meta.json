@@ -1,0 +1,35 @@
+{
+  "id": 1977,
+  "slug": "number-of-ways-to-separate-numbers",
+  "title": "Number of Ways to Separate Numbers",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-over-last-number-length",
+    "lcp-table-for-comparisons"
+  ],
+  "signature": {
+    "name": "numberOfCombinations",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_with_lcp",
+      "name": "ways[i][len] = splits of the first i digits whose last number has length len; a shorter previous number always fits, an equal-length one must not be bigger (compare fast with a longest-common-prefix table); prefix sums over len keep it O(n^2)",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

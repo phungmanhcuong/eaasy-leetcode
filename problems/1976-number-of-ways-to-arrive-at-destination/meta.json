@@ -1,0 +1,40 @@
+{
+  "id": 1976,
+  "slug": "number-of-ways-to-arrive-at-destination",
+  "title": "Number of Ways to Arrive at Destination",
+  "difficulty": "Medium",
+  "topics": [
+    "dynamic-programming",
+    "graph",
+    "topological-sort",
+    "shortest-path",
+    "dijkstra"
+  ],
+  "patterns": [
+    "dijkstra-with-path-counts"
+  ],
+  "signature": {
+    "name": "countPaths",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "roads"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_count",
+      "name": "Run Dijkstra from 0; when a shorter way to a node is found, copy the count; when an equally short way is found, add the count",
+      "time": "O(E log n)",
+      "space": "O(n + E)"
+    }
+  ]
+}

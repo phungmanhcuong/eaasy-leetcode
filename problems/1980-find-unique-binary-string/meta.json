@@ -1,0 +1,35 @@
+{
+  "id": 1980,
+  "slug": "find-unique-binary-string",
+  "title": "Find Unique Binary String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "diagonal-argument"
+  ],
+  "signature": {
+    "name": "findDifferentBinaryString",
+    "params": [
+      {
+        "type": "string[]",
+        "name": "nums"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flip_diagonal",
+      "name": "Build the answer so its i-th bit differs from the i-th bit of the i-th string; then it differs from every string",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

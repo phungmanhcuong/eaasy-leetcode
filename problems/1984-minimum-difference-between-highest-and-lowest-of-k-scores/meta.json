@@ -1,0 +1,38 @@
+{
+  "id": 1984,
+  "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+  "title": "Minimum Difference Between Highest and Lowest of K Scores",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sliding-window",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-window"
+  ],
+  "signature": {
+    "name": "minimumDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_window",
+      "name": "Sort; the best k scores are k neighbours in sorted order; take the smallest last-minus-first over all windows",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

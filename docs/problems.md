@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1512 problems solved.
+1524 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1518,3 +1518,15 @@
 | 1971 | [Find if Path Exists in Graph](../problems/1971-find-if-path-exists-in-graph/README.md) | Easy | Join the ends of every edge with union-find; a path exists when source and destination end up in the same group | local tests only |
 | 1974 | [Minimum Time to Type Word Using Special Typewriter](../problems/1974-minimum-time-to-type-word-using-special-typewriter/README.md) | Easy | Move the pointer the shorter way around the 26-letter circle to each next letter, plus one second to type it | local tests only |
 | 1975 | [Maximum Matrix Sum](../problems/1975-maximum-matrix-sum/README.md) | Medium | Flipping neighbouring pairs can move a minus sign anywhere and cancel minus signs in pairs; so with an even count of negatives every value counts positively, otherwise the smallest absolute value stays negative | local tests only |
+| 1976 | [Number of Ways to Arrive at Destination](../problems/1976-number-of-ways-to-arrive-at-destination/README.md) | Medium | Run Dijkstra from 0; when a shorter way to a node is found, copy the count; when an equally short way is found, add the count | local tests only |
+| 1977 | [Number of Ways to Separate Numbers](../problems/1977-number-of-ways-to-separate-numbers/README.md) | Hard | ways[i][len] = splits of the first i digits whose last number has length len; a shorter previous number always fits, an equal-length one must not be bigger (compare fast with a longest-common-prefix table); prefix sums over len keep it O(n^2) | local tests only |
+| 1979 | [Find Greatest Common Divisor of Array](../problems/1979-find-greatest-common-divisor-of-array/README.md) | Easy | Find the smallest and the largest number and return their greatest common divisor (Euclid) | local tests only |
+| 1980 | [Find Unique Binary String](../problems/1980-find-unique-binary-string/README.md) | Medium | Build the answer so its i-th bit differs from the i-th bit of the i-th string; then it differs from every string | local tests only |
+| 1981 | [Minimize the Difference Between Target and Chosen Elements](../problems/1981-minimize-the-difference-between-target-and-chosen-elements/README.md) | Medium | Keep the set of sums reachable by picking one number per row; sums far above the target are never useful, so only the smallest sum above it is kept | local tests only |
+| 1982 | [Find Array Given Subset Sums](../problems/1982-find-array-given-subset-sums/README.md) | Hard | Sort the sums; the gap between the two smallest is the absolute value of some element d; split the sums into pairs (s, s + d); keep the half containing 0 and record +d or -d accordingly; repeat | local tests only |
+| 1984 | [Minimum Difference Between Highest and Lowest of K Scores](../problems/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md) | Easy | Sort; the best k scores are k neighbours in sorted order; take the smallest last-minus-first over all windows | local tests only |
+| 1985 | [Find the Kth Largest Integer in the Array](../problems/1985-find-the-kth-largest-integer-in-the-array/README.md) | Medium | Numbers without leading zeros compare by length first, then digit by digit; sort that way and take the k-th from the end | local tests only |
+| 1986 | [Minimum Number of Work Sessions to Finish the Tasks](../problems/1986-minimum-number-of-work-sessions-to-finish-the-tasks/README.md) | Medium | For every set of finished tasks keep the best (sessions used, time in the last session); add tasks one at a time, opening a new session when the current one would overflow | local tests only |
+| 1987 | [Number of Unique Good Subsequences](../problems/1987-number-of-unique-good-subsequences/README.md) | Hard | Count distinct subsequences starting with 1, split by their last digit; each new digit extends all of them (and a 1 can start a new one); add 1 if a lone 0 exists | local tests only |
+| 1991 | [Find the Middle Index in Array](../problems/1991-find-the-middle-index-in-array/README.md) | Easy | Walk left to right keeping the left sum; index i works when left sum equals total - left sum - nums[i] | local tests only |
+| 1992 | [Find All Groups of Farmland](../problems/1992-find-all-groups-of-farmland/README.md) | Medium | Farmland blocks are rectangles that never touch; a cell starts a block when there is no farmland above or to its left; walk right and down to find the opposite corner | local tests only |

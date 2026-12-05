@@ -1,0 +1,40 @@
+{
+  "id": 1986,
+  "slug": "minimum-number-of-work-sessions-to-finish-the-tasks",
+  "title": "Minimum Number of Work Sessions to Finish the Tasks",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "backtracking",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-sessions-and-load"
+  ],
+  "signature": {
+    "name": "minSessions",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "sessionTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_sessions",
+      "name": "For every set of finished tasks keep the best (sessions used, time in the last session); add tasks one at a time, opening a new session when the current one would overflow",
+      "time": "O(2^n * n)",
+      "space": "O(2^n)"
+    }
+  ]
+}

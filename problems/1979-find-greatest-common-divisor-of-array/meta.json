@@ -1,0 +1,36 @@
+{
+  "id": 1979,
+  "slug": "find-greatest-common-divisor-of-array",
+  "title": "Find Greatest Common Divisor of Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd"
+  ],
+  "signature": {
+    "name": "findGCD",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_of_extremes",
+      "name": "Find the smallest and the largest number and return their greatest common divisor (Euclid)",
+      "time": "O(n + log max)",
+      "space": "O(1)"
+    }
+  ]
+}
