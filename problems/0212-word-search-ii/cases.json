@@ -1,0 +1,15 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[["o","a","a","n"],["e","t","a","e"],["i","h","k","r"],["i","f","l","v"]], ["oath", "pea", "eat", "rain"]], "expected": ["eat", "oath"]},
+    {"name": "example 2, a cell cannot be reused", "args": [[["a","b"],["c","d"]], ["abcb"]], "expected": []},
+    {"name": "one cell", "args": [[["a"]], ["a", "b", "aa"]], "expected": ["a"]},
+    {"name": "a word and its prefix are both found", "args": [[["a","b","c"]], ["ab", "abc", "a", "bc", "cb"]], "expected": ["ab", "abc", "a", "bc", "cb"]},
+    {"name": "a word found along two paths is listed once", "args": [[["a","a"],["a","a"]], ["aa", "aaa", "aaaa", "aaaaa"]], "expected": ["aa", "aaa", "aaaa"]},
+    {"name": "no word present", "args": [[["x","y"],["z","w"]], ["ab", "cd"]], "expected": []},
+    {"name": "words sharing a long prefix", "args": [[["o","a","t","h"],["s","x","x","s"]], ["oath", "oaths", "oat", "oa", "oatx"]], "expected": ["oath", "oaths", "oat", "oa", "oatx"]},
+    {"name": "path must turn", "args": [[["a","b"],["d","c"]], ["abcd", "adcb", "acbd"]], "expected": ["abcd", "adcb"]},
+    {"name": "diagonal is not adjacent", "args": [[["a","x"],["x","b"]], ["ab"]], "expected": []},
+    {"name": "many words on a board of one letter", "args": [[["a","a","a"],["a","a","a"],["a","a","a"]], ["a", "aa", "aaaaaaaaa", "aaaaaaaaaa", "ab"]], "expected": ["a", "aa", "aaaaaaaaa"]}
+  ]
+}

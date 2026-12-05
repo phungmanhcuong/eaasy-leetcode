@@ -1,0 +1,54 @@
+{
+  "id": 214,
+  "slug": "shortest-palindrome",
+  "title": "Shortest Palindrome",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "rolling-hash",
+    "string-matching",
+    "hash-function",
+    "manacher",
+    "z-algorithm",
+    "knuth-morris-pratt-algorithm"
+  ],
+  "patterns": [
+    "kmp",
+    "palindrome-prefix",
+    "string-matching",
+    "manacher"
+  ],
+  "signature": {
+    "name": "shortestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kmp_prefix",
+      "name": "KMP failure table on s + '#' + reverse(s)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_pointer_recursion",
+      "name": "Shrink the candidate prefix with a two-pointer scan",
+      "time": "O(n^2) worst case",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "Try each prefix length from the longest",
+      "time": "O(n^2)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

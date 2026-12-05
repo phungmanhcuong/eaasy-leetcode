@@ -1,0 +1,68 @@
+{
+  "id": 211,
+  "slug": "design-add-and-search-words-data-structure",
+  "title": "Design Add and Search Words Data Structure",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "depth-first-search",
+    "design",
+    "trie"
+  ],
+  "patterns": [
+    "trie",
+    "design",
+    "dfs-on-trie",
+    "wildcard-matching"
+  ],
+  "signature": {
+    "classname": "WordDictionary",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "word"
+          }
+        ],
+        "name": "addWord",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "word"
+          }
+        ],
+        "name": "search",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "trie_dfs",
+      "name": "Trie; a dot branches into every child",
+      "time": "O(L) to add; search O(L) without dots, O(26^d * L) with d dots",
+      "space": "O(total characters)"
+    },
+    {
+      "file": "by_length",
+      "name": "Words grouped by length, compared one by one",
+      "time": "O(1) to add; search O(n_L * L)",
+      "space": "O(total characters)"
+    }
+  ]
+}

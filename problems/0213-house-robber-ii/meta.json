@@ -1,0 +1,43 @@
+{
+  "id": 213,
+  "slug": "house-robber-ii",
+  "title": "House Robber II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp",
+    "take-or-skip",
+    "circular-array",
+    "case-split"
+  ],
+  "signature": {
+    "name": "rob",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "two_linear_runs",
+      "name": "Solve the row twice: without the first house, without the last",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "dp_first_house_flag",
+      "name": "One DP carrying whether the first house was robbed",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

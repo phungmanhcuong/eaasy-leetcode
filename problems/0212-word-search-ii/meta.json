@@ -1,0 +1,43 @@
+{
+  "id": 212,
+  "slug": "word-search-ii",
+  "title": "Word Search II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "string",
+    "backtracking",
+    "trie",
+    "matrix"
+  ],
+  "patterns": [
+    "trie",
+    "backtracking",
+    "grid-dfs",
+    "pruning"
+  ],
+  "signature": {
+    "name": "findWords",
+    "params": [
+      {
+        "name": "board",
+        "type": "character[][]"
+      },
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trie_backtracking",
+      "name": "Walk the grid and a trie of the words together, pruning used branches",
+      "time": "O(m * n * 4 * 3^(L-1)) worst case",
+      "space": "O(total characters of the words)"
+    }
+  ]
+}

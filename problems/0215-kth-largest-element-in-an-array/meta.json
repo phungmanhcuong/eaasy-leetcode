@@ -1,0 +1,55 @@
+{
+  "id": 215,
+  "slug": "kth-largest-element-in-an-array",
+  "title": "Kth Largest Element in an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "sorting",
+    "heap-priority-queue",
+    "quickselect"
+  ],
+  "patterns": [
+    "quickselect",
+    "heap-top-k",
+    "partition",
+    "counting-sort"
+  ],
+  "signature": {
+    "name": "findKthLargest",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_heap_k",
+      "name": "Min-heap of the k largest seen so far",
+      "time": "O(n log k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "quickselect",
+      "name": "Quickselect with a random pivot and a three-way partition",
+      "time": "O(n) expected",
+      "space": "O(1) extra"
+    },
+    {
+      "file": "counting",
+      "name": "Count the values (the range is small)",
+      "time": "O(n + range)",
+      "space": "O(range)"
+    }
+  ]
+}

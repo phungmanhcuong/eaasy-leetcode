@@ -1,0 +1,41 @@
+{
+  "id": 217,
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting"
+  ],
+  "patterns": [
+    "hash-set-seen",
+    "sorting-neighbours"
+  ],
+  "signature": {
+    "name": "containsDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hash_set",
+      "name": "Hash set of the values seen",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sort_neighbours",
+      "name": "Sort, then compare neighbours",
+      "time": "O(n log n)",
+      "space": "O(1) to O(n) for the sort"
+    }
+  ]
+}

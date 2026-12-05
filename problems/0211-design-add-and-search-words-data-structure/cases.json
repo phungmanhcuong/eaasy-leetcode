@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["WordDictionary", "addWord", "addWord", "addWord", "search", "search", "search", "search"],
+     "args": [[], ["bad"], ["dad"], ["mad"], ["pad"], ["bad"], [".ad"], ["b.."]],
+     "expected": [null, null, null, null, false, true, true, true]},
+    {"name": "empty dictionary",
+     "ops": ["WordDictionary", "search", "search"],
+     "args": [[], ["a"], ["."]],
+     "expected": [null, false, false]},
+    {"name": "dots must match the length exactly",
+     "ops": ["WordDictionary", "addWord", "search", "search", "search", "search"],
+     "args": [[], ["abc"], [".."], ["..."], ["...."], ["ab."]],
+     "expected": [null, null, false, true, false, true]},
+    {"name": "a prefix of a word is not a word",
+     "ops": ["WordDictionary", "addWord", "search", "search", "search"],
+     "args": [[], ["apple"], ["app"], ["a.p"], ["appl."]],
+     "expected": [null, null, false, false, true]},
+    {"name": "dot followed by a letter that only some branches have",
+     "ops": ["WordDictionary", "addWord", "addWord", "addWord", "search", "search", "search", "search"],
+     "args": [[], ["at"], ["and"], ["an"], [".t"], [".n"], ["a.d"], ["..d."]],
+     "expected": [null, null, null, null, true, true, true, false]},
+    {"name": "wrong first branch must be abandoned",
+     "ops": ["WordDictionary", "addWord", "addWord", "search", "search"],
+     "args": [[], ["ax"], ["by"], [".y"], [".z"]],
+     "expected": [null, null, null, true, false]},
+    {"name": "same word added twice; all dots",
+     "ops": ["WordDictionary", "addWord", "addWord", "search", "search"],
+     "args": [[], ["zz"], ["zz"], [".."], ["z."]],
+     "expected": [null, null, null, true, true]}
+  ]
+}

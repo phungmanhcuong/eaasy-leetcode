@@ -1,0 +1,47 @@
+{
+  "id": 216,
+  "slug": "combination-sum-iii",
+  "title": "Combination Sum III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "combinations",
+    "pruning",
+    "bitmask-enumeration"
+  ],
+  "signature": {
+    "name": "combinationSum3",
+    "params": [
+      {
+        "name": "k",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Backtracking over digits in increasing order with two bounds",
+      "time": "O(C(9, k) * k)",
+      "space": "O(k)"
+    },
+    {
+      "file": "bitmask",
+      "name": "Try all 512 subsets of the digits 1-9",
+      "time": "O(2^9 * 9)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

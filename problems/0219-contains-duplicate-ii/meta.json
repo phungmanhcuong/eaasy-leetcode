@@ -1,0 +1,46 @@
+{
+  "id": 219,
+  "slug": "contains-duplicate-ii",
+  "title": "Contains Duplicate II",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "hash-map-last-seen",
+    "sliding-window-fixed",
+    "hash-set-seen"
+  ],
+  "signature": {
+    "name": "containsNearbyDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_index_map",
+      "name": "Map from each value to its latest index",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "sliding_set",
+      "name": "A set holding the last k values",
+      "time": "O(n)",
+      "space": "O(min(n, k))"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-186 problems solved.
+195 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -192,3 +192,12 @@
 | 208 | [Implement Trie (Prefix Tree)](../problems/0208-implement-trie-prefix-tree/README.md) | Medium | Nodes with an array of 26 children; Nodes with a map of children | local tests only |
 | 209 | [Minimum Size Subarray Sum](../problems/0209-minimum-size-subarray-sum/README.md) | Medium | Sliding window: shrink while the sum is large enough; Prefix sums and a binary search per start | local tests only |
 | 210 | [Course Schedule II](../problems/0210-course-schedule-ii/README.md) | Medium | Kahn's algorithm: the order in which courses become takeable; Depth-first search: reverse of the finishing order | local tests only |
+| 211 | [Design Add and Search Words Data Structure](../problems/0211-design-add-and-search-words-data-structure/README.md) | Medium | Trie; a dot branches into every child; Words grouped by length, compared one by one | local tests only |
+| 212 | [Word Search II](../problems/0212-word-search-ii/README.md) | Hard | Walk the grid and a trie of the words together, pruning used branches | local tests only |
+| 213 | [House Robber II](../problems/0213-house-robber-ii/README.md) | Medium | Solve the row twice: without the first house, without the last; One DP carrying whether the first house was robbed | local tests only |
+| 214 | [Shortest Palindrome](../problems/0214-shortest-palindrome/README.md) | Hard | KMP failure table on s + '#' + reverse(s); Shrink the candidate prefix with a two-pointer scan; Try each prefix length from the longest | local tests only |
+| 215 | [Kth Largest Element in an Array](../problems/0215-kth-largest-element-in-an-array/README.md) | Medium | Min-heap of the k largest seen so far; Quickselect with a random pivot and a three-way partition; Count the values (the range is small) | local tests only |
+| 216 | [Combination Sum III](../problems/0216-combination-sum-iii/README.md) | Medium | Backtracking over digits in increasing order with two bounds; Try all 512 subsets of the digits 1-9 | local tests only |
+| 217 | [Contains Duplicate](../problems/0217-contains-duplicate/README.md) | Easy | Hash set of the values seen; Sort, then compare neighbours | local tests only |
+| 219 | [Contains Duplicate II](../problems/0219-contains-duplicate-ii/README.md) | Easy | Map from each value to its latest index; A set holding the last k values | local tests only |
+| 220 | [Contains Duplicate III](../problems/0220-contains-duplicate-iii/README.md) | Hard | Sliding window of buckets of width valueDiff + 1; Sliding window kept in sorted order, binary search for a near value | local tests only |

@@ -1,0 +1,53 @@
+{
+  "id": 220,
+  "slug": "contains-duplicate-iii",
+  "title": "Contains Duplicate III",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "sliding-window",
+    "sorting",
+    "bucket-sort",
+    "ordered-set"
+  ],
+  "patterns": [
+    "sliding-window-fixed",
+    "bucket-sort",
+    "ordered-set",
+    "pigeonhole-principle"
+  ],
+  "signature": {
+    "name": "containsNearbyAlmostDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "indexDiff",
+        "type": "integer"
+      },
+      {
+        "name": "valueDiff",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "buckets",
+      "name": "Sliding window of buckets of width valueDiff + 1",
+      "time": "O(n)",
+      "space": "O(min(n, indexDiff))"
+    },
+    {
+      "file": "ordered_window",
+      "name": "Sliding window kept in sorted order, binary search for a near value",
+      "time": "O(n log k) with a balanced tree; O(n * k) worst case with a sorted list",
+      "space": "O(min(n, indexDiff))"
+    }
+  ]
+}
