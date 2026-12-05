@@ -1,0 +1,44 @@
+{
+  "id": 224,
+  "slug": "basic-calculator",
+  "title": "Basic Calculator",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "stack",
+    "recursion"
+  ],
+  "patterns": [
+    "stack",
+    "expression-evaluation",
+    "sign-propagation",
+    "recursive-descent"
+  ],
+  "signature": {
+    "name": "calculate",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_signs",
+      "name": "One pass with a running sum and a stack for each open parenthesis",
+      "time": "O(n)",
+      "space": "O(nesting depth)"
+    },
+    {
+      "file": "recursive_descent",
+      "name": "Recursive descent: an expression is terms; a term is a number or a parenthesised expression",
+      "time": "O(n)",
+      "space": "O(nesting depth)"
+    }
+  ]
+}

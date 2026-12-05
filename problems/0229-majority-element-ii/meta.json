@@ -1,0 +1,44 @@
+{
+  "id": 229,
+  "slug": "majority-element-ii",
+  "title": "Majority Element II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "counting",
+    "boyer-moore-majority-vote-algorithm"
+  ],
+  "patterns": [
+    "boyer-moore-voting",
+    "majority",
+    "hash-map-counts"
+  ],
+  "signature": {
+    "name": "majorityElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_candidates",
+      "name": "Boyer-Moore voting with two candidates, then a verifying pass",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "hash_map",
+      "name": "Count with a hash map",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

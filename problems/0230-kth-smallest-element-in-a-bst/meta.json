@@ -1,0 +1,48 @@
+{
+  "id": 230,
+  "slug": "kth-smallest-element-in-a-bst",
+  "title": "Kth Smallest Element in a BST",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-search-tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "inorder-with-previous",
+    "tree-traversal",
+    "explicit-stack",
+    "bst-invariant"
+  ],
+  "signature": {
+    "name": "kthSmallest",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inorder_stack",
+      "name": "Inorder walk with a stack, stopping at the k-th node",
+      "time": "O(h + k)",
+      "space": "O(h)"
+    },
+    {
+      "file": "count_left",
+      "name": "Count the nodes of the left subtree to decide which way to go",
+      "time": "O(n) per level in the worst case",
+      "space": "O(h) stack"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 227,
+  "slug": "basic-calculator-ii",
+  "title": "Basic Calculator II",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack",
+    "expression-evaluation",
+    "operator-precedence",
+    "last-term-trick"
+  ],
+  "signature": {
+    "name": "calculate",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "last_term",
+      "name": "One pass keeping the last term, no stack",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "stack_of_terms",
+      "name": "Stack of terms: * and / combine with the top",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

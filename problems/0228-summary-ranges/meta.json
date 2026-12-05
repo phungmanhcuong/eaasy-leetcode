@@ -1,0 +1,33 @@
+{
+  "id": 228,
+  "slug": "summary-ranges",
+  "title": "Summary Ranges",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "group-consecutive",
+    "two-index-run-scan"
+  ],
+  "signature": {
+    "name": "summaryRanges",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_scan",
+      "name": "Two-index scan over runs of consecutive numbers",
+      "time": "O(n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

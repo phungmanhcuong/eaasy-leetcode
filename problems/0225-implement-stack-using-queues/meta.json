@@ -1,0 +1,76 @@
+{
+  "id": 225,
+  "slug": "implement-stack-using-queues",
+  "title": "Implement Stack using Queues",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "design",
+    "queue"
+  ],
+  "patterns": [
+    "design",
+    "queue",
+    "stack-from-queues",
+    "rotation"
+  ],
+  "signature": {
+    "classname": "MyStack",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "x"
+          }
+        ],
+        "name": "push",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "integer"
+        },
+        "name": "pop"
+      },
+      {
+        "params": [],
+        "name": "top",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [],
+        "name": "empty",
+        "return": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "one_queue_rotate",
+      "name": "One queue: after each push, rotate the new element to the front",
+      "time": "push O(n), others O(1)",
+      "space": "O(n)"
+    },
+    {
+      "file": "two_queues",
+      "name": "Two queues: push is O(1), pop moves all but the last element across",
+      "time": "push O(1), pop and top O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 222,
+  "slug": "count-complete-tree-nodes",
+  "title": "Count Complete Tree Nodes",
+  "difficulty": "Medium",
+  "topics": [
+    "binary-search",
+    "bit-manipulation",
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "complete-binary-tree",
+    "binary-search-on-tree",
+    "tree-height"
+  ],
+  "signature": {
+    "name": "countNodes",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_heights",
+      "name": "Compare the heights of the two subtrees: one of them is perfect",
+      "time": "O(log^2 n)",
+      "space": "O(log n) stack"
+    },
+    {
+      "file": "binary_search_last_level",
+      "name": "Binary search for the last node on the bottom level",
+      "time": "O(log^2 n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_all",
+      "name": "Visit every node",
+      "time": "O(n)",
+      "space": "O(log n) stack"
+    }
+  ]
+}

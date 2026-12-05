@@ -1,0 +1,42 @@
+{
+  "id": 221,
+  "slug": "maximal-square",
+  "title": "Maximal Square",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp",
+    "square-ending-here",
+    "rolling-array"
+  ],
+  "signature": {
+    "name": "maximalSquare",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "character[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp",
+      "name": "Side of the largest square ending at each cell",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "prefix_sums_binary_search",
+      "name": "Prefix sums: test a square in O(1), binary search the side",
+      "time": "O(m * n * log(min(m, n)))",
+      "space": "O(m * n)"
+    }
+  ]
+}

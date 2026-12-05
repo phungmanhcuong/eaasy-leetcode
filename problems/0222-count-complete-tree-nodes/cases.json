@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[1, 2, 3, 4, 5, 6]], "expected": 6},
+    {"name": "example 2, empty tree", "args": [[]], "expected": 0},
+    {"name": "example 3, one node", "args": [[1]], "expected": 1},
+    {"name": "two nodes", "args": [[1, 2]], "expected": 2},
+    {"name": "perfect tree of three", "args": [[1, 2, 3]], "expected": 3},
+    {"name": "four nodes: last level has one", "args": [[1, 2, 3, 4]], "expected": 4},
+    {"name": "five nodes", "args": [[1, 2, 3, 4, 5]], "expected": 5},
+    {"name": "perfect tree of seven", "args": [[1, 2, 3, 4, 5, 6, 7]], "expected": 7},
+    {"name": "eight nodes", "args": [[1, 2, 3, 4, 5, 6, 7, 8]], "expected": 8},
+    {"name": "eleven nodes: last level ends in the left half", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]], "expected": 11},
+    {"name": "twelve nodes: last level ends exactly at the middle", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "expected": 12},
+    {"name": "thirteen nodes: last level ends in the right half", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]], "expected": 13},
+    {"name": "fifteen nodes, perfect", "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]], "expected": 15}
+  ]
+}

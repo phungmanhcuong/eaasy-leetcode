@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["1 + 1"], "expected": 2},
+    {"name": "example 2", "args": [" 2-1 + 2 "], "expected": 3},
+    {"name": "example 3", "args": ["(1+(4+5+2)-3)+(6+8)"], "expected": 23},
+    {"name": "single number", "args": ["42"], "expected": 42},
+    {"name": "unary minus at the start", "args": ["-2+ 1"], "expected": -1},
+    {"name": "unary minus after an open parenthesis", "args": ["1-(-2)"], "expected": 3},
+    {"name": "minus in front of a group flips every sign inside", "args": ["1-(2-3)"], "expected": 2},
+    {"name": "nested minus groups", "args": ["1-(2-(3-(4-5)))"], "expected": 3},
+    {"name": "multi-digit numbers", "args": ["100-(20+30)"], "expected": 50},
+    {"name": "redundant parentheses", "args": ["((7))"], "expected": 7},
+    {"name": "minus in front of a parenthesis at the start", "args": ["-(3+4)"], "expected": -7},
+    {"name": "spaces everywhere", "args": ["  ( 5 - 2 )  -  ( 1 + 1 )  "], "expected": 1},
+    {"name": "largest int", "args": ["2147483647"], "expected": 2147483647},
+    {"name": "negative result", "args": ["1-11"], "expected": -10},
+    {"name": "group at the end", "args": ["2-(5-6)"], "expected": 3}
+  ]
+}

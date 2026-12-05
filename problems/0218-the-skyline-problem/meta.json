@@ -1,0 +1,50 @@
+{
+  "id": 218,
+  "slug": "the-skyline-problem",
+  "title": "The Skyline Problem",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "divide-and-conquer",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sweep-line",
+    "sorting",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "line-sweep",
+    "max-heap-lazy-deletion",
+    "divide-and-conquer",
+    "events"
+  ],
+  "signature": {
+    "name": "getSkyline",
+    "params": [
+      {
+        "name": "buildings",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "colsize": 2,
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "sweep_heap",
+      "name": "Sweep over building edges with a max-heap of live buildings",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "divide_conquer",
+      "name": "Divide and conquer: merge two skylines like sorted lists",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

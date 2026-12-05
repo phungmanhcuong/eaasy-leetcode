@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["3+2*2"], "expected": 7},
+    {"name": "example 2", "args": [" 3/2 "], "expected": 1},
+    {"name": "example 3", "args": [" 3+5 / 2 "], "expected": 5},
+    {"name": "single number", "args": ["42"], "expected": 42},
+    {"name": "left to right for equal precedence", "args": ["8/2*3"], "expected": 12},
+    {"name": "subtraction is not associative", "args": ["10-2-3"], "expected": 5},
+    {"name": "division truncates towards zero for a negative term", "args": ["1-7/2"], "expected": -2},
+    {"name": "chain of multiplications", "args": ["2*3*4"], "expected": 24},
+    {"name": "mixed", "args": ["14-3/2"], "expected": 13},
+    {"name": "multi-digit numbers and spaces", "args": [" 100 * 2 + 12 / 5 "], "expected": 202},
+    {"name": "multiplication after subtraction", "args": ["1-2*3"], "expected": -5},
+    {"name": "division of a product", "args": ["2*3/4"], "expected": 1},
+    {"name": "zero operands", "args": ["0*5+0/3"], "expected": 0},
+    {"name": "largest int", "args": ["2147483647"], "expected": 2147483647},
+    {"name": "long mixed expression", "args": ["1+2*5/3+6/4*2"], "expected": 6}
+  ]
+}

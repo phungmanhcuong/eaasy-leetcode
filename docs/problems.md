@@ -2,7 +2,7 @@
 
 # Problems by number
 
-195 problems solved.
+206 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -199,5 +199,16 @@
 | 215 | [Kth Largest Element in an Array](../problems/0215-kth-largest-element-in-an-array/README.md) | Medium | Min-heap of the k largest seen so far; Quickselect with a random pivot and a three-way partition; Count the values (the range is small) | local tests only |
 | 216 | [Combination Sum III](../problems/0216-combination-sum-iii/README.md) | Medium | Backtracking over digits in increasing order with two bounds; Try all 512 subsets of the digits 1-9 | local tests only |
 | 217 | [Contains Duplicate](../problems/0217-contains-duplicate/README.md) | Easy | Hash set of the values seen; Sort, then compare neighbours | local tests only |
+| 218 | [The Skyline Problem](../problems/0218-the-skyline-problem/README.md) | Hard | Sweep over building edges with a max-heap of live buildings; Divide and conquer: merge two skylines like sorted lists | local tests only |
 | 219 | [Contains Duplicate II](../problems/0219-contains-duplicate-ii/README.md) | Easy | Map from each value to its latest index; A set holding the last k values | local tests only |
 | 220 | [Contains Duplicate III](../problems/0220-contains-duplicate-iii/README.md) | Hard | Sliding window of buckets of width valueDiff + 1; Sliding window kept in sorted order, binary search for a near value | local tests only |
+| 221 | [Maximal Square](../problems/0221-maximal-square/README.md) | Medium | Side of the largest square ending at each cell; Prefix sums: test a square in O(1), binary search the side | local tests only |
+| 222 | [Count Complete Tree Nodes](../problems/0222-count-complete-tree-nodes/README.md) | Medium | Compare the heights of the two subtrees: one of them is perfect; Binary search for the last node on the bottom level; Visit every node | local tests only |
+| 223 | [Rectangle Area](../problems/0223-rectangle-area/README.md) | Medium | Area A + area B - overlap, with the overlap from two 1-D intervals | local tests only |
+| 224 | [Basic Calculator](../problems/0224-basic-calculator/README.md) | Hard | One pass with a running sum and a stack for each open parenthesis; Recursive descent: an expression is terms; a term is a number or a parenthesised expression | local tests only |
+| 225 | [Implement Stack using Queues](../problems/0225-implement-stack-using-queues/README.md) | Easy | One queue: after each push, rotate the new element to the front; Two queues: push is O(1), pop moves all but the last element across | local tests only |
+| 226 | [Invert Binary Tree](../problems/0226-invert-binary-tree/README.md) | Easy | Recursion: swap the children, invert both subtrees; Loop with a queue: swap the children of every node | local tests only |
+| 227 | [Basic Calculator II](../problems/0227-basic-calculator-ii/README.md) | Medium | One pass keeping the last term, no stack; Stack of terms: * and / combine with the top | local tests only |
+| 228 | [Summary Ranges](../problems/0228-summary-ranges/README.md) | Easy | Two-index scan over runs of consecutive numbers | local tests only |
+| 229 | [Majority Element II](../problems/0229-majority-element-ii/README.md) | Medium | Boyer-Moore voting with two candidates, then a verifying pass; Count with a hash map | local tests only |
+| 230 | [Kth Smallest Element in a BST](../problems/0230-kth-smallest-element-in-a-bst/README.md) | Medium | Inorder walk with a stack, stopping at the k-th node; Count the nodes of the left subtree to decide which way to go | local tests only |

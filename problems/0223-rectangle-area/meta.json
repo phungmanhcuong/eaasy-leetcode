@@ -1,0 +1,63 @@
+{
+  "id": 223,
+  "slug": "rectangle-area",
+  "title": "Rectangle Area",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "geometry"
+  ],
+  "patterns": [
+    "geometry",
+    "interval-overlap",
+    "inclusion-exclusion"
+  ],
+  "signature": {
+    "name": "computeArea",
+    "params": [
+      {
+        "name": "ax1",
+        "type": "integer"
+      },
+      {
+        "name": "ay1",
+        "type": "integer"
+      },
+      {
+        "name": "ax2",
+        "type": "integer"
+      },
+      {
+        "name": "ay2",
+        "type": "integer"
+      },
+      {
+        "name": "bx1",
+        "type": "integer"
+      },
+      {
+        "name": "by1",
+        "type": "integer"
+      },
+      {
+        "name": "bx2",
+        "type": "integer"
+      },
+      {
+        "name": "by2",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "inclusion_exclusion",
+      "name": "Area A + area B - overlap, with the overlap from two 1-D intervals",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[["1","0","1","0","0"],["1","0","1","1","1"],["1","1","1","1","1"],["1","0","0","1","0"]]], "expected": 4},
+    {"name": "example 2", "args": [[["0","1"],["1","0"]]], "expected": 1},
+    {"name": "example 3, a single 0", "args": [[["0"]]], "expected": 0},
+    {"name": "a single 1", "args": [[["1"]]], "expected": 1},
+    {"name": "all ones, square grid", "args": [[["1","1","1"],["1","1","1"],["1","1","1"]]], "expected": 9},
+    {"name": "all ones, wide grid", "args": [[["1","1","1","1"],["1","1","1","1"]]], "expected": 4},
+    {"name": "all zeros", "args": [[["0","0"],["0","0"]]], "expected": 0},
+    {"name": "one row", "args": [[["1","1","1","1"]]], "expected": 1},
+    {"name": "one column", "args": [[["1"],["1"],["1"]]], "expected": 1},
+    {"name": "a hole in the middle", "args": [[["1","1","1"],["1","0","1"],["1","1","1"]]], "expected": 1},
+    {"name": "square in a corner", "args": [[["0","0","0","0"],["0","1","1","1"],["0","1","1","1"],["0","1","1","1"]]], "expected": 9},
+    {"name": "an L shape is not a square", "args": [[["1","1","0"],["1","1","0"],["1","1","1"]]], "expected": 4},
+    {"name": "a zero blocks the top, a 2 x 2 square fits below it", "args": [[["1","1","1"],["1","0","1"],["1","1","1"],["1","1","1"]]], "expected": 4}
+  ]
+}
