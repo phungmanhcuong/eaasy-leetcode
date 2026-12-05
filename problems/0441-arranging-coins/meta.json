@@ -1,0 +1,41 @@
+{
+  "id": 441,
+  "slug": "arranging-coins",
+  "title": "Arranging Coins",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-answer",
+    "triangular-numbers",
+    "math-formula"
+  ],
+  "signature": {
+    "name": "arrangeCoins",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "binary_search",
+      "name": "Binary search for the largest k with k(k+1)/2 <= n",
+      "time": "O(log n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "quadratic_formula",
+      "name": "Solve k(k+1)/2 <= n with the quadratic formula and correct by integer checks",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

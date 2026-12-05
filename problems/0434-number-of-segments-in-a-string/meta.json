@@ -1,0 +1,40 @@
+{
+  "id": 434,
+  "slug": "number-of-segments-in-a-string",
+  "title": "Number of Segments in a String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "count-starts-of-runs",
+    "string-scan",
+    "tokenizing"
+  ],
+  "signature": {
+    "name": "countSegments",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_starts",
+      "name": "Count the positions where a segment starts",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "split",
+      "name": "Split on whitespace and count the pieces",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

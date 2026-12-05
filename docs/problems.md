@@ -2,7 +2,7 @@
 
 # Problems by number
 
-333 problems solved.
+343 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -339,3 +339,13 @@
 | 421 | [Maximum XOR of Two Numbers in an Array](../problems/0421-maximum-xor-of-two-numbers-in-an-array/README.md) | Medium | Decide the answer bit by bit from the top, testing each candidate with a set of prefixes; Binary trie: for each number walk towards the opposite bits | local tests only |
 | 423 | [Reconstruct Original Digits from English](../problems/0423-reconstruct-original-digits-from-english/README.md) | Medium | Count digits by letters that identify them, in an order that peels the words off | local tests only |
 | 424 | [Longest Repeating Character Replacement](../problems/0424-longest-repeating-character-replacement/README.md) | Medium | Sliding window: valid while length - (count of the most frequent letter) <= k; For each letter, the longest window with at most k other letters | local tests only |
+| 432 | [All O`one Data Structure](../problems/0432-all-oone-data-structure/README.md) | Hard | Doubly linked list of count buckets + map from key to its bucket; A plain counter; scan all keys for the maximum and minimum | local tests only |
+| 433 | [Minimum Genetic Mutation](../problems/0433-minimum-genetic-mutation/README.md) | Medium | BFS: change one character to each other letter and keep the genes that are in the bank; BFS: scan the bank for genes that differ in one position | local tests only |
+| 434 | [Number of Segments in a String](../problems/0434-number-of-segments-in-a-string/README.md) | Easy | Count the positions where a segment starts; Split on whitespace and count the pieces | local tests only |
+| 435 | [Non-overlapping Intervals](../problems/0435-non-overlapping-intervals/README.md) | Medium | Sort by end; keep every interval that starts after the last kept one ends; Sort by start; longest chain of non-overlapping intervals by DP | local tests only |
+| 436 | [Find Right Interval](../problems/0436-find-right-interval/README.md) | Medium | Sort the starts with their indices; lower bound of each end; For each interval scan all others for the smallest qualifying start | local tests only |
+| 437 | [Path Sum III](../problems/0437-path-sum-iii/README.md) | Medium | Prefix sums along the current root path, counted in a hash map; Start a downward search from every node | local tests only |
+| 438 | [Find All Anagrams in a String](../problems/0438-find-all-anagrams-in-a-string/README.md) | Medium | Fixed window with a balance per letter and a count of unbalanced letters; Fixed window, comparing the two count arrays at every position | local tests only |
+| 441 | [Arranging Coins](../problems/0441-arranging-coins/README.md) | Easy | Binary search for the largest k with k(k+1)/2 <= n; Solve k(k+1)/2 <= n with the quadratic formula and correct by integer checks | local tests only |
+| 442 | [Find All Duplicates in an Array](../problems/0442-find-all-duplicates-in-an-array/README.md) | Medium | Mark index value - 1 by negating; a value seen twice finds its mark; Put every value v at index v - 1; misplaced values are the duplicates | local tests only |
+| 443 | [String Compression](../problems/0443-string-compression/README.md) | Medium | Read each run, write the character and the digits of its length | local tests only |

@@ -1,0 +1,46 @@
+{
+  "id": 438,
+  "slug": "find-all-anagrams-in-a-string",
+  "title": "Find All Anagrams in a String",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "fixed-size-sliding-window",
+    "character-counts",
+    "anagram-as-multiset"
+  ],
+  "signature": {
+    "name": "findAnagrams",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "p",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_mismatch_counter",
+      "name": "Fixed window with a balance per letter and a count of unbalanced letters",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "window_compare_counts",
+      "name": "Fixed window, comparing the two count arrays at every position",
+      "time": "O(26 * n)",
+      "space": "O(1)"
+    }
+  ]
+}

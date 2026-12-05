@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["AllOne", "inc", "inc", "getMaxKey", "getMinKey", "inc", "getMaxKey", "getMinKey"],
+     "args": [[], ["hello"], ["hello"], [], [], ["leet"], [], []],
+     "expected": [null, null, null, "hello", "hello", null, "hello", "leet"]},
+    {"name": "empty structure",
+     "ops": ["AllOne", "getMaxKey", "getMinKey"],
+     "args": [[], [], []],
+     "expected": [null, "", ""]},
+    {"name": "decrements down to removal and to empty",
+     "ops": ["AllOne", "inc", "inc", "inc", "inc", "inc", "inc", "getMaxKey", "getMinKey", "dec", "dec", "getMaxKey", "dec", "getMinKey", "dec", "getMaxKey", "getMinKey", "dec", "dec", "getMaxKey", "getMinKey"],
+     "args": [[], ["a"], ["a"], ["a"], ["b"], ["b"], ["c"], [], [], ["a"], ["a"], [], ["c"], [], ["a"], [], [], ["b"], ["b"], [], []],
+     "expected": [null, null, null, null, null, null, null, "a", "c", null, null, "b", null, "a", null, "b", "b", null, null, "", ""]},
+    {"name": "a bucket inserted between two others",
+     "ops": ["AllOne", "inc", "inc", "inc", "inc", "inc", "getMaxKey", "getMinKey", "inc", "getMinKey", "inc", "inc", "inc", "getMaxKey", "getMinKey"],
+     "args": [[], ["a"], ["b"], ["b"], ["b"], ["a"], [], [], ["c"], [], ["c"], ["c"], ["c"], [], []],
+     "expected": [null, null, null, null, null, null, "b", "a", null, "c", null, null, null, "c", "a"]},
+    {"name": "one key up and down",
+     "ops": ["AllOne", "inc", "getMaxKey", "getMinKey", "inc", "dec", "getMaxKey", "dec", "getMaxKey", "getMinKey"],
+     "args": [[], ["x"], [], [], ["x"], ["x"], [], ["x"], [], []],
+     "expected": [null, null, "x", "x", null, null, "x", null, "", ""]},
+    {"name": "a key removed and added again",
+     "ops": ["AllOne", "inc", "inc", "inc", "dec", "getMinKey", "getMaxKey", "inc", "inc", "inc", "getMaxKey", "getMinKey"],
+     "args": [[], ["p"], ["q"], ["q"], ["p"], [], [], ["p"], ["p"], ["p"], [], []],
+     "expected": [null, null, null, null, null, "q", "q", null, null, null, "p", "q"]}
+  ]
+}

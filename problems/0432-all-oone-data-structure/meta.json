@@ -1,0 +1,83 @@
+{
+  "id": 432,
+  "slug": "all-oone-data-structure",
+  "title": "All O`one Data Structure",
+  "difficulty": "Hard",
+  "topics": [
+    "hash-table",
+    "linked-list",
+    "design",
+    "doubly-linked-list"
+  ],
+  "patterns": [
+    "hash-map-plus-linked-list",
+    "buckets-by-count",
+    "design",
+    "o1-operations"
+  ],
+  "signature": {
+    "classname": "AllOne",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "inc"
+      },
+      {
+        "params": [
+          {
+            "type": "string",
+            "name": "key"
+          }
+        ],
+        "return": {
+          "type": "void"
+        },
+        "name": "dec"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "string"
+        },
+        "name": "getMaxKey"
+      },
+      {
+        "params": [],
+        "return": {
+          "type": "string"
+        },
+        "name": "getMinKey"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "bucket_list",
+      "name": "Doubly linked list of count buckets + map from key to its bucket",
+      "time": "O(1) per operation",
+      "space": "O(n)"
+    },
+    {
+      "file": "counter_scan",
+      "name": "A plain counter; scan all keys for the maximum and minimum",
+      "time": "inc/dec O(1), getMaxKey/getMinKey O(n)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

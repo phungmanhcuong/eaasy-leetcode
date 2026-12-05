@@ -1,0 +1,39 @@
+{
+  "id": 443,
+  "slug": "string-compression",
+  "title": "String Compression",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "two-pointers-read-write",
+    "run-length-encoding",
+    "in-place-compaction"
+  ],
+  "signature": {
+    "name": "compress",
+    "params": [
+      {
+        "name": "chars",
+        "type": "character[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "output": {
+      "paramindex": 0,
+      "size": "ret"
+    }
+  },
+  "approaches": [
+    {
+      "file": "read_write_runs",
+      "name": "Read each run, write the character and the digits of its length",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

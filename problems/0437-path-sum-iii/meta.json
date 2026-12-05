@@ -1,0 +1,46 @@
+{
+  "id": 437,
+  "slug": "path-sum-iii",
+  "title": "Path Sum III",
+  "difficulty": "Medium",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "binary-tree"
+  ],
+  "patterns": [
+    "prefix-sum-on-a-tree-path",
+    "hash-map-of-prefix-counts",
+    "dfs-with-backtracking"
+  ],
+  "signature": {
+    "name": "pathSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "targetSum",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prefix_sums_on_path",
+      "name": "Prefix sums along the current root path, counted in a hash map",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "start_from_every_node",
+      "name": "Start a downward search from every node",
+      "time": "O(n^2) worst case",
+      "space": "O(h)"
+    }
+  ]
+}

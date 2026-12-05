@@ -1,0 +1,15 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [[4, 3, 2, 7, 8, 2, 3, 1]], "expected": [2, 3]},
+    {"name": "example 2", "args": [[1, 1, 2]], "expected": [1]},
+    {"name": "example 3, one element", "args": [[1]], "expected": []},
+    {"name": "two equal elements", "args": [[2, 2]], "expected": [2]},
+    {"name": "no duplicates", "args": [[1, 2, 3]], "expected": []},
+    {"name": "two pairs", "args": [[3, 3, 1, 1]], "expected": [3, 1]},
+    {"name": "every value twice", "args": [[1, 2, 3, 3, 2, 1]], "expected": [1, 2, 3]},
+    {"name": "the largest value twice", "args": [[5, 4, 5, 1, 2]], "expected": [5]},
+    {"name": "duplicates next to each other", "args": [[1, 2, 2, 4]], "expected": [2]},
+    {"name": "a permutation", "args": [[3, 1, 4, 2, 5]], "expected": []}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 433,
+  "slug": "minimum-genetic-mutation",
+  "title": "Minimum Genetic Mutation",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "breadth-first-search",
+    "bidirectional-search"
+  ],
+  "patterns": [
+    "bfs-shortest-path",
+    "implicit-graph",
+    "word-ladder"
+  ],
+  "signature": {
+    "name": "minMutation",
+    "params": [
+      {
+        "name": "startGene",
+        "type": "string"
+      },
+      {
+        "name": "endGene",
+        "type": "string"
+      },
+      {
+        "name": "bank",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_generate",
+      "name": "BFS: change one character to each other letter and keep the genes that are in the bank",
+      "time": "O(B * L * 4)",
+      "space": "O(B)"
+    },
+    {
+      "file": "bfs_scan_bank",
+      "name": "BFS: scan the bank for genes that differ in one position",
+      "time": "O(B^2 * L)",
+      "space": "O(B)"
+    }
+  ]
+}

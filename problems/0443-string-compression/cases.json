@@ -1,0 +1,14 @@
+{
+  "result": "prefix:0",
+  "cases": [
+    {"name": "example 1", "args": [["a", "a", "b", "b", "c", "c", "c"]], "expected": {"k": 6, "items": ["a", "2", "b", "2", "c", "3"]}},
+    {"name": "example 2, a single character gets no count", "args": [["a"]], "expected": {"k": 1, "items": ["a"]}},
+    {"name": "example 3, a count with two digits", "args": [["a", "b", "b", "b", "b", "b", "b", "b", "b", "b", "b", "b", "b"]], "expected": {"k": 4, "items": ["a", "b", "1", "2"]}},
+    {"name": "the same letter in two separate runs", "args": [["a", "a", "a", "b", "b", "a", "a"]], "expected": {"k": 6, "items": ["a", "3", "b", "2", "a", "2"]}},
+    {"name": "no run longer than 1", "args": [["a", "b", "c"]], "expected": {"k": 3, "items": ["a", "b", "c"]}},
+    {"name": "ten equal characters", "args": [["a", "a", "a", "a", "a", "a", "a", "a", "a", "a"]], "expected": {"k": 3, "items": ["a", "1", "0"]}},
+    {"name": "a run of two", "args": [["z", "z"]], "expected": {"k": 2, "items": ["z", "2"]}},
+    {"name": "digits and symbols as characters", "args": [["1", "1", "$", "$", "$"]], "expected": {"k": 4, "items": ["1", "2", "$", "3"]}},
+    {"name": "single characters around a run", "args": [["x", "y", "y", "z"]], "expected": {"k": 4, "items": ["x", "y", "2", "z"]}}
+  ]
+}

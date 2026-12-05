@@ -1,0 +1,43 @@
+{
+  "id": 436,
+  "slug": "find-right-interval",
+  "title": "Find Right Interval",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-boundaries",
+    "sort-with-original-indices",
+    "lower-bound"
+  ],
+  "signature": {
+    "name": "findRightInterval",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_starts_binary_search",
+      "name": "Sort the starts with their indices; lower bound of each end",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "brute_force",
+      "name": "For each interval scan all others for the smallest qualifying start",
+      "time": "O(n^2)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

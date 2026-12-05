@@ -1,0 +1,44 @@
+{
+  "id": 435,
+  "slug": "non-overlapping-intervals",
+  "title": "Non-overlapping Intervals",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "interval-scheduling",
+    "greedy-earliest-end",
+    "sort-by-end"
+  ],
+  "signature": {
+    "name": "eraseOverlapIntervals",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "greedy_earliest_end",
+      "name": "Sort by end; keep every interval that starts after the last kept one ends",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "dp_longest_chain",
+      "name": "Sort by start; longest chain of non-overlapping intervals by DP",
+      "time": "O(n^2)",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

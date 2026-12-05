@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["Hello, my name is John"], "expected": 5},
+    {"name": "example 2", "args": ["Hello"], "expected": 1},
+    {"name": "empty string", "args": [""], "expected": 0},
+    {"name": "spaces only", "args": ["   "], "expected": 0},
+    {"name": "leading space", "args": [" a"], "expected": 1},
+    {"name": "trailing space", "args": ["a "], "expected": 1},
+    {"name": "several spaces between", "args": ["a  b"], "expected": 2},
+    {"name": "punctuation is part of a segment", "args": ["love live! mu'sic forever"], "expected": 4},
+    {"name": "commas as segments", "args": [", , , ,        a, eaefa"], "expected": 6},
+    {"name": "spaces on both sides", "args": ["  one two  "], "expected": 2},
+    {"name": "one character", "args": ["x"], "expected": 1}
+  ]
+}

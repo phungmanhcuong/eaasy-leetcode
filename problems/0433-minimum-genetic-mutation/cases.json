@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["AACCGGTT", "AACCGGTA", ["AACCGGTA"]], "expected": 1},
+    {"name": "example 2", "args": ["AACCGGTT", "AAACGGTA", ["AACCGGTA", "AACCGCTA", "AAACGGTA"]], "expected": 2},
+    {"name": "three steps", "args": ["AAAAACCC", "AACCCCCC", ["AAAACCCC", "AAACCCCC", "AACCCCCC"]], "expected": 3},
+    {"name": "the end gene is not in the bank", "args": ["AACCGGTT", "AACCGGTA", ["AACCGGTC"]], "expected": -1},
+    {"name": "empty bank", "args": ["AACCGGTT", "AACCGGTA", []], "expected": -1},
+    {"name": "end in the bank, no path of single mutations", "args": ["AAAAAAAA", "CCCCCCCC", ["AAAAAAAC", "CCCCCCCC"]], "expected": -1},
+    {"name": "a shorter route exists besides a longer one", "args": ["AAAAAAAA", "AAAAAACC", ["AAAAAAAC", "AAAAAACC", "AAAAAAGA", "AAAAAAGC"]], "expected": 2},
+    {"name": "the start gene is also in the bank", "args": ["AACCGGTT", "AACCGGTA", ["AACCGGTT", "AACCGGTA"]], "expected": 1},
+    {"name": "a detour through another letter is needed", "args": ["AAAAAAAA", "AAAAAAAT", ["AAAAAAAG", "AAAAAAAT"]], "expected": 1},
+    {"name": "four steps", "args": ["AAAAAAAA", "CCCCAAAA", ["CAAAAAAA", "CCAAAAAA", "CCCAAAAA", "CCCCAAAA"]], "expected": 4}
+  ]
+}
