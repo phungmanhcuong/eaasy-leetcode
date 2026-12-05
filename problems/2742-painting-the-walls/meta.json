@@ -1,0 +1,37 @@
+{
+  "id": 2742,
+  "slug": "painting-the-walls",
+  "title": "Painting the Walls",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "knapsack-covering"
+  ],
+  "signature": {
+    "name": "paintWalls",
+    "params": [
+      {
+        "name": "cost",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "time"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cover_knapsack",
+      "name": "While the paid painter works on wall i for time[i], the free painter can paint time[i] other walls; so paying for wall i covers time[i] + 1 walls; find the cheapest set of paid walls covering at least n walls (a 0/1 knapsack on 'walls covered', capped at n)",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

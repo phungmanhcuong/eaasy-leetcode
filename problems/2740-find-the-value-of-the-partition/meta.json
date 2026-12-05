@@ -1,0 +1,33 @@
+{
+  "id": 2740,
+  "slug": "find-the-value-of-the-partition",
+  "title": "Find the Value of the Partition",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-neighbours"
+  ],
+  "signature": {
+    "name": "findValueOfPartition",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closest_neighbours",
+      "name": "The best split puts everything up to some value in one part and the rest in the other; after sorting, the value is the smallest gap between neighbours",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

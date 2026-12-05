@@ -1,0 +1,33 @@
+{
+  "id": 2733,
+  "slug": "neither-minimum-nor-maximum",
+  "title": "Neither Minimum nor Maximum",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "three-is-enough"
+  ],
+  "signature": {
+    "name": "findNonMinOrMax",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "middle_of_three",
+      "name": "Numbers are different, so among any three numbers the middle one is neither the minimum nor the maximum of the whole array; with fewer than three there is none",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

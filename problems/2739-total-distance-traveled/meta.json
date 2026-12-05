@@ -1,0 +1,37 @@
+{
+  "id": 2739,
+  "slug": "total-distance-traveled",
+  "title": "Total Distance Traveled",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "distanceTraveled",
+    "params": [
+      {
+        "name": "mainTank",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "additionalTank"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "simulate_refills",
+      "name": "Each time 5 litres are used from the main tank and the extra tank still has fuel, 1 litre moves over; simulate in steps of 5, then use what is left; the truck does 10 km per litre",
+      "time": "O(mainTank)",
+      "space": "O(1)"
+    }
+  ]
+}

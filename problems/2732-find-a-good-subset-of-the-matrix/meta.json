@@ -1,0 +1,35 @@
+{
+  "id": 2732,
+  "slug": "find-a-good-subset-of-the-matrix",
+  "title": "Find a Good Subset of the Matrix",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation",
+    "matrix"
+  ],
+  "patterns": [
+    "small-masks-pairs"
+  ],
+  "signature": {
+    "name": "goodSubsetofBinaryMatrix",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_or_two_rows",
+      "name": "With at most 5 columns, a good subset exists exactly when there is an all-zero row or two rows with no 1 in the same column; remember the first row for each of the 32 masks and check pairs of masks",
+      "time": "O(m * n + 32^2)",
+      "space": "O(32)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 2731,
+  "slug": "movement-of-robots",
+  "title": "Movement of Robots",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "brainteaser",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "collisions-do-not-matter",
+    "sum-of-pairwise-distances"
+  ],
+  "signature": {
+    "name": "sumDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "string",
+        "name": "s"
+      },
+      {
+        "type": "integer",
+        "name": "d"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ghost_robots",
+      "name": "When two robots bounce off each other it looks the same as passing through, so just move every robot d steps in its direction; sort the final positions and add up all pairwise distances with a running sum",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

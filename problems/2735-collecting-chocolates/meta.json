@@ -1,0 +1,37 @@
+{
+  "id": 2735,
+  "slug": "collecting-chocolates",
+  "title": "Collecting Chocolates",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-rotation-count"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_min_per_type",
+      "name": "Try doing k rotations for k = 0..n-1; after k rotations each type can be bought at the cheapest of the k + 1 prices it has had; keep that running minimum per type and add k * x",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

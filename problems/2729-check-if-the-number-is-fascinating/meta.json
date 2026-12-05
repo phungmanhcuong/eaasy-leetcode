@@ -1,0 +1,33 @@
+{
+  "id": 2729,
+  "slug": "check-if-the-number-is-fascinating",
+  "title": "Check if The Number is Fascinating",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "math"
+  ],
+  "patterns": [
+    "check-a-string"
+  ],
+  "signature": {
+    "name": "isFascinating",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "join_and_check",
+      "name": "Write n, 2n and 3n next to each other; the result must be 9 digits long, use 1 to 9 once each, and contain no 0",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

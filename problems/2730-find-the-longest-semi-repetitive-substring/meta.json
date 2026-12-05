@@ -1,0 +1,33 @@
+{
+  "id": 2730,
+  "slug": "find-the-longest-semi-repetitive-substring",
+  "title": "Find the Longest Semi-Repetitive Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-at-most-one-pair"
+  ],
+  "signature": {
+    "name": "longestSemiRepetitiveSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_pair_window",
+      "name": "Slide a window that contains at most one place where two neighbouring digits are equal; when a second such place appears, move the left end just past the first one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

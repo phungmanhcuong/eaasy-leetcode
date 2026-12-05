@@ -1,0 +1,33 @@
+{
+  "id": 2734,
+  "slug": "lexicographically-smallest-string-after-substring-operation",
+  "title": "Lexicographically Smallest String After Substring Operation",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-first-change"
+  ],
+  "signature": {
+    "name": "smallestString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lower_first_run",
+      "name": "Find the first letter that is not 'a' and lower every letter of that run by one, stopping at the next 'a'; if the string is all 'a', the operation must still happen, so turn the last letter into 'z'",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

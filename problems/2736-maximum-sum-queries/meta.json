@@ -1,0 +1,46 @@
+{
+  "id": 2736,
+  "slug": "maximum-sum-queries",
+  "title": "Maximum Sum Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "stack",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sorting",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "offline-queries-with-a-monotonic-stack"
+  ],
+  "signature": {
+    "name": "maximumSumQueries",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_queries_stack",
+      "name": "Answer queries from the largest x down, adding pairs with nums1 >= x as you go; keep a stack where nums2 rises and the sum falls (dominated pairs removed); binary search the first entry with nums2 >= y",
+      "time": "O((n + q) log n)",
+      "space": "O(n + q)"
+    }
+  ]
+}

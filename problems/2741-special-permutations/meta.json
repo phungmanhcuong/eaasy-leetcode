@@ -1,0 +1,35 @@
+{
+  "id": 2741,
+  "slug": "special-permutations",
+  "title": "Special Permutations",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "bit-manipulation",
+    "bitmask"
+  ],
+  "patterns": [
+    "bitmask-dp-permutations"
+  ],
+  "signature": {
+    "name": "specialPerm",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mask_last_dp",
+      "name": "ways[mask][last] = orders of the numbers in mask that end with nums[last] and follow the rule; extend with any unused number that divides or is divided by the last one",
+      "time": "O(2^n * n^2)",
+      "space": "O(2^n * n)"
+    }
+  ]
+}

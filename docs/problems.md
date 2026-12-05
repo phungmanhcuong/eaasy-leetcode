@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2077 problems solved.
+2089 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2083,3 +2083,15 @@
 | 2717 | [Semi-Ordered Permutation](../problems/2717-semi-ordered-permutation/README.md) | Easy | Swapping neighbours moves a number one step; 1 must walk to the front and n to the back; if 1 starts after n, their paths cross and one swap does double duty | local tests only |
 | 2718 | [Sum of Matrix After Queries](../problems/2718-sum-of-matrix-after-queries/README.md) | Medium | Only the last write to each cell counts; go through the queries backwards, and let each row or column fill only the cells not yet claimed by later queries (count the claimed columns or rows) | local tests only |
 | 2719 | [Count of Integers](../problems/2719-count-of-integers/README.md) | Hard | Count the numbers up to a bound whose digit sum is in [min_sum, max_sum] with a digit DP (position, digit sum so far, still equal to the bound?); answer = count(num2) - count(num1) + (num1 itself if it qualifies) | local tests only |
+| 2729 | [Check if The Number is Fascinating](../problems/2729-check-if-the-number-is-fascinating/README.md) | Easy | Write n, 2n and 3n next to each other; the result must be 9 digits long, use 1 to 9 once each, and contain no 0 | local tests only |
+| 2730 | [Find the Longest Semi-Repetitive Substring](../problems/2730-find-the-longest-semi-repetitive-substring/README.md) | Medium | Slide a window that contains at most one place where two neighbouring digits are equal; when a second such place appears, move the left end just past the first one | local tests only |
+| 2731 | [Movement of Robots](../problems/2731-movement-of-robots/README.md) | Medium | When two robots bounce off each other it looks the same as passing through, so just move every robot d steps in its direction; sort the final positions and add up all pairwise distances with a running sum | local tests only |
+| 2732 | [Find a Good Subset of the Matrix](../problems/2732-find-a-good-subset-of-the-matrix/README.md) | Hard | With at most 5 columns, a good subset exists exactly when there is an all-zero row or two rows with no 1 in the same column; remember the first row for each of the 32 masks and check pairs of masks | local tests only |
+| 2733 | [Neither Minimum nor Maximum](../problems/2733-neither-minimum-nor-maximum/README.md) | Easy | Numbers are different, so among any three numbers the middle one is neither the minimum nor the maximum of the whole array; with fewer than three there is none | local tests only |
+| 2734 | [Lexicographically Smallest String After Substring Operation](../problems/2734-lexicographically-smallest-string-after-substring-operation/README.md) | Medium | Find the first letter that is not 'a' and lower every letter of that run by one, stopping at the next 'a'; if the string is all 'a', the operation must still happen, so turn the last letter into 'z' | local tests only |
+| 2735 | [Collecting Chocolates](../problems/2735-collecting-chocolates/README.md) | Medium | Try doing k rotations for k = 0..n-1; after k rotations each type can be bought at the cheapest of the k + 1 prices it has had; keep that running minimum per type and add k * x | local tests only |
+| 2736 | [Maximum Sum Queries](../problems/2736-maximum-sum-queries/README.md) | Hard | Answer queries from the largest x down, adding pairs with nums1 >= x as you go; keep a stack where nums2 rises and the sum falls (dominated pairs removed); binary search the first entry with nums2 >= y | local tests only |
+| 2739 | [Total Distance Traveled](../problems/2739-total-distance-traveled/README.md) | Easy | Each time 5 litres are used from the main tank and the extra tank still has fuel, 1 litre moves over; simulate in steps of 5, then use what is left; the truck does 10 km per litre | local tests only |
+| 2740 | [Find the Value of the Partition](../problems/2740-find-the-value-of-the-partition/README.md) | Medium | The best split puts everything up to some value in one part and the rest in the other; after sorting, the value is the smallest gap between neighbours | local tests only |
+| 2741 | [Special Permutations](../problems/2741-special-permutations/README.md) | Medium | ways[mask][last] = orders of the numbers in mask that end with nums[last] and follow the rule; extend with any unused number that divides or is divided by the last one | local tests only |
+| 2742 | [Painting the Walls](../problems/2742-painting-the-walls/README.md) | Hard | While the paid painter works on wall i for time[i], the free painter can paint time[i] other walls; so paying for wall i covers time[i] + 1 walls; find the cheapest set of paid walls covering at least n walls (a 0/1 knapsack on 'walls covered', capped at n) | local tests only |
