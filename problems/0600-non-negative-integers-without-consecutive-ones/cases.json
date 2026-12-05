@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [5], "expected": 5},
+    {"name": "example 2", "args": [1], "expected": 2},
+    {"name": "example 3", "args": [2], "expected": 3},
+    {"name": "three itself is invalid", "args": [3], "expected": 3},
+    {"name": "four", "args": [4], "expected": 4},
+    {"name": "a power of two", "args": [8], "expected": 6},
+    {"name": "six", "args": [6], "expected": 5},
+    {"name": "seven", "args": [7], "expected": 5},
+    {"name": "ten is valid and counted", "args": [10], "expected": 8},
+    {"name": "largest input", "args": [1000000000], "expected": 2178309},
+    {"name": "n with no consecutive ones", "args": [21], "expected": 13},
+    {"name": "one below a power of two", "args": [1023], "expected": 144}
+  ]
+}

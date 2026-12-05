@@ -1,0 +1,14 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["Shogun", "Tapioca Express", "Burger King", "KFC"], ["Piatti", "The Grill at Torrey Pines", "Hungry Hunter Steakhouse", "Shogun"]], "expected": ["Shogun"]},
+    {"name": "example 2", "args": [["Shogun", "Tapioca Express", "Burger King", "KFC"], ["KFC", "Shogun", "Burger King"]], "expected": ["Shogun"]},
+    {"name": "example 3, a tie", "args": [["happy", "sad", "good"], ["sad", "happy", "good"]], "expected": ["sad", "happy"]},
+    {"name": "one string each", "args": [["a"], ["a"]], "expected": ["a"]},
+    {"name": "two strings swapped", "args": [["a", "b"], ["b", "a"]], "expected": ["a", "b"]},
+    {"name": "the common string is last in both", "args": [["x", "y", "z"], ["p", "q", "z"]], "expected": ["z"]},
+    {"name": "several common strings, one clear winner", "args": [["a", "b", "c", "d"], ["d", "c", "b", "a", "e"]], "expected": ["a", "b", "c", "d"]},
+    {"name": "a later match with a smaller sum", "args": [["k", "a", "b"], ["b", "x", "k"]], "expected": ["b", "k"]},
+    {"name": "spaces inside names", "args": [["Burger King", "KFC"], ["KFC", "Burger King"]], "expected": ["Burger King", "KFC"]}
+  ]
+}

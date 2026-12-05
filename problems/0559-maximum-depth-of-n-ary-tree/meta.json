@@ -1,0 +1,60 @@
+{
+  "id": 559,
+  "slug": "maximum-depth-of-n-ary-tree",
+  "title": "Maximum Depth of N-ary Tree",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "depth-first-search",
+    "breadth-first-search"
+  ],
+  "patterns": [
+    "tree-depth",
+    "n-ary-tree",
+    "postorder-returns-height"
+  ],
+  "signature": {
+    "name": "maxDepth",
+    "params": [
+      {
+        "name": "root",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "csharp",
+      "javascript",
+      "python3",
+      "golang",
+      "ruby",
+      "c",
+      "kotlin",
+      "scala",
+      "php",
+      "swift",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class _Node {\n    val: number\n    children: _Node[]\n\n    constructor(val?: number, children?: _Node[]) {\n        this.val = (val===undefined ? 0 : val)\n        this.children = (children===undefined ? [] : children)\n    }\n}"
+  },
+  "approaches": [
+    {
+      "file": "recursive_max",
+      "name": "1 + the largest depth among the children",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "bfs_count_levels",
+      "name": "Breadth-first search counting the levels",
+      "time": "O(n)",
+      "space": "O(w)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 598,
+  "slug": "range-addition-ii",
+  "title": "Range Addition II",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "intersection-of-prefix-rectangles",
+    "min-of-bounds",
+    "math-observation"
+  ],
+  "signature": {
+    "name": "maxCount",
+    "params": [
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "ops",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_bounds",
+      "name": "The cells incremented by every operation form the rectangle min(a) x min(b)",
+      "time": "O(k)",
+      "space": "O(1)"
+    }
+  ]
+}

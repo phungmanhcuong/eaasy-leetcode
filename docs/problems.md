@@ -2,7 +2,7 @@
 
 # Problems by number
 
-443 problems solved.
+450 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -339,6 +339,7 @@
 | 421 | [Maximum XOR of Two Numbers in an Array](../problems/0421-maximum-xor-of-two-numbers-in-an-array/README.md) | Medium | Decide the answer bit by bit from the top, testing each candidate with a set of prefixes; Binary trie: for each number walk towards the opposite bits | local tests only |
 | 423 | [Reconstruct Original Digits from English](../problems/0423-reconstruct-original-digits-from-english/README.md) | Medium | Count digits by letters that identify them, in an order that peels the words off | local tests only |
 | 424 | [Longest Repeating Character Replacement](../problems/0424-longest-repeating-character-replacement/README.md) | Medium | Sliding window: valid while length - (count of the most frequent letter) <= k; For each letter, the longest window with at most k other letters | local tests only |
+| 429 | [N-ary Tree Level Order Traversal](../problems/0429-n-ary-tree-level-order-traversal/README.md) | Medium | Breadth-first search, one level per round; Depth-first search appending each value to the list of its depth | local tests only |
 | 432 | [All O`one Data Structure](../problems/0432-all-oone-data-structure/README.md) | Hard | Doubly linked list of count buckets + map from key to its bucket; A plain counter; scan all keys for the maximum and minimum | local tests only |
 | 433 | [Minimum Genetic Mutation](../problems/0433-minimum-genetic-mutation/README.md) | Medium | BFS: change one character to each other letter and keep the genes that are in the bank; BFS: scan the bank for genes that differ in one position | local tests only |
 | 434 | [Number of Segments in a String](../problems/0434-number-of-segments-in-a-string/README.md) | Easy | Count the positions where a segment starts; Split on whitespace and count the pieces | local tests only |
@@ -432,6 +433,7 @@
 | 554 | [Brick Wall](../problems/0554-brick-wall/README.md) | Medium | Count, for every inner position, how many rows have a brick edge there | local tests only |
 | 556 | [Next Greater Element III](../problems/0556-next-greater-element-iii/README.md) | Medium | Next permutation of the digits, then check the 32-bit range | local tests only |
 | 557 | [Reverse Words in a String III](../problems/0557-reverse-words-in-a-string-iii/README.md) | Easy | Find each word's boundaries and reverse it inside a character array; Split on spaces, reverse every word, join | local tests only |
+| 559 | [Maximum Depth of N-ary Tree](../problems/0559-maximum-depth-of-n-ary-tree/README.md) | Easy | 1 + the largest depth among the children; Breadth-first search counting the levels | local tests only |
 | 560 | [Subarray Sum Equals K](../problems/0560-subarray-sum-equals-k/README.md) | Medium | Running prefix sum with a map of how often each prefix sum has occurred; Extend from every start, keeping a running sum | local tests only |
 | 561 | [Array Partition](../problems/0561-array-partition/README.md) | Easy | Sort and add the elements at even positions; Count the values; walk the range, taking every second element | local tests only |
 | 563 | [Binary Tree Tilt](../problems/0563-binary-tree-tilt/README.md) | Easy | Postorder returning subtree sums; add |left - right| at every node | local tests only |
@@ -445,7 +447,12 @@
 | 581 | [Shortest Unsorted Continuous Subarray](../problems/0581-shortest-unsorted-continuous-subarray/README.md) | Medium | Rightmost element smaller than the maximum before it; leftmost element larger than the minimum after it; Compare with the sorted array: first and last position that differ | local tests only |
 | 583 | [Delete Operation for Two Strings](../problems/0583-delete-operation-for-two-strings/README.md) | Medium | Keep a longest common subsequence: answer = m + n - 2 * LCS; Direct DP on the number of deletions | local tests only |
 | 587 | [Erect the Fence](../problems/0587-erect-the-fence/README.md) | Hard | Andrew's monotone chain: sort the points, build the lower and the upper hull with a stack | local tests only |
+| 589 | [N-ary Tree Preorder Traversal](../problems/0589-n-ary-tree-preorder-traversal/README.md) | Easy | Recursion: the node, then each child in order; Explicit stack: push the children in reverse order | local tests only |
+| 590 | [N-ary Tree Postorder Traversal](../problems/0590-n-ary-tree-postorder-traversal/README.md) | Easy | Recursion: each child in order, then the node; Stack producing node, children right-to-left; reverse at the end | local tests only |
 | 591 | [Tag Validator](../problems/0591-tag-validator/README.md) | Hard | Scan the text, handling CDATA, closing tags and opening tags, with a stack of open tag names | local tests only |
 | 592 | [Fraction Addition and Subtraction](../problems/0592-fraction-addition-and-subtraction/README.md) | Medium | Parse signed fractions one by one, add with cross-multiplication, reduce by the gcd | local tests only |
 | 593 | [Valid Square](../problems/0593-valid-square/README.md) | Medium | The six pairwise squared distances: four equal sides and two equal, longer diagonals | local tests only |
 | 594 | [Longest Harmonious Subsequence](../problems/0594-longest-harmonious-subsequence/README.md) | Easy | Count the values; for each value x try count(x) + count(x + 1); Sort, then a sliding window whose maximum minus minimum is at most 1 | local tests only |
+| 598 | [Range Addition II](../problems/0598-range-addition-ii/README.md) | Easy | The cells incremented by every operation form the rectangle min(a) x min(b) | local tests only |
+| 599 | [Minimum Index Sum of Two Lists](../problems/0599-minimum-index-sum-of-two-lists/README.md) | Easy | Map the first list's strings to their indices; scan the second list keeping the smallest index sum; Try index sums in increasing order and stop at the first sum with a match | local tests only |
+| 600 | [Non-negative Integers without Consecutive Ones](../problems/0600-non-negative-integers-without-consecutive-ones/README.md) | Hard | Walk the bits of n from the top; at each 1 bit add the count of valid suffixes (Fibonacci); Generate every valid number up to n by appending bits | local tests only |

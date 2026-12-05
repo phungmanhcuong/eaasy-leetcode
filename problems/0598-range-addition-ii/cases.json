@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [3, 3, [[2, 2], [3, 3]]], "expected": 4},
+    {"name": "example 2", "args": [3, 3, [[2, 2], [3, 3], [3, 3], [3, 3], [2, 2], [3, 3], [3, 3], [3, 3], [2, 2], [3, 3], [3, 3], [3, 3]]], "expected": 4},
+    {"name": "example 3, no operations: every cell is 0", "args": [3, 3, []], "expected": 9},
+    {"name": "one cell", "args": [1, 1, []], "expected": 1},
+    {"name": "largest matrix: the count exceeds nothing but must not be built", "args": [40000, 40000, []], "expected": 1600000000},
+    {"name": "a thin row and a thin column overlap in one cell", "args": [3, 3, [[1, 3], [3, 1]]], "expected": 1},
+    {"name": "one operation covering everything", "args": [5, 4, [[5, 4]]], "expected": 20},
+    {"name": "the minima come from different operations", "args": [10, 10, [[2, 9], [7, 3], [5, 5]]], "expected": 6}
+  ]
+}

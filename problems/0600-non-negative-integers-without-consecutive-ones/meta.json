@@ -1,0 +1,41 @@
+{
+  "id": 600,
+  "slug": "non-negative-integers-without-consecutive-ones",
+  "title": "Non-negative Integers without Consecutive Ones",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp-on-bits",
+    "fibonacci-counting",
+    "count-below-a-bound"
+  ],
+  "signature": {
+    "name": "findIntegers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bits_with_fibonacci",
+      "name": "Walk the bits of n from the top; at each 1 bit add the count of valid suffixes (Fibonacci)",
+      "time": "O(log n)",
+      "space": "O(log n)"
+    },
+    {
+      "file": "generate_valid_numbers",
+      "name": "Generate every valid number up to n by appending bits",
+      "time": "O(number of results)",
+      "space": "O(log n)",
+      "judge": "slow"
+    }
+  ]
+}

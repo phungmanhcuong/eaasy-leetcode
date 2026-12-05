@@ -1,0 +1,60 @@
+{
+  "id": 589,
+  "slug": "n-ary-tree-preorder-traversal",
+  "title": "N-ary Tree Preorder Traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-preorder",
+    "explicit-stack",
+    "n-ary-tree"
+  ],
+  "signature": {
+    "name": "preorder",
+    "params": [
+      {
+        "name": "root",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "csharp",
+      "javascript",
+      "python3",
+      "golang",
+      "ruby",
+      "c",
+      "kotlin",
+      "scala",
+      "php",
+      "swift",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class _Node {\n    val: number\n    children: _Node[]\n\n    constructor(val?: number, children?: _Node[]) {\n        this.val = (val===undefined ? 0 : val)\n        this.children = (children===undefined ? [] : children)\n    }\n}\n"
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion: the node, then each child in order",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "iterative_stack",
+      "name": "Explicit stack: push the children in reverse order",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 590,
+  "slug": "n-ary-tree-postorder-traversal",
+  "title": "N-ary Tree Postorder Traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "stack",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "tree-postorder",
+    "explicit-stack",
+    "reverse-of-modified-preorder",
+    "n-ary-tree"
+  ],
+  "signature": {
+    "name": "postorder",
+    "params": [
+      {
+        "name": "root",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    },
+    "languages": [
+      "cpp",
+      "java",
+      "python",
+      "csharp",
+      "javascript",
+      "python3",
+      "golang",
+      "ruby",
+      "c",
+      "kotlin",
+      "scala",
+      "php",
+      "swift",
+      "typescript"
+    ],
+    "manual": true,
+    "typescriptCustomType": "class _Node {\n    val: number\n    children: _Node[]\n    \n    constructor(v: number) {\n        this.val = v;\n        this.children = [];\n    }\n}"
+  },
+  "approaches": [
+    {
+      "file": "recursive",
+      "name": "Recursion: each child in order, then the node",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "iterative_reversed_preorder",
+      "name": "Stack producing node, children right-to-left; reverse at the end",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

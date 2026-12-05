@@ -1,0 +1,46 @@
+{
+  "id": 599,
+  "slug": "minimum-index-sum-of-two-lists",
+  "title": "Minimum Index Sum of Two Lists",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "hash-map-index-lookup",
+    "minimise-index-sum",
+    "two-lists"
+  ],
+  "signature": {
+    "name": "findRestaurant",
+    "params": [
+      {
+        "name": "list1",
+        "type": "string[]"
+      },
+      {
+        "name": "list2",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "index_map",
+      "name": "Map the first list's strings to their indices; scan the second list keeping the smallest index sum",
+      "time": "O(m + n)",
+      "space": "O(m)"
+    },
+    {
+      "file": "by_index_sum",
+      "name": "Try index sums in increasing order and stop at the first sum with a match",
+      "time": "O((m + n)^2) pairs in the worst case",
+      "space": "O(1)"
+    }
+  ]
+}
