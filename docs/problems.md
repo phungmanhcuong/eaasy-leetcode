@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1452 problems solved.
+1464 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1458,3 +1458,15 @@
 | 1894 | [Find the Student that Will Replace the Chalk](../problems/1894-find-the-student-that-will-replace-the-chalk/README.md) | Medium | Whole rounds use the total chalk, so keep only k mod total; then walk the students until one cannot get enough | local tests only |
 | 1895 | [Largest Magic Square](../problems/1895-largest-magic-square/README.md) | Medium | Try square sizes from the largest down; for each position check every row, column and both diagonals have the same sum, using row and column prefix sums | local tests only |
 | 1896 | [Minimum Cost to Change the Final Value of Expression](../problems/1896-minimum-cost-to-change-the-final-value-of-expression/README.md) | Hard | Evaluate the expression left to right with stacks; every sub-expression carries its value and the cheapest cost to flip it; combine two parts with simple rules for & and | | local tests only |
+| 1897 | [Redistribute Characters to Make All Strings Equal](../problems/1897-redistribute-characters-to-make-all-strings-equal/README.md) | Easy | Letters can move freely between words, so it works exactly when every letter's total count splits evenly into n words | local tests only |
+| 1898 | [Maximum Number of Removable Characters](../problems/1898-maximum-number-of-removable-characters/README.md) | Medium | Binary search how many removals k to apply; check with two pointers whether p is still a subsequence of s after removing the first k listed positions | local tests only |
+| 1899 | [Merge Triplets to Form Target Triplet](../problems/1899-merge-triplets-to-form-target-triplet/README.md) | Medium | Ignore triplets with any value above the target; the target is reachable when the safe ones together reach each of its three values | local tests only |
+| 1900 | [The Earliest and Latest Rounds Where Players Compete](../problems/1900-the-earliest-and-latest-rounds-where-players-compete/README.md) | Hard | Memoise on (players left, position of each of the two stars); for a round, try every way the other matches can end, find the stars' new positions, and keep the earliest and latest meeting round | local tests only |
+| 1901 | [Find a Peak Element II](../problems/1901-find-a-peak-element-ii/README.md) | Medium | Binary search the column: take the largest value in the middle column; if a neighbour to the left or right is bigger, a peak exists on that side; otherwise this cell is a peak | local tests only |
+| 1903 | [Largest Odd Number in String](../problems/1903-largest-odd-number-in-string/README.md) | Easy | A prefix is odd when it ends with an odd digit; the longest such prefix ends at the last odd digit | local tests only |
+| 1904 | [The Number of Full Rounds You Have Played](../problems/1904-the-number-of-full-rounds-you-have-played/README.md) | Medium | Turn times into minutes (add a day if logout is earlier); round login up and logout down to multiples of 15; the full rounds are the difference / 15 | local tests only |
+| 1905 | [Count Sub Islands](../problems/1905-count-sub-islands/README.md) | Medium | Flood-fill each island of grid2; it is a sub-island if every one of its cells is land in grid1 | local tests only |
+| 1906 | [Minimum Absolute Difference Queries](../problems/1906-minimum-absolute-difference-queries/README.md) | Medium | Values are at most 100: keep, for every position, how many times each value appeared so far; a query lists the values present in its range in order and takes the smallest gap | local tests only |
+| 1909 | [Remove One Element to Make the Array Strictly Increasing](../problems/1909-remove-one-element-to-make-the-array-strictly-increasing/README.md) | Easy | Find the first place where the array stops increasing; removing either of the two numbers there is the only chance; check both | local tests only |
+| 1910 | [Remove All Occurrences of a Substring](../problems/1910-remove-all-occurrences-of-a-substring/README.md) | Medium | Build the result one letter at a time; whenever it ends with `part`, cut that ending off | local tests only |
+| 1911 | [Maximum Alternating Subsequence Sum](../problems/1911-maximum-alternating-subsequence-sum/README.md) | Medium | Keep the best sum of a chosen subsequence whose next number would be added (even) and one whose next would be subtracted (odd); update both for each number | local tests only |

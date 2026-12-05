@@ -1,0 +1,35 @@
+{
+  "id": 1901,
+  "slug": "find-a-peak-element-ii",
+  "title": "Find a Peak Element II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "matrix"
+  ],
+  "patterns": [
+    "binary-search-on-columns"
+  ],
+  "signature": {
+    "name": "findPeakGrid",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "column_binary_search",
+      "name": "Binary search the column: take the largest value in the middle column; if a neighbour to the left or right is bigger, a peak exists on that side; otherwise this cell is a peak",
+      "time": "O(m log n)",
+      "space": "O(1)"
+    }
+  ]
+}

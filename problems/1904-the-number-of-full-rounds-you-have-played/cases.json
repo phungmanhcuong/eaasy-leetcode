@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["09:31", "10:14"], "expected": 1},
+    {"name": "example 2", "args": ["21:30", "03:00"], "expected": 22},
+    {"name": "inside one round", "args": ["00:47", "00:57"], "expected": 0},
+    {"name": "almost a whole day", "args": ["00:00", "23:59"], "expected": 95}
+  ]
+}

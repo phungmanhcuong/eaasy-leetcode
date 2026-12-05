@@ -1,0 +1,35 @@
+{
+  "id": 1897,
+  "slug": "redistribute-characters-to-make-all-strings-equal",
+  "title": "Redistribute Characters to Make All Strings Equal",
+  "difficulty": "Easy",
+  "topics": [
+    "hash-table",
+    "string",
+    "counting"
+  ],
+  "patterns": [
+    "counts-divisible-by-n"
+  ],
+  "signature": {
+    "name": "makeEqual",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "letter_counts",
+      "name": "Letters can move freely between words, so it works exactly when every letter's total count splits evenly into n words",
+      "time": "O(total length)",
+      "space": "O(26)"
+    }
+  ]
+}

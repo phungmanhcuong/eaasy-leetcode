@@ -1,0 +1,44 @@
+{
+  "id": 1898,
+  "slug": "maximum-number-of-removable-characters",
+  "title": "Maximum Number of Removable Characters",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "string",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "subsequence-check"
+  ],
+  "signature": {
+    "name": "maximumRemovals",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "p"
+      },
+      {
+        "type": "integer[]",
+        "name": "removable"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_k",
+      "name": "Binary search how many removals k to apply; check with two pointers whether p is still a subsequence of s after removing the first k listed positions",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

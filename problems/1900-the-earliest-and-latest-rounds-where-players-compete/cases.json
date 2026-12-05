@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        11,
+        2,
+        4
+      ],
+      "expected": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "example 2",
+      "args": [
+        5,
+        1,
+        5
+      ],
+      "expected": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "two players",
+      "args": [
+        2,
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "many players",
+      "args": [
+        28,
+        3,
+        20
+      ],
+      "expected": [
+        2,
+        5
+      ]
+    }
+  ]
+}

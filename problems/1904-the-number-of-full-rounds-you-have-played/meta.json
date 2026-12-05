@@ -1,0 +1,37 @@
+{
+  "id": 1904,
+  "slug": "the-number-of-full-rounds-you-have-played",
+  "title": "The Number of Full Rounds You Have Played",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "string"
+  ],
+  "patterns": [
+    "round-to-the-grid"
+  ],
+  "signature": {
+    "name": "numberOfRounds",
+    "params": [
+      {
+        "name": "loginTime",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "logoutTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "round_times",
+      "name": "Turn times into minutes (add a day if logout is earlier); round login up and logout down to multiples of 15; the full rounds are the difference / 15",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

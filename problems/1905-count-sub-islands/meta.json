@@ -1,0 +1,40 @@
+{
+  "id": 1905,
+  "slug": "count-sub-islands",
+  "title": "Count Sub Islands",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill-with-a-condition"
+  ],
+  "signature": {
+    "name": "countSubIslands",
+    "params": [
+      {
+        "name": "grid1",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "grid2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flood_and_check",
+      "name": "Flood-fill each island of grid2; it is a sub-island if every one of its cells is land in grid1",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

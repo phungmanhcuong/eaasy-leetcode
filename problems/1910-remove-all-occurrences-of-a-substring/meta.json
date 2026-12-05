@@ -1,0 +1,38 @@
+{
+  "id": 1910,
+  "slug": "remove-all-occurrences-of-a-substring",
+  "title": "Remove All Occurrences of a Substring",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "stack-build-and-check-the-end"
+  ],
+  "signature": {
+    "name": "removeOccurrences",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "part"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "build_and_cut",
+      "name": "Build the result one letter at a time; whenever it ends with `part`, cut that ending off",
+      "time": "O(n * |part|)",
+      "space": "O(n)"
+    }
+  ]
+}

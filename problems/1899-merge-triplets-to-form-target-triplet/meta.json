@@ -1,0 +1,37 @@
+{
+  "id": 1899,
+  "slug": "merge-triplets-to-form-target-triplet",
+  "title": "Merge Triplets to Form Target Triplet",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "keep-only-safe-items"
+  ],
+  "signature": {
+    "name": "mergeTriplets",
+    "params": [
+      {
+        "name": "triplets",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "safe_triplets",
+      "name": "Ignore triplets with any value above the target; the target is reachable when the safe ones together reach each of its three values",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

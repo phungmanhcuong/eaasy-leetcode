@@ -1,0 +1,41 @@
+{
+  "id": 1900,
+  "slug": "the-earliest-and-latest-rounds-where-players-compete",
+  "title": "The Earliest and Latest Rounds Where Players Compete",
+  "difficulty": "Hard",
+  "topics": [
+    "dynamic-programming",
+    "memoization"
+  ],
+  "patterns": [
+    "memo-over-round-outcomes"
+  ],
+  "signature": {
+    "name": "earliestAndLatest",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "firstPlayer"
+      },
+      {
+        "type": "integer",
+        "name": "secondPlayer"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_all_outcomes",
+      "name": "Memoise on (players left, position of each of the two stars); for a round, try every way the other matches can end, find the stars' new positions, and keep the earliest and latest meeting round",
+      "time": "small: at most 2^13 outcomes for the first round, far fewer later",
+      "space": "O(n^3)"
+    }
+  ]
+}

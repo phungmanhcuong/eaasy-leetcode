@@ -1,0 +1,32 @@
+{
+  "id": 1909,
+  "slug": "remove-one-element-to-make-the-array-strictly-increasing",
+  "title": "Remove One Element to Make the Array Strictly Increasing",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "fix-at-the-first-drop"
+  ],
+  "signature": {
+    "name": "canBeIncreasing",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_drop",
+      "name": "Find the first place where the array stops increasing; removing either of the two numbers there is the only chance; check both",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

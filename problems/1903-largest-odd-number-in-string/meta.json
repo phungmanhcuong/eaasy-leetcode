@@ -1,0 +1,34 @@
+{
+  "id": 1903,
+  "slug": "largest-odd-number-in-string",
+  "title": "Largest Odd Number in String",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "last-odd-digit"
+  ],
+  "signature": {
+    "name": "largestOddNumber",
+    "params": [
+      {
+        "name": "num",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "cut_at_last_odd",
+      "name": "A prefix is odd when it ends with an odd digit; the longest such prefix ends at the last odd digit",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

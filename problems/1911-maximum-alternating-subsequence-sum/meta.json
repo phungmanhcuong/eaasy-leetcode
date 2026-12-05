@@ -1,0 +1,33 @@
+{
+  "id": 1911,
+  "slug": "maximum-alternating-subsequence-sum",
+  "title": "Maximum Alternating Subsequence Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-even-and-odd-length"
+  ],
+  "signature": {
+    "name": "maxAlternatingSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_states",
+      "name": "Keep the best sum of a chosen subsequence whose next number would be added (even) and one whose next would be subtracted (odd); update both for each number",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}
