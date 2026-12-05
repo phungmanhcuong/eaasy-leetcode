@@ -1,0 +1,41 @@
+{
+  "id": 1003,
+  "slug": "check-if-word-is-valid-after-substitutions",
+  "title": "Check If Word Is Valid After Substitutions",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "stack"
+  ],
+  "patterns": [
+    "stack-cancellation-of-a-pattern",
+    "reverse-of-insertion",
+    "string-reduction"
+  ],
+  "signature": {
+    "name": "isValid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_cancel_abc",
+      "name": "Stack: whenever the top three characters are a, b, c remove them; valid iff nothing is left",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "repeated_removal",
+      "name": "Remove the substring abc repeatedly until none is left",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

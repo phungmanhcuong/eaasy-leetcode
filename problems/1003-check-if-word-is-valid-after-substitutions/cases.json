@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["aabcbc"], "expected": true},
+    {"name": "example 2", "args": ["abcabcababcc"], "expected": true},
+    {"name": "example 3", "args": ["abccba"], "expected": false},
+    {"name": "the base word", "args": ["abc"], "expected": true},
+    {"name": "wrong order", "args": ["cab"], "expected": false},
+    {"name": "incomplete", "args": ["ab"], "expected": false},
+    {"name": "deep nesting", "args": ["aaabcbcbc"], "expected": true},
+    {"name": "right counts, wrong structure", "args": ["aabbcc"], "expected": false},
+    {"name": "one letter", "args": ["a"], "expected": false},
+    {"name": "nested inside b and c", "args": ["ababccc"], "expected": false},
+    {"name": "inserted between b and c", "args": ["ababcc"], "expected": true}
+  ]
+}

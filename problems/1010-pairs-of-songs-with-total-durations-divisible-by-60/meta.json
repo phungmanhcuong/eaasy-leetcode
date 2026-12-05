@@ -1,0 +1,42 @@
+{
+  "id": 1010,
+  "slug": "pairs-of-songs-with-total-durations-divisible-by-60",
+  "title": "Pairs of Songs With Total Durations Divisible by 60",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-pairs-by-remainder",
+    "complement-lookup",
+    "two-sum-counting"
+  ],
+  "signature": {
+    "name": "numPairsDivisibleBy60",
+    "params": [
+      {
+        "name": "time",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_counts",
+      "name": "For each song add the number of earlier songs with the complementary remainder modulo 60",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "combine_buckets",
+      "name": "Count all remainders first, then combine bucket r with bucket 60 - r (and 0 with 0, 30 with 30)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 1005,
+  "slug": "maximize-sum-of-array-after-k-negations",
+  "title": "Maximize Sum Of Array After K Negations",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-flip-the-most-negative",
+    "leftover-flips-on-the-smallest-absolute-value",
+    "sorting"
+  ],
+  "signature": {
+    "name": "largestSumAfterKNegations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_flip",
+      "name": "Sort; flip negatives from the most negative while flips remain; an odd remainder is spent on the smallest absolute value",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "negate_minimum_k_times",
+      "name": "Min-heap: negate the current minimum k times",
+      "time": "O(n + k log n)",
+      "space": "O(n)"
+    }
+  ]
+}

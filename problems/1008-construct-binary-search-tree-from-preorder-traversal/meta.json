@@ -1,0 +1,45 @@
+{
+  "id": 1008,
+  "slug": "construct-binary-search-tree-from-preorder-traversal",
+  "title": "Construct Binary Search Tree from Preorder Traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "stack",
+    "tree",
+    "binary-search-tree",
+    "monotonic-stack",
+    "binary-tree"
+  ],
+  "patterns": [
+    "preorder-with-upper-bound",
+    "monotonic-stack-of-ancestors",
+    "tree-construction"
+  ],
+  "signature": {
+    "name": "bstFromPreorder",
+    "params": [
+      {
+        "name": "preorder",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "TreeNode"
+    }
+  },
+  "approaches": [
+    {
+      "file": "recursion_with_bound",
+      "name": "Consume the preorder with one index; a subtree takes values while they stay below its upper bound",
+      "time": "O(n)",
+      "space": "O(h)"
+    },
+    {
+      "file": "stack_of_ancestors",
+      "name": "Stack of the current right spine: a larger value pops to its parent and becomes a right child, a smaller one becomes a left child",
+      "time": "O(n)",
+      "space": "O(h)"
+    }
+  ]
+}

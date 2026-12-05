@@ -1,0 +1,33 @@
+{
+  "id": 1009,
+  "slug": "complement-of-base-10-integer",
+  "title": "Complement of Base 10 Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-mask-of-the-same-length",
+    "xor-with-all-ones"
+  ],
+  "signature": {
+    "name": "bitwiseComplement",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_with_mask",
+      "name": "Build the mask of ones as long as n's binary form and XOR",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

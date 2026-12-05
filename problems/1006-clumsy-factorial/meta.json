@@ -1,0 +1,42 @@
+{
+  "id": 1006,
+  "slug": "clumsy-factorial",
+  "title": "Clumsy Factorial",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "stack",
+    "simulation"
+  ],
+  "patterns": [
+    "expression-evaluation-with-a-stack",
+    "operator-precedence",
+    "period-four-pattern"
+  ],
+  "signature": {
+    "name": "clumsy",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_terms",
+      "name": "Evaluate left to right keeping a stack of additive terms: * and / act on the top term, + and - push a new one",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "closed_form",
+      "name": "The value follows a pattern of period four: n + 1, n + 2, n + 2, n - 1 (with small exceptions)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

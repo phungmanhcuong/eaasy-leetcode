@@ -1,0 +1,12 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": [["bella", "label", "roller"]], "expected": ["e", "l", "l"]},
+    {"name": "example 2", "args": [["cool", "lock", "cook"]], "expected": ["c", "o"]},
+    {"name": "one word", "args": [["aab"]], "expected": ["a", "a", "b"]},
+    {"name": "nothing in common", "args": [["abc", "def"]], "expected": []},
+    {"name": "identical words", "args": [["zz", "zz", "zz"]], "expected": ["z", "z"]},
+    {"name": "the minimum count decides", "args": [["aaa", "aa", "a"]], "expected": ["a"]},
+    {"name": "a letter missing in one word", "args": [["abc", "abd", "ab"]], "expected": ["a", "b"]}
+  ]
+}

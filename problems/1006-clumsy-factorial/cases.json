@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [4], "expected": 7},
+    {"name": "example 2", "args": [10], "expected": 12},
+    {"name": "one", "args": [1], "expected": 1},
+    {"name": "two", "args": [2], "expected": 2},
+    {"name": "three", "args": [3], "expected": 6},
+    {"name": "five", "args": [5], "expected": 7},
+    {"name": "six", "args": [6], "expected": 8},
+    {"name": "seven", "args": [7], "expected": 6},
+    {"name": "eight", "args": [8], "expected": 9},
+    {"name": "the maximum", "args": [10000], "expected": 10001},
+    {"name": "remainder three, large", "args": [9999], "expected": 9998}
+  ]
+}

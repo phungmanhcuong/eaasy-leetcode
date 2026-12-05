@@ -1,0 +1,47 @@
+{
+  "id": 1004,
+  "slug": "max-consecutive-ones-iii",
+  "title": "Max Consecutive Ones III",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sliding-window-with-budget",
+    "longest-window-with-at-most-k-bad-elements",
+    "non-shrinking-window"
+  ],
+  "signature": {
+    "name": "longestOnes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrinking_window",
+      "name": "Sliding window containing at most k zeros; shrink from the left while the budget is exceeded",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "non_shrinking_window",
+      "name": "Window that never shrinks: when the budget is exceeded slide it one step; its final size is the answer",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

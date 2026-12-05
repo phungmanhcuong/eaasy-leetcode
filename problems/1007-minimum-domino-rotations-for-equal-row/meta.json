@@ -1,0 +1,45 @@
+{
+  "id": 1007,
+  "slug": "minimum-domino-rotations-for-equal-row",
+  "title": "Minimum Domino Rotations For Equal Row",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "only-two-candidates",
+    "count-rotations-for-a-target-value",
+    "greedy"
+  ],
+  "signature": {
+    "name": "minDominoRotations",
+    "params": [
+      {
+        "name": "tops",
+        "type": "integer[]"
+      },
+      {
+        "name": "bottoms",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_candidates",
+      "name": "The common value must be tops[0] or bottoms[0]: for each, count the rotations for a full top row and for a full bottom row",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "count_per_value",
+      "name": "For each value 1..6 count its occurrences on top, on the bottom and on both sides",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

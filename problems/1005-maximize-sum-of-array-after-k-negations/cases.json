@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": [[4, 2, 3], 1], "expected": 5},
+    {"name": "example 2", "args": [[3, -1, 0, 2], 3], "expected": 6},
+    {"name": "example 3", "args": [[2, -3, -1, 5, -4], 2], "expected": 13},
+    {"name": "more flips than negatives, even remainder", "args": [[-2, 5], 3], "expected": 7},
+    {"name": "more flips than negatives, odd remainder", "args": [[-2, 5], 2], "expected": 3},
+    {"name": "a zero absorbs the remainder", "args": [[-1, 0, 3], 4], "expected": 4},
+    {"name": "all negative, not enough flips", "args": [[-5, -4, -3], 2], "expected": 6},
+    {"name": "one element, odd flips", "args": [[7], 3], "expected": -7},
+    {"name": "the smallest absolute value was negative", "args": [[-1, 4, 6], 2], "expected": 9},
+    {"name": "all positive, even flips", "args": [[1, 2, 3], 4], "expected": 6}
+  ]
+}

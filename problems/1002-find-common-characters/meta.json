@@ -1,0 +1,35 @@
+{
+  "id": 1002,
+  "slug": "find-common-characters",
+  "title": "Find Common Characters",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "string"
+  ],
+  "patterns": [
+    "per-letter-minimum-over-all-words",
+    "multiset-intersection"
+  ],
+  "signature": {
+    "name": "commonChars",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_counts",
+      "name": "For every letter take the minimum of its counts over all words; output it that many times",
+      "time": "O(total letters)",
+      "space": "O(1)"
+    }
+  ]
+}

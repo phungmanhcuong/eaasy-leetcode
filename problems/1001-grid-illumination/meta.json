@@ -1,0 +1,43 @@
+{
+  "id": 1001,
+  "slug": "grid-illumination",
+  "title": "Grid Illumination",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-lines-through-each-cell",
+    "row-column-diagonal-keys",
+    "hash-set-of-points"
+  ],
+  "signature": {
+    "name": "gridIllumination",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "name": "lamps",
+        "type": "integer[][]"
+      },
+      {
+        "name": "queries",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "line_counters",
+      "name": "Count the lamps on every row, column, diagonal and anti-diagonal; a query reads four counters, then switches off the lamps in its 3 x 3 block",
+      "time": "O(lamps + queries)",
+      "space": "O(lamps)"
+    }
+  ]
+}

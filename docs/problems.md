@@ -2,7 +2,7 @@
 
 # Problems by number
 
-811 problems solved.
+821 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -817,3 +817,13 @@
 | 998 | [Maximum Binary Tree II](../problems/0998-maximum-binary-tree-ii/README.md) | Medium | Walk down the right spine to the first node smaller than val; the new node takes its place with that subtree as left child | local tests only |
 | 999 | [Available Captures for Rook](../problems/0999-available-captures-for-rook/README.md) | Easy | Find the rook, then walk in each of the four directions until a piece or the border is met | local tests only |
 | 1000 | [Minimum Cost to Merge Stones](../problems/1000-minimum-cost-to-merge-stones/README.md) | Hard | Interval DP: cost to reduce stones[i..j] to as few piles as possible, splitting only where the left part collapses to one pile; Interval DP with an explicit third dimension: cost to make exactly p piles out of stones[i..j] | local tests only |
+| 1001 | [Grid Illumination](../problems/1001-grid-illumination/README.md) | Hard | Count the lamps on every row, column, diagonal and anti-diagonal; a query reads four counters, then switches off the lamps in its 3 x 3 block | local tests only |
+| 1002 | [Find Common Characters](../problems/1002-find-common-characters/README.md) | Easy | For every letter take the minimum of its counts over all words; output it that many times | local tests only |
+| 1003 | [Check If Word Is Valid After Substitutions](../problems/1003-check-if-word-is-valid-after-substitutions/README.md) | Medium | Stack: whenever the top three characters are a, b, c remove them; valid iff nothing is left; Remove the substring abc repeatedly until none is left | local tests only |
+| 1004 | [Max Consecutive Ones III](../problems/1004-max-consecutive-ones-iii/README.md) | Medium | Sliding window containing at most k zeros; shrink from the left while the budget is exceeded; Window that never shrinks: when the budget is exceeded slide it one step; its final size is the answer | local tests only |
+| 1005 | [Maximize Sum Of Array After K Negations](../problems/1005-maximize-sum-of-array-after-k-negations/README.md) | Easy | Sort; flip negatives from the most negative while flips remain; an odd remainder is spent on the smallest absolute value; Min-heap: negate the current minimum k times | local tests only |
+| 1006 | [Clumsy Factorial](../problems/1006-clumsy-factorial/README.md) | Medium | Evaluate left to right keeping a stack of additive terms: * and / act on the top term, + and - push a new one; The value follows a pattern of period four: n + 1, n + 2, n + 2, n - 1 (with small exceptions) | local tests only |
+| 1007 | [Minimum Domino Rotations For Equal Row](../problems/1007-minimum-domino-rotations-for-equal-row/README.md) | Medium | The common value must be tops[0] or bottoms[0]: for each, count the rotations for a full top row and for a full bottom row; For each value 1..6 count its occurrences on top, on the bottom and on both sides | local tests only |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](../problems/1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | Consume the preorder with one index; a subtree takes values while they stay below its upper bound; Stack of the current right spine: a larger value pops to its parent and becomes a right child, a smaller one becomes a left child | local tests only |
+| 1009 | [Complement of Base 10 Integer](../problems/1009-complement-of-base-10-integer/README.md) | Easy | Build the mask of ones as long as n's binary form and XOR | local tests only |
+| 1010 | [Pairs of Songs With Total Durations Divisible by 60](../problems/1010-pairs-of-songs-with-total-durations-divisible-by-60/README.md) | Medium | For each song add the number of earlier songs with the complementary remainder modulo 60; Count all remainders first, then combine bucket r with bucket 60 - r (and 0 with 0, 30 with 30) | local tests only |
