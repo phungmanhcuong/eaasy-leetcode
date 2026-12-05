@@ -1,0 +1,38 @@
+{
+  "id": 2657,
+  "slug": "find-the-prefix-common-array-of-two-arrays",
+  "title": "Find the Prefix Common Array of Two Arrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "count-as-you-go"
+  ],
+  "signature": {
+    "name": "findThePrefixCommonArray",
+    "params": [
+      {
+        "name": "A",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "B"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "seen_counts",
+      "name": "Walk both permutations together, counting how many times each value has been seen; a value becomes common when its count reaches 2",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

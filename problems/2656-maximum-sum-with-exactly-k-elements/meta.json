@@ -1,0 +1,37 @@
+{
+  "id": 2656,
+  "slug": "maximum-sum-with-exactly-k-elements",
+  "title": "Maximum Sum With Exactly K Elements ",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy"
+  ],
+  "patterns": [
+    "math"
+  ],
+  "signature": {
+    "name": "maximizeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pick_max_k_times",
+      "name": "Always pick the largest number; it grows by 1 each time, so the score is m + (m + 1) + ... + (m + k - 1)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

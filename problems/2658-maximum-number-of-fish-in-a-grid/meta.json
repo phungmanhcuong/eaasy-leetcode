@@ -1,0 +1,36 @@
+{
+  "id": 2658,
+  "slug": "maximum-number-of-fish-in-a-grid",
+  "title": "Maximum Number of Fish in a Grid",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "matrix"
+  ],
+  "patterns": [
+    "flood-fill-sums"
+  ],
+  "signature": {
+    "name": "findMaxFish",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "flood_fill",
+      "name": "Every connected group of water cells can be fished completely; flood-fill each group adding up its fish and keep the largest total",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

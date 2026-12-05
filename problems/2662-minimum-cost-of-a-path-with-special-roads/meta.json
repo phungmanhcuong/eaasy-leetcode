@@ -1,0 +1,43 @@
+{
+  "id": 2662,
+  "slug": "minimum-cost-of-a-path-with-special-roads",
+  "title": "Minimum Cost of a Path With Special Roads",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "graph",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-on-key-points"
+  ],
+  "signature": {
+    "name": "minimumCost",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "start"
+      },
+      {
+        "type": "integer[]",
+        "name": "target"
+      },
+      {
+        "type": "integer[][]",
+        "name": "specialRoads"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "key_point_dijkstra",
+      "name": "Only the start and the ends of special roads matter as stops; from any stop you can walk to the target, or walk to a road's start and take the road; run Dijkstra over these stops",
+      "time": "O(r^2 log r)",
+      "space": "O(r)"
+    }
+  ]
+}

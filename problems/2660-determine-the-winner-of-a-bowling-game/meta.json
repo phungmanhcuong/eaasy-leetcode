@@ -1,0 +1,37 @@
+{
+  "id": 2660,
+  "slug": "determine-the-winner-of-a-bowling-game",
+  "title": "Determine the Winner of a Bowling Game",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "isWinner",
+    "params": [
+      {
+        "name": "player1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "player2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "score_both",
+      "name": "Add up each player's pins, doubling a turn if either of the two turns before it was a strike (10 pins); compare the totals",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

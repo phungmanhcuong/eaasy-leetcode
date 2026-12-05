@@ -1,0 +1,42 @@
+{
+  "id": 2653,
+  "slug": "sliding-subarray-beauty",
+  "title": "Sliding Subarray Beauty",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-value-counts"
+  ],
+  "signature": {
+    "name": "getSubarrayBeauty",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_counts",
+      "name": "Values only go from -50 to 50, so keep a count of each value in the window; for each window walk the negative values from smallest up until x of them are passed",
+      "time": "O(n * 50)",
+      "space": "O(1)"
+    }
+  ]
+}

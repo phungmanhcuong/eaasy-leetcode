@@ -1,0 +1,38 @@
+{
+  "id": 2659,
+  "slug": "make-array-empty",
+  "title": "Make Array Empty",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "count-wrap-arounds"
+  ],
+  "signature": {
+    "name": "countOperationsToEmptyArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_passes",
+      "name": "Numbers are removed in increasing order; the scan pointer only goes round again when the next smallest sits before the previous one; each such wrap-around costs one extra pass over the numbers still left",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

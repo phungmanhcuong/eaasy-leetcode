@@ -1,0 +1,32 @@
+{
+  "id": 2652,
+  "slug": "sum-multiples",
+  "title": "Sum Multiples",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "check-every-number"
+  ],
+  "signature": {
+    "name": "sumOfMultiples",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each",
+      "name": "Add up every number from 1 to n that is divisible by 3, 5 or 7",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

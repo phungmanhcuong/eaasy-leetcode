@@ -1,0 +1,33 @@
+{
+  "id": 2670,
+  "slug": "find-the-distinct-difference-array",
+  "title": "Find the Distinct Difference Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "prefix-and-suffix-distinct-counts"
+  ],
+  "signature": {
+    "name": "distinctDifferenceArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "distinct_both_sides",
+      "name": "Count the distinct values of every suffix from the right; then walk from the left counting distinct values of the prefix; the answer at i is prefix count minus the count of the suffix after i",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

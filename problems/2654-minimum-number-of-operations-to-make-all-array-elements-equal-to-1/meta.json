@@ -1,0 +1,36 @@
+{
+  "id": 2654,
+  "slug": "minimum-number-of-operations-to-make-all-array-elements-equal-to-1",
+  "title": "Minimum Number of Operations to Make All Array Elements Equal to 1",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd-spreading"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shortest_gcd_one",
+      "name": "If 1s exist, each other number needs one step from a neighbouring 1; otherwise make a first 1 from the shortest subarray with gcd 1 (length - 1 steps), then spread it (n - 1 more steps); no such subarray means -1",
+      "time": "O(n^2 log max)",
+      "space": "O(1)"
+    }
+  ]
+}

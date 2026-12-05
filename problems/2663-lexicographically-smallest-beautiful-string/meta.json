@@ -1,0 +1,37 @@
+{
+  "id": 2663,
+  "slug": "lexicographically-smallest-beautiful-string",
+  "title": "Lexicographically Smallest Beautiful String",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "next-string-with-rules"
+  ],
+  "signature": {
+    "name": "smallestBeautifulString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bump_from_the_end",
+      "name": "Find the rightmost position that can be raised to a letter (among the first k) differing from the two letters before it; then fill everything after it with the smallest letters that differ from their two predecessors",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

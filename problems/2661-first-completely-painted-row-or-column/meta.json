@@ -1,0 +1,38 @@
+{
+  "id": 2661,
+  "slug": "first-completely-painted-row-or-column",
+  "title": "First Completely Painted Row or Column",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "matrix"
+  ],
+  "patterns": [
+    "position-map-and-counters"
+  ],
+  "signature": {
+    "name": "firstCompleteIndex",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "mat"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "row_col_counts",
+      "name": "Remember where each value sits in the matrix; as values are painted, count painted cells per row and per column; stop at the first row or column that becomes full",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

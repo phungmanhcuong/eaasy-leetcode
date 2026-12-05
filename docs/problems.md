@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2038 problems solved.
+2050 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2044,3 +2044,15 @@
 | 2645 | [Minimum Additions to Make Valid String](../problems/2645-minimum-additions-to-make-valid-string/README.md) | Medium | The finished string is some number of 'abc' blocks; a new block must start whenever a letter is not bigger than the one before; blocks * 3 minus the current length is what must be added | local tests only |
 | 2646 | [Minimize the Total Price of the Trips](../problems/2646-minimize-the-total-price-of-the-trips/README.md) | Hard | Walk every trip's path and count how often each node is used; then choose nodes to halve (never two neighbours) with a tree DP: for each node, the best total if it is halved or not | local tests only |
 | 2651 | [Calculate Delayed Arrival Time](../problems/2651-calculate-delayed-arrival-time/README.md) | Easy | Add the delay and wrap around the 24-hour clock with % 24 | local tests only |
+| 2652 | [Sum Multiples](../problems/2652-sum-multiples/README.md) | Easy | Add up every number from 1 to n that is divisible by 3, 5 or 7 | local tests only |
+| 2653 | [Sliding Subarray Beauty](../problems/2653-sliding-subarray-beauty/README.md) | Medium | Values only go from -50 to 50, so keep a count of each value in the window; for each window walk the negative values from smallest up until x of them are passed | local tests only |
+| 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](../problems/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/README.md) | Medium | If 1s exist, each other number needs one step from a neighbouring 1; otherwise make a first 1 from the shortest subarray with gcd 1 (length - 1 steps), then spread it (n - 1 more steps); no such subarray means -1 | local tests only |
+| 2656 | [Maximum Sum With Exactly K Elements ](../problems/2656-maximum-sum-with-exactly-k-elements/README.md) | Easy | Always pick the largest number; it grows by 1 each time, so the score is m + (m + 1) + ... + (m + k - 1) | local tests only |
+| 2657 | [Find the Prefix Common Array of Two Arrays](../problems/2657-find-the-prefix-common-array-of-two-arrays/README.md) | Medium | Walk both permutations together, counting how many times each value has been seen; a value becomes common when its count reaches 2 | local tests only |
+| 2658 | [Maximum Number of Fish in a Grid](../problems/2658-maximum-number-of-fish-in-a-grid/README.md) | Medium | Every connected group of water cells can be fished completely; flood-fill each group adding up its fish and keep the largest total | local tests only |
+| 2659 | [Make Array Empty](../problems/2659-make-array-empty/README.md) | Hard | Numbers are removed in increasing order; the scan pointer only goes round again when the next smallest sits before the previous one; each such wrap-around costs one extra pass over the numbers still left | local tests only |
+| 2660 | [Determine the Winner of a Bowling Game](../problems/2660-determine-the-winner-of-a-bowling-game/README.md) | Easy | Add up each player's pins, doubling a turn if either of the two turns before it was a strike (10 pins); compare the totals | local tests only |
+| 2661 | [First Completely Painted Row or Column](../problems/2661-first-completely-painted-row-or-column/README.md) | Medium | Remember where each value sits in the matrix; as values are painted, count painted cells per row and per column; stop at the first row or column that becomes full | local tests only |
+| 2662 | [Minimum Cost of a Path With Special Roads](../problems/2662-minimum-cost-of-a-path-with-special-roads/README.md) | Medium | Only the start and the ends of special roads matter as stops; from any stop you can walk to the target, or walk to a road's start and take the road; run Dijkstra over these stops | local tests only |
+| 2663 | [Lexicographically Smallest Beautiful String](../problems/2663-lexicographically-smallest-beautiful-string/README.md) | Hard | Find the rightmost position that can be raised to a letter (among the first k) differing from the two letters before it; then fill everything after it with the smallest letters that differ from their two predecessors | local tests only |
+| 2670 | [Find the Distinct Difference Array](../problems/2670-find-the-distinct-difference-array/README.md) | Easy | Count the distinct values of every suffix from the right; then walk from the left counting distinct values of the prefix; the answer at i is prefix count minus the count of the suffix after i | local tests only |
