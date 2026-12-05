@@ -1,0 +1,47 @@
+{
+  "id": 86,
+  "slug": "partition-list",
+  "title": "Partition List",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list",
+    "two-pointers"
+  ],
+  "patterns": [
+    "linked-list",
+    "dummy-head",
+    "stable-partition"
+  ],
+  "signature": {
+    "name": "partition",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "x",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_lists",
+      "name": "Build two lists and join them",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "move_in_place",
+      "name": "Move small nodes forward behind a boundary",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

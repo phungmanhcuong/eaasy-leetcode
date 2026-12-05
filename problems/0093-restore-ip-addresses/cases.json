@@ -1,0 +1,17 @@
+{
+  "check": "any_order",
+  "cases": [
+    {"name": "example 1", "args": ["25525511135"], "expected": ["255.255.11.135", "255.255.111.35"]},
+    {"name": "example 2, zeros", "args": ["0000"], "expected": ["0.0.0.0"]},
+    {"name": "example 3", "args": ["101023"], "expected": ["1.0.10.23", "1.0.102.3", "10.1.0.23", "10.10.2.3", "101.0.2.3"]},
+    {"name": "too short", "args": ["123"], "expected": []},
+    {"name": "too long", "args": ["1234567890123"], "expected": []},
+    {"name": "exactly four digits", "args": ["1234"], "expected": ["1.2.3.4"]},
+    {"name": "twelve digits, all 255", "args": ["255255255255"], "expected": ["255.255.255.255"]},
+    {"name": "256 is too large", "args": ["256256256256"], "expected": []},
+    {"name": "leading zeros forbid longer parts", "args": ["010010"], "expected": ["0.10.0.10", "0.100.1.0"]},
+    {"name": "five ones", "args": ["11111"], "expected": ["1.1.1.11", "1.1.11.1", "1.11.1.1", "11.1.1.1"]},
+    {"name": "zeros force single-digit parts", "args": ["00000"], "expected": []},
+    {"name": "mixed", "args": ["172162541"], "expected": ["17.216.25.41", "17.216.254.1", "172.16.25.41", "172.16.254.1", "172.162.5.41", "172.162.54.1"]}
+  ]
+}

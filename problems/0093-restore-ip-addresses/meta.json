@@ -1,0 +1,41 @@
+{
+  "id": 93,
+  "slug": "restore-ip-addresses",
+  "title": "Restore IP Addresses",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "backtracking"
+  ],
+  "patterns": [
+    "backtracking",
+    "string-partition",
+    "pruning"
+  ],
+  "signature": {
+    "name": "restoreIpAddresses",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "list<string>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking",
+      "name": "Backtracking: choose the length of each of the four parts",
+      "time": "O(1): at most 3^4 splits",
+      "space": "O(1)"
+    },
+    {
+      "file": "three_cuts",
+      "name": "Three nested loops for the three cut positions",
+      "time": "O(1): at most 27 splits",
+      "space": "O(1)"
+    }
+  ]
+}

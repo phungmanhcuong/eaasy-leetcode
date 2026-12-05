@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["great", "rgeat"], "expected": true},
+    {"name": "example 2", "args": ["abcde", "caebd"], "expected": false},
+    {"name": "example 3, one letter", "args": ["a", "a"], "expected": true},
+    {"name": "one letter, different", "args": ["a", "b"], "expected": false},
+    {"name": "equal strings", "args": ["abc", "abc"], "expected": true},
+    {"name": "full reversal", "args": ["abcd", "dcba"], "expected": true},
+    {"name": "two letters swapped", "args": ["ab", "ba"], "expected": true},
+    {"name": "same letters, not reachable (bdac)", "args": ["abcd", "bdac"], "expected": false},
+    {"name": "same letters, not reachable (cadb)", "args": ["abcd", "cadb"], "expected": false},
+    {"name": "different letter counts", "args": ["aab", "abb"], "expected": false},
+    {"name": "repeated letters", "args": ["aabb", "abab"], "expected": true},
+    {"name": "deeper swaps", "args": ["great", "rgtae"], "expected": true},
+    {"name": "all equal letters", "args": ["aaaa", "aaaa"], "expected": true},
+    {"name": "long, not reachable", "args": ["abcdefghijklmn", "efghijklmncadb"], "expected": false},
+    {"name": "long, rotated halves", "args": ["abcdefgh", "efghabcd"], "expected": true}
+  ]
+}

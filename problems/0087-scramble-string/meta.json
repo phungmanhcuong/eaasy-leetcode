@@ -1,0 +1,45 @@
+{
+  "id": 87,
+  "slug": "scramble-string",
+  "title": "Scramble String",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "interval-dp",
+    "memoized-recursion",
+    "string-partition"
+  ],
+  "signature": {
+    "name": "isScramble",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "memo_recursion",
+      "name": "Recursion over (start in s1, start in s2, length) with memo",
+      "time": "O(n^4)",
+      "space": "O(n^3)"
+    },
+    {
+      "file": "dp_table",
+      "name": "Bottom-up table by length",
+      "time": "O(n^4)",
+      "space": "O(n^3)"
+    }
+  ]
+}

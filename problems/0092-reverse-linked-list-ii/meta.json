@@ -1,0 +1,51 @@
+{
+  "id": 92,
+  "slug": "reverse-linked-list-ii",
+  "title": "Reverse Linked List II",
+  "difficulty": "Medium",
+  "topics": [
+    "linked-list"
+  ],
+  "patterns": [
+    "linked-list",
+    "reverse-sublist",
+    "pointer-rewiring",
+    "dummy-head"
+  ],
+  "signature": {
+    "name": "reverseBetween",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode",
+        "dealloc": false
+      },
+      {
+        "name": "left",
+        "type": "integer"
+      },
+      {
+        "name": "right",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "ListNode",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "head_insertion",
+      "name": "One pass: move each node to the front of the stretch",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "reverse_then_reconnect",
+      "name": "Reverse the stretch, then reconnect both ends",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

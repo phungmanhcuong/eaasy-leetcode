@@ -1,0 +1,41 @@
+{
+  "id": 91,
+  "slug": "decode-ways",
+  "title": "Decode Ways",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "linear-dp",
+    "string-dp",
+    "fibonacci"
+  ],
+  "signature": {
+    "name": "numDecodings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_variables",
+      "name": "Left to right with two rolling values",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "memo_recursion",
+      "name": "Recursion from each position with memo",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

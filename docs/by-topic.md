@@ -4,7 +4,7 @@
 
 Topics are LeetCode's own tags.
 
-[algorithm-x](#algorithm-x) (3) · [array](#array) (45) · [backtracking](#backtracking) (12) · [binary-search](#binary-search) (7) · [binary-tree](#binary-tree) (2) · [bit-manipulation](#bit-manipulation) (3) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (1) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (3) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (3) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (15) · [greedy](#greedy) (4) · [hash-table](#hash-table) (13) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (10) · [manacher](#manacher) (1) · [math](#math) (16) · [matrix](#matrix) (11) · [memoization](#memoization) (1) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (8) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (7) · [stack](#stack) (7) · [string](#string) (26) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (16) · [z-algorithm](#z-algorithm) (1)
+[algorithm-x](#algorithm-x) (3) · [array](#array) (47) · [backtracking](#backtracking) (15) · [binary-search](#binary-search) (7) · [binary-tree](#binary-tree) (2) · [bit-manipulation](#bit-manipulation) (5) · [boyer-moore-string-search-algorithm](#boyer-moore-string-search-algorithm) (1) · [bracket-sequences](#bracket-sequences) (3) · [breadth-first-search](#breadth-first-search) (1) · [bubble-sort](#bubble-sort) (1) · [combinatorics](#combinatorics) (1) · [dancing-links](#dancing-links) (1) · [depth-first-search](#depth-first-search) (3) · [design](#design) (1) · [divide-and-conquer](#divide-and-conquer) (3) · [doubly-linked-list](#doubly-linked-list) (1) · [dynamic-programming](#dynamic-programming) (17) · [greedy](#greedy) (4) · [hash-table](#hash-table) (13) · [heap-priority-queue](#heap-priority-queue) (1) · [knuth-morris-pratt-algorithm](#knuth-morris-pratt-algorithm) (1) · [linked-list](#linked-list) (12) · [manacher](#manacher) (1) · [math](#math) (17) · [matrix](#matrix) (11) · [memoization](#memoization) (1) · [merge-sort](#merge-sort) (1) · [monotonic-stack](#monotonic-stack) (3) · [newtons-method](#newtons-method) (1) · [quicksort](#quicksort) (2) · [range-minimum-maximum-query](#range-minimum-maximum-query) (1) · [recursion](#recursion) (8) · [simulation](#simulation) (5) · [sliding-window](#sliding-window) (3) · [sorting](#sorting) (8) · [stack](#stack) (7) · [string](#string) (29) · [string-matching](#string-matching) (1) · [tournament-sort](#tournament-sort) (1) · [tree](#tree) (2) · [trie](#trie) (1) · [two-pointers](#two-pointers) (18) · [z-algorithm](#z-algorithm) (1)
 
 ## algorithm-x
 
@@ -58,6 +58,8 @@ Topics are LeetCode's own tags.
 - 81. [Search in Rotated Sorted Array II](../problems/0081-search-in-rotated-sorted-array-ii/README.md) (Medium)
 - 84. [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) (Hard)
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
+- 88. [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) (Easy)
+- 90. [Subsets II](../problems/0090-subsets-ii/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## backtracking
@@ -74,6 +76,9 @@ Topics are LeetCode's own tags.
 - 77. [Combinations](../problems/0077-combinations/README.md) (Medium)
 - 78. [Subsets](../problems/0078-subsets/README.md) (Medium)
 - 79. [Word Search](../problems/0079-word-search/README.md) (Medium)
+- 89. [Gray Code](../problems/0089-gray-code/README.md) (Medium)
+- 90. [Subsets II](../problems/0090-subsets-ii/README.md) (Medium)
+- 93. [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) (Medium)
 
 ## binary-search
 
@@ -95,6 +100,8 @@ Topics are LeetCode's own tags.
 - 29. [Divide Two Integers](../problems/0029-divide-two-integers/README.md) (Medium)
 - 67. [Add Binary](../problems/0067-add-binary/README.md) (Medium)
 - 78. [Subsets](../problems/0078-subsets/README.md) (Medium)
+- 89. [Gray Code](../problems/0089-gray-code/README.md) (Medium)
+- 90. [Subsets II](../problems/0090-subsets-ii/README.md) (Medium)
 
 ## boyer-moore-string-search-algorithm
 
@@ -159,6 +166,8 @@ Topics are LeetCode's own tags.
 - 70. [Climbing Stairs](../problems/0070-climbing-stairs/README.md) (Easy)
 - 72. [Edit Distance](../problems/0072-edit-distance/README.md) (Medium)
 - 85. [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) (Hard)
+- 87. [Scramble String](../problems/0087-scramble-string/README.md) (Hard)
+- 91. [Decode Ways](../problems/0091-decode-ways/README.md) (Medium)
 
 ## greedy
 
@@ -202,6 +211,8 @@ Topics are LeetCode's own tags.
 - 61. [Rotate List](../problems/0061-rotate-list/README.md) (Medium)
 - 82. [Remove Duplicates from Sorted List II](../problems/0082-remove-duplicates-from-sorted-list-ii/README.md) (Medium)
 - 83. [Remove Duplicates from Sorted List](../problems/0083-remove-duplicates-from-sorted-list/README.md) (Easy)
+- 86. [Partition List](../problems/0086-partition-list/README.md) (Medium)
+- 92. [Reverse Linked List II](../problems/0092-reverse-linked-list-ii/README.md) (Medium)
 - 146. [LRU Cache](../problems/0146-lru-cache/README.md) (Medium)
 
 ## manacher
@@ -225,6 +236,7 @@ Topics are LeetCode's own tags.
 - 67. [Add Binary](../problems/0067-add-binary/README.md) (Medium)
 - 69. [Sqrt(x)](../problems/0069-sqrtx/README.md) (Easy)
 - 70. [Climbing Stairs](../problems/0070-climbing-stairs/README.md) (Easy)
+- 89. [Gray Code](../problems/0089-gray-code/README.md) (Medium)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## matrix
@@ -302,6 +314,7 @@ Topics are LeetCode's own tags.
 - 49. [Group Anagrams](../problems/0049-group-anagrams/README.md) (Medium)
 - 56. [Merge Intervals](../problems/0056-merge-intervals/README.md) (Medium)
 - 75. [Sort Colors](../problems/0075-sort-colors/README.md) (Medium)
+- 88. [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) (Easy)
 
 ## stack
 
@@ -341,6 +354,9 @@ Topics are LeetCode's own tags.
 - 72. [Edit Distance](../problems/0072-edit-distance/README.md) (Medium)
 - 76. [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) (Hard)
 - 79. [Word Search](../problems/0079-word-search/README.md) (Medium)
+- 87. [Scramble String](../problems/0087-scramble-string/README.md) (Hard)
+- 91. [Decode Ways](../problems/0091-decode-ways/README.md) (Medium)
+- 93. [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) (Medium)
 
 ## string-matching
 
@@ -376,6 +392,8 @@ Topics are LeetCode's own tags.
 - 75. [Sort Colors](../problems/0075-sort-colors/README.md) (Medium)
 - 80. [Remove Duplicates from Sorted Array II](../problems/0080-remove-duplicates-from-sorted-array-ii/README.md) (Medium)
 - 82. [Remove Duplicates from Sorted List II](../problems/0082-remove-duplicates-from-sorted-list-ii/README.md) (Medium)
+- 86. [Partition List](../problems/0086-partition-list/README.md) (Medium)
+- 88. [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) (Easy)
 - 189. [Rotate Array](../problems/0189-rotate-array/README.md) (Medium)
 
 ## z-algorithm

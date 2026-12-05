@@ -1,0 +1,44 @@
+{
+  "id": 90,
+  "slug": "subsets-ii",
+  "title": "Subsets II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "backtracking",
+    "subsets",
+    "skip-duplicates",
+    "cascading"
+  ],
+  "signature": {
+    "name": "subsetsWithDup",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "backtracking_skip",
+      "name": "Sort, backtrack, skip equal values at the same level",
+      "time": "O(n * 2^n) worst case",
+      "space": "O(n) besides the output"
+    },
+    {
+      "file": "cascading",
+      "name": "Extend only the newest subsets for a repeated value",
+      "time": "O(n * 2^n) worst case",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

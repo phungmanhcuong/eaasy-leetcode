@@ -1,0 +1,42 @@
+{
+  "id": 89,
+  "slug": "gray-code",
+  "title": "Gray Code",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "backtracking",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "bit-manipulation",
+    "gray-code",
+    "reflect-and-prefix"
+  ],
+  "signature": {
+    "name": "grayCode",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "formula",
+      "name": "Closed form: i XOR (i >> 1)",
+      "time": "O(2^n)",
+      "space": "O(1) besides the output"
+    },
+    {
+      "file": "reflect",
+      "name": "Reflect the sequence and set the next bit",
+      "time": "O(2^n)",
+      "space": "O(1) besides the output"
+    }
+  ]
+}

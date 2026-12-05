@@ -1,0 +1,59 @@
+{
+  "id": 88,
+  "slug": "merge-sorted-array",
+  "title": "Merge Sorted Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "merge",
+    "two-pointers-from-the-end",
+    "in-place-array"
+  ],
+  "signature": {
+    "name": "merge",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]",
+        "implicitsizeparam": false
+      },
+      {
+        "name": "m",
+        "type": "integer"
+      },
+      {
+        "name": "nums2",
+        "type": "integer[]",
+        "implicitsizeparam": false
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "void"
+    },
+    "output": {
+      "paramindex": 0
+    }
+  },
+  "approaches": [
+    {
+      "file": "merge_from_back",
+      "name": "Merge from the back into the free space",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "copy_then_merge",
+      "name": "Copy the first part aside, merge forwards",
+      "time": "O(m + n)",
+      "space": "O(m)"
+    }
+  ]
+}

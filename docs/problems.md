@@ -2,7 +2,7 @@
 
 # Problems by number
 
-89 problems solved.
+97 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -91,6 +91,14 @@
 | 83 | [Remove Duplicates from Sorted List](../problems/0083-remove-duplicates-from-sorted-list/README.md) | Easy | Loop: bypass a successor with the same value; Recursion: clean the rest, then decide about the head | local tests only |
 | 84 | [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) | Hard | One pass with a stack of rising bars; Nearest smaller bar on each side, then the areas; Divide at the lowest bar | local tests only |
 | 85 | [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) | Hard | A histogram per row, solved with a monotonic stack; Run lengths to the left, then look upwards | local tests only |
+| 86 | [Partition List](../problems/0086-partition-list/README.md) | Medium | Build two lists and join them; Move small nodes forward behind a boundary | local tests only |
+| 87 | [Scramble String](../problems/0087-scramble-string/README.md) | Hard | Recursion over (start in s1, start in s2, length) with memo; Bottom-up table by length | local tests only |
+| 88 | [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) | Easy | Merge from the back into the free space; Copy the first part aside, merge forwards | local tests only |
+| 89 | [Gray Code](../problems/0089-gray-code/README.md) | Medium | Closed form: i XOR (i >> 1); Reflect the sequence and set the next bit | local tests only |
+| 90 | [Subsets II](../problems/0090-subsets-ii/README.md) | Medium | Sort, backtrack, skip equal values at the same level; Extend only the newest subsets for a repeated value | local tests only |
+| 91 | [Decode Ways](../problems/0091-decode-ways/README.md) | Medium | Left to right with two rolling values; Recursion from each position with memo | local tests only |
+| 92 | [Reverse Linked List II](../problems/0092-reverse-linked-list-ii/README.md) | Medium | One pass: move each node to the front of the stretch; Reverse the stretch, then reconnect both ends | local tests only |
+| 93 | [Restore IP Addresses](../problems/0093-restore-ip-addresses/README.md) | Medium | Backtracking: choose the length of each of the four parts; Three nested loops for the three cut positions | local tests only |
 | 94 | [Binary Tree Inorder Traversal](../problems/0094-binary-tree-inorder-traversal/README.md) | Easy | Recursion; Loop with an explicit stack; Morris traversal (threads, no stack) | local tests only |
 | 104 | [Maximum Depth of Binary Tree](../problems/0104-maximum-depth-of-binary-tree/README.md) | Easy | Recursion: 1 + deeper side; Breadth-first, count the levels; Depth-first with an explicit stack | local tests only |
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
