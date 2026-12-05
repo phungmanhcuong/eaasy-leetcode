@@ -1,0 +1,39 @@
+{
+  "id": 1840,
+  "slug": "maximum-building-height",
+  "title": "Maximum Building Height",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "sorting"
+  ],
+  "patterns": [
+    "two-passes-over-limits",
+    "peak-between-two-caps"
+  ],
+  "signature": {
+    "name": "maxBuilding",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "restrictions"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "limits_both_ways",
+      "name": "Add the rule for building 1 (height 0), sort the limits, tighten each by its neighbours in a forward and a backward pass, then find the highest peak between each pair of neighbouring limits",
+      "time": "O(r log r)",
+      "space": "O(r)"
+    }
+  ]
+}

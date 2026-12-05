@@ -1,0 +1,40 @@
+{
+  "id": 1847,
+  "slug": "closest-room",
+  "title": "Closest Room",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "ordered-set"
+  ],
+  "patterns": [
+    "offline-queries-sorted-by-limit",
+    "sorted-set-closest-value"
+  ],
+  "signature": {
+    "name": "closestRoom",
+    "params": [
+      {
+        "name": "rooms",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "offline_sorted_ids",
+      "name": "Sort rooms by size and queries by minimum size, both from largest; add room ids that are big enough to a sorted set; the answer is the closest id in the set",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

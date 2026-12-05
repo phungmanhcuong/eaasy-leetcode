@@ -1,0 +1,59 @@
+{
+  "id": 1845,
+  "slug": "seat-reservation-manager",
+  "title": "Seat Reservation Manager",
+  "difficulty": "Medium",
+  "topics": [
+    "design",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "min-heap-of-free-seats",
+    "design"
+  ],
+  "signature": {
+    "classname": "SeatManager",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [],
+        "name": "reserve",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "seatNumber"
+          }
+        ],
+        "name": "unreserve",
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true,
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "heap_of_returned",
+      "name": "Hand out seats in order with a counter; returned seats go into a min-heap and are handed out first, smallest first",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

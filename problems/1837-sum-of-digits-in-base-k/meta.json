@@ -1,0 +1,36 @@
+{
+  "id": 1837,
+  "slug": "sum-of-digits-in-base-k",
+  "title": "Sum of Digits in Base K",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "digits-in-another-base"
+  ],
+  "signature": {
+    "name": "sumBase",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "base_k_digits",
+      "name": "Repeatedly take n % k as the next digit and divide n by k; add the digits",
+      "time": "O(log_k n)",
+      "space": "O(1)"
+    }
+  ]
+}

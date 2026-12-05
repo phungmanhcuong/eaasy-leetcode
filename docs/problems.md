@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1404 problems solved.
+1416 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1410,3 +1410,15 @@
 | 1829 | [Maximum XOR for Each Query](../problems/1829-maximum-xor-for-each-query/README.md) | Medium | Keep the XOR of the current array; the best k is its complement within maximumBit bits; then drop the last number by XOR-ing it out | local tests only |
 | 1830 | [Minimum Number of Operations to Make String Sorted](../problems/1830-minimum-number-of-operations-to-make-string-sorted/README.md) | Hard | Each operation moves to the previous permutation in sorted order, so the answer is how many arrangements of the letters come before s; count them letter by letter with factorials divided by repeat counts | local tests only |
 | 1832 | [Check if the Sentence Is Pangram](../problems/1832-check-if-the-sentence-is-pangram/README.md) | Easy | The sentence is a pangram when its set of letters has all 26 | local tests only |
+| 1833 | [Maximum Ice Cream Bars](../problems/1833-maximum-ice-cream-bars/README.md) | Medium | Sort the prices and buy from the cheapest until the coins run out | local tests only |
+| 1834 | [Single-Threaded CPU](../problems/1834-single-threaded-cpu/README.md) | Medium | Sort tasks by arrival; keep tasks that have arrived in a min-heap by (processing time, index); when the CPU is free take the top, or jump the clock to the next arrival if nothing is waiting | local tests only |
+| 1835 | [Find XOR Sum of All Pairs Bitwise AND](../problems/1835-find-xor-sum-of-all-pairs-bitwise-and/README.md) | Hard | AND spreads over XOR like multiplication over addition, so the XOR of all pairwise ANDs is (XOR of arr1) AND (XOR of arr2) | local tests only |
+| 1837 | [Sum of Digits in Base K](../problems/1837-sum-of-digits-in-base-k/README.md) | Easy | Repeatedly take n % k as the next digit and divide n by k; add the digits | local tests only |
+| 1838 | [Frequency of the Most Frequent Element](../problems/1838-frequency-of-the-most-frequent-element/README.md) | Medium | Sort; for each right end, the cheapest way to make the window equal raises everything to the right end's value; shrink from the left while that costs more than k | local tests only |
+| 1839 | [Longest Substring Of All Vowels in Order](../problems/1839-longest-substring-of-all-vowels-in-order/README.md) | Medium | Scan once; extend the current run while letters do not go backwards in a-e-i-o-u, counting distinct vowels; a run counts when it has all 5 | local tests only |
+| 1840 | [Maximum Building Height](../problems/1840-maximum-building-height/README.md) | Hard | Add the rule for building 1 (height 0), sort the limits, tighten each by its neighbours in a forward and a backward pass, then find the highest peak between each pair of neighbouring limits | local tests only |
+| 1844 | [Replace All Digits with Characters](../problems/1844-replace-all-digits-with-characters/README.md) | Easy | Replace each digit at an odd index by the letter before it shifted forward by that digit | local tests only |
+| 1845 | [Seat Reservation Manager](../problems/1845-seat-reservation-manager/README.md) | Medium | Hand out seats in order with a counter; returned seats go into a min-heap and are handed out first, smallest first | local tests only |
+| 1846 | [Maximum Element After Decreasing and Rearranging](../problems/1846-maximum-element-after-decreasing-and-rearranging/README.md) | Medium | Sort; the first value becomes 1 and every next value becomes min(itself, previous + 1); the last value is the answer | local tests only |
+| 1847 | [Closest Room](../problems/1847-closest-room/README.md) | Hard | Sort rooms by size and queries by minimum size, both from largest; add room ids that are big enough to a sorted set; the answer is the closest id in the set | local tests only |
+| 1848 | [Minimum Distance to the Target Element](../problems/1848-minimum-distance-to-the-target-element/README.md) | Easy | Check every index holding the target and keep the smallest distance to start | local tests only |

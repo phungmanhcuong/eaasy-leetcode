@@ -1,0 +1,41 @@
+{
+  "id": 1838,
+  "slug": "frequency-of-the-most-frequent-element",
+  "title": "Frequency of the Most Frequent Element",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sliding-window",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sort-and-sliding-window-with-a-budget"
+  ],
+  "signature": {
+    "name": "maxFrequency",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_raise_to_max",
+      "name": "Sort; for each right end, the cheapest way to make the window equal raises everything to the right end's value; shrink from the left while that costs more than k",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    }
+  ]
+}

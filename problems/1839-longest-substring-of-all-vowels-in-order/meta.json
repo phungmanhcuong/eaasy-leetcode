@@ -1,0 +1,33 @@
+{
+  "id": 1839,
+  "slug": "longest-substring-of-all-vowels-in-order",
+  "title": "Longest Substring Of All Vowels in Order",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "sliding-window"
+  ],
+  "patterns": [
+    "scan-runs-of-vowels-in-order"
+  ],
+  "signature": {
+    "name": "longestBeautifulSubstring",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ordered_run",
+      "name": "Scan once; extend the current run while letters do not go backwards in a-e-i-o-u, counting distinct vowels; a run counts when it has all 5",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

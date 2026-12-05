@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "SeatManager",
+        "reserve",
+        "reserve",
+        "unreserve",
+        "reserve",
+        "reserve",
+        "reserve",
+        "reserve",
+        "unreserve"
+      ],
+      "args": [
+        [
+          5
+        ],
+        [],
+        [],
+        [
+          2
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          5
+        ]
+      ],
+      "expected": [
+        null,
+        1,
+        2,
+        null,
+        2,
+        3,
+        4,
+        5,
+        null
+      ]
+    },
+    {
+      "name": "smallest returned seat first",
+      "ops": [
+        "SeatManager",
+        "reserve",
+        "reserve",
+        "reserve",
+        "unreserve",
+        "unreserve",
+        "reserve",
+        "reserve"
+      ],
+      "args": [
+        [
+          3
+        ],
+        [],
+        [],
+        [],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        1,
+        2,
+        3,
+        null,
+        null,
+        1,
+        3
+      ]
+    }
+  ]
+}

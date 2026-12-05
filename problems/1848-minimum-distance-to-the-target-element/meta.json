@@ -1,0 +1,40 @@
+{
+  "id": 1848,
+  "slug": "minimum-distance-to-the-target-element",
+  "title": "Minimum Distance to the Target Element",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-for-the-nearest-match"
+  ],
+  "signature": {
+    "name": "getMinDistance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      },
+      {
+        "type": "integer",
+        "name": "start"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nearest_target",
+      "name": "Check every index holding the target and keep the smallest distance to start",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

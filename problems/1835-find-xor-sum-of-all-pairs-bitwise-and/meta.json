@@ -1,0 +1,38 @@
+{
+  "id": 1835,
+  "slug": "find-xor-sum-of-all-pairs-bitwise-and",
+  "title": "Find XOR Sum of All Pairs Bitwise AND",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "bit-manipulation"
+  ],
+  "patterns": [
+    "and-distributes-over-xor"
+  ],
+  "signature": {
+    "name": "getXORSum",
+    "params": [
+      {
+        "name": "arr1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "arr2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "xor_then_and",
+      "name": "AND spreads over XOR like multiplication over addition, so the XOR of all pairwise ANDs is (XOR of arr1) AND (XOR of arr2)",
+      "time": "O(m + n)",
+      "space": "O(1)"
+    }
+  ]
+}

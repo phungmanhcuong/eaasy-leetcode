@@ -1,0 +1,34 @@
+{
+  "id": 1846,
+  "slug": "maximum-element-after-decreasing-and-rearranging",
+  "title": "Maximum Element After Decreasing and Rearranging",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-and-cap-by-previous-plus-one"
+  ],
+  "signature": {
+    "name": "maximumElementAfterDecrementingAndRearranging",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_and_cap",
+      "name": "Sort; the first value becomes 1 and every next value becomes min(itself, previous + 1); the last value is the answer",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

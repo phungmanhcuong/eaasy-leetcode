@@ -1,0 +1,34 @@
+{
+  "id": 1834,
+  "slug": "single-threaded-cpu",
+  "title": "Single-Threaded CPU",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "simulate-with-a-heap-of-ready-tasks"
+  ],
+  "signature": {
+    "name": "getOrder",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "ready_heap",
+      "name": "Sort tasks by arrival; keep tasks that have arrived in a min-heap by (processing time, index); when the CPU is free take the top, or jump the clock to the next arrival if nothing is waiting",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
