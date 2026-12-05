@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1790 problems solved.
+1802 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1796,3 +1796,15 @@
 | 2328 | [Number of Increasing Paths in a Grid](../problems/2328-number-of-increasing-paths-in-a-grid/README.md) | Hard | paths[cell] = increasing paths that end at that cell = 1 + the paths ending at each smaller neighbour; handle cells from small to large values so neighbours are ready; add everything up | local tests only |
 | 2331 | [Evaluate Boolean Binary Tree](../problems/2331-evaluate-boolean-binary-tree/README.md) | Easy | A leaf is its own value (0 or 1); an inner node is the OR (2) or the AND (3) of its two children's results | local tests only |
 | 2332 | [The Latest Time to Catch a Bus](../problems/2332-the-latest-time-to-catch-a-bus/README.md) | Medium | Sort buses and passengers and simulate who boards; on the last bus, you can arrive at its departure time if it has room, otherwise just before the last passenger who boarded it; then step back past any time already taken | local tests only |
+| 2333 | [Minimum Sum of Squared Difference](../problems/2333-minimum-sum-of-squared-difference/README.md) | Medium | Only the differences matter, and the two budgets can be pooled; always shrink the largest differences: binary search the level L that the budget can cut every difference down to, then spend what is left lowering some L's to L - 1 | local tests only |
+| 2334 | [Subarray With Elements Greater Than Varying Threshold](../problems/2334-subarray-with-elements-greater-than-varying-threshold/README.md) | Hard | For each number as the smallest of its window, a monotonic stack finds the widest window around it; that window of length L works if the number is greater than threshold / L | local tests only |
+| 2335 | [Minimum Amount of Time to Fill Cups](../problems/2335-minimum-amount-of-time-to-fill-cups/README.md) | Easy | Each second fills at most 2 cups and never 2 of the same kind, so you need at least ceil(total / 2) seconds and at least as many as the largest kind; that bound can always be reached | local tests only |
+| 2336 | [Smallest Number in Infinite Set](../problems/2336-smallest-number-in-infinite-set/README.md) | Medium | Numbers from `next` upwards are all still in the set; numbers below it that were added back sit in a min-heap (with a set to avoid duplicates); pop takes the heap's smallest if any, else `next` | local tests only |
+| 2337 | [Move Pieces to Obtain a String](../problems/2337-move-pieces-to-obtain-a-string/README.md) | Medium | Pieces never pass each other, so the k-th piece of start must become the k-th piece of target: same letter, and an L may only have moved left, an R only right | local tests only |
+| 2338 | [Count the Number of Ideal Arrays](../problems/2338-count-the-number-of-ideal-arrays/README.md) | Hard | An ideal array ending at value v is a chain of divisors; for each prime p^e in v, the e steps where p is added can be spread over the n positions in C(n - 1 + e, e) ways, independently per prime; add the product over all v | local tests only |
+| 2341 | [Maximum Number of Pairs in Array](../problems/2341-maximum-number-of-pairs-in-array/README.md) | Easy | Count each number; every count c gives c / 2 pairs and c % 2 leftovers | local tests only |
+| 2342 | [Max Sum of a Pair With Equal Sum of Digits](../problems/2342-max-sum-of-a-pair-with-equal-sum-of-digits/README.md) | Medium | Group by digit sum; walk the numbers keeping the largest number seen so far for each digit sum; each number pairs with that best one | local tests only |
+| 2343 | [Query Kth Smallest Trimmed Number](../problems/2343-query-kth-smallest-trimmed-number/README.md) | Medium | For each query, take the last `trim` characters of every number (all the same length, so text order is number order), sort the indexes by (trimmed text, index) and pick the k-th | local tests only |
+| 2344 | [Minimum Deletions to Make Array Divisible](../problems/2344-minimum-deletions-to-make-array-divisible/README.md) | Hard | A number divides every value of numsDivide exactly when it divides their gcd; sort nums and delete everything before the first number that divides the gcd | local tests only |
+| 2347 | [Best Poker Hand](../problems/2347-best-poker-hand/README.md) | Easy | Check the hands from best to worst: all suits equal (Flush), a rank three or more times, a rank twice, otherwise High Card | local tests only |
+| 2348 | [Number of Zero-Filled Subarrays](../problems/2348-number-of-zero-filled-subarrays/README.md) | Medium | Track the length of the current run of zeros; each zero ends that many all-zero subarrays | local tests only |

@@ -1,0 +1,39 @@
+{
+  "id": 2334,
+  "slug": "subarray-with-elements-greater-than-varying-threshold",
+  "title": "Subarray With Elements Greater Than Varying Threshold",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "stack",
+    "union-find",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "monotonic-stack-widest-window"
+  ],
+  "signature": {
+    "name": "validSubarraySize",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "threshold"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "each_as_minimum",
+      "name": "For each number as the smallest of its window, a monotonic stack finds the widest window around it; that window of length L works if the number is greater than threshold / L",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

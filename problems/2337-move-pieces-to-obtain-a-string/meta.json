@@ -1,0 +1,37 @@
+{
+  "id": 2337,
+  "slug": "move-pieces-to-obtain-a-string",
+  "title": "Move Pieces to Obtain a String",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string"
+  ],
+  "patterns": [
+    "match-pieces-in-order"
+  ],
+  "signature": {
+    "name": "canChange",
+    "params": [
+      {
+        "name": "start",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pair_pieces",
+      "name": "Pieces never pass each other, so the k-th piece of start must become the k-th piece of target: same letter, and an L may only have moved left, an R only right",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

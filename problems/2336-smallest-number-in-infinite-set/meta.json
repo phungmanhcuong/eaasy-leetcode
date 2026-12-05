@@ -1,0 +1,55 @@
+{
+  "id": 2336,
+  "slug": "smallest-number-in-infinite-set",
+  "title": "Smallest Number in Infinite Set",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "design",
+    "heap-priority-queue",
+    "ordered-set"
+  ],
+  "patterns": [
+    "pointer-plus-heap",
+    "design"
+  ],
+  "signature": {
+    "classname": "SmallestInfiniteSet",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [],
+        "name": "popSmallest",
+        "return": {
+          "type": "integer"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "num"
+          }
+        ],
+        "name": "addBack",
+        "return": {
+          "type": "void"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "next_plus_returned",
+      "name": "Numbers from `next` upwards are all still in the set; numbers below it that were added back sit in a min-heap (with a set to avoid duplicates); pop takes the heap's smallest if any, else `next`",
+      "time": "O(log n) per call",
+      "space": "O(n)"
+    }
+  ]
+}

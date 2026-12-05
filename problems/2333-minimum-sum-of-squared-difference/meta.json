@@ -1,0 +1,49 @@
+{
+  "id": 2333,
+  "slug": "minimum-sum-of-squared-difference",
+  "title": "Minimum Sum of Squared Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "level-the-largest",
+    "binary-search-on-the-answer"
+  ],
+  "signature": {
+    "name": "minSumSquareDiff",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      },
+      {
+        "type": "integer",
+        "name": "k1"
+      },
+      {
+        "type": "integer",
+        "name": "k2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "lower_to_a_level",
+      "name": "Only the differences matter, and the two budgets can be pooled; always shrink the largest differences: binary search the level L that the budget can cut every difference down to, then spend what is left lowering some L's to L - 1",
+      "time": "O(n log max)",
+      "space": "O(n)"
+    }
+  ]
+}

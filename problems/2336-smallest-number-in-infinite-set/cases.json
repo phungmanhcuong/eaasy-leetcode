@@ -1,0 +1,75 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "ops": [
+        "SmallestInfiniteSet",
+        "addBack",
+        "popSmallest",
+        "popSmallest",
+        "popSmallest",
+        "addBack",
+        "popSmallest",
+        "popSmallest",
+        "popSmallest"
+      ],
+      "args": [
+        [],
+        [
+          2
+        ],
+        [],
+        [],
+        [],
+        [
+          1
+        ],
+        [],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        null,
+        1,
+        2,
+        3,
+        null,
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "adding back twice",
+      "ops": [
+        "SmallestInfiniteSet",
+        "popSmallest",
+        "addBack",
+        "addBack",
+        "popSmallest",
+        "popSmallest"
+      ],
+      "args": [
+        [],
+        [],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [],
+        []
+      ],
+      "expected": [
+        null,
+        1,
+        null,
+        null,
+        1,
+        2
+      ]
+    }
+  ]
+}

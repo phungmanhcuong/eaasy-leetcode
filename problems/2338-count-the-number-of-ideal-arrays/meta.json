@@ -1,0 +1,42 @@
+{
+  "id": 2338,
+  "slug": "count-the-number-of-ideal-arrays",
+  "title": "Count the Number of Ideal Arrays",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "dynamic-programming",
+    "combinatorics",
+    "number-theory",
+    "prime-factorization",
+    "fermats-little-theorem"
+  ],
+  "patterns": [
+    "count-by-prime-exponents",
+    "stars-and-bars"
+  ],
+  "signature": {
+    "name": "idealArrays",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "maxValue"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "prime_exponents",
+      "name": "An ideal array ending at value v is a chain of divisors; for each prime p^e in v, the e steps where p is added can be spread over the n positions in C(n - 1 + e, e) ways, independently per prime; add the product over all v",
+      "time": "O(maxValue log maxValue)",
+      "space": "O(n + maxValue)"
+    }
+  ]
+}

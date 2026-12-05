@@ -1,0 +1,35 @@
+{
+  "id": 2342,
+  "slug": "max-sum-of-a-pair-with-equal-sum-of-digits",
+  "title": "Max Sum of a Pair With Equal Sum of Digits",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "best-earlier-in-the-same-group"
+  ],
+  "signature": {
+    "name": "maximumSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_per_digit_sum",
+      "name": "Group by digit sum; walk the numbers keeping the largest number seen so far for each digit sum; each number pairs with that best one",
+      "time": "O(n log max)",
+      "space": "O(1)"
+    }
+  ]
+}

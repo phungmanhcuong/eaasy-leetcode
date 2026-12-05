@@ -1,0 +1,34 @@
+{
+  "id": 2341,
+  "slug": "maximum-number-of-pairs-in-array",
+  "title": "Maximum Number of Pairs in Array",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-parity"
+  ],
+  "signature": {
+    "name": "numberOfPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pairs_and_leftovers",
+      "name": "Count each number; every count c gives c / 2 pairs and c % 2 leftovers",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

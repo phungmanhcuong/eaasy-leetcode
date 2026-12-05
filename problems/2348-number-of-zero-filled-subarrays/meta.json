@@ -1,0 +1,33 @@
+{
+  "id": 2348,
+  "slug": "number-of-zero-filled-subarrays",
+  "title": "Number of Zero-Filled Subarrays",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "count-subarrays-by-run-length"
+  ],
+  "signature": {
+    "name": "zeroFilledSubarray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_runs",
+      "name": "Track the length of the current run of zeros; each zero ends that many all-zero subarrays",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

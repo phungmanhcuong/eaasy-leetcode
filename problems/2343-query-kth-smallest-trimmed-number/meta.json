@@ -1,0 +1,42 @@
+{
+  "id": 2343,
+  "slug": "query-kth-smallest-trimmed-number",
+  "title": "Query Kth Smallest Trimmed Number",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "string",
+    "divide-and-conquer",
+    "sorting",
+    "heap-priority-queue",
+    "radix-sort",
+    "quickselect"
+  ],
+  "patterns": [
+    "sort-strings-with-index"
+  ],
+  "signature": {
+    "name": "smallestTrimmedNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "string[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_per_query",
+      "name": "For each query, take the last `trim` characters of every number (all the same length, so text order is number order), sort the indexes by (trimmed text, index) and pick the k-th",
+      "time": "O(q * n log n * L)",
+      "space": "O(n)"
+    }
+  ]
+}

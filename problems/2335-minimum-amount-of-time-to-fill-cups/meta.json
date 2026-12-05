@@ -1,0 +1,35 @@
+{
+  "id": 2335,
+  "slug": "minimum-amount-of-time-to-fill-cups",
+  "title": "Minimum Amount of Time to Fill Cups",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "lower-bound-is-reachable"
+  ],
+  "signature": {
+    "name": "fillCups",
+    "params": [
+      {
+        "name": "amount",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "max_or_half",
+      "name": "Each second fills at most 2 cups and never 2 of the same kind, so you need at least ceil(total / 2) seconds and at least as many as the largest kind; that bound can always be reached",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

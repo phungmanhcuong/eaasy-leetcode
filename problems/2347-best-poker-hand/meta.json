@@ -1,0 +1,38 @@
+{
+  "id": 2347,
+  "slug": "best-poker-hand",
+  "title": "Best Poker Hand",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "check-in-rank-order"
+  ],
+  "signature": {
+    "name": "bestHand",
+    "params": [
+      {
+        "name": "ranks",
+        "type": "integer[]"
+      },
+      {
+        "type": "character[]",
+        "name": "suits"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "rank_checks",
+      "name": "Check the hands from best to worst: all suits equal (Flush), a rank three or more times, a rank twice, otherwise High Card",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

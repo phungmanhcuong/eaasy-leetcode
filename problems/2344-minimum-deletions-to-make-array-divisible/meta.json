@@ -1,0 +1,42 @@
+{
+  "id": 2344,
+  "slug": "minimum-deletions-to-make-array-divisible",
+  "title": "Minimum Deletions to Make Array Divisible",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "sorting",
+    "heap-priority-queue",
+    "number-theory",
+    "euclidean-algorithm",
+    "greatest-common-divisor"
+  ],
+  "patterns": [
+    "gcd-then-smallest-divisor"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "numsDivide"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "gcd_then_scan",
+      "name": "A number divides every value of numsDivide exactly when it divides their gcd; sort nums and delete everything before the first number that divides the gcd",
+      "time": "O(n log n + m log max)",
+      "space": "O(n)"
+    }
+  ]
+}
