@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["11111222223", 3], "expected": "135"},
+    {"name": "example 2", "args": ["00000000", 3], "expected": "000"},
+    {"name": "already short", "args": ["12", 3], "expected": "12"}
+  ]
+}

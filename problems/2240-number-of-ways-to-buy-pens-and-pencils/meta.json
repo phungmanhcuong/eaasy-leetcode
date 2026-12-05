@@ -1,0 +1,41 @@
+{
+  "id": 2240,
+  "slug": "number-of-ways-to-buy-pens-and-pencils",
+  "title": "Number of Ways to Buy Pens and Pencils",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "enumeration"
+  ],
+  "patterns": [
+    "loop-over-one-choice"
+  ],
+  "signature": {
+    "name": "waysToBuyPensPencils",
+    "params": [
+      {
+        "name": "total",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "cost1"
+      },
+      {
+        "type": "integer",
+        "name": "cost2"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_per_pens",
+      "name": "For each number of pens you can afford, the money left buys 0 to (left / cost2) pencils, which is left / cost2 + 1 choices; add them up",
+      "time": "O(total / cost1)",
+      "space": "O(1)"
+    }
+  ]
+}

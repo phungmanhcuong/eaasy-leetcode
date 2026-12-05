@@ -1,0 +1,54 @@
+{
+  "id": 2234,
+  "slug": "maximum-total-beauty-of-the-gardens",
+  "title": "Maximum Total Beauty of the Gardens",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "sorting",
+    "enumeration",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sort-prefix-sums-binary-search"
+  ],
+  "signature": {
+    "name": "maximumBeauty",
+    "params": [
+      {
+        "name": "flowers",
+        "type": "integer[]"
+      },
+      {
+        "type": "long",
+        "name": "newFlowers"
+      },
+      {
+        "type": "integer",
+        "name": "target"
+      },
+      {
+        "type": "integer",
+        "name": "full"
+      },
+      {
+        "type": "integer",
+        "name": "partial"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "complete_from_the_top",
+      "name": "Sort the gardens (capped at target); try every number of complete gardens, made from the largest ones; spend the rest raising the smallest gardens as evenly as possible (prefix sums and binary search find how high the minimum can go, below target)",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

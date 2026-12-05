@@ -1,0 +1,33 @@
+{
+  "id": 2236,
+  "slug": "root-equals-sum-of-children",
+  "title": "Root Equals Sum of Children",
+  "difficulty": "Easy",
+  "topics": [
+    "tree",
+    "binary-tree"
+  ],
+  "patterns": [
+    "basics"
+  ],
+  "signature": {
+    "name": "checkTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_sum",
+      "name": "Compare the root's value with the sum of its two children",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

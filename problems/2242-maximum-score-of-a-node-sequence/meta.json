@@ -1,0 +1,40 @@
+{
+  "id": 2242,
+  "slug": "maximum-score-of-a-node-sequence",
+  "title": "Maximum Score of a Node Sequence",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "graph",
+    "sorting",
+    "enumeration"
+  ],
+  "patterns": [
+    "fix-the-middle-edge",
+    "top-k-neighbours"
+  ],
+  "signature": {
+    "name": "maximumScore",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "scores"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "middle_edge",
+      "name": "A 4-node path a-b-c-d has a middle edge b-c; for every edge, try the best few neighbours of b as a and of c as d (keeping only each node's 3 best neighbours is enough to avoid clashes)",
+      "time": "O(E log E)",
+      "space": "O(n)"
+    }
+  ]
+}

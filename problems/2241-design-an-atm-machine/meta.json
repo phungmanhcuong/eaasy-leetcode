@@ -1,0 +1,59 @@
+{
+  "id": 2241,
+  "slug": "design-an-atm-machine",
+  "title": "Design an ATM Machine",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "design"
+  ],
+  "patterns": [
+    "greedy-largest-first-then-commit",
+    "design"
+  ],
+  "signature": {
+    "classname": "ATM",
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer[]",
+            "name": "banknotesCount"
+          }
+        ],
+        "name": "deposit",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "amount"
+          }
+        ],
+        "name": "withdraw",
+        "return": {
+          "type": "integer[]"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "largest_notes_first",
+      "name": "Keep the count of each note; to withdraw, take as many of the largest note as fit, then the next, and so on; only if the amount is paid exactly, remove the notes, otherwise change nothing",
+      "time": "O(1) per call",
+      "space": "O(1)"
+    }
+  ]
+}

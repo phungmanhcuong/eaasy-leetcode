@@ -1,0 +1,37 @@
+{
+  "id": 2243,
+  "slug": "calculate-digit-sum-of-a-string",
+  "title": "Calculate Digit Sum of a String",
+  "difficulty": "Easy",
+  "topics": [
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "simulate"
+  ],
+  "signature": {
+    "name": "digitSum",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "repeat_rounds",
+      "name": "While the string is longer than k, cut it into groups of k, replace each group by its digit sum, and join",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

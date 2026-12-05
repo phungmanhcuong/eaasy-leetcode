@@ -1,0 +1,36 @@
+{
+  "id": 2235,
+  "slug": "add-two-integers",
+  "title": "Add Two Integers",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "basics"
+  ],
+  "signature": {
+    "name": "sum",
+    "params": [
+      {
+        "name": "num1",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "num2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "add",
+      "name": "Return num1 + num2",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

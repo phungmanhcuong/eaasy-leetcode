@@ -1,0 +1,8 @@
+{
+  "check": "custom",
+  "cases": [
+    {"name": "example 1", "args": ["247+38"], "expected": "2(47+38)"},
+    {"name": "example 2", "args": ["12+34"], "expected": "1(2+3)4"},
+    {"name": "example 3", "args": ["999+999"], "expected": "(999+999)"}
+  ]
+}

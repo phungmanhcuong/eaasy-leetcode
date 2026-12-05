@@ -1,0 +1,33 @@
+{
+  "id": 2232,
+  "slug": "minimize-result-by-adding-parentheses-to-expression",
+  "title": "Minimize Result by Adding Parentheses to Expression",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-split"
+  ],
+  "signature": {
+    "name": "minimizeResult",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_bracket_places",
+      "name": "The '(' goes somewhere in the left number and the ')' somewhere in the right number; try every pair of places; the value is a * (b + c) * d, where an empty a or d counts as 1",
+      "time": "O(len^2)",
+      "space": "O(len)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2239,
+  "slug": "find-closest-number-to-zero",
+  "title": "Find Closest Number to Zero",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-with-tie-break"
+  ],
+  "signature": {
+    "name": "findClosestNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closest",
+      "name": "Keep the number with the smallest absolute value; on a tie, keep the larger one",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

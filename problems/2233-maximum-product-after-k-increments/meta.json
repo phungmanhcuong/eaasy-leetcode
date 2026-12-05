@@ -1,0 +1,38 @@
+{
+  "id": 2233,
+  "slug": "maximum-product-after-k-increments",
+  "title": "Maximum Product After K Increments",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-with-a-min-heap"
+  ],
+  "signature": {
+    "name": "maximumProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "raise_smallest",
+      "name": "Always add 1 to the smallest number (a min-heap): that raises the product by the largest factor; then multiply everything mod 10^9 + 7",
+      "time": "O((n + k) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

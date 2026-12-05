@@ -1,0 +1,34 @@
+{
+  "id": 2245,
+  "slug": "maximum-trailing-zeros-in-a-cornered-path",
+  "title": "Maximum Trailing Zeros in a Cornered Path",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "prefix-sums-of-factor-counts"
+  ],
+  "signature": {
+    "name": "maxTrailingZeros",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "corner_prefix_sums",
+      "name": "Trailing zeros of a product = min(factors of 2, factors of 5); paths only gain factors when longer, so a best path runs to the grid edges; with row and column prefix sums of 2s and 5s, try every corner cell with each of the 4 turn shapes",
+      "time": "O(m * n)",
+      "space": "O(m * n)"
+    }
+  ]
+}

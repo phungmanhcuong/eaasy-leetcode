@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1711 problems solved.
+1723 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1717,3 +1717,15 @@
 | 2226 | [Maximum Candies Allocated to K Children](../problems/2226-maximum-candies-allocated-to-k-children/README.md) | Medium | Binary search the pile size x; a pile of c candies gives c / x children their share; x works when that adds up to at least k | local tests only |
 | 2227 | [Encrypt and Decrypt Strings](../problems/2227-encrypt-and-decrypt-strings/README.md) | Hard | Encrypt by mapping each letter; for decrypt, do not search backwards: encrypt every dictionary word once and count the results, so a decrypt query is one lookup | local tests only |
 | 2231 | [Largest Number After Digit Swaps by Parity](../problems/2231-largest-number-after-digit-swaps-by-parity/README.md) | Easy | Digits can only swap with digits of the same parity, so the odd digits keep the odd places and the even digits the even places; put the largest of each group first | local tests only |
+| 2232 | [Minimize Result by Adding Parentheses to Expression](../problems/2232-minimize-result-by-adding-parentheses-to-expression/README.md) | Medium | The '(' goes somewhere in the left number and the ')' somewhere in the right number; try every pair of places; the value is a * (b + c) * d, where an empty a or d counts as 1 | local tests only |
+| 2233 | [Maximum Product After K Increments](../problems/2233-maximum-product-after-k-increments/README.md) | Medium | Always add 1 to the smallest number (a min-heap): that raises the product by the largest factor; then multiply everything mod 10^9 + 7 | local tests only |
+| 2234 | [Maximum Total Beauty of the Gardens](../problems/2234-maximum-total-beauty-of-the-gardens/README.md) | Hard | Sort the gardens (capped at target); try every number of complete gardens, made from the largest ones; spend the rest raising the smallest gardens as evenly as possible (prefix sums and binary search find how high the minimum can go, below target) | local tests only |
+| 2235 | [Add Two Integers](../problems/2235-add-two-integers/README.md) | Easy | Return num1 + num2 | local tests only |
+| 2236 | [Root Equals Sum of Children](../problems/2236-root-equals-sum-of-children/README.md) | Easy | Compare the root's value with the sum of its two children | local tests only |
+| 2239 | [Find Closest Number to Zero](../problems/2239-find-closest-number-to-zero/README.md) | Easy | Keep the number with the smallest absolute value; on a tie, keep the larger one | local tests only |
+| 2240 | [Number of Ways to Buy Pens and Pencils](../problems/2240-number-of-ways-to-buy-pens-and-pencils/README.md) | Medium | For each number of pens you can afford, the money left buys 0 to (left / cost2) pencils, which is left / cost2 + 1 choices; add them up | local tests only |
+| 2241 | [Design an ATM Machine](../problems/2241-design-an-atm-machine/README.md) | Medium | Keep the count of each note; to withdraw, take as many of the largest note as fit, then the next, and so on; only if the amount is paid exactly, remove the notes, otherwise change nothing | local tests only |
+| 2242 | [Maximum Score of a Node Sequence](../problems/2242-maximum-score-of-a-node-sequence/README.md) | Hard | A 4-node path a-b-c-d has a middle edge b-c; for every edge, try the best few neighbours of b as a and of c as d (keeping only each node's 3 best neighbours is enough to avoid clashes) | local tests only |
+| 2243 | [Calculate Digit Sum of a String](../problems/2243-calculate-digit-sum-of-a-string/README.md) | Easy | While the string is longer than k, cut it into groups of k, replace each group by its digit sum, and join | local tests only |
+| 2244 | [Minimum Rounds to Complete All Tasks](../problems/2244-minimum-rounds-to-complete-all-tasks/README.md) | Medium | Count each difficulty; a count of 1 is impossible; any other count c takes ceil(c / 3) rounds of 2 or 3 tasks | local tests only |
+| 2245 | [Maximum Trailing Zeros in a Cornered Path](../problems/2245-maximum-trailing-zeros-in-a-cornered-path/README.md) | Medium | Trailing zeros of a product = min(factors of 2, factors of 5); paths only gain factors when longer, so a best path runs to the grid edges; with row and column prefix sums of 2s and 5s, try every corner cell with each of the 4 turn shapes | local tests only |
