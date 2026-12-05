@@ -1,0 +1,38 @@
+{
+  "id": 3768,
+  "slug": "minimum-inversion-count-in-subarrays-of-fixed-length",
+  "title": "Minimum Inversion Count in Subarrays of Fixed Length",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "segment-tree",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-with-fenwick"
+  ],
+  "signature": {
+    "name": "minInversionCount",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_inversions",
+      "name": "Slide a window of length k; a Fenwick tree over value ranks holds the window; adding a number on the right adds the count of bigger numbers in the window, removing one on the left subtracts the count of smaller ones; keep the smallest total",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

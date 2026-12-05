@@ -1,0 +1,34 @@
+{
+  "id": 3776,
+  "slug": "minimum-moves-to-balance-circular-array",
+  "title": "Minimum Moves to Balance Circular Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-nearest-first"
+  ],
+  "signature": {
+    "name": "minMoves",
+    "params": [
+      {
+        "name": "balance",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "nearest_donors",
+      "name": "At most one spot is negative; it must receive what it lacks, and a unit from distance d costs d moves; take units from the spots at distance 1 on both sides, then distance 2, and so on around the circle",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

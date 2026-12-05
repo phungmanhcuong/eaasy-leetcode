@@ -1,0 +1,45 @@
+{
+  "id": 3762,
+  "slug": "minimum-operations-to-equalize-subarrays",
+  "title": "Minimum Operations to Equalize Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "binary-indexed-tree",
+    "segment-tree",
+    "sorting"
+  ],
+  "patterns": [
+    "persistent-segment-tree-median"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "median_by_versions",
+      "name": "Steps of size k keep each number's remainder mod k, so a range is only possible if all remainders match (checked with a prefix count); then work with q = number / k and move everything to the median q; a persistent segment tree over the prefixes finds the range's median and the sum of the values below it",
+      "time": "O((n + q) log n)",
+      "space": "O(n log n)"
+    }
+  ]
+}

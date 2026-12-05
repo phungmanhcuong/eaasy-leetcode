@@ -1,0 +1,4 @@
+class Solution:
+    def absDifference(self, nums: List[int], k: int) -> int:
+        a = sorted(nums)
+        return abs(sum(a[-k:]) - sum(a[:k]))  # k largest minus k smallest

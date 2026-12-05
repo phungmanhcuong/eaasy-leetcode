@@ -1,0 +1,37 @@
+{
+  "id": 3774,
+  "slug": "absolute-difference-between-maximum-and-minimum-k-elements",
+  "title": "Absolute Difference Between Maximum and Minimum K Elements",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "sort"
+  ],
+  "signature": {
+    "name": "absDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "top_minus_bottom",
+      "name": "Sort; add the k largest numbers, subtract the k smallest, and take the absolute value",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

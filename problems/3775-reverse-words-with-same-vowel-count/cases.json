@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["cat and mice"], "expected": "cat dna mice"},
+    {"name": "example 2", "args": ["book is nice"], "expected": "book is ecin"},
+    {"name": "example 3", "args": ["banana healthy"], "expected": "banana healthy"}
+  ]
+}

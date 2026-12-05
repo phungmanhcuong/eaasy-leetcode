@@ -1,0 +1,35 @@
+{
+  "id": 3780,
+  "slug": "maximum-sum-of-three-numbers-divisible-by-three",
+  "title": "Maximum Sum of Three Numbers Divisible by Three",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "group-by-remainder"
+  ],
+  "signature": {
+    "name": "maximumSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "remainder_groups",
+      "name": "A sum of three numbers is divisible by 3 when their remainders are (0,0,0), (1,1,1), (2,2,2) or (0,1,2); keep the three largest numbers of each remainder and try those four patterns",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

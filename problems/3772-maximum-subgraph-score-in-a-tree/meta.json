@@ -1,0 +1,43 @@
+{
+  "id": 3772,
+  "slug": "maximum-subgraph-score-in-a-tree",
+  "title": "Maximum Subgraph Score in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search"
+  ],
+  "patterns": [
+    "rerooting-dp"
+  ],
+  "signature": {
+    "name": "maxSubgraphScore",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "good"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "down_then_up",
+      "name": "Score a node +1 if good and -1 if bad; first compute, for each node, the best connected part going down into its subtree (add children only when they help); then a second pass adds the best part coming from the parent's side, so every node gets its best part containing it",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

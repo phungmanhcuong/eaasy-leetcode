@@ -1,0 +1,34 @@
+{
+  "id": 3775,
+  "slug": "reverse-words-with-same-vowel-count",
+  "title": "Reverse Words With Same Vowel Count",
+  "difficulty": "Medium",
+  "topics": [
+    "two-pointers",
+    "string",
+    "simulation"
+  ],
+  "patterns": [
+    "string-processing"
+  ],
+  "signature": {
+    "name": "reverseWords",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_matching_words",
+      "name": "Count the vowels of the first word; reverse every later word with the same vowel count and leave the rest",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
