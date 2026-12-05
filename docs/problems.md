@@ -2,7 +2,7 @@
 
 # Problems by number
 
-711 problems solved.
+721 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -717,3 +717,13 @@
 | 898 | [Bitwise ORs of Subarrays](../problems/0898-bitwise-ors-of-subarrays/README.md) | Medium | Keep the set of ORs of all subarrays ending at the current index; it has at most about 30 members; Extend every start index and collect the ORs | local tests only |
 | 899 | [Orderly Queue](../problems/0899-orderly-queue/README.md) | Hard | k = 1: the smallest rotation; k >= 2: any order is reachable, so sort | local tests only |
 | 900 | [RLE Iterator](../problems/0900-rle-iterator/README.md) | Medium | Keep an index into the encoding and consume counts in place, never expanding the sequence | local tests only |
+| 901 | [Online Stock Span](../problems/0901-online-stock-span/README.md) | Medium | Decreasing stack of (price, span): a new price absorbs every smaller-or-equal price before it; Keep all prices and count backwards on every call | local tests only |
+| 902 | [Numbers At Most N Given Digit Set](../problems/0902-numbers-at-most-n-given-digit-set/README.md) | Hard | Count the shorter numbers by powers; for the same length walk n's digits, counting smaller choices while the prefix stays equal; DP from the last digit: ways to fill the suffix so that it does not exceed n's suffix | local tests only |
+| 903 | [Valid Permutations for DI Sequence](../problems/0903-valid-permutations-for-di-sequence/README.md) | Hard | DP over (length, rank of the last element among those used), each row built from prefix sums of the previous one; The same recurrence with explicit sums | local tests only |
+| 904 | [Fruit Into Baskets](../problems/0904-fruit-into-baskets/README.md) | Medium | Sliding window with a count per fruit type; shrink while more than two types are inside; Track the last two types, the length of the trailing run of the latest type, and the current window | local tests only |
+| 905 | [Sort Array By Parity](../problems/0905-sort-array-by-parity/README.md) | Easy | Pointers from both ends: swap an odd number on the left with an even number on the right; Build a new array: all even values, then all odd values (keeps the relative order) | local tests only |
+| 906 | [Super Palindromes](../problems/0906-super-palindromes/README.md) | Hard | Generate every palindrome up to the square root of the range and test whether its square is a palindrome | local tests only |
+| 907 | [Sum of Subarray Minimums](../problems/0907-sum-of-subarray-minimums/README.md) | Medium | For each element count the subarrays in which it is the minimum: (distance to the previous smaller) * (distance to the next smaller-or-equal); DP over right ends: sum of minimums of subarrays ending at i, built from the previous smaller element | local tests only |
+| 908 | [Smallest Range I](../problems/0908-smallest-range-i/README.md) | Easy | Raise the minimum by k and lower the maximum by k: the gap shrinks by 2k, but not below 0 | local tests only |
+| 909 | [Snakes and Ladders](../problems/0909-snakes-and-ladders/README.md) | Medium | BFS over the squares 1..n^2; a die roll leads to the square or, if it holds one, to the end of its snake or ladder | local tests only |
+| 910 | [Smallest Range II](../problems/0910-smallest-range-ii/README.md) | Medium | Sort; add k to a prefix and subtract k from the rest, trying every split point; Try every assignment of +k / -k | local tests only |

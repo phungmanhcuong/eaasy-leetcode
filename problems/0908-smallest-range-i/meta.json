@@ -1,0 +1,38 @@
+{
+  "id": 908,
+  "slug": "smallest-range-i",
+  "title": "Smallest Range I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math"
+  ],
+  "patterns": [
+    "range-shrinking-argument",
+    "min-max-only"
+  ],
+  "signature": {
+    "name": "smallestRangeI",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "shrink_the_range",
+      "name": "Raise the minimum by k and lower the maximum by k: the gap shrinks by 2k, but not below 0",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 902,
+  "slug": "numbers-at-most-n-given-digit-set",
+  "title": "Numbers At Most N Given Digit Set",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "math",
+    "string",
+    "binary-search",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "digit-dp-by-prefix",
+    "count-shorter-numbers-then-same-length",
+    "tight-prefix"
+  ],
+  "signature": {
+    "name": "atMostNGivenDigitSet",
+    "params": [
+      {
+        "name": "digits",
+        "type": "string[]"
+      },
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_by_prefix",
+      "name": "Count the shorter numbers by powers; for the same length walk n's digits, counting smaller choices while the prefix stays equal",
+      "time": "O(len(n) * |digits|)",
+      "space": "O(len(n))"
+    },
+    {
+      "file": "digit_dp_from_the_right",
+      "name": "DP from the last digit: ways to fill the suffix so that it does not exceed n's suffix",
+      "time": "O(len(n) * |digits|)",
+      "space": "O(len(n))"
+    }
+  ]
+}

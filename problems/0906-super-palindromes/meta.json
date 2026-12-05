@@ -1,0 +1,40 @@
+{
+  "id": 906,
+  "slug": "super-palindromes",
+  "title": "Super Palindromes",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "enumeration"
+  ],
+  "patterns": [
+    "generate-palindromes-from-halves",
+    "search-over-square-roots",
+    "sparse-structured-set"
+  ],
+  "signature": {
+    "name": "superpalindromesInRange",
+    "params": [
+      {
+        "name": "left",
+        "type": "string"
+      },
+      {
+        "name": "right",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "palindromic_roots",
+      "name": "Generate every palindrome up to the square root of the range and test whether its square is a palindrome",
+      "time": "O(10^(d/4) * d) for d-digit bounds: about 10^5 roots",
+      "space": "O(d)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["DID"], "expected": 5},
+    {"name": "example 2", "args": ["D"], "expected": 1},
+    {"name": "one increase", "args": ["I"], "expected": 1},
+    {"name": "decreasing only", "args": ["DD"], "expected": 1},
+    {"name": "increasing only", "args": ["II"], "expected": 1},
+    {"name": "up then down", "args": ["ID"], "expected": 2},
+    {"name": "twenty letters", "args": ["IDDDIIDIIIIIIIIDIDID"], "expected": 853197538},
+    {"name": "down then up", "args": ["DI"], "expected": 2},
+    {"name": "alternating, five letters", "args": ["IDIDI"], "expected": 61},
+    {"name": "four letters", "args": ["DIDI"], "expected": 16}
+  ]
+}

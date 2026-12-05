@@ -1,0 +1,68 @@
+{
+  "id": 901,
+  "slug": "online-stock-span",
+  "title": "Online Stock Span",
+  "difficulty": "Medium",
+  "topics": [
+    "stack",
+    "design",
+    "monotonic-stack",
+    "data-stream"
+  ],
+  "patterns": [
+    "monotonic-stack-with-accumulated-spans",
+    "previous-greater-element-online",
+    "design"
+  ],
+  "signature": {
+    "classname": "StockSpanner",
+    "maxbytesperline": 200000,
+    "constructor": {
+      "params": []
+    },
+    "methods": [
+      {
+        "name": "next",
+        "params": [
+          {
+            "type": "integer",
+            "name": "price"
+          }
+        ],
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "systemdesign": true,
+    "params": [
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      },
+      {
+        "name": "inputs",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<String>",
+      "dealloc": true
+    }
+  },
+  "approaches": [
+    {
+      "file": "stack_of_price_and_span",
+      "name": "Decreasing stack of (price, span): a new price absorbs every smaller-or-equal price before it",
+      "time": "amortised O(1) per call",
+      "space": "O(n)"
+    },
+    {
+      "file": "scan_back",
+      "name": "Keep all prices and count backwards on every call",
+      "time": "O(n) per call",
+      "space": "O(n)",
+      "judge": "slow"
+    }
+  ]
+}

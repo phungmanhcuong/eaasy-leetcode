@@ -1,0 +1,42 @@
+{
+  "id": 904,
+  "slug": "fruit-into-baskets",
+  "title": "Fruit Into Baskets",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "sliding-window"
+  ],
+  "patterns": [
+    "sliding-window-at-most-two-distinct",
+    "longest-window-with-constraint",
+    "last-run-tracking"
+  ],
+  "signature": {
+    "name": "totalFruit",
+    "params": [
+      {
+        "name": "fruits",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "window_with_counts",
+      "name": "Sliding window with a count per fruit type; shrink while more than two types are inside",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "track_last_two_types",
+      "name": "Track the last two types, the length of the trailing run of the latest type, and the current window",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {"name": "example 1",
+     "ops": ["StockSpanner", "next", "next", "next", "next", "next", "next", "next"],
+     "args": [[], [100], [80], [60], [70], [60], [75], [85]],
+     "expected": [null, 1, 1, 1, 2, 1, 4, 6]},
+    {"name": "rising prices",
+     "ops": ["StockSpanner", "next", "next", "next", "next"],
+     "args": [[], [1], [2], [3], [4]],
+     "expected": [null, 1, 2, 3, 4]},
+    {"name": "equal prices count",
+     "ops": ["StockSpanner", "next", "next", "next"],
+     "args": [[], [5], [5], [5]],
+     "expected": [null, 1, 2, 3]},
+    {"name": "falling prices",
+     "ops": ["StockSpanner", "next", "next", "next"],
+     "args": [[], [9], [8], [7]],
+     "expected": [null, 1, 1, 1]},
+    {"name": "a peak that blocks later spans",
+     "ops": ["StockSpanner", "next", "next", "next", "next", "next", "next"],
+     "args": [[], [3], [10], [4], [5], [6], [9]],
+     "expected": [null, 1, 2, 1, 2, 3, 4]},
+    {"name": "one call",
+     "ops": ["StockSpanner", "next"],
+     "args": [[], [42]],
+     "expected": [null, 1]}
+  ]
+}

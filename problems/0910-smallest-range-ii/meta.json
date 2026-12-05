@@ -1,0 +1,48 @@
+{
+  "id": 910,
+  "slug": "smallest-range-ii",
+  "title": "Smallest Range II",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "sort-then-split-point",
+    "prefix-up-suffix-down",
+    "greedy-on-sorted-order"
+  ],
+  "signature": {
+    "name": "smallestRangeII",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "name": "k",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_split_point",
+      "name": "Sort; add k to a prefix and subtract k from the rest, trying every split point",
+      "time": "O(n log n)",
+      "space": "O(1) besides sorting"
+    },
+    {
+      "file": "try_all_sign_choices",
+      "name": "Try every assignment of +k / -k",
+      "time": "O(2^n * n)",
+      "space": "O(1)",
+      "judge": "slow"
+    }
+  ]
+}

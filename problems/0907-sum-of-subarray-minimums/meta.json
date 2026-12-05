@@ -1,0 +1,43 @@
+{
+  "id": 907,
+  "slug": "sum-of-subarray-minimums",
+  "title": "Sum of Subarray Minimums",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "contribution-as-minimum",
+    "previous-less-and-next-less-or-equal",
+    "monotonic-stack"
+  ],
+  "signature": {
+    "name": "sumSubarrayMins",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "contribution_with_boundaries",
+      "name": "For each element count the subarrays in which it is the minimum: (distance to the previous smaller) * (distance to the next smaller-or-equal)",
+      "time": "O(n)",
+      "space": "O(n)"
+    },
+    {
+      "file": "stack_dp_by_right_end",
+      "name": "DP over right ends: sum of minimums of subarrays ending at i, built from the previous smaller element",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

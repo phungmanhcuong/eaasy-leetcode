@@ -1,0 +1,42 @@
+{
+  "id": 903,
+  "slug": "valid-permutations-for-di-sequence",
+  "title": "Valid Permutations for DI Sequence",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "dp-on-relative-rank-of-the-last-element",
+    "prefix-sums-over-dp-row",
+    "permutation-counting"
+  ],
+  "signature": {
+    "name": "numPermsDISequence",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_with_prefix_sums",
+      "name": "DP over (length, rank of the last element among those used), each row built from prefix sums of the previous one",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    },
+    {
+      "file": "dp_direct_sums",
+      "name": "The same recurrence with explicit sums",
+      "time": "O(n^3)",
+      "space": "O(n)"
+    }
+  ]
+}

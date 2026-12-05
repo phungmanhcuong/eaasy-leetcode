@@ -1,0 +1,42 @@
+{
+  "id": 905,
+  "slug": "sort-array-by-parity",
+  "title": "Sort Array By Parity",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "sorting"
+  ],
+  "patterns": [
+    "two-pointer-partition",
+    "in-place-rearrangement",
+    "stable-vs-unstable"
+  ],
+  "signature": {
+    "name": "sortArrayByParity",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers_swap",
+      "name": "Pointers from both ends: swap an odd number on the left with an even number on the right",
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    {
+      "file": "evens_then_odds",
+      "name": "Build a new array: all even values, then all odd values (keeps the relative order)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

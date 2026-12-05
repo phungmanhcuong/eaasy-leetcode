@@ -1,0 +1,36 @@
+{
+  "id": 909,
+  "slug": "snakes-and-ladders",
+  "title": "Snakes and Ladders",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-on-board-squares",
+    "boustrophedon-index-mapping",
+    "jump-edges"
+  ],
+  "signature": {
+    "name": "snakesAndLadders",
+    "params": [
+      {
+        "name": "board",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_over_squares",
+      "name": "BFS over the squares 1..n^2; a die roll leads to the square or, if it holds one, to the end of its snake or ladder",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}
