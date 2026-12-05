@@ -1,0 +1,32 @@
+{
+  "id": 2609,
+  "slug": "find-the-longest-balanced-substring-of-a-binary-string",
+  "title": "Find the Longest Balanced Substring of a Binary String",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "run-lengths"
+  ],
+  "signature": {
+    "name": "findTheLongestBalancedSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "zero_then_one_runs",
+      "name": "Walk the runs: a run of zeros followed by a run of ones gives a balanced substring of 2 * min(zeros, ones)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2608,
+  "slug": "shortest-cycle-in-a-graph",
+  "title": "Shortest Cycle in a Graph",
+  "difficulty": "Hard",
+  "topics": [
+    "breadth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "bfs-from-every-node"
+  ],
+  "signature": {
+    "name": "findShortestCycle",
+    "params": [
+      {
+        "type": "integer",
+        "name": "n"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_each_start",
+      "name": "BFS from every node; meeting an already visited node through a non-tree edge closes a cycle of length dist[u] + dist[v] + 1; the smallest over all starts is the answer",
+      "time": "O(n * (n + E))",
+      "space": "O(n + E)"
+    }
+  ]
+}

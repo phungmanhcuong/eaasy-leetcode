@@ -1,0 +1,43 @@
+{
+  "id": 2606,
+  "slug": "find-the-substring-with-maximum-cost",
+  "title": "Find the Substring With Maximum Cost",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "kadane-with-custom-values"
+  ],
+  "signature": {
+    "name": "maximumCostSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "chars"
+      },
+      {
+        "type": "integer[]",
+        "name": "vals"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "kadane_values",
+      "name": "Give every letter its value (from the table, or its alphabet position); the answer is the best substring sum, or 0 for the empty substring: Kadane's algorithm",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

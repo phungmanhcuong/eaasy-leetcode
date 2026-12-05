@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2014 problems solved.
+2026 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2020,3 +2020,15 @@
 | 2597 | [The Number of Beautiful Subsets](../problems/2597-the-number-of-beautiful-subsets/README.md) | Medium | For each number, choose to take it or skip it; take it only if x - k and x + k are not already chosen (keep counts); count the non-empty choices | local tests only |
 | 2598 | [Smallest Missing Non-negative Integer After Operations](../problems/2598-smallest-missing-non-negative-integer-after-operations/README.md) | Medium | Adding or subtracting value keeps a number's remainder mod value, and that is all that matters; count the remainders, then build 0, 1, 2, ... while a number with the needed remainder is still free | local tests only |
 | 2600 | [K Items With the Maximum Sum](../problems/2600-k-items-with-the-maximum-sum/README.md) | Easy | Take the 1s first, then the 0s, and only then the -1s | local tests only |
+| 2601 | [Prime Subtraction Operation](../problems/2601-prime-subtraction-operation/README.md) | Medium | Go left to right keeping the previous value; make each number as small as possible while still above it, by subtracting the largest prime p with x - p > previous; if even that leaves it too small, it is impossible | local tests only |
+| 2602 | [Minimum Operations to Make All Array Elements Equal](../problems/2602-minimum-operations-to-make-all-array-elements-equal/README.md) | Medium | Sort and build prefix sums; for each query q, the numbers below q cost q * count - their sum, the numbers above cost their sum - q * count; binary search where they split | local tests only |
+| 2603 | [Collect Coins in a Tree](../problems/2603-collect-coins-in-a-tree/README.md) | Hard | First cut away every leaf branch that has no coin (it never needs a visit); then cut two more layers of leaves, since coins within distance 2 can be collected from further in; every remaining edge is walked twice | local tests only |
+| 2605 | [Form Smallest Number From Two Digit Arrays](../problems/2605-form-smallest-number-from-two-digit-arrays/README.md) | Easy | If some digit is in both arrays, the smallest such digit is the answer; otherwise build a two-digit number from the smallest digit of each, smaller digit first | local tests only |
+| 2606 | [Find the Substring With Maximum Cost](../problems/2606-find-the-substring-with-maximum-cost/README.md) | Medium | Give every letter its value (from the table, or its alphabet position); the answer is the best substring sum, or 0 for the empty substring: Kadane's algorithm | local tests only |
+| 2607 | [Make K-Subarray Sums Equal](../problems/2607-make-k-subarray-sums-equal/README.md) | Medium | Equal sums of every circular window of length k force arr[i] = arr[i + k]; on a circle of length n that ties together indexes in steps of gcd(n, k); make each group equal at its median | local tests only |
+| 2608 | [Shortest Cycle in a Graph](../problems/2608-shortest-cycle-in-a-graph/README.md) | Hard | BFS from every node; meeting an already visited node through a non-tree edge closes a cycle of length dist[u] + dist[v] + 1; the smallest over all starts is the answer | local tests only |
+| 2609 | [Find the Longest Balanced Substring of a Binary String](../problems/2609-find-the-longest-balanced-substring-of-a-binary-string/README.md) | Easy | Walk the runs: a run of zeros followed by a run of ones gives a balanced substring of 2 * min(zeros, ones) | local tests only |
+| 2610 | [Convert an Array Into a 2D Array With Conditions](../problems/2610-convert-an-array-into-a-2d-array-with-conditions/README.md) | Medium | A value that appears c times needs c different rows; put its i-th copy into row i; the number of rows is the largest count | local tests only |
+| 2611 | [Mice and Cheese](../problems/2611-mice-and-cheese/README.md) | Medium | Start by giving every cheese to the second mouse; switching cheese i to the first mouse gains reward1[i] - reward2[i]; make the k switches with the biggest gains | local tests only |
+| 2612 | [Minimum Reverse Operations](../problems/2612-minimum-reverse-operations/README.md) | Hard | From position i, reversals reach a whole range of positions with the same parity (step 2); BFS from p, and jump over already visited positions with a 'next unvisited' pointer per parity, so each position is visited once | local tests only |
+| 2614 | [Prime In Diagonal](../problems/2614-prime-in-diagonal/README.md) | Easy | Look at the numbers on both diagonals and keep the largest prime among them (0 if none) | local tests only |

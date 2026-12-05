@@ -1,0 +1,48 @@
+{
+  "id": 2612,
+  "slug": "minimum-reverse-operations",
+  "title": "Minimum Reverse Operations",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "breadth-first-search",
+    "union-find",
+    "ordered-set"
+  ],
+  "patterns": [
+    "bfs-with-skip-pointers"
+  ],
+  "signature": {
+    "name": "minReverseOperations",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "p"
+      },
+      {
+        "type": "integer[]",
+        "name": "banned"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_skip_visited",
+      "name": "From position i, reversals reach a whole range of positions with the same parity (step 2); BFS from p, and jump over already visited positions with a 'next unvisited' pointer per parity, so each position is visited once",
+      "time": "O(n alpha(n))",
+      "space": "O(n)"
+    }
+  ]
+}

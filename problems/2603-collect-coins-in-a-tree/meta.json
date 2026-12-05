@@ -1,0 +1,39 @@
+{
+  "id": 2603,
+  "slug": "collect-coins-in-a-tree",
+  "title": "Collect Coins in a Tree",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "tree",
+    "graph",
+    "topological-sort"
+  ],
+  "patterns": [
+    "peel-leaves-topological"
+  ],
+  "signature": {
+    "name": "collectTheCoins",
+    "params": [
+      {
+        "name": "coins",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "trim_leaves",
+      "name": "First cut away every leaf branch that has no coin (it never needs a visit); then cut two more layers of leaves, since coins within distance 2 can be collected from further in; every remaining edge is walked twice",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

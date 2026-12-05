@@ -1,0 +1,43 @@
+{
+  "id": 2611,
+  "slug": "mice-and-cheese",
+  "title": "Mice and Cheese",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "greedy-by-difference"
+  ],
+  "signature": {
+    "name": "miceAndCheese",
+    "params": [
+      {
+        "type": "integer[]",
+        "name": "reward1"
+      },
+      {
+        "type": "integer[]",
+        "name": "reward2"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_switches",
+      "name": "Start by giving every cheese to the second mouse; switching cheese i to the first mouse gains reward1[i] - reward2[i]; make the k switches with the biggest gains",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

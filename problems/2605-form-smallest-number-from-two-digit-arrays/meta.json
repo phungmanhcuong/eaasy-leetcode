@@ -1,0 +1,38 @@
+{
+  "id": 2605,
+  "slug": "form-smallest-number-from-two-digit-arrays",
+  "title": "Form Smallest Number From Two Digit Arrays",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "enumeration"
+  ],
+  "patterns": [
+    "small-cases"
+  ],
+  "signature": {
+    "name": "minNumber",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "nums2"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "common_or_two_digits",
+      "name": "If some digit is in both arrays, the smallest such digit is the answer; otherwise build a two-digit number from the smallest digit of each, smaller digit first",
+      "time": "O(n + m)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2614,
+  "slug": "prime-in-diagonal",
+  "title": "Prime In Diagonal",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "math",
+    "matrix",
+    "number-theory"
+  ],
+  "patterns": [
+    "check-diagonals"
+  ],
+  "signature": {
+    "name": "diagonalPrime",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "diagonal_primes",
+      "name": "Look at the numbers on both diagonals and keep the largest prime among them (0 if none)",
+      "time": "O(n sqrt(max))",
+      "space": "O(1)"
+    }
+  ]
+}

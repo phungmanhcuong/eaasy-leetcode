@@ -1,0 +1,40 @@
+{
+  "id": 2607,
+  "slug": "make-k-subarray-sums-equal",
+  "title": "Make K-Subarray Sums Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "greedy",
+    "sorting",
+    "number-theory"
+  ],
+  "patterns": [
+    "cycle-groups-and-median"
+  ],
+  "signature": {
+    "name": "makeSubKSumEqual",
+    "params": [
+      {
+        "name": "arr",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "groups_by_gcd",
+      "name": "Equal sums of every circular window of length k force arr[i] = arr[i + k]; on a circle of length n that ties together indexes in steps of gcd(n, k); make each group equal at its median",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

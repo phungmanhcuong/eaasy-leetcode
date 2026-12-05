@@ -1,0 +1,39 @@
+{
+  "id": 2602,
+  "slug": "minimum-operations-to-make-all-array-elements-equal",
+  "title": "Minimum Operations to Make All Array Elements Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sort-prefix-sums-binary-search"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<long>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "split_at_query",
+      "name": "Sort and build prefix sums; for each query q, the numbers below q cost q * count - their sum, the numbers above cost their sum - q * count; binary search where they split",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

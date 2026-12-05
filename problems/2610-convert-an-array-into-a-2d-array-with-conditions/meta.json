@@ -1,0 +1,33 @@
+{
+  "id": 2610,
+  "slug": "convert-an-array-into-a-2d-array-with-conditions",
+  "title": "Convert an Array Into a 2D Array With Conditions",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table"
+  ],
+  "patterns": [
+    "count-then-deal-rows"
+  ],
+  "signature": {
+    "name": "findMatrix",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "deal_by_count",
+      "name": "A value that appears c times needs c different rows; put its i-th copy into row i; the number of rows is the largest count",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

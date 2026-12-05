@@ -1,0 +1,36 @@
+{
+  "id": 2601,
+  "slug": "prime-subtraction-operation",
+  "title": "Prime Subtraction Operation",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "math",
+    "binary-search",
+    "greedy",
+    "number-theory"
+  ],
+  "patterns": [
+    "greedy-make-each-as-small-as-possible"
+  ],
+  "signature": {
+    "name": "primeSubOperation",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_prime_below",
+      "name": "Go left to right keeping the previous value; make each number as small as possible while still above it, by subtracting the largest prime p with x - p > previous; if even that leaves it too small, it is impossible",
+      "time": "O(n * max)",
+      "space": "O(max)"
+    }
+  ]
+}
