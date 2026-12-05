@@ -1,0 +1,34 @@
+{
+  "id": 2147,
+  "slug": "number-of-ways-to-divide-a-long-corridor",
+  "title": "Number of Ways to Divide a Long Corridor",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "multiply-independent-choices"
+  ],
+  "signature": {
+    "name": "numberOfWays",
+    "params": [
+      {
+        "name": "corridor",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "multiply_gaps",
+      "name": "Number the seats; each section holds seats 2i-1 and 2i; the divider between seat 2i and seat 2i+1 can go in any of the gaps between them, so multiply those gap sizes",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2155,
+  "slug": "all-divisions-with-the-highest-score-of-a-binary-array",
+  "title": "All Divisions With the Highest Score of a Binary Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "running-score-at-each-split"
+  ],
+  "signature": {
+    "name": "maxScoreIndices",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running_score",
+      "name": "Start with the split at 0 (score = number of 1s); moving the split right past a 0 adds 1, past a 1 subtracts 1; keep the splits with the best score",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 2146,
+  "slug": "k-highest-ranked-items-within-a-price-range",
+  "title": "K Highest Ranked Items Within a Price Range",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "breadth-first-search",
+    "sorting",
+    "heap-priority-queue",
+    "matrix"
+  ],
+  "patterns": [
+    "bfs-then-sort-by-rank"
+  ],
+  "signature": {
+    "name": "highestRankedKItems",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[]",
+        "name": "pricing"
+      },
+      {
+        "type": "integer[]",
+        "name": "start"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "list<list<integer>>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_and_sort",
+      "name": "BFS from the start to get each cell's distance; collect the items whose price is in range; sort them by distance, then price, then row, then column; return the first k",
+      "time": "O(m * n log(m * n))",
+      "space": "O(m * n)"
+    }
+  ]
+}

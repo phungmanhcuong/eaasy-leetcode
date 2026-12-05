@@ -1,0 +1,34 @@
+{
+  "id": 2149,
+  "slug": "rearrange-array-elements-by-sign",
+  "title": "Rearrange Array Elements by Sign",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "simulation"
+  ],
+  "patterns": [
+    "two-write-pointers"
+  ],
+  "signature": {
+    "name": "rearrangeArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_pointers",
+      "name": "Write positive numbers to the even places and negative numbers to the odd places, each in their original order",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

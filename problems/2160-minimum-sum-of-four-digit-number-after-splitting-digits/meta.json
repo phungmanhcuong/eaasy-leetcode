@@ -1,0 +1,34 @@
+{
+  "id": 2160,
+  "slug": "minimum-sum-of-four-digit-number-after-splitting-digits",
+  "title": "Minimum Sum of Four Digit Number After Splitting Digits",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-small-digits-in-front"
+  ],
+  "signature": {
+    "name": "minimumSum",
+    "params": [
+      {
+        "name": "num",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sort_digits",
+      "name": "Sort the four digits a <= b <= c <= d; the two smallest go in the tens places: (10a + c) + (10b + d)",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

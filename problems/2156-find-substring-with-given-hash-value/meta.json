@@ -1,0 +1,51 @@
+{
+  "id": 2156,
+  "slug": "find-substring-with-given-hash-value",
+  "title": "Find Substring With Given Hash Value",
+  "difficulty": "Hard",
+  "topics": [
+    "string",
+    "sliding-window",
+    "rolling-hash",
+    "hash-function"
+  ],
+  "patterns": [
+    "rolling-hash-from-the-right"
+  ],
+  "signature": {
+    "name": "subStrHash",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "power"
+      },
+      {
+        "type": "integer",
+        "name": "modulo"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      },
+      {
+        "type": "integer",
+        "name": "hashValue"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "roll_from_right",
+      "name": "In this hash the first letter has the smallest power, so a window is easy to slide leftwards: multiply by power, add the new first letter, remove the letter that dropped off the end (times power^k); keep the leftmost match",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

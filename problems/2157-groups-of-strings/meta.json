@@ -1,0 +1,36 @@
+{
+  "id": 2157,
+  "slug": "groups-of-strings",
+  "title": "Groups of Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "string",
+    "bit-manipulation",
+    "union-find"
+  ],
+  "patterns": [
+    "union-find-on-bitmasks"
+  ],
+  "signature": {
+    "name": "groupStrings",
+    "params": [
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "masks_union_find",
+      "name": "Each word is a set of letters (a bitmask); join words whose masks differ by one added or removed letter; for 'replace one letter', join each word to a helper key 'mask with one letter removed', so two words meet there if they share it",
+      "time": "O(n * 26 * alpha(n))",
+      "space": "O(n * 26)"
+    }
+  ]
+}

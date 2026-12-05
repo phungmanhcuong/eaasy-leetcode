@@ -1,0 +1,38 @@
+{
+  "id": 2161,
+  "slug": "partition-array-according-to-given-pivot",
+  "title": "Partition Array According to Given Pivot",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "two-pointers",
+    "simulation"
+  ],
+  "patterns": [
+    "stable-three-way-split"
+  ],
+  "signature": {
+    "name": "pivotArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "pivot"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_groups",
+      "name": "Collect the numbers smaller than the pivot, equal to it, and bigger than it, each in their original order, and join the three groups",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

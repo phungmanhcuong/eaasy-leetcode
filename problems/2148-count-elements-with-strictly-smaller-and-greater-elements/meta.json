@@ -1,0 +1,34 @@
+{
+  "id": 2148,
+  "slug": "count-elements-with-strictly-smaller-and-greater-elements",
+  "title": "Count Elements With Strictly Smaller and Greater Elements ",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "sorting",
+    "counting"
+  ],
+  "patterns": [
+    "min-and-max"
+  ],
+  "signature": {
+    "name": "countElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "between_min_and_max",
+      "name": "A number has something smaller and something bigger exactly when it is neither the minimum nor the maximum",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

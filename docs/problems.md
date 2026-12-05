@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1644 problems solved.
+1656 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1650,3 +1650,15 @@
 | 2141 | [Maximum Running Time of N Computers](../problems/2141-maximum-running-time-of-n-computers/README.md) | Hard | Binary search the running time T; a battery can give at most min(capacity, T) minutes to the n computers together (it can switch computers but never power two at once); T works when those amounts add up to at least n * T | local tests only |
 | 2144 | [Minimum Cost of Buying Candies With Discount](../problems/2144-minimum-cost-of-buying-candies-with-discount/README.md) | Easy | Sort prices from high to low; buy them in groups of three, where the cheapest of each group is free | local tests only |
 | 2145 | [Count the Hidden Sequences](../problems/2145-count-the-hidden-sequences/README.md) | Medium | The differences fix the shape of the sequence; only its starting value is free; the shape spans (highest prefix - lowest prefix), so the start can take (upper - lower) - span + 1 values | local tests only |
+| 2146 | [K Highest Ranked Items Within a Price Range](../problems/2146-k-highest-ranked-items-within-a-price-range/README.md) | Medium | BFS from the start to get each cell's distance; collect the items whose price is in range; sort them by distance, then price, then row, then column; return the first k | local tests only |
+| 2147 | [Number of Ways to Divide a Long Corridor](../problems/2147-number-of-ways-to-divide-a-long-corridor/README.md) | Hard | Number the seats; each section holds seats 2i-1 and 2i; the divider between seat 2i and seat 2i+1 can go in any of the gaps between them, so multiply those gap sizes | local tests only |
+| 2148 | [Count Elements With Strictly Smaller and Greater Elements ](../problems/2148-count-elements-with-strictly-smaller-and-greater-elements/README.md) | Easy | A number has something smaller and something bigger exactly when it is neither the minimum nor the maximum | local tests only |
+| 2149 | [Rearrange Array Elements by Sign](../problems/2149-rearrange-array-elements-by-sign/README.md) | Medium | Write positive numbers to the even places and negative numbers to the odd places, each in their original order | local tests only |
+| 2150 | [Find All Lonely Numbers in the Array](../problems/2150-find-all-lonely-numbers-in-the-array/README.md) | Medium | Count every number; x is lonely if it appears once and neither x - 1 nor x + 1 appears | local tests only |
+| 2151 | [Maximum Good People Based on Statements](../problems/2151-maximum-good-people-based-on-statements/README.md) | Hard | Guess which people are good (at most 2^15 guesses); a guess is consistent if every statement made by a good person matches the guess; keep the biggest consistent guess | local tests only |
+| 2154 | [Keep Multiplying Found Values by Two](../problems/2154-keep-multiplying-found-values-by-two/README.md) | Easy | Put the numbers in a set; while original is in it, double original | local tests only |
+| 2155 | [All Divisions With the Highest Score of a Binary Array](../problems/2155-all-divisions-with-the-highest-score-of-a-binary-array/README.md) | Medium | Start with the split at 0 (score = number of 1s); moving the split right past a 0 adds 1, past a 1 subtracts 1; keep the splits with the best score | local tests only |
+| 2156 | [Find Substring With Given Hash Value](../problems/2156-find-substring-with-given-hash-value/README.md) | Hard | In this hash the first letter has the smallest power, so a window is easy to slide leftwards: multiply by power, add the new first letter, remove the letter that dropped off the end (times power^k); keep the leftmost match | local tests only |
+| 2157 | [Groups of Strings](../problems/2157-groups-of-strings/README.md) | Hard | Each word is a set of letters (a bitmask); join words whose masks differ by one added or removed letter; for 'replace one letter', join each word to a helper key 'mask with one letter removed', so two words meet there if they share it | local tests only |
+| 2160 | [Minimum Sum of Four Digit Number After Splitting Digits](../problems/2160-minimum-sum-of-four-digit-number-after-splitting-digits/README.md) | Easy | Sort the four digits a <= b <= c <= d; the two smallest go in the tens places: (10a + c) + (10b + d) | local tests only |
+| 2161 | [Partition Array According to Given Pivot](../problems/2161-partition-array-according-to-given-pivot/README.md) | Medium | Collect the numbers smaller than the pivot, equal to it, and bigger than it, each in their original order, and join the three groups | local tests only |

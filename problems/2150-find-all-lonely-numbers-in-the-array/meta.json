@@ -1,0 +1,34 @@
+{
+  "id": 2150,
+  "slug": "find-all-lonely-numbers-in-the-array",
+  "title": "Find All Lonely Numbers in the Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "count-and-check-neighbours"
+  ],
+  "signature": {
+    "name": "findLonely",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "list<integer>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_neighbours",
+      "name": "Count every number; x is lonely if it appears once and neither x - 1 nor x + 1 appears",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

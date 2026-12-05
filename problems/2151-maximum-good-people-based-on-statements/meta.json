@@ -1,0 +1,35 @@
+{
+  "id": 2151,
+  "slug": "maximum-good-people-based-on-statements",
+  "title": "Maximum Good People Based on Statements",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "backtracking",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "try-every-subset"
+  ],
+  "signature": {
+    "name": "maximumGood",
+    "params": [
+      {
+        "name": "statements",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "try_every_good_set",
+      "name": "Guess which people are good (at most 2^15 guesses); a guess is consistent if every statement made by a good person matches the guess; keep the biggest consistent guess",
+      "time": "O(2^n * n^2)",
+      "space": "O(1)"
+    }
+  ]
+}

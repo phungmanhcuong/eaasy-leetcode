@@ -1,0 +1,39 @@
+{
+  "id": 2154,
+  "slug": "keep-multiplying-found-values-by-two",
+  "title": "Keep Multiplying Found Values by Two",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "sorting",
+    "simulation"
+  ],
+  "patterns": [
+    "set-lookup"
+  ],
+  "signature": {
+    "name": "findFinalValue",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "original"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "keep_doubling",
+      "name": "Put the numbers in a set; while original is in it, double original",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}
