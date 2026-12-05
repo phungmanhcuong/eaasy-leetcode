@@ -1,0 +1,38 @@
+{
+  "id": 3954,
+  "slug": "sum-of-compatible-numbers-in-range-i",
+  "title": "Sum of Compatible Numbers in Range I",
+  "difficulty": "Easy",
+  "topics": [
+    "dynamic-programming",
+    "bit-manipulation",
+    "enumeration"
+  ],
+  "patterns": [
+    "brute-force-range"
+  ],
+  "signature": {
+    "name": "sumOfGoodIntegers",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_range",
+      "name": "Try every positive x from n - k to n + k and add those with no common bits with n",
+      "time": "O(k)",
+      "space": "O(1)"
+    }
+  ]
+}

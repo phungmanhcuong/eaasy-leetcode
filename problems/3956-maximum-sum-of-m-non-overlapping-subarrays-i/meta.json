@@ -1,0 +1,50 @@
+{
+  "id": 3956,
+  "slug": "maximum-sum-of-m-non-overlapping-subarrays-i",
+  "title": "Maximum Sum of M Non-Overlapping Subarrays I",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "queue",
+    "sliding-window",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "dp-with-sliding-window-max"
+  ],
+  "signature": {
+    "name": "maximumSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "layers_with_window",
+      "name": "best[j][i] = best total using exactly j subarrays inside the first i numbers; the last subarray ends at i and starts at t with i - r <= t <= i - l, so best[j][i] = max(best[j][i - 1], P[i] + max(best[j - 1][t] - P[t])); a sliding-window maximum gives the inner max in O(1)",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

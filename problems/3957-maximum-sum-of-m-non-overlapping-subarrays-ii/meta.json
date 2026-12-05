@@ -1,0 +1,51 @@
+{
+  "id": 3957,
+  "slug": "maximum-sum-of-m-non-overlapping-subarrays-ii",
+  "title": "Maximum Sum of M Non-Overlapping Subarrays II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "queue",
+    "sliding-window",
+    "prefix-sum",
+    "monotonic-queue"
+  ],
+  "patterns": [
+    "penalty-search-aliens-trick",
+    "dp-with-sliding-window-max"
+  ],
+  "signature": {
+    "name": "maximumSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "m"
+      },
+      {
+        "type": "integer",
+        "name": "l"
+      },
+      {
+        "type": "integer",
+        "name": "r"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "penalty_search",
+      "name": "The best total with exactly j subarrays grows by smaller and smaller steps as j grows; so charge a fixed penalty per subarray, solve the easier 'any number of subarrays' problem with one sliding-window DP, and binary-search the penalty at which the best choice uses at most m subarrays",
+      "time": "O(n log C)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 3960,
+  "slug": "frequency-balance-subarray",
+  "title": "Frequency Balance Subarray",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "counting"
+  ],
+  "patterns": [
+    "grow-every-subarray"
+  ],
+  "signature": {
+    "name": "getLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "grow_with_counts",
+      "name": "From each start, grow the subarray keeping each value's count and how many values have each count; it is balanced when it has one value, or exactly two counts f and 2f",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

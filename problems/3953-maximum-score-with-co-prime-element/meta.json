@@ -1,0 +1,41 @@
+{
+  "id": 3953,
+  "slug": "maximum-score-with-co-prime-element",
+  "title": "Maximum Score with Co-Prime Element",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "math",
+    "combinatorics",
+    "enumeration",
+    "number-theory"
+  ],
+  "patterns": [
+    "mobius-counting"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "maxVal"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_non_coprime",
+      "name": "Every element that shares a factor with the chosen value must be changed (to 1, the cheapest safe value); count, for every value v, how many elements share a factor with it using the Mobius function; then try keeping each element as it is, or changing one element to each v up to maxVal",
+      "time": "O(V log V)",
+      "space": "O(V)"
+    }
+  ]
+}

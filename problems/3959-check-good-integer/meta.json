@@ -1,0 +1,34 @@
+{
+  "id": 3959,
+  "slug": "check-good-integer",
+  "title": "Check Good Integer",
+  "difficulty": "Easy",
+  "topics": [
+    "math",
+    "simulation"
+  ],
+  "patterns": [
+    "digit-counting"
+  ],
+  "signature": {
+    "name": "checkGoodInteger",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "squares_minus_digits",
+      "name": "Go through the digits adding d*d - d, and compare the total with 50",
+      "time": "O(digits)",
+      "space": "O(1)"
+    }
+  ]
+}

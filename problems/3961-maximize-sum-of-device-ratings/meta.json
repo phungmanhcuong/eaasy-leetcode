@@ -1,0 +1,35 @@
+{
+  "id": 3961,
+  "slug": "maximize-sum-of-device-ratings",
+  "title": "Maximize Sum of Device Ratings",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting",
+    "matrix"
+  ],
+  "patterns": [
+    "upper-bound-and-match"
+  ],
+  "signature": {
+    "name": "maxRatings",
+    "params": [
+      {
+        "name": "units",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sink_device",
+      "name": "A device can do no better than its second-smallest unit (by giving its smallest away), and whichever device ends up with the overall smallest unit is stuck at that value; so send every device's smallest unit to the device with the smallest second-smallest unit: total = overall minimum + sum of second-smallests - their minimum (with one unit per device, nothing helps)",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

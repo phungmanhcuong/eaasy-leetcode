@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        [
+          3,
+          4,
+          6
+        ],
+        5
+      ],
+      "expected": 4
+    },
+    {
+      "name": "example 2",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        4
+      ],
+      "expected": 3
+    },
+    {
+      "name": "example 3",
+      "args": [
+        [
+          2,
+          2
+        ],
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "name": "one element",
+      "args": [
+        [
+          10
+        ],
+        3
+      ],
+      "expected": 10
+    },
+    {
+      "name": "mixed",
+      "args": [
+        [
+          6,
+          10,
+          15,
+          7,
+          49
+        ],
+        30
+      ],
+      "expected": 48
+    }
+  ]
+}

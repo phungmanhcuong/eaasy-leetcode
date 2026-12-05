@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3016 problems solved.
+3024 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3022,3 +3022,11 @@
 | 3950 | [Exactly One Consecutive Set Bits Pair](../problems/3950-exactly-one-consecutive-set-bits-pair/README.md) | Easy | n & (n >> 1) has a 1 exactly where two neighbouring bits of n are both 1; the answer is whether it has exactly one 1 | local tests only |
 | 3951 | [Minimum Energy to Maintain Brightness](../problems/3951-minimum-energy-to-maintain-brightness/README.md) | Medium | One bulb lights at most 3 positions, and ceil(b / 3) bulbs can always light b positions; so every required time costs ceil(b / 3); merge the intervals to count the required times | local tests only |
 | 3952 | [Maximum Total Value of Covered Indices](../problems/3952-maximum-total-value-of-covered-indices/README.md) | Medium | Each token either stays or steps one place left; go left to right keeping two best totals: index i covered by its own token, or not; a token that steps left adds nums[i - 1] only if that index is not covered yet | local tests only |
+| 3953 | [Maximum Score with Co-Prime Element](../problems/3953-maximum-score-with-co-prime-element/README.md) | Hard | Every element that shares a factor with the chosen value must be changed (to 1, the cheapest safe value); count, for every value v, how many elements share a factor with it using the Mobius function; then try keeping each element as it is, or changing one element to each v up to maxVal | local tests only |
+| 3954 | [Sum of Compatible Numbers in Range I](../problems/3954-sum-of-compatible-numbers-in-range-i/README.md) | Easy | Try every positive x from n - k to n + k and add those with no common bits with n | local tests only |
+| 3955 | [Valid Binary Strings With Cost Limit](../problems/3955-valid-binary-strings-with-cost-limit/README.md) | Medium | Build the string one position at a time; put a 1 only if the previous character is 0 and the cost so far plus this index stays within k | local tests only |
+| 3956 | [Maximum Sum of M Non-Overlapping Subarrays I](../problems/3956-maximum-sum-of-m-non-overlapping-subarrays-i/README.md) | Hard | best[j][i] = best total using exactly j subarrays inside the first i numbers; the last subarray ends at i and starts at t with i - r <= t <= i - l, so best[j][i] = max(best[j][i - 1], P[i] + max(best[j - 1][t] - P[t])); a sliding-window maximum gives the inner max in O(1) | local tests only |
+| 3957 | [Maximum Sum of M Non-Overlapping Subarrays II](../problems/3957-maximum-sum-of-m-non-overlapping-subarrays-ii/README.md) | Hard | The best total with exactly j subarrays grows by smaller and smaller steps as j grows; so charge a fixed penalty per subarray, solve the easier 'any number of subarrays' problem with one sliding-window DP, and binary-search the penalty at which the best choice uses at most m subarrays | local tests only |
+| 3959 | [Check Good Integer](../problems/3959-check-good-integer/README.md) | Easy | Go through the digits adding d*d - d, and compare the total with 50 | local tests only |
+| 3960 | [Frequency Balance Subarray](../problems/3960-frequency-balance-subarray/README.md) | Medium | From each start, grow the subarray keeping each value's count and how many values have each count; it is balanced when it has one value, or exactly two counts f and 2f | local tests only |
+| 3961 | [Maximize Sum of Device Ratings](../problems/3961-maximize-sum-of-device-ratings/README.md) | Medium | A device can do no better than its second-smallest unit (by giving its smallest away), and whichever device ends up with the overall smallest unit is stuck at that value; so send every device's smallest unit to the device with the smallest second-smallest unit: total = overall minimum + sum of second-smallests - their minimum (with one unit per device, nothing helps) | local tests only |
