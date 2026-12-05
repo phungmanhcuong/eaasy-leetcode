@@ -1,0 +1,36 @@
+{
+  "id": 3456,
+  "slug": "find-special-substring-of-length-k",
+  "title": "Find Special Substring of Length K",
+  "difficulty": "Easy",
+  "topics": [
+    "string"
+  ],
+  "patterns": [
+    "runs"
+  ],
+  "signature": {
+    "name": "hasSpecialSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "run_lengths",
+      "name": "The wanted substring is exactly a run of one letter whose length is k (its neighbours must be different letters); check the run lengths",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

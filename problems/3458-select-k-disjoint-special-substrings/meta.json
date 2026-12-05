@@ -1,0 +1,40 @@
+{
+  "id": 3458,
+  "slug": "select-k-disjoint-special-substrings",
+  "title": "Select K Disjoint Special Substrings",
+  "difficulty": "Medium",
+  "topics": [
+    "hash-table",
+    "string",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "interval-scheduling"
+  ],
+  "signature": {
+    "name": "maxSubstringLength",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "closed_intervals",
+      "name": "A special substring must hold all copies of every letter in it, so the shortest ones start at a letter's first copy and stretch to cover every letter they meet; build those (at most 26), drop the whole string, and count how many fit without overlapping by taking the earliest ends first",
+      "time": "O(26 * n)",
+      "space": "O(26)"
+    }
+  ]
+}

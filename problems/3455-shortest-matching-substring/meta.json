@@ -1,0 +1,39 @@
+{
+  "id": 3455,
+  "slug": "shortest-matching-substring",
+  "title": "Shortest Matching Substring",
+  "difficulty": "Hard",
+  "topics": [
+    "two-pointers",
+    "string",
+    "binary-search",
+    "string-matching"
+  ],
+  "patterns": [
+    "string-matching-with-kmp"
+  ],
+  "signature": {
+    "name": "shortestMatchingSubstring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "string",
+        "name": "p"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_parts",
+      "name": "Split the pattern at the two stars into A, B, C; find every place each part occurs with KMP; for each place of B, take the latest A that ends before it and the earliest C that starts after it",
+      "time": "O((n + m) log n)",
+      "space": "O(n + m)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2605 problems solved.
+2613 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2611,3 +2611,11 @@
 | 3447 | [Assign Elements to Groups with Constraints](../problems/3447-assign-elements-to-groups-with-constraints/README.md) | Medium | For each element value (first time it appears, in index order), mark every multiple of it up to the largest group with that index if it has none yet; each group then reads its own entry | local tests only |
 | 3448 | [Count Substrings Divisible By Last Digit](../problems/3448-count-substrings-divisible-by-last-digit/README.md) | Hard | For each divisor d from 1 to 9, keep how many substrings ending at the current position have each remainder mod d; adding a digit maps remainder r to (10r + digit) mod d; when the new digit is c, add the count of remainder 0 mod c | local tests only |
 | 3449 | [Maximize the Minimum Game Score](../problems/3449-maximize-the-minimum-game-score/README.md) | Hard | Binary search the smallest score X; index i needs ceil(X / points[i]) visits; walk left to right, step onto each index once, and make up any missing visits by bouncing to the next index and back (2 moves each, which also gives the next index a visit); count the moves | local tests only |
+| 3452 | [Sum of Good Numbers](../problems/3452-sum-of-good-numbers/README.md) | Easy | A number is good if it is bigger than the numbers k places to its left and right (when they exist); check each one and add up the good ones | local tests only |
+| 3453 | [Separate Squares I](../problems/3453-separate-squares-i/README.md) | Medium | The area below a line y = h only grows as h rises; binary search h until the area below is half of the total area | local tests only |
+| 3454 | [Separate Squares II](../problems/3454-separate-squares-ii/README.md) | Hard | Sweep upwards over the square edges; a segment tree over x keeps how much width is covered by at least one square; add up the union area strip by strip, then sweep again and stop inside the strip where the area reaches half | local tests only |
+| 3455 | [Shortest Matching Substring](../problems/3455-shortest-matching-substring/README.md) | Hard | Split the pattern at the two stars into A, B, C; find every place each part occurs with KMP; for each place of B, take the latest A that ends before it and the earliest C that starts after it | local tests only |
+| 3456 | [Find Special Substring of Length K](../problems/3456-find-special-substring-of-length-k/README.md) | Easy | The wanted substring is exactly a run of one letter whose length is k (its neighbours must be different letters); check the run lengths | local tests only |
+| 3457 | [Eat Pizzas!](../problems/3457-eat-pizzas/README.md) | Medium | Sort from big to small; odd days take the largest pizzas outright (one each); each even day then needs two of the remaining big ones and gains the smaller, so take every second one after that | local tests only |
+| 3458 | [Select K Disjoint Special Substrings](../problems/3458-select-k-disjoint-special-substrings/README.md) | Medium | A special substring must hold all copies of every letter in it, so the shortest ones start at a letter's first copy and stretch to cover every letter they meet; build those (at most 26), drop the whole string, and count how many fit without overlapping by taking the earliest ends first | local tests only |
+| 3459 | [Length of Longest V-Shaped Diagonal Segment](../problems/3459-length-of-longest-v-shaped-diagonal-segment/README.md) | Hard | For each cell and diagonal direction, first compute how far the 2, 0, 2, 0 pattern runs straight from there; then the best length with one clockwise turn still allowed is either going straight (same table, one cell on) or turning now (the straight table of the next direction); start from every 1 | local tests only |

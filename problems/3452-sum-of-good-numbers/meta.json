@@ -1,0 +1,36 @@
+{
+  "id": 3452,
+  "slug": "sum-of-good-numbers",
+  "title": "Sum of Good Numbers",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "sumOfGoodNumbers",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_k_away",
+      "name": "A number is good if it is bigger than the numbers k places to its left and right (when they exist); check each one and add up the good ones",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

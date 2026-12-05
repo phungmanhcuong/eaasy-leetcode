@@ -1,0 +1,34 @@
+{
+  "id": 3457,
+  "slug": "eat-pizzas",
+  "title": "Eat Pizzas!",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "greedy-after-sorting"
+  ],
+  "signature": {
+    "name": "maxWeight",
+    "params": [
+      {
+        "name": "pizzas",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "biggest_first",
+      "name": "Sort from big to small; odd days take the largest pizzas outright (one each); each even day then needs two of the remaining big ones and gains the smaller, so take every second one after that",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

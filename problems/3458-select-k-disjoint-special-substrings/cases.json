@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"name": "example 1", "args": ["abcdbaefab", 2], "expected": true},
+    {"name": "example 2", "args": ["cdefdc", 3], "expected": false},
+    {"name": "example 3", "args": ["abeabe", 0], "expected": true},
+    {"name": "only the whole string", "args": ["abab", 1], "expected": false}
+  ]
+}

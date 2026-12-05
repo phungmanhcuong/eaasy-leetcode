@@ -1,0 +1,35 @@
+{
+  "id": 3454,
+  "slug": "separate-squares-ii",
+  "title": "Separate Squares II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "segment-tree",
+    "sweep-line"
+  ],
+  "patterns": [
+    "sweep-line-with-segment-tree"
+  ],
+  "signature": {
+    "name": "separateSquares",
+    "params": [
+      {
+        "name": "squares",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "union_sweep",
+      "name": "Sweep upwards over the square edges; a segment tree over x keeps how much width is covered by at least one square; add up the union area strip by strip, then sweep again and stop inside the strip where the area reaches half",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

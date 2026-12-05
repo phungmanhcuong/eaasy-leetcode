@@ -1,0 +1,35 @@
+{
+  "id": 3459,
+  "slug": "length-of-longest-v-shaped-diagonal-segment",
+  "title": "Length of Longest V-Shaped Diagonal Segment",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "memoization",
+    "matrix"
+  ],
+  "patterns": [
+    "grid-dp-per-direction"
+  ],
+  "signature": {
+    "name": "lenOfVDiagonal",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "straight_then_turn",
+      "name": "For each cell and diagonal direction, first compute how far the 2, 0, 2, 0 pattern runs straight from there; then the best length with one clockwise turn still allowed is either going straight (same table, one cell on) or turning now (the straight table of the next direction); start from every 1",
+      "time": "O(4 * m * n)",
+      "space": "O(4 * m * n)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 3453,
+  "slug": "separate-squares-i",
+  "title": "Separate Squares I",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-a-real-number"
+  ],
+  "signature": {
+    "name": "separateSquares",
+    "params": [
+      {
+        "name": "squares",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "double"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_the_line",
+      "name": "The area below a line y = h only grows as h rises; binary search h until the area below is half of the total area",
+      "time": "O(n * 100)",
+      "space": "O(1)"
+    }
+  ]
+}
