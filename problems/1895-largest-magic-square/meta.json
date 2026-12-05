@@ -1,0 +1,35 @@
+{
+  "id": 1895,
+  "slug": "largest-magic-square",
+  "title": "Largest Magic Square",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "matrix",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "try-sizes-from-largest",
+    "row-and-column-prefix-sums"
+  ],
+  "signature": {
+    "name": "largestMagicSquare",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "largest_first",
+      "name": "Try square sizes from the largest down; for each position check every row, column and both diagonals have the same sum, using row and column prefix sums",
+      "time": "O(m * n * min(m, n)^2)",
+      "space": "O(m * n)"
+    }
+  ]
+}

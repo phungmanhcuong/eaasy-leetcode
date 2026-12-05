@@ -1,0 +1,37 @@
+{
+  "id": 1881,
+  "slug": "maximum-value-after-insertion",
+  "title": "Maximum Value after Insertion",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "greedy"
+  ],
+  "patterns": [
+    "greedy-first-better-position"
+  ],
+  "signature": {
+    "name": "maxValue",
+    "params": [
+      {
+        "name": "n",
+        "type": "string"
+      },
+      {
+        "type": "integer",
+        "name": "x"
+      }
+    ],
+    "return": {
+      "type": "string"
+    }
+  },
+  "approaches": [
+    {
+      "file": "first_place_to_insert",
+      "name": "For a positive number, insert x before the first digit smaller than x; for a negative number, before the first digit larger than x",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

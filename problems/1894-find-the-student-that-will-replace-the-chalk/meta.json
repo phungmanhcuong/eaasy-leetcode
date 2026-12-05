@@ -1,0 +1,39 @@
+{
+  "id": 1894,
+  "slug": "find-the-student-that-will-replace-the-chalk",
+  "title": "Find the Student that Will Replace the Chalk",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "simulation",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "skip-full-rounds-with-modulo"
+  ],
+  "signature": {
+    "name": "chalkReplacer",
+    "params": [
+      {
+        "name": "chalk",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mod_then_scan",
+      "name": "Whole rounds use the total chalk, so keep only k mod total; then walk the students until one cannot get enough",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

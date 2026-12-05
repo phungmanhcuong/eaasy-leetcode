@@ -1,0 +1,33 @@
+{
+  "id": 1884,
+  "slug": "egg-drop-with-2-eggs-and-n-floors",
+  "title": "Egg Drop With 2 Eggs and N Floors",
+  "difficulty": "Medium",
+  "topics": [
+    "math",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "triangular-numbers"
+  ],
+  "signature": {
+    "name": "twoEggDrop",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "triangular",
+      "name": "With k drops, the first egg can test floors k, k + (k - 1), ...; this covers k(k + 1)/2 floors; return the smallest k that covers n",
+      "time": "O(sqrt(n))",
+      "space": "O(1)"
+    }
+  ]
+}

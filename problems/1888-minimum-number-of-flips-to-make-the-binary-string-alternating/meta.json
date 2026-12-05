@@ -1,0 +1,34 @@
+{
+  "id": 1888,
+  "slug": "minimum-number-of-flips-to-make-the-binary-string-alternating",
+  "title": "Minimum Number of Flips to Make the Binary String Alternating",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "sliding-window"
+  ],
+  "patterns": [
+    "rotations-as-a-window-over-the-doubled-string"
+  ],
+  "signature": {
+    "name": "minFlips",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "doubled_window",
+      "name": "Rotations are windows of length n in s + s; slide such a window, counting mismatches against 0101... (the other pattern needs n minus that); take the best",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

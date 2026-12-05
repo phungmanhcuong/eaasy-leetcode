@@ -1,0 +1,42 @@
+{
+  "id": 1893,
+  "slug": "check-if-all-the-integers-in-a-range-are-covered",
+  "title": "Check if All the Integers in a Range Are Covered",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "mark-covered-points"
+  ],
+  "signature": {
+    "name": "isCovered",
+    "params": [
+      {
+        "name": "ranges",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer",
+        "name": "left"
+      },
+      {
+        "type": "integer",
+        "name": "right"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "check_each_point",
+      "name": "For every integer from left to right, check that some range contains it",
+      "time": "O((right - left) * ranges)",
+      "space": "O(1)"
+    }
+  ]
+}

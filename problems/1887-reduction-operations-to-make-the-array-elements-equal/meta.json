@@ -1,0 +1,33 @@
+{
+  "id": 1887,
+  "slug": "reduction-operations-to-make-the-array-elements-equal",
+  "title": "Reduction Operations to Make the Array Elements Equal",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "sorting"
+  ],
+  "patterns": [
+    "count-levels-below"
+  ],
+  "signature": {
+    "name": "reductionOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "sorted_levels",
+      "name": "Sort; each number must step down once for every distinct smaller value, so add up the number of distinct values below each element",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

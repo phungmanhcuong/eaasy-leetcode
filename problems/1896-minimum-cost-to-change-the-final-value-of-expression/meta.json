@@ -1,0 +1,35 @@
+{
+  "id": 1896,
+  "slug": "minimum-cost-to-change-the-final-value-of-expression",
+  "title": "Minimum Cost to Change the Final Value of Expression",
+  "difficulty": "Hard",
+  "topics": [
+    "math",
+    "string",
+    "dynamic-programming",
+    "stack"
+  ],
+  "patterns": [
+    "parse-with-stacks-returning-value-and-flip-cost"
+  ],
+  "signature": {
+    "name": "minOperationsToFlip",
+    "params": [
+      {
+        "name": "expression",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "value_and_cost",
+      "name": "Evaluate the expression left to right with stacks; every sub-expression carries its value and the cheapest cost to flip it; combine two parts with simple rules for & and |",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

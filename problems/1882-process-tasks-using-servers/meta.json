@@ -1,0 +1,37 @@
+{
+  "id": 1882,
+  "slug": "process-tasks-using-servers",
+  "title": "Process Tasks Using Servers",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "heap-priority-queue"
+  ],
+  "patterns": [
+    "two-heaps-free-and-busy-servers"
+  ],
+  "signature": {
+    "name": "assignTasks",
+    "params": [
+      {
+        "name": "servers",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "tasks"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "free_and_busy",
+      "name": "Keep free servers in a heap by (weight, index) and busy ones by (free time, weight, index); at second j free the finished servers; if none is free, jump to the earliest finish time",
+      "time": "O((n + m) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

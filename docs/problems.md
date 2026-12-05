@@ -2,7 +2,7 @@
 
 # Problems by number
 
-1440 problems solved.
+1452 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -1446,3 +1446,15 @@
 | 1878 | [Get Biggest Three Rhombus Sums in a Grid](../problems/1878-get-biggest-three-rhombus-sums-in-a-grid/README.md) | Medium | For every centre and every size that fits, walk the rhombus border and add it up; keep the three largest different sums | local tests only |
 | 1879 | [Minimum XOR Sum of Two Arrays](../problems/1879-minimum-xor-sum-of-two-arrays/README.md) | Hard | Match nums1 in order to unused elements of nums2; dp[used] = smallest XOR sum after matching the first popcount(used) elements of nums1 | local tests only |
 | 1880 | [Check if Word Equals Summation of Two Words](../problems/1880-check-if-word-equals-summation-of-two-words/README.md) | Easy | Turn each word into a number (a = 0, b = 1, ...) and check first + second == target | local tests only |
+| 1881 | [Maximum Value after Insertion](../problems/1881-maximum-value-after-insertion/README.md) | Medium | For a positive number, insert x before the first digit smaller than x; for a negative number, before the first digit larger than x | local tests only |
+| 1882 | [Process Tasks Using Servers](../problems/1882-process-tasks-using-servers/README.md) | Medium | Keep free servers in a heap by (weight, index) and busy ones by (free time, weight, index); at second j free the finished servers; if none is free, jump to the earliest finish time | local tests only |
+| 1883 | [Minimum Skips to Arrive at Meeting On Time](../problems/1883-minimum-skips-to-arrive-at-meeting-on-time/README.md) | Hard | Measure time in units of 1/speed hours so everything stays whole; dp[j] = earliest arrival after the roads so far using j skips; a road either waits for the next whole hour or skips the wait | local tests only |
+| 1884 | [Egg Drop With 2 Eggs and N Floors](../problems/1884-egg-drop-with-2-eggs-and-n-floors/README.md) | Medium | With k drops, the first egg can test floors k, k + (k - 1), ...; this covers k(k + 1)/2 floors; return the smallest k that covers n | local tests only |
+| 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](../problems/1886-determine-whether-matrix-can-be-obtained-by-rotation/README.md) | Easy | Compare target with mat, then rotate mat 90 degrees and compare again, four times in total | local tests only |
+| 1887 | [Reduction Operations to Make the Array Elements Equal](../problems/1887-reduction-operations-to-make-the-array-elements-equal/README.md) | Medium | Sort; each number must step down once for every distinct smaller value, so add up the number of distinct values below each element | local tests only |
+| 1888 | [Minimum Number of Flips to Make the Binary String Alternating](../problems/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/README.md) | Medium | Rotations are windows of length n in s + s; slide such a window, counting mismatches against 0101... (the other pattern needs n minus that); take the best | local tests only |
+| 1889 | [Minimum Space Wasted From Packaging](../problems/1889-minimum-space-wasted-from-packaging/README.md) | Hard | Sort the packages; for each supplier with a box big enough for the largest package, go through its sorted boxes and find with binary search how many packages each box size takes; waste = total box space - total package size | local tests only |
+| 1893 | [Check if All the Integers in a Range Are Covered](../problems/1893-check-if-all-the-integers-in-a-range-are-covered/README.md) | Easy | For every integer from left to right, check that some range contains it | local tests only |
+| 1894 | [Find the Student that Will Replace the Chalk](../problems/1894-find-the-student-that-will-replace-the-chalk/README.md) | Medium | Whole rounds use the total chalk, so keep only k mod total; then walk the students until one cannot get enough | local tests only |
+| 1895 | [Largest Magic Square](../problems/1895-largest-magic-square/README.md) | Medium | Try square sizes from the largest down; for each position check every row, column and both diagonals have the same sum, using row and column prefix sums | local tests only |
+| 1896 | [Minimum Cost to Change the Final Value of Expression](../problems/1896-minimum-cost-to-change-the-final-value-of-expression/README.md) | Hard | Evaluate the expression left to right with stacks; every sub-expression carries its value and the cheapest cost to flip it; combine two parts with simple rules for & and | | local tests only |

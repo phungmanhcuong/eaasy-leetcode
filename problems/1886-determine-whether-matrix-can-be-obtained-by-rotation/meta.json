@@ -1,0 +1,37 @@
+{
+  "id": 1886,
+  "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+  "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "rotate-and-compare"
+  ],
+  "signature": {
+    "name": "findRotation",
+    "params": [
+      {
+        "name": "mat",
+        "type": "integer[][]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "target"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "four_rotations",
+      "name": "Compare target with mat, then rotate mat 90 degrees and compare again, four times in total",
+      "time": "O(n^2)",
+      "space": "O(n^2)"
+    }
+  ]
+}

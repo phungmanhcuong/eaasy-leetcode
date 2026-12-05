@@ -1,0 +1,42 @@
+{
+  "id": 1883,
+  "slug": "minimum-skips-to-arrive-at-meeting-on-time",
+  "title": "Minimum Skips to Arrive at Meeting On Time",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-over-roads-and-skips",
+    "integer-time-units"
+  ],
+  "signature": {
+    "name": "minSkips",
+    "params": [
+      {
+        "name": "dist",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "speed"
+      },
+      {
+        "type": "integer",
+        "name": "hoursBefore"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "dp_skips_scaled",
+      "name": "Measure time in units of 1/speed hours so everything stays whole; dp[j] = earliest arrival after the roads so far using j skips; a road either waits for the next whole hour or skips the wait",
+      "time": "O(n^2)",
+      "space": "O(n)"
+    }
+  ]
+}

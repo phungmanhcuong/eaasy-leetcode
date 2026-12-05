@@ -1,0 +1,39 @@
+{
+  "id": 1889,
+  "slug": "minimum-space-wasted-from-packaging",
+  "title": "Minimum Space Wasted From Packaging",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "binary-search",
+    "sorting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sorted-packages-prefix-sums-binary-search"
+  ],
+  "signature": {
+    "name": "minWastedSpace",
+    "params": [
+      {
+        "name": "packages",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "boxes"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "per_supplier",
+      "name": "Sort the packages; for each supplier with a box big enough for the largest package, go through its sorted boxes and find with binary search how many packages each box size takes; waste = total box space - total package size",
+      "time": "O(n log n + B log n)",
+      "space": "O(n)"
+    }
+  ]
+}
