@@ -1,0 +1,32 @@
+{
+  "id": 3637,
+  "slug": "trionic-array-i",
+  "title": "Trionic Array I",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-runs"
+  ],
+  "signature": {
+    "name": "isTrionic",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_down_up",
+      "name": "Walk while the numbers go up, then while they go down, then while they go up again; it is trionic if each part had at least one step and the walk reached the end",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

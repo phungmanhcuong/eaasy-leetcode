@@ -1,0 +1,33 @@
+{
+  "id": 3640,
+  "slug": "trionic-array-ii",
+  "title": "Trionic Array II",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming"
+  ],
+  "patterns": [
+    "dp-with-phases"
+  ],
+  "signature": {
+    "name": "maxSumTrionic",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "three_phases",
+      "name": "Walk left to right keeping the best sum of a subarray ending here in each phase: first rise (at least 2 numbers), fall after a rise, and final rise after a fall; each step either extends the same phase or moves to the next; equal neighbours break everything",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 3636,
+  "slug": "threshold-majority-queries",
+  "title": "Threshold Majority Queries",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "hash-table",
+    "binary-search",
+    "divide-and-conquer",
+    "counting",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "mo-algorithm"
+  ],
+  "signature": {
+    "name": "subarrayMajority",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "mo_with_segment_tree",
+      "name": "Answer the range queries in Mo's order (moving the range ends a little at a time); keep each value's count in a segment tree over value ranks whose nodes store the largest count and the smallest value having it; the root gives the most frequent value, then compare with the threshold",
+      "time": "O((n + q) sqrt(n) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

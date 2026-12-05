@@ -1,0 +1,36 @@
+{
+  "id": 3638,
+  "slug": "maximum-balanced-shipments",
+  "title": "Maximum Balanced Shipments",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "greedy",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "greedy-earliest-end"
+  ],
+  "signature": {
+    "name": "maxBalancedShipments",
+    "params": [
+      {
+        "name": "weight",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "close_at_first_drop",
+      "name": "Scan left to right keeping the largest weight since the last shipment; as soon as a weight is smaller than that, close a shipment here (ending early leaves the most room) and start over",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

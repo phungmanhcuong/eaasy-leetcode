@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2749 problems solved.
+2757 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2755,3 +2755,11 @@
 | 3628 | [Maximum Number of Subsequences After One Inserting](../problems/3628-maximum-number-of-subsequences-after-one-inserting/README.md) | Medium | Count 'LCT' subsequences with running counts; then try the three useful inserts: an 'L' at the very start adds the number of 'CT' pairs, a 'T' at the very end adds the number of 'LC' pairs, and a 'C' at the best spot adds (L's before) * (T's after) | local tests only |
 | 3629 | [Minimum Jumps to Reach End via Prime Teleportation](../problems/3629-minimum-jumps-to-reach-end-via-prime-teleportation/README.md) | Medium | BFS over indexes with steps to i - 1 and i + 1; from a prime value p you may also jump to every index whose value p divides; do that only the first time p is used (later uses cannot be shorter), using lists of indexes per prime factor | local tests only |
 | 3630 | [Partition Array for Maximum XOR and AND](../problems/3630-partition-array-for-maximum-xor-and-and/README.md) | Hard | Try every set B for the AND part; the rest R (XOR T) splits into A and C with XOR(A) + XOR(C) = T + 2 * (XOR(A) with T's bits cleared), so find the largest XOR of R's numbers restricted to the bits where T is 0, using a linear basis | local tests only |
+| 3633 | [Earliest Finish Time for Land and Water Rides I](../problems/3633-earliest-finish-time-for-land-and-water-rides-i/README.md) | Easy | Try every land ride with every water ride, in both orders; the second ride starts at the later of its opening time and the end of the first ride; keep the earliest finish | local tests only |
+| 3634 | [Minimum Removals to Balance Array](../problems/3634-minimum-removals-to-balance-array/README.md) | Medium | Sort; the numbers you keep form a stretch of the sorted list whose largest is at most k times its smallest; find the longest such stretch with two pointers and remove everything else | local tests only |
+| 3635 | [Earliest Finish Time for Land and Water Rides II](../problems/3635-earliest-finish-time-for-land-and-water-rides-ii/README.md) | Medium | For the order 'land then water', the best land ride is simply the one that ends earliest; then try every water ride after it; do the same for 'water then land' and keep the better result | local tests only |
+| 3636 | [Threshold Majority Queries](../problems/3636-threshold-majority-queries/README.md) | Hard | Answer the range queries in Mo's order (moving the range ends a little at a time); keep each value's count in a segment tree over value ranks whose nodes store the largest count and the smallest value having it; the root gives the most frequent value, then compare with the threshold | local tests only |
+| 3637 | [Trionic Array I](../problems/3637-trionic-array-i/README.md) | Easy | Walk while the numbers go up, then while they go down, then while they go up again; it is trionic if each part had at least one step and the walk reached the end | local tests only |
+| 3638 | [Maximum Balanced Shipments](../problems/3638-maximum-balanced-shipments/README.md) | Medium | Scan left to right keeping the largest weight since the last shipment; as soon as a weight is smaller than that, close a shipment here (ending early leaves the most room) and start over | local tests only |
+| 3639 | [Minimum Time to Activate String](../problems/3639-minimum-time-to-activate-string/README.md) | Medium | More stars never lower the count, so binary search the time; for a time t, star the first t + 1 positions of order and count substrings with a star as all substrings minus those inside star-free gaps | local tests only |
+| 3640 | [Trionic Array II](../problems/3640-trionic-array-ii/README.md) | Hard | Walk left to right keeping the best sum of a subarray ending here in each phase: first rise (at least 2 numbers), fall after a rise, and final rise after a fall; each step either extends the same phase or moves to the next; equal neighbours break everything | local tests only |

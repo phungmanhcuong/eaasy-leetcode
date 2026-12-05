@@ -1,0 +1,39 @@
+{
+  "id": 3634,
+  "slug": "minimum-removals-to-balance-array",
+  "title": "Minimum Removals to Balance Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "sliding-window",
+    "sorting"
+  ],
+  "patterns": [
+    "sliding-window-after-sorting"
+  ],
+  "signature": {
+    "name": "minRemoval",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_window",
+      "name": "Sort; the numbers you keep form a stretch of the sorted list whose largest is at most k times its smallest; find the longest such stretch with two pointers and remove everything else",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

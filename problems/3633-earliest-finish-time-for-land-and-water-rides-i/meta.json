@@ -1,0 +1,48 @@
+{
+  "id": 3633,
+  "slug": "earliest-finish-time-for-land-and-water-rides-i",
+  "title": "Earliest Finish Time for Land and Water Rides I",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "two-pointers",
+    "binary-search",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "try-every-pair"
+  ],
+  "signature": {
+    "name": "earliestFinishTime",
+    "params": [
+      {
+        "name": "landStartTime",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "landDuration"
+      },
+      {
+        "type": "integer[]",
+        "name": "waterStartTime"
+      },
+      {
+        "type": "integer[]",
+        "name": "waterDuration"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "both_orders",
+      "name": "Try every land ride with every water ride, in both orders; the second ride starts at the later of its opening time and the end of the first ride; keep the earliest finish",
+      "time": "O(n * m)",
+      "space": "O(1)"
+    }
+  ]
+}

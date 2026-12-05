@@ -1,0 +1,41 @@
+{
+  "id": 3639,
+  "slug": "minimum-time-to-activate-string",
+  "title": "Minimum Time to Activate String",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search"
+  ],
+  "patterns": [
+    "binary-search-on-time"
+  ],
+  "signature": {
+    "name": "minTime",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "type": "integer[]",
+        "name": "order"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_time",
+      "name": "More stars never lower the count, so binary search the time; for a time t, star the first t + 1 positions of order and count substrings with a star as all substrings minus those inside star-free gaps",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}
