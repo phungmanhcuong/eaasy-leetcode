@@ -1,0 +1,41 @@
+{
+  "id": 2616,
+  "slug": "minimize-the-maximum-difference-of-pairs",
+  "title": "Minimize the Maximum Difference of Pairs",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "binary-search",
+    "dynamic-programming",
+    "greedy",
+    "sorting"
+  ],
+  "patterns": [
+    "binary-search-on-the-answer",
+    "greedy-pair-neighbours"
+  ],
+  "signature": {
+    "name": "minimizeMax",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "p"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "search_max_gap",
+      "name": "Binary search the largest allowed difference d; after sorting, pair neighbours greedily from the left whenever their difference is at most d; d works if that makes p pairs",
+      "time": "O(n log n + n log max)",
+      "space": "O(n)"
+    }
+  ]
+}

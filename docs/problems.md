@@ -2,7 +2,7 @@
 
 # Problems by number
 
-2026 problems solved.
+2038 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -2032,3 +2032,15 @@
 | 2611 | [Mice and Cheese](../problems/2611-mice-and-cheese/README.md) | Medium | Start by giving every cheese to the second mouse; switching cheese i to the first mouse gains reward1[i] - reward2[i]; make the k switches with the biggest gains | local tests only |
 | 2612 | [Minimum Reverse Operations](../problems/2612-minimum-reverse-operations/README.md) | Hard | From position i, reversals reach a whole range of positions with the same parity (step 2); BFS from p, and jump over already visited positions with a 'next unvisited' pointer per parity, so each position is visited once | local tests only |
 | 2614 | [Prime In Diagonal](../problems/2614-prime-in-diagonal/README.md) | Easy | Look at the numbers on both diagonals and keep the largest prime among them (0 if none) | local tests only |
+| 2615 | [Sum of Distances](../problems/2615-sum-of-distances/README.md) | Medium | Group the indexes of each value; walking a group in order, the distances to the earlier indexes are count * i - their sum, and to the later ones their sum - count * i | local tests only |
+| 2616 | [Minimize the Maximum Difference of Pairs](../problems/2616-minimize-the-maximum-difference-of-pairs/README.md) | Medium | Binary search the largest allowed difference d; after sorting, pair neighbours greedily from the left whenever their difference is at most d; d works if that makes p pairs | local tests only |
+| 2617 | [Minimum Number of Visited Cells in a Grid](../problems/2617-minimum-number-of-visited-cells-in-a-grid/README.md) | Hard | BFS from the top-left; from a cell you can reach a range of cells to the right and a range below; keep, for every row and every column, a 'next unvisited' pointer so each cell is visited once | local tests only |
+| 2639 | [Find the Width of Columns of a Grid](../problems/2639-find-the-width-of-columns-of-a-grid/README.md) | Easy | For each column, take the longest written length of its numbers (a minus sign counts) | local tests only |
+| 2640 | [Find the Score of All Prefixes of an Array](../problems/2640-find-the-score-of-all-prefixes-of-an-array/README.md) | Medium | Keep the running maximum; each number's conversion is itself plus that maximum; the answers are the running sums of the conversions | local tests only |
+| 2641 | [Cousins in Binary Tree II](../problems/2641-cousins-in-binary-tree-ii/README.md) | Medium | A node's cousins are everyone on its level except itself and its sibling; go level by level: each node gets (sum of the next level) minus (sum of its own children) written into those children | local tests only |
+| 2642 | [Design Graph With Shortest Path Calculator](../problems/2642-design-graph-with-shortest-path-calculator/README.md) | Hard | Keep the edges in adjacency lists; addEdge appends; shortestPath runs Dijkstra from node1 and stops as soon as node2 is taken from the heap | local tests only |
+| 2643 | [Row With Maximum Ones](../problems/2643-row-with-maximum-ones/README.md) | Easy | Count the 1s in each row; keep the first row with the highest count | local tests only |
+| 2644 | [Find the Maximum Divisibility Score](../problems/2644-find-the-maximum-divisibility-score/README.md) | Easy | For each divisor, count the numbers it divides; keep the highest count, the smallest divisor on ties | local tests only |
+| 2645 | [Minimum Additions to Make Valid String](../problems/2645-minimum-additions-to-make-valid-string/README.md) | Medium | The finished string is some number of 'abc' blocks; a new block must start whenever a letter is not bigger than the one before; blocks * 3 minus the current length is what must be added | local tests only |
+| 2646 | [Minimize the Total Price of the Trips](../problems/2646-minimize-the-total-price-of-the-trips/README.md) | Hard | Walk every trip's path and count how often each node is used; then choose nodes to halve (never two neighbours) with a tree DP: for each node, the best total if it is halved or not | local tests only |
+| 2651 | [Calculate Delayed Arrival Time](../problems/2651-calculate-delayed-arrival-time/README.md) | Easy | Add the delay and wrap around the 24-hour clock with % 24 | local tests only |

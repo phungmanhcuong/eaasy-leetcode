@@ -1,0 +1,36 @@
+{
+  "id": 2651,
+  "slug": "calculate-delayed-arrival-time",
+  "title": "Calculate Delayed Arrival Time",
+  "difficulty": "Easy",
+  "topics": [
+    "math"
+  ],
+  "patterns": [
+    "modulo"
+  ],
+  "signature": {
+    "name": "findDelayedArrivalTime",
+    "params": [
+      {
+        "name": "arrivalTime",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "delayedTime"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "wrap_24",
+      "name": "Add the delay and wrap around the 24-hour clock with % 24",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

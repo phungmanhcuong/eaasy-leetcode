@@ -1,0 +1,36 @@
+{
+  "id": 2644,
+  "slug": "find-the-maximum-divisibility-score",
+  "title": "Find the Maximum Divisibility Score",
+  "difficulty": "Easy",
+  "topics": [
+    "array"
+  ],
+  "patterns": [
+    "scan-with-tie-break"
+  ],
+  "signature": {
+    "name": "maxDivScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "divisors"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "score_each",
+      "name": "For each divisor, count the numbers it divides; keep the highest count, the smallest divisor on ties",
+      "time": "O(n * d)",
+      "space": "O(1)"
+    }
+  ]
+}

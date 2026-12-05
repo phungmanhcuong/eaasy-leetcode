@@ -1,0 +1,34 @@
+{
+  "id": 2615,
+  "slug": "sum-of-distances",
+  "title": "Sum of Distances",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "hash-table",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "sum-of-distances-with-prefix-sums"
+  ],
+  "signature": {
+    "name": "distance",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "group_prefix_sums",
+      "name": "Group the indexes of each value; walking a group in order, the distances to the earlier indexes are count * i - their sum, and to the later ones their sum - count * i",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

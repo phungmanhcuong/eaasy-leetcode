@@ -1,0 +1,33 @@
+{
+  "id": 2639,
+  "slug": "find-the-width-of-columns-of-a-grid",
+  "title": "Find the Width of Columns of a Grid",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "column-maximum"
+  ],
+  "signature": {
+    "name": "findColumnWidth",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "longest_text",
+      "name": "For each column, take the longest written length of its numbers (a minus sign counts)",
+      "time": "O(m * n)",
+      "space": "O(n)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2617,
+  "slug": "minimum-number-of-visited-cells-in-a-grid",
+  "title": "Minimum Number of Visited Cells in a Grid",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "stack",
+    "breadth-first-search",
+    "union-find",
+    "heap-priority-queue",
+    "matrix",
+    "monotonic-stack"
+  ],
+  "patterns": [
+    "bfs-with-skip-pointers"
+  ],
+  "signature": {
+    "name": "minimumVisitedCells",
+    "params": [
+      {
+        "name": "grid",
+        "type": "integer[][]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "bfs_row_col_pointers",
+      "name": "BFS from the top-left; from a cell you can reach a range of cells to the right and a range below; keep, for every row and every column, a 'next unvisited' pointer so each cell is visited once",
+      "time": "O(m * n * alpha)",
+      "space": "O(m * n)"
+    }
+  ]
+}

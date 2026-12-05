@@ -1,0 +1,33 @@
+{
+  "id": 2640,
+  "slug": "find-the-score-of-all-prefixes-of-an-array",
+  "title": "Find the Score of All Prefixes of an Array",
+  "difficulty": "Medium",
+  "topics": [
+    "array",
+    "prefix-sum"
+  ],
+  "patterns": [
+    "running-max-and-sum"
+  ],
+  "signature": {
+    "name": "findPrefixScore",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "running",
+      "name": "Keep the running maximum; each number's conversion is itself plus that maximum; the answers are the running sums of the conversions",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

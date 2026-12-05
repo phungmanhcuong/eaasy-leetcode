@@ -1,0 +1,33 @@
+{
+  "id": 2643,
+  "slug": "row-with-maximum-ones",
+  "title": "Row With Maximum Ones",
+  "difficulty": "Easy",
+  "topics": [
+    "array",
+    "matrix"
+  ],
+  "patterns": [
+    "scan-with-tie-break"
+  ],
+  "signature": {
+    "name": "rowAndMaximumOnes",
+    "params": [
+      {
+        "type": "integer[][]",
+        "name": "mat"
+      }
+    ],
+    "return": {
+      "type": "integer[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_rows",
+      "name": "Count the 1s in each row; keep the first row with the highest count",
+      "time": "O(m * n)",
+      "space": "O(1)"
+    }
+  ]
+}

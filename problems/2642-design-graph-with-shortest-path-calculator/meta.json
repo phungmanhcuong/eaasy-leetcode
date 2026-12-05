@@ -1,0 +1,73 @@
+{
+  "id": 2642,
+  "slug": "design-graph-with-shortest-path-calculator",
+  "title": "Design Graph With Shortest Path Calculator",
+  "difficulty": "Hard",
+  "topics": [
+    "graph",
+    "design",
+    "heap-priority-queue",
+    "shortest-path"
+  ],
+  "patterns": [
+    "dijkstra-per-query",
+    "design"
+  ],
+  "signature": {
+    "classname": "Graph",
+    "constructor": {
+      "params": [
+        {
+          "type": "integer",
+          "name": "n"
+        },
+        {
+          "name": "edges",
+          "type": "integer[][]"
+        }
+      ]
+    },
+    "methods": [
+      {
+        "params": [
+          {
+            "type": "integer[]",
+            "name": "edge"
+          }
+        ],
+        "name": "addEdge",
+        "return": {
+          "type": "void"
+        }
+      },
+      {
+        "params": [
+          {
+            "type": "integer",
+            "name": "node1"
+          },
+          {
+            "type": "integer",
+            "name": "node2"
+          }
+        ],
+        "name": "shortestPath",
+        "return": {
+          "type": "integer"
+        }
+      }
+    ],
+    "return": {
+      "type": "boolean"
+    },
+    "systemdesign": true
+  },
+  "approaches": [
+    {
+      "file": "dijkstra_on_demand",
+      "name": "Keep the edges in adjacency lists; addEdge appends; shortestPath runs Dijkstra from node1 and stops as soon as node2 is taken from the heap",
+      "time": "O(E log n) per query",
+      "space": "O(n + E)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2645,
+  "slug": "minimum-additions-to-make-valid-string",
+  "title": "Minimum Additions to Make Valid String",
+  "difficulty": "Medium",
+  "topics": [
+    "string",
+    "dynamic-programming",
+    "stack",
+    "greedy"
+  ],
+  "patterns": [
+    "count-groups"
+  ],
+  "signature": {
+    "name": "addMinimum",
+    "params": [
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "count_abc_groups",
+      "name": "The finished string is some number of 'abc' blocks; a new block must start whenever a letter is not bigger than the one before; blocks * 3 minus the current length is what must be added",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

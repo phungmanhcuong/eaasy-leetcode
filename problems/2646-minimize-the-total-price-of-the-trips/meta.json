@@ -1,0 +1,48 @@
+{
+  "id": 2646,
+  "slug": "minimize-the-total-price-of-the-trips",
+  "title": "Minimize the Total Price of the Trips",
+  "difficulty": "Hard",
+  "topics": [
+    "array",
+    "dynamic-programming",
+    "tree",
+    "depth-first-search",
+    "graph"
+  ],
+  "patterns": [
+    "count-uses-then-tree-dp"
+  ],
+  "signature": {
+    "name": "minimumTotalPrice",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "price"
+      },
+      {
+        "type": "integer[][]",
+        "name": "trips"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "uses_then_halving_dp",
+      "name": "Walk every trip's path and count how often each node is used; then choose nodes to halve (never two neighbours) with a tree DP: for each node, the best total if it is halved or not",
+      "time": "O(n * trips + n)",
+      "space": "O(n)"
+    }
+  ]
+}
