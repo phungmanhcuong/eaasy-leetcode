@@ -90,7 +90,7 @@
 | 82 | [Remove Duplicates from Sorted List II](../problems/0082-remove-duplicates-from-sorted-list-ii/README.md) | Medium | Loop with a dummy head, cut out whole runs; Recursion on the head run | local tests only |
 | 83 | [Remove Duplicates from Sorted List](../problems/0083-remove-duplicates-from-sorted-list/README.md) | Easy | Loop: bypass a successor with the same value; Recursion: clean the rest, then decide about the head | local tests only |
 | 84 | [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) | Hard | One pass with a stack of rising bars; Nearest smaller bar on each side, then the areas; Divide at the lowest bar | local tests only |
-| 85 | [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) | Hard | A histogram per row, solved with a monotonic stack; Run lengths to the left, then look upwards | local tests only |
+| 85 | [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) | Hard | A histogram per row, solved with a monotonic stack; Run lengths to the left, then look upwards; For each column, keep the height of ones above it and how far that height reaches left and right | local tests only |
 | 86 | [Partition List](../problems/0086-partition-list/README.md) | Medium | Build two lists and join them; Move small nodes forward behind a boundary | local tests only |
 | 87 | [Scramble String](../problems/0087-scramble-string/README.md) | Hard | Recursion over (start in s1, start in s2, length) with memo; Bottom-up table by length | local tests only |
 | 88 | [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) | Easy | Merge from the back into the free space; Copy the first part aside, merge forwards | local tests only |

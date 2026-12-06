@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|
 | 1 | A histogram per row, solved with a monotonic stack | O(m * n) | O(n) | [code](java/histogram_per_row.java) · not submitted | [code](python/histogram_per_row.py) · not submitted |
 | 2 | Run lengths to the left, then look upwards | O(m^2 * n) | O(m * n) | [code](java/dp_widths.java) · not submitted | [code](python/dp_widths.py) · not submitted |
+| 3 | For each column, keep the height of ones above it and how far that height reaches left and right | O(m * n) | O(n) | [code](java/height_left_right.java) · not submitted | [code](python/height_left_right.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -169,6 +170,93 @@ class Solution:
                     w = min(w, width[top][c])
                     best = max(best, w * (r - top + 1))
                     top -= 1
+        return best
+```
+
+### 3. For each column, keep the height of ones above it and how far that height reaches left and right
+
+Go row by row. For each column `j` keep three numbers:
+
+- `height[j]`: how many 1s stand straight above, ending in this row.
+- `left[j]` and `right[j]`: the widest stretch where every column is at least that tall. Each row can only narrow it, so take the max of the old
+  left edge and this row's left edge (just after the last 0), and the min for the right edge.
+
+The rectangle with this height is `height[j] × (right[j] − left[j])`. A 0 resets the column. This is the same answer as approach 1 without a stack.
+
+**Complexity.** O(m · n) time, O(n) space.
+
+**Java** · [`java/height_left_right.java`](java/height_left_right.java)
+
+```java
+import java.util.Arrays;
+
+class Solution {
+    public int maximalRectangle(char[][] matrix) {
+        int n = matrix[0].length;
+        int[] height = new int[n]; // ones straight up from this cell
+        int[] left = new int[n]; // the rectangle of that height can start here ...
+        int[] right = new int[n]; // ... and end just before here
+        Arrays.fill(right, n);
+        int best = 0;
+        for (char[] row : matrix) {
+            int curLeft = 0; // first column after the last 0 in this row
+            for (int j = 0; j < n; j++) {
+                if (row[j] == '1') {
+                    height[j]++;
+                    left[j] = Math.max(left[j], curLeft); // narrow to fit this row too
+                } else {
+                    height[j] = 0;
+                    left[j] = 0; // no rectangle here: reset to the widest value
+                    curLeft = j + 1;
+                }
+            }
+            int curRight = n; // the last 0 seen from the right
+            for (int j = n - 1; j >= 0; j--) {
+                if (row[j] == '1') {
+                    right[j] = Math.min(right[j], curRight);
+                } else {
+                    right[j] = n;
+                    curRight = j;
+                }
+            }
+            for (int j = 0; j < n; j++) {
+                best = Math.max(best, height[j] * (right[j] - left[j]));
+            }
+        }
+        return best;
+    }
+}
+```
+
+**Python** · [`python/height_left_right.py`](python/height_left_right.py)
+
+```python
+class Solution:
+    def maximalRectangle(self, matrix: List[List[str]]) -> int:
+        n = len(matrix[0])
+        height = [0] * n  # ones straight up from this cell
+        left = [0] * n  # the rectangle of that height can start here ...
+        right = [n] * n  # ... and end just before here
+        best = 0
+        for row in matrix:
+            cur_left = 0  # first column after the last 0 in this row
+            for j in range(n):
+                if row[j] == "1":
+                    height[j] += 1
+                    left[j] = max(left[j], cur_left)  # narrow to fit this row too
+                else:
+                    height[j] = 0
+                    left[j] = 0  # no rectangle here: reset to the widest value
+                    cur_left = j + 1
+            cur_right = n  # the last 0 seen from the right
+            for j in range(n - 1, -1, -1):
+                if row[j] == "1":
+                    right[j] = min(right[j], cur_right)
+                else:
+                    right[j] = n
+                    cur_right = j
+            for j in range(n):
+                best = max(best, height[j] * (right[j] - left[j]))
         return best
 ```
 

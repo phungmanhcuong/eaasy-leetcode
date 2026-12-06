@@ -14,7 +14,7 @@
 | **In scope: free algorithm problems** | **3169** |
 | Solved here (Java and Python, local tests pass) | 3169 |
 | of these, every approach Accepted by LeetCode in both languages | 0 |
-| Solution files | 7842 |
+| Solution files | 7844 |
 
 ## By range of problem numbers
 

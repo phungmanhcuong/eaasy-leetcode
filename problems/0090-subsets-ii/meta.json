@@ -38,7 +38,7 @@
       "file": "cascading",
       "name": "Extend only the newest subsets for a repeated value",
       "time": "O(n * 2^n) worst case",
-      "space": "O(1) besides the output"
+      "space": "O(n) besides the output"
     }
   ]
 }

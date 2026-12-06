@@ -31,7 +31,7 @@ Both ways of generating subsets from problem 78 need one rule added, and it is t
 
 ### 2. Extend only the newest subsets for a repeated value
 
-**Complexity.** The same; no recursion.
+**Complexity.** The same; no recursion. Extra space O(n), for the sort.
 
 **Choose it when** you want the iterative version; the `new_start` index is the entire difference from problem
 78's cascading solution.

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Recursion over (start in s1, start in s2, length) with memo | O(n^4) | O(n^3) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
+| 1 | Recursion over (start in s1, start in s2, length) with memo | O(n^5) | O(n^4) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
 | 2 | Bottom-up table by length | O(n^4) | O(n^3) | [code](java/dp_table.java) · not submitted | [code](python/dp_table.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -46,7 +46,7 @@ correctness, only for speed.
 
 ### 1. Recursion over (start in s1, start in s2, length) with memo
 
-**Complexity.** O(n³) states × O(n) splits = O(n⁴) time, O(n³) memo.
+**Complexity.** There are O(n³) states, each trying O(n) splits. This version uses the substrings themselves as memo keys, so every split also copies and hashes O(n) letters: O(n⁵) time, and the memo holds O(n³) strings of up to n letters: O(n⁴) space. Keying on (i, j, length) instead gives O(n⁴) time and O(n³) space, like approach 2.
 
 **Choose it when** asked this question: it mirrors the definition and evaluates only reachable states.
 

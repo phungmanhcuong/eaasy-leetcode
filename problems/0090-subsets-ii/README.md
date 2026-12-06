@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Sort, backtrack, skip equal values at the same level | O(n * 2^n) worst case | O(n) besides the output | [code](java/backtracking_skip.java) · not submitted | [code](python/backtracking_skip.py) · not submitted |
-| 2 | Extend only the newest subsets for a repeated value | O(n * 2^n) worst case | O(1) besides the output | [code](java/cascading.java) · not submitted | [code](python/cascading.py) · not submitted |
+| 2 | Extend only the newest subsets for a repeated value | O(n * 2^n) worst case | O(n) besides the output | [code](java/cascading.java) · not submitted | [code](python/cascading.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -89,7 +89,7 @@ class Solution:
 
 ### 2. Extend only the newest subsets for a repeated value
 
-**Complexity.** The same; no recursion.
+**Complexity.** The same; no recursion. Extra space O(n), for the sort.
 
 **Choose it when** you want the iterative version; the `new_start` index is the entire difference from problem
 78's cascading solution.
@@ -130,7 +130,8 @@ class Solution:
             # a repeated value may only extend the subsets that the previous copy created
             start = new_start if i > 0 and x == nums[i - 1] else 0
             new_start = len(res)
-            res += [res[k] + [x] for k in range(start, new_start)]
+            for k in range(start, new_start):
+                res.append(res[k] + [x])  # no temporary list
         return res
 ```
 

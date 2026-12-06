@@ -7,5 +7,6 @@ class Solution:
             # a repeated value may only extend the subsets that the previous copy created
             start = new_start if i > 0 and x == nums[i - 1] else 0
             new_start = len(res)
-            res += [res[k] + [x] for k in range(start, new_start)]
+            for k in range(start, new_start):
+                res.append(res[k] + [x])  # no temporary list
         return res

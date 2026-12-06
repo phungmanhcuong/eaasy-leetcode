@@ -49,6 +49,20 @@ but arrays.
 
 <!-- code: dp_widths -->
 
+### 3. For each column, keep the height of ones above it and how far that height reaches left and right
+
+Go row by row. For each column `j` keep three numbers:
+
+- `height[j]`: how many 1s stand straight above, ending in this row.
+- `left[j]` and `right[j]`: the widest stretch where every column is at least that tall. Each row can only narrow it, so take the max of the old
+  left edge and this row's left edge (just after the last 0), and the min for the right edge.
+
+The rectangle with this height is `height[j] × (right[j] − left[j])`. A 0 resets the column. This is the same answer as approach 1 without a stack.
+
+**Complexity.** O(m · n) time, O(n) space.
+
+<!-- code: height_left_right -->
+
 ## The general form
 
 *Largest or countable axis-parallel shape of 1s in a binary grid:*

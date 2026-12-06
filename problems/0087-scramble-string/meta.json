@@ -32,8 +32,8 @@
     {
       "file": "memo_recursion",
       "name": "Recursion over (start in s1, start in s2, length) with memo",
-      "time": "O(n^4)",
-      "space": "O(n^3)"
+      "time": "O(n^5)",
+      "space": "O(n^4)"
     },
     {
       "file": "dp_table",

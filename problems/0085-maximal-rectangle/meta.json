@@ -40,6 +40,12 @@
       "name": "Run lengths to the left, then look upwards",
       "time": "O(m^2 * n)",
       "space": "O(m * n)"
+    },
+    {
+      "file": "height_left_right",
+      "name": "For each column, keep the height of ones above it and how far that height reaches left and right",
+      "time": "O(m * n)",
+      "space": "O(n)"
     }
   ]
 }

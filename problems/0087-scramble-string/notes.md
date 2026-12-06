@@ -33,7 +33,7 @@ correctness, only for speed.
 
 ### 1. Recursion over (start in s1, start in s2, length) with memo
 
-**Complexity.** O(n³) states × O(n) splits = O(n⁴) time, O(n³) memo.
+**Complexity.** There are O(n³) states, each trying O(n) splits. This version uses the substrings themselves as memo keys, so every split also copies and hashes O(n) letters: O(n⁵) time, and the memo holds O(n³) strings of up to n letters: O(n⁴) space. Keying on (i, j, length) instead gives O(n⁴) time and O(n³) space, like approach 2.
 
 **Choose it when** asked this question: it mirrors the definition and evaluates only reachable states.
 
