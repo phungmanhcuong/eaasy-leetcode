@@ -26,6 +26,9 @@ All notable changes to this project are documented here. The format follows
 - Problems 1001 to 1200: all 118 free algorithm problems in that range (304 solution files, 1,042 cases):
   bridges by low-link DFS, a segment tree of majority candidates, rolling-hash search, recursive-descent
   parsers, and bounded search on a grid too large to store.
+- Problems 4001 to 4128: all 111 free algorithm problems in that range (222 solution files, 466 cases):
+  event heaps for signal timing, per-bit nearest positions for AND-equals-minimum counts,
+  sums over subsets for hitting every window, and two Fenwick trees for weighted range sums.
 - Problems 3801 to 4000: all 170 free algorithm problems in that range (340 solution files, 664 cases):
   a penalty search ("Aliens trick") for at most m subarrays, Manacher for palindromic sums,
   Mobius counting for co-prime values, and 2D sparse tables for rectangle maximums.
