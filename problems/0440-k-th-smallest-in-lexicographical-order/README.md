@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Walk the digit trie, counting the numbers under each prefix and skipping whole subtrees | O(log^2 n) | O(1) | [code](java/count_and_skip.java) · not submitted | [code](python/count_and_skip.py) · not submitted |
-| 2 | Move to the next number in dictionary order k - 1 times (kept as a reference; too slow for the judge) | O(k) | O(1) | [code](java/step_by_step.java) · not submitted | [code](python/step_by_step.py) · not submitted |
+| 1 | Walk the digit trie, counting the numbers under each prefix and skipping whole subtrees | O(log^2 n) | O(1) | [code](java/count_and_skip.java) · ✅ 0 ms | [code](python/count_and_skip.py) · ✅ 1 ms |
+| 2 | Move to the next number in dictionary order k - 1 times (kept as a reference; too slow for the judge) | O(k) | O(1) | [code](java/step_by_step.java) · ❌ Time Limit Exceeded | [code](python/step_by_step.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

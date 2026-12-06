@@ -1,0 +1,12 @@
+{
+  "java/greedy_by_length": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/greedy_by_length": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  }
+}

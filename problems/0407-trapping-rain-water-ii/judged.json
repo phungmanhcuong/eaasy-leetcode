@@ -8,5 +8,15 @@
     "status": "Accepted",
     "runtime": "46 ms",
     "date": "2026-12-06"
+  },
+  "python/heap_from_border": {
+    "status": "Accepted",
+    "runtime": "108 ms",
+    "date": "2026-12-06"
+  },
+  "python/relaxation": {
+    "status": "Accepted",
+    "runtime": "1095 ms",
+    "date": "2026-12-06"
   }
 }

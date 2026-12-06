@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Doubly linked list of count buckets + map from key to its bucket | O(1) per operation | O(n) | [code](java/bucket_list.java) · not submitted | [code](python/bucket_list.py) · not submitted |
-| 2 | A plain counter; scan all keys for the maximum and minimum (kept as a reference; too slow for the judge) | inc/dec O(1), getMaxKey/getMinKey O(n) | O(n) | [code](java/counter_scan.java) · not submitted | [code](python/counter_scan.py) · not submitted |
+| 1 | Doubly linked list of count buckets + map from key to its bucket | O(1) per operation | O(n) | [code](java/bucket_list.java) · ✅ 65 ms | [code](python/bucket_list.py) · ✅ 136 ms |
+| 2 | A plain counter; scan all keys for the maximum and minimum (kept as a reference; too slow for the judge) | inc/dec O(1), getMaxKey/getMinKey O(n) | O(n) | [code](java/counter_scan.java) · ❌ Time Limit Exceeded | [code](python/counter_scan.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

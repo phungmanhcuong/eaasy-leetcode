@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Three length cases; when too long, spend deletions on runs by their length modulo 3 | O(n) | O(n) | [code](java/greedy_by_length.java) · not submitted | [code](python/greedy_by_length.py) · not submitted |
+| 1 | Three length cases; when too long, spend deletions on runs by their length modulo 3 | O(n) | O(n) | [code](java/greedy_by_length.java) · ✅ 0 ms | [code](python/greedy_by_length.py) · ✅ 1 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Each pig has (rounds + 1) outcomes: find the smallest p with (rounds + 1)^p >= buckets | O(log buckets) | O(1) | [code](java/states_per_pig.java) · not submitted | [code](python/states_per_pig.py) · not submitted |
+| 1 | Each pig has (rounds + 1) outcomes: find the smallest p with (rounds + 1)^p >= buckets | O(log buckets) | O(1) | [code](java/states_per_pig.java) · ✅ 0 ms | [code](python/states_per_pig.py) · ✅ 1 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,12 @@
+{
+  "java/dp_difference_maps": {
+    "status": "Accepted",
+    "runtime": "234 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_difference_maps": {
+    "status": "Accepted",
+    "runtime": "440 ms",
+    "date": "2026-12-06"
+  }
+}

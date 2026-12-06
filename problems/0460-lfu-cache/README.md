@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Map key -> (value, frequency); per frequency an ordered set of keys; track the minimum frequency | O(1) per operation | O(capacity) | [code](java/frequency_buckets.java) · not submitted | [code](python/frequency_buckets.py) · not submitted |
-| 2 | Plain maps; on eviction scan for the least frequent, least recently used key (kept as a reference; too slow for the judge) | get O(1), put O(n) when evicting | O(capacity) | [code](java/scan_for_victim.java) · not submitted | [code](python/scan_for_victim.py) · not submitted |
+| 1 | Map key -> (value, frequency); per frequency an ordered set of keys; track the minimum frequency | O(1) per operation | O(capacity) | [code](java/frequency_buckets.java) · ✅ 78 ms | [code](python/frequency_buckets.py) · ✅ 250 ms |
+| 2 | Plain maps; on eviction scan for the least frequent, least recently used key (kept as a reference; too slow for the judge) | get O(1), put O(n) when evicting | O(capacity) | [code](java/scan_for_victim.java) · ❌ Time Limit Exceeded | [code](python/scan_for_victim.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

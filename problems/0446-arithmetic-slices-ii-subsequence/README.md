@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For each index, a map from difference to the number of weak sequences ending there | O(n^2) | O(n^2) | [code](java/dp_difference_maps.java) · not submitted | [code](python/dp_difference_maps.py) · not submitted |
+| 1 | For each index, a map from difference to the number of weak sequences ending there | O(n^2) | O(n^2) | [code](java/dp_difference_maps.java) · ✅ 234 ms | [code](python/dp_difference_maps.py) · ✅ 440 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,12 @@
+{
+  "java/states_per_pig": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/states_per_pig": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  }
+}

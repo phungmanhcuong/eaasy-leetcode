@@ -1,0 +1,24 @@
+{
+  "java/bucket_list": {
+    "status": "Accepted",
+    "runtime": "65 ms",
+    "date": "2026-12-06"
+  },
+  "java/counter_scan": {
+    "status": "Time Limit Exceeded",
+    "passed": 19,
+    "total": 25,
+    "date": "2026-12-06"
+  },
+  "python/bucket_list": {
+    "status": "Accepted",
+    "runtime": "136 ms",
+    "date": "2026-12-06"
+  },
+  "python/counter_scan": {
+    "status": "Time Limit Exceeded",
+    "passed": 23,
+    "total": 25,
+    "date": "2026-12-06"
+  }
+}

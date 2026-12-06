@@ -1,0 +1,22 @@
+{
+  "java/binary_search_answer": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_partitions": {
+    "status": "Accepted",
+    "runtime": "61 ms",
+    "date": "2026-12-06"
+  },
+  "python/binary_search_answer": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_partitions": {
+    "status": "Accepted",
+    "runtime": "418 ms",
+    "date": "2026-12-06"
+  }
+}

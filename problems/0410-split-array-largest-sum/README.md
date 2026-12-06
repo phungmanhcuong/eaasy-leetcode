@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Binary search on the largest allowed sum, with a greedy count of parts | O(n log(sum)) | O(1) | [code](java/binary_search_answer.java) · not submitted | [code](python/binary_search_answer.py) · not submitted |
-| 2 | DP: best[j][i] = smallest largest-sum for the first i numbers in j parts | O(k * n^2) | O(k * n) | [code](java/dp_partitions.java) · not submitted | [code](python/dp_partitions.py) · not submitted |
+| 1 | Binary search on the largest allowed sum, with a greedy count of parts | O(n log(sum)) | O(1) | [code](java/binary_search_answer.java) · ✅ 1 ms | [code](python/binary_search_answer.py) · ✅ 3 ms |
+| 2 | DP: best[j][i] = smallest largest-sum for the first i numbers in j parts | O(k * n^2) | O(k * n) | [code](java/dp_partitions.java) · ✅ 61 ms | [code](python/dp_partitions.py) · ✅ 418 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
