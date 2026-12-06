@@ -1,0 +1,22 @@
+{
+  "java/interval_dp": {
+    "status": "Accepted",
+    "runtime": "59 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_recursion": {
+    "status": "Accepted",
+    "runtime": "121 ms",
+    "date": "2026-12-06"
+  },
+  "python/interval_dp": {
+    "status": "Accepted",
+    "runtime": "1261 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_recursion": {
+    "status": "Accepted",
+    "runtime": "3638 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Merge sort on indices, counting during the merge | O(n log n) | O(n) | [code](java/merge_sort.java) · not submitted | [code](python/merge_sort.py) · not submitted |
-| 2 | Scan from the right with a Fenwick tree over the values | O(n log V) | O(V) | [code](java/fenwick_tree.java) · not submitted | [code](python/fenwick_tree.py) · not submitted |
+| 1 | Merge sort on indices, counting during the merge | O(n log n) | O(n) | [code](java/merge_sort.java) · ✅ 47 ms | [code](python/merge_sort.py) · not submitted |
+| 2 | Scan from the right with a Fenwick tree over the values | O(n log V) | O(V) | [code](java/fenwick_tree.java) · ✅ 16 ms | [code](python/fenwick_tree.py) · not submitted |
 | 3 | Scan from the right, inserting into a sorted list (kept as a reference; too slow for the judge) | O(n^2) worst case (O(n log n) searches + shifting) | O(n) | [code](java/sorted_insert.java) · not submitted | [code](python/sorted_insert.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).

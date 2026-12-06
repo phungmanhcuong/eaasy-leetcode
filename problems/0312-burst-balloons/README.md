@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Interval DP: choose the balloon that is burst LAST in each open interval | O(n^3) | O(n^2) | [code](java/interval_dp.java) · not submitted | [code](python/interval_dp.py) · not submitted |
-| 2 | The same recurrence, top-down with memo | O(n^3) | O(n^2) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
+| 1 | Interval DP: choose the balloon that is burst LAST in each open interval | O(n^3) | O(n^2) | [code](java/interval_dp.java) · ✅ 59 ms | [code](python/interval_dp.py) · ✅ 1261 ms |
+| 2 | The same recurrence, top-down with memo | O(n^3) | O(n^2) | [code](java/memo_recursion.java) · ✅ 121 ms | [code](python/memo_recursion.py) · ✅ 3638 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

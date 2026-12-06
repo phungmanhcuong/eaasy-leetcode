@@ -1,0 +1,12 @@
+{
+  "java/backtracking_last_term": {
+    "status": "Accepted",
+    "runtime": "48 ms",
+    "date": "2026-12-06"
+  },
+  "python/backtracking_last_term": {
+    "status": "Accepted",
+    "runtime": "381 ms",
+    "date": "2026-12-06"
+  }
+}

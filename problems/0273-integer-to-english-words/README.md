@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Split into groups of three digits; one helper for 0-999 | O(1): at most four groups | O(1) | [code](java/chunks_of_three.java) · ✅ 6 ms | [code](python/chunks_of_three.py) · not submitted |
-| 2 | Recursion on the largest unit that fits | O(1) | O(1) | [code](java/recursive.java) · ✅ 6 ms | [code](python/recursive.py) · not submitted |
+| 1 | Split into groups of three digits; one helper for 0-999 | O(1): at most four groups | O(1) | [code](java/chunks_of_three.java) · ✅ 6 ms | [code](python/chunks_of_three.py) · ✅ 0 ms |
+| 2 | Recursion on the largest unit that fits | O(1) | O(1) | [code](java/recursive.java) · ✅ 6 ms | [code](python/recursive.py) · ✅ 2 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

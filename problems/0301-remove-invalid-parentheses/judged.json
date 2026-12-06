@@ -1,0 +1,22 @@
+{
+  "java/bfs_levels": {
+    "status": "Accepted",
+    "runtime": "46 ms",
+    "date": "2026-12-06"
+  },
+  "java/dfs_counted_removals": {
+    "status": "Accepted",
+    "runtime": "132 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_levels": {
+    "status": "Accepted",
+    "runtime": "61 ms",
+    "date": "2026-12-06"
+  },
+  "python/dfs_counted_removals": {
+    "status": "Accepted",
+    "runtime": "1312 ms",
+    "date": "2026-12-06"
+  }
+}

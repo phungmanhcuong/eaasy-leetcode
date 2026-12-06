@@ -1,0 +1,12 @@
+{
+  "java/fenwick_tree": {
+    "status": "Accepted",
+    "runtime": "16 ms",
+    "date": "2026-12-06"
+  },
+  "java/merge_sort": {
+    "status": "Accepted",
+    "runtime": "47 ms",
+    "date": "2026-12-06"
+  }
+}

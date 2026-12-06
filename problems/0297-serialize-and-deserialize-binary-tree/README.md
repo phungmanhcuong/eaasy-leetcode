@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Preorder with a marker for every null child | O(n) | O(n) | [code](java/preorder_null_markers.java) · not submitted | [code](python/preorder_null_markers.py) · not submitted |
-| 2 | Level order (breadth-first) with null markers | O(n) | O(n) | [code](java/level_order.java) · not submitted | [code](python/level_order.py) · not submitted |
+| 1 | Preorder with a marker for every null child | O(n) | O(n) | [code](java/preorder_null_markers.java) · ✅ 9 ms | [code](python/preorder_null_markers.py) · ✅ 127 ms |
+| 2 | Level order (breadth-first) with null markers | O(n) | O(n) | [code](java/level_order.java) · ✅ 15 ms | [code](python/level_order.py) · ✅ 87 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

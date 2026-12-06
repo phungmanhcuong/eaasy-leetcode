@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Backtracking over cut points and operators, carrying the value and the last term | O(n * 4^n) | O(n) besides the output | [code](java/backtracking_last_term.java) · not submitted | [code](python/backtracking_last_term.py) · not submitted |
+| 1 | Backtracking over cut points and operators, carrying the value and the last term | O(n * 4^n) | O(n) besides the output | [code](java/backtracking_last_term.java) · ✅ 48 ms | [code](python/backtracking_last_term.py) · ✅ 381 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

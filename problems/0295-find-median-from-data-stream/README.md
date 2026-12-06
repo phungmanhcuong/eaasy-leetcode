@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | A max-heap for the lower half and a min-heap for the upper half | addNum O(log n), findMedian O(1) | O(n) | [code](java/two_heaps.java) · not submitted | [code](python/two_heaps.py) · not submitted |
-| 2 | Keep a sorted list, insert by binary search | addNum O(n), findMedian O(1) | O(n) | [code](java/sorted_insert.java) · not submitted | [code](python/sorted_insert.py) · not submitted |
+| 1 | A max-heap for the lower half and a min-heap for the upper half | addNum O(log n), findMedian O(1) | O(n) | [code](java/two_heaps.java) · ✅ 195 ms | [code](python/two_heaps.py) · ✅ 361 ms |
+| 2 | Keep a sorted list, insert by binary search | addNum O(n), findMedian O(1) | O(n) | [code](java/sorted_insert.java) · ✅ 265 ms | [code](python/sorted_insert.py) · ✅ 1225 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

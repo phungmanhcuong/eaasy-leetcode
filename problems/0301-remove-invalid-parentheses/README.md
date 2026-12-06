@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count the surplus brackets first, then backtrack removing exactly those | O(2^n) worst case | O(n) besides the output | [code](java/dfs_counted_removals.java) · not submitted | [code](python/dfs_counted_removals.py) · not submitted |
-| 2 | Breadth-first search by number of removals; stop at the first level with valid strings | O(n * 2^n) worst case | O(n * 2^n) | [code](java/bfs_levels.java) · not submitted | [code](python/bfs_levels.py) · not submitted |
+| 1 | Count the surplus brackets first, then backtrack removing exactly those | O(2^n) worst case | O(n) besides the output | [code](java/dfs_counted_removals.java) · ✅ 132 ms | [code](python/dfs_counted_removals.py) · ✅ 1312 ms |
+| 2 | Breadth-first search by number of removals; stop at the first level with valid strings | O(n * 2^n) worst case | O(n * 2^n) | [code](java/bfs_levels.java) · ✅ 46 ms | [code](python/bfs_levels.py) · ✅ 61 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

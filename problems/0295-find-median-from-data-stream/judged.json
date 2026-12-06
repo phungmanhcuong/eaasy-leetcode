@@ -1,0 +1,22 @@
+{
+  "java/sorted_insert": {
+    "status": "Accepted",
+    "runtime": "265 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_heaps": {
+    "status": "Accepted",
+    "runtime": "195 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_insert": {
+    "status": "Accepted",
+    "runtime": "1225 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_heaps": {
+    "status": "Accepted",
+    "runtime": "361 ms",
+    "date": "2026-12-06"
+  }
+}
