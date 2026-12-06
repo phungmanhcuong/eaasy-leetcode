@@ -24,3 +24,7 @@ jobs:
         run: python3 tools/run.py
       - name: Generated pages are up to date, links work
         run: python3 tools/gen_docs.py --check
+      - name: Templates in lib/ match a slow reference on random inputs
+        run: |
+          python3 lib/python/test_lib.py
+          javac -d build/lib lib/java/*.java && java -cp build/lib LibTest

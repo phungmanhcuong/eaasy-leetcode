@@ -32,6 +32,7 @@ problem is one instance of.
 | 📋 **The file is the submission** | Solution files are pasted into LeetCode unchanged: no package line, no test code |
 | ✅ **Tested twice** | Shared JSON cases run locally and in CI; LeetCode's own verdict is stored next to each file |
 | 🗂️ **Found three ways** | By [number](docs/problems.md), by [topic](docs/by-topic.md), by [pattern](docs/by-pattern.md) |
+| 📚 **Techniques and templates** | [33 technique pages](patterns/README.md) in plain words, each listing its problems, and [16 tested templates](lib/README.md) in both languages |
 | 🪶 **Nothing to install** | The runners use only the Java and Python standard libraries |
 
 ## A 30-second example
@@ -104,6 +105,8 @@ tools/               runners, page generator, problem list
 - [Getting started](docs/getting-started.md): run the solutions, read a page, add a problem.
 - [How it works](docs/how-it-works.md): the runners, the checks, the judge.
 - [The cases format](docs/cases-format.md): every key of `cases.json` and `meta.json`.
+- [Techniques](patterns/README.md): the reusable ideas, explained once, with the problems that use each.
+- [Templates](lib/README.md): tested building blocks (union-find, Dijkstra, Fenwick tree, KMP, ...) in Java and Python.
 - Indexes: [by number](docs/problems.md) · [by topic](docs/by-topic.md) · [by pattern](docs/by-pattern.md) ·
   [progress](docs/progress.md).
 
