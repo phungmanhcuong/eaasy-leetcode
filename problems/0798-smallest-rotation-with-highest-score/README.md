@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Each element loses its point on one interval of rotations; mark the interval starts in a difference array | O(n) | O(n) | [code](java/difference_array.java) · not submitted | [code](python/difference_array.py) · not submitted |
-| 2 | Compute the score of every rotation directly (kept as a reference; too slow for the judge) | O(n^2) | O(1) | [code](java/score_every_rotation.java) · not submitted | [code](python/score_every_rotation.py) · not submitted |
+| 1 | Each element loses its point on one interval of rotations; mark the interval starts in a difference array | O(n) | O(n) | [code](java/difference_array.java) · ✅ 6 ms | [code](python/difference_array.py) · ✅ 68 ms |
+| 2 | Compute the score of every rotation directly (kept as a reference; too slow for the judge) | O(n^2) | O(1) | [code](java/score_every_rotation.java) · ❌ Time Limit Exceeded | [code](python/score_every_rotation.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

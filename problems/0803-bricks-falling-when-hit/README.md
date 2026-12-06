@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell | O((m * n + h) * log(m * n)) | O(m * n) | [code](java/reverse_union_find.java) · not submitted | [code](python/reverse_union_find.py) · not submitted |
-| 2 | After every hit, flood-fill from the top row and drop whatever is not reached (kept as a reference; too slow for the judge) | O(h * m * n) | O(m * n) | [code](java/simulate_each_hit.java) · not submitted | [code](python/simulate_each_hit.py) · not submitted |
+| 1 | Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell | O((m * n + h) * log(m * n)) | O(m * n) | [code](java/reverse_union_find.java) · ✅ 17 ms | [code](python/reverse_union_find.py) · ✅ 308 ms |
+| 2 | After every hit, flood-fill from the top row and drop whatever is not reached (kept as a reference; too slow for the judge) | O(h * m * n) | O(m * n) | [code](java/simulate_each_hit.java) · ❌ Time Limit Exceeded | [code](python/simulate_each_hit.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

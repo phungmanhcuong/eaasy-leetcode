@@ -1,0 +1,22 @@
+{
+  "java/bfs_over_routes": {
+    "status": "Accepted",
+    "runtime": "305 ms",
+    "date": "2026-12-06"
+  },
+  "java/bfs_over_stops": {
+    "status": "Accepted",
+    "runtime": "42 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_over_routes": {
+    "status": "Accepted",
+    "runtime": "309 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_over_stops": {
+    "status": "Accepted",
+    "runtime": "77 ms",
+    "date": "2026-12-06"
+  }
+}

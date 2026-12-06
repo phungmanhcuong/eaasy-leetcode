@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | BFS over stops; boarding any unused route at a stop reaches all its stops with one more bus | O(total stops on all routes) | O(total stops) | [code](java/bfs_over_stops.java) · not submitted | [code](python/bfs_over_stops.py) · not submitted |
-| 2 | Graph of routes (edges between routes sharing a stop); BFS from the routes through the source | O(R^2 * L) to build | O(R^2 + total stops) | [code](java/bfs_over_routes.java) · not submitted | [code](python/bfs_over_routes.py) · not submitted |
+| 1 | BFS over stops; boarding any unused route at a stop reaches all its stops with one more bus | O(total stops on all routes) | O(total stops) | [code](java/bfs_over_stops.java) · ✅ 42 ms | [code](python/bfs_over_stops.py) · ✅ 77 ms |
+| 2 | Graph of routes (edges between routes sharing a stop); BFS from the routes through the source | O(R^2 * L) to build | O(R^2 + total stops) | [code](java/bfs_over_routes.java) · ✅ 305 ms | [code](python/bfs_over_routes.py) · ✅ 309 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

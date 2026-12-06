@@ -1,0 +1,22 @@
+{
+  "java/meet_in_the_middle": {
+    "status": "Accepted",
+    "runtime": "41 ms",
+    "date": "2026-12-06"
+  },
+  "java/sums_by_subset_size": {
+    "status": "Accepted",
+    "runtime": "815 ms",
+    "date": "2026-12-06"
+  },
+  "python/meet_in_the_middle": {
+    "status": "Accepted",
+    "runtime": "71 ms",
+    "date": "2026-12-06"
+  },
+  "python/sums_by_subset_size": {
+    "status": "Accepted",
+    "runtime": "863 ms",
+    "date": "2026-12-06"
+  }
+}

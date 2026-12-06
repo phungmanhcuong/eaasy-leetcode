@@ -1,0 +1,24 @@
+{
+  "java/difference_array": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "java/score_every_rotation": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 29,
+    "total": 44
+  },
+  "python/difference_array": {
+    "status": "Accepted",
+    "runtime": "68 ms",
+    "date": "2026-12-06"
+  },
+  "python/score_every_rotation": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 27,
+    "total": 44
+  }
+}

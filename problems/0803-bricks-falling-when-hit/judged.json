@@ -1,0 +1,24 @@
+{
+  "java/reverse_union_find": {
+    "status": "Accepted",
+    "runtime": "17 ms",
+    "date": "2026-12-06"
+  },
+  "java/simulate_each_hit": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 11,
+    "total": 40
+  },
+  "python/reverse_union_find": {
+    "status": "Accepted",
+    "runtime": "308 ms",
+    "date": "2026-12-06"
+  },
+  "python/simulate_each_hit": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 11,
+    "total": 40
+  }
+}

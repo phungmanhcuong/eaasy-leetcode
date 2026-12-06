@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Alice wins exactly when the XOR is already 0 or the count of numbers is even | O(n) | O(1) | [code](java/xor_and_parity.java) · not submitted | [code](python/xor_and_parity.py) · not submitted |
-| 2 | Game search over subsets (reference for small inputs) (kept as a reference; too slow for the judge) | O(2^n * n) | O(2^n) | [code](java/memo_minimax.java) · not submitted | [code](python/memo_minimax.py) · not submitted |
+| 1 | Alice wins exactly when the XOR is already 0 or the count of numbers is even | O(n) | O(1) | [code](java/xor_and_parity.java) · ✅ 0 ms | [code](python/xor_and_parity.py) · ✅ 0 ms |
+| 2 | Game search over subsets (reference for small inputs) (kept as a reference; too slow for the judge) | O(2^n * n) | O(2^n) | [code](java/memo_minimax.java) · ❌ Wrong Answer | [code](python/memo_minimax.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

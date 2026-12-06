@@ -1,0 +1,24 @@
+{
+  "java/memo_minimax": {
+    "status": "Wrong Answer",
+    "date": "2026-12-06",
+    "passed": 163,
+    "total": 168
+  },
+  "java/xor_and_parity": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_minimax": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 89,
+    "total": 168
+  },
+  "python/xor_and_parity": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

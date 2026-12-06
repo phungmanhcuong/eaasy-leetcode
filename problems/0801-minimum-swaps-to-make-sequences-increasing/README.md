@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Two rolling values: fewest swaps with position i kept, and with position i swapped | O(n) | O(1) | [code](java/keep_swap_dp.java) · not submitted | [code](python/keep_swap_dp.py) · not submitted |
-| 2 | Top-down over (index, was the previous position swapped) | O(n) | O(n) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
+| 1 | Two rolling values: fewest swaps with position i kept, and with position i swapped | O(n) | O(1) | [code](java/keep_swap_dp.java) · ✅ 4 ms | [code](python/keep_swap_dp.py) · ✅ 61 ms |
+| 2 | Top-down over (index, was the previous position swapped) | O(n) | O(n) | [code](java/memo_recursion.java) · ✅ 42 ms | [code](python/memo_recursion.py) · ✅ 731 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
