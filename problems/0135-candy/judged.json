@@ -1,0 +1,22 @@
+{
+  "java/one_pass_slopes": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_passes": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "python/one_pass_slopes": {
+    "status": "Accepted",
+    "runtime": "34 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_passes": {
+    "status": "Accepted",
+    "runtime": "56 ms",
+    "date": "2026-12-06"
+  }
+}

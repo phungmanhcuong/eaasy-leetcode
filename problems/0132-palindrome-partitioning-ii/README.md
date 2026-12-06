@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Expand around each centre and relax the cut count at its right end | O(n^2) | O(n) | [code](java/expand_centers.java) · not submitted | [code](python/expand_centers.py) · not submitted |
-| 2 | Palindrome table, then fewest cuts per prefix | O(n^2) | O(n^2) | [code](java/dp_with_table.java) · not submitted | [code](python/dp_with_table.py) · not submitted |
+| 1 | Expand around each centre and relax the cut count at its right end | O(n^2) | O(n) | [code](java/expand_centers.java) · ✅ 10 ms | [code](python/expand_centers.py) · ✅ 256 ms |
+| 2 | Palindrome table, then fewest cuts per prefix | O(n^2) | O(n^2) | [code](java/dp_with_table.java) · ✅ 38 ms | [code](python/dp_with_table.py) · ✅ 589 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

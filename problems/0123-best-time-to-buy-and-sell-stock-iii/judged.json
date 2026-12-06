@@ -3,5 +3,20 @@
     "status": "Accepted",
     "runtime": "2 ms",
     "date": "2026-12-06"
+  },
+  "java/left_right_split": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/four_states": {
+    "status": "Accepted",
+    "runtime": "102 ms",
+    "date": "2026-12-06"
+  },
+  "python/left_right_split": {
+    "status": "Accepted",
+    "runtime": "150 ms",
+    "date": "2026-12-06"
   }
 }

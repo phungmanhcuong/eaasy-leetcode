@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Recursion that returns all sentences of a suffix, with memo | O(n * 2^n) worst case (size of the output) | the same | [code](java/memo_sentences.java) · not submitted | [code](python/memo_sentences.py) · not submitted |
-| 2 | Reachability table first, then backtracking over good positions only | O(n * 2^n) worst case | O(n + total length of the dictionary) besides the output | [code](java/prune_then_backtrack.java) · not submitted | [code](python/prune_then_backtrack.py) · not submitted |
+| 1 | Recursion that returns all sentences of a suffix, with memo | O(n * 2^n) worst case (size of the output) | the same | [code](java/memo_sentences.java) · ✅ 4 ms | [code](python/memo_sentences.py) · ✅ 0 ms |
+| 2 | Reachability table first, then backtracking over good positions only | O(n * 2^n) worst case | O(n + total length of the dictionary) besides the output | [code](java/prune_then_backtrack.java) · ✅ 1 ms | [code](python/prune_then_backtrack.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

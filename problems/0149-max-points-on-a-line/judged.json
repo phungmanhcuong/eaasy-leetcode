@@ -1,0 +1,12 @@
+{
+  "java/slope_map": {
+    "status": "Accepted",
+    "runtime": "25 ms",
+    "date": "2026-12-06"
+  },
+  "java/triples": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  }
+}

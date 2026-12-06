@@ -1,0 +1,22 @@
+{
+  "java/dp_with_table": {
+    "status": "Accepted",
+    "runtime": "38 ms",
+    "date": "2026-12-06"
+  },
+  "java/expand_centers": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_with_table": {
+    "status": "Accepted",
+    "runtime": "589 ms",
+    "date": "2026-12-06"
+  },
+  "python/expand_centers": {
+    "status": "Accepted",
+    "runtime": "256 ms",
+    "date": "2026-12-06"
+  }
+}

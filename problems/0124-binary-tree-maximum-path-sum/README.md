@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Postorder: best downward arm per node, best bend tracked on the side | O(n) | O(h) stack | [code](java/postorder_gain.java) · not submitted | [code](python/postorder_gain.py) · not submitted |
+| 1 | Postorder: best downward arm per node, best bend tracked on the side | O(n) | O(h) stack | [code](java/postorder_gain.java) · ✅ 1 ms | [code](python/postorder_gain.py) · ✅ 11 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

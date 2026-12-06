@@ -128,24 +128,24 @@
 | 120 | [Triangle](../problems/0120-triangle/README.md) | Medium | From the last row upwards, one array; Recursion from the top with memo | local tests only |
 | 121 | [Best Time to Buy and Sell Stock](../problems/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | One pass: cheapest price so far; Maximum subarray of the daily changes | local tests only |
 | 122 | [Best Time to Buy and Sell Stock II](../problems/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Greedy: add every day-to-day rise; Two states: holding a share or not | local tests only |
-| 123 | [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Four running states: buy1, sell1, buy2, sell2; Best single trade before each day + best after it | partly |
-| 124 | [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) | Hard | Postorder: best downward arm per node, best bend tracked on the side | local tests only |
+| 123 | [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Four running states: buy1, sell1, buy2, sell2; Best single trade before each day + best after it | ✅ |
+| 124 | [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) | Hard | Postorder: best downward arm per node, best bend tracked on the side | ✅ |
 | 125 | [Valid Palindrome](../problems/0125-valid-palindrome/README.md) | Easy | Two pointers, skipping what does not count; Clean the string, compare with its reverse | local tests only |
-| 126 | [Word Ladder II](../problems/0126-word-ladder-ii/README.md) | Hard | BFS records predecessors per layer, then paths are walked back from the end | local tests only |
-| 127 | [Word Ladder](../problems/0127-word-ladder/README.md) | Hard | Breadth-first search, neighbours by changing one letter; Search from both ends, always expand the smaller frontier | local tests only |
+| 126 | [Word Ladder II](../problems/0126-word-ladder-ii/README.md) | Hard | BFS records predecessors per layer, then paths are walked back from the end | ✅ |
+| 127 | [Word Ladder](../problems/0127-word-ladder/README.md) | Hard | Breadth-first search, neighbours by changing one letter; Search from both ends, always expand the smaller frontier | ✅ |
 | 128 | [Longest Consecutive Sequence](../problems/0128-longest-consecutive-sequence/README.md) | Medium | Hash set: count only from the start of each run; Sort, then scan; Union-find: join each value with its successor | local tests only |
 | 129 | [Sum Root to Leaf Numbers](../problems/0129-sum-root-to-leaf-numbers/README.md) | Medium | Carry the number built so far down the tree; Loop with a stack of (node, number so far) | local tests only |
 | 130 | [Surrounded Regions](../problems/0130-surrounded-regions/README.md) | Medium | Flood fill from the border, then flip the rest; Union-find with one node for 'connected to the border' | local tests only |
 | 131 | [Palindrome Partitioning](../problems/0131-palindrome-partitioning/README.md) | Medium | Backtracking over cut positions, palindrome test by a precomputed table; Backtracking, testing each piece directly | local tests only |
-| 132 | [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) | Hard | Expand around each centre and relax the cut count at its right end; Palindrome table, then fewest cuts per prefix | local tests only |
+| 132 | [Palindrome Partitioning II](../problems/0132-palindrome-partitioning-ii/README.md) | Hard | Expand around each centre and relax the cut count at its right end; Palindrome table, then fewest cuts per prefix | ✅ |
 | 133 | [Clone Graph](../problems/0133-clone-graph/README.md) | Medium | Depth-first search with a map from original to copy; Breadth-first search with the same map | local tests only |
 | 134 | [Gas Station](../problems/0134-gas-station/README.md) | Medium | One pass: restart after the station where the tank ran dry; Start right after the lowest point of the running balance | local tests only |
-| 135 | [Candy](../problems/0135-candy/README.md) | Hard | Left-to-right pass, right-to-left pass, take the maximum; One pass counting rising and falling slopes | local tests only |
+| 135 | [Candy](../problems/0135-candy/README.md) | Hard | Left-to-right pass, right-to-left pass, take the maximum; One pass counting rising and falling slopes | ✅ |
 | 136 | [Single Number](../problems/0136-single-number/README.md) | Easy | XOR of everything; Hash set: add on first sight, remove on second | local tests only |
 | 137 | [Single Number II](../problems/0137-single-number-ii/README.md) | Medium | Count each bit position modulo 3; Two bit masks as a per-bit counter modulo 3; Count with a hash map | local tests only |
 | 138 | [Copy List with Random Pointer](../problems/0138-copy-list-with-random-pointer/README.md) | Medium | Hash map from each original node to its copy; Weave the copies into the list, set random pointers, unweave | local tests only |
 | 139 | [Word Break](../problems/0139-word-break/README.md) | Medium | Can each prefix be segmented? Try every last word; Recursion from each position with memo | local tests only |
-| 140 | [Word Break II](../problems/0140-word-break-ii/README.md) | Hard | Recursion that returns all sentences of a suffix, with memo; Reachability table first, then backtracking over good positions only | local tests only |
+| 140 | [Word Break II](../problems/0140-word-break-ii/README.md) | Hard | Recursion that returns all sentences of a suffix, with memo; Reachability table first, then backtracking over good positions only | ✅ |
 | 141 | [Linked List Cycle](../problems/0141-linked-list-cycle/README.md) | Easy | Floyd's two pointers (tortoise and hare); Hash set of visited nodes | local tests only |
 | 142 | [Linked List Cycle II](../problems/0142-linked-list-cycle-ii/README.md) | Medium | Floyd: meet inside the cycle, then walk from the head; Hash set: the first node seen twice | local tests only |
 | 143 | [Reorder List](../problems/0143-reorder-list/README.md) | Medium | Find the middle, reverse the second half, weave the halves; Put the nodes in an array, relink from both ends | local tests only |
@@ -154,7 +154,7 @@
 | 146 | [LRU Cache](../problems/0146-lru-cache/README.md) | Medium | Hash map + doubly linked list, written out; The library's ordered map | local tests only |
 | 147 | [Insertion Sort List](../problems/0147-insertion-sort-list/README.md) | Medium | Insertion sort with a dummy head and a fast path for the tail | local tests only |
 | 148 | [Sort List](../problems/0148-sort-list/README.md) | Medium | Merge sort, top-down: split at the middle, sort both, merge; Merge sort, bottom-up: merge runs of length 1, 2, 4, ... | local tests only |
-| 149 | [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) | Hard | For each point, group the others by their reduced direction; Every pair defines a line; count the points on it with cross products | local tests only |
+| 149 | [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md) | Hard | For each point, group the others by their reduced direction; Every pair defines a line; count the points on it with cross products | partly |
 | 150 | [Evaluate Reverse Polish Notation](../problems/0150-evaluate-reverse-polish-notation/README.md) | Medium | Stack of operands; Recursive evaluation from the last token | local tests only |
 | 151 | [Reverse Words in a String](../problems/0151-reverse-words-in-a-string/README.md) | Medium | Split into words, reverse the list, join; Scan from the end, appending word by word; On a character array: clean spaces, reverse all, reverse each word | local tests only |
 | 152 | [Maximum Product Subarray](../problems/0152-maximum-product-subarray/README.md) | Medium | Largest and smallest product ending at each index; Running products from the left and from the right | local tests only |

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | BFS records predecessors per layer, then paths are walked back from the end | O(N * L^2 * 26 + size of the output) | O(N * L + size of the output) | [code](java/bfs_layers_then_backtrack.java) · not submitted | [code](python/bfs_layers_then_backtrack.py) · not submitted |
+| 1 | BFS records predecessors per layer, then paths are walked back from the end | O(N * L^2 * 26 + size of the output) | O(N * L + size of the output) | [code](java/bfs_layers_then_backtrack.java) · ✅ 17 ms | [code](python/bfs_layers_then_backtrack.py) · ✅ 37 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

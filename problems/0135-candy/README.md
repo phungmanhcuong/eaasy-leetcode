@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Left-to-right pass, right-to-left pass, take the maximum | O(n) | O(n) | [code](java/two_passes.java) · not submitted | [code](python/two_passes.py) · not submitted |
-| 2 | One pass counting rising and falling slopes | O(n) | O(1) | [code](java/one_pass_slopes.java) · not submitted | [code](python/one_pass_slopes.py) · not submitted |
+| 1 | Left-to-right pass, right-to-left pass, take the maximum | O(n) | O(n) | [code](java/two_passes.java) · ✅ 4 ms | [code](python/two_passes.py) · ✅ 56 ms |
+| 2 | One pass counting rising and falling slopes | O(n) | O(1) | [code](java/one_pass_slopes.java) · ✅ 3 ms | [code](python/one_pass_slopes.py) · ✅ 34 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

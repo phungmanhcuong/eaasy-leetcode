@@ -1,0 +1,22 @@
+{
+  "java/bfs": {
+    "status": "Accepted",
+    "runtime": "108 ms",
+    "date": "2026-12-06"
+  },
+  "java/bidirectional_bfs": {
+    "status": "Accepted",
+    "runtime": "20 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs": {
+    "status": "Accepted",
+    "runtime": "279 ms",
+    "date": "2026-12-06"
+  },
+  "python/bidirectional_bfs": {
+    "status": "Accepted",
+    "runtime": "32 ms",
+    "date": "2026-12-06"
+  }
+}

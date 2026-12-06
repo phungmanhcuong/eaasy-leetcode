@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Four running states: buy1, sell1, buy2, sell2 | O(n) | O(1) | [code](java/four_states.java) · ✅ 2 ms | [code](python/four_states.py) · not submitted |
-| 2 | Best single trade before each day + best after it | O(n) | O(n) | [code](java/left_right_split.java) · not submitted | [code](python/left_right_split.py) · not submitted |
+| 1 | Four running states: buy1, sell1, buy2, sell2 | O(n) | O(1) | [code](java/four_states.java) · ✅ 2 ms | [code](python/four_states.py) · ✅ 102 ms |
+| 2 | Best single trade before each day + best after it | O(n) | O(n) | [code](java/left_right_split.java) · ✅ 2 ms | [code](python/left_right_split.py) · ✅ 150 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
