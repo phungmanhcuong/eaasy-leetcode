@@ -1,0 +1,12 @@
+{
+  "java/collect_and_sort": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "python/collect_and_sort": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

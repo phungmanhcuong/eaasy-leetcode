@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Scan left to right; a 0 (after the flips still covering it) forces a flip starting here; track the active flips with start marks | O(n) | O(n) | [code](java/flip_marks.java) · not submitted | [code](python/flip_marks.py) · not submitted |
-| 2 | The same greedy with a queue holding the start positions of the flips that still cover the current index | O(n) | O(k) | [code](java/queue_of_flips.java) · not submitted | [code](python/queue_of_flips.py) · not submitted |
+| 1 | Scan left to right; a 0 (after the flips still covering it) forces a flip starting here; track the active flips with start marks | O(n) | O(n) | [code](java/flip_marks.java) · ✅ 5 ms | [code](python/flip_marks.py) · ✅ 47 ms |
+| 2 | The same greedy with a queue holding the start positions of the flips that still cover the current index | O(n) | O(k) | [code](java/queue_of_flips.java) · ✅ 16 ms | [code](python/queue_of_flips.py) · ✅ 65 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,22 @@
+{
+  "java/backtracking": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "java/bitmask_memo": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/backtracking": {
+    "status": "Accepted",
+    "runtime": "8 ms",
+    "date": "2026-12-06"
+  },
+  "python/bitmask_memo": {
+    "status": "Accepted",
+    "runtime": "16 ms",
+    "date": "2026-12-06"
+  }
+}

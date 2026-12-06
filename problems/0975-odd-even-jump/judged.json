@@ -1,0 +1,12 @@
+{
+  "java/sorted_indices_and_dp": {
+    "status": "Accepted",
+    "runtime": "46 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_indices_and_dp": {
+    "status": "Accepted",
+    "runtime": "96 ms",
+    "date": "2026-12-06"
+  }
+}

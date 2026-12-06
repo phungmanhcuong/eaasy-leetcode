@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Find every index's odd-jump and even-jump target with a monotonic stack over indices sorted by value, then DP from the right | O(n log n) | O(n) | [code](java/sorted_indices_and_dp.java) · not submitted | [code](python/sorted_indices_and_dp.py) · not submitted |
+| 1 | Find every index's odd-jump and even-jump target with a monotonic stack over indices sorted by value, then DP from the right | O(n log n) | O(n) | [code](java/sorted_indices_and_dp.java) · ✅ 46 ms | [code](python/sorted_indices_and_dp.py) · ✅ 96 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

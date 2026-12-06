@@ -3,5 +3,20 @@
     "status": "Accepted",
     "runtime": "0 ms",
     "date": "2026-12-06"
+  },
+  "java/tree_dp_three_costs": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/greedy_post_order": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "python/tree_dp_three_costs": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
   }
 }

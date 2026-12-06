@@ -1,0 +1,22 @@
+{
+  "java/flip_marks": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "java/queue_of_flips": {
+    "status": "Accepted",
+    "runtime": "16 ms",
+    "date": "2026-12-06"
+  },
+  "python/flip_marks": {
+    "status": "Accepted",
+    "runtime": "47 ms",
+    "date": "2026-12-06"
+  },
+  "python/queue_of_flips": {
+    "status": "Accepted",
+    "runtime": "65 ms",
+    "date": "2026-12-06"
+  }
+}

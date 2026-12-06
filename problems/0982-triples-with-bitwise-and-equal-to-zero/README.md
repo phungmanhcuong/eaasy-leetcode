@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count the AND of every ordered pair; for each third number add the counts of pair-ANDs disjoint from it | O(n^2 + n * D) for D distinct pair values | O(D) | [code](java/pair_and_counts.java) · not submitted | [code](python/pair_and_counts.py) · not submitted |
-| 2 | The same counts, but for each third number enumerate only the submasks of its complement | O(n^2 + n * 2^(zero bits)) | O(2^16) | [code](java/submasks_of_complement.java) · not submitted | [code](python/submasks_of_complement.py) · not submitted |
+| 1 | Count the AND of every ordered pair; for each third number add the counts of pair-ANDs disjoint from it | O(n^2 + n * D) for D distinct pair values | O(D) | [code](java/pair_and_counts.java) · ✅ 1484 ms | [code](python/pair_and_counts.py) · ✅ 2295 ms |
+| 2 | The same counts, but for each third number enumerate only the submasks of its complement | O(n^2 + n * 2^(zero bits)) | O(2^16) | [code](java/submasks_of_complement.java) · ✅ 102 ms | [code](python/submasks_of_complement.py) · ✅ 6052 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Subarrays with at most k distinct values minus those with at most k - 1 | O(n) | O(n) | [code](java/at_most_difference.java) · not submitted | [code](python/at_most_difference.py) · not submitted |
-| 2 | One pass with two left boundaries: the window with at most k distinct values and the window with fewer than k | O(n) | O(n) | [code](java/two_left_pointers.java) · not submitted | [code](python/two_left_pointers.py) · not submitted |
+| 1 | Subarrays with at most k distinct values minus those with at most k - 1 | O(n) | O(n) | [code](java/at_most_difference.java) · ✅ 5 ms | [code](python/at_most_difference.py) · ✅ 138 ms |
+| 2 | One pass with two left boundaries: the window with at most k distinct values and the window with fewer than k | O(n) | O(n) | [code](java/two_left_pointers.java) · ✅ 5 ms | [code](python/two_left_pointers.py) · ✅ 123 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

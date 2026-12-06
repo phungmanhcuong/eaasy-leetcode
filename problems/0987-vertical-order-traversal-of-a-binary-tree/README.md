@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Give every node (column, row), sort the triples (column, row, value) and group by column | O(n log n) | O(n) | [code](java/collect_and_sort.java) · not submitted | [code](python/collect_and_sort.py) · not submitted |
+| 1 | Give every node (column, row), sort the triples (column, row, value) and group by column | O(n log n) | O(n) | [code](java/collect_and_sort.java) · ✅ 4 ms | [code](python/collect_and_sort.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

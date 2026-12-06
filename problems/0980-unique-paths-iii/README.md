@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DFS from the start marking cells; count the arrivals at the end that have used every free cell | O(3^(cells)) worst case | O(cells) | [code](java/backtracking.java) · not submitted | [code](python/backtracking.py) · not submitted |
-| 2 | Memoise on (current cell, set of visited cells) | O(cells * 2^cells) worst case | O(cells * 2^cells) | [code](java/bitmask_memo.java) · not submitted | [code](python/bitmask_memo.py) · not submitted |
+| 1 | DFS from the start marking cells; count the arrivals at the end that have used every free cell | O(3^(cells)) worst case | O(cells) | [code](java/backtracking.java) · ✅ 0 ms | [code](python/backtracking.py) · ✅ 8 ms |
+| 2 | Memoise on (current cell, set of visited cells) | O(cells * 2^cells) worst case | O(cells * 2^cells) | [code](java/bitmask_memo.java) · ✅ 6 ms | [code](python/bitmask_memo.py) · ✅ 16 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

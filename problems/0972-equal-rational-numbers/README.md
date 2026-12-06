@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Convert each string to an exact fraction (integer part + non-repeating part + geometric series of the repeating part) and compare | O(len) | O(1) | [code](java/to_fraction.java) · not submitted | [code](python/to_fraction.py) · not submitted |
+| 1 | Convert each string to an exact fraction (integer part + non-repeating part + geometric series of the repeating part) and compare | O(len) | O(1) | [code](java/to_fraction.java) · ✅ 0 ms | [code](python/to_fraction.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

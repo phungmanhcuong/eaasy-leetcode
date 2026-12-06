@@ -1,0 +1,22 @@
+{
+  "java/at_most_difference": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_left_pointers": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "python/at_most_difference": {
+    "status": "Accepted",
+    "runtime": "138 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_left_pointers": {
+    "status": "Accepted",
+    "runtime": "123 ms",
+    "date": "2026-12-06"
+  }
+}
