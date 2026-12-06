@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | 0/1 knapsack counting subsets by (members used, profit capped at minProfit) | O(G * n * minProfit) | O(n * minProfit) | [code](java/knapsack_capped_profit.java) · not submitted | [code](python/knapsack_capped_profit.py) · not submitted |
-| 2 | Top-down over (crime index, members left, profit still needed) | O(G * n * minProfit) | O(G * n * minProfit) | [code](java/memo_over_crimes.java) · not submitted | [code](python/memo_over_crimes.py) · not submitted |
+| 1 | 0/1 knapsack counting subsets by (members used, profit capped at minProfit) | O(G * n * minProfit) | O(n * minProfit) | [code](java/knapsack_capped_profit.java) · ✅ 18 ms | [code](python/knapsack_capped_profit.py) · ✅ 316 ms |
+| 2 | Top-down over (crime index, members left, profit still needed) | O(G * n * minProfit) | O(G * n * minProfit) | [code](java/memo_over_crimes.java) · ✅ 104 ms | [code](python/memo_over_crimes.py) · ✅ 3088 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

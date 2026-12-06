@@ -1,0 +1,22 @@
+{
+  "java/knapsack_capped_profit": {
+    "status": "Accepted",
+    "runtime": "18 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_over_crimes": {
+    "status": "Accepted",
+    "runtime": "104 ms",
+    "date": "2026-12-06"
+  },
+  "python/knapsack_capped_profit": {
+    "status": "Accepted",
+    "runtime": "316 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_over_crimes": {
+    "status": "Accepted",
+    "runtime": "3088 ms",
+    "date": "2026-12-06"
+  }
+}

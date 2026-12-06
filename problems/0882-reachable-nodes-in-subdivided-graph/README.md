@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Dijkstra on the original nodes; each edge's new nodes are covered from its two ends, capped by the edge's size | O(E log V) | O(V + E) | [code](java/dijkstra_then_count_edges.java) · not submitted | [code](python/dijkstra_then_count_edges.py) · not submitted |
+| 1 | Dijkstra on the original nodes; each edge's new nodes are covered from its two ends, capped by the edge's size | O(E log V) | O(V + E) | [code](java/dijkstra_then_count_edges.java) · ✅ 21 ms | [code](python/dijkstra_then_count_edges.py) · ✅ 73 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

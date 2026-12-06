@@ -1,0 +1,22 @@
+{
+  "java/contribution_after_sorting": {
+    "status": "Accepted",
+    "runtime": "36 ms",
+    "date": "2026-12-06"
+  },
+  "java/paired_differences": {
+    "status": "Accepted",
+    "runtime": "36 ms",
+    "date": "2026-12-06"
+  },
+  "python/contribution_after_sorting": {
+    "status": "Accepted",
+    "runtime": "166 ms",
+    "date": "2026-12-06"
+  },
+  "python/paired_differences": {
+    "status": "Accepted",
+    "runtime": "146 ms",
+    "date": "2026-12-06"
+  }
+}

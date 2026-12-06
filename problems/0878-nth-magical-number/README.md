@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Binary search the smallest x with x/a + x/b - x/lcm >= n | O(log(n * min(a, b))) | O(1) | [code](java/binary_search_count.java) · not submitted | [code](python/binary_search_count.py) · not submitted |
-| 2 | The pattern repeats every lcm(a, b): skip whole periods, then step through the remainder | O(a + b) | O(1) | [code](java/period_then_step.java) · not submitted | [code](python/period_then_step.py) · not submitted |
+| 1 | Binary search the smallest x with x/a + x/b - x/lcm >= n | O(log(n * min(a, b))) | O(1) | [code](java/binary_search_count.java) · ✅ 0 ms | [code](python/binary_search_count.py) · ✅ 0 ms |
+| 2 | The pattern repeats every lcm(a, b): skip whole periods, then step through the remainder | O(a + b) | O(1) | [code](java/period_then_step.java) · ✅ 4 ms | [code](python/period_then_step.py) · ✅ 22 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

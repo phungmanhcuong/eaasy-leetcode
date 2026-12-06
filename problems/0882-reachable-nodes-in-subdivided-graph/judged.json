@@ -1,0 +1,12 @@
+{
+  "java/dijkstra_then_count_edges": {
+    "status": "Accepted",
+    "runtime": "21 ms",
+    "date": "2026-12-06"
+  },
+  "python/dijkstra_then_count_edges": {
+    "status": "Accepted",
+    "runtime": "73 ms",
+    "date": "2026-12-06"
+  }
+}

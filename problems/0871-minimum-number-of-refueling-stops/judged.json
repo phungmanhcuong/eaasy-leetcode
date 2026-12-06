@@ -1,0 +1,22 @@
+{
+  "java/dp_farthest_with_stops": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "java/max_heap_of_passed_stations": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_farthest_with_stops": {
+    "status": "Accepted",
+    "runtime": "343 ms",
+    "date": "2026-12-06"
+  },
+  "python/max_heap_of_passed_stations": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  }
+}

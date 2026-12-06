@@ -1,0 +1,22 @@
+{
+  "java/binary_search_count": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "java/period_then_step": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "python/binary_search_count": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/period_then_step": {
+    "status": "Accepted",
+    "runtime": "22 ms",
+    "date": "2026-12-06"
+  }
+}

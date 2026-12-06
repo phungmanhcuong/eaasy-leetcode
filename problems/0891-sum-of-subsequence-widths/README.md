@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort; element i is the maximum of 2^i subsequences and the minimum of 2^(n-1-i) | O(n log n) | O(n) | [code](java/contribution_after_sorting.java) · not submitted | [code](python/contribution_after_sorting.py) · not submitted |
-| 2 | The same sum regrouped: (a[i] - a[n-1-i]) * 2^i | O(n log n) | O(1) besides sorting | [code](java/paired_differences.java) · not submitted | [code](python/paired_differences.py) · not submitted |
+| 1 | Sort; element i is the maximum of 2^i subsequences and the minimum of 2^(n-1-i) | O(n log n) | O(n) | [code](java/contribution_after_sorting.java) · ✅ 36 ms | [code](python/contribution_after_sorting.py) · ✅ 166 ms |
+| 2 | The same sum regrouped: (a[i] - a[n-1-i]) * 2^i | O(n log n) | O(1) besides sorting | [code](java/paired_differences.java) · ✅ 36 ms | [code](python/paired_differences.py) · ✅ 146 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

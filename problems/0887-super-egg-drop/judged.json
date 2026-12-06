@@ -1,0 +1,22 @@
+{
+  "java/dp_binary_search_split": {
+    "status": "Accepted",
+    "runtime": "53 ms",
+    "date": "2026-12-06"
+  },
+  "java/floors_by_moves_and_eggs": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_binary_search_split": {
+    "status": "Accepted",
+    "runtime": "692 ms",
+    "date": "2026-12-06"
+  },
+  "python/floors_by_moves_and_eggs": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  }
+}

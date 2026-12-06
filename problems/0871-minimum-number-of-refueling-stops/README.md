@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Drive on; whenever the tank cannot reach the next point, refuel retroactively at the largest station passed | O(n log n) | O(n) | [code](java/max_heap_of_passed_stations.java) · not submitted | [code](python/max_heap_of_passed_stations.py) · not submitted |
-| 2 | DP: the farthest position reachable with exactly j refuelling stops | O(n^2) | O(n) | [code](java/dp_farthest_with_stops.java) · not submitted | [code](python/dp_farthest_with_stops.py) · not submitted |
+| 1 | Drive on; whenever the tank cannot reach the next point, refuel retroactively at the largest station passed | O(n log n) | O(n) | [code](java/max_heap_of_passed_stations.java) · ✅ 3 ms | [code](python/max_heap_of_passed_stations.py) · ✅ 4 ms |
+| 2 | DP: the farthest position reachable with exactly j refuelling stops | O(n^2) | O(n) | [code](java/dp_farthest_with_stops.java) · ✅ 7 ms | [code](python/dp_farthest_with_stops.py) · ✅ 343 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

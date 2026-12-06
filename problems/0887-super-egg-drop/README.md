@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count how many floors m moves and k eggs can distinguish; increase m until it reaches n | O(k * answer), answer up to n (when k = 1) | O(k) | [code](java/floors_by_moves_and_eggs.java) · not submitted | [code](python/floors_by_moves_and_eggs.py) · not submitted |
-| 2 | The classical DP over (eggs, floors) with a binary search for the best floor to drop from | O(k * n log n) | O(k * n) | [code](java/dp_binary_search_split.java) · not submitted | [code](python/dp_binary_search_split.py) · not submitted |
+| 1 | Count how many floors m moves and k eggs can distinguish; increase m until it reaches n | O(k * answer), answer up to n (when k = 1) | O(k) | [code](java/floors_by_moves_and_eggs.java) · ✅ 1 ms | [code](python/floors_by_moves_and_eggs.py) · ✅ 1 ms |
+| 2 | The classical DP over (eggs, floors) with a binary search for the best floor to drop from | O(k * n log n) | O(k * n) | [code](java/dp_binary_search_split.java) · ✅ 53 ms | [code](python/dp_binary_search_split.py) · ✅ 692 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
