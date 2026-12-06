@@ -1,0 +1,22 @@
+{
+  "java/sorted_intervals": {
+    "status": "Accepted",
+    "runtime": "18 ms",
+    "date": "2026-12-06"
+  },
+  "java/sorted_values": {
+    "status": "Accepted",
+    "runtime": "20 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_intervals": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_values": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

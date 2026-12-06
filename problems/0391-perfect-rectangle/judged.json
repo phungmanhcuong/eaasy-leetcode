@@ -1,0 +1,12 @@
+{
+  "java/area_and_corners": {
+    "status": "Accepted",
+    "runtime": "16 ms",
+    "date": "2026-12-06"
+  },
+  "python/area_and_corners": {
+    "status": "Accepted",
+    "runtime": "25 ms",
+    "date": "2026-12-06"
+  }
+}

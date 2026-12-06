@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Fix a pair of rows; on the column sums find the best subarray sum <= k with a sorted set of prefix sums | O(m^2 * n log n) with a balanced tree (Java); O(m^2 * n^2) worst case with a Python list | O(n) | [code](java/rows_then_sorted_prefix.java) · not submitted | [code](python/rows_then_sorted_prefix.py) · not submitted |
-| 2 | 2-D prefix sums and all rectangles (kept as a reference; too slow for the judge) | O(m^2 * n^2) | O(m * n) | [code](java/all_rectangles.java) · not submitted | [code](python/all_rectangles.py) · not submitted |
+| 1 | Fix a pair of rows; on the column sums find the best subarray sum <= k with a sorted set of prefix sums | O(m^2 * n log n) with a balanced tree (Java); O(m^2 * n^2) worst case with a Python list | O(n) | [code](java/rows_then_sorted_prefix.java) · ✅ 230 ms | [code](python/rows_then_sorted_prefix.py) · ✅ 410 ms |
+| 2 | 2-D prefix sums and all rectangles (kept as a reference; too slow for the judge) | O(m^2 * n^2) | O(m * n) | [code](java/all_rectangles.java) · ✅ 223 ms | [code](python/all_rectangles.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

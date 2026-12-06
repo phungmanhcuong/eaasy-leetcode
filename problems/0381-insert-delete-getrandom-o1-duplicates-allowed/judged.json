@@ -1,0 +1,12 @@
+{
+  "java/map_of_index_sets": {
+    "status": "Accepted",
+    "runtime": "76 ms",
+    "date": "2026-12-06"
+  },
+  "python/map_of_index_sets": {
+    "status": "Accepted",
+    "runtime": "463 ms",
+    "date": "2026-12-06"
+  }
+}

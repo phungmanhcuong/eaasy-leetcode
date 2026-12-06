@@ -9,5 +9,16 @@
     "status": "Accepted",
     "runtime": "993 ms",
     "date": "2026-12-06"
+  },
+  "python/brute_force": {
+    "status": "Time Limit Exceeded",
+    "passed": 134,
+    "total": 136,
+    "date": "2026-12-06"
+  },
+  "python/hash_split": {
+    "status": "Accepted",
+    "runtime": "1527 ms",
+    "date": "2026-12-06"
   }
 }

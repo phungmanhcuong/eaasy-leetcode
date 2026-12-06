@@ -1,0 +1,12 @@
+{
+  "java/heap_from_border": {
+    "status": "Accepted",
+    "runtime": "22 ms",
+    "date": "2026-12-06"
+  },
+  "java/relaxation": {
+    "status": "Accepted",
+    "runtime": "46 ms",
+    "date": "2026-12-06"
+  }
+}

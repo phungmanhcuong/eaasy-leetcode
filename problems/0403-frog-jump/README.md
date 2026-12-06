@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For every stone, the set of jump lengths that can land on it | O(n^2) | O(n^2) | [code](java/jump_sets.java) · not submitted | [code](python/jump_sets.py) · not submitted |
-| 2 | Depth-first search over (stone, last jump) with a memo | O(n^2) | O(n^2) | [code](java/memo_dfs.java) · not submitted | [code](python/memo_dfs.py) · not submitted |
+| 1 | For every stone, the set of jump lengths that can land on it | O(n^2) | O(n^2) | [code](java/jump_sets.java) · ✅ 46 ms | [code](python/jump_sets.py) · ✅ 137 ms |
+| 2 | Depth-first search over (stone, last jump) with a memo | O(n^2) | O(n^2) | [code](java/memo_dfs.java) · ✅ 38 ms | [code](python/memo_dfs.py) · ✅ 76 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

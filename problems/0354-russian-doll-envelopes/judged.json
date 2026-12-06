@@ -1,0 +1,24 @@
+{
+  "java/dp_quadratic": {
+    "status": "Time Limit Exceeded",
+    "passed": 85,
+    "total": 87,
+    "date": "2026-12-06"
+  },
+  "java/sort_then_lis": {
+    "status": "Accepted",
+    "runtime": "42 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_quadratic": {
+    "status": "Time Limit Exceeded",
+    "passed": 85,
+    "total": 87,
+    "date": "2026-12-06"
+  },
+  "python/sort_then_lis": {
+    "status": "Accepted",
+    "runtime": "124 ms",
+    "date": "2026-12-06"
+  }
+}

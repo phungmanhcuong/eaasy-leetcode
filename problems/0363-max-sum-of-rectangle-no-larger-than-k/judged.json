@@ -1,0 +1,23 @@
+{
+  "java/all_rectangles": {
+    "status": "Accepted",
+    "runtime": "223 ms",
+    "date": "2026-12-06"
+  },
+  "java/rows_then_sorted_prefix": {
+    "status": "Accepted",
+    "runtime": "230 ms",
+    "date": "2026-12-06"
+  },
+  "python/all_rectangles": {
+    "status": "Time Limit Exceeded",
+    "passed": 35,
+    "total": 36,
+    "date": "2026-12-06"
+  },
+  "python/rows_then_sorted_prefix": {
+    "status": "Accepted",
+    "runtime": "410 ms",
+    "date": "2026-12-06"
+  }
+}

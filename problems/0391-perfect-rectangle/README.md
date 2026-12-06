@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Total area equals the bounding box, and every point except the four outer corners appears an even number of times | O(n) | O(n) | [code](java/area_and_corners.java) · not submitted | [code](python/area_and_corners.py) · not submitted |
+| 1 | Total area equals the bounding box, and every point except the four outer corners appears an even number of times | O(n) | O(n) | [code](java/area_and_corners.java) · ✅ 16 ms | [code](python/area_and_corners.py) · ✅ 25 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

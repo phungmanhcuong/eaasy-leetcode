@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort by width ascending and height descending, then LIS on the heights | O(n log n) | O(n) | [code](java/sort_then_lis.java) · not submitted | [code](python/sort_then_lis.py) · not submitted |
-| 2 | Sort by width, then the O(n^2) chain DP (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/dp_quadratic.java) · not submitted | [code](python/dp_quadratic.py) · not submitted |
+| 1 | Sort by width ascending and height descending, then LIS on the heights | O(n log n) | O(n) | [code](java/sort_then_lis.java) · ✅ 42 ms | [code](python/sort_then_lis.py) · ✅ 124 ms |
+| 2 | Sort by width, then the O(n^2) chain DP (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/dp_quadratic.java) · ❌ Time Limit Exceeded | [code](python/dp_quadratic.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

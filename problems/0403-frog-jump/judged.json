@@ -1,0 +1,22 @@
+{
+  "java/jump_sets": {
+    "status": "Accepted",
+    "runtime": "46 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_dfs": {
+    "status": "Accepted",
+    "runtime": "38 ms",
+    "date": "2026-12-06"
+  },
+  "python/jump_sets": {
+    "status": "Accepted",
+    "runtime": "137 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_dfs": {
+    "status": "Accepted",
+    "runtime": "76 ms",
+    "date": "2026-12-06"
+  }
+}

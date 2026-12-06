@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Min-heap of the boundary: always process the lowest wall and flood inwards | O(m * n * log(m * n)) | O(m * n) | [code](java/heap_from_border.java) · not submitted | [code](python/heap_from_border.py) · not submitted |
-| 2 | Repeat until stable: level = max(height, lowest neighbouring level) (kept as a reference; too slow for the judge) | O((m * n)^2) worst case | O(m * n) | [code](java/relaxation.java) · not submitted | [code](python/relaxation.py) · not submitted |
+| 1 | Min-heap of the boundary: always process the lowest wall and flood inwards | O(m * n * log(m * n)) | O(m * n) | [code](java/heap_from_border.java) · ✅ 22 ms | [code](python/heap_from_border.py) · not submitted |
+| 2 | Repeat until stable: level = max(height, lowest neighbouring level) (kept as a reference; too slow for the judge) | O((m * n)^2) worst case | O(m * n) | [code](java/relaxation.java) · ✅ 46 ms | [code](python/relaxation.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

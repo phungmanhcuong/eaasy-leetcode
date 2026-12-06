@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Array of values + map from value to the set of its indices | O(1) average per operation | O(n) | [code](java/map_of_index_sets.java) · not submitted | [code](python/map_of_index_sets.py) · not submitted |
+| 1 | Array of values + map from value to the set of its indices | O(1) average per operation | O(n) | [code](java/map_of_index_sets.java) · ✅ 76 ms | [code](python/map_of_index_sets.py) · ✅ 463 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
