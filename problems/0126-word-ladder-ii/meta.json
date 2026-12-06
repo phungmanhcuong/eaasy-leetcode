@@ -40,7 +40,7 @@
     {
       "file": "bfs_layers_then_backtrack",
       "name": "BFS records predecessors per layer, then paths are walked back from the end",
-      "time": "O(N * L * 26 + size of the output)",
+      "time": "O(N * L^2 * 26 + size of the output)",
       "space": "O(N * L + size of the output)"
     }
   ]

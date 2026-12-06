@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Breadth-first search, neighbours by changing one letter | O(N * L * 26) with hashing of words of length L | O(N * L) | [code](java/bfs.java) · not submitted | [code](python/bfs.py) · not submitted |
-| 2 | Search from both ends, always expand the smaller frontier | O(N * L * 26) worst case, far less in practice | O(N * L) | [code](java/bidirectional_bfs.java) · not submitted | [code](python/bidirectional_bfs.py) · not submitted |
+| 1 | Breadth-first search, neighbours by changing one letter | O(N * L^2 * 26) | O(N * L) | [code](java/bfs.java) · not submitted | [code](python/bfs.py) · not submitted |
+| 2 | Search from both ends, always expand the smaller frontier | O(N * L^2 * 26) worst case, far less in practice | O(N * L) | [code](java/bidirectional_bfs.java) · not submitted | [code](python/bidirectional_bfs.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

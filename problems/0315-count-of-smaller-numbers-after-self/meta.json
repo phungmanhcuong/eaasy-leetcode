@@ -49,7 +49,8 @@
       "file": "sorted_insert",
       "name": "Scan from the right, inserting into a sorted list",
       "time": "O(n^2) worst case (O(n log n) searches + shifting)",
-      "space": "O(n)"
+      "space": "O(n)",
+      "judge": "slow"
     }
   ]
 }

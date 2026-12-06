@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | BFS records predecessors per layer, then paths are walked back from the end | O(N * L * 26 + size of the output) | O(N * L + size of the output) | [code](java/bfs_layers_then_backtrack.java) · not submitted | [code](python/bfs_layers_then_backtrack.py) · not submitted |
+| 1 | BFS records predecessors per layer, then paths are walked back from the end | O(N * L^2 * 26 + size of the output) | O(N * L + size of the output) | [code](java/bfs_layers_then_backtrack.java) · not submitted | [code](python/bfs_layers_then_backtrack.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -46,7 +46,7 @@ cost is unavoidable. Everything else is the BFS of problem 127.
 
 ### 1. BFS records predecessors per layer, then paths are walked back from the end
 
-**Complexity.** Phase 1 as in problem 127; phase 2 is proportional to the total length of the output.
+**Complexity.** Phase 1 as in problem 127: O(N · L² · 26), since each of the 26·L candidates is a new word of length L to build and hash; phase 2 is proportional to the total length of the output.
 
 **Java** · [`java/bfs_layers_then_backtrack.java`](java/bfs_layers_then_backtrack.java)
 

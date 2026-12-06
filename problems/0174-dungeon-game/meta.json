@@ -35,7 +35,7 @@
     {
       "file": "binary_search_health",
       "name": "Binary search on the starting health with a forward feasibility check",
-      "time": "O(m * n * log(answer))",
+      "time": "O(m * n * log S), S = total damage",
       "space": "O(n)"
     }
   ]

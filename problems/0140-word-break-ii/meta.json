@@ -45,7 +45,7 @@
       "file": "prune_then_backtrack",
       "name": "Reachability table first, then backtracking over good positions only",
       "time": "O(n * 2^n) worst case",
-      "space": "O(n) besides the output"
+      "space": "O(n + total length of the dictionary) besides the output"
     }
   ]
 }

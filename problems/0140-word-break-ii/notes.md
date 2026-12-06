@@ -42,7 +42,7 @@ would make every result vanish (compare the base cases of problems 22, 78 and 95
 ### 2. Reachability table first, then backtracking over good positions only
 
 **Complexity.** O(n²) lookups for the table, then time proportional to the output; O(n) extra memory besides
-the output.
+the output, plus the set of dictionary words.
 
 **Choose it when** memory matters, or sentences should be produced one at a time (a generator) instead of
 materialising lists for every suffix.

@@ -49,7 +49,7 @@ is better; the pattern is worth seeing because for many problems only the search
 
 ### 2. Binary search on the starting health with a forward feasibility check
 
-**Complexity.** O(m·n) per check × log(answer) checks.
+**Complexity.** O(m·n) per check × log S checks, where S is the total damage (the search starts with S + 1 as the upper end).
 
 **Choose it when** you cannot see the backward state; it is correct and passes.
 
