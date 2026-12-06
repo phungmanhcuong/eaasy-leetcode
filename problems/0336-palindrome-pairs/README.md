@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For each word and each cut: one side is a palindrome and the reverse of the other side is a word | O(n * k^2) | O(n * k) | [code](java/hash_split.java) · not submitted | [code](python/hash_split.py) · not submitted |
-| 2 | Check every ordered pair (kept as a reference; too slow for the judge) | O(n^2 * k) | O(k) | [code](java/brute_force.java) · not submitted | [code](python/brute_force.py) · not submitted |
+| 1 | For each word and each cut: one side is a palindrome and the reverse of the other side is a word | O(n * k^2) | O(n * k) | [code](java/hash_split.java) · ✅ 993 ms | [code](python/hash_split.py) · not submitted |
+| 2 | Check every ordered pair (kept as a reference; too slow for the judge) | O(n^2 * k) | O(k) | [code](java/brute_force.java) · ❌ Time Limit Exceeded | [code](python/brute_force.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

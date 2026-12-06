@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Keep the smallest sum that cannot be formed; extend it with the next number or patch with it | O(m + log n) | O(1) | [code](java/greedy_reach.java) · not submitted | [code](python/greedy_reach.py) · not submitted |
+| 1 | Keep the smallest sum that cannot be formed; extend it with the next number or patch with it | O(m + log n) | O(1) | [code](java/greedy_reach.java) · ✅ 0 ms | [code](python/greedy_reach.py) · ✅ 2 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

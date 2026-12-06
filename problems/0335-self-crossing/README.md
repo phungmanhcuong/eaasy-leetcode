@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | A new segment can only cross the 3rd, 4th or 5th segment before it: check three patterns | O(n) | O(1) | [code](java/three_cases.java) · not submitted | [code](python/three_cases.py) · not submitted |
+| 1 | A new segment can only cross the 3rd, 4th or 5th segment before it: check three patterns | O(n) | O(1) | [code](java/three_cases.java) · ✅ 6 ms | [code](python/three_cases.py) · ✅ 33 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

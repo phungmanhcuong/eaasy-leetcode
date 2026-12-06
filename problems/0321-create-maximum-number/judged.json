@@ -1,0 +1,12 @@
+{
+  "java/split_pick_merge": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "python/split_pick_merge": {
+    "status": "Accepted",
+    "runtime": "296 ms",
+    "date": "2026-12-06"
+  }
+}

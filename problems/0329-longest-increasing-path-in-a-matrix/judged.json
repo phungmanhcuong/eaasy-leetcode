@@ -1,0 +1,22 @@
+{
+  "java/dfs_memo": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "java/topological_layers": {
+    "status": "Accepted",
+    "runtime": "17 ms",
+    "date": "2026-12-06"
+  },
+  "python/dfs_memo": {
+    "status": "Accepted",
+    "runtime": "109 ms",
+    "date": "2026-12-06"
+  },
+  "python/topological_layers": {
+    "status": "Accepted",
+    "runtime": "299 ms",
+    "date": "2026-12-06"
+  }
+}

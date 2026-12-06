@@ -1,0 +1,22 @@
+{
+  "java/hierholzer_iterative": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "java/hierholzer_recursive": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/hierholzer_iterative": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/hierholzer_recursive": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  }
+}

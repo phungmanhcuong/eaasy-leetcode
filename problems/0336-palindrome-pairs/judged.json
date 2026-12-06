@@ -1,0 +1,13 @@
+{
+  "java/brute_force": {
+    "status": "Time Limit Exceeded",
+    "passed": 135,
+    "total": 136,
+    "date": "2026-12-06"
+  },
+  "java/hash_split": {
+    "status": "Accepted",
+    "runtime": "993 ms",
+    "date": "2026-12-06"
+  }
+}

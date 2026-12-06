@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Merge sort on the prefix sums, counting pairs with a two-pointer window during the merge | O(n log n) | O(n) | [code](java/merge_sort_prefix.java) · not submitted | [code](python/merge_sort_prefix.py) · not submitted |
-| 2 | Fenwick tree over the compressed prefix sums | O(n log n) | O(n) | [code](java/fenwick_tree.java) · not submitted | [code](python/fenwick_tree.py) · not submitted |
+| 1 | Merge sort on the prefix sums, counting pairs with a two-pointer window during the merge | O(n log n) | O(n) | [code](java/merge_sort_prefix.java) · ✅ 51 ms | [code](python/merge_sort_prefix.py) · ✅ 1217 ms |
+| 2 | Fenwick tree over the compressed prefix sums | O(n log n) | O(n) | [code](java/fenwick_tree.java) · ✅ 154 ms | [code](python/fenwick_tree.py) · ✅ 1115 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

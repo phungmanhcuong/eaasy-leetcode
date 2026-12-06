@@ -13,7 +13,7 @@
 | Free, category pandas (not covered: no Java/Python function to write) | 15 |
 | **In scope: free algorithm problems** | **3169** |
 | Solved here (Java and Python, local tests pass) | 3169 |
-| of these, every approach Accepted by LeetCode in both languages | 44 |
+| of these, every approach Accepted by LeetCode in both languages | 51 |
 | Solution files | 7844 |
 
 ## By range of problem numbers
@@ -21,7 +21,7 @@
 | Numbers | In scope | Solved | Judged | Missing |
 |---|---|---|---|---|
 | 1-200 | 176 | 176 | 31 | 0 |
-| 201-400 | 137 | 137 | 13 | 0 |
+| 201-400 | 137 | 137 | 20 | 0 |
 | 401-600 | 148 | 148 | 0 | 0 |
 | 601-800 | 150 | 150 | 0 | 0 |
 | 801-1000 | 200 | 200 | 0 | 0 |
@@ -45,4 +45,4 @@
 ## Open verdicts
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md): not every file submitted yet
-- 315. [Count of Smaller Numbers After Self](../problems/0315-count-of-smaller-numbers-after-self/README.md): not every file submitted yet
+- 336. [Palindrome Pairs](../problems/0336-palindrome-pairs/README.md): java/brute_force: Time Limit Exceeded

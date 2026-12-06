@@ -1,0 +1,12 @@
+{
+  "java/three_cases": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/three_cases": {
+    "status": "Accepted",
+    "runtime": "33 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Hierholzer: follow the smallest unused ticket; add an airport when it has no tickets left; reverse | O(E log E) | O(E) | [code](java/hierholzer_recursive.java) · not submitted | [code](python/hierholzer_recursive.py) · not submitted |
-| 2 | The same with an explicit stack | O(E log E) | O(E) | [code](java/hierholzer_iterative.java) · not submitted | [code](python/hierholzer_iterative.py) · not submitted |
+| 1 | Hierholzer: follow the smallest unused ticket; add an airport when it has no tickets left; reverse | O(E log E) | O(E) | [code](java/hierholzer_recursive.java) · ✅ 6 ms | [code](python/hierholzer_recursive.py) · ✅ 6 ms |
+| 2 | The same with an explicit stack | O(E log E) | O(E) | [code](java/hierholzer_iterative.java) · ✅ 9 ms | [code](python/hierholzer_iterative.py) · ✅ 6 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

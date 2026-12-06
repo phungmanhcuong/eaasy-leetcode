@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For every split of k: best subsequence of each array (monotonic stack), then the largest merge | O(k * (m + n + k^2)) | O(m + n + k) | [code](java/split_pick_merge.java) · not submitted | [code](python/split_pick_merge.py) · not submitted |
+| 1 | For every split of k: best subsequence of each array (monotonic stack), then the largest merge | O(k * (m + n + k^2)) | O(m + n + k) | [code](java/split_pick_merge.java) · ✅ 11 ms | [code](python/split_pick_merge.py) · ✅ 296 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

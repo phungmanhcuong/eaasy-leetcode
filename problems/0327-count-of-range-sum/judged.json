@@ -1,0 +1,22 @@
+{
+  "java/fenwick_tree": {
+    "status": "Accepted",
+    "runtime": "154 ms",
+    "date": "2026-12-06"
+  },
+  "java/merge_sort_prefix": {
+    "status": "Accepted",
+    "runtime": "51 ms",
+    "date": "2026-12-06"
+  },
+  "python/fenwick_tree": {
+    "status": "Accepted",
+    "runtime": "1115 ms",
+    "date": "2026-12-06"
+  },
+  "python/merge_sort_prefix": {
+    "status": "Accepted",
+    "runtime": "1217 ms",
+    "date": "2026-12-06"
+  }
+}

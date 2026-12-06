@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Depth-first search with a memo: longest path starting at each cell | O(m * n) | O(m * n) | [code](java/dfs_memo.java) · not submitted | [code](python/dfs_memo.py) · not submitted |
-| 2 | Peel the cells in layers (Kahn): the number of layers is the answer | O(m * n) | O(m * n) | [code](java/topological_layers.java) · not submitted | [code](python/topological_layers.py) · not submitted |
+| 1 | Depth-first search with a memo: longest path starting at each cell | O(m * n) | O(m * n) | [code](java/dfs_memo.java) · ✅ 9 ms | [code](python/dfs_memo.py) · ✅ 109 ms |
+| 2 | Peel the cells in layers (Kahn): the number of layers is the answer | O(m * n) | O(m * n) | [code](java/topological_layers.java) · ✅ 17 ms | [code](python/topological_layers.py) · ✅ 299 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

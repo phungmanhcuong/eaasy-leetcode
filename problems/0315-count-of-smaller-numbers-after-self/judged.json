@@ -8,5 +8,25 @@
     "status": "Accepted",
     "runtime": "47 ms",
     "date": "2026-12-06"
+  },
+  "java/sorted_insert": {
+    "status": "Accepted",
+    "runtime": "1132 ms",
+    "date": "2026-12-06"
+  },
+  "python/fenwick_tree": {
+    "status": "Accepted",
+    "runtime": "577 ms",
+    "date": "2026-12-06"
+  },
+  "python/merge_sort": {
+    "status": "Accepted",
+    "runtime": "870 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_insert": {
+    "status": "Accepted",
+    "runtime": "4588 ms",
+    "date": "2026-12-06"
   }
 }
