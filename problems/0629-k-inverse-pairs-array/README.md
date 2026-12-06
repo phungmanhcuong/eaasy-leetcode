@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP over n with a sliding window sum over the previous row | O(n * k) | O(k) | [code](java/dp_window_sum.java) · not submitted | [code](python/dp_window_sum.py) · not submitted |
-| 2 | The same recurrence, summing the window explicitly (kept as a reference; too slow for the judge) | O(n * k * min(n, k)) | O(k) | [code](java/dp_direct_sum.java) · not submitted | [code](python/dp_direct_sum.py) · not submitted |
+| 1 | DP over n with a sliding window sum over the previous row | O(n * k) | O(k) | [code](java/dp_window_sum.java) · ✅ 13 ms | [code](python/dp_window_sum.py) · ✅ 224 ms |
+| 2 | The same recurrence, summing the window explicitly (kept as a reference; too slow for the judge) | O(n * k * min(n, k)) | O(k) | [code](java/dp_direct_sum.java) · ✅ 488 ms | [code](python/dp_direct_sum.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

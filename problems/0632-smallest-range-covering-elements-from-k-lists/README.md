@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Min-heap with one element per list, tracking the current maximum | O(N log k) | O(k) | [code](java/heap_of_heads.java) · not submitted | [code](python/heap_of_heads.py) · not submitted |
-| 2 | Merge all (value, list) pairs, then the smallest window that covers every list | O(N log N) | O(N) | [code](java/merged_sliding_window.java) · not submitted | [code](python/merged_sliding_window.py) · not submitted |
+| 1 | Min-heap with one element per list, tracking the current maximum | O(N log k) | O(k) | [code](java/heap_of_heads.java) · ✅ 98 ms | [code](python/heap_of_heads.py) · ✅ 235 ms |
+| 2 | Merge all (value, list) pairs, then the smallest window that covers every list | O(N log N) | O(N) | [code](java/merged_sliding_window.java) · ✅ 64 ms | [code](python/merged_sliding_window.py) · ✅ 193 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

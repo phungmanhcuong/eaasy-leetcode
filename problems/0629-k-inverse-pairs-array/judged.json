@@ -1,0 +1,23 @@
+{
+  "java/dp_direct_sum": {
+    "status": "Accepted",
+    "runtime": "488 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_window_sum": {
+    "status": "Accepted",
+    "runtime": "13 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_direct_sum": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 35,
+    "total": 81
+  },
+  "python/dp_window_sum": {
+    "status": "Accepted",
+    "runtime": "224 ms",
+    "date": "2026-12-06"
+  }
+}

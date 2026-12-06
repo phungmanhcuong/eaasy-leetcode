@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Interval DP: print s[i] alone, or let it share a turn with a later equal character | O(n^3) | O(n^2) | [code](java/interval_dp_first_char.java) · not submitted | [code](python/interval_dp_first_char.py) · not submitted |
-| 2 | Top-down: equal ends cost nothing extra; otherwise split the interval | O(n^3) | O(n^2) | [code](java/memo_equal_ends.java) · not submitted | [code](python/memo_equal_ends.py) · not submitted |
+| 1 | Interval DP: print s[i] alone, or let it share a turn with a later equal character | O(n^3) | O(n^2) | [code](java/interval_dp_first_char.java) · ✅ 28 ms | [code](python/interval_dp_first_char.py) · ✅ 210 ms |
+| 2 | Top-down: equal ends cost nothing extra; otherwise split the interval | O(n^3) | O(n^2) | [code](java/memo_equal_ends.java) · ✅ 29 ms | [code](python/memo_equal_ends.py) · ✅ 1134 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

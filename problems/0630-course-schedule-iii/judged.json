@@ -1,0 +1,23 @@
+{
+  "java/deadline_heap": {
+    "status": "Accepted",
+    "runtime": "52 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_min_time": {
+    "status": "Accepted",
+    "runtime": "2001 ms",
+    "date": "2026-12-06"
+  },
+  "python/deadline_heap": {
+    "status": "Accepted",
+    "runtime": "46 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_min_time": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 69,
+    "total": 97
+  }
+}

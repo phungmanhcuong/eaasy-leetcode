@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Take courses by deadline; when time runs over, drop the longest course taken so far | O(n log n) | O(n) | [code](java/deadline_heap.java) · not submitted | [code](python/deadline_heap.py) · not submitted |
-| 2 | DP: least total time to complete j courses among those seen (sorted by deadline) (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/dp_min_time.java) · not submitted | [code](python/dp_min_time.py) · not submitted |
+| 1 | Take courses by deadline; when time runs over, drop the longest course taken so far | O(n log n) | O(n) | [code](java/deadline_heap.java) · ✅ 52 ms | [code](python/deadline_heap.py) · ✅ 46 ms |
+| 2 | DP: least total time to complete j courses among those seen (sorted by deadline) (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/dp_min_time.java) · ✅ 2001 ms | [code](python/dp_min_time.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

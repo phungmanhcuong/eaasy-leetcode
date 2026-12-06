@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP with two rolling values; count the ways for one character and for a pair | O(n) | O(1) | [code](java/dp_two_variables.java) · not submitted | [code](python/dp_two_variables.py) · not submitted |
-| 2 | The same recurrence top-down | O(n) | O(n) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
+| 1 | DP with two rolling values; count the ways for one character and for a pair | O(n) | O(1) | [code](java/dp_two_variables.java) · ✅ 15 ms | [code](python/dp_two_variables.py) · ✅ 241 ms |
+| 2 | The same recurrence top-down | O(n) | O(n) | [code](java/memo_recursion.java) · ✅ 76 ms | [code](python/memo_recursion.py) · ✅ 1139 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -144,7 +144,7 @@ class Solution:
 
 ### 2. The same recurrence top-down
 
-**Complexity.** O(n) time and space; the recursion depth is n (10⁵ here), so the iterative form is safer. Measured: the Java version runs out of stack on 100,000 zeros; use approach 1 on LeetCode.
+**Complexity.** O(n) time and space; the recursion depth is n (10⁵ here), so the iterative form is safer. Measured: on a default Java stack it crashes on 100,000 zeros. LeetCode still accepted it (76 ms), so its tests are not that deep or its stack is larger. Approach 1 is the safe choice.
 
 **Java** · [`java/memo_recursion.java`](java/memo_recursion.java)
 

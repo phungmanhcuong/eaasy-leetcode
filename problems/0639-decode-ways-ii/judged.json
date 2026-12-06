@@ -1,0 +1,22 @@
+{
+  "java/dp_two_variables": {
+    "status": "Accepted",
+    "runtime": "15 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_recursion": {
+    "status": "Accepted",
+    "runtime": "76 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_two_variables": {
+    "status": "Accepted",
+    "runtime": "241 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_recursion": {
+    "status": "Accepted",
+    "runtime": "1139 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "java/heap_of_heads": {
+    "status": "Accepted",
+    "runtime": "98 ms",
+    "date": "2026-12-06"
+  },
+  "java/merged_sliding_window": {
+    "status": "Accepted",
+    "runtime": "64 ms",
+    "date": "2026-12-06"
+  },
+  "python/heap_of_heads": {
+    "status": "Accepted",
+    "runtime": "235 ms",
+    "date": "2026-12-06"
+  },
+  "python/merged_sliding_window": {
+    "status": "Accepted",
+    "runtime": "193 ms",
+    "date": "2026-12-06"
+  }
+}

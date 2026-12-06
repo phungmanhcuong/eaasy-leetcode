@@ -1,0 +1,22 @@
+{
+  "java/interval_dp_first_char": {
+    "status": "Accepted",
+    "runtime": "28 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_equal_ends": {
+    "status": "Accepted",
+    "runtime": "29 ms",
+    "date": "2026-12-06"
+  },
+  "python/interval_dp_first_char": {
+    "status": "Accepted",
+    "runtime": "210 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_equal_ends": {
+    "status": "Accepted",
+    "runtime": "1134 ms",
+    "date": "2026-12-06"
+  }
+}

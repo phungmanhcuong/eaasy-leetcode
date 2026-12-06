@@ -58,7 +58,7 @@ problem-specific weight function) is the reusable design.
 
 ### 2. The same recurrence top-down
 
-**Complexity.** O(n) time and space; the recursion depth is n (10⁵ here), so the iterative form is safer. Measured: the Java version runs out of stack on 100,000 zeros; use approach 1 on LeetCode.
+**Complexity.** O(n) time and space; the recursion depth is n (10⁵ here), so the iterative form is safer. Measured: on a default Java stack it crashes on 100,000 zeros. LeetCode still accepted it (76 ms), so its tests are not that deep or its stack is larger. Approach 1 is the safe choice.
 
 <!-- code: memo_recursion -->
 
