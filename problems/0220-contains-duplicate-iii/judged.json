@@ -1,0 +1,22 @@
+{
+  "java/buckets": {
+    "status": "Accepted",
+    "runtime": "60 ms",
+    "date": "2026-12-06"
+  },
+  "java/ordered_window": {
+    "status": "Accepted",
+    "runtime": "136 ms",
+    "date": "2026-12-06"
+  },
+  "python/buckets": {
+    "status": "Accepted",
+    "runtime": "170 ms",
+    "date": "2026-12-06"
+  },
+  "python/ordered_window": {
+    "status": "Accepted",
+    "runtime": "265 ms",
+    "date": "2026-12-06"
+  }
+}

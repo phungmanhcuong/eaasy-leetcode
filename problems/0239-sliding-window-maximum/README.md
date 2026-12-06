@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Deque of indices with falling values | O(n) | O(k) | [code](java/monotonic_deque.java) · not submitted | [code](python/monotonic_deque.py) · not submitted |
-| 2 | Max-heap with lazy removal of indices that left the window | O(n log n) | O(n) | [code](java/heap_lazy.java) · not submitted | [code](python/heap_lazy.py) · not submitted |
-| 3 | Blocks of size k: prefix maxima and suffix maxima inside each block | O(n) | O(n) | [code](java/blocks.java) · not submitted | [code](python/blocks.py) · not submitted |
+| 1 | Deque of indices with falling values | O(n) | O(k) | [code](java/monotonic_deque.java) · ✅ 35 ms | [code](python/monotonic_deque.py) · ✅ 170 ms |
+| 2 | Max-heap with lazy removal of indices that left the window | O(n log n) | O(n) | [code](java/heap_lazy.java) · ✅ 131 ms | [code](python/heap_lazy.py) · ✅ 335 ms |
+| 3 | Blocks of size k: prefix maxima and suffix maxima inside each block | O(n) | O(n) | [code](java/blocks.java) · ✅ 8 ms | [code](python/blocks.py) · ✅ 238 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

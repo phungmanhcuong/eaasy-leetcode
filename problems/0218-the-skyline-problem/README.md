@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sweep over building edges with a max-heap of live buildings | O(n log n) | O(n) | [code](java/sweep_heap.java) · ✅ 23 ms | [code](python/sweep_heap.py) · not submitted |
-| 2 | Divide and conquer: merge two skylines like sorted lists | O(n log n) | O(n) | [code](java/divide_conquer.java) · ✅ 16 ms | [code](python/divide_conquer.py) · not submitted |
+| 1 | Sweep over building edges with a max-heap of live buildings | O(n log n) | O(n) | [code](java/sweep_heap.java) · ✅ 23 ms | [code](python/sweep_heap.py) · ✅ 21 ms |
+| 2 | Divide and conquer: merge two skylines like sorted lists | O(n log n) | O(n) | [code](java/divide_conquer.java) · ✅ 16 ms | [code](python/divide_conquer.py) · ✅ 83 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,34 @@
+{
+  "java/brute_force": {
+    "status": "Time Limit Exceeded",
+    "passed": 35,
+    "total": 38,
+    "date": "2026-12-06"
+  },
+  "java/by_position": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "java/digit_dp": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/brute_force": {
+    "status": "Time Limit Exceeded",
+    "passed": 35,
+    "total": 38,
+    "date": "2026-12-06"
+  },
+  "python/by_position": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/digit_dp": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  }
+}

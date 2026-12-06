@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | One pass with a running sum and a stack for each open parenthesis | O(n) | O(nesting depth) | [code](java/stack_of_signs.java) · not submitted | [code](python/stack_of_signs.py) · not submitted |
-| 2 | Recursive descent: an expression is terms; a term is a number or a parenthesised expression | O(n) | O(nesting depth) | [code](java/recursive_descent.java) · not submitted | [code](python/recursive_descent.py) · not submitted |
+| 1 | One pass with a running sum and a stack for each open parenthesis | O(n) | O(nesting depth) | [code](java/stack_of_signs.java) · ✅ 11 ms | [code](python/stack_of_signs.py) · ✅ 35 ms |
+| 2 | Recursive descent: an expression is terms; a term is a number or a parenthesised expression | O(n) | O(nesting depth) | [code](java/recursive_descent.java) · ✅ 7 ms | [code](python/recursive_descent.py) · ✅ 92 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

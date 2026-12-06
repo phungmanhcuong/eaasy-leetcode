@@ -8,5 +8,15 @@
     "status": "Accepted",
     "runtime": "23 ms",
     "date": "2026-12-06"
+  },
+  "python/divide_conquer": {
+    "status": "Accepted",
+    "runtime": "83 ms",
+    "date": "2026-12-06"
+  },
+  "python/sweep_heap": {
+    "status": "Accepted",
+    "runtime": "21 ms",
+    "date": "2026-12-06"
   }
 }

@@ -1,0 +1,32 @@
+{
+  "java/blocks": {
+    "status": "Accepted",
+    "runtime": "8 ms",
+    "date": "2026-12-06"
+  },
+  "java/heap_lazy": {
+    "status": "Accepted",
+    "runtime": "131 ms",
+    "date": "2026-12-06"
+  },
+  "java/monotonic_deque": {
+    "status": "Accepted",
+    "runtime": "35 ms",
+    "date": "2026-12-06"
+  },
+  "python/blocks": {
+    "status": "Accepted",
+    "runtime": "238 ms",
+    "date": "2026-12-06"
+  },
+  "python/heap_lazy": {
+    "status": "Accepted",
+    "runtime": "335 ms",
+    "date": "2026-12-06"
+  },
+  "python/monotonic_deque": {
+    "status": "Accepted",
+    "runtime": "170 ms",
+    "date": "2026-12-06"
+  }
+}

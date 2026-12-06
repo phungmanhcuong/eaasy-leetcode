@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count, for each decimal place, how often it shows a 1 | O(log n) | O(1) | [code](java/by_position.java) · not submitted | [code](python/by_position.py) · not submitted |
-| 2 | Digit DP: walk the digits with a 'still tight' flag | O(log^2 n) | O(log^2 n) | [code](java/digit_dp.java) · not submitted | [code](python/digit_dp.py) · not submitted |
-| 3 | Count the ones of every number (kept as a reference; too slow for the judge) | O(n log n) | O(1) | [code](java/brute_force.java) · not submitted | [code](python/brute_force.py) · not submitted |
+| 1 | Count, for each decimal place, how often it shows a 1 | O(log n) | O(1) | [code](java/by_position.java) · ✅ 0 ms | [code](python/by_position.py) · ✅ 0 ms |
+| 2 | Digit DP: walk the digits with a 'still tight' flag | O(log^2 n) | O(log^2 n) | [code](java/digit_dp.java) · ✅ 0 ms | [code](python/digit_dp.py) · ✅ 1 ms |
+| 3 | Count the ones of every number (kept as a reference; too slow for the judge) | O(n log n) | O(1) | [code](java/brute_force.java) · ❌ Time Limit Exceeded | [code](python/brute_force.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sliding window of buckets of width valueDiff + 1 | O(n) | O(min(n, indexDiff)) | [code](java/buckets.java) · not submitted | [code](python/buckets.py) · not submitted |
-| 2 | Sliding window kept in sorted order, binary search for a near value | O(n log k) with a balanced tree; O(n * k) worst case with a sorted list | O(min(n, indexDiff)) | [code](java/ordered_window.java) · not submitted | [code](python/ordered_window.py) · not submitted |
+| 1 | Sliding window of buckets of width valueDiff + 1 | O(n) | O(min(n, indexDiff)) | [code](java/buckets.java) · ✅ 60 ms | [code](python/buckets.py) · ✅ 170 ms |
+| 2 | Sliding window kept in sorted order, binary search for a near value | O(n log k) with a balanced tree; O(n * k) worst case with a sorted list | O(min(n, indexDiff)) | [code](java/ordered_window.java) · ✅ 136 ms | [code](python/ordered_window.py) · ✅ 265 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

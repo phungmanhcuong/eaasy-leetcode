@@ -1,0 +1,22 @@
+{
+  "java/recursive_descent": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "java/stack_of_signs": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "python/recursive_descent": {
+    "status": "Accepted",
+    "runtime": "92 ms",
+    "date": "2026-12-06"
+  },
+  "python/stack_of_signs": {
+    "status": "Accepted",
+    "runtime": "35 ms",
+    "date": "2026-12-06"
+  }
+}
