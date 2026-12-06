@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Union every number with each of its prime factors; the largest group of numbers sharing a root is the answer | O(n * sqrt(V) * alpha) | O(V) | [code](java/union_with_prime_factors.java) · not submitted | [code](python/union_with_prime_factors.py) · not submitted |
+| 1 | Union every number with each of its prime factors; the largest group of numbers sharing a root is the answer | O(n * sqrt(V) * alpha) | O(V) | [code](java/union_with_prime_factors.java) · ✅ 70 ms | [code](python/union_with_prime_factors.py) · ✅ 1388 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,12 @@
+{
+  "java/count_ones": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/count_ones": {
+    "status": "Accepted",
+    "runtime": "17 ms",
+    "date": "2026-12-06"
+  }
+}

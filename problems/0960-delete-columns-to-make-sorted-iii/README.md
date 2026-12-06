@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Longest chain of columns such that every row is non-decreasing along the chain; delete the rest | O(m^2 * n) | O(m) | [code](java/lis_over_columns.java) · not submitted | [code](python/lis_over_columns.py) · not submitted |
+| 1 | Longest chain of columns such that every row is non-decreasing along the chain; delete the rest | O(m^2 * n) | O(m) | [code](java/lis_over_columns.java) · ✅ 11 ms | [code](python/lis_over_columns.py) · ✅ 111 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

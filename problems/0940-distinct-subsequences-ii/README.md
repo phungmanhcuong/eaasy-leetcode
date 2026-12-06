@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Keep, per letter, the number of distinct subsequences ending with it; a new letter c sets its count to (total of all letters + 1) | O(26 n) | O(1) | [code](java/ends_with_letter.java) · not submitted | [code](python/ends_with_letter.py) · not submitted |
-| 2 | Doubling DP: every character doubles the count, minus what its previous occurrence already produced | O(n) | O(1) | [code](java/double_and_subtract.java) · not submitted | [code](python/double_and_subtract.py) · not submitted |
+| 1 | Keep, per letter, the number of distinct subsequences ending with it; a new letter c sets its count to (total of all letters + 1) | O(26 n) | O(1) | [code](java/ends_with_letter.java) · ✅ 3 ms | [code](python/ends_with_letter.py) · ✅ 14 ms |
+| 2 | Doubling DP: every character doubles the count, minus what its previous occurrence already produced | O(n) | O(1) | [code](java/double_and_subtract.java) · ✅ 2 ms | [code](python/double_and_subtract.py) · ✅ 4 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

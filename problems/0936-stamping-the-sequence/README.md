@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Work backwards: repeatedly find a window that matches the stamp (wildcards allowed), erase it to wildcards, and reverse the order at the end | O(n * (n - m) * m) | O(n) | [code](java/unstamp_in_reverse.java) · not submitted | [code](python/unstamp_in_reverse.py) · not submitted |
+| 1 | Work backwards: repeatedly find a window that matches the stamp (wildcards allowed), erase it to wildcards, and reverse the order at the end | O(n * (n - m) * m) | O(n) | [code](java/unstamp_in_reverse.java) · ✅ 6 ms | [code](python/unstamp_in_reverse.py) · ✅ 146 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

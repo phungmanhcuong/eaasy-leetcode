@@ -1,0 +1,12 @@
+{
+  "java/bitmask_tsp": {
+    "status": "Accepted",
+    "runtime": "28 ms",
+    "date": "2026-12-06"
+  },
+  "python/bitmask_tsp": {
+    "status": "Accepted",
+    "runtime": "348 ms",
+    "date": "2026-12-06"
+  }
+}

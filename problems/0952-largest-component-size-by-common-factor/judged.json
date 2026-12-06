@@ -1,0 +1,12 @@
+{
+  "java/union_with_prime_factors": {
+    "status": "Accepted",
+    "runtime": "70 ms",
+    "date": "2026-12-06"
+  },
+  "python/union_with_prime_factors": {
+    "status": "Accepted",
+    "runtime": "1388 ms",
+    "date": "2026-12-06"
+  }
+}

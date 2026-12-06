@@ -1,0 +1,12 @@
+{
+  "java/dp_by_difference": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_by_difference": {
+    "status": "Accepted",
+    "runtime": "219 ms",
+    "date": "2026-12-06"
+  }
+}

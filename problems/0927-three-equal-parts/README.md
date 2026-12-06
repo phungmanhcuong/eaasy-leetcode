@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Each part must hold a third of the ones; the last part fixes the pattern, the other two are compared against it | O(n) | O(1) in Java; O(n) in Python (positions of the ones) | [code](java/count_ones.java) · not submitted | [code](python/count_ones.py) · not submitted |
+| 1 | Each part must hold a third of the ones; the last part fixes the pattern, the other two are compared against it | O(n) | O(1) in Java; O(n) in Python (positions of the ones) | [code](java/count_ones.java) · ✅ 2 ms | [code](python/count_ones.py) · ✅ 17 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

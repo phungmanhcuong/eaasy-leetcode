@@ -1,0 +1,12 @@
+{
+  "java/unstamp_in_reverse": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/unstamp_in_reverse": {
+    "status": "Accepted",
+    "runtime": "146 ms",
+    "date": "2026-12-06"
+  }
+}

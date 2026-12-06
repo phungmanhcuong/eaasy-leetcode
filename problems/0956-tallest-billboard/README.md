@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP keyed by the height difference of the two supports, storing the tallest shorter support | O(n * S) | O(S) | [code](java/dp_by_difference.java) · not submitted | [code](python/dp_by_difference.py) · not submitted |
+| 1 | DP keyed by the height difference of the two supports, storing the tallest shorter support | O(n * S) | O(S) | [code](java/dp_by_difference.java) · ✅ 11 ms | [code](python/dp_by_difference.py) · ✅ 219 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

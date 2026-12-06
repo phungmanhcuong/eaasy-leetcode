@@ -1,0 +1,12 @@
+{
+  "java/lis_over_columns": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "python/lis_over_columns": {
+    "status": "Accepted",
+    "runtime": "111 ms",
+    "date": "2026-12-06"
+  }
+}

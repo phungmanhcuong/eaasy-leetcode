@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Maximise the total overlap of an ordering: DP over (set of words used, last word), then rebuild the string from parent pointers | O(n^2 * 2^n + n^2 * L) | O(n * 2^n) | [code](java/bitmask_tsp.java) · not submitted | [code](python/bitmask_tsp.py) · not submitted |
+| 1 | Maximise the total overlap of an ordering: DP over (set of words used, last word), then rebuild the string from parent pointers | O(n^2 * 2^n + n^2 * L) | O(n * 2^n) | [code](java/bitmask_tsp.java) · ✅ 28 ms | [code](python/bitmask_tsp.py) · ✅ 348 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

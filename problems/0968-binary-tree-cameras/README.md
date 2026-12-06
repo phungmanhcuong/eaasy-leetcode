@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Post-order with three states: a node gets a camera exactly when one of its children is still uncovered | O(n) | O(h) | [code](java/greedy_post_order.java) · not submitted | [code](python/greedy_post_order.py) · not submitted |
+| 1 | Post-order with three states: a node gets a camera exactly when one of its children is still uncovered | O(n) | O(h) | [code](java/greedy_post_order.java) · ✅ 0 ms | [code](python/greedy_post_order.py) · not submitted |
 | 2 | Tree DP with three costs per node: camera here, covered without a camera, or waiting to be covered by the parent | O(n) | O(h) | [code](java/tree_dp_three_costs.java) · not submitted | [code](python/tree_dp_three_costs.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Process the base-x digits from the lowest: each digit is paid directly or by overshooting and borrowing from the next power | O(log_x target) | O(1) | [code](java/digit_dp_two_states.java) · not submitted | [code](python/digit_dp_two_states.py) · not submitted |
-| 2 | Memoised recursion on (power index, remaining quotient) with the same two choices | O(log_x target) | O(log_x target) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
+| 1 | Process the base-x digits from the lowest: each digit is paid directly or by overshooting and borrowing from the next power | O(log_x target) | O(1) | [code](java/digit_dp_two_states.java) · ✅ 1 ms | [code](python/digit_dp_two_states.py) · ✅ 1 ms |
+| 2 | Memoised recursion on (power index, remaining quotient) with the same two choices | O(log_x target) | O(log_x target) | [code](java/memo_recursion.java) · ✅ 2 ms | [code](python/memo_recursion.py) · ✅ 2 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
