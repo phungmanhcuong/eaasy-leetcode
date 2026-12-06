@@ -1,0 +1,22 @@
+{
+  "java/interval_dp_equal_ends": {
+    "status": "Accepted",
+    "runtime": "25 ms",
+    "date": "2026-12-06"
+  },
+  "java/per_letter_outermost_pair": {
+    "status": "Accepted",
+    "runtime": "22 ms",
+    "date": "2026-12-06"
+  },
+  "python/interval_dp_equal_ends": {
+    "status": "Accepted",
+    "runtime": "620 ms",
+    "date": "2026-12-06"
+  },
+  "python/per_letter_outermost_pair": {
+    "status": "Accepted",
+    "runtime": "530 ms",
+    "date": "2026-12-06"
+  }
+}

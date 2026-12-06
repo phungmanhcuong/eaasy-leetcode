@@ -1,0 +1,22 @@
+{
+  "java/kth_allowed_binary_search": {
+    "status": "Accepted",
+    "runtime": "49 ms",
+    "date": "2026-12-06"
+  },
+  "java/remap_to_tail": {
+    "status": "Accepted",
+    "runtime": "48 ms",
+    "date": "2026-12-06"
+  },
+  "python/kth_allowed_binary_search": {
+    "status": "Accepted",
+    "runtime": "215 ms",
+    "date": "2026-12-06"
+  },
+  "python/remap_to_tail": {
+    "status": "Accepted",
+    "runtime": "160 ms",
+    "date": "2026-12-06"
+  }
+}

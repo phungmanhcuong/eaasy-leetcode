@@ -1,0 +1,22 @@
+{
+  "java/binary_search_count_pairs": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "java/count_every_distance": {
+    "status": "Accepted",
+    "runtime": "302 ms",
+    "date": "2026-12-06"
+  },
+  "python/binary_search_count_pairs": {
+    "status": "Accepted",
+    "runtime": "30 ms",
+    "date": "2026-12-06"
+  },
+  "python/count_every_distance": {
+    "status": "Accepted",
+    "runtime": "9401 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "java/interval_list": {
+    "status": "Accepted",
+    "runtime": "128 ms",
+    "date": "2026-12-06"
+  },
+  "java/sorted_boundaries": {
+    "status": "Accepted",
+    "runtime": "37 ms",
+    "date": "2026-12-06"
+  },
+  "python/interval_list": {
+    "status": "Accepted",
+    "runtime": "728 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_boundaries": {
+    "status": "Accepted",
+    "runtime": "100 ms",
+    "date": "2026-12-06"
+  }
+}

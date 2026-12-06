@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort; binary search on the distance, counting pairs within it with a sliding window | O(n log n + n log W) | O(n) for the sorted copy | [code](java/binary_search_count_pairs.java) · not submitted | [code](python/binary_search_count_pairs.py) · not submitted |
-| 2 | Tally every pair's distance in a counting array, then walk to the k-th (kept as a reference; too slow for the judge) | O(n^2 + W) | O(W) | [code](java/count_every_distance.java) · not submitted | [code](python/count_every_distance.py) · not submitted |
+| 1 | Sort; binary search on the distance, counting pairs within it with a sliding window | O(n log n + n log W) | O(n) for the sorted copy | [code](java/binary_search_count_pairs.java) · ✅ 10 ms | [code](python/binary_search_count_pairs.py) · ✅ 30 ms |
+| 2 | Tally every pair's distance in a counting array, then walk to the k-th | O(n^2 + W) | O(W) | [code](java/count_every_distance.java) · ✅ 302 ms | [code](python/count_every_distance.py) · ✅ 9401 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -116,7 +116,7 @@ class Solution:
 
 ### 2. Tally every pair's distance in a counting array, then walk to the k-th
 
-**Complexity.** O(n² + W) time (marked slow), O(W) space.
+**Complexity.** O(n² + W) time, O(W) space. LeetCode accepts it, but slowly: 0.3 s in Java, 9.4 s in Python.
 
 **Choose it when** `n` is small.
 

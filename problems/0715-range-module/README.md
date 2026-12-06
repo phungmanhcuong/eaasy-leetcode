@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sorted list of disjoint intervals, rebuilt on every add and remove | O(n) per operation | O(n) | [code](java/interval_list.java) · not submitted | [code](python/interval_list.py) · not submitted |
-| 2 | One sorted list of boundaries (even index: a range starts, odd: it ends) edited with two binary searches | O(log n) to locate, O(n) to splice | O(n) | [code](java/sorted_boundaries.java) · not submitted | [code](python/sorted_boundaries.py) · not submitted |
+| 1 | Sorted list of disjoint intervals, rebuilt on every add and remove | O(n) per operation | O(n) | [code](java/interval_list.java) · ✅ 128 ms | [code](python/interval_list.py) · ✅ 728 ms |
+| 2 | One sorted list of boundaries (even index: a range starts, odd: it ends) edited with two binary searches | O(log n) to locate, O(n) to splice | O(n) | [code](java/sorted_boundaries.java) · ✅ 37 ms | [code](python/sorted_boundaries.py) · ✅ 100 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

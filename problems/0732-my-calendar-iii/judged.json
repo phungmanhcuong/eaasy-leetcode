@@ -1,0 +1,22 @@
+{
+  "java/dynamic_segment_tree": {
+    "status": "Accepted",
+    "runtime": "130 ms",
+    "date": "2026-12-06"
+  },
+  "java/sweep_line_counts": {
+    "status": "Accepted",
+    "runtime": "87 ms",
+    "date": "2026-12-06"
+  },
+  "python/dynamic_segment_tree": {
+    "status": "Accepted",
+    "runtime": "483 ms",
+    "date": "2026-12-06"
+  },
+  "python/sweep_line_counts": {
+    "status": "Accepted",
+    "runtime": "738 ms",
+    "date": "2026-12-06"
+  }
+}

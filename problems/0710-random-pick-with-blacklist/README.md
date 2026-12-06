@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Draw from [0, n - b); blacklisted numbers in that range are mapped to allowed numbers in the tail | O(b) build, O(1) pick | O(b) | [code](java/remap_to_tail.java) · not submitted | [code](python/remap_to_tail.py) · not submitted |
-| 2 | Draw a rank r and binary-search the sorted blacklist for the r-th allowed number | O(b log b) build, O(log b) pick | O(b) | [code](java/kth_allowed_binary_search.java) · not submitted | [code](python/kth_allowed_binary_search.py) · not submitted |
+| 1 | Draw from [0, n - b); blacklisted numbers in that range are mapped to allowed numbers in the tail | O(b) build, O(1) pick | O(b) | [code](java/remap_to_tail.java) · ✅ 48 ms | [code](python/remap_to_tail.py) · ✅ 160 ms |
+| 2 | Draw a rank r and binary-search the sorted blacklist for the r-th allowed number | O(b log b) build, O(log b) pick | O(b) | [code](java/kth_allowed_binary_search.java) · ✅ 49 ms | [code](python/kth_allowed_binary_search.py) · ✅ 215 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

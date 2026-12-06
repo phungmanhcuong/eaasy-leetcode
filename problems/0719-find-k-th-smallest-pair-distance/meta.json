@@ -41,8 +41,7 @@
       "file": "count_every_distance",
       "name": "Tally every pair's distance in a counting array, then walk to the k-th",
       "time": "O(n^2 + W)",
-      "space": "O(W)",
-      "judge": "slow"
+      "space": "O(W)"
     }
   ]
 }
