@@ -29,7 +29,7 @@
       "file": "count_ones",
       "name": "Each part must hold a third of the ones; the last part fixes the pattern, the other two are compared against it",
       "time": "O(n)",
-      "space": "O(1)"
+      "space": "O(1) in Java; O(n) in Python (positions of the ones)"
     }
   ]
 }

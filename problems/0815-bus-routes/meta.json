@@ -44,7 +44,7 @@
       "file": "bfs_over_routes",
       "name": "Graph of routes (edges between routes sharing a stop); BFS from the routes through the source",
       "time": "O(R^2 * L) to build",
-      "space": "O(R^2)"
+      "space": "O(R^2 + total stops)"
     }
   ]
 }

@@ -39,7 +39,7 @@
     {
       "file": "meet_in_the_middle",
       "name": "Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves",
-      "time": "O(2^(n/2))",
+      "time": "O(2^(n/2)) in Python; O(n * 2^(n/2)) in Java, which adds each subset's bits one by one",
       "space": "O(2^(n/2))"
     }
   ]

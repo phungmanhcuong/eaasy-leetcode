@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | For each subset size k up to n/2 keep the set of reachable sums; look for sum = total * k / n | O(n^2 * distinct sums) | O(n * distinct sums) | [code](java/sums_by_subset_size.java) · not submitted | [code](python/sums_by_subset_size.py) · not submitted |
-| 2 | Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves | O(2^(n/2)) | O(2^(n/2)) | [code](java/meet_in_the_middle.java) · not submitted | [code](python/meet_in_the_middle.py) · not submitted |
+| 2 | Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves | O(2^(n/2)) in Python; O(n * 2^(n/2)) in Java, which adds each subset's bits one by one | O(2^(n/2)) | [code](java/meet_in_the_middle.java) · not submitted | [code](python/meet_in_the_middle.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -127,7 +127,7 @@ class Solution:
 
 ### 2. Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves
 
-**Complexity.** O(2^(n/2)) time and space, independent of the size of the values.
+**Complexity.** O(2^(n/2)) time and space in Python, independent of the size of the values. The Java version adds each subset's bits one by one: O(n · 2^(n/2)) time.
 
 **Choose it when** the values are large and `n` is small.
 

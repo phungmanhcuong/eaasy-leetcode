@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords | O(k^n) | O(k^n) | [code](java/hierholzer_euler_circuit.java) · not submitted | [code](python/hierholzer_euler_circuit.py) · not submitted |
+| 1 | Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords | O(k^n * k) | O(k^n) | [code](java/hierholzer_euler_circuit.java) · not submitted | [code](python/hierholzer_euler_circuit.py) · not submitted |
 | 2 | Greedy: append the largest digit that produces an unseen password | O(k^n * k) | O(k^n) | [code](java/greedy_prefer_largest_digit.java) · not submitted | [code](python/greedy_prefer_largest_digit.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -54,7 +54,7 @@ proof is the "prefer-one" theorem for de Bruijn sequences.
 
 ### 1. Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords
 
-**Complexity.** O(kⁿ) edges, each handled once (plus string operations of length n).
+**Complexity.** O(kⁿ) edges, but each visit tries all k digits from the start, so O(kⁿ · k) steps (plus string operations of length n).
 
 **Choose it when** asked this question; the method that generalises.
 

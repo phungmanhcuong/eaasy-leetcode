@@ -36,7 +36,7 @@
     {
       "file": "hierholzer_euler_circuit",
       "name": "Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords",
-      "time": "O(k^n)",
+      "time": "O(k^n * k)",
       "space": "O(k^n)"
     },
     {

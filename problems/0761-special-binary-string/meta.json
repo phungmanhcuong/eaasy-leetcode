@@ -30,7 +30,7 @@
       "file": "split_recurse_sort",
       "name": "Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order",
       "time": "O(n^2)",
-      "space": "O(n)"
+      "space": "O(n^2) worst case (each level copies its substring)"
     }
   ]
 }

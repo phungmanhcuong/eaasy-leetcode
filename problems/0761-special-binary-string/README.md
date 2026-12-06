@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order | O(n^2) | O(n) | [code](java/split_recurse_sort.java) · not submitted | [code](python/split_recurse_sort.py) · not submitted |
+| 1 | Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order | O(n^2) | O(n^2) worst case (each level copies its substring) | [code](java/split_recurse_sort.java) · not submitted | [code](python/split_recurse_sort.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -53,7 +53,7 @@ isomorphism).
 
 ### 1. Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order
 
-**Complexity.** O(n²) time, O(n) recursion depth.
+**Complexity.** O(n²) time. The recursion is O(n) deep, but each level copies its own substring, so deeply nested input keeps O(n²) characters in memory at once.
 
 **Java** · [`java/split_recurse_sort.java`](java/split_recurse_sort.java)
 

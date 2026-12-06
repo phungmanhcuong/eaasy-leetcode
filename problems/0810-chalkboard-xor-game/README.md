@@ -80,7 +80,7 @@ class Solution:
 
 ### 2. Game search over subsets (reference for small inputs)
 
-**Complexity.** O(2ⁿ · n) (marked slow).
+**Complexity.** O(2ⁿ · n) (marked slow). In Java the mask is an int, so it only works for n ≤ 30; with more numbers `1 << n` wraps around and the answer is wrong.
 
 **Choose it when** checking a conjecture on small cases.
 

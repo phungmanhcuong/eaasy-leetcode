@@ -56,7 +56,7 @@ contributions of two halves (1755, 2035, 956).
 
 ### 2. Shift every value by the average (times n); find a non-empty proper subset with sum 0 using two halves
 
-**Complexity.** O(2^(n/2)) time and space, independent of the size of the values.
+**Complexity.** O(2^(n/2)) time and space in Python, independent of the size of the values. The Java version adds each subset's bits one by one: O(n · 2^(n/2)) time.
 
 **Choose it when** the values are large and `n` is small.
 

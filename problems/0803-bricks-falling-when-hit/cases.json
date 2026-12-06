@@ -276,6 +276,30 @@
         1,
         0
       ]
+    },
+    {
+      "name": "a brick that is loose before any hit does not count",
+      "args": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": [
+        0
+      ]
     }
   ]
 }

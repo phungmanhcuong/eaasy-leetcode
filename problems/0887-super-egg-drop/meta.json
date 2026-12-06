@@ -33,7 +33,7 @@
     {
       "file": "floors_by_moves_and_eggs",
       "name": "Count how many floors m moves and k eggs can distinguish; increase m until it reaches n",
-      "time": "O(k log n)",
+      "time": "O(k * answer), answer up to n (when k = 1)",
       "space": "O(k)"
     },
     {

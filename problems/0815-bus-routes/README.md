@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | BFS over stops; boarding any unused route at a stop reaches all its stops with one more bus | O(total stops on all routes) | O(total stops) | [code](java/bfs_over_stops.java) · not submitted | [code](python/bfs_over_stops.py) · not submitted |
-| 2 | Graph of routes (edges between routes sharing a stop); BFS from the routes through the source | O(R^2 * L) to build | O(R^2) | [code](java/bfs_over_routes.java) · not submitted | [code](python/bfs_over_routes.py) · not submitted |
+| 2 | Graph of routes (edges between routes sharing a stop); BFS from the routes through the source | O(R^2 * L) to build | O(R^2 + total stops) | [code](java/bfs_over_routes.java) · not submitted | [code](python/bfs_over_routes.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -124,7 +124,7 @@ class Solution:
 
 ### 2. Graph of routes (edges between routes sharing a stop); BFS from the routes through the source
 
-**Complexity.** O(R²·L) to build the route graph, O(R²) for the search.
+**Complexity.** O(R²·L) to build the route graph, O(R²) for the search. Memory: O(R² + total stops), since each route's stops are stored too.
 
 **Choose it when** the number of routes is small compared with the number of stops.
 

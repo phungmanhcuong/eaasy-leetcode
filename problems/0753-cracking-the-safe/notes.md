@@ -41,7 +41,7 @@ proof is the "prefer-one" theorem for de Bruijn sequences.
 
 ### 1. Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords
 
-**Complexity.** O(kⁿ) edges, each handled once (plus string operations of length n).
+**Complexity.** O(kⁿ) edges, but each visit tries all k digits from the start, so O(kⁿ · k) steps (plus string operations of length n).
 
 **Choose it when** asked this question; the method that generalises.
 

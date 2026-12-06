@@ -41,7 +41,7 @@ isomorphism).
 
 ### 1. Split into top-level special blocks, maximise the inside of each recursively, sort the blocks in descending order
 
-**Complexity.** O(n²) time, O(n) recursion depth.
+**Complexity.** O(n²) time. The recursion is O(n) deep, but each level copies its own substring, so deeply nested input keeps O(n²) characters in memory at once.
 
 <!-- code: split_recurse_sort -->
 

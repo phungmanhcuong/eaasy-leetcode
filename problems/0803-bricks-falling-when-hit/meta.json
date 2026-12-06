@@ -33,7 +33,7 @@
     {
       "file": "reverse_union_find",
       "name": "Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell",
-      "time": "O((m * n + h) * alpha)",
+      "time": "O((m * n + h) * log(m * n))",
       "space": "O(m * n)"
     },
     {

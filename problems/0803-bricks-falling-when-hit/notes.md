@@ -42,7 +42,7 @@ O(m·n) per hit: 1.6 · 10⁹ steps at the limits; it is the reference for small
 
 ### 1. Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell
 
-**Complexity.** O((m·n + hits)·α) time, O(m·n) space.
+**Complexity.** O((m·n + hits) · log(m·n)) time, because the union-find shortens paths but does not join by size (with union by size it would be O((m·n + hits)·α)). O(m·n) space.
 
 **Choose it when** asked this question.
 
@@ -50,7 +50,7 @@ O(m·n) per hit: 1.6 · 10⁹ steps at the limits; it is the reference for small
 
 ### 2. After every hit, flood-fill from the top row and drop whatever is not reached
 
-**Complexity.** O(hits · m · n) time (marked slow).
+**Complexity.** O(hits · m · n) time (marked slow). Bricks that are loose before the first hit fall first and are not counted.
 
 **Choose it when** a reference is needed.
 

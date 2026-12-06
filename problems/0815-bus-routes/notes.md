@@ -41,7 +41,7 @@ value once, the same "use a group once" trick), 2493.
 
 ### 2. Graph of routes (edges between routes sharing a stop); BFS from the routes through the source
 
-**Complexity.** O(R²·L) to build the route graph, O(R²) for the search.
+**Complexity.** O(R²·L) to build the route graph, O(R²) for the search. Memory: O(R² + total stops), since each route's stops are stored too.
 
 **Choose it when** the number of routes is small compared with the number of stops.
 

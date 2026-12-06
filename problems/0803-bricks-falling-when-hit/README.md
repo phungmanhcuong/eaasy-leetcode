@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell | O((m * n + h) * alpha) | O(m * n) | [code](java/reverse_union_find.java) · not submitted | [code](python/reverse_union_find.py) · not submitted |
+| 1 | Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell | O((m * n + h) * log(m * n)) | O(m * n) | [code](java/reverse_union_find.java) · not submitted | [code](python/reverse_union_find.py) · not submitted |
 | 2 | After every hit, flood-fill from the top row and drop whatever is not reached (kept as a reference; too slow for the judge) | O(h * m * n) | O(m * n) | [code](java/simulate_each_hit.java) · not submitted | [code](python/simulate_each_hit.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -55,7 +55,7 @@ O(m·n) per hit: 1.6 · 10⁹ steps at the limits; it is the reference for small
 
 ### 1. Remove all hit bricks first, then add them back in reverse order; the growth of the roof's component is what fell
 
-**Complexity.** O((m·n + hits)·α) time, O(m·n) space.
+**Complexity.** O((m·n + hits) · log(m·n)) time, because the union-find shortens paths but does not join by size (with union by size it would be O((m·n + hits)·α)). O(m·n) space.
 
 **Choose it when** asked this question.
 
@@ -197,7 +197,7 @@ class Solution:
 
 ### 2. After every hit, flood-fill from the top row and drop whatever is not reached
 
-**Complexity.** O(hits · m · n) time (marked slow).
+**Complexity.** O(hits · m · n) time (marked slow). Bricks that are loose before the first hit fall first and are not counted.
 
 **Choose it when** a reference is needed.
 
@@ -205,49 +205,58 @@ class Solution:
 
 ```java
 class Solution {
+    private static final int[][] DIRS = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
+
     public int[] hitBricks(int[][] grid, int[][] hits) {
-        int m = grid.length;
-        int n = grid[0].length;
-        int[][] g = new int[m][];
-        for (int r = 0; r < m; r++) {
+        int[][] g = new int[grid.length][];
+        for (int r = 0; r < grid.length; r++) {
             g[r] = grid[r].clone();
         }
+        dropLoose(g); // bricks that are loose from the start fall before any hit; they are not counted
         int[] res = new int[hits.length];
-        int[][] dirs = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
         for (int i = 0; i < hits.length; i++) {
             if (g[hits[i][0]][hits[i][1]] == 0) {
                 continue;
             }
             g[hits[i][0]][hits[i][1]] = 0;
-            boolean[][] stable = new boolean[m][n]; // reachable from the top row
-            Deque<int[]> stack = new ArrayDeque<>();
-            for (int c = 0; c < n; c++) {
-                if (g[0][c] == 1) {
-                    stable[0][c] = true;
-                    stack.push(new int[] {0, c});
-                }
+            res[i] = dropLoose(g);
+        }
+        return res;
+    }
+
+    /** Removes every brick not connected to the top row and returns how many fell. */
+    private int dropLoose(int[][] g) {
+        int m = g.length;
+        int n = g[0].length;
+        boolean[][] stable = new boolean[m][n]; // reachable from the top row
+        Deque<int[]> stack = new ArrayDeque<>();
+        for (int c = 0; c < n; c++) {
+            if (g[0][c] == 1) {
+                stable[0][c] = true;
+                stack.push(new int[] {0, c});
             }
-            while (!stack.isEmpty()) {
-                int[] cur = stack.pop();
-                for (int[] d : dirs) {
-                    int r = cur[0] + d[0];
-                    int c = cur[1] + d[1];
-                    if (r >= 0 && r < m && c >= 0 && c < n && g[r][c] == 1 && !stable[r][c]) {
-                        stable[r][c] = true;
-                        stack.push(new int[] {r, c});
-                    }
-                }
-            }
-            for (int r = 0; r < m; r++) {
-                for (int c = 0; c < n; c++) {
-                    if (g[r][c] == 1 && !stable[r][c]) {
-                        g[r][c] = 0; // it falls and disappears
-                        res[i]++;
-                    }
+        }
+        while (!stack.isEmpty()) {
+            int[] cur = stack.pop();
+            for (int[] d : DIRS) {
+                int r = cur[0] + d[0];
+                int c = cur[1] + d[1];
+                if (r >= 0 && r < m && c >= 0 && c < n && g[r][c] == 1 && !stable[r][c]) {
+                    stable[r][c] = true;
+                    stack.push(new int[] {r, c});
                 }
             }
         }
-        return res;
+        int fallen = 0;
+        for (int r = 0; r < m; r++) {
+            for (int c = 0; c < n; c++) {
+                if (g[r][c] == 1 && !stable[r][c]) {
+                    g[r][c] = 0; // it falls and disappears
+                    fallen++;
+                }
+            }
+        }
+        return fallen;
     }
 }
 ```
@@ -259,12 +268,9 @@ class Solution:
     def hitBricks(self, grid: List[List[int]], hits: List[List[int]]) -> List[int]:
         m, n = len(grid), len(grid[0])
         g = [row[:] for row in grid]
-        res = []
-        for hr, hc in hits:
-            if g[hr][hc] == 0:
-                res.append(0)
-                continue
-            g[hr][hc] = 0
+
+        def drop_loose() -> int:
+            """Removes every brick not connected to the top row and returns how many fell."""
             stable = {(0, c) for c in range(n) if g[0][c] == 1}  # reachable from the top row
             stack = list(stable)
             while stack:
@@ -279,7 +285,16 @@ class Solution:
                     if g[r][c] == 1 and (r, c) not in stable:
                         g[r][c] = 0  # it falls and disappears
                         fallen += 1
-            res.append(fallen)
+            return fallen
+
+        drop_loose()  # bricks that are loose from the start fall before any hit; they are not counted
+        res = []
+        for hr, hc in hits:
+            if g[hr][hc] == 0:
+                res.append(0)
+                continue
+            g[hr][hc] = 0
+            res.append(drop_loose())
         return res
 ```
 
