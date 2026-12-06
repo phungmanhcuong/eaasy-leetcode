@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Prefix sums with an increasing deque of candidate start indices | O(n) | O(n) | [code](java/monotonic_deque.java) · not submitted | [code](python/monotonic_deque.py) · not submitted |
-| 2 | Min-heap of (prefix sum, index): pop every start that already satisfies the current end | O(n log n) | O(n) | [code](java/min_heap_of_prefixes.java) · not submitted | [code](python/min_heap_of_prefixes.py) · not submitted |
+| 1 | Prefix sums with an increasing deque of candidate start indices | O(n) | O(n) | [code](java/monotonic_deque.java) · ✅ 19 ms | [code](python/monotonic_deque.py) · ✅ 94 ms |
+| 2 | Min-heap of (prefix sum, index): pop every start that already satisfies the current end | O(n log n) | O(n) | [code](java/min_heap_of_prefixes.java) · ✅ 81 ms | [code](python/min_heap_of_prefixes.py) · ✅ 183 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

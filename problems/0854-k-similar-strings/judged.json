@@ -1,0 +1,22 @@
+{
+  "java/bfs_fix_first_mismatch": {
+    "status": "Accepted",
+    "runtime": "29 ms",
+    "date": "2026-12-06"
+  },
+  "java/dfs_with_bound": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_fix_first_mismatch": {
+    "status": "Accepted",
+    "runtime": "74 ms",
+    "date": "2026-12-06"
+  },
+  "python/dfs_with_bound": {
+    "status": "Accepted",
+    "runtime": "28 ms",
+    "date": "2026-12-06"
+  }
+}

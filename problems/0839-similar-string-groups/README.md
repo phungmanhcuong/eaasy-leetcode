@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Compare every pair of strings; union the similar ones and count the sets | O(n^2 * L) | O(n) | [code](java/union_find_pairs.java) · ✅ 12 ms | [code](python/union_find_pairs.py) · not submitted |
+| 1 | Compare every pair of strings; union the similar ones and count the sets | O(n^2 * L) | O(n) | [code](java/union_find_pairs.java) · ✅ 12 ms | [code](python/union_find_pairs.py) · ✅ 142 ms |
 | 2 | Depth-first search over the implicit similarity graph | O(n^2 * L) | O(n) | [code](java/dfs_components.java) · ✅ 10 ms | [code](python/dfs_components.py) · ✅ 908 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).

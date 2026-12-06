@@ -1,0 +1,22 @@
+{
+  "java/bfs_node_and_mask": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "java/tsp_dp_over_distances": {
+    "status": "Accepted",
+    "runtime": "21 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_node_and_mask": {
+    "status": "Accepted",
+    "runtime": "96 ms",
+    "date": "2026-12-06"
+  },
+  "python/tsp_dp_over_distances": {
+    "status": "Accepted",
+    "runtime": "340 ms",
+    "date": "2026-12-06"
+  }
+}

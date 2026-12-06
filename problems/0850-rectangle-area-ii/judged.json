@@ -1,0 +1,22 @@
+{
+  "java/compressed_grid": {
+    "status": "Accepted",
+    "runtime": "27 ms",
+    "date": "2026-12-06"
+  },
+  "java/sweep_line_active_intervals": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "python/compressed_grid": {
+    "status": "Accepted",
+    "runtime": "37 ms",
+    "date": "2026-12-06"
+  },
+  "python/sweep_line_active_intervals": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  }
+}

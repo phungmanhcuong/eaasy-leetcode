@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Guess the candidate whose worst-case answer leaves the fewest candidates; keep only the words consistent with the reply | O(g * n^2) for g guesses | O(n) | [code](java/minimise_worst_group.java) · not submitted | [code](python/minimise_worst_group.py) · not submitted |
+| 1 | Guess the candidate whose worst-case answer leaves the fewest candidates; keep only the words consistent with the reply | O(g * n^2) for g guesses | O(n) | [code](java/minimise_worst_group.java) · ✅ 15 ms | [code](python/minimise_worst_group.py) · ✅ 132 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

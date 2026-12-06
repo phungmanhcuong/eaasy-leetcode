@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | BFS over strings: always repair the first position that differs, by swapping in a letter that belongs there | exponential in the worst case, strongly pruned | O(states) | [code](java/bfs_fix_first_mismatch.java) · not submitted | [code](python/bfs_fix_first_mismatch.py) · not submitted |
-| 2 | Depth-first search with the same move rule and a best-so-far cut-off | exponential, pruned | O(n) | [code](java/dfs_with_bound.java) · not submitted | [code](python/dfs_with_bound.py) · not submitted |
+| 1 | BFS over strings: always repair the first position that differs, by swapping in a letter that belongs there | exponential in the worst case, strongly pruned | O(states) | [code](java/bfs_fix_first_mismatch.java) · ✅ 29 ms | [code](python/bfs_fix_first_mismatch.py) · ✅ 74 ms |
+| 2 | Depth-first search with the same move rule and a best-so-far cut-off | exponential, pruned | O(n) | [code](java/dfs_with_bound.java) · ✅ 7 ms | [code](python/dfs_with_bound.py) · ✅ 28 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

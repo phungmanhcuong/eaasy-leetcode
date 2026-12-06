@@ -13,5 +13,10 @@
     "status": "Accepted",
     "runtime": "908 ms",
     "date": "2026-12-06"
+  },
+  "python/union_find_pairs": {
+    "status": "Accepted",
+    "runtime": "142 ms",
+    "date": "2026-12-06"
   }
 }

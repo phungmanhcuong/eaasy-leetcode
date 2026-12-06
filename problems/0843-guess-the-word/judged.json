@@ -1,0 +1,12 @@
+{
+  "java/minimise_worst_group": {
+    "status": "Accepted",
+    "runtime": "15 ms",
+    "date": "2026-12-06"
+  },
+  "python/minimise_worst_group": {
+    "status": "Accepted",
+    "runtime": "132 ms",
+    "date": "2026-12-06"
+  }
+}

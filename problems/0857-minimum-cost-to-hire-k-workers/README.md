@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort by wage/quality; for each ratio as the pay rate keep the k smallest qualities seen so far in a max-heap | O(n log n) | O(n) | [code](java/ratio_sort_quality_heap.java) · not submitted | [code](python/ratio_sort_quality_heap.py) · not submitted |
-| 2 | For every worker as the one who sets the rate, pick the k - 1 cheapest eligible others (kept as a reference; too slow for the judge) | O(n^2 log n) | O(n) | [code](java/try_each_captain.java) · not submitted | [code](python/try_each_captain.py) · not submitted |
+| 1 | Sort by wage/quality; for each ratio as the pay rate keep the k smallest qualities seen so far in a max-heap | O(n log n) | O(n) | [code](java/ratio_sort_quality_heap.java) · ✅ 35 ms | [code](python/ratio_sort_quality_heap.py) · ✅ 34 ms |
+| 2 | For every worker as the one who sets the rate, pick the k - 1 cheapest eligible others (kept as a reference; too slow for the judge) | O(n^2 log n) | O(n) | [code](java/try_each_captain.java) · ❌ Time Limit Exceeded | [code](python/try_each_captain.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

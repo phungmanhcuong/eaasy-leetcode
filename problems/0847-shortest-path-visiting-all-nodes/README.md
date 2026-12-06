@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Breadth-first search over (current node, set of visited nodes), started from every node at once | O(2^n * n * degree) | O(2^n * n) | [code](java/bfs_node_and_mask.java) · not submitted | [code](python/bfs_node_and_mask.py) · not submitted |
-| 2 | All-pairs shortest distances, then the travelling-salesman DP over subsets | O(n^3 + 2^n * n^2) | O(2^n * n) | [code](java/tsp_dp_over_distances.java) · not submitted | [code](python/tsp_dp_over_distances.py) · not submitted |
+| 1 | Breadth-first search over (current node, set of visited nodes), started from every node at once | O(2^n * n * degree) | O(2^n * n) | [code](java/bfs_node_and_mask.java) · ✅ 11 ms | [code](python/bfs_node_and_mask.py) · ✅ 96 ms |
+| 2 | All-pairs shortest distances, then the travelling-salesman DP over subsets | O(n^3 + 2^n * n^2) | O(2^n * n) | [code](java/tsp_dp_over_distances.java) · ✅ 21 ms | [code](python/tsp_dp_over_distances.py) · ✅ 340 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

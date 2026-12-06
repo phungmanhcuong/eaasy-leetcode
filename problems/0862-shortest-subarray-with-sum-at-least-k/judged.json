@@ -1,0 +1,22 @@
+{
+  "java/min_heap_of_prefixes": {
+    "status": "Accepted",
+    "runtime": "81 ms",
+    "date": "2026-12-06"
+  },
+  "java/monotonic_deque": {
+    "status": "Accepted",
+    "runtime": "19 ms",
+    "date": "2026-12-06"
+  },
+  "python/min_heap_of_prefixes": {
+    "status": "Accepted",
+    "runtime": "183 ms",
+    "date": "2026-12-06"
+  },
+  "python/monotonic_deque": {
+    "status": "Accepted",
+    "runtime": "94 ms",
+    "date": "2026-12-06"
+  }
+}

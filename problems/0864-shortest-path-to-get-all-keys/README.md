@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Breadth-first search over (row, column, set of keys held) | O(m * n * 2^k) | O(m * n * 2^k) | [code](java/bfs_position_and_keys.java) · not submitted | [code](python/bfs_position_and_keys.py) · not submitted |
+| 1 | Breadth-first search over (row, column, set of keys held) | O(m * n * 2^k) | O(m * n * 2^k) | [code](java/bfs_position_and_keys.java) · ✅ 17 ms | [code](python/bfs_position_and_keys.py) · ✅ 123 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sweep a vertical line over the x-events; between two events add (covered y-length) * (x-distance) | O(n^2 log n) | O(n) | [code](java/sweep_line_active_intervals.java) · not submitted | [code](python/sweep_line_active_intervals.py) · not submitted |
-| 2 | Compress both coordinates, mark the covered cells of the small grid, add up their true areas | O(n^3) | O(n^2) | [code](java/compressed_grid.java) · not submitted | [code](python/compressed_grid.py) · not submitted |
+| 1 | Sweep a vertical line over the x-events; between two events add (covered y-length) * (x-distance) | O(n^2 log n) | O(n) | [code](java/sweep_line_active_intervals.java) · ✅ 10 ms | [code](python/sweep_line_active_intervals.py) · ✅ 4 ms |
+| 2 | Compress both coordinates, mark the covered cells of the small grid, add up their true areas | O(n^3) | O(n^2) | [code](java/compressed_grid.java) · ✅ 27 ms | [code](python/compressed_grid.py) · ✅ 37 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
