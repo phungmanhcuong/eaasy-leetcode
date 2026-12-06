@@ -45,3 +45,4 @@
 ## Open verdicts
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md): not every file submitted yet
+- 996. [Number of Squareful Arrays](../problems/0996-number-of-squareful-arrays/README.md): not every file submitted yet

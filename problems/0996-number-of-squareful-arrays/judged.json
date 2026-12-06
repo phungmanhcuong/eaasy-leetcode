@@ -1,0 +1,12 @@
+{
+  "java/backtracking_skip_duplicates": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "java/bitmask_dp": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  }
+}

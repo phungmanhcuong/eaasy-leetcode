@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Build permutations of the sorted array position by position, skipping equal values at the same position and non-square sums | O(n!) worst case, heavily pruned | O(n) | [code](java/backtracking_skip_duplicates.java) · not submitted | [code](python/backtracking_skip_duplicates.py) · not submitted |
-| 2 | Count Hamiltonian paths with DP over (used set, last index), then divide by the factorials of the multiplicities | O(n^2 * 2^n) | O(n * 2^n) | [code](java/bitmask_dp.java) · not submitted | [code](python/bitmask_dp.py) · not submitted |
+| 1 | Build permutations of the sorted array position by position, skipping equal values at the same position and non-square sums | O(n!) worst case, heavily pruned | O(n) | [code](java/backtracking_skip_duplicates.java) · ✅ 3 ms | [code](python/backtracking_skip_duplicates.py) · not submitted |
+| 2 | Count Hamiltonian paths with DP over (used set, last index), then divide by the factorials of the multiplicities | O(n^2 * 2^n) | O(n * 2^n) | [code](java/bitmask_dp.java) · ✅ 14 ms | [code](python/bitmask_dp.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
