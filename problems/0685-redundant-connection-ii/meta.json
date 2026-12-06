@@ -30,7 +30,7 @@
     {
       "file": "two_parents_then_cycle",
       "name": "Find the node with two parents (two candidate edges); union-find without the later candidate decides",
-      "time": "O(n * alpha(n))",
+      "time": "O(n log n) (path halving without union by size)",
       "space": "O(n)"
     },
     {

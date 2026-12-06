@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Find the node with two parents (two candidate edges); union-find without the later candidate decides | O(n * alpha(n)) | O(n) | [code](java/two_parents_then_cycle.java) · not submitted | [code](python/two_parents_then_cycle.py) · not submitted |
+| 1 | Find the node with two parents (two candidate edges); union-find without the later candidate decides | O(n log n) (path halving without union by size) | O(n) | [code](java/two_parents_then_cycle.java) · not submitted | [code](python/two_parents_then_cycle.py) · not submitted |
 | 2 | From the last edge backwards, remove one edge and test whether a rooted tree remains | O(n^2) | O(n) | [code](java/try_removing_each_edge.java) · not submitted | [code](python/try_removing_each_edge.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -48,7 +48,7 @@ the reference that the three-case reasoning is tested against.
 
 ### 1. Find the node with two parents (two candidate edges); union-find without the later candidate decides
 
-**Complexity.** O(n·α(n)) time, O(n) space.
+**Complexity.** O(n log n) time, because the union-find shortens paths but does not join by size; adding union by size would make it O(n·α(n)). O(n) space.
 
 **Choose it when** asked this question.
 

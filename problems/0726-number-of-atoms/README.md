@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down | O(n^2) worst case | O(n) | [code](java/stack_of_counters.java) · not submitted | [code](python/stack_of_counters.py) · not submitted |
-| 2 | Right to left with a stack of multipliers: every atom is counted once with the product in force | O(n) | O(n) | [code](java/right_to_left_multiplier.java) · not submitted | [code](python/right_to_left_multiplier.py) · not submitted |
+| 1 | Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down | O(n^2 log n) worst case (repeated merging into sorted maps) | O(n) | [code](java/stack_of_counters.java) · not submitted | [code](python/stack_of_counters.py) · not submitted |
+| 2 | Right to left with a stack of multipliers: every atom is counted once with the product in force | O(n log n) (sorting the names) | O(n) | [code](java/right_to_left_multiplier.java) · not submitted | [code](python/right_to_left_multiplier.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -60,7 +60,7 @@ elements); a missing count means 1; counts have several digits.
 
 ### 1. Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down
 
-**Complexity.** O(n²) in the worst case (repeated merging), O(n) space.
+**Complexity.** O(n² log n) in the worst case (repeated merging into sorted maps), O(n) space.
 
 **Choose it when** asked this question; the direct translation of the grammar.
 
@@ -155,7 +155,7 @@ class Solution:
 
 ### 2. Right to left with a stack of multipliers: every atom is counted once with the product in force
 
-**Complexity.** O(n) time besides sorting the names, O(n) space.
+**Complexity.** O(n) time plus sorting the names: O(n log n) in total, O(n) space.
 
 **Choose it when** a linear scan is wanted.
 

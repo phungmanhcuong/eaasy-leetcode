@@ -71,7 +71,7 @@ class RandomizedCollection {
     }
 
     public boolean insert(int val) {
-        Set<Integer> set = indices.computeIfAbsent(val, k -> new HashSet<>());
+        Set<Integer> set = indices.computeIfAbsent(val, k -> new LinkedHashSet<>()); // linked: the first element is found in O(1)
         set.add(values.size());
         values.add(val);
         return set.size() == 1; // true when val was not present before

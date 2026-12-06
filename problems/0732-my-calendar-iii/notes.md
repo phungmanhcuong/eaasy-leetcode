@@ -35,7 +35,7 @@ a plain array-based tree; online, the dynamic tree avoids that.
 
 ### 1. Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count
 
-**Complexity.** O(n) per booking.
+**Complexity.** O(n log n) per booking, because the points are sorted again each time.
 
 **Choose it when** asked this question.
 

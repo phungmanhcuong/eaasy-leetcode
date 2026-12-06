@@ -46,8 +46,11 @@ class LFUCache {
         freq.put(key, f + 1);
         LinkedHashSet<Integer> bucket = keysAt.get(f);
         bucket.remove(key);
-        if (bucket.isEmpty() && f == minFreq) {
-            minFreq = f + 1; // the key itself now sits at f + 1
+        if (bucket.isEmpty()) {
+            keysAt.remove(f); // drop empty buckets, so memory stays O(capacity)
+            if (f == minFreq) {
+                minFreq = f + 1; // the key itself now sits at f + 1
+            }
         }
         keysAt.computeIfAbsent(f + 1, k -> new LinkedHashSet<>()).add(key); // most recent at the end
     }

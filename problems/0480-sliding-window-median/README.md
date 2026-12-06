@@ -196,7 +196,7 @@ class Solution:
 
 ### 2. Keep the window as a sorted array: binary search to insert and remove
 
-**Complexity.** O(n·k) element moves in the worst case, O(k) space.
+**Complexity.** O(n·k) element moves in the worst case, O(k) space. Measured in Python: n = 10⁵, k = 50,000 takes 1.4 s, close to LeetCode's limit; approach 1 is safer.
 
 **Choose it when** `k` is moderate, or a short and robust solution is preferred.
 

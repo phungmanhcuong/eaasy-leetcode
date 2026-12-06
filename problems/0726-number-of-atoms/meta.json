@@ -30,13 +30,13 @@
     {
       "file": "stack_of_counters",
       "name": "Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down",
-      "time": "O(n^2) worst case",
+      "time": "O(n^2 log n) worst case (repeated merging into sorted maps)",
       "space": "O(n)"
     },
     {
       "file": "right_to_left_multiplier",
       "name": "Right to left with a stack of multipliers: every atom is counted once with the product in force",
-      "time": "O(n)",
+      "time": "O(n log n) (sorting the names)",
       "space": "O(n)"
     }
   ]

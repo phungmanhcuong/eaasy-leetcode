@@ -57,7 +57,7 @@
     {
       "file": "sorted_values",
       "name": "Keep the distinct values sorted; build the intervals on demand",
-      "time": "addNum O(log n), getIntervals O(n)",
+      "time": "addNum O(log n) (Java TreeSet) or O(1) (Python set); getIntervals O(n) (Java) or O(n log n) (Python)",
       "space": "O(n)"
     }
   ]

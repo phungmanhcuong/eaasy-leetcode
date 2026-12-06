@@ -47,7 +47,7 @@ elements); a missing count means 1; counts have several digits.
 
 ### 1. Left to right with a stack of count maps; a closing bracket multiplies the top map and merges it down
 
-**Complexity.** O(n²) in the worst case (repeated merging), O(n) space.
+**Complexity.** O(n² log n) in the worst case (repeated merging into sorted maps), O(n) space.
 
 **Choose it when** asked this question; the direct translation of the grammar.
 
@@ -55,7 +55,7 @@ elements); a missing count means 1; counts have several digits.
 
 ### 2. Right to left with a stack of multipliers: every atom is counted once with the product in force
 
-**Complexity.** O(n) time besides sorting the names, O(n) space.
+**Complexity.** O(n) time plus sorting the names: O(n log n) in total, O(n) space.
 
 **Choose it when** a linear scan is wanted.
 

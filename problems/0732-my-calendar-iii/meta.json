@@ -59,7 +59,7 @@
     {
       "file": "sweep_line_counts",
       "name": "Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count",
-      "time": "O(n) per booking",
+      "time": "O(n log n) per booking (the points are sorted each time)",
       "space": "O(n)"
     },
     {

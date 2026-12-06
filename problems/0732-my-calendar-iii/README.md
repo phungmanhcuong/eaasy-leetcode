@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count | O(n) per booking | O(n) | [code](java/sweep_line_counts.java) · not submitted | [code](python/sweep_line_counts.py) · not submitted |
+| 1 | Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count | O(n log n) per booking (the points are sorted each time) | O(n) | [code](java/sweep_line_counts.java) · not submitted | [code](python/sweep_line_counts.py) · not submitted |
 | 2 | Segment tree over [0, 10^9] created on demand: add 1 on a range, read the global maximum | O(log C) per booking | O(n log C) | [code](java/dynamic_segment_tree.java) · not submitted | [code](python/dynamic_segment_tree.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -48,7 +48,7 @@ a plain array-based tree; online, the dynamic tree avoids that.
 
 ### 1. Ordered map of +1 / -1 changes; after each booking sweep for the maximum running count
 
-**Complexity.** O(n) per booking.
+**Complexity.** O(n log n) per booking, because the points are sorted again each time.
 
 **Choose it when** asked this question.
 

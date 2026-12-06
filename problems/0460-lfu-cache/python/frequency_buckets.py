@@ -11,8 +11,10 @@ class LFUCache:
         f = self.freq[key]
         self.freq[key] = f + 1
         del self.keys_at[f][key]
-        if not self.keys_at[f] and f == self.min_freq:
-            self.min_freq = f + 1  # the key itself now sits at f + 1
+        if not self.keys_at[f]:
+            del self.keys_at[f]  # drop empty buckets, so memory stays O(capacity)
+            if f == self.min_freq:
+                self.min_freq = f + 1  # the key itself now sits at f + 1
         self.keys_at[f + 1][key] = True  # most recent at the end
 
     def get(self, key: int) -> int:

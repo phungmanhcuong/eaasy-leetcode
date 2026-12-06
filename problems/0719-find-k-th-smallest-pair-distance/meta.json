@@ -35,7 +35,7 @@
       "file": "binary_search_count_pairs",
       "name": "Sort; binary search on the distance, counting pairs within it with a sliding window",
       "time": "O(n log n + n log W)",
-      "space": "O(1)"
+      "space": "O(n) for the sorted copy"
     },
     {
       "file": "count_every_distance",

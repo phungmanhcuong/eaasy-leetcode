@@ -42,7 +42,7 @@
     {
       "file": "heap_merge_rows",
       "name": "Merge the m sorted rows with a heap, popping k times",
-      "time": "O(k log m)",
+      "time": "O(m + k log m)",
       "space": "O(m)",
       "judge": "slow"
     }

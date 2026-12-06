@@ -1,22 +1,144 @@
 {
   "cases": [
-    {"name": "example 1", "args": ["123"], "expected": "121"},
-    {"name": "example 2, tie: the smaller one", "args": ["1"], "expected": "0"},
-    {"name": "ten", "args": ["10"], "expected": "9"},
-    {"name": "eleven", "args": ["11"], "expected": "9"},
-    {"name": "all nines", "args": ["99"], "expected": "101"},
-    {"name": "one hundred", "args": ["100"], "expected": "99"},
-    {"name": "one thousand", "args": ["1000"], "expected": "999"},
-    {"name": "already a palindrome", "args": ["12321"], "expected": "12221"},
-    {"name": "three nines", "args": ["999"], "expected": "1001"},
-    {"name": "two", "args": ["2"], "expected": "1"},
-    {"name": "two equal digits", "args": ["88"], "expected": "77"},
-    {"name": "the half must be raised", "args": ["1283"], "expected": "1331"},
-    {"name": "eighteen digits", "args": ["807045053224792883"], "expected": "807045053350540708"},
-    {"name": "nine", "args": ["9"], "expected": "8"},
-    {"name": "palindrome with zeros", "args": ["1001"], "expected": "999"},
-    {"name": "mirror only", "args": ["12932"], "expected": "12921"},
-    {"name": "the half must be lowered", "args": ["99800"], "expected": "99799"},
-    {"name": "tie between two candidates", "args": ["10001"], "expected": "9999"}
+    {
+      "name": "example 1",
+      "args": [
+        "123"
+      ],
+      "expected": "121"
+    },
+    {
+      "name": "example 2, tie: the smaller one",
+      "args": [
+        "1"
+      ],
+      "expected": "0"
+    },
+    {
+      "name": "ten",
+      "args": [
+        "10"
+      ],
+      "expected": "9"
+    },
+    {
+      "name": "eleven",
+      "args": [
+        "11"
+      ],
+      "expected": "9"
+    },
+    {
+      "name": "all nines",
+      "args": [
+        "99"
+      ],
+      "expected": "101"
+    },
+    {
+      "name": "one hundred",
+      "args": [
+        "100"
+      ],
+      "expected": "99"
+    },
+    {
+      "name": "one thousand",
+      "args": [
+        "1000"
+      ],
+      "expected": "999"
+    },
+    {
+      "name": "already a palindrome",
+      "args": [
+        "12321"
+      ],
+      "expected": "12221"
+    },
+    {
+      "name": "three nines",
+      "args": [
+        "999"
+      ],
+      "expected": "1001"
+    },
+    {
+      "name": "two",
+      "args": [
+        "2"
+      ],
+      "expected": "1"
+    },
+    {
+      "name": "two equal digits",
+      "args": [
+        "88"
+      ],
+      "expected": "77"
+    },
+    {
+      "name": "the half must be raised",
+      "args": [
+        "1283"
+      ],
+      "expected": "1331"
+    },
+    {
+      "name": "eighteen digits",
+      "args": [
+        "807045053224792883"
+      ],
+      "expected": "807045053350540708"
+    },
+    {
+      "name": "nine",
+      "args": [
+        "9"
+      ],
+      "expected": "8"
+    },
+    {
+      "name": "palindrome with zeros",
+      "args": [
+        "1001"
+      ],
+      "expected": "999"
+    },
+    {
+      "name": "mirror only",
+      "args": [
+        "12932"
+      ],
+      "expected": "12921"
+    },
+    {
+      "name": "the half must be lowered",
+      "args": [
+        "99800"
+      ],
+      "expected": "99799"
+    },
+    {
+      "name": "tie between two candidates",
+      "args": [
+        "10001"
+      ],
+      "expected": "9999"
+    },
+    {
+      "name": "eighteen nines (the largest input)",
+      "args": [
+        "999999999999999999"
+      ],
+      "expected": "1000000000000000001"
+    },
+    {
+      "name": "nine followed by zeros",
+      "args": [
+        "900000000000000000"
+      ],
+      "expected": "899999999999999998"
+    }
   ]
 }

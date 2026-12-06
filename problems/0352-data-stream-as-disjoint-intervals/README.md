@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Keep disjoint intervals in an ordered structure; merge with the neighbours on insert | addNum O(log n) (Java TreeMap) / O(n) list shift (Python), getIntervals O(k) | O(k) | [code](java/sorted_intervals.java) · not submitted | [code](python/sorted_intervals.py) · not submitted |
-| 2 | Keep the distinct values sorted; build the intervals on demand | addNum O(log n), getIntervals O(n) | O(n) | [code](java/sorted_values.java) · not submitted | [code](python/sorted_values.py) · not submitted |
+| 2 | Keep the distinct values sorted; build the intervals on demand | addNum O(log n) (Java TreeSet) or O(1) (Python set); getIntervals O(n) (Java) or O(n log n) (Python) | O(n) | [code](java/sorted_values.java) · not submitted | [code](python/sorted_values.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

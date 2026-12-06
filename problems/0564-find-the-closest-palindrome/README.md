@@ -78,6 +78,9 @@ class Solution {
             // mirror the left half; for an odd length the middle digit is not repeated
             String toMirror = len % 2 == 0 ? left : left.substring(0, left.length() - 1);
             sb.append(new StringBuilder(toMirror).reverse());
+            if (sb.length() != len) {
+                continue; // a digit was gained or lost: 10...01 or 99...9 is always closer, and 20 digits would not fit in a long
+            }
             candidates.add(Long.parseLong(sb.toString()));
         }
         long best = -1;

@@ -43,7 +43,7 @@ O(k log m), up to 9 · 10⁸ pops: fine for small `k`, hopeless at the limits. I
 
 ### 2. Merge the m sorted rows with a heap, popping k times
 
-**Complexity.** O(k log m): too slow at the limits (marked slow).
+**Complexity.** O(m + k log m), counting the first heap of m rows: too slow at the limits (marked slow).
 
 **Choose it when** `k` is small.
 

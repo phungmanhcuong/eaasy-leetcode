@@ -35,7 +35,7 @@ the reference that the three-case reasoning is tested against.
 
 ### 1. Find the node with two parents (two candidate edges); union-find without the later candidate decides
 
-**Complexity.** O(n·α(n)) time, O(n) space.
+**Complexity.** O(n log n) time, because the union-find shortens paths but does not join by size; adding union by size would make it O(n·α(n)). O(n) space.
 
 **Choose it when** asked this question.
 

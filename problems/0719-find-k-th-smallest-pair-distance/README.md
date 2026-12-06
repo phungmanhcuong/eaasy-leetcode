@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort; binary search on the distance, counting pairs within it with a sliding window | O(n log n + n log W) | O(1) | [code](java/binary_search_count_pairs.java) · not submitted | [code](python/binary_search_count_pairs.py) · not submitted |
+| 1 | Sort; binary search on the distance, counting pairs within it with a sliding window | O(n log n + n log W) | O(n) for the sorted copy | [code](java/binary_search_count_pairs.java) · not submitted | [code](python/binary_search_count_pairs.py) · not submitted |
 | 2 | Tally every pair's distance in a counting array, then walk to the k-th (kept as a reference; too slow for the judge) | O(n^2 + W) | O(W) | [code](java/count_every_distance.java) · not submitted | [code](python/count_every_distance.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
@@ -49,7 +49,7 @@ exact and simple; the reference for the tests.
 
 ### 1. Sort; binary search on the distance, counting pairs within it with a sliding window
 
-**Complexity.** O(n log n + n log W) time for a value range `W`, O(1) extra space.
+**Complexity.** O(n log n + n log W) time for a value range `W`, O(n) extra space for the sorted copy.
 
 **Choose it when** asked this question.
 

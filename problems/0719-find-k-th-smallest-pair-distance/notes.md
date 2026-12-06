@@ -36,7 +36,7 @@ exact and simple; the reference for the tests.
 
 ### 1. Sort; binary search on the distance, counting pairs within it with a sliding window
 
-**Complexity.** O(n log n + n log W) time for a value range `W`, O(1) extra space.
+**Complexity.** O(n log n + n log W) time for a value range `W`, O(n) extra space for the sorted copy.
 
 **Choose it when** asked this question.
 

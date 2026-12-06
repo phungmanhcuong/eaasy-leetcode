@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Binary search on the value; count the entries <= mid row by row | O(m log(m * n)) | O(1) | [code](java/binary_search_count.java) · not submitted | [code](python/binary_search_count.py) · not submitted |
-| 2 | Merge the m sorted rows with a heap, popping k times (kept as a reference; too slow for the judge) | O(k log m) | O(m) | [code](java/heap_merge_rows.java) · not submitted | [code](python/heap_merge_rows.py) · not submitted |
+| 2 | Merge the m sorted rows with a heap, popping k times (kept as a reference; too slow for the judge) | O(m + k log m) | O(m) | [code](java/heap_merge_rows.java) · not submitted | [code](python/heap_merge_rows.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -102,7 +102,7 @@ class Solution:
 
 ### 2. Merge the m sorted rows with a heap, popping k times
 
-**Complexity.** O(k log m): too slow at the limits (marked slow).
+**Complexity.** O(m + k log m), counting the first heap of m rows: too slow at the limits (marked slow).
 
 **Choose it when** `k` is small.
 
