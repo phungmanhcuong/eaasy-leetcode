@@ -1,0 +1,12 @@
+{
+  "java/simulate_rounds": {
+    "status": "Accepted",
+    "runtime": "13 ms",
+    "date": "2026-12-06"
+  },
+  "python/simulate_rounds": {
+    "status": "Accepted",
+    "runtime": "26 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Each round: find the regions, wall off the one that threatens the most cells, let the others spread | O((m * n)^2) worst case | O(m * n) | [code](java/simulate_rounds.java) · not submitted | [code](python/simulate_rounds.py) · not submitted |
+| 1 | Each round: find the regions, wall off the one that threatens the most cells, let the others spread | O((m * n)^2) worst case | O(m * n) | [code](java/simulate_rounds.java) · ✅ 13 ms | [code](python/simulate_rounds.py) · ✅ 26 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

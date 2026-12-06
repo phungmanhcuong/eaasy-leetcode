@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Two walkers go from the start together; DP over (step, row of walker 1, row of walker 2) | O(n^3) | O(n^2) | [code](java/two_walkers_bottom_up.java) · not submitted | [code](python/two_walkers_bottom_up.py) · not submitted |
-| 2 | The same recurrence top-down from the start | O(n^3) | O(n^3) | [code](java/two_walkers_memo.java) · not submitted | [code](python/two_walkers_memo.py) · not submitted |
+| 1 | Two walkers go from the start together; DP over (step, row of walker 1, row of walker 2) | O(n^3) | O(n^2) | [code](java/two_walkers_bottom_up.java) · ✅ 14 ms | [code](python/two_walkers_bottom_up.py) · ✅ 174 ms |
+| 2 | The same recurrence top-down from the start | O(n^3) | O(n^3) | [code](java/two_walkers_memo.java) · ✅ 14 ms | [code](python/two_walkers_memo.py) · ✅ 390 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

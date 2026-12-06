@@ -1,0 +1,22 @@
+{
+  "java/greedy_prefer_largest_digit": {
+    "status": "Accepted",
+    "runtime": "17 ms",
+    "date": "2026-12-06"
+  },
+  "java/hierholzer_euler_circuit": {
+    "status": "Accepted",
+    "runtime": "18 ms",
+    "date": "2026-12-06"
+  },
+  "python/greedy_prefer_largest_digit": {
+    "status": "Accepted",
+    "runtime": "8 ms",
+    "date": "2026-12-06"
+  },
+  "python/hierholzer_euler_circuit": {
+    "status": "Accepted",
+    "runtime": "20 ms",
+    "date": "2026-12-06"
+  }
+}

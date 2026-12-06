@@ -1,0 +1,12 @@
+{
+  "java/greedy_two_largest": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "python/greedy_two_largest": {
+    "status": "Accepted",
+    "runtime": "8 ms",
+    "date": "2026-12-06"
+  }
+}

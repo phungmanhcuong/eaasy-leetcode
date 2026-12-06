@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For each pair of seats, swap the partner of the first person into the second seat if needed | O(n) | O(n) | [code](java/greedy_fix_left_to_right.java) · not submitted | [code](python/greedy_fix_left_to_right.py) · not submitted |
-| 2 | Union the two couples found on each sofa; the answer is couples minus components | O(n * alpha(n)) | O(n) | [code](java/union_find_couples.java) · not submitted | [code](python/union_find_couples.py) · not submitted |
+| 1 | For each pair of seats, swap the partner of the first person into the second seat if needed | O(n) | O(n) | [code](java/greedy_fix_left_to_right.java) · ✅ 0 ms | [code](python/greedy_fix_left_to_right.py) · ✅ 0 ms |
+| 2 | Union the two couples found on each sofa; the answer is couples minus components | O(n * alpha(n)) | O(n) | [code](java/union_find_couples.java) · ✅ 0 ms | [code](python/union_find_couples.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

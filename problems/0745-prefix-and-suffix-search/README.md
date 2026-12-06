@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Hash map from every (prefix, suffix) pair of every word to the largest index | build O(n * L^3), query O(L) | O(n * L^3) | [code](java/pair_hash_map.java) · not submitted | [code](python/pair_hash_map.py) · not submitted |
-| 2 | Trie of the strings suffix + '{' + word, each node storing the largest index below it | build O(n * L^2), query O(L) | O(n * L^2) | [code](java/wrapped_word_trie.java) · not submitted | [code](python/wrapped_word_trie.py) · not submitted |
+| 1 | Hash map from every (prefix, suffix) pair of every word to the largest index | build O(n * L^3), query O(L) | O(n * L^3) | [code](java/pair_hash_map.java) · ✅ 508 ms | [code](python/pair_hash_map.py) · ✅ 751 ms |
+| 2 | Trie of the strings suffix + '{' + word, each node storing the largest index below it | build O(n * L^2), query O(L) | O(n * L^2) | [code](java/wrapped_word_trie.java) · ✅ 296 ms | [code](python/wrapped_word_trie.py) · ✅ 1122 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

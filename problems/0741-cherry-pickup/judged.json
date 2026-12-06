@@ -1,0 +1,22 @@
+{
+  "java/two_walkers_bottom_up": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_walkers_memo": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_walkers_bottom_up": {
+    "status": "Accepted",
+    "runtime": "174 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_walkers_memo": {
+    "status": "Accepted",
+    "runtime": "390 ms",
+    "date": "2026-12-06"
+  }
+}

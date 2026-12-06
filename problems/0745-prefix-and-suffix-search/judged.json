@@ -1,0 +1,22 @@
+{
+  "java/pair_hash_map": {
+    "status": "Accepted",
+    "runtime": "508 ms",
+    "date": "2026-12-06"
+  },
+  "java/wrapped_word_trie": {
+    "status": "Accepted",
+    "runtime": "296 ms",
+    "date": "2026-12-06"
+  },
+  "python/pair_hash_map": {
+    "status": "Accepted",
+    "runtime": "751 ms",
+    "date": "2026-12-06"
+  },
+  "python/wrapped_word_trie": {
+    "status": "Accepted",
+    "runtime": "1122 ms",
+    "date": "2026-12-06"
+  }
+}

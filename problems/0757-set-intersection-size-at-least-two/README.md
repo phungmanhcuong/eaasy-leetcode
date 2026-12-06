@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort by right end (ties: larger left first); add the largest points of an interval only when it lacks them | O(n log n) | O(1) besides sorting | [code](java/greedy_two_largest.java) · not submitted | [code](python/greedy_two_largest.py) · not submitted |
+| 1 | Sort by right end (ties: larger left first); add the largest points of an interval only when it lacks them | O(n log n) | O(1) besides sorting | [code](java/greedy_two_largest.java) · ✅ 9 ms | [code](python/greedy_two_largest.py) · ✅ 8 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

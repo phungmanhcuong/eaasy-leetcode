@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords | O(k^n * k) | O(k^n) | [code](java/hierholzer_euler_circuit.java) · not submitted | [code](python/hierholzer_euler_circuit.py) · not submitted |
-| 2 | Greedy: append the largest digit that produces an unseen password | O(k^n * k) | O(k^n) | [code](java/greedy_prefer_largest_digit.java) · not submitted | [code](python/greedy_prefer_largest_digit.py) · not submitted |
+| 1 | Eulerian circuit in the graph whose nodes are the (n-1)-digit strings and whose edges are the n-digit passwords | O(k^n * k) | O(k^n) | [code](java/hierholzer_euler_circuit.java) · ✅ 18 ms | [code](python/hierholzer_euler_circuit.py) · ✅ 20 ms |
+| 2 | Greedy: append the largest digit that produces an unseen password | O(k^n * k) | O(k^n) | [code](java/greedy_prefer_largest_digit.java) · ✅ 17 ms | [code](python/greedy_prefer_largest_digit.py) · ✅ 8 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Tokenise, then evaluate recursively with a stack of scopes for let-bindings | O(n * depth) for variable lookups | O(n) | [code](java/recursive_descent_scopes.java) · not submitted | [code](python/recursive_descent_scopes.py) · not submitted |
+| 1 | Tokenise, then evaluate recursively with a stack of scopes for let-bindings | O(n * depth) for variable lookups | O(n) | [code](java/recursive_descent_scopes.java) · ✅ 13 ms | [code](python/recursive_descent_scopes.py) · ✅ 2 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

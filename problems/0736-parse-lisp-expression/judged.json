@@ -1,0 +1,12 @@
+{
+  "java/recursive_descent_scopes": {
+    "status": "Accepted",
+    "runtime": "13 ms",
+    "date": "2026-12-06"
+  },
+  "python/recursive_descent_scopes": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  }
+}
