@@ -1,0 +1,22 @@
+{
+  "java/factorial_digits": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "java/step_k_times": {
+    "status": "Accepted",
+    "runtime": "28 ms",
+    "date": "2026-12-06"
+  },
+  "python/factorial_digits": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/step_k_times": {
+    "status": "Accepted",
+    "runtime": "2565 ms",
+    "date": "2026-12-06"
+  }
+}

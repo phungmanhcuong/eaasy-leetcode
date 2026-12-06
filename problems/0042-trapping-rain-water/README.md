@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Two pointers with running maxima | O(n) | O(1) | [code](java/two_pointers.java) · ✅ 1 ms | [code](python/two_pointers.py) · not submitted |
-| 2 | Highest wall to the left and to the right of each cell | O(n) | O(n) | [code](java/prefix_suffix_max.java) · ✅ 1 ms | [code](python/prefix_suffix_max.py) · not submitted |
+| 1 | Two pointers with running maxima | O(n) | O(1) | [code](java/two_pointers.java) · ✅ 1 ms | [code](python/two_pointers.py) · ✅ 7 ms |
+| 2 | Highest wall to the left and to the right of each cell | O(n) | O(n) | [code](java/prefix_suffix_max.java) · ✅ 1 ms | [code](python/prefix_suffix_max.py) · ✅ 14 ms |
 | 3 | Monotonic stack, fill layer by layer | O(n) | O(n) | [code](java/monotonic_stack.java) · ✅ 3 ms | [code](python/monotonic_stack.py) · ✅ 8 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).

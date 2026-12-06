@@ -45,8 +45,8 @@ would be O(n log n). Space O(n).
 
 Start from `1 2 … n` and step with the routine of problem 31.
 
-**Complexity.** O(k · n) in the worst case, up to about 3·10⁶ steps for n = 9. Marked slow: it is the reference
-version that the direct method is tested against.
+**Complexity.** O(k · n) in the worst case, up to about 3·10⁶ steps for n = 9. It is the reference
+version that the direct method is tested against. LeetCode accepts it, but slowly: 2.6 s in Python, 28 ms in Java.
 
 <!-- code: step_k_times -->
 

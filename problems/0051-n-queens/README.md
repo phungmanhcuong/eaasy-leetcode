@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Row by row with column and diagonal flags | O(n!) | O(n) besides the output | [code](java/backtracking_sets.java) · not submitted | [code](python/backtracking_sets.py) · not submitted |
-| 2 | Row by row with three bitmasks | O(n!) | O(n) besides the output | [code](java/bitmask.java) · not submitted | [code](python/bitmask.py) · not submitted |
+| 1 | Row by row with column and diagonal flags | O(n!) | O(n) besides the output | [code](java/backtracking_sets.java) · ✅ 1 ms | [code](python/backtracking_sets.py) · ✅ 13 ms |
+| 2 | Row by row with three bitmasks | O(n!) | O(n) besides the output | [code](java/bitmask.java) · ✅ 2 ms | [code](python/bitmask.py) · ✅ 3 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

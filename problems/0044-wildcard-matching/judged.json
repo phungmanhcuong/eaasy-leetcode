@@ -1,0 +1,22 @@
+{
+  "java/dp": {
+    "status": "Accepted",
+    "runtime": "24 ms",
+    "date": "2026-12-06"
+  },
+  "java/greedy_last_star": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp": {
+    "status": "Accepted",
+    "runtime": "393 ms",
+    "date": "2026-12-06"
+  },
+  "python/greedy_last_star": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  }
+}

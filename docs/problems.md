@@ -47,17 +47,17 @@
 | 39 | [Combination Sum](../problems/0039-combination-sum/README.md) | Medium | Backtracking over sorted candidates with a start index; Table of combinations per sum (unbounded knapsack) | local tests only |
 | 40 | [Combination Sum II](../problems/0040-combination-sum-ii/README.md) | Medium | Sort, backtrack, skip equal values at the same level; Backtrack over distinct values with their counts | local tests only |
 | 41 | [First Missing Positive](../problems/0041-first-missing-positive/README.md) | Hard | Put each value v at index v - 1; Mark presence with the sign of the cell; Hash set of the values | ✅ |
-| 42 | [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) | Hard | Two pointers with running maxima; Highest wall to the left and to the right of each cell; Monotonic stack, fill layer by layer | partly |
+| 42 | [Trapping Rain Water](../problems/0042-trapping-rain-water/README.md) | Hard | Two pointers with running maxima; Highest wall to the left and to the right of each cell; Monotonic stack, fill layer by layer | ✅ |
 | 43 | [Multiply Strings](../problems/0043-multiply-strings/README.md) | Medium | Collect digit products by position, then carry; School method: one shifted row per digit, added up | local tests only |
-| 44 | [Wildcard Matching](../problems/0044-wildcard-matching/README.md) | Hard | Greedy with a return point at the last star; Table over (text position, pattern position), one row kept | local tests only |
+| 44 | [Wildcard Matching](../problems/0044-wildcard-matching/README.md) | Hard | Greedy with a return point at the last star; Table over (text position, pattern position), one row kept | ✅ |
 | 45 | [Jump Game II](../problems/0045-jump-game-ii/README.md) | Medium | Greedy: jump when the current reach is used up; Fewest jumps to each index | local tests only |
 | 46 | [Permutations](../problems/0046-permutations/README.md) | Medium | Backtracking with a used[] array; Backtracking by swapping in place; Sort, then step with next-permutation | local tests only |
 | 47 | [Permutations II](../problems/0047-permutations-ii/README.md) | Medium | Sort, backtrack, skip a duplicate whose twin is unused; Backtrack over distinct values with remaining counts | local tests only |
 | 48 | [Rotate Image](../problems/0048-rotate-image/README.md) | Medium | Transpose, then reverse each row; Rotate four cells at a time, ring by ring | local tests only |
 | 49 | [Group Anagrams](../problems/0049-group-anagrams/README.md) | Medium | Group by the sorted letters; Group by the letter counts | local tests only |
 | 50 | [Pow(x, n)](../problems/0050-powx-n/README.md) | Medium | Square and multiply, bit by bit; Recursion on n / 2 | local tests only |
-| 51 | [N-Queens](../problems/0051-n-queens/README.md) | Hard | Row by row with column and diagonal flags; Row by row with three bitmasks | local tests only |
-| 52 | [N-Queens II](../problems/0052-n-queens-ii/README.md) | Hard | Count with three bitmasks; Count with column and diagonal flags | local tests only |
+| 51 | [N-Queens](../problems/0051-n-queens/README.md) | Hard | Row by row with column and diagonal flags; Row by row with three bitmasks | ✅ |
+| 52 | [N-Queens II](../problems/0052-n-queens-ii/README.md) | Hard | Count with three bitmasks; Count with column and diagonal flags | ✅ |
 | 53 | [Maximum Subarray](../problems/0053-maximum-subarray/README.md) | Medium | Kadane: best sum ending at each index; Prefix sums: current prefix minus the smallest earlier prefix; Divide and conquer with four values per segment | local tests only |
 | 54 | [Spiral Matrix](../problems/0054-spiral-matrix/README.md) | Medium | Four boundaries that move inwards; Walk with a direction vector and shrinking run lengths | local tests only |
 | 55 | [Jump Game](../problems/0055-jump-game/README.md) | Medium | Greedy: furthest index reachable so far; From the back: move the goal to the last good index | local tests only |
@@ -65,15 +65,15 @@
 | 57 | [Insert Interval](../problems/0057-insert-interval/README.md) | Medium | One pass: before, overlapping, after; Binary search for the overlapped range | local tests only |
 | 58 | [Length of Last Word](../problems/0058-length-of-last-word/README.md) | Easy | Scan from the end: skip spaces, count letters; Split into words | local tests only |
 | 59 | [Spiral Matrix II](../problems/0059-spiral-matrix-ii/README.md) | Medium | Four boundaries that move inwards; Walk and turn right when the next cell is taken | local tests only |
-| 60 | [Permutation Sequence](../problems/0060-permutation-sequence/README.md) | Hard | Pick each position by dividing by a factorial; Apply next-permutation k - 1 times | local tests only |
+| 60 | [Permutation Sequence](../problems/0060-permutation-sequence/README.md) | Hard | Pick each position by dividing by a factorial; Apply next-permutation k - 1 times | ✅ |
 | 61 | [Rotate List](../problems/0061-rotate-list/README.md) | Medium | Close the list into a ring, then cut; Two pointers k apart | local tests only |
 | 62 | [Unique Paths](../problems/0062-unique-paths/README.md) | Medium | Count paths cell by cell, one row kept; Closed form: a binomial coefficient | local tests only |
 | 63 | [Unique Paths II](../problems/0063-unique-paths-ii/README.md) | Medium | Count paths row by row, obstacles count 0; Recursion from the goal with memo | local tests only |
 | 64 | [Minimum Path Sum](../problems/0064-minimum-path-sum/README.md) | Medium | Cheapest cost to each cell, one row kept; Overwrite the grid with the costs | local tests only |
-| 65 | [Valid Number](../problems/0065-valid-number/README.md) | Hard | One scan with three flags; Explicit state machine with a transition table | local tests only |
+| 65 | [Valid Number](../problems/0065-valid-number/README.md) | Hard | One scan with three flags; Explicit state machine with a transition table | ✅ |
 | 66 | [Plus One](../problems/0066-plus-one/README.md) | Easy | From the right: stop at the first digit below 9; General add-a-number with a carry | local tests only |
 | 67 | [Add Binary](../problems/0067-add-binary/README.md) | Medium | Column by column from the right with a carry; Bitwise: XOR adds, AND finds the carries | local tests only |
-| 68 | [Text Justification](../problems/0068-text-justification/README.md) | Hard | Pack words greedily, then distribute the spaces | local tests only |
+| 68 | [Text Justification](../problems/0068-text-justification/README.md) | Hard | Pack words greedily, then distribute the spaces | ✅ |
 | 69 | [Sqrt(x)](../problems/0069-sqrtx/README.md) | Easy | Binary search for the last r with r * r <= x; Newton's iteration on integers | local tests only |
 | 70 | [Climbing Stairs](../problems/0070-climbing-stairs/README.md) | Easy | Bottom-up with two variables; Recursion with memo; Power of a 2 x 2 matrix | local tests only |
 | 71 | [Simplify Path](../problems/0071-simplify-path/README.md) | Medium | Split on slashes, keep the directory names on a stack; Scan by hand and edit the output in place | local tests only |
@@ -81,7 +81,7 @@
 | 73 | [Set Matrix Zeroes](../problems/0073-set-matrix-zeroes/README.md) | Medium | Use the first row and column as marker storage; A flag per row and per column | local tests only |
 | 74 | [Search a 2D Matrix](../problems/0074-search-a-2d-matrix/README.md) | Medium | Binary search on the matrix read as one sorted array; Staircase walk from the top-right corner | local tests only |
 | 75 | [Sort Colors](../problems/0075-sort-colors/README.md) | Medium | One pass, three regions (Dutch national flag); Count, then overwrite | local tests only |
-| 76 | [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) | Hard | Sliding window with a count of letters still missing; The same window over the relevant positions only | local tests only |
+| 76 | [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) | Hard | Sliding window with a count of letters still missing; The same window over the relevant positions only | partly |
 | 77 | [Combinations](../problems/0077-combinations/README.md) | Medium | Backtracking with a start value and a 'enough left' bound; Step from one combination to the next | local tests only |
 | 78 | [Subsets](../problems/0078-subsets/README.md) | Medium | Backtracking: record every node of the search tree; One subset per number from 0 to 2^n - 1; Double the list for each element | local tests only |
 | 79 | [Word Search](../problems/0079-word-search/README.md) | Medium | Depth-first search from every cell, marking the path in the grid; The same search with two cheap pre-checks | local tests only |

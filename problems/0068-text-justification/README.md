@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Pack words greedily, then distribute the spaces | O(total characters) | O(maxWidth) besides the output | [code](java/greedy_lines.java) · not submitted | [code](python/greedy_lines.py) · not submitted |
+| 1 | Pack words greedily, then distribute the spaces | O(total characters) | O(maxWidth) besides the output | [code](java/greedy_lines.java) · ✅ 0 ms | [code](python/greedy_lines.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

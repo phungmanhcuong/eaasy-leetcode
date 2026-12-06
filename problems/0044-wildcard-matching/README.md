@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Greedy with a return point at the last star | O(m * n) worst, O(m + n) typical | O(1) | [code](java/greedy_last_star.java) · not submitted | [code](python/greedy_last_star.py) · not submitted |
-| 2 | Table over (text position, pattern position), one row kept | O(m * n) | O(n) | [code](java/dp.java) · not submitted | [code](python/dp.py) · not submitted |
+| 1 | Greedy with a return point at the last star | O(m * n) worst, O(m + n) typical | O(1) | [code](java/greedy_last_star.java) · ✅ 4 ms | [code](python/greedy_last_star.py) · ✅ 11 ms |
+| 2 | Table over (text position, pattern position), one row kept | O(m * n) | O(n) | [code](java/dp.java) · ✅ 24 ms | [code](python/dp.py) · ✅ 393 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

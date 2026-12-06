@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | One scan with three flags | O(n) | O(1) | [code](java/flags_scan.java) · not submitted | [code](python/flags_scan.py) · not submitted |
-| 2 | Explicit state machine with a transition table | O(n) | O(1) | [code](java/state_machine.java) · not submitted | [code](python/state_machine.py) · not submitted |
+| 1 | One scan with three flags | O(n) | O(1) | [code](java/flags_scan.java) · ✅ 2 ms | [code](python/flags_scan.py) · ✅ 2 ms |
+| 2 | Explicit state machine with a transition table | O(n) | O(1) | [code](java/state_machine.java) · ✅ 2 ms | [code](python/state_machine.py) · ✅ 5 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

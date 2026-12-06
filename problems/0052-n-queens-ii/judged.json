@@ -1,0 +1,22 @@
+{
+  "java/backtracking_sets": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "java/bitmask": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/backtracking_sets": {
+    "status": "Accepted",
+    "runtime": "12 ms",
+    "date": "2026-12-06"
+  },
+  "python/bitmask": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  }
+}

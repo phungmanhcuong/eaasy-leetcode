@@ -39,8 +39,7 @@
       "file": "step_k_times",
       "name": "Apply next-permutation k - 1 times",
       "time": "O(k * n)",
-      "space": "O(n)",
-      "judge": "slow"
+      "space": "O(n)"
     }
   ]
 }

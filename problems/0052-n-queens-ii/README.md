@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count with three bitmasks | O(n!) | O(n) stack | [code](java/bitmask.java) · not submitted | [code](python/bitmask.py) · not submitted |
-| 2 | Count with column and diagonal flags | O(n!) | O(n) | [code](java/backtracking_sets.java) · not submitted | [code](python/backtracking_sets.py) · not submitted |
+| 1 | Count with three bitmasks | O(n!) | O(n) stack | [code](java/bitmask.java) · ✅ 0 ms | [code](python/bitmask.py) · ✅ 2 ms |
+| 2 | Count with column and diagonal flags | O(n!) | O(n) | [code](java/backtracking_sets.java) · ✅ 1 ms | [code](python/backtracking_sets.py) · ✅ 12 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

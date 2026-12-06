@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Pick each position by dividing by a factorial | O(n^2) | O(n) | [code](java/factorial_digits.java) · not submitted | [code](python/factorial_digits.py) · not submitted |
-| 2 | Apply next-permutation k - 1 times (kept as a reference; too slow for the judge) | O(k * n) | O(n) | [code](java/step_k_times.java) · not submitted | [code](python/step_k_times.py) · not submitted |
+| 1 | Pick each position by dividing by a factorial | O(n^2) | O(n) | [code](java/factorial_digits.java) · ✅ 1 ms | [code](python/factorial_digits.py) · ✅ 0 ms |
+| 2 | Apply next-permutation k - 1 times | O(k * n) | O(n) | [code](java/step_k_times.java) · ✅ 28 ms | [code](python/step_k_times.py) · ✅ 2565 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -97,8 +97,8 @@ class Solution:
 
 Start from `1 2 … n` and step with the routine of problem 31.
 
-**Complexity.** O(k · n) in the worst case, up to about 3·10⁶ steps for n = 9. Marked slow: it is the reference
-version that the direct method is tested against.
+**Complexity.** O(k · n) in the worst case, up to about 3·10⁶ steps for n = 9. It is the reference
+version that the direct method is tested against. LeetCode accepts it, but slowly: 2.6 s in Python, 28 ms in Java.
 
 **Java** · [`java/step_k_times.java`](java/step_k_times.java)
 

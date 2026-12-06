@@ -18,5 +18,15 @@
     "status": "Accepted",
     "runtime": "8 ms",
     "date": "2026-12-06"
+  },
+  "python/prefix_suffix_max": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_pointers": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
   }
 }

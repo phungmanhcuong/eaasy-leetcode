@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Sliding window with a count of letters still missing | O(m + n) | O(alphabet) | [code](java/window_counts.java) · not submitted | [code](python/window_counts.py) · not submitted |
-| 2 | The same window over the relevant positions only | O(m + n) | O(m) | [code](java/filtered_window.java) · not submitted | [code](python/filtered_window.py) · not submitted |
+| 2 | The same window over the relevant positions only | O(m + n) | O(m) | [code](java/filtered_window.java) · ✅ 21 ms | [code](python/filtered_window.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

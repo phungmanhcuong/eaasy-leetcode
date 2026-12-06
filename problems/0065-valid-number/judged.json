@@ -1,0 +1,22 @@
+{
+  "java/flags_scan": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "java/state_machine": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/flags_scan": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/state_machine": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  }
+}
