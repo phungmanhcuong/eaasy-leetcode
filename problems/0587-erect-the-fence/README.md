@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Andrew's monotone chain: sort the points, build the lower and the upper hull with a stack | O(n log n) | O(n) | [code](java/monotone_chain.java) · not submitted | [code](python/monotone_chain.py) · not submitted |
+| 1 | Andrew's monotone chain: sort the points, build the lower and the upper hull with a stack | O(n log n) | O(n) | [code](java/monotone_chain.java) · ✅ 9 ms | [code](python/monotone_chain.py) · ✅ 34 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

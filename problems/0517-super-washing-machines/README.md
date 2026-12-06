@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Answer = max over machines of max(|flow across the boundary|, surplus of the machine) | O(n) | O(1) | [code](java/prefix_balance.java) · not submitted | [code](python/prefix_balance.py) · not submitted |
+| 1 | Answer = max over machines of max(|flow across the boundary|, surplus of the machine) | O(n) | O(1) | [code](java/prefix_balance.java) · ✅ 1 ms | [code](python/prefix_balance.py) · ✅ 3 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

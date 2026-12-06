@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Mirror the left half, the half plus one and minus one; add 99…9 and 10…01; pick the closest | O(d) for d digits | O(d) | [code](java/five_candidates.java) · not submitted | [code](python/five_candidates.py) · not submitted |
+| 1 | Mirror the left half, the half plus one and minus one; add 99…9 and 10…01; pick the closest | O(d) for d digits | O(d) | [code](java/five_candidates.java) · ✅ 2 ms | [code](python/five_candidates.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

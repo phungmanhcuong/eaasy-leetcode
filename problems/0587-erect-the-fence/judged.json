@@ -1,0 +1,12 @@
+{
+  "java/monotone_chain": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "python/monotone_chain": {
+    "status": "Accepted",
+    "runtime": "34 ms",
+    "date": "2026-12-06"
+  }
+}

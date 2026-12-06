@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort projects by required capital; a max-heap holds the profits of the affordable ones | O(n log n + k log n) | O(n) | [code](java/sort_and_max_heap.java) · not submitted | [code](python/sort_and_max_heap.py) · not submitted |
-| 2 | k times: scan all projects for the best affordable one (kept as a reference; too slow for the judge) | O(k * n) | O(n) | [code](java/scan_for_best.java) · not submitted | [code](python/scan_for_best.py) · not submitted |
+| 1 | Sort projects by required capital; a max-heap holds the profits of the affordable ones | O(n log n + k log n) | O(n) | [code](java/sort_and_max_heap.java) · ✅ 119 ms | [code](python/sort_and_max_heap.py) · ✅ 247 ms |
+| 2 | k times: scan all projects for the best affordable one (kept as a reference; too slow for the judge) | O(k * n) | O(n) | [code](java/scan_for_best.java) · ❌ Time Limit Exceeded | [code](python/scan_for_best.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

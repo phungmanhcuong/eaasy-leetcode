@@ -1,0 +1,12 @@
+{
+  "java/prefix_balance": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/prefix_balance": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  }
+}

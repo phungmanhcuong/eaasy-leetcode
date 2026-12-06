@@ -1,0 +1,12 @@
+{
+  "java/five_candidates": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/five_candidates": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

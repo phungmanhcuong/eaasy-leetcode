@@ -1,0 +1,12 @@
+{
+  "java/stack_parser": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/stack_parser": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

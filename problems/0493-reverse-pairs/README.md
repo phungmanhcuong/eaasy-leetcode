@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Merge sort; before merging, count with two pointers the pairs across the halves | O(n log n) | O(n) | [code](java/merge_sort.java) · ✅ 39 ms | [code](python/merge_sort.py) · not submitted |
+| 1 | Merge sort; before merging, count with two pointers the pairs across the halves | O(n log n) | O(n) | [code](java/merge_sort.java) · ✅ 39 ms | [code](python/merge_sort.py) · ✅ 473 ms |
 | 2 | Fenwick tree over the compressed values, counting earlier elements greater than twice the current one | O(n log n) | O(n) | [code](java/fenwick_tree.java) · ✅ 68 ms | [code](python/fenwick_tree.py) · ✅ 601 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).

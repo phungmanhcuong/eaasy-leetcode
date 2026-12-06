@@ -1,0 +1,22 @@
+{
+  "java/six_states": {
+    "status": "Accepted",
+    "runtime": "238 ms",
+    "date": "2026-12-06"
+  },
+  "java/split_at_the_absence": {
+    "status": "Accepted",
+    "runtime": "21 ms",
+    "date": "2026-12-06"
+  },
+  "python/six_states": {
+    "status": "Accepted",
+    "runtime": "488 ms",
+    "date": "2026-12-06"
+  },
+  "python/split_at_the_absence": {
+    "status": "Accepted",
+    "runtime": "454 ms",
+    "date": "2026-12-06"
+  }
+}

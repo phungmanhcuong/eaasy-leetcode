@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Memoised recursion on (left, right, k): k equal boxes already attached to the left box | O(n^4) worst case | O(n^3) | [code](java/memo_with_carry.java) · not submitted | [code](python/memo_with_carry.py) · not submitted |
+| 1 | Memoised recursion on (left, right, k): k equal boxes already attached to the left box | O(n^4) worst case | O(n^3) | [code](java/memo_with_carry.java) · ✅ 47 ms | [code](python/memo_with_carry.py) · ✅ 711 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Scan the text, handling CDATA, closing tags and opening tags, with a stack of open tag names | O(n) | O(n) | [code](java/stack_parser.java) · not submitted | [code](python/stack_parser.py) · not submitted |
+| 1 | Scan the text, handling CDATA, closing tags and opening tags, with a stack of open tag names | O(n) | O(n) | [code](java/stack_parser.java) · ✅ 2 ms | [code](python/stack_parser.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

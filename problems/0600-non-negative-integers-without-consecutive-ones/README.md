@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Walk the bits of n from the top; at each 1 bit add the count of valid suffixes (Fibonacci) | O(log n) | O(log n) | [code](java/bits_with_fibonacci.java) · not submitted | [code](python/bits_with_fibonacci.py) · not submitted |
-| 2 | Generate every valid number up to n by appending bits (kept as a reference; too slow for the judge) | O(number of results) | O(log n) | [code](java/generate_valid_numbers.java) · not submitted | [code](python/generate_valid_numbers.py) · not submitted |
+| 1 | Walk the bits of n from the top; at each 1 bit add the count of valid suffixes (Fibonacci) | O(log n) | O(log n) | [code](java/bits_with_fibonacci.java) · ✅ 1 ms | [code](python/bits_with_fibonacci.py) · not submitted |
+| 2 | Generate every valid number up to n by appending bits (kept as a reference; too slow for the judge) | O(number of results) | O(log n) | [code](java/generate_valid_numbers.java) · ❌ Time Limit Exceeded | [code](python/generate_valid_numbers.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

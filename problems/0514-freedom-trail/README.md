@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP layer by layer: cheapest way to have each occurrence of the current key letter at the top | O(k * r^2) worst case | O(r) | [code](java/dp_by_key_letter.java) · not submitted | [code](python/dp_by_key_letter.py) · not submitted |
-| 2 | Recursion on (key index, ring position) with a memo | O(k * r^2) worst case | O(k * r) | [code](java/memo_dfs.java) · not submitted | [code](python/memo_dfs.py) · not submitted |
+| 1 | DP layer by layer: cheapest way to have each occurrence of the current key letter at the top | O(k * r^2) worst case | O(r) | [code](java/dp_by_key_letter.java) · ✅ 13 ms | [code](python/dp_by_key_letter.py) · ✅ 40 ms |
+| 2 | Recursion on (key index, ring position) with a memo | O(k * r^2) worst case | O(k * r) | [code](java/memo_dfs.java) · ✅ 16 ms | [code](python/memo_dfs.py) · ✅ 81 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

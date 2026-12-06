@@ -1,0 +1,24 @@
+{
+  "java/scan_for_best": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 32,
+    "total": 40
+  },
+  "java/sort_and_max_heap": {
+    "status": "Accepted",
+    "runtime": "119 ms",
+    "date": "2026-12-06"
+  },
+  "python/scan_for_best": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 32,
+    "total": 40
+  },
+  "python/sort_and_max_heap": {
+    "status": "Accepted",
+    "runtime": "247 ms",
+    "date": "2026-12-06"
+  }
+}

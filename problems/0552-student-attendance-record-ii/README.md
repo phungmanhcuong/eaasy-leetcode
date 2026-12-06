@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP over days with six states: (absences so far, current run of late days) | O(n) | O(1) | [code](java/six_states.java) · not submitted | [code](python/six_states.py) · not submitted |
-| 2 | Count records without absences; a record with one absence is two such records around the A | O(n) | O(n) | [code](java/split_at_the_absence.java) · not submitted | [code](python/split_at_the_absence.py) · not submitted |
+| 1 | DP over days with six states: (absences so far, current run of late days) | O(n) | O(1) | [code](java/six_states.java) · ✅ 238 ms | [code](python/six_states.py) · ✅ 488 ms |
+| 2 | Count records without absences; a record with one absence is two such records around the A | O(n) | O(n) | [code](java/split_at_the_absence.java) · ✅ 21 ms | [code](python/split_at_the_absence.py) · ✅ 454 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

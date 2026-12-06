@@ -13,5 +13,10 @@
     "status": "Accepted",
     "runtime": "601 ms",
     "date": "2026-12-06"
+  },
+  "python/merge_sort": {
+    "status": "Accepted",
+    "runtime": "473 ms",
+    "date": "2026-12-06"
   }
 }

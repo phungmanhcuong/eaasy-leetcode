@@ -1,0 +1,12 @@
+{
+  "java/memo_with_carry": {
+    "status": "Accepted",
+    "runtime": "47 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_with_carry": {
+    "status": "Accepted",
+    "runtime": "711 ms",
+    "date": "2026-12-06"
+  }
+}
