@@ -39,7 +39,7 @@
     {
       "file": "add_shifted_rows",
       "name": "School method: one shifted row per digit, added up",
-      "time": "O(m * n)",
+      "time": "O(n * (m + n))",
       "space": "O(m + n)"
     }
   ]

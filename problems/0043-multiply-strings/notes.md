@@ -43,7 +43,7 @@ Two nested loops from the low digits; each product is added to cell `i + j + 1` 
 For each digit of the second number, build the row "first number × digit" with trailing zeros, and add the rows
 with string addition (problem 415).
 
-**Complexity.** O(m·n) digit operations as well, with more string building: slower by a constant factor.
+**Complexity.** O(n · (m + n)): each of the n rows is added to a running total about m + n digits long. That is O(m · n) when num2 is the shorter number, but slower when num2 is much longer.
 
 **Choose it when** you want code that mirrors the written method, or already have the string adder.
 

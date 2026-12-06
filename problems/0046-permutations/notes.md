@@ -47,7 +47,7 @@ duplicates needs a per-level set instead of a simple neighbour test.
 
 Start from the sorted arrangement and apply the step of problem 31 until it reports the end.
 
-**Complexity.** The step is O(n) in the worst case and O(1) on average: O(n · n!) with the copies. No recursion.
+**Complexity.** The step is O(n) in the worst case and O(1) on average: O(n · n!) with the copies. No recursion. Extra space is O(n): Python's slice reversal makes a temporary copy, and the first sort needs a little memory too.
 
 **Choose it when** arrangements are wanted one at a time (an iterator), in dictionary order, or when the input
 may have duplicates: this version handles them without any change.

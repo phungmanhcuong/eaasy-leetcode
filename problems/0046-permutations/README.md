@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | 1 | Backtracking with a used[] array | O(n * n!) | O(n) besides the output | [code](java/backtracking_used.java) · not submitted | [code](python/backtracking_used.py) · not submitted |
 | 2 | Backtracking by swapping in place | O(n * n!) | O(n) stack | [code](java/swap_in_place.java) · not submitted | [code](python/swap_in_place.py) · not submitted |
-| 3 | Sort, then step with next-permutation | O(n * n!) | O(1) besides the output | [code](java/next_permutation.java) · not submitted | [code](python/next_permutation.py) · not submitted |
+| 3 | Sort, then step with next-permutation | O(n * n!) | O(n) besides the output | [code](java/next_permutation.java) · not submitted | [code](python/next_permutation.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -168,7 +168,7 @@ class Solution:
 
 Start from the sorted arrangement and apply the step of problem 31 until it reports the end.
 
-**Complexity.** The step is O(n) in the worst case and O(1) on average: O(n · n!) with the copies. No recursion.
+**Complexity.** The step is O(n) in the worst case and O(1) on average: O(n · n!) with the copies. No recursion. Extra space is O(n): Python's slice reversal makes a temporary copy, and the first sort needs a little memory too.
 
 **Choose it when** arrangements are wanted one at a time (an iterator), in dictionary order, or when the input
 may have duplicates: this version handles them without any change.

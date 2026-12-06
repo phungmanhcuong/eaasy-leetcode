@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Collect digit products by position, then carry | O(m * n) | O(m + n) | [code](java/position_products.java) · not submitted | [code](python/position_products.py) · not submitted |
-| 2 | School method: one shifted row per digit, added up | O(m * n) | O(m + n) | [code](java/add_shifted_rows.java) · not submitted | [code](python/add_shifted_rows.py) · not submitted |
+| 2 | School method: one shifted row per digit, added up | O(n * (m + n)) | O(m + n) | [code](java/add_shifted_rows.java) · not submitted | [code](python/add_shifted_rows.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -103,7 +103,7 @@ class Solution:
 For each digit of the second number, build the row "first number × digit" with trailing zeros, and add the rows
 with string addition (problem 415).
 
-**Complexity.** O(m·n) digit operations as well, with more string building: slower by a constant factor.
+**Complexity.** O(n · (m + n)): each of the n rows is added to a running total about m + n digits long. That is O(m · n) when num2 is the shorter number, but slower when num2 is much longer.
 
 **Choose it when** you want code that mirrors the written method, or already have the string adder.
 

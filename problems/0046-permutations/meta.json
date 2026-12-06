@@ -43,7 +43,7 @@
       "file": "next_permutation",
       "name": "Sort, then step with next-permutation",
       "time": "O(n * n!)",
-      "space": "O(1) besides the output"
+      "space": "O(n) besides the output"
     }
   ]
 }
