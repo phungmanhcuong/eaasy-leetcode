@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP over (length, rank of the last element among those used), each row built from prefix sums of the previous one | O(n^2) | O(n) | [code](java/dp_with_prefix_sums.java) · not submitted | [code](python/dp_with_prefix_sums.py) · not submitted |
-| 2 | The same recurrence with explicit sums | O(n^3) | O(n) | [code](java/dp_direct_sums.java) · not submitted | [code](python/dp_direct_sums.py) · not submitted |
+| 1 | DP over (length, rank of the last element among those used), each row built from prefix sums of the previous one | O(n^2) | O(n) | [code](java/dp_with_prefix_sums.java) · ✅ 3 ms | [code](python/dp_with_prefix_sums.py) · ✅ 8 ms |
+| 2 | The same recurrence with explicit sums | O(n^3) | O(n) | [code](java/dp_direct_sums.java) · ✅ 10 ms | [code](python/dp_direct_sums.py) · ✅ 61 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

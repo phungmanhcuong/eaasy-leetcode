@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | k = 1: the smallest rotation; k >= 2: any order is reachable, so sort | O(n^2) for k = 1, O(n log n) otherwise | O(n) | [code](java/rotation_or_sort.java) · not submitted | [code](python/rotation_or_sort.py) · not submitted |
+| 1 | k = 1: the smallest rotation; k >= 2: any order is reachable, so sort | O(n^2) for k = 1, O(n log n) otherwise | O(n) | [code](java/rotation_or_sort.java) · ✅ 3 ms | [code](python/rotation_or_sort.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

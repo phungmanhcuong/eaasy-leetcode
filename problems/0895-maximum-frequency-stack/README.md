@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | A count per value and one stack per frequency level; pop from the highest non-empty level | O(1) per operation | O(n) | [code](java/stack_per_frequency.java) · ✅ 28 ms | [code](python/stack_per_frequency.py) · not submitted |
-| 2 | Max-heap of (frequency at push time, push time, value) | O(log n) per operation | O(n) | [code](java/max_heap_with_timestamps.java) · ✅ 43 ms | [code](python/max_heap_with_timestamps.py) · not submitted |
+| 1 | A count per value and one stack per frequency level; pop from the highest non-empty level | O(1) per operation | O(n) | [code](java/stack_per_frequency.java) · ✅ 28 ms | [code](python/stack_per_frequency.py) · ✅ 154 ms |
+| 2 | Max-heap of (frequency at push time, push time, value) | O(log n) per operation | O(n) | [code](java/max_heap_with_timestamps.java) · ✅ 43 ms | [code](python/max_heap_with_timestamps.py) · ✅ 178 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

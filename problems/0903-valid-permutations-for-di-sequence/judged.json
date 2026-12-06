@@ -1,0 +1,22 @@
+{
+  "java/dp_direct_sums": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_with_prefix_sums": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_direct_sums": {
+    "status": "Accepted",
+    "runtime": "61 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_with_prefix_sums": {
+    "status": "Accepted",
+    "runtime": "8 ms",
+    "date": "2026-12-06"
+  }
+}

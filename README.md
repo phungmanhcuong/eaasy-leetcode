@@ -18,7 +18,7 @@ each approach with the reason it is correct, its cost and when to choose it, and
 problem is one instance of.
 
 <!-- solved -->3169<!-- /solved --> of the <!-- scope -->3,169<!-- /scope --> free algorithm problems are solved so far;
-<!-- judged -->140<!-- /judged --> have every approach accepted by LeetCode in both languages.
+<!-- judged -->148<!-- /judged --> have every approach accepted by LeetCode in both languages.
 [Progress and what is missing](docs/progress.md).
 
 ## Highlights

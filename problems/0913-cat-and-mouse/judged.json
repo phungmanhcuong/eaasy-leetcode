@@ -1,0 +1,12 @@
+{
+  "java/retrograde_bfs": {
+    "status": "Accepted",
+    "runtime": "21 ms",
+    "date": "2026-12-06"
+  },
+  "python/retrograde_bfs": {
+    "status": "Accepted",
+    "runtime": "373 ms",
+    "date": "2026-12-06"
+  }
+}

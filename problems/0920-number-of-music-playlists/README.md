@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP over (songs placed, distinct songs used): the next song is new, or an old one outside the last k | O(goal * n) | O(n) | [code](java/dp_length_and_distinct.java) · not submitted | [code](python/dp_length_and_distinct.py) · not submitted |
-| 2 | The same recurrence top-down | O(goal * n) | O(goal * n) | [code](java/memo_top_down.java) · not submitted | [code](python/memo_top_down.py) · not submitted |
+| 1 | DP over (songs placed, distinct songs used): the next song is new, or an old one outside the last k | O(goal * n) | O(n) | [code](java/dp_length_and_distinct.java) · ✅ 7 ms | [code](python/dp_length_and_distinct.py) · ✅ 18 ms |
+| 2 | The same recurrence top-down | O(goal * n) | O(goal * n) | [code](java/memo_top_down.java) · ✅ 2 ms | [code](python/memo_top_down.py) · ✅ 13 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

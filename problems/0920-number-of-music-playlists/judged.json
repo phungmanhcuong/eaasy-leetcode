@@ -1,0 +1,22 @@
+{
+  "java/dp_length_and_distinct": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_top_down": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_length_and_distinct": {
+    "status": "Accepted",
+    "runtime": "18 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_top_down": {
+    "status": "Accepted",
+    "runtime": "13 ms",
+    "date": "2026-12-06"
+  }
+}

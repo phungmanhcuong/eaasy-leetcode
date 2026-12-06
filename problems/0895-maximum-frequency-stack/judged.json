@@ -8,5 +8,15 @@
     "status": "Accepted",
     "runtime": "28 ms",
     "date": "2026-12-06"
+  },
+  "python/max_heap_with_timestamps": {
+    "status": "Accepted",
+    "runtime": "178 ms",
+    "date": "2026-12-06"
+  },
+  "python/stack_per_frequency": {
+    "status": "Accepted",
+    "runtime": "154 ms",
+    "date": "2026-12-06"
   }
 }

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Generate every palindrome up to the square root of the range and test whether its square is a palindrome | O(10^(d/4) * d) for d-digit bounds: about 10^5 roots | O(d) | [code](java/palindromic_roots.java) · not submitted | [code](python/palindromic_roots.py) · not submitted |
+| 1 | Generate every palindrome up to the square root of the range and test whether its square is a palindrome | O(10^(d/4) * d) for d-digit bounds: about 10^5 roots | O(d) | [code](java/palindromic_roots.java) · ✅ 1553 ms | [code](python/palindromic_roots.py) · ✅ 2531 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

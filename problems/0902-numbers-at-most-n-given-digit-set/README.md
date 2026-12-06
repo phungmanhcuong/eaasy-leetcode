@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count the shorter numbers by powers; for the same length walk n's digits, counting smaller choices while the prefix stays equal | O(len(n) * |digits|) | O(len(n)) | [code](java/count_by_prefix.java) · not submitted | [code](python/count_by_prefix.py) · not submitted |
-| 2 | DP from the last digit: ways to fill the suffix so that it does not exceed n's suffix | O(len(n) * |digits|) | O(len(n)) | [code](java/digit_dp_from_the_right.java) · not submitted | [code](python/digit_dp_from_the_right.py) · not submitted |
+| 1 | Count the shorter numbers by powers; for the same length walk n's digits, counting smaller choices while the prefix stays equal | O(len(n) * |digits|) | O(len(n)) | [code](java/count_by_prefix.java) · ✅ 0 ms | [code](python/count_by_prefix.py) · ✅ 0 ms |
+| 2 | DP from the last digit: ways to fill the suffix so that it does not exceed n's suffix | O(len(n) * |digits|) | O(len(n)) | [code](java/digit_dp_from_the_right.java) · ✅ 0 ms | [code](python/digit_dp_from_the_right.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

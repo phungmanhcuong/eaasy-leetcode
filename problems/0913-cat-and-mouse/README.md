@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Colour the terminal states and propagate backwards: a state wins if some move reaches a win, loses if all moves reach losses; the rest are draws | O(n^3) | O(n^2) | [code](java/retrograde_bfs.java) · not submitted | [code](python/retrograde_bfs.py) · not submitted |
+| 1 | Colour the terminal states and propagate backwards: a state wins if some move reaches a win, loses if all moves reach losses; the rest are draws | O(n^3) | O(n^2) | [code](java/retrograde_bfs.java) · ✅ 21 ms | [code](python/retrograde_bfs.py) · ✅ 373 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

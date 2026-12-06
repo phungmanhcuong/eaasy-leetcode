@@ -1,0 +1,12 @@
+{
+  "java/palindromic_roots": {
+    "status": "Accepted",
+    "runtime": "1553 ms",
+    "date": "2026-12-06"
+  },
+  "python/palindromic_roots": {
+    "status": "Accepted",
+    "runtime": "2531 ms",
+    "date": "2026-12-06"
+  }
+}
