@@ -35,7 +35,7 @@
     {
       "file": "newton",
       "name": "Newton's iteration on integers",
-      "time": "O(log log x) steps in practice",
+      "time": "O(log x)",
       "space": "O(1)"
     }
   ]

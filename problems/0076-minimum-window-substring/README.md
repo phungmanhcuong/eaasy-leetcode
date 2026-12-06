@@ -62,7 +62,8 @@ letter relevant?" test.
 class Solution {
     public String minWindow(String s, String t) {
         int[] need = new int[128]; // need[c] > 0: the window still lacks that many copies of c
-        for (char c : t.toCharArray()) {
+        for (int k = 0; k < t.length(); k++) {
+            char c = t.charAt(k); // read t without copying it
             need[c]++;
         }
         int missing = t.length(); // total number of letters still lacking
@@ -129,7 +130,8 @@ count is reached".
 class Solution {
     public String minWindow(String s, String t) {
         Map<Character, Integer> need = new HashMap<>();
-        for (char c : t.toCharArray()) {
+        for (int k = 0; k < t.length(); k++) {
+            char c = t.charAt(k); // read t without copying it
             need.merge(c, 1, Integer::sum);
         }
         // only positions whose letter occurs in t can be the ends of a best window

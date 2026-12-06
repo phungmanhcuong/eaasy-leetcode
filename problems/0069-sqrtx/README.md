@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Binary search for the last r with r * r <= x | O(log x) | O(1) | [code](java/binary_search.java) · not submitted | [code](python/binary_search.py) · not submitted |
-| 2 | Newton's iteration on integers | O(log log x) steps in practice | O(1) | [code](java/newton.java) · not submitted | [code](python/newton.py) · not submitted |
+| 2 | Newton's iteration on integers | O(log x) | O(1) | [code](java/newton.java) · not submitted | [code](python/newton.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
