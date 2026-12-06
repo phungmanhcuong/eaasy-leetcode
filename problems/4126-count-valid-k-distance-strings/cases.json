@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "name": "example 1",
+      "args": [
+        3,
+        1
+      ],
+      "expected": 16250
+    },
+    {
+      "name": "example 2",
+      "args": [
+        3,
+        2
+      ],
+      "expected": 16900
+    },
+    {
+      "name": "k just below n",
+      "args": [
+        5,
+        4
+      ],
+      "expected": 11424400
+    },
+    {
+      "name": "large",
+      "args": [
+        100000,
+        7
+      ],
+      "expected": 796946482
+    }
+  ]
+}

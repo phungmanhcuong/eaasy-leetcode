@@ -1,0 +1,31 @@
+{
+  "id": 4123,
+  "slug": "minimum-cost-to-delete-array",
+  "title": "Minimum Cost to Delete Array",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "observation",
+    "greedy-pairs"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "pay_for_endpoints",
+      "name": "Only the two ends of each deleted block cost anything, the first and last numbers must be ends of some block, and any even number of other numbers can be ends too (delete inner blocks first); so pay the first and last numbers, then add the smallest middle numbers in pairs while a pair still lowers the total",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

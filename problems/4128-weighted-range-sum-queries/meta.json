@@ -1,0 +1,34 @@
+{
+  "id": 4128,
+  "slug": "weighted-range-sum-queries",
+  "title": "Weighted Range Sum Queries",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "fenwick-two-sums"
+  ],
+  "signature": {
+    "name": "rangeWeightedSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[][]",
+        "name": "queries"
+      }
+    ],
+    "return": {
+      "type": "list<long>"
+    }
+  },
+  "approaches": [
+    {
+      "file": "two_fenwick_trees",
+      "name": "The weighted sum over [l, r] equals sum(j * nums[j]) - (l - 1) * sum(nums[j]) using global positions j; keep both sums in Fenwick trees so updates and queries are O(log n)",
+      "time": "O((n + q) log n)",
+      "space": "O(n)"
+    }
+  ]
+}

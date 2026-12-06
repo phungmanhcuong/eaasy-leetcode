@@ -1,0 +1,34 @@
+{
+  "id": 4126,
+  "slug": "count-valid-k-distance-strings",
+  "title": "Count Valid K-Distance Strings",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "independent-chains"
+  ],
+  "signature": {
+    "name": "countValidStrings",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "chains_by_remainder",
+      "name": "The rule only links positions with the same remainder mod k, so the string splits into k separate chains; a chain of length L has 26 * 25^(L - 1) choices, and the chains have length n / k rounded up or down; multiply with fast powers",
+      "time": "O(log n)",
+      "space": "O(1)"
+    }
+  ]
+}

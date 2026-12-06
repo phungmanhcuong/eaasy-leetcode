@@ -1,0 +1,43 @@
+{
+  "id": 4127,
+  "slug": "maximum-billboard-revenue",
+  "title": "Maximum Billboard Revenue",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "interval-dp",
+    "binary-search"
+  ],
+  "signature": {
+    "name": "maxRevenue",
+    "params": [
+      {
+        "name": "positions",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "revenue"
+      },
+      {
+        "type": "integer",
+        "name": "gap"
+      },
+      {
+        "type": "integer",
+        "name": "boost"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_left_and_right",
+      "name": "Without a digital board this is the usual 'pick cities at least gap apart' DP; with a digital board at city d, the other boards must be at least 2 * gap away, so the best left part (cities up to pos[d] - 2 * gap) and the best right part (cities from pos[d] + 2 * gap) are independent; prefix and suffix DPs plus binary search give both",
+      "time": "O(n log n)",
+      "space": "O(n)"
+    }
+  ]
+}

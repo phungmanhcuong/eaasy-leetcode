@@ -1,0 +1,30 @@
+{
+  "id": 4121,
+  "slug": "minimum-cost-to-make-all-array-elements-equal",
+  "title": "Minimum Cost to Make All Array Elements Equal",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "runs-and-cost-formula"
+  ],
+  "signature": {
+    "name": "minCost",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "best_run_to_spread",
+      "name": "The final value must come from a run of equal numbers; spreading it costs (its value) times (number of positions to the left, if any are there) plus the same for the right, using the run's ends as the operation points; try every maximal run that can act (its ends must be inside the array, not at index 0 or n - 1)",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

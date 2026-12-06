@@ -1,0 +1,38 @@
+{
+  "id": 4122,
+  "slug": "earliest-signal-activation-times",
+  "title": "Earliest Signal Activation Times",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "event-driven-dijkstra"
+  ],
+  "signature": {
+    "name": "earliestActivationTimes",
+    "params": [
+      {
+        "name": "n",
+        "type": "integer"
+      },
+      {
+        "type": "integer[][]",
+        "name": "edges"
+      },
+      {
+        "type": "integer[]",
+        "name": "requiredSignals"
+      }
+    ],
+    "return": {
+      "type": "long[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "events_in_time_order",
+      "name": "Handle signal arrivals in time order with a min-heap; each arrival adds one to its node's count, and the node switches on when the count reaches its requirement, which sends new signals along its edges",
+      "time": "O((n + m) log m)",
+      "space": "O(n + m)"
+    }
+  ]
+}

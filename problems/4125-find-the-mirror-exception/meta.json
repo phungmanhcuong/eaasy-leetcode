@@ -1,0 +1,30 @@
+{
+  "id": 4125,
+  "slug": "find-the-mirror-exception",
+  "title": "Find the Mirror Exception",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "set-lookup"
+  ],
+  "signature": {
+    "name": "findMirrorException",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "reverse_and_look_up",
+      "name": "Put all numbers in a set; return the first number whose digit-reversal is not in the set",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

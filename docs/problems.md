@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3162 problems solved.
+3169 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3168,3 +3168,10 @@
 | 4118 | [Minimum Operations to Make Mountain Array I](../problems/4118-minimum-operations-to-make-mountain-array-i/README.md) | Medium | up[i][v] = cheapest way to make nums[0..i] strictly rising and positive, ending with value v; down[i][v] the same for nums[i..] strictly falling; both use a running minimum over smaller values; the answer is the best peak i in the middle and value v of up + down - (the peak counted twice) | local tests only |
 | 4119 | [Minimum Set Bits in a Valid Integer](../problems/4119-minimum-set-bits-in-a-valid-integer/README.md) | Hard | Compute every window's AND with bit counts; y must share a bit with each of them, so if any is 0 the answer is -1; otherwise mark which bit sets contain some window's AND entirely (a sum over subsets) and find the smallest set of bits whose complement contains none | local tests only |
 | 4120 | [Count Dominant Elements](../problems/4120-count-dominant-elements/README.md) | Easy | Compare each number with the average of the neighbours it has (one or two), using whole numbers: 2 * x >= left + right when there are two | local tests only |
+| 4121 | [Minimum Cost to Make All Array Elements Equal](../problems/4121-minimum-cost-to-make-all-array-elements-equal/README.md) | Medium | The final value must come from a run of equal numbers; spreading it costs (its value) times (number of positions to the left, if any are there) plus the same for the right, using the run's ends as the operation points; try every maximal run that can act (its ends must be inside the array, not at index 0 or n - 1) | local tests only |
+| 4122 | [Earliest Signal Activation Times](../problems/4122-earliest-signal-activation-times/README.md) | Medium | Handle signal arrivals in time order with a min-heap; each arrival adds one to its node's count, and the node switches on when the count reaches its requirement, which sends new signals along its edges | local tests only |
+| 4123 | [Minimum Cost to Delete Array](../problems/4123-minimum-cost-to-delete-array/README.md) | Hard | Only the two ends of each deleted block cost anything, the first and last numbers must be ends of some block, and any even number of other numbers can be ends too (delete inner blocks first); so pay the first and last numbers, then add the smallest middle numbers in pairs while a pair still lowers the total | local tests only |
+| 4125 | [Find the Mirror Exception](../problems/4125-find-the-mirror-exception/README.md) | Easy | Put all numbers in a set; return the first number whose digit-reversal is not in the set | local tests only |
+| 4126 | [Count Valid K-Distance Strings](../problems/4126-count-valid-k-distance-strings/README.md) | Medium | The rule only links positions with the same remainder mod k, so the string splits into k separate chains; a chain of length L has 26 * 25^(L - 1) choices, and the chains have length n / k rounded up or down; multiply with fast powers | local tests only |
+| 4127 | [Maximum Billboard Revenue](../problems/4127-maximum-billboard-revenue/README.md) | Medium | Without a digital board this is the usual 'pick cities at least gap apart' DP; with a digital board at city d, the other boards must be at least 2 * gap away, so the best left part (cities up to pos[d] - 2 * gap) and the best right part (cities from pos[d] + 2 * gap) are independent; prefix and suffix DPs plus binary search give both | local tests only |
+| 4128 | [Weighted Range Sum Queries](../problems/4128-weighted-range-sum-queries/README.md) | Hard | The weighted sum over [l, r] equals sum(j * nums[j]) - (l - 1) * sum(nums[j]) using global positions j; keep both sums in Fenwick trees so updates and queries are O(log n) | local tests only |
