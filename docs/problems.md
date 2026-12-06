@@ -2,7 +2,7 @@
 
 # Problems by number
 
-3154 problems solved.
+3162 problems solved.
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
@@ -3160,3 +3160,11 @@
 | 4108 | [Minimum Cost to Make Red Nodes Connected](../problems/4108-minimum-cost-to-make-red-nodes-connected/README.md) | Medium | Turning every red node blue costs the sum of their subtree sizes; keeping a connected set S red changes that by +size for each blue node in S and -size for each red node in S; find the connected set with the smallest change using the classic tree DP (a node plus every child part that helps) | local tests only |
 | 4109 | [Count Valid Suffix Sorts II](../problems/4109-count-valid-suffix-sorts-ii/README.md) | Hard | For a window of target to work, nums and the window must hold the same numbers (sliding counts), the window's part from i must be non-increasing (i at or after the start of its last non-increasing run), and nums must match the window before i (i at most their common prefix length, from the Z-function); count the i in that range | local tests only |
 | 4111 | [Count Consistent Subarrays I](../problems/4111-count-consistent-subarrays-i/README.md) | Easy | From each start, grow the subarray keeping its running AND and minimum, and count it when they are equal | local tests only |
+| 4112 | [Maximize Score After Zeroing Subtrees](../problems/4112-maximize-score-after-zeroing-subtrees/README.md) | Medium | The order of the operations does not matter, so each node just picks which child subtree to wipe; best[v] = score[v] + the children's best values, minus the smallest of them if that helps (op 0) or always (op 1) | local tests only |
+| 4113 | [Game of Divisible Sums](../problems/4113-game-of-divisible-sums/README.md) | Medium | diff[i] = (mover's score - other's score) for the rest of the array from i; taking 1 or 2 elements adds their sum, then the rest counts for the mover again if the sum is not a multiple of 3, or against them if it is | local tests only |
+| 4114 | [Count Consistent Subarrays II](../problems/4114-count-consistent-subarrays-ii/README.md) | Hard | AND equals the minimum m exactly when every element contains all of m's bits; give each subarray to its leftmost minimum i; it may stretch left to the previous smaller-or-equal value and right to the next smaller value, and both ways only while the elements keep all of m's bits (per-bit last and next missing positions) | local tests only |
+| 4116 | [Assign Umbrella on Rainy Days](../problems/4116-assign-umbrella-on-rainy-days/README.md) | Easy | Go day by day: work out who needs the umbrella, give it by the rules, and update the counts | local tests only |
+| 4117 | [Minimum Range After Sum Operations](../problems/4117-minimum-range-after-sum-operations/README.md) | Medium | After any move the three numbers look like p, q, p + q, and every further move keeps the range at least q; so the best is either no move, or a single move, which leaves a range equal to the larger of the two numbers kept | local tests only |
+| 4118 | [Minimum Operations to Make Mountain Array I](../problems/4118-minimum-operations-to-make-mountain-array-i/README.md) | Medium | up[i][v] = cheapest way to make nums[0..i] strictly rising and positive, ending with value v; down[i][v] the same for nums[i..] strictly falling; both use a running minimum over smaller values; the answer is the best peak i in the middle and value v of up + down - (the peak counted twice) | local tests only |
+| 4119 | [Minimum Set Bits in a Valid Integer](../problems/4119-minimum-set-bits-in-a-valid-integer/README.md) | Hard | Compute every window's AND with bit counts; y must share a bit with each of them, so if any is 0 the answer is -1; otherwise mark which bit sets contain some window's AND entirely (a sum over subsets) and find the smallest set of bits whose complement contains none | local tests only |
+| 4120 | [Count Dominant Elements](../problems/4120-count-dominant-elements/README.md) | Easy | Compare each number with the average of the neighbours it has (one or two), using whole numbers: 2 * x >= left + right when there are two | local tests only |

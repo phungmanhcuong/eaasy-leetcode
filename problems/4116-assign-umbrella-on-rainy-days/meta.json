@@ -1,0 +1,30 @@
+{
+  "id": 4116,
+  "slug": "assign-umbrella-on-rainy-days",
+  "title": "Assign Umbrella on Rainy Days",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "simulation"
+  ],
+  "signature": {
+    "name": "assignUmbrella",
+    "params": [
+      {
+        "name": "rain",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "string[]"
+    }
+  },
+  "approaches": [
+    {
+      "file": "follow_the_rules",
+      "name": "Go day by day: work out who needs the umbrella, give it by the rules, and update the counts",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

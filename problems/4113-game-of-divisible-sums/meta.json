@@ -1,0 +1,30 @@
+{
+  "id": 4113,
+  "slug": "game-of-divisible-sums",
+  "title": "Game of Divisible Sums",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "game-dp-from-the-end"
+  ],
+  "signature": {
+    "name": "maxDifference",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "score_difference_dp",
+      "name": "diff[i] = (mover's score - other's score) for the rest of the array from i; taking 1 or 2 elements adds their sum, then the rest counts for the mover again if the sum is not a multiple of 3, or against them if it is",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

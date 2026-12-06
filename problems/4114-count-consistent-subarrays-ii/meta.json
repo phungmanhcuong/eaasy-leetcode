@@ -1,0 +1,31 @@
+{
+  "id": 4114,
+  "slug": "count-consistent-subarrays-ii",
+  "title": "Count Consistent Subarrays II",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "count-by-owner",
+    "per-bit-last-positions"
+  ],
+  "signature": {
+    "name": "countConsistent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "long"
+    }
+  },
+  "approaches": [
+    {
+      "file": "min_owner_with_submask",
+      "name": "AND equals the minimum m exactly when every element contains all of m's bits; give each subarray to its leftmost minimum i; it may stretch left to the previous smaller-or-equal value and right to the next smaller value, and both ways only while the elements keep all of m's bits (per-bit last and next missing positions)",
+      "time": "O(n * 20)",
+      "space": "O(n)"
+    }
+  ]
+}

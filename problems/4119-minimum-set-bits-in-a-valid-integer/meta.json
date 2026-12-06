@@ -1,0 +1,35 @@
+{
+  "id": 4119,
+  "slug": "minimum-set-bits-in-a-valid-integer",
+  "title": "Minimum Set Bits in a Valid Integer",
+  "difficulty": "Hard",
+  "topics": [],
+  "patterns": [
+    "sliding-window-and",
+    "subset-sum-over-masks"
+  ],
+  "signature": {
+    "name": "minSetBits",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer",
+        "name": "k"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "hit_every_window",
+      "name": "Compute every window's AND with bit counts; y must share a bit with each of them, so if any is 0 the answer is -1; otherwise mark which bit sets contain some window's AND entirely (a sum over subsets) and find the smallest set of bits whose complement contains none",
+      "time": "O(17 n + 17 * 2^17)",
+      "space": "O(2^17)"
+    }
+  ]
+}

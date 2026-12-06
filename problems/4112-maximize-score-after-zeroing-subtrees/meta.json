@@ -1,0 +1,39 @@
+{
+  "id": 4112,
+  "slug": "maximize-score-after-zeroing-subtrees",
+  "title": "Maximize Score After Zeroing Subtrees",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "tree-dp"
+  ],
+  "signature": {
+    "name": "maxScore",
+    "params": [
+      {
+        "name": "parent",
+        "type": "integer[]"
+      },
+      {
+        "type": "integer[]",
+        "name": "op"
+      },
+      {
+        "type": "integer[]",
+        "name": "score"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    },
+    "manual": false
+  },
+  "approaches": [
+    {
+      "file": "cut_the_worst_child",
+      "name": "The order of the operations does not matter, so each node just picks which child subtree to wipe; best[v] = score[v] + the children's best values, minus the smallest of them if that helps (op 0) or always (op 1)",
+      "time": "O(n)",
+      "space": "O(n)"
+    }
+  ]
+}

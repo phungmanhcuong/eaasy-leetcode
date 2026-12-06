@@ -1,0 +1,38 @@
+{
+  "id": 4117,
+  "slug": "minimum-range-after-sum-operations",
+  "title": "Minimum Range After Sum Operations",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "observation"
+  ],
+  "signature": {
+    "name": "minRange",
+    "params": [
+      {
+        "name": "a",
+        "type": "integer"
+      },
+      {
+        "type": "integer",
+        "name": "b"
+      },
+      {
+        "type": "integer",
+        "name": "c"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "one_move_at_most",
+      "name": "After any move the three numbers look like p, q, p + q, and every further move keeps the range at least q; so the best is either no move, or a single move, which leaves a range equal to the larger of the two numbers kept",
+      "time": "O(1)",
+      "space": "O(1)"
+    }
+  ]
+}

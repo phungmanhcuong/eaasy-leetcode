@@ -1,0 +1,30 @@
+{
+  "id": 4120,
+  "slug": "count-dominant-elements",
+  "title": "Count Dominant Elements",
+  "difficulty": "Easy",
+  "topics": [],
+  "patterns": [
+    "one-pass"
+  ],
+  "signature": {
+    "name": "countDominantElements",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "compare_with_neighbours",
+      "name": "Compare each number with the average of the neighbours it has (one or two), using whole numbers: 2 * x >= left + right when there are two",
+      "time": "O(n)",
+      "space": "O(1)"
+    }
+  ]
+}

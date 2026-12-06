@@ -1,0 +1,30 @@
+{
+  "id": 4118,
+  "slug": "minimum-operations-to-make-mountain-array-i",
+  "title": "Minimum Operations to Make Mountain Array I",
+  "difficulty": "Medium",
+  "topics": [],
+  "patterns": [
+    "dp-with-prefix-min"
+  ],
+  "signature": {
+    "name": "minOperations",
+    "params": [
+      {
+        "name": "nums",
+        "type": "integer[]"
+      }
+    ],
+    "return": {
+      "type": "integer"
+    }
+  },
+  "approaches": [
+    {
+      "file": "up_and_down_dp",
+      "name": "up[i][v] = cheapest way to make nums[0..i] strictly rising and positive, ending with value v; down[i][v] the same for nums[i..] strictly falling; both use a running minimum over smaller values; the answer is the best peak i in the middle and value v of up + down - (the peak counted twice)",
+      "time": "O(n * V)",
+      "space": "O(n * V)"
+    }
+  ]
+}
