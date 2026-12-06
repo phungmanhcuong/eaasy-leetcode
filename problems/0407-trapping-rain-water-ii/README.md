@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Min-heap of the boundary: always process the lowest wall and flood inwards | O(m * n * log(m * n)) | O(m * n) | [code](java/heap_from_border.java) · ✅ 22 ms | [code](python/heap_from_border.py) · ✅ 108 ms |
-| 2 | Repeat until stable: level = max(height, lowest neighbouring level) (kept as a reference; too slow for the judge) | O((m * n)^2) worst case | O(m * n) | [code](java/relaxation.java) · ✅ 46 ms | [code](python/relaxation.py) · ✅ 1095 ms |
+| 2 | Repeat until stable: level = max(height, lowest neighbouring level) | O((m * n)^2) worst case | O(m * n) | [code](java/relaxation.java) · ✅ 46 ms | [code](python/relaxation.py) · ✅ 1095 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -129,8 +129,10 @@ class Solution:
 
 ### 2. Repeat until stable: level = max(height, lowest neighbouring level)
 
-**Complexity.** Each sweep is O(mn); the number of sweeps can be O(mn) (marked slow). It is the reference for
+**Complexity.** Each sweep is O(mn); the number of sweeps can be O(mn). It is the reference for
 the tests and states the definition directly.
+
+**On LeetCode.** Accepted in both languages: 46 ms in Java, 1095 ms in Python.
 
 **Java** · [`java/relaxation.java`](java/relaxation.java)
 

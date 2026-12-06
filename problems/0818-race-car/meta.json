@@ -36,8 +36,7 @@
       "file": "bfs_position_speed",
       "name": "Breadth-first search over (position, speed) states within a bounded range",
       "time": "O(T log T) states",
-      "space": "O(T log T)",
-      "judge": "slow"
+      "space": "O(T log T)"
     }
   ]
 }

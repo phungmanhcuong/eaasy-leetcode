@@ -47,8 +47,7 @@
       "file": "brute_force",
       "name": "Try each prefix length from the longest",
       "time": "O(n^2)",
-      "space": "O(n)",
-      "judge": "slow"
+      "space": "O(n)"
     }
   ]
 }

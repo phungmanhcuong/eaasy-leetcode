@@ -37,8 +37,7 @@
       "file": "relaxation",
       "name": "Repeat until stable: level = max(height, lowest neighbouring level)",
       "time": "O((m * n)^2) worst case",
-      "space": "O(m * n)",
-      "judge": "slow"
+      "space": "O(m * n)"
     }
   ]
 }

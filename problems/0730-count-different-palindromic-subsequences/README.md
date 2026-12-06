@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | Interval DP: inclusion-exclusion when the ends differ; when they are equal, double the inside and correct for inner copies of the letter | O(n^2) | O(n^2) | [code](java/interval_dp_equal_ends.java) · ✅ 25 ms | [code](python/interval_dp_equal_ends.py) · ✅ 620 ms |
-| 2 | For each letter take its outermost occurrences in the interval as the outer pair and recurse inside (kept as a reference; too slow for the judge) | O(4 * n^2) | O(n^2) | [code](java/per_letter_outermost_pair.java) · ✅ 22 ms | [code](python/per_letter_outermost_pair.py) · ✅ 530 ms |
+| 2 | For each letter take its outermost occurrences in the interval as the outer pair and recurse inside | O(4 * n^2) | O(n^2) | [code](java/per_letter_outermost_pair.java) · ✅ 22 ms | [code](python/per_letter_outermost_pair.py) · ✅ 530 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -156,9 +156,11 @@ class Solution:
 ### 2. For each letter take its outermost occurrences in the interval as the outer pair and recurse inside
 
 **Complexity.** O(4·n²) time, O(n²) space plus the occurrence tables; the recursion is slow in Python at the
-largest size (marked slow).
+largest size.
 
 **Choose it when** you want the version whose correctness is easiest to argue.
+
+**On LeetCode.** Accepted in both languages: 22 ms in Java, 530 ms in Python.
 
 **Java** · [`java/per_letter_outermost_pair.java`](java/per_letter_outermost_pair.java)
 

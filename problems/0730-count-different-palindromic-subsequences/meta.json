@@ -36,8 +36,7 @@
       "file": "per_letter_outermost_pair",
       "name": "For each letter take its outermost occurrences in the interval as the outer pair and recurse inside",
       "time": "O(4 * n^2)",
-      "space": "O(n^2)",
-      "judge": "slow"
+      "space": "O(n^2)"
     }
   ]
 }

@@ -58,9 +58,11 @@ is the one-dimensional relative of the table above.
 ### 2. For each letter take its outermost occurrences in the interval as the outer pair and recurse inside
 
 **Complexity.** O(4·n²) time, O(n²) space plus the occurrence tables; the recursion is slow in Python at the
-largest size (marked slow).
+largest size.
 
 **Choose it when** you want the version whose correctness is easiest to argue.
+
+**On LeetCode.** Accepted in both languages: 22 ms in Java, 530 ms in Python.
 
 <!-- code: per_letter_outermost_pair -->
 

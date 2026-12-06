@@ -7,7 +7,7 @@
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
 | 1 | DP over positions: drive past the target and come back, or stop short, reverse a little, and continue | O(T log T) | O(T) | [code](java/dp_by_position.java) · ✅ 6 ms | [code](python/dp_by_position.py) · ✅ 58 ms |
-| 2 | Breadth-first search over (position, speed) states within a bounded range (kept as a reference; too slow for the judge) | O(T log T) states | O(T log T) | [code](java/bfs_position_speed.java) · ✅ 245 ms | [code](python/bfs_position_speed.py) · ✅ 307 ms |
+| 2 | Breadth-first search over (position, speed) states within a bounded range | O(T log T) states | O(T log T) | [code](java/bfs_position_speed.java) · ✅ 245 ms | [code](python/bfs_position_speed.py) · ✅ 307 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -109,9 +109,11 @@ class Solution:
 
 ### 2. Breadth-first search over (position, speed) states within a bounded range
 
-**Complexity.** O(T log T) states (marked slow for the largest input in Python).
+**Complexity.** O(T log T) states. It was marked slow for the largest input in Python, but LeetCode accepts it.
 
 **Choose it when** the model is to be trusted before the insight; it validates the DP.
+
+**On LeetCode.** Accepted in both languages: 245 ms in Java, 307 ms in Python.
 
 **Java** · [`java/bfs_position_speed.java`](java/bfs_position_speed.java)
 
