@@ -6,16 +6,16 @@
 
 | # | Problem | Difficulty | Approaches | Judged |
 |---|---|---|---|---|
-| 1 | [Two Sum](../problems/0001-two-sum/README.md) | Easy | Hash map, one pass; Sort, then two pointers; Brute force, every pair | local tests only |
+| 1 | [Two Sum](../problems/0001-two-sum/README.md) | Easy | Hash map, one pass; Sort, then two pointers; Brute force, every pair | partly |
 | 2 | [Add Two Numbers](../problems/0002-add-two-numbers/README.md) | Medium | One pass with a carry; Recursion with a carry | local tests only |
 | 3 | [Longest Substring Without Repeating Characters](../problems/0003-longest-substring-without-repeating-characters/README.md) | Medium | Sliding window, jump by last position; Sliding window with a set, shrink step by step; Brute force from every start | local tests only |
-| 4 | [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) | Hard | Binary search on the cut of the shorter array; k-th element, dropping k/2 per step; Merge until the middle | local tests only |
+| 4 | [Median of Two Sorted Arrays](../problems/0004-median-of-two-sorted-arrays/README.md) | Hard | Binary search on the cut of the shorter array; k-th element, dropping k/2 per step; Merge until the middle | ✅ |
 | 5 | [Longest Palindromic Substring](../problems/0005-longest-palindromic-substring/README.md) | Medium | Expand around each centre; Manacher's algorithm; Table over all intervals | local tests only |
 | 6 | [Zigzag Conversion](../problems/0006-zigzag-conversion/README.md) | Medium | Fill the rows while walking down and up; Read each row directly with the period 2(r - 1) | local tests only |
 | 7 | [Reverse Integer](../problems/0007-reverse-integer/README.md) | Medium | Pop and push digits, check before overflow; Reverse the decimal text, check the range | local tests only |
 | 8 | [String to Integer (atoi)](../problems/0008-string-to-integer-atoi/README.md) | Medium | One scan in four phases, clamp before overflow; Explicit state machine | local tests only |
 | 9 | [Palindrome Number](../problems/0009-palindrome-number/README.md) | Easy | Reverse only the lower half; Compare the decimal text with its reverse | local tests only |
-| 10 | [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) | Hard | Table over (text position, pattern position); Recursion with memo | local tests only |
+| 10 | [Regular Expression Matching](../problems/0010-regular-expression-matching/README.md) | Hard | Table over (text position, pattern position); Recursion with memo | ✅ |
 | 11 | [Container With Most Water](../problems/0011-container-with-most-water/README.md) | Medium | Two pointers, move the shorter wall; Brute force, every pair | local tests only |
 | 12 | [Integer to Roman](../problems/0012-integer-to-roman/README.md) | Medium | Greedy over 13 symbols; One table per decimal digit | local tests only |
 | 13 | [Roman to Integer](../problems/0013-roman-to-integer/README.md) | Easy | Subtract a symbol that stands before a larger one; From the right, compare with the largest seen | local tests only |
@@ -28,9 +28,9 @@
 | 20 | [Valid Parentheses](../problems/0020-valid-parentheses/README.md) | Easy | Stack of expected closers; Remove inner pairs until nothing changes | local tests only |
 | 21 | [Merge Two Sorted Lists](../problems/0021-merge-two-sorted-lists/README.md) | Easy | Loop with a dummy head; Recursion: smaller head, then merge the rest | local tests only |
 | 22 | [Generate Parentheses](../problems/0022-generate-parentheses/README.md) | Medium | Backtracking with open/close counts; Split at the partner of the first bracket | local tests only |
-| 23 | [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) | Hard | Min-heap of the k front nodes; Merge pairs of lists in rounds; Collect all values and sort | local tests only |
+| 23 | [Merge k Sorted Lists](../problems/0023-merge-k-sorted-lists/README.md) | Hard | Min-heap of the k front nodes; Merge pairs of lists in rounds; Collect all values and sort | ✅ |
 | 24 | [Swap Nodes in Pairs](../problems/0024-swap-nodes-in-pairs/README.md) | Medium | Loop, rewire two nodes at a time; Recursion: swap the first pair, recurse on the rest | local tests only |
-| 25 | [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) | Hard | Loop: check k nodes, reverse the group, reconnect; Recursion: reverse the first group, recurse on the rest | local tests only |
+| 25 | [Reverse Nodes in k-Group](../problems/0025-reverse-nodes-in-k-group/README.md) | Hard | Loop: check k nodes, reverse the group, reconnect; Recursion: reverse the first group, recurse on the rest | ✅ |
 | 26 | [Remove Duplicates from Sorted Array](../problems/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Read pointer and write pointer; General form: keep at most k copies | local tests only |
 | 27 | [Remove Element](../problems/0027-remove-element/README.md) | Easy | Read pointer and write pointer (keeps the order); Overwrite with the last element (order not kept) | local tests only |
 | 28 | [Find the Index of the First Occurrence in a String](../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) | Easy | Knuth-Morris-Pratt (failure table); Rabin-Karp rolling hash; Try every start | local tests only |

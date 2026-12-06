@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Loop: check k nodes, reverse the group, reconnect | O(n) | O(1) | [code](java/iterative.java) · not submitted | [code](python/iterative.py) · not submitted |
-| 2 | Recursion: reverse the first group, recurse on the rest | O(n) | O(n / k) stack | [code](java/recursive.java) · not submitted | [code](python/recursive.py) · not submitted |
+| 1 | Loop: check k nodes, reverse the group, reconnect | O(n) | O(1) | [code](java/iterative.java) · ✅ 1 ms | [code](python/iterative.py) · ✅ 1 ms |
+| 2 | Recursion: reverse the first group, recurse on the rest | O(n) | O(n / k) stack | [code](java/recursive.java) · ✅ 0 ms | [code](python/recursive.py) · ✅ 1 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

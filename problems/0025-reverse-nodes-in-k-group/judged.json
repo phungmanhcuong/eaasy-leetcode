@@ -1,0 +1,22 @@
+{
+  "java/iterative": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "java/recursive": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/iterative": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/recursive": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  }
+}

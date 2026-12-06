@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Binary search on the cut of the shorter array | O(log min(m, n)) | O(1) | [code](java/partition_binary_search.java) · not submitted | [code](python/partition_binary_search.py) · not submitted |
-| 2 | k-th element, dropping k/2 per step | O(log(m + n)) | O(1) | [code](java/kth_element.java) · not submitted | [code](python/kth_element.py) · not submitted |
-| 3 | Merge until the middle | O(m + n) | O(1) | [code](java/merge_to_middle.java) · not submitted | [code](python/merge_to_middle.py) · not submitted |
+| 1 | Binary search on the cut of the shorter array | O(log min(m, n)) | O(1) | [code](java/partition_binary_search.java) · ✅ 3 ms | [code](python/partition_binary_search.py) · ✅ 0 ms |
+| 2 | k-th element, dropping k/2 per step | O(log(m + n)) | O(1) | [code](java/kth_element.java) · ✅ 3 ms | [code](python/kth_element.py) · ✅ 5 ms |
+| 3 | Merge until the middle | O(m + n) | O(1) | [code](java/merge_to_middle.java) · ✅ 3 ms | [code](python/merge_to_middle.py) · ✅ 4 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

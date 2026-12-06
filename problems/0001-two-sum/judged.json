@@ -1,0 +1,12 @@
+{
+  "java/brute_force": {
+    "status": "Accepted",
+    "runtime": "45 ms",
+    "date": "2026-12-06"
+  },
+  "java/hash_map": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  }
+}

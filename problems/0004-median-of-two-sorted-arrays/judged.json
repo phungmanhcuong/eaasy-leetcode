@@ -1,0 +1,32 @@
+{
+  "java/kth_element": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "java/merge_to_middle": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "java/partition_binary_search": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "python/kth_element": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "python/merge_to_middle": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "python/partition_binary_search": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

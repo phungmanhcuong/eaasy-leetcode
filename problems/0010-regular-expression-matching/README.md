@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Table over (text position, pattern position) | O(m * n) | O(m * n) | [code](java/dp_bottom_up.java) · not submitted | [code](python/dp_bottom_up.py) · not submitted |
-| 2 | Recursion with memo | O(m * n) | O(m * n) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
+| 1 | Table over (text position, pattern position) | O(m * n) | O(m * n) | [code](java/dp_bottom_up.java) · ✅ 3 ms | [code](python/dp_bottom_up.py) · ✅ 11 ms |
+| 2 | Recursion with memo | O(m * n) | O(m * n) | [code](java/memo_recursion.java) · ✅ 1 ms | [code](python/memo_recursion.py) · ✅ 6 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

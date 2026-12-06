@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Min-heap of the k front nodes | O(N log k) | O(k) | [code](java/min_heap.java) · not submitted | [code](python/min_heap.py) · not submitted |
-| 2 | Merge pairs of lists in rounds | O(N log k) | O(1) extra | [code](java/divide_conquer.java) · not submitted | [code](python/divide_conquer.py) · not submitted |
-| 3 | Collect all values and sort | O(N log N) | O(N) | [code](java/collect_sort.java) · not submitted | [code](python/collect_sort.py) · not submitted |
+| 1 | Min-heap of the k front nodes | O(N log k) | O(k) | [code](java/min_heap.java) · ✅ 5 ms | [code](python/min_heap.py) · ✅ 9 ms |
+| 2 | Merge pairs of lists in rounds | O(N log k) | O(1) extra | [code](java/divide_conquer.java) · ✅ 2 ms | [code](python/divide_conquer.py) · ✅ 11 ms |
+| 3 | Collect all values and sort | O(N log N) | O(N) | [code](java/collect_sort.java) · ✅ 10 ms | [code](python/collect_sort.py) · ✅ 8 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

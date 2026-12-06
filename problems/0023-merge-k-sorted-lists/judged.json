@@ -1,0 +1,32 @@
+{
+  "java/collect_sort": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "java/divide_conquer": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "java/min_heap": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "python/collect_sort": {
+    "status": "Accepted",
+    "runtime": "8 ms",
+    "date": "2026-12-06"
+  },
+  "python/divide_conquer": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "python/min_heap": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  }
+}

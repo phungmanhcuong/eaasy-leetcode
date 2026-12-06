@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Hash map, one pass | O(n) | O(n) | [code](java/hash_map.java) · not submitted | [code](python/hash_map.py) · not submitted |
+| 1 | Hash map, one pass | O(n) | O(n) | [code](java/hash_map.java) · ✅ 2 ms | [code](python/hash_map.py) · not submitted |
 | 2 | Sort, then two pointers | O(n log n) | O(n) | [code](java/sort_two_pointers.java) · not submitted | [code](python/sort_two_pointers.py) · not submitted |
-| 3 | Brute force, every pair | O(n^2) | O(1) | [code](java/brute_force.java) · not submitted | [code](python/brute_force.py) · not submitted |
+| 3 | Brute force, every pair | O(n^2) | O(1) | [code](java/brute_force.java) · ✅ 45 ms | [code](python/brute_force.py) · not submitted |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
