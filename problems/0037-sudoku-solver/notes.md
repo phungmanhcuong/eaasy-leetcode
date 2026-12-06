@@ -53,7 +53,7 @@ hard puzzles. Space: the three mask arrays and a recursion depth of at most 81.
 Go through the cells in reading order. For an empty cell try 1–9, testing each digit against its row, column and
 box by scanning them.
 
-**Complexity.** Exponential worst case with a much larger tree than approach 1.
+**Complexity.** Exponential worst case with a much larger tree than approach 1. On LeetCode the Java version is accepted (394 ms), but the Python version runs out of time (6 of 10 tests): use approach 1 in Python.
 
 **Choose it when** writing it for the first time or explaining the scheme: every line maps to a Sudoku rule.
 

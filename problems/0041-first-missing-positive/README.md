@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Put each value v at index v - 1 | O(n) | O(1) | [code](java/cyclic_sort.java) · not submitted | [code](python/cyclic_sort.py) · not submitted |
-| 2 | Mark presence with the sign of the cell | O(n) | O(1) | [code](java/sign_marking.java) · not submitted | [code](python/sign_marking.py) · not submitted |
-| 3 | Hash set of the values | O(n) | O(n) | [code](java/hash_set.java) · not submitted | [code](python/hash_set.py) · not submitted |
+| 1 | Put each value v at index v - 1 | O(n) | O(1) | [code](java/cyclic_sort.java) · ✅ 2 ms | [code](python/cyclic_sort.py) · ✅ 63 ms |
+| 2 | Mark presence with the sign of the cell | O(n) | O(1) | [code](java/sign_marking.java) · ✅ 2 ms | [code](python/sign_marking.py) · ✅ 110 ms |
+| 3 | Hash set of the values | O(n) | O(n) | [code](java/hash_set.java) · ✅ 22 ms | [code](python/hash_set.py) · ✅ 29 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

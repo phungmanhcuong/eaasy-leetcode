@@ -1,0 +1,22 @@
+{
+  "java/check_every_start": {
+    "status": "Accepted",
+    "runtime": "2647 ms",
+    "date": "2026-12-06"
+  },
+  "java/window_per_offset": {
+    "status": "Accepted",
+    "runtime": "19 ms",
+    "date": "2026-12-06"
+  },
+  "python/check_every_start": {
+    "status": "Accepted",
+    "runtime": "8590 ms",
+    "date": "2026-12-06"
+  },
+  "python/window_per_offset": {
+    "status": "Accepted",
+    "runtime": "25 ms",
+    "date": "2026-12-06"
+  }
+}

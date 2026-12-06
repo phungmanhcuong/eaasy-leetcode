@@ -1,0 +1,23 @@
+{
+  "java/bitmask_most_constrained": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "java/simple_backtracking": {
+    "status": "Accepted",
+    "runtime": "394 ms",
+    "date": "2026-12-06"
+  },
+  "python/bitmask_most_constrained": {
+    "status": "Accepted",
+    "runtime": "155 ms",
+    "date": "2026-12-06"
+  },
+  "python/simple_backtracking": {
+    "status": "Time Limit Exceeded",
+    "passed": 6,
+    "total": 10,
+    "date": "2026-12-06"
+  }
+}

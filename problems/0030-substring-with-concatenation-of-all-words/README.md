@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sliding window over words, one pass per offset | O((n + m) * L) | O(m * L) | [code](java/window_per_offset.java) · not submitted | [code](python/window_per_offset.py) · not submitted |
-| 2 | Count the words at every start | O(n * m * L) | O(m * L) | [code](java/check_every_start.java) · not submitted | [code](python/check_every_start.py) · not submitted |
+| 1 | Sliding window over words, one pass per offset | O((n + m) * L) | O(m * L) | [code](java/window_per_offset.java) · ✅ 19 ms | [code](python/window_per_offset.py) · ✅ 25 ms |
+| 2 | Count the words at every start | O(n * m * L) | O(m * L) | [code](java/check_every_start.java) · ✅ 2647 ms | [code](python/check_every_start.py) · ✅ 8590 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

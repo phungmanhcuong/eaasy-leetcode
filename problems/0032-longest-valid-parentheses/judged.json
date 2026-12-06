@@ -1,0 +1,32 @@
+{
+  "java/dp": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "java/stack_indices": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_counters": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp": {
+    "status": "Accepted",
+    "runtime": "11 ms",
+    "date": "2026-12-06"
+  },
+  "python/stack_indices": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_counters": {
+    "status": "Accepted",
+    "runtime": "22 ms",
+    "date": "2026-12-06"
+  }
+}

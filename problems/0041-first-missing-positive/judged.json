@@ -1,0 +1,32 @@
+{
+  "java/cyclic_sort": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "java/hash_set": {
+    "status": "Accepted",
+    "runtime": "22 ms",
+    "date": "2026-12-06"
+  },
+  "java/sign_marking": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/cyclic_sort": {
+    "status": "Accepted",
+    "runtime": "63 ms",
+    "date": "2026-12-06"
+  },
+  "python/hash_set": {
+    "status": "Accepted",
+    "runtime": "29 ms",
+    "date": "2026-12-06"
+  },
+  "python/sign_marking": {
+    "status": "Accepted",
+    "runtime": "110 ms",
+    "date": "2026-12-06"
+  }
+}

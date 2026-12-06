@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Backtracking with bitmasks, fewest-candidates cell first | exponential worst case; fast in practice | O(81) | [code](java/bitmask_most_constrained.java) · not submitted | [code](python/bitmask_most_constrained.py) · not submitted |
-| 2 | Backtracking cell by cell with a rule check | exponential worst case | O(81) | [code](java/simple_backtracking.java) · not submitted | [code](python/simple_backtracking.py) · not submitted |
+| 1 | Backtracking with bitmasks, fewest-candidates cell first | exponential worst case; fast in practice | O(81) | [code](java/bitmask_most_constrained.java) · ✅ 6 ms | [code](python/bitmask_most_constrained.py) · ✅ 155 ms |
+| 2 | Backtracking cell by cell with a rule check (kept as a reference; too slow for the judge) | exponential worst case | O(81) | [code](java/simple_backtracking.java) · ✅ 394 ms | [code](python/simple_backtracking.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -181,7 +181,7 @@ class Solution:
 Go through the cells in reading order. For an empty cell try 1–9, testing each digit against its row, column and
 box by scanning them.
 
-**Complexity.** Exponential worst case with a much larger tree than approach 1.
+**Complexity.** Exponential worst case with a much larger tree than approach 1. On LeetCode the Java version is accepted (394 ms), but the Python version runs out of time (6 of 10 tests): use approach 1 in Python.
 
 **Choose it when** writing it for the first time or explaining the scheme: every line maps to a Sudoku rule.
 

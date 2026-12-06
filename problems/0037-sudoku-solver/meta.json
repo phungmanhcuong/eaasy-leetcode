@@ -43,7 +43,8 @@
       "file": "simple_backtracking",
       "name": "Backtracking cell by cell with a rule check",
       "time": "exponential worst case",
-      "space": "O(81)"
+      "space": "O(81)",
+      "judge": "slow"
     }
   ]
 }

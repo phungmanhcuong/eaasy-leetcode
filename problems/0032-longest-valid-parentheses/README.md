@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Stack of indices | O(n) | O(n) | [code](java/stack_indices.java) · not submitted | [code](python/stack_indices.py) · not submitted |
-| 2 | Two passes with counters | O(n) | O(1) | [code](java/two_counters.java) · not submitted | [code](python/two_counters.py) · not submitted |
-| 3 | Longest valid part ending at each index | O(n) | O(n) | [code](java/dp.java) · not submitted | [code](python/dp.py) · not submitted |
+| 1 | Stack of indices | O(n) | O(n) | [code](java/stack_indices.java) · ✅ 6 ms | [code](python/stack_indices.py) · ✅ 10 ms |
+| 2 | Two passes with counters | O(n) | O(1) | [code](java/two_counters.java) · ✅ 2 ms | [code](python/two_counters.py) · ✅ 22 ms |
+| 3 | Longest valid part ending at each index | O(n) | O(n) | [code](java/dp.java) · ✅ 2 ms | [code](python/dp.py) · ✅ 11 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
