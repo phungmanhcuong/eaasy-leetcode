@@ -1,0 +1,22 @@
+{
+  "java/dp_one_row": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_table": {
+    "status": "Accepted",
+    "runtime": "21 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_one_row": {
+    "status": "Accepted",
+    "runtime": "198 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_table": {
+    "status": "Accepted",
+    "runtime": "649 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "java/dp_table": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_recursion": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_table": {
+    "status": "Accepted",
+    "runtime": "107 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_recursion": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  }
+}

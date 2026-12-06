@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | One pass with a stack of rising bars | O(n) | O(n) | [code](java/monotonic_stack.java) · not submitted | [code](python/monotonic_stack.py) · not submitted |
-| 2 | Nearest smaller bar on each side, then the areas | O(n) | O(n) | [code](java/nearest_smaller.java) · not submitted | [code](python/nearest_smaller.py) · not submitted |
-| 3 | Divide at the lowest bar (kept as a reference; too slow for the judge) | O(n log n) average, O(n^2) worst | O(n) stack worst | [code](java/divide_conquer.java) · not submitted | [code](python/divide_conquer.py) · not submitted |
+| 1 | One pass with a stack of rising bars | O(n) | O(n) | [code](java/monotonic_stack.java) · ✅ 24 ms | [code](python/monotonic_stack.py) · ✅ 163 ms |
+| 2 | Nearest smaller bar on each side, then the areas | O(n) | O(n) | [code](java/nearest_smaller.java) · ✅ 36 ms | [code](python/nearest_smaller.py) · ✅ 204 ms |
+| 3 | Divide at the lowest bar (kept as a reference; too slow for the judge) | O(n log n) average, O(n^2) worst | O(n) stack worst | [code](java/divide_conquer.java) · ❌ Time Limit Exceeded | [code](python/divide_conquer.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

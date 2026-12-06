@@ -1,0 +1,32 @@
+{
+  "java/dp_widths": {
+    "status": "Accepted",
+    "runtime": "18 ms",
+    "date": "2026-12-06"
+  },
+  "java/height_left_right": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "java/histogram_per_row": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_widths": {
+    "status": "Accepted",
+    "runtime": "1012 ms",
+    "date": "2026-12-06"
+  },
+  "python/height_left_right": {
+    "status": "Accepted",
+    "runtime": "29 ms",
+    "date": "2026-12-06"
+  },
+  "python/histogram_per_row": {
+    "status": "Accepted",
+    "runtime": "35 ms",
+    "date": "2026-12-06"
+  }
+}

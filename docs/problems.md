@@ -81,7 +81,7 @@
 | 73 | [Set Matrix Zeroes](../problems/0073-set-matrix-zeroes/README.md) | Medium | Use the first row and column as marker storage; A flag per row and per column | local tests only |
 | 74 | [Search a 2D Matrix](../problems/0074-search-a-2d-matrix/README.md) | Medium | Binary search on the matrix read as one sorted array; Staircase walk from the top-right corner | local tests only |
 | 75 | [Sort Colors](../problems/0075-sort-colors/README.md) | Medium | One pass, three regions (Dutch national flag); Count, then overwrite | local tests only |
-| 76 | [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) | Hard | Sliding window with a count of letters still missing; The same window over the relevant positions only | partly |
+| 76 | [Minimum Window Substring](../problems/0076-minimum-window-substring/README.md) | Hard | Sliding window with a count of letters still missing; The same window over the relevant positions only | ✅ |
 | 77 | [Combinations](../problems/0077-combinations/README.md) | Medium | Backtracking with a start value and a 'enough left' bound; Step from one combination to the next | local tests only |
 | 78 | [Subsets](../problems/0078-subsets/README.md) | Medium | Backtracking: record every node of the search tree; One subset per number from 0 to 2^n - 1; Double the list for each element | local tests only |
 | 79 | [Word Search](../problems/0079-word-search/README.md) | Medium | Depth-first search from every cell, marking the path in the grid; The same search with two cheap pre-checks | local tests only |
@@ -89,10 +89,10 @@
 | 81 | [Search in Rotated Sorted Array II](../problems/0081-search-in-rotated-sorted-array-ii/README.md) | Medium | Binary search; shrink both ends when they equal the middle; Linear scan | local tests only |
 | 82 | [Remove Duplicates from Sorted List II](../problems/0082-remove-duplicates-from-sorted-list-ii/README.md) | Medium | Loop with a dummy head, cut out whole runs; Recursion on the head run | local tests only |
 | 83 | [Remove Duplicates from Sorted List](../problems/0083-remove-duplicates-from-sorted-list/README.md) | Easy | Loop: bypass a successor with the same value; Recursion: clean the rest, then decide about the head | local tests only |
-| 84 | [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) | Hard | One pass with a stack of rising bars; Nearest smaller bar on each side, then the areas; Divide at the lowest bar | local tests only |
-| 85 | [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) | Hard | A histogram per row, solved with a monotonic stack; Run lengths to the left, then look upwards; For each column, keep the height of ones above it and how far that height reaches left and right | local tests only |
+| 84 | [Largest Rectangle in Histogram](../problems/0084-largest-rectangle-in-histogram/README.md) | Hard | One pass with a stack of rising bars; Nearest smaller bar on each side, then the areas; Divide at the lowest bar | ✅ |
+| 85 | [Maximal Rectangle](../problems/0085-maximal-rectangle/README.md) | Hard | A histogram per row, solved with a monotonic stack; Run lengths to the left, then look upwards; For each column, keep the height of ones above it and how far that height reaches left and right | ✅ |
 | 86 | [Partition List](../problems/0086-partition-list/README.md) | Medium | Build two lists and join them; Move small nodes forward behind a boundary | local tests only |
-| 87 | [Scramble String](../problems/0087-scramble-string/README.md) | Hard | Recursion over (start in s1, start in s2, length) with memo; Bottom-up table by length | local tests only |
+| 87 | [Scramble String](../problems/0087-scramble-string/README.md) | Hard | Recursion over (start in s1, start in s2, length) with memo; Bottom-up table by length | ✅ |
 | 88 | [Merge Sorted Array](../problems/0088-merge-sorted-array/README.md) | Easy | Merge from the back into the free space; Copy the first part aside, merge forwards | local tests only |
 | 89 | [Gray Code](../problems/0089-gray-code/README.md) | Medium | Closed form: i XOR (i >> 1); Reflect the sequence and set the next bit | local tests only |
 | 90 | [Subsets II](../problems/0090-subsets-ii/README.md) | Medium | Sort, backtrack, skip equal values at the same level; Extend only the newest subsets for a repeated value | local tests only |
@@ -120,7 +120,7 @@
 | 112 | [Path Sum](../problems/0112-path-sum/README.md) | Easy | Recursion: subtract the node's value on the way down; Loop with a stack of (node, remaining sum) | local tests only |
 | 113 | [Path Sum II](../problems/0113-path-sum-ii/README.md) | Medium | Depth-first with one shared path, copied at the leaves; Loop with a stack of (node, remaining sum, path) | local tests only |
 | 114 | [Flatten Binary Tree to Linked List](../problems/0114-flatten-binary-tree-to-linked-list/README.md) | Medium | Rewire in place: hang the right subtree under the left subtree's last node; Recursion in reverse preorder with a 'next' pointer; Preorder with a stack, linking as it goes | local tests only |
-| 115 | [Distinct Subsequences](../problems/0115-distinct-subsequences/README.md) | Hard | Count per prefix of t, updated right to left; Full table over prefixes of s and t | local tests only |
+| 115 | [Distinct Subsequences](../problems/0115-distinct-subsequences/README.md) | Hard | Count per prefix of t, updated right to left; Full table over prefixes of s and t | ✅ |
 | 116 | [Populating Next Right Pointers in Each Node](../problems/0116-populating-next-right-pointers-in-each-node/README.md) | Medium | Use the next pointers of each finished level to link the level below; Recursion: link the two children and the child across the gap; Level order with a queue | local tests only |
 | 117 | [Populating Next Right Pointers in Each Node II](../problems/0117-populating-next-right-pointers-in-each-node-ii/README.md) | Medium | Walk each linked level, building the next level's list behind a dummy head; Level order with a queue | local tests only |
 | 118 | [Pascal's Triangle](../problems/0118-pascals-triangle/README.md) | Easy | Each row from the row above; Each row from the binomial formula | local tests only |
@@ -128,7 +128,7 @@
 | 120 | [Triangle](../problems/0120-triangle/README.md) | Medium | From the last row upwards, one array; Recursion from the top with memo | local tests only |
 | 121 | [Best Time to Buy and Sell Stock](../problems/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | One pass: cheapest price so far; Maximum subarray of the daily changes | local tests only |
 | 122 | [Best Time to Buy and Sell Stock II](../problems/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Greedy: add every day-to-day rise; Two states: holding a share or not | local tests only |
-| 123 | [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Four running states: buy1, sell1, buy2, sell2; Best single trade before each day + best after it | local tests only |
+| 123 | [Best Time to Buy and Sell Stock III](../problems/0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Four running states: buy1, sell1, buy2, sell2; Best single trade before each day + best after it | partly |
 | 124 | [Binary Tree Maximum Path Sum](../problems/0124-binary-tree-maximum-path-sum/README.md) | Hard | Postorder: best downward arm per node, best bend tracked on the side | local tests only |
 | 125 | [Valid Palindrome](../problems/0125-valid-palindrome/README.md) | Easy | Two pointers, skipping what does not count; Clean the string, compare with its reverse | local tests only |
 | 126 | [Word Ladder II](../problems/0126-word-ladder-ii/README.md) | Hard | BFS records predecessors per layer, then paths are walked back from the end | local tests only |

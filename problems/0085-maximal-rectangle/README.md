@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | A histogram per row, solved with a monotonic stack | O(m * n) | O(n) | [code](java/histogram_per_row.java) · not submitted | [code](python/histogram_per_row.py) · not submitted |
-| 2 | Run lengths to the left, then look upwards | O(m^2 * n) | O(m * n) | [code](java/dp_widths.java) · not submitted | [code](python/dp_widths.py) · not submitted |
-| 3 | For each column, keep the height of ones above it and how far that height reaches left and right | O(m * n) | O(n) | [code](java/height_left_right.java) · not submitted | [code](python/height_left_right.py) · not submitted |
+| 1 | A histogram per row, solved with a monotonic stack | O(m * n) | O(n) | [code](java/histogram_per_row.java) · ✅ 6 ms | [code](python/histogram_per_row.py) · ✅ 35 ms |
+| 2 | Run lengths to the left, then look upwards | O(m^2 * n) | O(m * n) | [code](java/dp_widths.java) · ✅ 18 ms | [code](python/dp_widths.py) · ✅ 1012 ms |
+| 3 | For each column, keep the height of ones above it and how far that height reaches left and right | O(m * n) | O(n) | [code](java/height_left_right.java) · ✅ 5 ms | [code](python/height_left_right.py) · ✅ 29 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

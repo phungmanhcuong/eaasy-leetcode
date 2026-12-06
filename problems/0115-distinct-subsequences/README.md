@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Count per prefix of t, updated right to left | O(m * n) | O(n) | [code](java/dp_one_row.java) · not submitted | [code](python/dp_one_row.py) · not submitted |
-| 2 | Full table over prefixes of s and t | O(m * n) | O(m * n) | [code](java/dp_table.java) · not submitted | [code](python/dp_table.py) · not submitted |
+| 1 | Count per prefix of t, updated right to left | O(m * n) | O(n) | [code](java/dp_one_row.java) · ✅ 9 ms | [code](python/dp_one_row.py) · ✅ 198 ms |
+| 2 | Full table over prefixes of s and t | O(m * n) | O(m * n) | [code](java/dp_table.java) · ✅ 21 ms | [code](python/dp_table.py) · ✅ 649 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

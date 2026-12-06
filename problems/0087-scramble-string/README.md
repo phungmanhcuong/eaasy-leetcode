@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Recursion over (start in s1, start in s2, length) with memo | O(n^5) | O(n^4) | [code](java/memo_recursion.java) · not submitted | [code](python/memo_recursion.py) · not submitted |
-| 2 | Bottom-up table by length | O(n^4) | O(n^3) | [code](java/dp_table.java) · not submitted | [code](python/dp_table.py) · not submitted |
+| 1 | Recursion over (start in s1, start in s2, length) with memo | O(n^5) | O(n^4) | [code](java/memo_recursion.java) · ✅ 4 ms | [code](python/memo_recursion.py) · ✅ 14 ms |
+| 2 | Bottom-up table by length | O(n^4) | O(n^3) | [code](java/dp_table.java) · ✅ 10 ms | [code](python/dp_table.py) · ✅ 107 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

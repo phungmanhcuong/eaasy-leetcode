@@ -3,5 +3,20 @@
     "status": "Accepted",
     "runtime": "21 ms",
     "date": "2026-12-06"
+  },
+  "java/window_counts": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/filtered_window": {
+    "status": "Accepted",
+    "runtime": "95 ms",
+    "date": "2026-12-06"
+  },
+  "python/window_counts": {
+    "status": "Accepted",
+    "runtime": "66 ms",
+    "date": "2026-12-06"
   }
 }

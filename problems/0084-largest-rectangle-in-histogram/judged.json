@@ -1,0 +1,34 @@
+{
+  "java/divide_conquer": {
+    "status": "Time Limit Exceeded",
+    "passed": 93,
+    "total": 99,
+    "date": "2026-12-06"
+  },
+  "java/monotonic_stack": {
+    "status": "Accepted",
+    "runtime": "24 ms",
+    "date": "2026-12-06"
+  },
+  "java/nearest_smaller": {
+    "status": "Accepted",
+    "runtime": "36 ms",
+    "date": "2026-12-06"
+  },
+  "python/divide_conquer": {
+    "status": "Time Limit Exceeded",
+    "passed": 89,
+    "total": 99,
+    "date": "2026-12-06"
+  },
+  "python/monotonic_stack": {
+    "status": "Accepted",
+    "runtime": "163 ms",
+    "date": "2026-12-06"
+  },
+  "python/nearest_smaller": {
+    "status": "Accepted",
+    "runtime": "204 ms",
+    "date": "2026-12-06"
+  }
+}
