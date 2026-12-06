@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For each point, group the others by their reduced direction | O(n^2) | O(n) | [code](java/slope_map.java) · ✅ 25 ms | [code](python/slope_map.py) · not submitted |
-| 2 | Every pair defines a line; count the points on it with cross products | O(n^3) | O(1) | [code](java/triples.java) · ✅ 11 ms | [code](python/triples.py) · not submitted |
+| 1 | For each point, group the others by their reduced direction | O(n^2) | O(n) | [code](java/slope_map.java) · ✅ 25 ms | [code](python/slope_map.py) · ✅ 25 ms |
+| 2 | Every pair defines a line; count the points on it with cross products | O(n^3) | O(1) | [code](java/triples.java) · ✅ 11 ms | [code](python/triples.py) · ✅ 528 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

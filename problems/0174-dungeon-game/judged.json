@@ -1,0 +1,22 @@
+{
+  "java/binary_search_health": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_from_the_end": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/binary_search_health": {
+    "status": "Accepted",
+    "runtime": "53 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_from_the_end": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  }
+}

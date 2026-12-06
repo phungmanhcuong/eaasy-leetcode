@@ -8,5 +8,15 @@
     "status": "Accepted",
     "runtime": "11 ms",
     "date": "2026-12-06"
+  },
+  "python/slope_map": {
+    "status": "Accepted",
+    "runtime": "25 ms",
+    "date": "2026-12-06"
+  },
+  "python/triples": {
+    "status": "Accepted",
+    "runtime": "528 ms",
+    "date": "2026-12-06"
   }
 }

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | 2k running states: buy[j], sell[j] for each transaction | O(n * k) | O(k) | [code](java/k_states.java) · not submitted | [code](python/k_states.py) · not submitted |
-| 2 | Table profit[t][day] with a running best 'buy' value | O(n * k) | O(n) | [code](java/dp_days_transactions.java) · not submitted | [code](python/dp_days_transactions.py) · not submitted |
+| 1 | 2k running states: buy[j], sell[j] for each transaction | O(n * k) | O(k) | [code](java/k_states.java) · ✅ 1 ms | [code](python/k_states.py) · ✅ 23 ms |
+| 2 | Table profit[t][day] with a running best 'buy' value | O(n * k) | O(n) | [code](java/dp_days_transactions.java) · ✅ 2 ms | [code](python/dp_days_transactions.py) · ✅ 29 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Health needed to enter each cell, filled from the princess backwards | O(m * n) | O(n) | [code](java/dp_from_the_end.java) · not submitted | [code](python/dp_from_the_end.py) · not submitted |
-| 2 | Binary search on the starting health with a forward feasibility check | O(m * n * log S), S = total damage | O(n) | [code](java/binary_search_health.java) · not submitted | [code](python/binary_search_health.py) · not submitted |
+| 1 | Health needed to enter each cell, filled from the princess backwards | O(m * n) | O(n) | [code](java/dp_from_the_end.java) · ✅ 2 ms | [code](python/dp_from_the_end.py) · ✅ 1 ms |
+| 2 | Binary search on the starting health with a forward feasibility check | O(m * n * log S), S = total damage | O(n) | [code](java/binary_search_health.java) · ✅ 4 ms | [code](python/binary_search_health.py) · ✅ 53 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

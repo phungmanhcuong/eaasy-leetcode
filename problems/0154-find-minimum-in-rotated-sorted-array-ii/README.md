@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Binary search; when the middle equals the right end, drop the right end | O(log n) typical, O(n) worst case | O(1) | [code](java/binary_search_shrink.java) · not submitted | [code](python/binary_search_shrink.py) · not submitted |
-| 2 | Linear scan for the drop | O(n) | O(1) | [code](java/linear_scan.java) · not submitted | [code](python/linear_scan.py) · not submitted |
+| 1 | Binary search; when the middle equals the right end, drop the right end | O(log n) typical, O(n) worst case | O(1) | [code](java/binary_search_shrink.java) · ✅ 0 ms | [code](python/binary_search_shrink.py) · ✅ 0 ms |
+| 2 | Linear scan for the drop | O(n) | O(1) | [code](java/linear_scan.java) · ✅ 1 ms | [code](python/linear_scan.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Walk the grid and a trie of the words together, pruning used branches | O(m * n * 4 * 3^(L-1)) worst case | O(total characters of the words) | [code](java/trie_backtracking.java) · not submitted | [code](python/trie_backtracking.py) · not submitted |
+| 1 | Walk the grid and a trie of the words together, pruning used branches | O(m * n * 4 * 3^(L-1)) worst case | O(total characters of the words) | [code](java/trie_backtracking.java) · ✅ 19 ms | [code](python/trie_backtracking.py) · ✅ 587 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

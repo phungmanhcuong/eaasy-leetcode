@@ -13,15 +13,15 @@
 | Free, category pandas (not covered: no Java/Python function to write) | 15 |
 | **In scope: free algorithm problems** | **3169** |
 | Solved here (Java and Python, local tests pass) | 3169 |
-| of these, every approach Accepted by LeetCode in both languages | 27 |
+| of these, every approach Accepted by LeetCode in both languages | 33 |
 | Solution files | 7844 |
 
 ## By range of problem numbers
 
 | Numbers | In scope | Solved | Judged | Missing |
 |---|---|---|---|---|
-| 1-200 | 176 | 176 | 27 | 0 |
-| 201-400 | 137 | 137 | 0 | 0 |
+| 1-200 | 176 | 176 | 31 | 0 |
+| 201-400 | 137 | 137 | 2 | 0 |
 | 401-600 | 148 | 148 | 0 | 0 |
 | 601-800 | 150 | 150 | 0 | 0 |
 | 801-1000 | 200 | 200 | 0 | 0 |
@@ -45,4 +45,4 @@
 ## Open verdicts
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md): not every file submitted yet
-- 149. [Max Points on a Line](../problems/0149-max-points-on-a-line/README.md): not every file submitted yet
+- 218. [The Skyline Problem](../problems/0218-the-skyline-problem/README.md): not every file submitted yet

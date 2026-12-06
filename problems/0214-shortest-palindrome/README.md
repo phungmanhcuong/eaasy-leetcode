@@ -6,9 +6,9 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | KMP failure table on s + '#' + reverse(s) | O(n) | O(n) | [code](java/kmp_prefix.java) · not submitted | [code](python/kmp_prefix.py) · not submitted |
-| 2 | Shrink the candidate prefix with a two-pointer scan | O(n^2) worst case | O(n) | [code](java/two_pointer_recursion.java) · not submitted | [code](python/two_pointer_recursion.py) · not submitted |
-| 3 | Try each prefix length from the longest (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/brute_force.java) · not submitted | [code](python/brute_force.py) · not submitted |
+| 1 | KMP failure table on s + '#' + reverse(s) | O(n) | O(n) | [code](java/kmp_prefix.java) · ✅ 14 ms | [code](python/kmp_prefix.py) · ✅ 41 ms |
+| 2 | Shrink the candidate prefix with a two-pointer scan | O(n^2) worst case | O(n) | [code](java/two_pointer_recursion.java) · ✅ 7 ms | [code](python/two_pointer_recursion.py) · ✅ 14 ms |
+| 3 | Try each prefix length from the longest (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/brute_force.java) · ✅ 98 ms | [code](python/brute_force.py) · ✅ 71 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

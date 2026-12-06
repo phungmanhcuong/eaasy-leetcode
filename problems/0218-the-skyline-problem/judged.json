@@ -1,0 +1,12 @@
+{
+  "java/divide_conquer": {
+    "status": "Accepted",
+    "runtime": "16 ms",
+    "date": "2026-12-06"
+  },
+  "java/sweep_heap": {
+    "status": "Accepted",
+    "runtime": "23 ms",
+    "date": "2026-12-06"
+  }
+}

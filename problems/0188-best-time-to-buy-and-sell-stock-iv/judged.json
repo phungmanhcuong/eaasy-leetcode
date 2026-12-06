@@ -1,0 +1,22 @@
+{
+  "java/dp_days_transactions": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "java/k_states": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_days_transactions": {
+    "status": "Accepted",
+    "runtime": "29 ms",
+    "date": "2026-12-06"
+  },
+  "python/k_states": {
+    "status": "Accepted",
+    "runtime": "23 ms",
+    "date": "2026-12-06"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "java/trie_backtracking": {
+    "status": "Accepted",
+    "runtime": "19 ms",
+    "date": "2026-12-06"
+  },
+  "python/trie_backtracking": {
+    "status": "Accepted",
+    "runtime": "587 ms",
+    "date": "2026-12-06"
+  }
+}

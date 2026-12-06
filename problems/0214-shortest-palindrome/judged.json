@@ -1,0 +1,32 @@
+{
+  "java/brute_force": {
+    "status": "Accepted",
+    "runtime": "98 ms",
+    "date": "2026-12-06"
+  },
+  "java/kmp_prefix": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_pointer_recursion": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "python/brute_force": {
+    "status": "Accepted",
+    "runtime": "71 ms",
+    "date": "2026-12-06"
+  },
+  "python/kmp_prefix": {
+    "status": "Accepted",
+    "runtime": "41 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_pointer_recursion": {
+    "status": "Accepted",
+    "runtime": "14 ms",
+    "date": "2026-12-06"
+  }
+}
