@@ -1,0 +1,22 @@
+{
+  "java/difference_of_bounds": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "java/search_then_check": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/difference_of_bounds": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/search_then_check": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

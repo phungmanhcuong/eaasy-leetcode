@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Parse with precedence into a polynomial (map from a sorted variable tuple to a coefficient), then format | exponential in the nesting in the worst case (number of terms) | O(terms) | [code](java/parse_to_polynomial.java) · not submitted | [code](python/parse_to_polynomial.py) · not submitted |
+| 1 | Parse with precedence into a polynomial (map from a sorted variable tuple to a coefficient), then format | exponential in the nesting in the worst case (number of terms) | O(terms) | [code](java/parse_to_polynomial.java) · ✅ 9 ms | [code](python/parse_to_polynomial.py) · ✅ 4 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

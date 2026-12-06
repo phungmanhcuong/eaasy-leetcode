@@ -1,0 +1,12 @@
+{
+  "java/parse_to_polynomial": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "python/parse_to_polynomial": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  }
+}

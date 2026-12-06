@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Go back from the target: the larger coordinate was produced by adding the smaller one; undo many steps at once with % | O(log(max(tx, ty))) | O(1) | [code](java/backwards_with_modulo.java) · not submitted | [code](python/backwards_with_modulo.py) · not submitted |
-| 2 | The same idea undoing one step at a time (kept as a reference; too slow for the judge) | O(max(tx, ty)) worst case | O(1) | [code](java/backwards_by_subtraction.java) · not submitted | [code](python/backwards_by_subtraction.py) · not submitted |
+| 1 | Go back from the target: the larger coordinate was produced by adding the smaller one; undo many steps at once with % | O(log(max(tx, ty))) | O(1) | [code](java/backwards_with_modulo.java) · ✅ 0 ms | [code](python/backwards_with_modulo.py) · ✅ 0 ms |
+| 2 | The same idea undoing one step at a time (kept as a reference; too slow for the judge) | O(max(tx, ty)) worst case | O(1) | [code](java/backwards_by_subtraction.java) · ❌ Time Limit Exceeded | [code](python/backwards_by_subtraction.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

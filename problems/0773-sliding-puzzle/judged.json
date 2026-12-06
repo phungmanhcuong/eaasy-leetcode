@@ -1,0 +1,22 @@
+{
+  "java/bfs_from_start": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "java/distances_from_goal": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_from_start": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "python/distances_from_goal": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

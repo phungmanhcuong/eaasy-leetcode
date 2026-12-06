@@ -1,0 +1,22 @@
+{
+  "java/binary_search_time": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "java/dijkstra_minimax": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "python/binary_search_time": {
+    "status": "Accepted",
+    "runtime": "45 ms",
+    "date": "2026-12-06"
+  },
+  "python/dijkstra_minimax": {
+    "status": "Accepted",
+    "runtime": "18 ms",
+    "date": "2026-12-06"
+  }
+}

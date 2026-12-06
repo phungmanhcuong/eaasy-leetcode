@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Breadth-first search from the given board over the 720 arrangements | O(6! * 6) | O(6!) | [code](java/bfs_from_start.java) · not submitted | [code](python/bfs_from_start.py) · not submitted |
-| 2 | One BFS from the solved board gives the distance of every arrangement; look the start up | O(6! * 6) | O(6!) | [code](java/distances_from_goal.java) · not submitted | [code](python/distances_from_goal.py) · not submitted |
+| 1 | Breadth-first search from the given board over the 720 arrangements | O(6! * 6) | O(6!) | [code](java/bfs_from_start.java) · ✅ 7 ms | [code](python/bfs_from_start.py) · ✅ 5 ms |
+| 2 | One BFS from the solved board gives the distance of every arrangement; look the start up | O(6! * 6) | O(6!) | [code](java/distances_from_goal.java) · ✅ 2 ms | [code](python/distances_from_goal.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

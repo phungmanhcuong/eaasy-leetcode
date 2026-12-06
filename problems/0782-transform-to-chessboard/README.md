@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Check the structural invariants, then count misplaced rows and columns; half of each is the number of swaps | O(n^2) | O(1) | [code](java/validate_then_count_swaps.java) · not submitted | [code](python/validate_then_count_swaps.py) · not submitted |
+| 1 | Check the structural invariants, then count misplaced rows and columns; half of each is the number of swaps | O(n^2) | O(1) | [code](java/validate_then_count_swaps.java) · ✅ 2 ms | [code](python/validate_then_count_swaps.py) · ✅ 3 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

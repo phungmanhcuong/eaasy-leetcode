@@ -1,0 +1,24 @@
+{
+  "java/backwards_by_subtraction": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 173,
+    "total": 197
+  },
+  "java/backwards_with_modulo": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "python/backwards_by_subtraction": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 153,
+    "total": 197
+  },
+  "python/backwards_with_modulo": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  }
+}

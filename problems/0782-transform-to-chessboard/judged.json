@@ -1,0 +1,12 @@
+{
+  "java/validate_then_count_swaps": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/validate_then_count_swaps": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  }
+}

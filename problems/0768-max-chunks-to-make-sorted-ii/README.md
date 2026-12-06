@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | A cut after i is valid when the maximum of the left part is at most the minimum of the right part | O(n) | O(n) | [code](java/prefix_max_suffix_min.java) · not submitted | [code](python/prefix_max_suffix_min.py) · not submitted |
-| 2 | Stack holding the maximum of each chunk; a smaller element merges the chunks it invalidates | O(n) | O(n) | [code](java/stack_of_chunk_maxima.java) · not submitted | [code](python/stack_of_chunk_maxima.py) · not submitted |
+| 1 | A cut after i is valid when the maximum of the left part is at most the minimum of the right part | O(n) | O(n) | [code](java/prefix_max_suffix_min.java) · ✅ 0 ms | [code](python/prefix_max_suffix_min.py) · ✅ 6 ms |
+| 2 | Stack holding the maximum of each chunk; a smaller element merges the chunks it invalidates | O(n) | O(n) | [code](java/stack_of_chunk_maxima.java) · ✅ 2 ms | [code](python/stack_of_chunk_maxima.py) · ✅ 2 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

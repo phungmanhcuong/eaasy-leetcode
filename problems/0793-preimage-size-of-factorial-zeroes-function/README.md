@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Binary search the smallest x with at least k trailing zeros; the answer is 5 if it has exactly k, else 0 | O(log^2 k) | O(1) | [code](java/search_then_check.java) · not submitted | [code](python/search_then_check.py) · not submitted |
-| 2 | Count of x with zeros(x) <= k minus count with zeros(x) <= k - 1 | O(log^2 k) | O(1) | [code](java/difference_of_bounds.java) · not submitted | [code](python/difference_of_bounds.py) · not submitted |
+| 1 | Binary search the smallest x with at least k trailing zeros; the answer is 5 if it has exactly k, else 0 | O(log^2 k) | O(1) | [code](java/search_then_check.java) · ✅ 0 ms | [code](python/search_then_check.py) · ✅ 0 ms |
+| 2 | Count of x with zeros(x) <= k minus count with zeros(x) <= k - 1 | O(log^2 k) | O(1) | [code](java/difference_of_bounds.java) · ✅ 0 ms | [code](python/difference_of_bounds.py) · ✅ 0 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

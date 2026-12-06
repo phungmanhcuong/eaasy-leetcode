@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Dijkstra where the cost of a path is its highest cell: always expand the lowest reachable cell | O(n^2 log n) | O(n^2) | [code](java/dijkstra_minimax.java) · not submitted | [code](python/dijkstra_minimax.py) · not submitted |
-| 2 | Binary search on the time t; test whether the corner is reachable through cells of height <= t | O(n^2 log n) | O(n^2) | [code](java/binary_search_time.java) · not submitted | [code](python/binary_search_time.py) · not submitted |
+| 1 | Dijkstra where the cost of a path is its highest cell: always expand the lowest reachable cell | O(n^2 log n) | O(n^2) | [code](java/dijkstra_minimax.java) · ✅ 10 ms | [code](python/dijkstra_minimax.py) · ✅ 18 ms |
+| 2 | Binary search on the time t; test whether the corner is reachable through cells of height <= t | O(n^2 log n) | O(n^2) | [code](java/binary_search_time.java) · ✅ 9 ms | [code](python/binary_search_time.py) · ✅ 45 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
