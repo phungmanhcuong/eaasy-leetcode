@@ -1,0 +1,22 @@
+{
+  "java/dfs_memo": {
+    "status": "Accepted",
+    "runtime": "58 ms",
+    "date": "2026-12-06"
+  },
+  "java/sorted_word_break": {
+    "status": "Accepted",
+    "runtime": "81 ms",
+    "date": "2026-12-06"
+  },
+  "python/dfs_memo": {
+    "status": "Accepted",
+    "runtime": "483 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_word_break": {
+    "status": "Accepted",
+    "runtime": "203 ms",
+    "date": "2026-12-06"
+  }
+}

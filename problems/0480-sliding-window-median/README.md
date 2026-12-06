@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Two heaps as in problem 295, with deletions postponed until an element reaches a top | O(n log n) | O(n) | [code](java/two_heaps_lazy_deletion.java) · not submitted | [code](python/two_heaps_lazy_deletion.py) · not submitted |
-| 2 | Keep the window as a sorted array: binary search to insert and remove | O(n * k) | O(k) | [code](java/sorted_window.java) · not submitted | [code](python/sorted_window.py) · not submitted |
+| 1 | Two heaps as in problem 295, with deletions postponed until an element reaches a top | O(n log n) | O(n) | [code](java/two_heaps_lazy_deletion.java) · ✅ 54 ms | [code](python/two_heaps_lazy_deletion.py) · ✅ 121 ms |
+| 2 | Keep the window as a sorted array: binary search to insert and remove | O(n * k) | O(k) | [code](java/sorted_window.java) · ✅ 209 ms | [code](python/sorted_window.py) · ✅ 457 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Simulate copies of s1, remember the position in s2 after each; fast-forward once a position repeats | O(len(s1) * len(s2)) | O(len(s2)) | [code](java/find_the_cycle.java) · not submitted | [code](python/find_the_cycle.py) · not submitted |
-| 2 | Scan all n1 copies of s1 character by character (kept as a reference; too slow for the judge) | O(n1 * len(s1)) | O(1) | [code](java/simulate_all.java) · not submitted | [code](python/simulate_all.py) · not submitted |
+| 1 | Simulate copies of s1, remember the position in s2 after each; fast-forward once a position repeats | O(len(s1) * len(s2)) | O(len(s2)) | [code](java/find_the_cycle.java) · ✅ 4 ms | [code](python/find_the_cycle.py) · ✅ 1 ms |
+| 2 | Scan all n1 copies of s1 character by character (kept as a reference; too slow for the judge) | O(n1 * len(s1)) | O(1) | [code](java/simulate_all.java) · ❌ Time Limit Exceeded | [code](python/simulate_all.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

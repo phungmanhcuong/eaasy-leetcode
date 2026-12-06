@@ -1,0 +1,22 @@
+{
+  "java/sorted_window": {
+    "status": "Accepted",
+    "runtime": "209 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_heaps_lazy_deletion": {
+    "status": "Accepted",
+    "runtime": "54 ms",
+    "date": "2026-12-06"
+  },
+  "python/sorted_window": {
+    "status": "Accepted",
+    "runtime": "457 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_heaps_lazy_deletion": {
+    "status": "Accepted",
+    "runtime": "121 ms",
+    "date": "2026-12-06"
+  }
+}

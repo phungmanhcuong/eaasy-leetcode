@@ -53,7 +53,7 @@ the end.
 ### 2. Build palindromes from the largest left half down and look for an n-digit divisor
 
 **Complexity.** Up to 10ⁿ palindromes, each with up to about 10ⁿ trial divisions (the divisor runs from 10ⁿ − 1 down to the square root of a 2n-digit number), so O(10²ⁿ) in the worst case; before the square-root bound stops
-the loop (marked slow; the cases n = 7 and n = 8 are skipped for it in the tests).
+the loop. In practice the answer is found early: LeetCode accepts it (81 ms in Java, 2.4 s in Python). The local tests still skip n = 7 and n = 8 for it, to keep the test run short.
 
 **Choose it when** explaining the idea; it is the natural solution.
 

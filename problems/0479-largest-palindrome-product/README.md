@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Write the factors as 10^n - x and 10^n - y; search x + y upwards and test a discriminant | fast in practice (a few thousand candidates) | O(1) | [code](java/offsets_from_power_of_ten.java) · not submitted | [code](python/offsets_from_power_of_ten.py) · not submitted |
-| 2 | Build palindromes from the largest left half down and look for an n-digit divisor (kept as a reference; too slow for the judge) | O(10^(2n)) worst case | O(n) | [code](java/palindromes_descending.java) · not submitted | [code](python/palindromes_descending.py) · not submitted |
+| 1 | Write the factors as 10^n - x and 10^n - y; search x + y upwards and test a discriminant | fast in practice (a few thousand candidates) | O(1) | [code](java/offsets_from_power_of_ten.java) · ✅ 2 ms | [code](python/offsets_from_power_of_ten.py) · ✅ 3 ms |
+| 2 | Build palindromes from the largest left half down and look for an n-digit divisor | O(10^(2n)) worst case | O(n) | [code](java/palindromes_descending.java) · ✅ 81 ms | [code](python/palindromes_descending.py) · ✅ 2353 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
@@ -128,7 +128,7 @@ class Solution:
 ### 2. Build palindromes from the largest left half down and look for an n-digit divisor
 
 **Complexity.** Up to 10ⁿ palindromes, each with up to about 10ⁿ trial divisions (the divisor runs from 10ⁿ − 1 down to the square root of a 2n-digit number), so O(10²ⁿ) in the worst case; before the square-root bound stops
-the loop (marked slow; the cases n = 7 and n = 8 are skipped for it in the tests).
+the loop. In practice the answer is found early: LeetCode accepts it (81 ms in Java, 2.4 s in Python). The local tests still skip n = 7 and n = 8 for it, to keep the test run short.
 
 **Choose it when** explaining the idea; it is the natural solution.
 

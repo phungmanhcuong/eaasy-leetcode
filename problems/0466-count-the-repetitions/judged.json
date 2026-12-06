@@ -1,0 +1,24 @@
+{
+  "java/find_the_cycle": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "java/simulate_all": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 39,
+    "total": 49
+  },
+  "python/find_the_cycle": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/simulate_all": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 30,
+    "total": 49
+  }
+}

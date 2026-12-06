@@ -1,0 +1,22 @@
+{
+  "java/offsets_from_power_of_ten": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "java/palindromes_descending": {
+    "status": "Accepted",
+    "runtime": "81 ms",
+    "date": "2026-12-06"
+  },
+  "python/offsets_from_power_of_ten": {
+    "status": "Accepted",
+    "runtime": "3 ms",
+    "date": "2026-12-06"
+  },
+  "python/palindromes_descending": {
+    "status": "Accepted",
+    "runtime": "2353 ms",
+    "date": "2026-12-06"
+  }
+}

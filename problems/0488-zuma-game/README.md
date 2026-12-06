@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Breadth-first search over (board, hand) with pruned insertions | exponential in the hand size (at most 5 balls) | number of distinct states | [code](java/bfs_states.java) · not submitted | [code](python/bfs_states.py) · not submitted |
+| 1 | Breadth-first search over (board, hand) with pruned insertions | exponential in the hand size (at most 5 balls) | number of distinct states | [code](java/bfs_states.java) · ✅ 230 ms | [code](python/bfs_states.py) · ✅ 1032 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

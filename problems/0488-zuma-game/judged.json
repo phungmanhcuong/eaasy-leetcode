@@ -1,0 +1,12 @@
+{
+  "java/bfs_states": {
+    "status": "Accepted",
+    "runtime": "230 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_states": {
+    "status": "Accepted",
+    "runtime": "1032 ms",
+    "date": "2026-12-06"
+  }
+}

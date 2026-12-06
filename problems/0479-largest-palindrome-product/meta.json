@@ -35,8 +35,7 @@
       "file": "palindromes_descending",
       "name": "Build palindromes from the largest left half down and look for an n-digit divisor",
       "time": "O(10^(2n)) worst case",
-      "space": "O(n)",
-      "judge": "slow"
+      "space": "O(n)"
     }
   ]
 }

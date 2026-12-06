@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort by length; test each word with word-break DP against the shorter words | O(total length * L^2) worst case | O(total length) | [code](java/sorted_word_break.java) · not submitted | [code](python/sorted_word_break.py) · not submitted |
-| 2 | Depth-first search with a memo per start position; the dictionary is all words | O(total length * L^2) worst case | O(total length) | [code](java/dfs_memo.java) · not submitted | [code](python/dfs_memo.py) · not submitted |
+| 1 | Sort by length; test each word with word-break DP against the shorter words | O(total length * L^2) worst case | O(total length) | [code](java/sorted_word_break.java) · ✅ 81 ms | [code](python/sorted_word_break.py) · ✅ 203 ms |
+| 2 | Depth-first search with a memo per start position; the dictionary is all words | O(total length * L^2) worst case | O(total length) | [code](java/dfs_memo.java) · ✅ 58 ms | [code](python/dfs_memo.py) · ✅ 483 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For every possible number of ones, from the largest down, binary search the base | O(log^2 n) big steps | O(1) | [code](java/try_each_length.java) · not submitted | [code](python/try_each_length.py) · not submitted |
+| 1 | For every possible number of ones, from the largest down, binary search the base | O(log^2 n) big steps | O(1) | [code](java/try_each_length.java) · ✅ 3 ms | [code](python/try_each_length.py) · ✅ 174 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 
