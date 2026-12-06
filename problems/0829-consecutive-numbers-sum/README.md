@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For each number of terms k, check whether n - k(k-1)/2 is a positive multiple of k | O(sqrt(n)) | O(1) | [code](java/try_each_length.java) · not submitted | [code](python/try_each_length.py) · not submitted |
-| 2 | The answer equals the number of odd divisors of n | O(sqrt(n)) | O(1) | [code](java/count_odd_divisors.java) · not submitted | [code](python/count_odd_divisors.py) · not submitted |
+| 1 | For each number of terms k, check whether n - k(k-1)/2 is a positive multiple of k | O(sqrt(n)) | O(1) | [code](java/try_each_length.java) · ✅ 5 ms | [code](python/try_each_length.py) · ✅ 106 ms |
+| 2 | The answer equals the number of odd divisors of n | O(sqrt(n)) | O(1) | [code](java/count_odd_divisors.java) · ✅ 0 ms | [code](python/count_odd_divisors.py) · ✅ 2 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

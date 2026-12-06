@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Each occurrence is the unique one in (i - prev) * (next - i) substrings | O(n) | O(n) | [code](java/contribution_per_occurrence.java) · not submitted | [code](python/contribution_per_occurrence.py) · not submitted |
-| 2 | Maintain the total for substrings ending at i from the last two positions of the letter | O(n) | O(1) | [code](java/running_sum_by_end.java) · not submitted | [code](python/running_sum_by_end.py) · not submitted |
+| 1 | Each occurrence is the unique one in (i - prev) * (next - i) substrings | O(n) | O(n) | [code](java/contribution_per_occurrence.java) · ✅ 15 ms | [code](python/contribution_per_occurrence.py) · ✅ 176 ms |
+| 2 | Maintain the total for substrings ending at i from the last two positions of the letter | O(n) | O(1) | [code](java/running_sum_by_end.java) · ✅ 9 ms | [code](python/running_sum_by_end.py) · ✅ 138 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Label every island with an id and its size; for each water cell add the sizes of the distinct neighbouring islands | O(n^2) | O(n^2) | [code](java/component_ids_and_sizes.java) · not submitted | [code](python/component_ids_and_sizes.py) · not submitted |
-| 2 | Flip every water cell in turn and measure the island it creates (kept as a reference; too slow for the judge) | O(n^4) | O(n^2) | [code](java/flip_each_zero.java) · not submitted | [code](python/flip_each_zero.py) · not submitted |
+| 1 | Label every island with an id and its size; for each water cell add the sizes of the distinct neighbouring islands | O(n^2) | O(n^2) | [code](java/component_ids_and_sizes.java) · ✅ 202 ms | [code](python/component_ids_and_sizes.py) · ✅ 1073 ms |
+| 2 | Flip every water cell in turn and measure the island it creates (kept as a reference; too slow for the judge) | O(n^4) | O(n^2) | [code](java/flip_each_zero.java) · ❌ Time Limit Exceeded | [code](python/flip_each_zero.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

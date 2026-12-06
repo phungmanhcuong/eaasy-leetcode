@@ -1,0 +1,24 @@
+{
+  "java/component_ids_and_sizes": {
+    "status": "Accepted",
+    "runtime": "202 ms",
+    "date": "2026-12-06"
+  },
+  "java/flip_each_zero": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 71,
+    "total": 75
+  },
+  "python/component_ids_and_sizes": {
+    "status": "Accepted",
+    "runtime": "1073 ms",
+    "date": "2026-12-06"
+  },
+  "python/flip_each_zero": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 72,
+    "total": 75
+  }
+}

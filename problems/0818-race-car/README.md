@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP over positions: drive past the target and come back, or stop short, reverse a little, and continue | O(T log T) | O(T) | [code](java/dp_by_position.java) · not submitted | [code](python/dp_by_position.py) · not submitted |
-| 2 | Breadth-first search over (position, speed) states within a bounded range (kept as a reference; too slow for the judge) | O(T log T) states | O(T log T) | [code](java/bfs_position_speed.java) · not submitted | [code](python/bfs_position_speed.py) · not submitted |
+| 1 | DP over positions: drive past the target and come back, or stop short, reverse a little, and continue | O(T log T) | O(T) | [code](java/dp_by_position.java) · ✅ 6 ms | [code](python/dp_by_position.py) · ✅ 58 ms |
+| 2 | Breadth-first search over (position, speed) states within a bounded range (kept as a reference; too slow for the judge) | O(T log T) states | O(T log T) | [code](java/bfs_position_speed.java) · ✅ 245 ms | [code](python/bfs_position_speed.py) · ✅ 307 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,24 @@
+{
+  "java/bfs_from_every_node": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 64,
+    "total": 74
+  },
+  "java/reroot_two_passes": {
+    "status": "Accepted",
+    "runtime": "41 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_from_every_node": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 64,
+    "total": 74
+  },
+  "python/reroot_two_passes": {
+    "status": "Accepted",
+    "runtime": "91 ms",
+    "date": "2026-12-06"
+  }
+}

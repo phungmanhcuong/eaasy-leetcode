@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Subtree sizes and the answer for the root bottom-up, then move the root along each edge top-down | O(n) | O(n) | [code](java/reroot_two_passes.java) · not submitted | [code](python/reroot_two_passes.py) · not submitted |
-| 2 | A breadth-first search from every node (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/bfs_from_every_node.java) · not submitted | [code](python/bfs_from_every_node.py) · not submitted |
+| 1 | Subtree sizes and the answer for the root bottom-up, then move the root along each edge top-down | O(n) | O(n) | [code](java/reroot_two_passes.java) · ✅ 41 ms | [code](python/reroot_two_passes.py) · ✅ 91 ms |
+| 2 | A breadth-first search from every node (kept as a reference; too slow for the judge) | O(n^2) | O(n) | [code](java/bfs_from_every_node.java) · ❌ Time Limit Exceeded | [code](python/bfs_from_every_node.py) · ❌ Time Limit Exceeded |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

@@ -1,0 +1,22 @@
+{
+  "java/bfs_position_speed": {
+    "status": "Accepted",
+    "runtime": "245 ms",
+    "date": "2026-12-06"
+  },
+  "java/dp_by_position": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "python/bfs_position_speed": {
+    "status": "Accepted",
+    "runtime": "307 ms",
+    "date": "2026-12-06"
+  },
+  "python/dp_by_position": {
+    "status": "Accepted",
+    "runtime": "58 ms",
+    "date": "2026-12-06"
+  }
+}

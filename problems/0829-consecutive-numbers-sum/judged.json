@@ -1,0 +1,22 @@
+{
+  "java/count_odd_divisors": {
+    "status": "Accepted",
+    "runtime": "0 ms",
+    "date": "2026-12-06"
+  },
+  "java/try_each_length": {
+    "status": "Accepted",
+    "runtime": "5 ms",
+    "date": "2026-12-06"
+  },
+  "python/count_odd_divisors": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  },
+  "python/try_each_length": {
+    "status": "Accepted",
+    "runtime": "106 ms",
+    "date": "2026-12-06"
+  }
+}

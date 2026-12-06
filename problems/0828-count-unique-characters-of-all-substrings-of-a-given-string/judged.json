@@ -1,0 +1,22 @@
+{
+  "java/contribution_per_occurrence": {
+    "status": "Accepted",
+    "runtime": "15 ms",
+    "date": "2026-12-06"
+  },
+  "java/running_sum_by_end": {
+    "status": "Accepted",
+    "runtime": "9 ms",
+    "date": "2026-12-06"
+  },
+  "python/contribution_per_occurrence": {
+    "status": "Accepted",
+    "runtime": "176 ms",
+    "date": "2026-12-06"
+  },
+  "python/running_sum_by_end": {
+    "status": "Accepted",
+    "runtime": "138 ms",
+    "date": "2026-12-06"
+  }
+}

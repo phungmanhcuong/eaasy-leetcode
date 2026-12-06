@@ -1,0 +1,17 @@
+{
+  "java/dfs_components": {
+    "status": "Accepted",
+    "runtime": "10 ms",
+    "date": "2026-12-06"
+  },
+  "java/union_find_pairs": {
+    "status": "Accepted",
+    "runtime": "12 ms",
+    "date": "2026-12-06"
+  },
+  "python/dfs_components": {
+    "status": "Accepted",
+    "runtime": "908 ms",
+    "date": "2026-12-06"
+  }
+}
