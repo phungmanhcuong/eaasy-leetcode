@@ -3,5 +3,22 @@
     "status": "Accepted",
     "runtime": "11 ms",
     "date": "2026-12-06"
+  },
+  "java/heap_merge_rows": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 60,
+    "total": 71
+  },
+  "python/binary_search_count": {
+    "status": "Accepted",
+    "runtime": "384 ms",
+    "date": "2026-12-06"
+  },
+  "python/heap_merge_rows": {
+    "status": "Time Limit Exceeded",
+    "date": "2026-12-06",
+    "passed": 60,
+    "total": 71
   }
 }

@@ -1,0 +1,22 @@
+{
+  "java/try_removing_each_edge": {
+    "status": "Accepted",
+    "runtime": "29 ms",
+    "date": "2026-12-06"
+  },
+  "java/two_parents_then_cycle": {
+    "status": "Accepted",
+    "runtime": "1 ms",
+    "date": "2026-12-06"
+  },
+  "python/try_removing_each_edge": {
+    "status": "Accepted",
+    "runtime": "154 ms",
+    "date": "2026-12-06"
+  },
+  "python/two_parents_then_cycle": {
+    "status": "Accepted",
+    "runtime": "2 ms",
+    "date": "2026-12-06"
+  }
+}

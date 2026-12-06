@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Window sums; for each middle window combine the best window to its left and to its right | O(n) | O(n) | [code](java/best_left_and_right.java) · not submitted | [code](python/best_left_and_right.py) · not submitted |
-| 2 | Slide three adjacent windows together, keeping the best one-window and two-window prefixes | O(n) | O(1) | [code](java/three_sliding_windows.java) · not submitted | [code](python/three_sliding_windows.py) · not submitted |
+| 1 | Window sums; for each middle window combine the best window to its left and to its right | O(n) | O(n) | [code](java/best_left_and_right.java) · ✅ 4 ms | [code](python/best_left_and_right.py) · ✅ 25 ms |
+| 2 | Slide three adjacent windows together, keeping the best one-window and two-window prefixes | O(n) | O(1) | [code](java/three_sliding_windows.java) · ✅ 7 ms | [code](python/three_sliding_windows.py) · ✅ 20 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

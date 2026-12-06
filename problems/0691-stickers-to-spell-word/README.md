@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | DP over subsets of target positions: apply each sticker to every reachable subset | O(2^t * s * (t + L)) | O(2^t) | [code](java/bitmask_dp.java) · not submitted | [code](python/bitmask_dp.py) · not submitted |
-| 2 | Memoised search on the remaining letters; only stickers containing the first remaining letter are tried | exponential in t, small in practice | O(states) | [code](java/memo_remaining.java) · not submitted | [code](python/memo_remaining.py) · not submitted |
+| 1 | DP over subsets of target positions: apply each sticker to every reachable subset | O(2^t * s * (t + L)) | O(2^t) | [code](java/bitmask_dp.java) · ✅ 191 ms | [code](python/bitmask_dp.py) · ✅ 2009 ms |
+| 2 | Memoised search on the remaining letters; only stickers containing the first remaining letter are tried | exponential in t, small in practice | O(states) | [code](java/memo_remaining.java) · ✅ 15 ms | [code](python/memo_remaining.py) · ✅ 75 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

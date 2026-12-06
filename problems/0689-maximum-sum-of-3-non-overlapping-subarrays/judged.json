@@ -1,0 +1,22 @@
+{
+  "java/best_left_and_right": {
+    "status": "Accepted",
+    "runtime": "4 ms",
+    "date": "2026-12-06"
+  },
+  "java/three_sliding_windows": {
+    "status": "Accepted",
+    "runtime": "7 ms",
+    "date": "2026-12-06"
+  },
+  "python/best_left_and_right": {
+    "status": "Accepted",
+    "runtime": "25 ms",
+    "date": "2026-12-06"
+  },
+  "python/three_sliding_windows": {
+    "status": "Accepted",
+    "runtime": "20 ms",
+    "date": "2026-12-06"
+  }
+}

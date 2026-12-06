@@ -1,0 +1,22 @@
+{
+  "java/bitmask_dp": {
+    "status": "Accepted",
+    "runtime": "191 ms",
+    "date": "2026-12-06"
+  },
+  "java/memo_remaining": {
+    "status": "Accepted",
+    "runtime": "15 ms",
+    "date": "2026-12-06"
+  },
+  "python/bitmask_dp": {
+    "status": "Accepted",
+    "runtime": "2009 ms",
+    "date": "2026-12-06"
+  },
+  "python/memo_remaining": {
+    "status": "Accepted",
+    "runtime": "75 ms",
+    "date": "2026-12-06"
+  }
+}

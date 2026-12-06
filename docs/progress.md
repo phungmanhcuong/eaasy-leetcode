@@ -13,7 +13,7 @@
 | Free, category pandas (not covered: no Java/Python function to write) | 15 |
 | **In scope: free algorithm problems** | **3169** |
 | Solved here (Java and Python, local tests pass) | 3169 |
-| of these, every approach Accepted by LeetCode in both languages | 87 |
+| of these, every approach Accepted by LeetCode in both languages | 94 |
 | Solution files | 7844 |
 
 ## By range of problem numbers
@@ -23,7 +23,7 @@
 | 1-200 | 176 | 176 | 31 | 0 |
 | 201-400 | 137 | 137 | 26 | 0 |
 | 401-600 | 148 | 148 | 25 | 0 |
-| 601-800 | 150 | 150 | 5 | 0 |
+| 601-800 | 150 | 150 | 12 | 0 |
 | 801-1000 | 200 | 200 | 0 | 0 |
 | 1001-1200 | 118 | 118 | 0 | 0 |
 | 1201-1400 | 148 | 148 | 0 | 0 |
@@ -45,4 +45,3 @@
 ## Open verdicts
 
 - 1. [Two Sum](../problems/0001-two-sum/README.md): not every file submitted yet
-- 668. [Kth Smallest Number in Multiplication Table](../problems/0668-kth-smallest-number-in-multiplication-table/README.md): not every file submitted yet

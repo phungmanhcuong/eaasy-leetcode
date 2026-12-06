@@ -1,0 +1,22 @@
+{
+  "java/compare_with_earlier_squares": {
+    "status": "Accepted",
+    "runtime": "13 ms",
+    "date": "2026-12-06"
+  },
+  "java/segment_tree": {
+    "status": "Accepted",
+    "runtime": "19 ms",
+    "date": "2026-12-06"
+  },
+  "python/compare_with_earlier_squares": {
+    "status": "Accepted",
+    "runtime": "148 ms",
+    "date": "2026-12-06"
+  },
+  "python/segment_tree": {
+    "status": "Accepted",
+    "runtime": "92 ms",
+    "date": "2026-12-06"
+  }
+}

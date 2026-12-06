@@ -6,7 +6,7 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Sort the trees by height; add up the BFS distances between consecutive ones | O((m * n)^2) | O(m * n) | [code](java/bfs_between_trees.java) · not submitted | [code](python/bfs_between_trees.py) · not submitted |
+| 1 | Sort the trees by height; add up the BFS distances between consecutive ones | O((m * n)^2) | O(m * n) | [code](java/bfs_between_trees.java) · ✅ 296 ms | [code](python/bfs_between_trees.py) · ✅ 4275 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

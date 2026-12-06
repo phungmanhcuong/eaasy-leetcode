@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Find the node with two parents (two candidate edges); union-find without the later candidate decides | O(n log n) (path halving without union by size) | O(n) | [code](java/two_parents_then_cycle.java) · not submitted | [code](python/two_parents_then_cycle.py) · not submitted |
-| 2 | From the last edge backwards, remove one edge and test whether a rooted tree remains | O(n^2) | O(n) | [code](java/try_removing_each_edge.java) · not submitted | [code](python/try_removing_each_edge.py) · not submitted |
+| 1 | Find the node with two parents (two candidate edges); union-find without the later candidate decides | O(n log n) (path halving without union by size) | O(n) | [code](java/two_parents_then_cycle.java) · ✅ 1 ms | [code](python/two_parents_then_cycle.py) · ✅ 2 ms |
+| 2 | From the last edge backwards, remove one edge and test whether a rooted tree remains | O(n^2) | O(n) | [code](java/try_removing_each_edge.java) · ✅ 29 ms | [code](python/try_removing_each_edge.py) · ✅ 154 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

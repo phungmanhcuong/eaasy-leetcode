@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | For each square, rest it on the highest earlier square that overlaps it | O(n^2) | O(n) | [code](java/compare_with_earlier_squares.java) · not submitted | [code](python/compare_with_earlier_squares.py) · not submitted |
-| 2 | Coordinate compression and a segment tree with range-maximum query and range assignment | O(n log n) | O(n) | [code](java/segment_tree.java) · not submitted | [code](python/segment_tree.py) · not submitted |
+| 1 | For each square, rest it on the highest earlier square that overlaps it | O(n^2) | O(n) | [code](java/compare_with_earlier_squares.java) · ✅ 13 ms | [code](python/compare_with_earlier_squares.py) · ✅ 148 ms |
+| 2 | Coordinate compression and a segment tree with range-maximum query and range assignment | O(n log n) | O(n) | [code](java/segment_tree.java) · ✅ 19 ms | [code](python/segment_tree.py) · ✅ 92 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

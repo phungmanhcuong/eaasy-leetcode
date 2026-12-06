@@ -6,8 +6,8 @@
 
 | # | Approach | Time | Space | Java | Python |
 |---|---|---|---|---|---|
-| 1 | Repeatedly replace two numbers by the result of an operation; compare with 24 within a tolerance | O(1): at most 9216 * 6 states | O(1) | [code](java/combine_pairs_float.java) · not submitted | [code](python/combine_pairs_float.py) · not submitted |
-| 2 | The same search with exact fractions (numerator, denominator) | O(1) | O(1) | [code](java/combine_pairs_exact.java) · not submitted | [code](python/combine_pairs_exact.py) · not submitted |
+| 1 | Repeatedly replace two numbers by the result of an operation; compare with 24 within a tolerance | O(1): at most 9216 * 6 states | O(1) | [code](java/combine_pairs_float.java) · ✅ 12 ms | [code](python/combine_pairs_float.py) · ✅ 32 ms |
+| 2 | The same search with exact fractions (numerator, denominator) | O(1) | O(1) | [code](java/combine_pairs_exact.java) · ✅ 6 ms | [code](python/combine_pairs_exact.py) · ✅ 31 ms |
 
 Verdicts are LeetCode's own (see [how solutions are judged](../../docs/how-it-works.md#the-judge)).
 

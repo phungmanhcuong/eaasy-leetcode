@@ -1,0 +1,22 @@
+{
+  "java/combine_pairs_exact": {
+    "status": "Accepted",
+    "runtime": "6 ms",
+    "date": "2026-12-06"
+  },
+  "java/combine_pairs_float": {
+    "status": "Accepted",
+    "runtime": "12 ms",
+    "date": "2026-12-06"
+  },
+  "python/combine_pairs_exact": {
+    "status": "Accepted",
+    "runtime": "31 ms",
+    "date": "2026-12-06"
+  },
+  "python/combine_pairs_float": {
+    "status": "Accepted",
+    "runtime": "32 ms",
+    "date": "2026-12-06"
+  }
+}
