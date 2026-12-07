@@ -9,6 +9,23 @@
 | `notes.md`, `meta.json` | hand | The explanation and the facts about the problem |
 | `README.md`, `judged.json` | tools | The page you read; LeetCode's verdicts |
 
+How the files feed the pages, the tests and the judge:
+
+```mermaid
+flowchart LR
+    notes[notes.md] --> gen[tools/gen_docs.py]
+    meta[meta.json] --> gen
+    sol[java/ and python/ solutions] --> gen
+    judged[judged.json] --> gen
+    recipes[docs/data/recipes.json] --> gen
+    gen --> pages[problem README.md, docs/*.md, patterns/*.md]
+    cases[cases.json] --> run[tools/run.py]
+    sol --> run
+    run --> result[pass / FAIL lines]
+    sol --> lc[LeetCode judge] --> judged
+    recipes --> check[tools/check_recipes.py] --> caught[docs/data/recipes-caught.json] --> gen
+```
+
 Keeping the solution file identical to the submission is the main rule. Nothing is copied, wrapped or renamed
 between the test and the judge, so what was tested is what was accepted.
 

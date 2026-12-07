@@ -32,6 +32,8 @@ problem is one instance of.
 | 📋 **The file is the submission** | Solution files are pasted into LeetCode unchanged: no package line, no test code |
 | ✅ **Tested twice** | Shared JSON cases run locally and in CI; LeetCode's own verdict is stored next to each file |
 | 🗂️ **Found three ways** | By [number](docs/problems.md), by [topic](docs/by-topic.md), by [pattern](docs/by-pattern.md) |
+| 🧭 **A method, not only answers** | [How to solve a problem](docs/approach.md) in six steps, and [problem families](docs/families.md): 11 kinds of question, the words that point to each, and problems that are the same in another form |
+| 🧪 **Recipes with planted bugs** | [20 recipes](docs/recipes.md), one tested solution each; a typical bug was planted in each and the page names the cases that caught it |
 | 📚 **Techniques and templates** | [33 technique pages](patterns/README.md) in plain words, each listing its problems, and [16 tested templates](lib/README.md) in both languages |
 | 🪶 **Nothing to install** | The runners use only the Java and Python standard libraries |
 
@@ -103,6 +105,11 @@ tools/               runners, page generator, problem list
 ## Documentation
 
 - [Getting started](docs/getting-started.md): run the solutions, read a page, add a problem.
+- [How to solve a problem](docs/approach.md): restate, read the limits, brute force, find the repeated work, prove
+  it, break it.
+- [Problem families](docs/families.md): match a new problem to a solved one by its question, its key words, or its
+  disguise.
+- [Recipes](docs/recipes.md): 20 common techniques as tested code, each with the bug it is easy to make.
 - [How it works](docs/how-it-works.md): the runners, the checks, the judge.
 - [The cases format](docs/cases-format.md): every key of `cases.json` and `meta.json`.
 - [Techniques](patterns/README.md): the reusable ideas, explained once, with the problems that use each.
