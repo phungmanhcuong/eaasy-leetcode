@@ -1,0 +1,154 @@
+{
+ "hash-map": [
+  "example 2",
+  "example 3, equal values",
+  "negative numbers",
+  "zero target",
+  "half of target appears once"
+ ],
+ "two-pointers": [
+  "equal values form the pair",
+  "pair in the middle",
+  "last two",
+  "zero target",
+  "powers of two"
+ ],
+ "sliding-window": [
+  "repeat lies before the window (must not move left backwards)",
+  "same trap, longer"
+ ],
+ "prefix-sums": [
+  "example 1",
+  "example 2",
+  "zeros: every subarray counts",
+  "negative values and zero",
+  "several ways",
+  "one element equal to k",
+  "the whole array",
+  "negative k",
+  "a prefix sum that repeats"
+ ],
+ "binary-search": [
+  "example 3",
+  "a huge pile, two hours",
+  "almost one banana per hour",
+  "exactly enough hours at speed 2",
+  "large piles, tight time"
+ ],
+ "monotonic-stack": [
+  "equal temperatures are not warmer",
+  "all equal"
+ ],
+ "heap": [
+  "example 1",
+  "example 2, duplicates count",
+  "k = 1: the maximum",
+  "negatives",
+  "sorted input",
+  "duplicates of the answer",
+  "extreme values"
+ ],
+ "union-find": [
+  "example 1",
+  "cycle among three of four nodes",
+  "edges in an arbitrary order"
+ ],
+ "bfs": [
+  "example 1",
+  "example 3: no fresh oranges",
+  "two sources",
+  "already all rotten",
+  "a long corridor",
+  "a spiral path"
+ ],
+ "dijkstra": [
+  "a detour is shorter than the direct edge",
+  "the heavier direct edge is improved later",
+  "several routes"
+ ],
+ "topological-sort": [
+  "example 1",
+  "a chain",
+  "a diamond (two paths to one course, no cycle)",
+  "duplicate prerequisite pairs",
+  "many courses, few edges"
+ ],
+ "trees": [
+  "example 2, one target is the ancestor of the other",
+  "two leaves under one parent",
+  "leaves in the same subtree at different depths",
+  "both in the right subtree",
+  "deep descendant of a target",
+  "left chain",
+  "arguments in reverse order",
+  "values do not follow search-tree order"
+ ],
+ "trie": [
+  "example 1",
+  "a word and a longer word that contains it",
+  "a whole word is a prefix of itself"
+ ],
+ "dynamic-programming": [
+  "example 1",
+  "example 3, amount 0",
+  "one coin",
+  "the same coin twice",
+  "coins not sorted",
+  "awkward coins",
+  "exactly one coin",
+  "greedy by largest coin fails",
+  "coin value near the int limit next to a useful one",
+  "greedy fails again"
+ ],
+ "greedy": [
+  "one long interval covers several short ones",
+  "negative coordinates",
+  "keeping the earliest start would be wrong"
+ ],
+ "backtracking": [
+  "example 1",
+  "example 2",
+  "negatives, unsorted input",
+  "unsorted input of three",
+  "four values, 24 results"
+ ],
+ "fenwick": [
+  "example 1",
+  "updates at both ends",
+  "the same index updated twice",
+  "update to the same value",
+  "inner ranges after updates",
+  "length that is not a power of two",
+  "negative values"
+ ],
+ "segment-tree": [
+  "example 1",
+  "one element",
+  "updates at both ends",
+  "the same index updated twice",
+  "update to the same value",
+  "inner ranges after updates",
+  "length that is not a power of two",
+  "negative values"
+ ],
+ "kmp": [
+  "partial match, then the real one (needs the failure table)",
+  "repeated prefix",
+  "overlapping candidates",
+  "self-overlapping needle"
+ ],
+ "binomial": [
+  "example 1",
+  "example 2",
+  "one cell",
+  "one row",
+  "one column",
+  "two by two",
+  "three by three",
+  "seven by three (symmetric to example 1)",
+  "ten by ten",
+  "near the 2e9 limit",
+  "long and thin",
+  "large, still fits"
+ ]
+}
