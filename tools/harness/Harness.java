@@ -548,8 +548,8 @@ public class Harness {
         t.start();
         try {
             t.join(timeoutMs);
-        } catch (InterruptedException ignored) {
-            // fall through
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();   // keep the caller's interrupt; the result check below still runs
         }
         Map<String, Object> r = box[0];
         if (r == null) {
