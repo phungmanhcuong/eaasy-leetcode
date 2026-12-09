@@ -119,6 +119,10 @@ class Solution {
 **Python** · [`python/heap_of_size_k.py`](python/heap_of_size_k.py)
 
 ```python
+import functools
+
+
+@functools.total_ordering
 class _Entry:
     """Heap item ordered so that the WORST word is the smallest: lowest count, then alphabetically last."""
 

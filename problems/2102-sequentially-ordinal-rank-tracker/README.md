@@ -68,6 +68,10 @@ class SORTracker {
 **Python** · [`python/two_heaps.py`](python/two_heaps.py)
 
 ```python
+import functools
+
+
+@functools.total_ordering
 class _Place:
     """Ordered so that a better place counts as smaller: higher score, then the smaller name."""
 
@@ -78,6 +82,7 @@ class _Place:
         return (self.score, other.name) > (other.score, self.name)
 
 
+@functools.total_ordering
 class _Reversed:
     """Wraps a place so that a min-heap gives the worst place first."""
 
