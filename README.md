@@ -119,4 +119,4 @@ tools/               runners, page generator, problem list
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licence: [Apache-2.0](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Security: [SECURITY.md](SECURITY.md). Licence: [Apache-2.0](LICENSE).
